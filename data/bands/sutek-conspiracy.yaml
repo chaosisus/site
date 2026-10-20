@@ -1,0 +1,172 @@
+name: Sutek Conspiracy
+slug: sutek-conspiracy
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Lafayette
+region: Indiana
+geo:
+  lat: 40.4167
+  lon: -86.8753
+formed: 1999
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Sutek Conspiracy was a four-piece screamo/metalcore band from Lafayette, Indiana. They formed in 1999 and disbanded in the Summer of 2002.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/679849-Sutek-Conspiracy
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1dbe3a318e5d4635a335416a78d433b8.jpg
+  width: 450
+  height: 459
+  page: https://www.last.fm/music/Sutek+Conspiracy
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/679849-Sutek-Conspiracy
+releases:
+- title: Sutek Conspiracy
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/5hfJVQ-A5YfZM8ebYumHKZwF9ru2mh_jA0I1CiN1-ZI/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODcz/MzM2LTE2ODAwMDk3/MTgtMzM0Ni5qcGVn.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=wzn1rOBD_Kg
+    platform: youtube
+    embed:
+      type: youtube
+      video: wzn1rOBD_Kg
+  source: https://www.discogs.com/release/23873336-Sutek-Conspiracy-Sutek-Conspiracy
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - Totally Ridiculous
+  - Catheter
+  cover:
+    url: https://i.discogs.com/zRPYtejC8sOwoB77nJTJ2YYkBNs5xnxW9vFLpHGqLWU/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMjcw/NzItMTY3NzMyNTY4/My0yNzg5LmpwZWc.jpeg
+    width: 600
+    height: 580
+  listen:
+    url: https://www.youtube.com/watch?v=YHOWfc8vRJo
+    platform: youtube
+    embed:
+      type: youtube
+      video: YHOWfc8vRJo
+  source: https://www.discogs.com/release/4127072-TR-Sutek-Conspiracy-Catheter-TR-Sutek-Conspiracy-Catheter
+  with_links:
+  - name: Totally Ridiculous
+    slug: null
+  - name: Catheter
+    slug: null
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Cobra Kai
+  cover:
+    url: https://i.discogs.com/JXxSAoSwQW3baPnUGRZHBmHuglTa03DabGNNA7biSjw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODcz/NzMtMTQyNjc3MzU0/OC00NzU3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=EXFGXIvGwdQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: EXFGXIvGwdQ
+  source: https://www.discogs.com/master/586802-Cobra-Kai-Sutek-Conspiracy-Cobra-Kai-Sutek-Conspiracy
+  with_links:
+  - name: Cobra Kai
+    slug: cobra-kai
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Murdock
+  cover:
+    url: https://i.discogs.com/kQpviNVl_cq8RtoEHllcqzvYularO8FIQT-S0DUN-B4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0OTk1/OC0xMTY3Nzg4MTkz/LmpwZWc.jpeg
+    width: 600
+    height: 591
+  listen:
+    url: https://www.youtube.com/watch?v=iVsTE8eurr4
+    platform: youtube
+    embed:
+      type: youtube
+      video: iVsTE8eurr4
+  source: https://www.discogs.com/release/749958-Murdock-6-Sutek-Conspiracy-Murdock-Sutek-Conspiracy
+  with_links:
+  - name: Murdock
+    slug: null
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Amputee Set
+  cover:
+    url: https://i.discogs.com/kf4Oeo-_67MYf0997c5MEGjP62HxhnYbrkAE0pCpc8g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjAz/ODMtMTQwNzc2ODAy/NC05OTQ2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=2gYt6zndtDI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2gYt6zndtDI
+  source: https://www.discogs.com/release/3460383-Sutek-Conspiracy-Amputee-Set-Sutek-Conspiracy-Amputee-Set
+  with_links:
+  - name: Amputee Set
+    slug: null
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Groinchurn
+  cover:
+    url: https://i.discogs.com/VAlCAkE-pNPBi79vKrg94Iq6hpOvQIk2Q1yw-UrnjE8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzA2/NTQtMTM3MTgwNTI3/NS03NjcxLmdpZg.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=yorXMiCv4MA
+    platform: youtube
+    embed:
+      type: youtube
+      video: yorXMiCv4MA
+  source: https://www.discogs.com/release/4130654-Sutek-Conspiracy-Groinchurn-Sutek-Conspiracy-Groinchurn
+  with_links:
+  - name: Groinchurn
+    slug: null
+- title: Sutek Conspiracy
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/mCiQ02cT-gE6qpG-4qtqdQnulKNaqzawyPKoc6MiLwo/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjMy/MTItMTI0ODM3MDU4/Ni5qcGVn.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=WUFXP49g4CA
+    platform: youtube
+    embed:
+      type: youtube
+      video: WUFXP49g4CA
+  source: https://www.discogs.com/release/1523212-Sutek-Conspiracy-Sutek-Conspiracy
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sutek+Conspiracy
+- label: Discogs
+  url: https://www.discogs.com/artist/679849-Sutek-Conspiracy

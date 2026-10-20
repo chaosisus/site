@@ -1,0 +1,109 @@
+name: Sawpit
+slug: sawpit
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 1993
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1993
+  - 1999
+description: Sawpit was a three-piece emo-hardcore band from Tokyo, Japan. They formed in 1993 and were active until 1999, releasing a demo, two split seven-inch records, a solo EP, and several tracks on various-artist compilations.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1361568-Sawpit
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3a75fbb7cd6a452ab7f224f4bff89566.jpg
+  width: 600
+  height: 399
+  page: https://www.last.fm/music/Sawpit
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1361568-Sawpit
+releases:
+- title: 1st Material
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/g7-DVvoOPjg-pcphLkloW3bFDxhTtJ7t0reS0Vdkjzs/rs:fit/g:sm/q:90/h:600/w:375/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDg1/NTY3LTE3NzA5MzI1/MDYtNTA1My5qcGVn.jpeg
+    width: 375
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/36085567-Sawpit-1st-Material
+  with_links: []
+- title: Sawpit
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/fObWdIMfbrKz_v8QzzozYLFkBX39JfcWWwcLhl_nuJ0/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjQw/MTQtMTQwNDEyNDQx/Ny02MDU2LmpwZWc.jpeg
+    width: 592
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=J9Z2_I_7pFE
+    platform: youtube
+    embed:
+      type: youtube
+      video: J9Z2_I_7pFE
+  source: https://www.discogs.com/master/1068643-Sawpit-Sawpit
+  with_links: []
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Bonescratch
+  cover:
+    url: https://i.discogs.com/2h2lZ4ZI5FOAS9KMQIOZa762Qae_MAx-G3RvkdahINo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mjcx/MzEtMTcyNjA5NDY0/MC00MjU4LmpwZWc.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=EamVxraiNUA
+    platform: youtube
+    embed:
+      type: youtube
+      video: EamVxraiNUA
+  source: https://www.discogs.com/release/2827131-Sawpit-Bonescratch-Sawpit-Bonescratch
+  with_links:
+  - name: Bonescratch
+    slug: bonescratch
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Former Members Of Alfonsín
+  cover:
+    url: https://i.discogs.com/psvinPLLaOK50_r66-ixlG1PzaNZNKIbUhr3ekhEYEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTc5/NTEtMTI4MTc1NTgw/OC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=gaw7DNCP9eg
+    platform: youtube
+    embed:
+      type: youtube
+      video: gaw7DNCP9eg
+  source: https://www.discogs.com/master/3896650-Sawpit-Former-Members-Of-Alfonsín-Sawpit-Former-Members-Of-Alfonsín
+  with_links:
+  - name: Former Members Of Alfonsín
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sawpit
+- label: Discogs
+  url: https://www.discogs.com/artist/1361568-Sawpit

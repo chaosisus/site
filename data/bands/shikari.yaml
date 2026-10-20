@@ -157,11 +157,11 @@ members:
   - guitar
   years: null
   also:
+  - name: Marat
+    slug: marat
   - name: Autumn
     slug: null
   - name: Draalaal
-    slug: null
-  - name: Marat
     slug: null
   - name: Office Killer
     slug: null
@@ -215,6 +215,10 @@ connected:
   slug: grinding-halt
   via:
   - Mark Hoogvliet
+- name: Marat
+  slug: marat
+  via:
+  - Maurice van der Es
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/fdeeca3b-fa17-49b1-9422-1785f843e035

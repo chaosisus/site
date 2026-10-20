@@ -1,0 +1,95 @@
+name: Birthday Boyz
+slug: birthday-boyz
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Brooklyn
+region: New York
+geo:
+  lat: 40.6501
+  lon: -73.9496
+formed: 2002
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2008
+description: Birthday Boyz were a New York City based post-hardcore/screamo band from around 2002 to 2008.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Birthday+Boyz/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3611a5c323ea436794e0a5dd98b1dc6c.jpg
+  width: 800
+  height: 533
+  page: https://www.last.fm/music/Birthday+Boyz
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1619953-Birthday-Boyz
+releases:
+- title: The Will Killingsworth Sessions
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/OnTXG4CkYb0/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=OnTXG4CkYb0
+    platform: youtube
+    embed:
+      type: youtube
+      video: OnTXG4CkYb0
+  source: https://www.youtube.com/watch?v=OnTXG4CkYb0
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - The Fiction
+  cover:
+    url: https://i.discogs.com/uQOOKB58lLFsH_ReZVQsD4MNJAUykACLVF23mPu7X2s/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODAw/MDYtMTM1NTQwNTA3/OS03NTExLmpwZWc.jpeg
+    width: 600
+    height: 593
+  listen:
+    url: https://www.youtube.com/watch?v=tLWeuTDqim0
+    platform: youtube
+    embed:
+      type: youtube
+      video: tLWeuTDqim0
+  source: https://www.discogs.com/release/2780006-The-Fiction-Birthday-Boyz-The-Fiction-Birthday-Boyz
+  with_links:
+  - name: The Fiction
+    slug: null
+- title: The Bro Cycle
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/O6ML_aQkjLXaZ358IEj1UhKkufNkCZL4T11LMTeQYrQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTYw/NjAtMTYzNzM4MjYw/Ny04MTU3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=3OqidZxV5J8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3OqidZxV5J8
+  source: https://www.discogs.com/release/1996060-Birthday-Boyz-The-Bro-Cycle
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Birthday+Boyz
+- label: Discogs
+  url: https://www.discogs.com/artist/1619953-Birthday-Boyz

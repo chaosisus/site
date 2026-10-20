@@ -111,7 +111,7 @@ members:
   years: null
   also:
   - name: Judoboy
-    slug: null
+    slug: judoboy
   - name: Bain de Sang
     slug: null
 - name: Mikael Le Diraison
@@ -135,6 +135,10 @@ members:
   years: null
   also: []
 connected:
+- name: Judoboy
+  slug: judoboy
+  via:
+  - Julien Lefort
 - name: The Flying Worker!
   slug: the-flying-worker
   via:

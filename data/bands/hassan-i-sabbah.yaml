@@ -187,9 +187,9 @@ members:
   - vocals
   years: null
   also:
-  - name: Otesanek
-    slug: null
   - name: Puritan
+    slug: puritan
+  - name: Otesanek
     slug: null
 connected:
 - name: Forcefedglass
@@ -200,6 +200,10 @@ connected:
   slug: prevail
   via:
   - Tommy Davis
+- name: Puritan
+  slug: puritan
+  via:
+  - Chad Pfeiffer
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/5077307f-78ee-4c04-963c-1d81814c2698

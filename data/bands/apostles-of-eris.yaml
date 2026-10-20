@@ -16,8 +16,8 @@ region: Virginia
 geo:
   lat: 37.5538
   lon: -77.4603
-formed: 2013
-formed_basis: first_release
+formed: 2010
+formed_basis: source
 ended: null
 status: active
 status_basis: source
@@ -134,11 +134,18 @@ releases:
   - Nerver
   - and its name was Epyon
   - People's Temple Project
+  - Zegema Beach Records
   cover:
-    url: https://i.discogs.com/DeSKPeGV0E2IPS39_axRRybunUzaS6mjCZSXY_G8buI/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDg5/NjIzLTE1OTk4NzIz/OTQtNjIzNy5qcGVn.jpeg
-    width: 591
-    height: 600
-  listen: null
+    url: https://f4.bcbits.com/img/a0423556907_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/meditations-in-affinity-2-cultivation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4110978882
+      track: 1957813417
   source: https://www.discogs.com/master/1661669-Nerver-2-And-Its-Name-Was-Epyon-Peoples-Temple-Project-Apostles-Of-Eris-Meditations-In-Affinity-Cult
   with_links:
   - name: Nerver
@@ -147,6 +154,8 @@ releases:
     slug: and-its-name-was-epyon
   - name: People's Temple Project
     slug: people-s-temple-project
+  - name: Zegema Beach Records
+    slug: null
 - title: Split
   type: split
   year: 2020

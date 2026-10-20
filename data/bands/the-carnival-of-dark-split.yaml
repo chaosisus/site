@@ -89,7 +89,7 @@ members:
   years: null
   also:
   - name: Bonescratch
-    slug: null
+    slug: bonescratch
   - name: Next Style
     slug: null
   - name: F.I.X
@@ -104,7 +104,11 @@ members:
     slug: null
   - name: Cut Back
     slug: null
-connected: []
+connected:
+- name: Bonescratch
+  slug: bonescratch
+  via:
+  - Hiromichi Kanno
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Carnival+Of+Dark-Split

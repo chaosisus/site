@@ -70,12 +70,12 @@ members:
   - drums
   years: null
   also:
+  - name: The Monaco Heartattack
+    slug: the-monaco-heartattack
   - name: Impression Year
     slug: impression-year
   - name: Colours Octave
     slug: colours-octave
-  - name: The Monaco Heartattack
-    slug: null
 - name: Taufiq Hussein
   id: discogs:10947500
   status: current
@@ -119,6 +119,10 @@ connected:
   via:
   - Suffi
   - Taufiq Hussein
+- name: The Monaco Heartattack
+  slug: the-monaco-heartattack
+  via:
+  - Suffi
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Halal

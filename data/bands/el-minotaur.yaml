@@ -1,0 +1,90 @@
+name: El Minotaur
+slug: el-minotaur
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Springfield
+region: Missouri
+geo:
+  lat: 37.2153
+  lon: -93.2982
+formed: 2004
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2006)'
+periods: null
+description: El Minotaur was a three-piece screamo band from Springfield, Missouri. They were around in the mid-2000s, starting around 2004 and playing shows until at least 2008.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2715138-El-Minotaur
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1c2ebfaadc1e4f95bd00ada077b23ba8.jpg
+  width: 513
+  height: 768
+  page: https://www.last.fm/music/El+Minotaur
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2715138-El-Minotaur
+releases:
+- title: The Vernal Sequined Ox
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/Ix_STRKs8TxhJepHBAf949Hr-l9UGvmr4GGz3slMNpc/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDc0/NDItMTczMTI3MzEw/Ni05NjQyLmpwZWc.jpeg
+    width: 600
+    height: 590
+  listen: null
+  source: https://www.discogs.com/release/3547442-El-Minotaur-The-Vernal-Sequined-Ox
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Tunes For Bears To Dance To
+  cover:
+    url: https://i.discogs.com/Frz9u-rYufqF4RRXxYqdk4_CBrNuEVdBxv8-aXgX9R8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTAz/OTExLTE2MzY0MDYz/MTQtODU0Ny5qcGVn.jpeg
+    width: 600
+    height: 594
+  listen:
+    url: https://www.youtube.com/watch?v=3Djcy_flzE4
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3Djcy_flzE4
+  source: https://www.discogs.com/master/2371657-Tunes-For-Bears-To-Dance-To-El-Minotaur-A-Seven-Inch-Split
+  with_links:
+  - name: Tunes For Bears To Dance To
+    slug: tunes-for-bears-to-dance-to
+- title: El Minotaur
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/4-M15lpKeNRy-IYNamnlojggjukPs0iRiD4LdqgoTH0/rs:fit/g:sm/q:90/h:153/w:160/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDcw/MTQwLTE2ODQwMTY2/MDctOTc1OC5qcGVn.jpeg
+    width: 160
+    height: 153
+  listen:
+    url: https://www.youtube.com/watch?v=Sxr2OGM-knI
+    platform: youtube
+    embed:
+      type: youtube
+      video: Sxr2OGM-knI
+  source: https://www.discogs.com/release/27070140-El-Minotaur-El-Minotaur
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/El+Minotaur
+- label: Discogs
+  url: https://www.discogs.com/artist/2715138-El-Minotaur

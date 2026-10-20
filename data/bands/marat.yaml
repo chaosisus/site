@@ -1,0 +1,59 @@
+name: Marat
+slug: marat
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Netherlands
+country_code: NL
+city: Groningen
+region: null
+geo:
+  lat: 53.2192
+  lon: 6.5667
+formed: 2006
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: CDr (2006)'
+periods: null
+description: Marat is a Band from Groningen, Netherlands. They quit after only eight months and played their last show on 18th November in Viadukt in Groningen.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Marat/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f87336ff5e4157edeb762c4ccb0e2033.jpg
+  width: 401
+  height: 600
+  page: https://www.last.fm/music/Marat
+  credit: Last.fm
+links: []
+releases:
+- title: CDr
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/LCRD8AGz-z8/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=LCRD8AGz-z8
+    platform: youtube
+    embed:
+      type: youtube
+      video: LCRD8AGz-z8
+  source: https://www.youtube.com/watch?v=LCRD8AGz-z8
+  with_links: []
+live: []
+members: []
+connected:
+- name: Shikari
+  slug: shikari
+  via:
+  - Maurice van der Es
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Marat

@@ -1,0 +1,134 @@
+name: Puritan
+slug: puritan
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: State College
+region: Pennsylvania
+geo:
+  lat: 40.7934
+  lon: -77.86
+formed: 1995
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1997)'
+periods: null
+description: American hardcore punk band from State College, Pennsylvania active in the 1990s.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/884184-Puritan
+photo:
+  url: https://i.discogs.com/Unw-HqPHIlxGFgscYGg5nrjeLBczhX9_GSlXtqWBAC0/rs:fit/g:sm/q:90/h:475/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg4NDE4/NC0xNzE5MDMyMzMy/LTgyNTcucG5n.jpeg
+  width: 599
+  height: 475
+  page: https://www.discogs.com/artist/884184-Puritan
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/884184-Puritan
+releases:
+- title: Puritan
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/JfLyboiyY5BInQtphUGN8ghmDm4UR1Q1IYH4dCzytyg/rs:fit/g:sm/q:90/h:513/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzUx/MjI1LTE3NzEwMjUx/NTgtNjQ2NS5qcGVn.jpeg
+    width: 600
+    height: 513
+  listen:
+    url: https://www.youtube.com/watch?v=2ZfLGfD7sN8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2ZfLGfD7sN8
+  source: https://www.discogs.com/release/15751225-Puritan-Puritan
+  with_links: []
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - December
+  cover:
+    url: https://i.discogs.com/FoDDNa3P7_o5FJyrnbgIWkyLAjLgsb1h-s8GlaOL8JI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NDUy/NTMtMTcyMDQ3NTA4/MS04MDIyLmpwZWc.jpeg
+    width: 600
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch?v=ZjymBzCvkd0
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZjymBzCvkd0
+  source: https://www.discogs.com/master/541066-December-18-Puritan-December-Puritan
+  with_links:
+  - name: December
+    slug: null
+- title: Demo
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/mxjoBtycd97AoyiHQQr0Ymk1RNAvaNtu4TEOHbOoCow/rs:fit/g:sm/q:90/h:383/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzAz/NTg1LTE3MjU5OTY5/OTYtOTA3Ny5qcGVn.jpeg
+    width: 600
+    height: 383
+  listen:
+    url: https://www.youtube.com/watch?v=Kjncu5xf9Vs
+    platform: youtube
+    embed:
+      type: youtube
+      video: Kjncu5xf9Vs
+  source: https://www.discogs.com/release/31703585-Puritan-Demo-1996
+  with_links: []
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Reversal Of Man
+  cover:
+    url: https://i.discogs.com/5ZBcx3P64VqPw__tFgIXkFYE4ubKOH-ANnuKxID9Cv8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Nzkx/NTYtMTY1OTU1Nzcw/Ni0zMTQwLmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=DQCXVCI4UsE
+    platform: youtube
+    embed:
+      type: youtube
+      video: DQCXVCI4UsE
+  source: https://www.discogs.com/master/852978-Puritan-Reversal-Of-Man-Puritan-Reversal-Of-Man
+  with_links:
+  - name: Reversal Of Man
+    slug: reversal-of-man
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Officer Down
+  cover:
+    url: https://i.discogs.com/bxhrh_rvPzolw3Z9_4M6rF2lS-oxy5PqnPLuU2_A-5U/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Nzkx/OTYtMTY5OTc2ODg0/NC0xMzY4LmpwZWc.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=fhXd5aOD9gU
+    platform: youtube
+    embed:
+      type: youtube
+      video: fhXd5aOD9gU
+  source: https://www.discogs.com/release/1779196-Puritan-Officer-Down-Puritan-Officer-Down
+  with_links:
+  - name: Officer Down
+    slug: null
+live: []
+members: []
+connected:
+- name: Hassan I Sabbah
+  slug: hassan-i-sabbah
+  via:
+  - Chad Pfeiffer
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/884184-Puritan

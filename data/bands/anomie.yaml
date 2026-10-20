@@ -113,9 +113,9 @@ members:
   - backing vocals
   years: null
   also:
-  - name: Aside
-    slug: null
   - name: Cromwell O
+    slug: cromwell-o
+  - name: Aside
     slug: null
   - name: An-Attâ
     slug: null
@@ -149,7 +149,11 @@ members:
   also:
   - name: Escape
     slug: null
-connected: []
+connected:
+- name: Cromwell O
+  slug: cromwell-o
+  via:
+  - Gilles Auvinet
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/e62476eb-3c11-45f1-88f9-3740c470c3e5

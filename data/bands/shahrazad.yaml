@@ -95,12 +95,12 @@ members:
   roles: []
   years: null
   also:
+  - name: The Anasazi
+    slug: the-anasazi
   - name: Yaphet Kotto
     slug: yaphet-kotto
   - name: Makara
     slug: makara
-  - name: The Anasazi
-    slug: null
   - name: Jenny Piccolo
     slug: null
   - name: Мятеж
@@ -116,6 +116,10 @@ members:
 connected:
 - name: Makara
   slug: makara
+  via:
+  - Chris Story
+- name: The Anasazi
+  slug: the-anasazi
   via:
   - Chris Story
 - name: Yaphet Kotto

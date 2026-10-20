@@ -1,0 +1,57 @@
+name: Lachance
+slug: lachance
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Rancho Cucamonga
+region: California
+geo:
+  lat: 34.1064
+  lon: -117.5931
+formed: 1999
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2005
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3b7d00c9beb64ad5a4390ddd65a2cd0b.jpg
+  width: 512
+  height: 384
+  page: https://www.last.fm/music/Lachance
+  credit: Last.fm
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Occam's Razor
+  cover:
+    url: https://i.ytimg.com/vi/Zj5wmgqtCDo/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=Zj5wmgqtCDo
+    platform: youtube
+    embed:
+      type: youtube
+      video: Zj5wmgqtCDo
+  source: https://www.youtube.com/watch?v=Zj5wmgqtCDo
+  with_links:
+  - name: Occam's Razor
+    slug: occam-s-razor
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lachance

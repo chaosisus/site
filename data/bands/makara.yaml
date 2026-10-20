@@ -126,10 +126,10 @@ members:
   roles: []
   years: null
   also:
+  - name: The Anasazi
+    slug: the-anasazi
   - name: Mohinder
     slug: mohinder
-  - name: The Anasazi
-    slug: null
   - name: Jenny Piccolo
     slug: null
   - name: Stumpy
@@ -140,12 +140,12 @@ members:
   roles: []
   years: null
   also:
+  - name: The Anasazi
+    slug: the-anasazi
   - name: Yaphet Kotto
     slug: yaphet-kotto
   - name: Shahrazad
     slug: shahrazad
-  - name: The Anasazi
-    slug: null
   - name: Jenny Piccolo
     slug: null
   - name: Мятеж
@@ -177,6 +177,11 @@ connected:
   via:
   - Nick Barnett
   - Matt Driscoll
+- name: The Anasazi
+  slug: the-anasazi
+  via:
+  - James Fuhring
+  - Chris Story
 - name: Mohinder
   slug: mohinder
   via:

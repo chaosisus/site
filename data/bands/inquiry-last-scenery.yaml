@@ -274,17 +274,21 @@ members:
   roles: []
   years: null
   also:
+  - name: cest urekha!
+    slug: cest-urekha
   - name: Gaur
     slug: null
   - name: BOHR
     slug: null
   - name: Body Rag
     slug: null
-  - name: C'est Urekha!
-    slug: null
   - name: Annihilation Turbo Kids
     slug: null
-connected: []
+connected:
+- name: cest urekha!
+  slug: cest-urekha
+  via:
+  - Hafiz Shuib
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Inquiry+Last+Scenery

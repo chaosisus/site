@@ -150,10 +150,10 @@ members:
   roles: []
   years: null
   also:
+  - name: The Anasazi
+    slug: the-anasazi
   - name: Makara
     slug: makara
-  - name: The Anasazi
-    slug: null
   - name: Jenny Piccolo
     slug: null
   - name: Stumpy
@@ -177,6 +177,10 @@ members:
 connected:
 - name: Makara
   slug: makara
+  via:
+  - James Fuhring
+- name: The Anasazi
+  slug: the-anasazi
   via:
   - James Fuhring
 sources:

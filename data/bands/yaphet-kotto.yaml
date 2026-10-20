@@ -231,7 +231,7 @@ members:
   years: null
   also:
   - name: The Anasazi
-    slug: null
+    slug: the-anasazi
   - name: Look Back And Laugh
     slug: null
   - name: Mindless Mutant
@@ -319,12 +319,12 @@ members:
   - bass
   years: null
   also:
+  - name: The Anasazi
+    slug: the-anasazi
   - name: Makara
     slug: makara
   - name: Shahrazad
     slug: shahrazad
-  - name: The Anasazi
-    slug: null
   - name: Jenny Piccolo
     slug: null
   - name: Мятеж
@@ -386,6 +386,11 @@ members:
   - name: Old Growth
     slug: null
 connected:
+- name: The Anasazi
+  slug: the-anasazi
+  via:
+  - Casey Watson
+  - Chris Story
 - name: Encyclopedia of American Traitors
   slug: encyclopedia-of-american-traitors
   via:
