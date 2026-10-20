@@ -1,0 +1,107 @@
+name: Nubifragio
+slug: nubifragio
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Lombardia
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Skramzviolence Mathgrind from Lombardia
+description_source:
+  label: Bandcamp
+  url: https://nubifragio.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8eb68eb8c34c117f84d682c8656120a9.jpg
+  width: 600
+  height: 600
+  page: https://www.last.fm/music/Nubifragio
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nubifragio.bandcamp.com
+releases:
+- title: La nave di Teseo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4162258361_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nubifragio.bandcamp.com/album/la-nave-di-teseo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3111390320
+      track: 3090617799
+  source: https://nubifragio.bandcamp.com/album/la-nave-di-teseo
+  with_links: []
+live:
+- title: Nubifragio Live @ Ponte della Ghisolfa - Milano [FULL SET]
+  url: https://www.youtube.com/watch?v=RUNQdZf-Lis
+  channel: nubifragio skramz
+  kind: full_set
+  year: 2026
+  seconds: 1169
+  views: 204
+  embed:
+    type: youtube
+    video: RUNQdZf-Lis
+- title: Nubifragio Live @ C.S.O.A. Cox 18 - Milano [FULL SET]
+  url: https://www.youtube.com/watch?v=ocqO2xd46Yg
+  channel: nubifragio skramz
+  kind: full_set
+  year: 2026
+  seconds: 951
+  views: 176
+  embed:
+    type: youtube
+    video: ocqO2xd46Yg
+members:
+- name: Cappo
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Albe
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Cave
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Pedro
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nubifragio
+- label: Discogs
+  url: https://www.discogs.com/artist/17933508-Nubifragio
+- label: Bandcamp
+  url: https://nubifragio.bandcamp.com

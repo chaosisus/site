@@ -1,0 +1,96 @@
+name: Leaving Songs
+slug: leaving-songs
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2009
+formed_basis: first_release
+ended: 2010
+status: inactive
+status_basis: source
+periods: null
+description: Four piece screamo/punk from southern Indiana. Leaving Songs broke up sometime during the winter of 2010.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Leaving+Songs/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a674f269e85e4474b9e7b7e717a7abd6.jpg
+  width: 500
+  height: 334
+  page: https://www.last.fm/music/Leaving+Songs
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://leavingsongs.bandcamp.com
+releases:
+- title: Self Titled
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3925180443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://leavingsongs.bandcamp.com/album/self-titled-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4192438920
+      track: 1314104984
+  source: https://leavingsongs.bandcamp.com/album/self-titled-ep
+  with_links: []
+live: []
+members:
+- name: dustin bowling
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: kyle fisette
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: juddson pittman
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: mallie moore
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: trent fleener
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Leaving+Songs
+- label: Bandcamp
+  url: https://leavingsongs.bandcamp.com

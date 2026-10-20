@@ -1,0 +1,75 @@
+name: Zyme
+slug: zyme
+aka:
+- zyme
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: XGP-15A II (2019)'
+periods: null
+description: a skramz band from Philadelphia, Pennsylvania.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Zyme/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/20fcfdca7efc4206cacfec2dc17ff6a1.jpg
+  width: 800
+  height: 1200
+  page: https://www.last.fm/music/Zyme/+images/20fcfdca7efc4206cacfec2dc17ff6a1
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://zymecore.bandcamp.com
+releases:
+- title: XGP-15A II
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3708542387_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zymecore.bandcamp.com/album/xgp-15a-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 237088872
+      track: 342896292
+  source: https://zymecore.bandcamp.com/album/xgp-15a-ii
+  with_links: []
+- title: Zyme
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0280314487_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/zyme
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3725410633
+      track: 1261606464
+  source: https://larry187.bandcamp.com/album/zyme
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://zymecore.bandcamp.com

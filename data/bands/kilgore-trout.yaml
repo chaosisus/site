@@ -1,0 +1,191 @@
+name: Kilgore Trout
+slug: kilgore-trout
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Fairfax
+region: Virginia
+geo:
+  lat: 38.8462
+  lon: -77.3064
+formed: 2008
+formed_basis: source
+ended: 2014
+status: inactive
+status_basis: source
+periods:
+- - 2008
+  - 2014
+description: Kilgore Trout is an emo violence band from Annandale, Virginia formed in 2008. Associated bands include The Pessimist Hangs The Optimist and The Usual. One of the guitarists left Kilgore Trout, who now play on as a three-piece under the name Ostraca.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kilgore+Trout/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bc0b206247f2f587c07014f6e16c1150.jpg
+  width: 1280
+  height: 854
+  page: https://www.last.fm/music/Kilgore+Trout/+images/bc0b206247f2f587c07014f6e16c1150
+  credit: Last.fm user erazore_
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://kilgoretroutva.bandcamp.com
+releases:
+- title: The Animal Split
+  type: split
+  year: 2009
+  with:
+  - Cattle-T
+  cover:
+    url: https://f4.bcbits.com/img/a3946304718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kilgoretroutva.bandcamp.com/album/the-animal-split-w-cattle-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2261355097
+      track: 4169507784
+  source: https://kilgoretroutva.bandcamp.com/album/the-animal-split-w-cattle-t
+  with_links:
+  - name: Cattle-T
+    slug: null
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - False Flag
+  cover:
+    url: https://f4.bcbits.com/img/a2047746376_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kilgoretroutva.bandcamp.com/album/split-with-false-flag
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 209669514
+      track: 2150100714
+  source: https://kilgoretroutva.bandcamp.com/album/split-with-false-flag
+  with_links:
+  - name: False Flag
+    slug: null
+- title: Immemorial
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1388117312_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://quietyearrecords.bandcamp.com/album/immemorial
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4183618844
+      track: 1737149703
+  source: https://quietyearrecords.bandcamp.com/album/immemorial
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Secret Plot To Destroy The Entire Universe
+  - Girl Scouts
+  - Loud?
+  cover:
+    url: https://coverartarchive.org/release/af46f1cb-ea8a-4dca-99e1-f7e86b0ede2f/41186771644-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=Kcf-VYWK1Bo,7yq6vgzBQVY
+    platform: youtube
+    embed:
+      type: youtube
+      video: Kcf-VYWK1Bo
+      videos:
+      - Kcf-VYWK1Bo
+      - 7yq6vgzBQVY
+  source: https://www.discogs.com/master/807424-Secret-Plot-To-Destroy-The-Entire-Universe-Kilgore-Trout-3-Girl-Scouts-Loud-Split
+  with_links:
+  - name: Secret Plot To Destroy The Entire Universe
+    slug: null
+  - name: Girl Scouts
+    slug: null
+  - name: Loud?
+    slug: null
+- title: The Golden Altar / The Black Hourglass
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2885291104_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kilgoretroutva.bandcamp.com/album/the-golden-altar-the-black-hourglass
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1885136655
+      track: 2273449536
+  source: https://kilgoretroutva.bandcamp.com/album/the-golden-altar-the-black-hourglass
+  with_links: []
+live:
+- title: Kilgore Trout live in Norman
+  url: https://www.youtube.com/watch?v=4Z3PEHCnnXg
+  channel: ranchdressing86
+  kind: full_set
+  year: 2014
+  seconds: 838
+  views: 381
+  embed:
+    type: youtube
+    video: 4Z3PEHCnnXg
+- title: Kilgore Trout live @ Big House, Arbutus, MD 8.1.11 DEATH TO FALSE SCREAMO, FUCKERS
+  url: https://www.youtube.com/watch?v=0KnvF2ksfEs
+  channel: angel marcloid
+  kind: full_set
+  year: 2011
+  seconds: 729
+  views: 415
+  embed:
+    type: youtube
+    video: 0KnvF2ksfEs
+- title: Kilgore Trout @ Nebraska (Full Set)
+  url: https://www.youtube.com/watch?v=DgeCAt5wLT4
+  channel: coffee
+  kind: full_set
+  year: 2025
+  seconds: 3140
+  views: 104
+  embed:
+    type: youtube
+    video: DgeCAt5wLT4
+- title: Kilgore Trout - In Concert (Live at Snug Harbor)
+  url: https://www.youtube.com/watch?v=ErLVKqhg6Xc
+  channel: Zodiac Filmworks & Mass Media Productions
+  kind: full_set
+  year: 2025
+  seconds: 3885
+  views: 32
+  embed:
+    type: youtube
+    video: ErLVKqhg6Xc
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d2bcf3db-8d40-41c5-9aec-3ca78475ea2a
+- label: Discogs
+  url: https://www.discogs.com/artist/2495064-Kilgore-Trout-3
+- label: Bandcamp
+  url: https://kilgoretroutva.bandcamp.com

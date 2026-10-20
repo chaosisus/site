@@ -1,0 +1,78 @@
+name: true respite
+slug: true-respite
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: internet screamo for girls that love their friends.
+description_source:
+  label: Bandcamp
+  url: https://truerespiteisaband.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0040928071_10.jpg
+  width: 1001
+  height: 773
+  page: https://truerespiteisaband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://truerespiteisaband.bandcamp.com
+releases:
+- title: i can't play the game anymore
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3632577113_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://truerespiteisaband.bandcamp.com/album/i-cant-play-the-game-anymore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1117939385
+      track: 801212220
+  source: https://truerespiteisaband.bandcamp.com/album/i-cant-play-the-game-anymore
+  with_links: []
+live: []
+members:
+- name: pebble
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: jane
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: skipper
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/True+Respite
+- label: Bandcamp
+  url: https://truerespiteisaband.bandcamp.com

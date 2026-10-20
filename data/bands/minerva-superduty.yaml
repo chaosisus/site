@@ -1,0 +1,133 @@
+name: Minerva Superduty
+slug: minerva-superduty
+aka: []
+genres:
+- screamo
+tags:
+- chaotic
+- sludge
+country: Greece
+country_code: GR
+city: Kalamata
+region: null
+geo:
+  lat: 37.0391
+  lon: 22.1126
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: In Public (2020)'
+periods: null
+description: MNRV got together in late 2011 in order to escape crushing daily routine. Been making music & performing ever since, fusing their influences and experimenting.
+description_source:
+  label: Bandcamp
+  url: https://minervasuperduty.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0008522040_10.jpg
+  width: 1200
+  height: 854
+  page: https://minervasuperduty.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://minervasuperduty.bandcamp.com
+releases:
+- title: Minerva Superduty
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0780243045_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://minervasuperduty.bandcamp.com/album/minerva-superduty
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2200301998
+      track: 3875124562
+  source: https://minervasuperduty.bandcamp.com/album/minerva-superduty
+  with_links: []
+- title: Gorod Zero
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3605380303_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://minervasuperduty.bandcamp.com/album/gorod-zero
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1243859153
+      track: 808053825
+  source: https://minervasuperduty.bandcamp.com/album/gorod-zero
+  with_links: []
+- title: In Public
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3828119362_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://minervasuperduty.bandcamp.com/album/in-public
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2038511451
+      track: 4226004869
+  source: https://minervasuperduty.bandcamp.com/album/in-public
+  with_links: []
+live:
+- title: MNRV - Νιόβης 4 (live @ Grace/Athens)
+  url: https://www.youtube.com/watch?v=dnxvKjVrguc
+  channel: Minerva Superduty
+  kind: live_song
+  year: 2016
+  seconds: 194
+  views: 2378
+  embed:
+    type: youtube
+    video: dnxvKjVrguc
+- title: 'post GOROD sessions #2'
+  url: https://www.youtube.com/watch?v=37SKETiqzRk
+  channel: Minerva Superduty
+  kind: live_song
+  year: 2020
+  seconds: 142
+  views: 602
+  embed:
+    type: youtube
+    video: 37SKETiqzRk
+members:
+- name: George Papageorgiou
+  id: discogs:5375119
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Philippos Lyrintzis
+  id: discogs:6214335
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Karamazov Project
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Minerva+Superduty
+- label: Discogs
+  url: https://www.discogs.com/artist/4141103-Minerva-Superduty
+- label: Bandcamp
+  url: https://minervasuperduty.bandcamp.com

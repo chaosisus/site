@@ -1,0 +1,223 @@
+name: Saginata
+slug: saginata
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Brazil
+country_code: BR
+city: Juiz De Fora
+region: null
+geo:
+  lat: -21.7642
+  lon: -43.3503
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Saginata is a band formed in lower downtown Juiz de Fora.
+description_source:
+  label: Bandcamp, translated
+  url: https://saginata.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0037742245_10.jpg
+  width: 800
+  height: 1200
+  page: https://saginata.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://saginata.bandcamp.com
+releases:
+- title: Mal Resolvido
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0426713436_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://saginata.bandcamp.com/album/mal-resolvido
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2241013676
+      track: 2317948122
+  source: https://saginata.bandcamp.com/album/mal-resolvido
+  with_links: []
+- title: PRUMO
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3260630065_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://saginata.bandcamp.com/album/prumo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3629477899
+      track: 523864174
+  source: https://saginata.bandcamp.com/album/prumo
+  with_links: []
+- title: semamigosnacidade
+  type: split
+  year: 2024
+  with:
+  - Passos Largos
+  cover:
+    url: https://f4.bcbits.com/img/a4218740714_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://saginata.bandcamp.com/album/semamigosnacidade
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3396156569
+      track: 3861095256
+  source: https://saginata.bandcamp.com/album/semamigosnacidade
+  with_links:
+  - name: Passos Largos
+    slug: null
+- title: capítulos antigos / novo inimigo
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2804615408_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://confusaorecords.bandcamp.com/album/cap-tulos-antigos-novo-inimigo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3605043913
+      track: 337872075
+  source: https://confusaorecords.bandcamp.com/album/cap-tulos-antigos-novo-inimigo
+  with_links: []
+live:
+- title: saginata ao vivo ncssr 13/01/2024
+  url: https://www.youtube.com/watch?v=CRyviH9ao38
+  channel: saginata
+  kind: full_set
+  year: 2024
+  seconds: 2626
+  views: 224
+  embed:
+    type: youtube
+    video: CRyviH9ao38
+members:
+- name: José Cândido
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Vinícius Sampaio
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: vocais
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Pablo Pessanha
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Raphael Pires
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Daniel Duarte
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Passos Largos
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Barbara Guanais
+  id: null
+  status: former
+  roles:
+  - synthesizer
+  years: null
+  also: []
+- name: Moiseis Oliveira
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Francisco Franco
+  id: null
+  status: former
+  roles:
+  - vocals
+  - drums
+  years: null
+  also: []
+- name: Cristiana Magalhães
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Thiago Mangia
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Raphael Vieira
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bruno Santos
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Saginata
+- label: Bandcamp
+  url: https://saginata.bandcamp.com

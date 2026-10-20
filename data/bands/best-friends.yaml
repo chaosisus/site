@@ -1,0 +1,89 @@
+name: Best Friends
+slug: best-friends
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: null
+region: Queensland
+geo: null
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Coming To Terms With (2015)'
+periods: null
+description: Best Friends is a screamo band from Australia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Best+Friends/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003544849_10.jpg
+  width: 540
+  height: 439
+  page: https://xbestfriendsx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://xbestfriendsx.bandcamp.com
+releases:
+- title: THE ADVENTURE WE CALL 'YOUTH'
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3002995175_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tiredeyesrecords.bandcamp.com/album/the-adventure-we-call-youth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3239765161
+      track: 4147626997
+  source: https://tiredeyesrecords.bandcamp.com/album/the-adventure-we-call-youth
+  with_links: []
+- title: Coming To Terms With
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1788819164_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://xbestfriendsx.bandcamp.com/album/coming-to-terms-with
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 968248253
+      track: 635597872
+  source: https://xbestfriendsx.bandcamp.com/album/coming-to-terms-with
+  with_links: []
+live: []
+members:
+- name: Dean
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Connor
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://xbestfriendsx.bandcamp.com

@@ -1,0 +1,183 @@
+name: Nosotros, La Miseria
+slug: nosotros-la-miseria
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Chile
+country_code: CL
+city: Valparaíso
+region: null
+geo:
+  lat: -33.036
+  lon: -71.6296
+formed: 2012
+formed_basis: source
+ended: 2018
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2018
+description: Screamo band from Valparaíso, Chile, active since 2012.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6930830-Nosotros-La-Miseria
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d01f42bd01d11c3e874f60db3de9d5f8.jpg
+  width: 687
+  height: 447
+  page: https://www.last.fm/music/Nosotros,+La+Miseria
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/6930830-Nosotros-La-Miseria
+releases:
+- title: El Silencio De Los Pájaros
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://i.discogs.com/-H2YYylVA0pJ-NSg-WQG6VzStJeQw-obnhTfNj6N7aw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzU3/NjExLTE2NjE4NDY1/MjYtNzE0NC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=t70UYyS__EE
+    platform: youtube
+    embed:
+      type: youtube
+      video: t70UYyS__EE
+  source: https://www.discogs.com/release/24357611-Nosotros-La-Miseria-El-Silencio-De-Los-Pájaros
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Twin Tusks
+  cover:
+    url: https://i.discogs.com/pbBC-_wqGWclC68OkJpIVtzN7OZC9SY-VjQBAWn9slU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDU5/NzQ5LTE3NjEyNjYw/MzYtMTY2Mi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=uEuWnDA5fkI
+    platform: youtube
+    embed:
+      type: youtube
+      video: uEuWnDA5fkI
+  source: https://www.discogs.com/release/35459749-Nosotros-La-Miseria-Twin-Tusks-Split-EP
+  with_links:
+  - name: Twin Tusks
+    slug: null
+- title: Contrabando de Ideas Muertas
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://i.discogs.com/ctq71qLe57QDjQ-gZEnB66SbXvyd5eCF27jrwp0WV8g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDU5/NjkyLTE3NjEyNjU0/NTUtNDk5NS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_l36uKJqY3CEQUYn-uCSVbDtT2uJPdW_rc
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_l36uKJqY3CEQUYn-uCSVbDtT2uJPdW_rc
+  source: https://www.discogs.com/release/35459692-Nosotros-La-Miseria-Contrabando-de-Ideas-Muertas
+  with_links: []
+- title: Cárdeno
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://i.discogs.com/BZv571Vzr89m-N7ZELZkn-OGr-G0Fnd1FI78zbm7Sjk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDgw/NjAxLTE1NDkwMDI1/ODItMzQ5NC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=lp32zFp4PWE
+    platform: youtube
+    embed:
+      type: youtube
+      video: lp32zFp4PWE
+  source: https://www.discogs.com/release/13080601-Nosotros-La-Miseria-Cárdeno
+  with_links: []
+live:
+- title: Nosotros, La Miseria @ Temuco
+  url: https://www.youtube.com/watch?v=afiOO9rveuk
+  channel: Nosotros La Miseria
+  kind: full_set
+  year: 2014
+  seconds: 820
+  views: 2169
+  embed:
+    type: youtube
+    video: afiOO9rveuk
+- title: Nosotros La Miseria - Ultimo show @Salas Madrid,Noviembre 16,2017.
+  url: https://www.youtube.com/watch?v=DojKj2u7DOM
+  channel: Sebastian XXX
+  kind: full_set
+  year: 2017
+  seconds: 1722
+  views: 226
+  embed:
+    type: youtube
+    video: DojKj2u7DOM
+- title: Nosotros, La Miseria - La noche y el dolor son amantes @ Campos y Luces.
+  url: https://www.youtube.com/watch?v=yWY77Ri-clo
+  channel: Nosotros, La Miseria
+  kind: live_song
+  year: 2012
+  seconds: 164
+  views: 2993
+  embed:
+    type: youtube
+    video: yWY77Ri-clo
+members:
+- name: Juan Pablo Cisternas
+  id: discogs:4584516
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Eloy Palma R
+  id: discogs:6947269
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Ángel Palma R
+  id: discogs:6947270
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: René Sierra Arancibia
+  id: discogs:16821016
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Vlado Petrik
+    slug: null
+- name: Angelo Dunkel
+  id: discogs:6091310
+  status: former
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Noire
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nosotros,+La+Miseria
+- label: Discogs
+  url: https://www.discogs.com/artist/6930830-Nosotros-La-Miseria

@@ -1,0 +1,63 @@
+name: MEO
+slug: meo
+aka:
+- Meo
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Italy
+country_code: IT
+city: Turin
+region: null
+geo:
+  lat: 45.0705
+  lon: 7.6868
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Testarossa (2022)'
+periods: null
+description: Screamo band from Turin, Italy
+description_source:
+  label: Bandcamp
+  url: https://meo2020.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0028510146_10.jpg
+  width: 750
+  height: 949
+  page: https://meo2020.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://meo2020.bandcamp.com
+releases:
+- title: Testarossa
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2661078409_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desperateinfantrecords.bandcamp.com/album/testarossa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 69437771
+      track: 41113082
+  source: https://desperateinfantrecords.bandcamp.com/album/testarossa
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Meo
+- label: Discogs
+  url: https://www.discogs.com/artist/11306894-MEO-12
+- label: Bandcamp
+  url: https://meo2020.bandcamp.com

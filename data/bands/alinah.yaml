@@ -1,0 +1,105 @@
+name: Alinah
+slug: alinah
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://alinah.bandcamp.com
+releases:
+- title: crows crows crows crows
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2033039257_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alinah.bandcamp.com/album/crows-crows-crows-crows
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1902748639
+      track: 2411860754
+  source: https://alinah.bandcamp.com/album/crows-crows-crows-crows
+  with_links: []
+- title: Our Time Forever
+  type: split
+  year: 2024
+  with:
+  - Sinema
+  cover:
+    url: https://f4.bcbits.com/img/a2096306415_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amokcircle.bandcamp.com/album/our-time-forever
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2968058505
+      track: 485593291
+  source: https://amokcircle.bandcamp.com/album/our-time-forever
+  with_links:
+  - name: Sinema
+    slug: null
+live: []
+members:
+- name: Sebastian Woe
+  id: discogs:14554498
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Larval Therapy
+    slug: null
+  - name: XclocktowerX
+    slug: null
+  - name: Ourbluewounds
+    slug: null
+  - name: Lies Of Gommorah
+    slug: null
+  - name: August Flower
+    slug: null
+  - name: Weston Burkett
+    slug: null
+  - name: Daughters Of Eve
+    slug: null
+  - name: Anemia
+    slug: null
+- name: Neo Valdes
+  id: discogs:14554513
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Alinah
+- label: Discogs
+  url: https://www.discogs.com/artist/14554510-Alinah
+- label: Bandcamp
+  url: https://alinah.bandcamp.com

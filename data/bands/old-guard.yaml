@@ -1,0 +1,83 @@
+name: Old Guard
+slug: old-guard
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Glasgow
+region: null
+geo:
+  lat: 55.8651
+  lon: -4.2576
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2018)'
+periods: null
+description: Screamo from Glasgow, UK.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6493121-old-guard
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f259eb2fe3a571fb8dbbad8e2c823c67.jpg
+  width: 960
+  height: 960
+  page: https://www.last.fm/music/Old+Guard
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://oldguardskramz.bandcamp.com
+releases:
+- title: Not Everything is a Dream
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0019834466_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontcarerecords.bandcamp.com/album/not-everything-is-a-dream
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2556074699
+      track: 3294670123
+  source: https://dontcarerecords.bandcamp.com/album/not-everything-is-a-dream
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - perfectblue
+  cover:
+    url: https://f4.bcbits.com/img/a0711506125_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oldguardskramz.bandcamp.com/album/split-with-perfect-blue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2894930762
+      track: 3304149303
+  source: https://oldguardskramz.bandcamp.com/album/split-with-perfect-blue
+  with_links:
+  - name: perfectblue
+    slug: perfectblue
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Old+Guard
+- label: Discogs
+  url: https://www.discogs.com/artist/6493121-old-guard
+- label: Bandcamp
+  url: https://oldguardskramz.bandcamp.com

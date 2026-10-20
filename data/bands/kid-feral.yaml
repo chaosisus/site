@@ -1,0 +1,187 @@
+name: Kid, Feral
+slug: kid-feral
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Skövde
+region: null
+geo:
+  lat: 58.3912
+  lon: 13.8451
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Skövde, Sweden.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5756195-Kid-Feral
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b21e241e0f8ef3760093280834e6df71.jpg
+  width: 2000
+  height: 1333
+  page: https://www.last.fm/music/Kid,+Feral/+images/b21e241e0f8ef3760093280834e6df71
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kidferal.bandcamp.com
+releases:
+- title: Meditations In Affinity - Confluence
+  type: split
+  year: 2020
+  with:
+  - Terry Green
+  - Eyelet
+  - Big Water
+  cover:
+    url: https://coverartarchive.org/release/a7ba1624-dd22-4439-adb3-0d1799258ae5/43852636143-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=Uo-Yksoqt88
+    platform: youtube
+    embed:
+      type: youtube
+      video: Uo-Yksoqt88
+  source: https://musicbrainz.org/release-group/b5b90ae9-e6fc-4189-aa85-3ef5508846a0
+  with_links:
+  - name: Terry Green
+    slug: terry-green
+  - name: Eyelet
+    slug: eyelet
+  - name: Big Water
+    slug: big-water
+- title: Headlights
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1747529288_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kidferal.bandcamp.com/album/headlights-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2241860117
+      track: 486490459
+  source: https://kidferal.bandcamp.com/album/headlights-ep
+  with_links: []
+- title: '2019'
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2784685980_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://backpackrecords.bandcamp.com/album/2019
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 127663662
+      track: 2953576933
+  source: https://backpackrecords.bandcamp.com/album/2019
+  with_links: []
+live:
+- title: Kid, Feral - Live @ Neue Zukunft, Berlin, DE 28.03.2026 [FULL SET]
+  url: https://www.youtube.com/watch?v=6BfrVPROA9I
+  channel: Boring Emo
+  kind: full_set
+  year: 2026
+  seconds: 1247
+  views: 198
+  embed:
+    type: youtube
+    video: 6BfrVPROA9I
+- title: KID, FERAL - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=b_QNtK28iTo
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1633
+  views: 400
+  embed:
+    type: youtube
+    video: b_QNtK28iTo
+- title: Kid, Feral - Live Concert at Sekten Gothenburg 2025
+  url: https://www.youtube.com/watch?v=YrX_OQVBZwo
+  channel: Kid, Feral
+  kind: full_set
+  year: 2025
+  seconds: 1635
+  views: 616
+  embed:
+    type: youtube
+    video: YrX_OQVBZwo
+- title: Kid, Feral - Live @ Maxwells (Waterloo, ON) - August 1 2024
+  url: https://www.youtube.com/watch?v=yDWiSwC0W74
+  channel: no funeral
+  kind: full_set
+  year: 2024
+  seconds: 1204
+  views: 203
+  embed:
+    type: youtube
+    video: yDWiSwC0W74
+- title: Kid, Feral (Sweden) at @SocialDistanceFest May 2, 2020
+  url: https://www.youtube.com/watch?v=JyBYu9-sKCY
+  channel: Social Distance Fest
+  kind: full_set
+  year: 2020
+  seconds: 1423
+  views: 249
+  embed:
+    type: youtube
+    video: JyBYu9-sKCY
+- title: Kid, Feral Live @ NXI (Reality Unfolds Fest) - 18.01.26
+  url: https://www.youtube.com/watch?v=7f5BEiZ6NGo
+  channel: ElectricxYouthxCrew
+  kind: full_set
+  year: 2026
+  seconds: 1483
+  views: 50
+  embed:
+    type: youtube
+    video: 7f5BEiZ6NGo
+members:
+- name: Ossian
+  id: discogs:5898298
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jesper Sundell
+  id: discogs:11538560
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Vile Hartman
+  id: discogs:11538563
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/214df235-82d8-408a-bab3-43854e811800
+- label: Last.fm
+  url: https://www.last.fm/music/Kid,+Feral
+- label: Discogs
+  url: https://www.discogs.com/artist/5756195-Kid-Feral
+- label: Bandcamp
+  url: https://kidferal.bandcamp.com

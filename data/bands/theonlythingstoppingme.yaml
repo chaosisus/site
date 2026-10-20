@@ -1,0 +1,107 @@
+name: TheOnlyThingStoppingMe
+slug: theonlythingstoppingme
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Antonio
+region: Texas
+geo:
+  lat: 29.4241
+  lon: -98.4936
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0041182956_10.jpg
+  width: 1200
+  height: 800
+  page: https://theonlythingstoppingme.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://theonlythingstoppingme.bandcamp.com
+releases:
+- title: Focus On Kindness Year-Round
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0793846506_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theonlythingstoppingme.bandcamp.com/album/focus-on-kindness-year-round
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1742764692
+      track: 1101602222
+  source: https://theonlythingstoppingme.bandcamp.com/album/focus-on-kindness-year-round
+  with_links: []
+live:
+- title: TheOnlyThingStoppingMe live at the gym 1/17/26
+  url: https://www.youtube.com/watch?v=QV2l9L3QZoM
+  channel: videosintheattic
+  kind: full_set
+  year: 2026
+  seconds: 1169
+  views: 72
+  embed:
+    type: youtube
+    video: QV2l9L3QZoM
+members:
+- name: Bryan Logan Beauchamp
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gilberto Isaac Duarte
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Amaziah Ramsey Rodriquez
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jonathan Angel Roque
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Aiden Rene Servin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/42b9d5c6-f7b5-424b-b437-9071572a9108
+- label: Last.fm
+  url: https://www.last.fm/music/theonlythingstoppingme
+- label: Bandcamp
+  url: https://theonlythingstoppingme.bandcamp.com

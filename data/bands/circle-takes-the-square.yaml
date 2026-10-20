@@ -1,0 +1,308 @@
+name: Circle Takes the Square
+slug: circle-takes-the-square
+aka:
+- Circle Takes The Spuare
+- Circle Takes The Square
+- Circle takes the Square
+- Circle takes the square
+- circle takes the square
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Savannah
+region: Georgia
+geo:
+  lat: 32.0835
+  lon: -81.0998
+formed: 1999
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1999
+  - null
+description: Circle Takes the Square is an American screamo band from Savannah, Georgia. Their debut release was a 6-track self-titled EP released in 2001, followed by a 7" split with Pg. 99 in 2002. In 2004, they released their debut studio album As the Roots Undo on Robotic Empire, which released the CD, and HyperRealist Records, which released the gatefold LP. The album gained them considerable acclaim and the band toured extensively to promote it during the year.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Circle_Takes_the_Square
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Circle_Takes_the_Square_Leipzig_2012_2.jpg/1280px-Circle_Takes_the_Square_Leipzig_2012_2.jpg
+  width: 1200
+  height: 800
+  page: https://commons.wikimedia.org/wiki/File:Circle_Takes_the_Square_Leipzig_2012_2.jpg
+  credit: Robby Schulze
+  license: CC BY 2.0
+links:
+- label: official site
+  url: http://www.circletakesthesquare.com/
+- label: bandcamp
+  url: https://ctts.bandcamp.com
+releases:
+- title: Circle Takes the Square
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/3b7d784a-308b-4e58-b468-e20cb4ff1029/45773897006-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_n7XWkv88OdR45gZsYwYJS_EvKW9psNJdA
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_n7XWkv88OdR45gZsYwYJS_EvKW9psNJdA
+  source: https://musicbrainz.org/release-group/ff05940e-0dbb-30a0-a984-e65bf06da27f
+  with_links: []
+- title: 'Document #13: Pyramids in Cloth'
+  type: split
+  year: 2002
+  with:
+  - pg.99
+  cover:
+    url: https://coverartarchive.org/release/50cb181f-b841-475f-b1d6-0dde69b58964/26741038706-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=2cPIUxoWCRs
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2cPIUxoWCRs
+  source: https://musicbrainz.org/release-group/d348f54f-7273-3658-b414-990282e4168c
+  with_links:
+  - name: pg.99
+    slug: pg-99
+- title: As the Roots Undo
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4003756094_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ctts.bandcamp.com/album/as-the-roots-undo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2562196777
+      track: 4144023926
+  source: https://ctts.bandcamp.com/album/as-the-roots-undo
+  with_links: []
+- title: Decompositions, Volume I, Chapter 1
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/3b01e5b2-ac83-44db-a613-8fde15878143/1058062953-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=mOudRYZPgyE,neB6Yze7JVU,U-QySJ1WNSI,kAzM_LTc5Cc
+    platform: youtube
+    embed:
+      type: youtube
+      video: mOudRYZPgyE
+      videos:
+      - mOudRYZPgyE
+      - neB6Yze7JVU
+      - U-QySJ1WNSI
+      - kAzM_LTc5Cc
+  source: https://musicbrainz.org/release-group/e285d489-daeb-431f-8b18-ddac1354ba47
+  with_links: []
+- title: Decompositions:Volume Number One
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0918175586_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ctts.bandcamp.com/album/decompositions-volume-number-one
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 832212166
+      track: 934880671
+  source: https://ctts.bandcamp.com/album/decompositions-volume-number-one
+  with_links: []
+live:
+- title: Circle Takes The Square - Crowquill/Corpse Of A Fallen Constellation live @ Black Cat DC (8/27/2011)
+  url: https://www.youtube.com/watch?v=L5PyJDyDfu0
+  channel: lanvids
+  kind: full_set
+  year: 2011
+  seconds: 505
+  views: 18272
+  embed:
+    type: youtube
+    video: L5PyJDyDfu0
+- title: Circle Takes The Square LIVE @ The FEST 12
+  url: https://www.youtube.com/watch?v=Vsp85mkBepo
+  channel: Costello Films
+  kind: full_set
+  year: 2013
+  seconds: 614
+  views: 2475
+  embed:
+    type: youtube
+    video: Vsp85mkBepo
+- title: Circle Takes The Square - live at The Sandbox El Paso, Texas 5/9/2014
+  url: https://www.youtube.com/watch?v=Z9_tfav6Cq8
+  channel: Underground Sound
+  kind: full_set
+  year: 2014
+  seconds: 4810
+  views: 30574
+  embed:
+    type: youtube
+    video: Z9_tfav6Cq8
+- title: Circle Takes The Square — live at 924 Gilman 4/27/2014 (Rites of Initiation full set)
+  url: https://www.youtube.com/watch?v=Bbi8-3vbFac
+  channel: Sweet Bread Productions
+  kind: full_set
+  year: 2014
+  seconds: 1642
+  views: 4099
+  embed:
+    type: youtube
+    video: Bbi8-3vbFac
+- title: Circle Takes The Square live at the Metro 03-02-2005
+  url: https://www.youtube.com/watch?v=dCFS9uVvDOc
+  channel: Dead Format
+  kind: full_set
+  year: 2005
+  seconds: 2521
+  views: 2944
+  embed:
+    type: youtube
+    video: dCFS9uVvDOc
+- title: Circle Takes the Square - Live at Club Bahia 10/8/2015
+  url: https://www.youtube.com/watch?v=Y8hvZna4puk
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2015
+  seconds: 2278
+  views: 1406
+  embed:
+    type: youtube
+    video: Y8hvZna4puk
+members:
+- name: Drew Speziale
+  id: discogs:806924
+  status: current
+  roles:
+  - guitar
+  - piano
+  - keyboards
+  - vocals
+  years: 1999–present
+  also:
+  - name: Junius
+    slug: null
+  - name: Bleeder
+    slug: null
+- name: Kathleen Coppola Stubelek
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: 1999–present
+  also: []
+- name: Caleb Collins
+  id: discogs:4550212
+  status: current
+  roles:
+  - drums
+  - percussion
+  - electronics
+  - programming
+  - synthesizer
+  years: 2007–present
+  also:
+  - name: Mare
+    slug: null
+  - name: WTCHS
+    slug: null
+  - name: Old Witch
+    slug: null
+  - name: Thick Piss
+    slug: null
+- name: Anthony Stubelek
+  id: null
+  status: current
+  roles: []
+  years: 2004–present
+  also: []
+- name: Robbie Rose
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: 1999–2000
+  also: []
+- name: Collin Kelly
+  id: discogs:1538096
+  status: former
+  roles:
+  - guitar
+  years: 1999–2002
+  also: []
+- name: Jay Wynne
+  id: discogs:1132911
+  status: former
+  roles:
+  - drums
+  - percussion
+  years: 1999–2005
+  also: []
+- name: Bobby Scandiffio
+  id: mb:e9396833-a597-4575-b1c2-3e2c66623e2c
+  status: former
+  roles:
+  - guitar
+  years: 2004–2006
+  also: []
+- name: Josh Ortega
+  id: null
+  status: former
+  roles:
+  - drums
+  - percussion
+  years: 2005–2007
+  also: []
+- name: David Rabitor
+  id: null
+  status: former
+  roles:
+  - guitar
+  - backing vocals
+  years: 2007–2013
+  also: []
+- name: Kathy Coppola
+  id: discogs:806925
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: 2000–present
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/99ba08b9-433e-440b-b901-87736c90562f
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Circle_Takes_the_Square
+- label: Last.fm
+  url: https://www.last.fm/music/Circle+Takes+the+Square
+- label: Discogs
+  url: https://www.discogs.com/artist/993750-Circle-Takes-The-Square
+- label: Bandcamp
+  url: https://ctts.bandcamp.com

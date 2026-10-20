@@ -1,0 +1,108 @@
+name: Nessel
+slug: nessel
+aka:
+- NESSEL
+genres:
+- screamo
+tags:
+- shoegaze
+- blackened
+country: Germany
+country_code: DE
+city: Stuttgart
+region: null
+geo:
+  lat: 48.7823
+  lon: 9.177
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Gestalt (2022)'
+periods: null
+description: NESSEL is a five-piece from Stuttgart, Germany. Combining elements of black metal, shoegaze and screamo culminating in an eclectic outburst of post-gaze-everything. Their debut LP »Gestalt« was released in summer 2022 by I.Corrupt.Records (DE), Through Love Records (DE), Fireflies Fall (FR) and Clever Eagle Records (US).
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Nessel/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0029104050_10.jpg
+  width: 1200
+  height: 904
+  page: https://nessel.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nessel.bandcamp.com
+releases:
+- title: Gestalt
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3361469607_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/gestalt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1089900045
+      track: 135936120
+  source: https://throughloverec.bandcamp.com/album/gestalt
+  with_links: []
+live: []
+members:
+- name: Anna
+  id: discogs:4483404
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Anopheli
+    slug: anopheli
+  - name: Amber
+    slug: null
+  - name: Archivist
+    slug: null
+  - name: Thurm
+    slug: null
+- name: Shammi Singh
+  id: discogs:7844839
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Mahlstrom
+    slug: null
+- name: Maximilian Heinrich
+  id: discogs:10571536
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Lorenz
+  id: discogs:11824343
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Philipp
+  id: discogs:11824349
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Anopheli
+  slug: anopheli
+  via:
+  - Anna
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nessel
+- label: Discogs
+  url: https://www.discogs.com/artist/4290399-Nessel
+- label: Bandcamp
+  url: https://nessel.bandcamp.com

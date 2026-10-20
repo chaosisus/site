@@ -1,0 +1,95 @@
+name: Kattleya
+slug: kattleya
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+country: Colombia
+country_code: CO
+city: Bogotá
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emotional hardcore band from Bogotá, Colombia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17143012-Kattleya
+photo: null
+links:
+- label: bandcamp
+  url: https://kattleya.bandcamp.com
+releases:
+- title: ronda 8 cantos
+  type: split
+  year: 2025
+  with:
+  - Cielöscuro
+  - Emily!Brontë
+  - Escara
+  - Malenia
+  - Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+  - Impulso Feral
+  - Nunca pasa nada
+  cover:
+    url: https://f4.bcbits.com/img/a4157596749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1057128619
+      track: 309791179
+  source: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+  with_links:
+  - name: Cielöscuro
+    slug: cieloscuro
+  - name: Emily!Brontë
+    slug: emily-bronte
+  - name: Escara
+    slug: escara
+  - name: Malenia
+    slug: malenia
+  - name: Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: Impulso Feral
+    slug: impulso-feral
+  - name: Nunca pasa nada
+    slug: nunca-pasa-nada
+- title: UNKNOWN?
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2277962330_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kattleya.bandcamp.com/album/unknown
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 869054393
+      track: 2792362656
+  source: https://kattleya.bandcamp.com/album/unknown
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kattleya
+- label: Discogs
+  url: https://www.discogs.com/artist/17143012-Kattleya
+- label: Bandcamp
+  url: https://kattleya.bandcamp.com

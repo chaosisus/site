@@ -1,0 +1,89 @@
+name: memoria
+slug: memoria
+aka:
+- .memoria
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Denton
+region: Texas
+geo:
+  lat: 33.2148
+  lon: -97.1331
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: A screamo band from Denton, Texas.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Memoria/+wiki
+photo:
+  url: https://i.ytimg.com/vi/u8wzD0w8hio/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=u8wzD0w8hio
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://memoria3.bandcamp.com
+releases:
+- title: memoria
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3315623219_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://c86drecs.bandcamp.com/album/memoria
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2336517570
+      track: 727849909
+  source: https://c86drecs.bandcamp.com/album/memoria
+  with_links: []
+live:
+- title: memoria - Live at Club Dada, Deep Ellum, Dallas, TX 10/14/2025
+  url: https://www.youtube.com/watch?v=u8wzD0w8hio
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2025
+  seconds: 1231
+  views: 155
+  embed:
+    type: youtube
+    video: u8wzD0w8hio
+members:
+- name: Ryan Veith
+  id: mb:f4beef66-3d06-4fef-908f-a503c5b0bf48
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: bulletsbetweentongues
+    slug: bulletsbetweentongues
+  - name: Little Soldier
+    slug: null
+connected:
+- name: bulletsbetweentongues
+  slug: bulletsbetweentongues
+  via:
+  - Ryan Veith
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/7e6c6e9c-0d03-4ffc-86a1-74eec0913226
+- label: Bandcamp
+  url: https://memoria3.bandcamp.com

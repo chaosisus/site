@@ -1,0 +1,130 @@
+name: fishing with explosives
+slug: fishing-with-explosives
+aka:
+- Fishing With Explosives
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 4-piece screamo/emoviolence band from Chaska, Minnesota.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/fishing+with+explosives/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f17ba50d69152c6568bd21fdd1172e3a.jpg
+  width: 1080
+  height: 812
+  page: https://www.last.fm/music/fishing+with+explosives
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://fwescreamo.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Valeska Suratt
+  cover:
+    url: https://i.discogs.com/o6hxZAaGw15SaXf3MUR1slUp7mnCiD9mY4dwv6pOIhE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTcy/ODU5LTE3MjIxNDA1/MDAtNjEwOS5qcGVn.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_mo-RtgOpJzgZs7k3myCnvM8nvcFwXAQN8
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_mo-RtgOpJzgZs7k3myCnvM8nvcFwXAQN8
+  source: https://www.discogs.com/release/30972859-Valeska-Suratt-Fishing-With-Explosives-Valeska-Suratt-Fishing-With-Explosives-Split
+  with_links:
+  - name: Valeska Suratt
+    slug: valeska-suratt
+- title: and if nothing lasts forever, will you be my nothing?
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0516495605_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fwescreamo.bandcamp.com/album/and-if-nothing-lasts-forever-will-you-be-my-nothing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3696054401
+      track: 3716765948
+  source: https://fwescreamo.bandcamp.com/album/and-if-nothing-lasts-forever-will-you-be-my-nothing
+  with_links: []
+live:
+- title: 'fishing with explosives: Off the Record (Live on Radio K)'
+  url: https://www.youtube.com/watch?v=N5bzlgXV-D4
+  channel: RadioK770
+  kind: session
+  year: 2025
+  seconds: 906
+  views: 167
+  embed:
+    type: youtube
+    video: N5bzlgXV-D4
+members:
+- name: JQ Lexvold
+  id: discogs:12620627
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Organ Discordance
+    slug: null
+  - name: Bludgeoning Till Exhaustion
+    slug: null
+- name: Jackson R
+  id: discogs:14139106
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Stern Look
+    slug: null
+  - name: Bludgeoning Till Exhaustion
+    slug: null
+- name: skylar blechinger
+  id: discogs:14276014
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Michael K
+  id: discogs:14276017
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/fishing+with+explosives
+- label: Discogs
+  url: https://www.discogs.com/artist/13518418-Fishing-With-Explosives
+- label: Bandcamp
+  url: https://fwescreamo.bandcamp.com

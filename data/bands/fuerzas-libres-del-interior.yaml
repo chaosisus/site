@@ -1,0 +1,85 @@
+name: Fuerzas Libres del Interior
+slug: fuerzas-libres-del-interior
+aka:
+- Fuerzas Libres Del Interior
+genres:
+- screamo
+tags:
+- crust
+country: Spain
+country_code: ES
+city: Valladolid
+region: null
+geo:
+  lat: 41.6554
+  lon: -4.7235
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/98dc086f73ad349af0479f74c63484f4.jpg
+  width: 1000
+  height: 667
+  page: https://www.last.fm/music/Fuerzas+Libres+del+Interior
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://fuerzaslibresdelinterior.bandcamp.com
+releases:
+- title: S/t
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3501711752_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seitanshellbikepunks.bandcamp.com/album/bp-01-fuerzas-libres-del-interior-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1852760743
+      track: 300860312
+  source: https://seitanshellbikepunks.bandcamp.com/album/bp-01-fuerzas-libres-del-interior-s-t
+  with_links: []
+- title: Sinfonía para Óxido y Dinamita
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3657981325_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fuerzaslibresdelinterior.bandcamp.com/album/sinfon-a-para-xido-y-dinamita
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3378283264
+      track: 4045199119
+  source: https://fuerzaslibresdelinterior.bandcamp.com/album/sinfon-a-para-xido-y-dinamita
+  with_links: []
+live: []
+members:
+- name: Santiago Sierra López
+  id: discogs:16571747
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Chacho Cósmico
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fuerzas+Libres+del+Interior
+- label: Discogs
+  url: https://www.discogs.com/artist/6219726-FUERZAS-LIBRES-DEL-INTERIOR
+- label: Bandcamp
+  url: https://fuerzaslibresdelinterior.bandcamp.com

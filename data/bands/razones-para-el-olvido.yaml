@@ -1,0 +1,91 @@
+name: Razones Para El Olvido
+slug: razones-para-el-olvido
+aka:
+- Razones para el olvido
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- emo
+country: Peru
+country_code: PE
+city: Lima
+region: null
+geo:
+  lat: -12.0432
+  lon: -77.0282
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Lima (Peru)
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17582682-Razones-Para-El-Olvido
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/54fd09971b4ad6c4b1ffd2a64733ff4f.jpg
+  width: 1080
+  height: 720
+  page: https://www.last.fm/music/Razones+Para+El+Olvido
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/17582682-Razones-Para-El-Olvido
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Jamais Vu
+  - Portia
+  - Löri
+  - Ümit
+  cover:
+    url: https://f4.bcbits.com/img/a2421611179_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/5-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2343365160
+      track: 4156747701
+  source: https://mcdla.bandcamp.com/album/5-way-split-2
+  with_links:
+  - name: Jamais Vu
+    slug: jamais-vu
+  - name: Portia
+    slug: null
+  - name: Löri
+    slug: lori
+  - name: Ümit
+    slug: umit
+- title: Razones para el olvido
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4023702934_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/razones-para-el-olvido
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 770252205
+      track: 1704685579
+  source: https://mcdla.bandcamp.com/album/razones-para-el-olvido
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Razones+Para+El+Olvido
+- label: Discogs
+  url: https://www.discogs.com/artist/17582682-Razones-Para-El-Olvido

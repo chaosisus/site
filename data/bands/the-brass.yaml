@@ -1,0 +1,88 @@
+name: The Brass
+slug: the-brass
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Brooklyn
+region: New York
+geo:
+  lat: 40.6501
+  lon: -73.9496
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Four Songs (2022)'
+periods: null
+description: Punk/Screamo band from Brooklyn NY featuring members of On the Might of Princes, Latterman, Splurge, Air Raid Barcelona & more.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Brass/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0030181390_10.jpg
+  width: 600
+  height: 399
+  page: https://thebrass.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://thebrass.bandcamp.com
+releases:
+- title: Four Songs
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3853492260_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thebrass.bandcamp.com/album/four-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1581764774
+      track: 2244518153
+  source: https://thebrass.bandcamp.com/album/four-songs
+  with_links: []
+live: []
+members:
+- name: Jason Rosenthal
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Jon Ellis
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Mike Campbell
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Stella May Vlad
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://thebrass.bandcamp.com

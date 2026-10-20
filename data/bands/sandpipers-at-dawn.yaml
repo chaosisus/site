@@ -1,0 +1,73 @@
+name: sandpipers at dawn
+slug: sandpipers-at-dawn
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://sandpipersatdawn.bandcamp.com
+releases:
+- title: ',,'
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0063467662_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sandpipersatdawn.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2164654836
+      track: 188096834
+  source: https://sandpipersatdawn.bandcamp.com/album/-
+  with_links: []
+live: []
+members:
+- name: Fabian Gutierrez
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Naser Mansour
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Logan Waite
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sandpipers+at+dawn
+- label: Bandcamp
+  url: https://sandpipersatdawn.bandcamp.com

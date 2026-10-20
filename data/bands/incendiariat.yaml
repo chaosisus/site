@@ -1,0 +1,137 @@
+name: incendiariat
+slug: incendiariat
+aka:
+- Incendiariat
+genres:
+- emoviolence
+- screamo
+tags:
+- post-hardcore
+country: Colombia
+country_code: CO
+city: Bogota
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: MAHER SHALAL HASH BAZ (2019)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0014413297_10.jpg
+  width: 1200
+  height: 750
+  page: https://incendiariat.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://incendiariat.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Amor&Rabia
+  cover:
+    url: https://f4.bcbits.com/img/a4189055822_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://incendiariat.bandcamp.com/album/split-w-amor-rabia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1798451224
+      track: 1544975338
+  source: https://incendiariat.bandcamp.com/album/split-w-amor-rabia
+  with_links:
+  - name: Amor&Rabia
+    slug: null
+- title: Parto y Desastre
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3854929426_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://incendiariat.bandcamp.com/album/parto-y-desastre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2813427975
+      track: 1747260715
+  source: https://incendiariat.bandcamp.com/album/parto-y-desastre
+  with_links: []
+- title: MAHER SHALAL HASH BAZ
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1232859679_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://incendiariat.bandcamp.com/album/maher-shalal-hash-baz
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2485223919
+      track: 3913080577
+  source: https://incendiariat.bandcamp.com/album/maher-shalal-hash-baz
+  with_links: []
+live:
+- title: Incendiariat | Live at Rattrap
+  url: https://www.youtube.com/watch?v=wjWPZP1ghsU
+  channel: Cordillera
+  kind: full_set
+  year: 2017
+  seconds: 3142
+  views: 2482
+  embed:
+    type: youtube
+    video: wjWPZP1ghsU
+members:
+- name: Darío Molina
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Santiago Erazo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Miguel Castro
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Pedro Ramírez
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Santiago Quevedo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/incendiariat
+- label: Bandcamp
+  url: https://incendiariat.bandcamp.com

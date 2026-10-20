@@ -1,0 +1,148 @@
+name: TNG
+slug: tng
+aka:
+- Tng
+- tng
+genres:
+- screamo
+tags:
+- emo
+country: Philippines
+country_code: PH
+city: Malolos
+region: null
+geo:
+  lat: 14.8443
+  lon: 120.8104
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2017
+  - null
+description: TNG is an emotion-based band where we feed off of each other's energy especially when playing live. We always believe that what we are doing is more than sharing our music it is a shared feeling and experiences of life and pain through sound and visual artistry. Formed in 2017 in the city of Malolos, Philippines. tng had the chance of playing shows along with bands from different countries around the world.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/TNG/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0014072830_10.jpg
+  width: 1200
+  height: 1200
+  page: https://tngxx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://tngxx.bandcamp.com
+releases:
+- title: indefinite feelings
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3153807624_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tngxx.bandcamp.com/album/indefinite-feelings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 951451964
+      track: 3584070005
+  source: https://tngxx.bandcamp.com/album/indefinite-feelings
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Eris i disnomia
+  - Piot.
+  - Drive your plow over the bones of the dead
+  - Plein de vie
+  cover:
+    url: https://f4.bcbits.com/img/a1886169884_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/6-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3306973003
+      track: 970851295
+  source: https://mcdla.bandcamp.com/album/6-way-split
+  with_links:
+  - name: Eris i disnomia
+    slug: eris-i-disnomia
+  - name: Piot.
+    slug: piot
+  - name: Drive your plow over the bones of the dead
+    slug: drive-your-plow-over-the-bones-of-the-dead
+  - name: Plein de vie
+    slug: plein-de-vie
+live:
+- title: TNG - FULLSET FEBRUARY 21, 2026 (RAKPUBLIKA MALOLOS BULACAN)
+  url: https://www.youtube.com/watch?v=TwpG29OZ42k
+  channel: Istakap Records
+  kind: full_set
+  year: 2026
+  seconds: 1581
+  views: 2312
+  embed:
+    type: youtube
+    video: TwpG29OZ42k
+- title: TNG - FULLSET JUNE 12, 2025 (RAKPUBLIKA MALOLOS BULACAN)
+  url: https://www.youtube.com/watch?v=GMdtPlNwccE
+  channel: Istakap Records
+  kind: full_set
+  year: 2025
+  seconds: 1760
+  views: 1856
+  embed:
+    type: youtube
+    video: GMdtPlNwccE
+members:
+- name: Alden Mallo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Mykill Seño
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Eg Cruz
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Buwi Mariano
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jaybee Martin
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Kim Suico
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/TNG
+- label: Bandcamp
+  url: https://tngxx.bandcamp.com

@@ -1,0 +1,107 @@
+name: Clifford Hoyt
+slug: clifford-hoyt
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Dubuque
+region: Iowa
+geo:
+  lat: 42.5006
+  lon: -90.6646
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: SPLIT.AM (2022)'
+periods: null
+description: Sassy emoviolence from Dubuque, Iowa, US.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10056853-Clifford-Hoyt
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/cac5624e935fce96ce555baf0f402993.jpg
+  width: 1200
+  height: 1200
+  page: https://www.last.fm/music/Clifford+Hoyt/+images/cac5624e935fce96ce555baf0f402993
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cliffordhoyt.bandcamp.com
+releases:
+- title: Cemetery
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://i.discogs.com/hOeGEiGzZdqOULdpi61iby4NtwiPQI-1elZ4I5dCiAY/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDA1/MzY1LTE2MzI4NzM0/NjAtNjIyOC5qcGVn.jpeg
+    width: 600
+    height: 523
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=SLAca1ybL_E,ZdeRA8ScuzM,5EnHTil4Qvw,0ZPb50_hvZY,HZ5NMzFpOt4
+    platform: youtube
+  source: https://www.discogs.com/master/2557826-Clifford-Hoyt-Cemetery-Tape
+  with_links: []
+- title: SPLIT.AM
+  type: split
+  year: 2022
+  with:
+  - Serling
+  - hopscotchbattlescars
+  - Kilpréz
+  cover:
+    url: https://f4.bcbits.com/img/a2225132223_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cliffordhoyt.bandcamp.com/album/split-am
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2342290947
+      track: 1141677704
+  source: https://cliffordhoyt.bandcamp.com/album/split-am
+  with_links:
+  - name: Serling
+    slug: null
+  - name: hopscotchbattlescars
+    slug: null
+  - name: Kilpréz
+    slug: null
+live: []
+members:
+- name: Mark Klutzaritz
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Austin Freiburger
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alex Berg
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Clifford+Hoyt
+- label: Discogs
+  url: https://www.discogs.com/artist/10056853-Clifford-Hoyt
+- label: Bandcamp
+  url: https://cliffordhoyt.bandcamp.com

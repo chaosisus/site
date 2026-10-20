@@ -1,0 +1,101 @@
+name: A Mola Mola
+slug: a-mola-mola
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Narragansett
+region: Rhode Island
+geo:
+  lat: 41.4501
+  lon: -71.4495
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Mammathus (2012)'
+periods: null
+description: Three piece skramz band from Rhode Island.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/A+Mola+Mola/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a1870545a53d477d9025fb5bd55badd6.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/A+Mola+Mola
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://amolamola.bandcamp.com
+releases:
+- title: Mammathus
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3309229673_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amolamola.bandcamp.com/album/mammathus
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4275411383
+      track: 335332715
+  source: https://amolamola.bandcamp.com/album/mammathus
+  with_links: []
+live: []
+members:
+- name: Matthew Morales
+  id: discogs:5765427
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Terror Eyes
+    slug: terror-eyes
+  - name: Tall Ships Set Sail
+    slug: tall-ships-set-sail
+  - name: Agapé
+    slug: agape
+  - name: Worst Days
+    slug: worst-days
+  - name: Amitié
+    slug: amitie
+connected:
+- name: Agapé
+  slug: agape
+  via:
+  - Matthew Morales
+- name: Amitié
+  slug: amitie
+  via:
+  - Matthew Morales
+- name: Tall Ships Set Sail
+  slug: tall-ships-set-sail
+  via:
+  - Matthew Morales
+- name: Terror Eyes
+  slug: terror-eyes
+  via:
+  - Matthew Morales
+- name: Worst Days
+  slug: worst-days
+  via:
+  - Matthew Morales
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/A+Mola+Mola
+- label: Discogs
+  url: https://www.discogs.com/artist/5223332-A-Mola-Mola
+- label: Bandcamp
+  url: https://amolamola.bandcamp.com

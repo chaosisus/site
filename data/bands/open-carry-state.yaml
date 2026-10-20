@@ -1,0 +1,197 @@
+name: Open Carry State
+slug: open-carry-state
+aka:
+- Open carry state
+- open carry state
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+- mathy
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo violence band from Atlanta Georgia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15919311-Open-Carry-State
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7b5fbe4e00804aaa6f069901f0047a80.jpg
+  width: 749
+  height: 749
+  page: https://www.last.fm/music/open+carry+state
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://opencarrystate.bandcamp.com
+releases:
+- title: ill live in this discomfort
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0427805379_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://opencarrystate.bandcamp.com/album/ill-live-in-this-discomfort
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2975550161
+      track: 1773464706
+  source: https://opencarrystate.bandcamp.com/album/ill-live-in-this-discomfort
+  with_links: []
+- title: spitting in the face of progress
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0660114939_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://opencarrystate.bandcamp.com/album/spitting-in-the-face-of-progress-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 686007841
+      track: 1910340962
+  source: https://opencarrystate.bandcamp.com/album/spitting-in-the-face-of-progress-2
+  with_links: []
+live:
+- title: Open Carry State [First Show] - Live at South Bend Commons (Full Set) 03-07-2025
+  url: https://www.youtube.com/watch?v=c3u3b6deHo4
+  channel: Toxic Stoke Collective
+  kind: full_set
+  year: 2025
+  seconds: 1134
+  views: 642
+  embed:
+    type: youtube
+    video: c3u3b6deHo4
+- title: open carry state - Live at Eyedrum Art and Music Gallery - February 13th 2026
+  url: https://www.youtube.com/watch?v=HXSmPbiURl8
+  channel: Luke Martin
+  kind: full_set
+  year: 2026
+  seconds: 1054
+  views: 319
+  embed:
+    type: youtube
+    video: HXSmPbiURl8
+- title: open carry state - "spitting in the face of progress" release show live at SBC - 5/16/26 (multicam)
+  url: https://www.youtube.com/watch?v=9A9mh1Q1KQM
+  channel: Luke Martin
+  kind: full_set
+  year: 2026
+  seconds: 1463
+  views: 234
+  embed:
+    type: youtube
+    video: 9A9mh1Q1KQM
+- title: Open Carry State "ill live in this discomfort"
+  url: https://www.youtube.com/watch?v=hArzfSY-Rfw
+  channel: tadpole records
+  kind: full_set
+  year: 2026
+  seconds: 985
+  views: 143
+  embed:
+    type: youtube
+    video: hArzfSY-Rfw
+- title: Open Carry State - Live at No Guarantee Fest - Atlanta, GA - 5-24-2025 (FULL SHOW)
+  url: https://www.youtube.com/watch?v=zaqRNryavlA
+  channel: Plankfan
+  kind: full_set
+  year: 2025
+  seconds: 1545
+  views: 120
+  embed:
+    type: youtube
+    video: zaqRNryavlA
+- title: Open Carry State - Live at Arte Tattoo 2nd Location (Full Set) 04-05-2025
+  url: https://www.youtube.com/watch?v=mUOdTtTx9V4
+  channel: Toxic Stoke Collective
+  kind: full_set
+  year: 2025
+  seconds: 1305
+  views: 115
+  embed:
+    type: youtube
+    video: mUOdTtTx9V4
+members:
+- name: Chase Ruel
+  id: discogs:8087613
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Agile
+    slug: agile
+  - name: Freak Scene
+    slug: null
+  - name: Superbitch
+    slug: null
+  - name: Mr. [REDACTED]
+    slug: null
+  - name: Starburst
+    slug: null
+- name: Nate Ryerson
+  id: discogs:16150761
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Cheerleader
+    slug: null
+- name: Luke Green
+  id: discogs:16257133
+  status: current
+  roles:
+  - drums
+  - guitar
+  years: null
+  also:
+  - name: Combat Evolved
+    slug: combat-evolved
+  - name: Postcard Nowhere
+    slug: null
+  - name: Tunnels
+    slug: null
+  - name: TAXPAYER
+    slug: null
+  - name: The Flavor
+    slug: null
+connected:
+- name: Agile
+  slug: agile
+  via:
+  - Chase Ruel
+- name: Combat Evolved
+  slug: combat-evolved
+  via:
+  - Luke Green
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/9c473030-4712-45f8-ba27-d6359880f2cd
+- label: Last.fm
+  url: https://www.last.fm/music/open+carry+state
+- label: Discogs
+  url: https://www.discogs.com/artist/15919311-Open-Carry-State
+- label: Bandcamp
+  url: https://opencarrystate.bandcamp.com

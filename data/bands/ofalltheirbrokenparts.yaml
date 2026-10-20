@@ -1,0 +1,135 @@
+name: ofalltheirbrokenparts
+slug: ofalltheirbrokenparts
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Texas
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5a15286810b44ef41f03a707f57ec0c4.jpg
+  width: 631
+  height: 798
+  page: https://www.last.fm/music/ofalltheirbrokenparts
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://ofalltheirbrokenparts.bandcamp.com
+releases:
+- title: they shoot horses, don't they?
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1799133717_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ofalltheirbrokenparts.bandcamp.com/album/they-shoot-horses-dont-they
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2563643600
+      track: 3515550607
+  source: https://ofalltheirbrokenparts.bandcamp.com/album/they-shoot-horses-dont-they
+  with_links: []
+- title: will we be alright?
+  type: split
+  year: 2025
+  with:
+  - Kittiwake.
+  cover:
+    url: https://f4.bcbits.com/img/a0484449482_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ofalltheirbrokenparts.bandcamp.com/album/will-we-be-alright
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4054184472
+      track: 3332160146
+  source: https://ofalltheirbrokenparts.bandcamp.com/album/will-we-be-alright
+  with_links:
+  - name: Kittiwake.
+    slug: kittiwake
+live:
+- title: ofalltheirbrokenparts (live) House Session
+  url: https://www.youtube.com/watch?v=leBKG80XFFM
+  channel: lil_disappointed
+  kind: session
+  year: 2026
+  seconds: 562
+  views: 73
+  embed:
+    type: youtube
+    video: leBKG80XFFM
+- title: ofalltheirbrokenparts (live) san marcos tx
+  url: https://www.youtube.com/watch?v=Id9sRO97Lwo
+  channel: ofalltheirbrokenparts
+  kind: live_song
+  year: 2026
+  seconds: 283
+  views: 47
+  embed:
+    type: youtube
+    video: Id9sRO97Lwo
+- title: ofalltheirbrokenparts (live) "asking2change" "isn't everything amazing!" | Taqueria El Chilaquil
+  url: https://www.youtube.com/watch?v=RvX8S7ge98M
+  channel: ofalltheirbrokenparts
+  kind: live_song
+  year: 2026
+  seconds: 320
+  views: 39
+  embed:
+    type: youtube
+    video: RvX8S7ge98M
+members:
+- name: carlos c
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: michael t
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: daniel c
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: donald s
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ofalltheirbrokenparts
+- label: Discogs
+  url: https://www.discogs.com/artist/16682212-Ofalltheirbrokenparts
+- label: Bandcamp
+  url: https://ofalltheirbrokenparts.bandcamp.com

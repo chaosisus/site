@@ -1,0 +1,58 @@
+name: Violeta
+slug: violeta
+aka:
+- violeta
+genres:
+- screamo
+- emoviolence
+tags:
+- grind
+country: Brazil
+country_code: BR
+city: São Paulo
+region: null
+geo:
+  lat: -23.5475
+  lon: -46.6361
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: meu coração batia apressado (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0034752885_10.jpg
+  width: 1200
+  height: 900
+  page: https://violetascreamo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://violetascreamo.bandcamp.com
+releases:
+- title: meu coração batia apressado
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3269030728_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://violetascreamo.bandcamp.com/album/meu-cora-o-batia-apressado
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4127898072
+      track: 3420868599
+  source: https://violetascreamo.bandcamp.com/album/meu-cora-o-batia-apressado
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://violetascreamo.bandcamp.com

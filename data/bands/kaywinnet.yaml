@@ -1,0 +1,84 @@
+name: Kaywinnet
+slug: kaywinnet
+aka:
+- kaywinnet
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 294km (2017)'
+periods: null
+description: Lo-Fi-Emo/Screamo band from Hamburg and Berlin with members who play(ed) in groups like, and Moro.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6151818-Kaywinnet
+photo:
+  url: https://i.discogs.com/yv6Sx3SG7-JJbrBjxHP-eJ-g3YGHyoO1Dhh6DLySzRA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYxNTE4/MTgtMTUxMTgwNjMx/Ny03MTc4LmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/6151818-Kaywinnet
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://kaywinnet.bandcamp.com
+releases:
+- title: 294km
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1906765899_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/294km
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1862428246
+      track: 1430232066
+  source: https://zzdiy.bandcamp.com/album/294km
+  with_links: []
+live: []
+members:
+- name: Torsten
+  id: discogs:5100503
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sarah
+  id: discogs:6151819
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Christian
+  id: discogs:6151820
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kaywinnet
+- label: Discogs
+  url: https://www.discogs.com/artist/6151818-Kaywinnet
+- label: Bandcamp
+  url: https://kaywinnet.bandcamp.com

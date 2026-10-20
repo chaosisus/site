@@ -1,0 +1,120 @@
+name: Jet Black
+slug: jet-black
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: Germany
+country_code: DE
+city: Bremen
+region: null
+geo:
+  lat: 53.0758
+  lon: 8.8072
+formed: 1999
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2012
+description: Jet Black was a German screamo band, existing from 2001 - 2006. Released a self titled 7 inch and a 12 inch record entitled "The Dead End" on UNterm Durchschnitt Records. Three members afterwards founded a band named "The town of Machine".
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Jet+Black/+wiki
+photo:
+  url: https://i.discogs.com/HWuzKzK0NQhkCwigTbmXXXr0TVmt5bRmJYkHiig4X9U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNTgz/NzItMTQ5NDk2MDEx/OC0xMzk3LmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/1358372-Jet-Black-5
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://jet-black.bandcamp.com
+releases:
+- title: Self Titled
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2087267443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jet-black.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1107575969
+      track: 1939849588
+  source: https://jet-black.bandcamp.com/album/self-titled
+  with_links: []
+- title: The Dead End
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0164132955_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jet-black.bandcamp.com/album/the-dead-end
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3332174099
+      track: 1106240066
+  source: https://jet-black.bandcamp.com/album/the-dead-end
+  with_links: []
+live: []
+members:
+- name: Danny Base
+  id: discogs:1382957
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Kevin Schmidt
+  id: discogs:1382958
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Phantoms
+    slug: null
+- name: Nils Mörten
+  id: discogs:1382959
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Mischa Warhed
+  id: discogs:1382960
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: null
+  also:
+  - name: Phantoms
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/27c405a7-3df9-4d8f-8a08-b44d081e4874
+- label: Wikipedia
+  url: https://de.wikipedia.org/wiki/Jet_Black
+- label: Discogs
+  url: https://www.discogs.com/artist/1358372-Jet-Black-5
+- label: Bandcamp
+  url: https://jet-black.bandcamp.com

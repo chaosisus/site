@@ -1,0 +1,18 @@
+baseURL = "https://chaosis.us/"
+locale = "en"
+title = "chaos is...us"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  formzeroEndpoint = "https://chaos-submissions.chaos-is-us.workers.dev/api/forms/9f0e98f7-ee69-48ae-8b8b-ce05285dfefe/submissions"
+  tabTitle = "chaos is"
+  description = "An index of screamo, emoviolence and emo-crust bands and their records."
+
+[outputFormats.searchjson]
+  mediaType = "application/json"
+  baseName = "search"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "searchjson"]

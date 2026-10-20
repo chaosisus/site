@@ -1,0 +1,179 @@
+name: Norfair
+slug: norfair
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Grand Rapids
+region: Michigan
+geo:
+  lat: 42.9634
+  lon: -85.6681
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Norfair is a four piece belly slapping screamo band from Grand Rapids Michigan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Norfair/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0c4f92300385c52a26e4f857ec3ce0e7.jpg
+  width: 2500
+  height: 1667
+  page: https://www.last.fm/music/Norfair
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://norfair.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3771682122_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/s-t-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1366913614
+      track: 510618169
+  source: https://oliverglennrecords.bandcamp.com/album/s-t-4
+  with_links: []
+- title: Slow Death
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1623389804_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://honeysucklerecords.bandcamp.com/album/slow-death
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1548482720
+      track: 381813118
+  source: https://honeysucklerecords.bandcamp.com/album/slow-death
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Sapona
+  cover:
+    url: https://f4.bcbits.com/img/a1156555542_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://norfair.bandcamp.com/album/split-with-sapona
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3540073778
+      track: 3920655536
+  source: https://norfair.bandcamp.com/album/split-with-sapona
+  with_links:
+  - name: Sapona
+    slug: sapona
+- title: 2X4 Split
+  type: split
+  year: 2025
+  with:
+  - Silven
+  - Snowbirds
+  - Rosacade
+  cover:
+    url: https://f4.bcbits.com/img/a1048000748_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blackdicerecords.bandcamp.com/album/2x4-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2420995946
+      track: 2516081647
+  source: https://blackdicerecords.bandcamp.com/album/2x4-split
+  with_links:
+  - name: Silven
+    slug: silven
+  - name: Snowbirds
+    slug: null
+  - name: Rosacade
+    slug: null
+- title: Sirens and Monuments
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3276489816_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://norfair.bandcamp.com/album/sirens-and-monuments
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2050676272
+      track: 1914514088
+  source: https://norfair.bandcamp.com/album/sirens-and-monuments
+  with_links: []
+live:
+- title: 'Live at AirportRecordsMI Vol 2: Norfair'
+  url: https://www.youtube.com/watch?v=2RRjkxWLUEc
+  channel: AirportRecordsMI
+  kind: full_set
+  year: 2024
+  seconds: 1100
+  views: 270
+  embed:
+    type: youtube
+    video: 2RRjkxWLUEc
+- title: NORFAIR Live at Skelletones 2024
+  url: https://www.youtube.com/watch?v=VFWQlkFP0nM
+  channel: BACK TO THE BEAT Productions
+  kind: full_set
+  year: 2024
+  seconds: 1802
+  views: 169
+  embed:
+    type: youtube
+    video: VFWQlkFP0nM
+- title: norfair live 5/11/2024
+  url: https://www.youtube.com/watch?v=kcVn7HlddWA
+  channel: vinny
+  kind: full_set
+  year: 2024
+  seconds: 2243
+  views: 164
+  embed:
+    type: youtube
+    video: kcVn7HlddWA
+members:
+- name: cheftoomuch
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Norfair
+- label: Bandcamp
+  url: https://norfair.bandcamp.com

@@ -1,0 +1,117 @@
+name: Two Winters Only
+slug: two-winters-only
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Salt Lake City
+region: Utah
+geo:
+  lat: 40.7608
+  lon: -111.8911
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: salt lake city screamo
+description_source:
+  label: Bandcamp
+  url: https://2wintersonly.bandcamp.com
+photo:
+  url: https://i.ytimg.com/vi/WWJnnGxW6eM/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=WWJnnGxW6eM
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://2wintersonly.bandcamp.com
+releases:
+- title: Two Winters Only
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0803504890_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://2wintersonly.bandcamp.com/album/two-winters-only
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2643249801
+      track: 2068215953
+  source: https://2wintersonly.bandcamp.com/album/two-winters-only
+  with_links: []
+live:
+- title: TWO WINTERS ONLY 4/05/25
+  url: https://www.youtube.com/watch?v=WWJnnGxW6eM
+  channel: Chas3thabag
+  kind: full_set
+  year: 2025
+  seconds: 725
+  views: 310
+  embed:
+    type: youtube
+    video: WWJnnGxW6eM
+- title: TWO WINTERS ONLY @ Fellowship Hall (SLC) 6/13/25
+  url: https://www.youtube.com/watch?v=h5ubaFXTMAg
+  channel: Struggling To Exist
+  kind: full_set
+  year: 2025
+  seconds: 726
+  views: 129
+  embed:
+    type: youtube
+    video: h5ubaFXTMAg
+members:
+- name: Olan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Idan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Micheal
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Derek
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dakota
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3fc41c9a-cf42-4831-8d38-13b4a7d21b24
+- label: Discogs
+  url: https://www.discogs.com/artist/16416499-Two-Winters-Only-2
+- label: Bandcamp
+  url: https://2wintersonly.bandcamp.com

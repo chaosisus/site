@@ -1,0 +1,348 @@
+name: Amitié
+slug: amitie
+aka:
+- AMITIE
+- AMITIÈ
+- AMITIÉ
+- AMITIÉ.
+- Amitie
+- Amitié_
+- amitié
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Providence
+region: Rhode Island
+geo:
+  lat: 41.824
+  lon: -71.4128
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2022)'
+periods: null
+description: Emoviolence band from Providence, Rhode Island.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/amiti%C3%A9/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6b7a36661ca309aed9d068074a2c5308.jpg
+  width: 959
+  height: 960
+  page: https://www.last.fm/music/amiti%C3%A9
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://amitiemo.bandcamp.com
+releases:
+- title: Don't//Try//Let//Die
+  type: split
+  year: 2019
+  with:
+  - Don't
+  - Try
+  - Let
+  - Die
+  cover:
+    url: https://f4.bcbits.com/img/a0813786046_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jeanscenecreamers.bandcamp.com/album/amiti-dont-try-let-die
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3016358073
+      track: 3928377077
+  source: https://jeanscenecreamers.bandcamp.com/album/amiti-dont-try-let-die
+  with_links:
+  - name: Don't
+    slug: null
+  - name: Try
+    slug: null
+  - name: Let
+    slug: null
+  - name: Die
+    slug: null
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - LYTIC
+  - CHIVALÀ
+  - PIQUE
+  cover:
+    url: https://f4.bcbits.com/img/a0758240747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/4-way-split-12-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2404918732
+      track: 4035912616
+  source: https://zegemabeachrecords.bandcamp.com/album/4-way-split-12-2
+  with_links:
+  - name: LYTIC
+    slug: lytic
+  - name: CHIVALÀ
+    slug: chivala
+  - name: PIQUE
+    slug: pique
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Karloff
+  cover:
+    url: https://f4.bcbits.com/img/a3570698079_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amitiemo.bandcamp.com/album/split-w-karloff-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3778530011
+  source: https://amitiemo.bandcamp.com/album/split-w-karloff-2
+  with_links:
+  - name: Karloff
+    slug: karloff
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Piet Onthel
+  - Karloff
+  cover:
+    url: https://f4.bcbits.com/img/a0183416057_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amitiemo.bandcamp.com/album/split-w-piet-onthel
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1526009763
+      track: 1563846747
+  source: https://amitiemo.bandcamp.com/album/split-w-piet-onthel
+  with_links:
+  - name: Piet Onthel
+    slug: piet-onthel
+  - name: Karloff
+    slug: karloff
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Pique
+  cover:
+    url: https://f4.bcbits.com/img/a2475281701_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amitiemo.bandcamp.com/album/split-w-pique
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 630338527
+      track: 399866190
+  source: https://amitiemo.bandcamp.com/album/split-w-pique
+  with_links:
+  - name: Pique
+    slug: pique
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Marée Noire
+  - Empatía
+  cover:
+    url: https://f4.bcbits.com/img/a0399635584_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amitiemo.bandcamp.com/album/split-w-mar-e-noire-and-empat-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2924420881
+      track: 1983906653
+  source: https://amitiemo.bandcamp.com/album/split-w-mar-e-noire-and-empat-a
+  with_links:
+  - name: Marée Noire
+    slug: maree-noire
+  - name: Empatía
+    slug: empatia
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Mirin Bide
+  - Quiet Fear
+  cover:
+    url: https://f4.bcbits.com/img/a3806967296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amitiemo.bandcamp.com/album/split-w-mirin-bide-and-quiet-fear
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 614467946
+      track: 3874699598
+  source: https://amitiemo.bandcamp.com/album/split-w-mirin-bide-and-quiet-fear
+  with_links:
+  - name: Mirin Bide
+    slug: mirin-bide
+  - name: Quiet Fear
+    slug: quiet-fear
+- title: Over This Bullshit
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3032623624_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/over-this-bullshit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3536455971
+      track: 2617738093
+  source: https://larry187.bandcamp.com/album/over-this-bullshit
+  with_links: []
+- title: Stress Dreams
+  type: split
+  year: 2022
+  with:
+  - Pierce Jordan
+  cover:
+    url: https://coverartarchive.org/release/a3cfebec-5f65-4a40-bbfc-ea019f5c43c2/43596497318-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=9fwlT5uU8m8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9fwlT5uU8m8
+  source: https://musicbrainz.org/release-group/d6c806ba-716b-4a31-aea4-a012a9d77286
+  with_links:
+  - name: Pierce Jordan
+    slug: null
+live:
+- title: amitié live @ badfit pvd 3/11/23
+  url: https://www.youtube.com/watch?v=Kaq50Ksf0Ds
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1241
+  views: 212
+  embed:
+    type: youtube
+    video: Kaq50Ksf0Ds
+- title: AMITIÉ - New Friends Fest 2019
+  url: https://www.youtube.com/watch?v=oFZKOgPUiV0
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2019
+  seconds: 1185
+  views: 250
+  embed:
+    type: youtube
+    video: oFZKOgPUiV0
+- title: AMITIÉ - LIVE @ HART BAR 3/18/23
+  url: https://www.youtube.com/watch?v=A7nOdNIkpcU
+  channel: SHITGAZER
+  kind: full_set
+  year: 2023
+  seconds: 1594
+  views: 71
+  embed:
+    type: youtube
+    video: A7nOdNIkpcU
+- title: Amitie - Live - June 11th 2023 - Full Set -
+  url: https://www.youtube.com/watch?v=vxpR1WJ1Gk4
+  channel: Montana Media
+  kind: full_set
+  year: 2023
+  seconds: 813
+  views: 69
+  embed:
+    type: youtube
+    video: vxpR1WJ1Gk4
+members:
+- name: Matthew Morales
+  id: discogs:5765427
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Terror Eyes
+    slug: terror-eyes
+  - name: Tall Ships Set Sail
+    slug: tall-ships-set-sail
+  - name: Agapé
+    slug: agape
+  - name: A Mola Mola
+    slug: a-mola-mola
+  - name: Worst Days
+    slug: worst-days
+- name: Trever Lareau
+  id: discogs:7428770
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Gerry Narcisse
+  id: discogs:7428772
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Josh Cormier
+  id: discogs:7428773
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: A Mola Mola
+  slug: a-mola-mola
+  via:
+  - Matthew Morales
+- name: Agapé
+  slug: agape
+  via:
+  - Matthew Morales
+- name: Tall Ships Set Sail
+  slug: tall-ships-set-sail
+  via:
+  - Matthew Morales
+- name: Terror Eyes
+  slug: terror-eyes
+  via:
+  - Matthew Morales
+- name: Worst Days
+  slug: worst-days
+  via:
+  - Matthew Morales
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/2b2d54a7-e803-4446-bdf1-e9a72134c410
+- label: Last.fm
+  url: https://www.last.fm/music/amiti%C3%A9
+- label: Discogs
+  url: https://www.discogs.com/artist/7428771-Amitié-3
+- label: Bandcamp
+  url: https://amitiemo.bandcamp.com

@@ -1,0 +1,152 @@
+name: Marejada
+slug: marejada
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Ukraine
+country_code: UA
+city: Kyiv
+region: null
+geo:
+  lat: 50.4547
+  lon: 30.5238
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: TENTATIO (2010)'
+periods: null
+description: Screamo / Emoviolence from Kyiv, Ukraine.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Marejada/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0015037917_10.jpg
+  width: 770
+  height: 578
+  page: https://marejada.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://marejada.bandcamp.com
+releases:
+- title: BALAENOPTERA MUSCULUS
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1743181147_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marejada.bandcamp.com/album/balaenoptera-musculus
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4079460775
+      track: 1667874713
+  source: https://marejada.bandcamp.com/album/balaenoptera-musculus
+  with_links: []
+- title: TENTATIO
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2002492980_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marejada.bandcamp.com/album/tentatio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 968644630
+      track: 2270348485
+  source: https://marejada.bandcamp.com/album/tentatio
+  with_links: []
+live: []
+members:
+- name: Вадим Басовіч
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Breath Control Play
+    slug: breath-control-play
+  - name: Yotsuya Kaidan
+    slug: yotsuya-kaidan
+- name: Льоша Суп
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Breath Control Play
+    slug: breath-control-play
+  - name: Yotsuya Kaidan
+    slug: yotsuya-kaidan
+- name: Tyoma Bubble
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Vadimka Basovich
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Lyosha Sup
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Andryukha
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Artem
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Andrej
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Yotsuya Kaidan
+  slug: yotsuya-kaidan
+  via:
+  - Валик Лапшин
+  - Льоша Суп
+- name: Breath Control Play
+  slug: breath-control-play
+  via:
+  - Льоша Суп
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Marejada
+- label: Discogs
+  url: https://www.discogs.com/artist/5383691-Marejada-2
+- label: Bandcamp
+  url: https://marejada.bandcamp.com

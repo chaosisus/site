@@ -1,0 +1,74 @@
+name: Reverie
+slug: reverie
+aka:
+- REVERIE
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Italy
+country_code: IT
+city: null
+region: Emilia-Romagna
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0038468578_10.jpg
+  width: 1200
+  height: 800
+  page: https://reverie2019.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://reverie2019.bandcamp.com
+releases:
+- title: Everything Repeats Itself Forever
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0847126130_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freshoutbreak.bandcamp.com/album/everything-repeats-itself-forever
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1284310697
+      track: 523613319
+  source: https://freshoutbreak.bandcamp.com/album/everything-repeats-itself-forever
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - PUT PÙRANA
+  cover:
+    url: https://f4.bcbits.com/img/a1009245708_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reverie2019.bandcamp.com/album/reverie-put-p-rana-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3887002702
+      track: 726433584
+  source: https://reverie2019.bandcamp.com/album/reverie-put-p-rana-split
+  with_links:
+  - name: PUT PÙRANA
+    slug: put-purana
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://reverie2019.bandcamp.com

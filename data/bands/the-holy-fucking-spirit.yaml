@@ -1,0 +1,110 @@
+name: the Holy Fucking Spirit
+slug: the-holy-fucking-spirit
+aka:
+- The Holy Fucking Spirit
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2004
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2005
+description: The Holy Fucking Spirit existed from early 2004 to mid 2005, largely as a side-project for members of Take Down Your Art and Welcome the Plague Year.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2530973-The-Holy-Fucking-Spirit
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c43b0192a9a34eb6805957e414aea07c.jpg
+  width: 1024
+  height: 768
+  page: https://www.last.fm/music/the+Holy+Fucking+Spirit
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2530973-The-Holy-Fucking-Spirit
+releases:
+- title: Exodus
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/Wu7SsfK5PVx0f5QqgTHPeCH9BKuabz9p68b03cmFzrE/rs:fit/g:sm/q:90/h:267/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzgw/MjktMTMzMDI0OTc3/Ni5qcGVn.jpeg
+    width: 280
+    height: 267
+  listen:
+    url: https://www.youtube.com/watch?v=ToMbRVxRnvQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: ToMbRVxRnvQ
+  source: https://www.discogs.com/master/3972233-The-Holy-Fucking-Spirit-Exodus
+  with_links: []
+live: []
+members:
+- name: Larry Everett
+  id: discogs:1567666
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: Kick Rocks
+    slug: null
+  - name: Paramedic!
+    slug: null
+  - name: Echo Constructor
+    slug: null
+- name: Teddy Griffith
+  id: discogs:1678342
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Five O'Clock Heroes
+    slug: null
+  - name: Take Down Your Art
+    slug: null
+- name: Benn Roe
+  id: discogs:1678343
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: A Petal Fallen
+    slug: a-petal-fallen
+  - name: Take Down Your Art
+    slug: null
+  - name: Pyramids
+    slug: null
+  - name: In First Person
+    slug: null
+connected:
+- name: A Petal Fallen
+  slug: a-petal-fallen
+  via:
+  - Benn Roe
+- name: Joshua Fit For Battle
+  slug: joshua-fit-for-battle
+  via:
+  - Larry Everett
+- name: Welcome the Plague Year
+  slug: welcome-the-plague-year
+  via:
+  - Larry Everett
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/the+Holy+Fucking+Spirit
+- label: Discogs
+  url: https://www.discogs.com/artist/2530973-The-Holy-Fucking-Spirit

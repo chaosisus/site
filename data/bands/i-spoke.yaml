@@ -1,0 +1,185 @@
+name: I Spoke
+slug: i-spoke
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Toronto
+region: Ontario
+geo:
+  lat: 43.7064
+  lon: -79.3986
+formed: 2002
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2002
+  - 2005
+- - 2012
+  - null
+description: I Spoke was a group of folks who came together to create music that delivered a message. They were committed to educating themselves and to passing on information to those they met. Their songs questioned issues like imposed norms about gender, cultural appropriation, colonialism and imperialism, the continued silencing of women's voices, the way media and advertising have become culture producing forces, the way language power is connected to racism, and many more.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/I+Spoke/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0046538695_10.jpg
+  width: 700
+  height: 525
+  page: https://ispoke.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ispoke.bandcamp.com
+releases:
+- title: Faith in Chaos.
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0389502944_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ispoke.bandcamp.com/album/faith-in-chaos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2404384346
+      track: 1098786926
+  source: https://ispoke.bandcamp.com/album/faith-in-chaos
+  with_links: []
+- title: The Forgotten
+  type: ep
+  year: 2003
+  with: []
+  cover: null
+  listen:
+    url: https://ispoke.bandcamp.com/album/the-forgotten-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3046861348
+      track: 1196988564
+  source: https://ispoke.bandcamp.com/album/the-forgotten-ep
+  with_links: []
+- title: Autobiography
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3062481698_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ispoke.bandcamp.com/album/autobiography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3917768045
+      track: 3759463709
+  source: https://ispoke.bandcamp.com/album/autobiography
+  with_links: []
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Beaumont Hamel
+  cover:
+    url: https://f4.bcbits.com/img/a2652569034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ispoke.bandcamp.com/album/beaumont-hamel-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2487234472
+  source: https://ispoke.bandcamp.com/album/beaumont-hamel-split-7
+  with_links:
+  - name: Beaumont Hamel
+    slug: null
+- title: Fieldtrips & Friendships
+  type: split
+  year: 2005
+  with:
+  - Panserbjorne
+  cover:
+    url: https://f4.bcbits.com/img/a1955914077_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ispoke.bandcamp.com/album/fieldtrips-friendships
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1634358315
+      track: 4159952413
+  source: https://ispoke.bandcamp.com/album/fieldtrips-friendships
+  with_links:
+  - name: Panserbjorne
+    slug: null
+live:
+- title: I Spoke full set opening for Off Minor (ex Saetia) --  Ottawa
+  url: https://www.youtube.com/watch?v=acmdWyTS-D4
+  channel: Spite Vidcomix
+  kind: full_set
+  year: 2023
+  seconds: 1075
+  views: 169
+  embed:
+    type: youtube
+    video: acmdWyTS-D4
+members:
+- name: Chris Woodford
+  id: discogs:1015619
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Titan
+    slug: null
+- name: Scott S
+  id: discogs:1015620
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ryan Macbrain
+  id: discogs:1015622
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Leah G
+  id: discogs:1015626
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Chris H
+  id: discogs:976298
+  status: former
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/96f71f0d-79fb-41cc-bed1-e95673ec536b
+- label: Last.fm
+  url: https://www.last.fm/music/I+Spoke
+- label: Discogs
+  url: https://www.discogs.com/artist/1015616-I-Spoke
+- label: Bandcamp
+  url: https://ispoke.bandcamp.com

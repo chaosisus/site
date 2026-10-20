@@ -1,0 +1,145 @@
+name: Ruhaeda
+slug: ruhaeda
+aka:
+- RUHAEDA
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: San Jose
+region: California
+geo:
+  lat: 37.3394
+  lon: -121.895
+formed: 2000
+formed_basis: source
+ended: 2002
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2002
+description: Ruhaeda was a hardcore punk band from San Jose, CA. Once Makara self-destructed, Matt and Nick formed the short-lived, honeywell worship band, The Syntax Transfer Theory. That band didn't last too long either. Their next collaboration was a breakneck killing machine known as Ruhaeda. Ruhaeda was every bit as volitile as the aforementioned bands. Their sole release was this record, and their US tour was cut short by a break-in into their tour van, which ended an otherwise brutal tour with the Now and Neil Perry.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ruhaeda/+wiki
+photo:
+  url: https://i.discogs.com/vMrTtfdabT9o-n2I86ksK2B2Nax1FHSS8F1VrDer-hc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2NjAx/MDktMTc2NjMwMjQ4/OC0yNDE2LmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/2660109-Ruhaeda
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ruhaeda.bandcamp.com
+releases:
+- title: Ruhaeda
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2030885408_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/ruhaeda
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1997852193
+      track: 2966708799
+  source: https://zegemabeachrecords.bandcamp.com/album/ruhaeda
+  with_links: []
+live:
+- title: Ruhaeda - Live at KZSC (emoviolence/screamo 2001 full Live album)
+  url: https://www.youtube.com/watch?v=ZMoOiZOEq0k
+  channel: Xskramz_archivistX
+  kind: full_set
+  year: 2001
+  seconds: 1690
+  views: 397
+  embed:
+    type: youtube
+    video: ZMoOiZOEq0k
+members:
+- name: Nick Barnett
+  id: discogs:906378
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Makara
+    slug: makara
+  - name: Dmonstrations
+    slug: null
+  - name: Allure
+    slug: null
+  - name: Dosage & Usage
+    slug: null
+- name: Duwayne Andersen
+  id: discogs:1310077
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Takaru
+    slug: takaru
+  - name: No Dice
+    slug: null
+  - name: Burial Year
+    slug: null
+- name: Jerry Andersen
+  id: discogs:1785019
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Daikon
+    slug: null
+  - name: Under a Dying Sun
+    slug: null
+  - name: No Dice
+    slug: null
+  - name: Bullets*In
+    slug: null
+  - name: Inventing Edward
+    slug: null
+  - name: Touch Committee
+    slug: null
+  - name: C'est Dommage
+    slug: null
+  - name: Tonalite
+    slug: null
+- name: Matt Driscoll
+  id: discogs:2154859
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Makara
+    slug: makara
+  - name: The Syntax Transfer Theory
+    slug: null
+connected:
+- name: Makara
+  slug: makara
+  via:
+  - Nick Barnett
+  - Matt Driscoll
+- name: Takaru
+  slug: takaru
+  via:
+  - Duwayne Andersen
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e5fab31c-b4ad-4962-b3b3-4739791a5894
+- label: Last.fm
+  url: https://www.last.fm/music/Ruhaeda
+- label: Discogs
+  url: https://www.discogs.com/artist/2660109-Ruhaeda
+- label: Bandcamp
+  url: https://ruhaeda.bandcamp.com

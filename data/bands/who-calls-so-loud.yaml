@@ -1,0 +1,125 @@
+name: '...Who Calls So Loud'
+slug: who-calls-so-loud
+aka:
+- '... Who Calls So Loud'
+- WHO CALLS SO LOUD
+- … who calls so loud
+genres:
+- screamo
+tags:
+- post-rock
+country: United States
+country_code: US
+city: San Francisco
+region: California
+geo:
+  lat: 37.7749
+  lon: -122.4194
+formed: 2007
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2007
+  - 2008
+description: '...Who Calls So Loud is a screamo/hardcore band from San Francisco, California (USA).'
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1829260-Who-Calls-So-Loud
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/30c86e18915e4a029057c12c43573faa.jpg
+  width: 333
+  height: 500
+  page: https://www.last.fm/music/...+Who+Calls+So+Loud
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1829260
+releases:
+- title: who calls so loud
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0859990198_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adagio830-records.bandcamp.com/album/who-calls-so-loud
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3414735149
+      track: 3831277272
+  source: https://adagio830-records.bandcamp.com/album/who-calls-so-loud
+  with_links: []
+live:
+- title: Who Calls So Loud - Live at Gilman Street - March 2008
+  url: https://www.youtube.com/watch?v=rdDkgCKnjFY
+  channel: Matthew Bajda
+  kind: full_set
+  year: 2008
+  seconds: 1807
+  views: 3411
+  embed:
+    type: youtube
+    video: rdDkgCKnjFY
+members:
+- name: David Manuel Mello
+  id: discogs:1599563
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Funeral Diner
+    slug: funeral-diner
+  - name: Nexus 6
+    slug: null
+- name: Matthew Martin Bajda
+  id: discogs:1599565
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Portraits of Past
+    slug: portraits-of-past
+  - name: Funeral Diner
+    slug: funeral-diner
+  - name: Nexus 6
+    slug: null
+- name: Freddie Ruiz
+  id: discogs:16636019
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: iwrotehaikusaboutcannibalisminyouryearbook
+    slug: iwrotehaikusaboutcannibalisminyouryearbook
+  - name: Punch
+    slug: null
+  - name: Rosenbombs
+    slug: null
+connected:
+- name: Funeral Diner
+  slug: funeral-diner
+  via:
+  - David Manuel Mello
+  - Matthew Martin Bajda
+- name: iwrotehaikusaboutcannibalisminyouryearbook
+  slug: iwrotehaikusaboutcannibalisminyouryearbook
+  via:
+  - Freddie Ruiz
+- name: Portraits of Past
+  slug: portraits-of-past
+  via:
+  - Matthew Martin Bajda
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/9d2a3bb0-e8d2-412f-9584-5286e11d2ce9
+- label: Wikipedia
+  url: https://de.wikipedia.org/wiki/%E2%80%A6_Who_Calls_So_Loud
+- label: Last.fm
+  url: https://www.last.fm/music/...+Who+Calls+So+Loud
+- label: Discogs
+  url: https://www.discogs.com/artist/1829260-Who-Calls-So-Loud

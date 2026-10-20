@@ -1,0 +1,131 @@
+name: townsquaremassacre
+slug: townsquaremassacre
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/GRlZi1jh5cc/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=GRlZi1jh5cc
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://townsquaremassacre.bandcamp.com
+releases:
+- title: three songs
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0438728042_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://townsquaremassacre.bandcamp.com/album/three-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 427470789
+      track: 3543933636
+  source: https://townsquaremassacre.bandcamp.com/album/three-songs
+  with_links: []
+- title: The short life of a sound
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3891786355_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://townsquaremassacre.bandcamp.com/album/the-short-life-of-a-sound
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2854372167
+      track: 4016806427
+  source: https://townsquaremassacre.bandcamp.com/album/the-short-life-of-a-sound
+  with_links: []
+live:
+- title: TOWNSQUAREMASSACRE - Full Set (Live) - 11/15/2025 - Stoughton, WI
+  url: https://www.youtube.com/watch?v=GRlZi1jh5cc
+  channel: Aaron Miller (WI)
+  kind: full_set
+  year: 2025
+  seconds: 1166
+  views: 97
+  embed:
+    type: youtube
+    video: GRlZi1jh5cc
+- title: townsquaremassacre @ seward cafe 2/28/26
+  url: https://www.youtube.com/watch?v=JBVB9sphK20
+  channel: loudfarter
+  kind: full_set
+  year: 2026
+  seconds: 1550
+  views: 47
+  embed:
+    type: youtube
+    video: JBVB9sphK20
+members:
+- name: Backer Pierce
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Liz Haske
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mario Tschida
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Carson Plugge
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lucas Stephens
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/townsquaremassacre
+- label: Bandcamp
+  url: https://townsquaremassacre.bandcamp.com

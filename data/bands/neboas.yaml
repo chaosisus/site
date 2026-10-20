@@ -1,0 +1,114 @@
+name: Néboas
+slug: neboas
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+- crust
+- post-rock
+country: Spain
+country_code: ES
+city: Vega Baja Del Segura
+region: null
+geo: null
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Otros Claros Del Bosque (2023)'
+periods: null
+description: Néboas is a screamo/neocrust/emopunk band from Vega Baja del Segura (southeast of Spain).
+description_source:
+  label: Bandcamp
+  url: https://neboas.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0016330114_10.jpg
+  width: 1200
+  height: 900
+  page: https://neboas.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://neboas.bandcamp.com
+releases:
+- title: Nieblas
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1683895734_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://neboas.bandcamp.com/album/nieblas-2018
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 735466634
+      track: 3671713883
+  source: https://neboas.bandcamp.com/album/nieblas-2018
+  with_links: []
+- title: Otros Claros Del Bosque
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3055760811_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hombremontana.bandcamp.com/album/hm-023-otros-claros-del-bosque
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2156912653
+      track: 794093268
+  source: https://hombremontana.bandcamp.com/album/hm-023-otros-claros-del-bosque
+  with_links: []
+live:
+- title: Néboas - Bar Ceferino - BCN - 19/04/2019
+  url: https://www.youtube.com/watch?v=LVd07tEd0Bw
+  channel: Sota Terra
+  kind: full_set
+  year: 2019
+  seconds: 1751
+  views: 173
+  embed:
+    type: youtube
+    video: LVd07tEd0Bw
+members:
+- name: Tomás
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: XAbrahamX
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Pedro
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d62039f4-eac1-4d6e-9a10-cca27d0b1a13
+- label: Last.fm
+  url: https://www.last.fm/music/N%C3%A9boas
+- label: Discogs
+  url: https://www.discogs.com/artist/7500875-Néboas
+- label: Bandcamp
+  url: https://neboas.bandcamp.com

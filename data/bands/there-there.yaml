@@ -1,0 +1,87 @@
+name: There, There
+slug: there-there
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Pensacola
+region: Florida
+geo:
+  lat: 30.4213
+  lon: -87.2169
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: To Whom It May Concern (2021)'
+periods: null
+description: There, There is a two-piece skramz/emo band from Pensacola, FL.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/There,+There/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7c027a188102d6094ffce0c867a2129b.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/There,+There
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://there-there.bandcamp.com
+releases:
+- title: To Whom It May Concern
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3100633490_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://there-there.bandcamp.com/album/to-whom-it-may-concern
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 280985099
+      track: 1520902624
+  source: https://there-there.bandcamp.com/album/to-whom-it-may-concern
+  with_links: []
+live:
+- title: There, There - Live at Union Transfer Philadelphia March 28, 2026
+  url: https://www.youtube.com/watch?v=aKq1QruVSqU
+  channel: Joe Edelmann
+  kind: full_set
+  year: 2026
+  seconds: 7657
+  views: 6500
+  embed:
+    type: youtube
+    video: aKq1QruVSqU
+members:
+- name: Josh
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kip
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b2068f35-3f4a-4e0d-a930-d6b5f2db62c8
+- label: Last.fm
+  url: https://www.last.fm/music/There,+There
+- label: Bandcamp
+  url: https://there-there.bandcamp.com

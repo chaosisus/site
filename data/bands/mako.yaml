@@ -1,0 +1,90 @@
+name: Mako
+slug: mako
+aka:
+- MAKO
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Oklahoma City
+region: Oklahoma
+geo:
+  lat: 35.4676
+  lon: -97.5164
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: MAKO (2010)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://makooklahoma.bandcamp.com
+releases:
+- title: MAKO
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4090870522_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://komarovrecords.bandcamp.com/album/mako-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2523848510
+      track: 3393478245
+  source: https://komarovrecords.bandcamp.com/album/mako-7
+  with_links: []
+live: []
+members:
+- name: Alex Barnard
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Steeples
+    slug: steeples
+- name: James Hammontree
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Someplace to Hide
+    slug: someplace-to-hide
+  - name: Steeples
+    slug: steeples
+- name: Nate Levy
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Trey Millward
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Someplace to Hide
+  slug: someplace-to-hide
+  via:
+  - James Hammontree
+- name: Steeples
+  slug: steeples
+  via:
+  - Alex Barnard
+  - James Hammontree
+sources:
+- label: Bandcamp
+  url: https://makooklahoma.bandcamp.com

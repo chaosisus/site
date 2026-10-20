@@ -1,0 +1,99 @@
+name: Belladone
+slug: belladone
+aka: []
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Lyon
+region: null
+geo:
+  lat: 45.7491
+  lon: 4.8479
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: Belladone is a duo from Lyon, France.
+description_source:
+  label: Bandcamp
+  url: https://belladonebelladone.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0004498496_10.jpg
+  width: 1200
+  height: 800
+  page: https://belladonebelladone.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://belladonebelladone.bandcamp.com
+releases:
+- title: Ophiuchus
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0267620296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://belladonebelladone.bandcamp.com/album/ophiuchus-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1885546380
+      track: 1595053410
+  source: https://belladonebelladone.bandcamp.com/album/ophiuchus-2
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Kapytaen
+  cover:
+    url: https://f4.bcbits.com/img/a0684958569_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://belladonebelladone.bandcamp.com/album/split-w-kapytaen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1066378051
+      track: 409421207
+  source: https://belladonebelladone.bandcamp.com/album/split-w-kapytaen
+  with_links:
+  - name: Kapytaen
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Black Knight Satellite
+  cover:
+    url: https://f4.bcbits.com/img/a3252693382_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://belladonebelladone.bandcamp.com/album/split-w-black-knight-satellite
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2678672753
+      track: 3619120242
+  source: https://belladonebelladone.bandcamp.com/album/split-w-black-knight-satellite
+  with_links:
+  - name: Black Knight Satellite
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://belladonebelladone.bandcamp.com

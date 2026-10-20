@@ -1,0 +1,140 @@
+name: Flowers&Shelters
+slug: flowers-and-shelters
+aka:
+- flowers&shelters
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Italy
+country_code: IT
+city: Bolzano
+region: null
+geo:
+  lat: 46.4907
+  lon: 11.3398
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: S.T. / Omonimo (2020)'
+periods: null
+description: flowers&shelters is a 4-piece screamo band from Bolzano, Italy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Flowers&Shelters/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/840875d22237a35486c5ee557c5dfa1c.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Flowers&Shelters
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://flowersandshelters.bandcamp.com
+releases:
+- title: The Withering
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2060469027_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowersandshelters.bandcamp.com/album/the-withering-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1722868203
+      track: 3100243753
+  source: https://flowersandshelters.bandcamp.com/album/the-withering-2
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Radura
+  cover:
+    url: https://f4.bcbits.com/img/a3979519093_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowersandshelters.bandcamp.com/album/split-w-radura
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3457142210
+      track: 1246257469
+  source: https://flowersandshelters.bandcamp.com/album/split-w-radura
+  with_links:
+  - name: Radura
+    slug: radura
+- title: S.T. / Omonimo
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3891430309_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowersandshelters.bandcamp.com/album/s-t-omonimo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 360443088
+      track: 2978330889
+  source: https://flowersandshelters.bandcamp.com/album/s-t-omonimo
+  with_links: []
+live:
+- title: flowers&shelters - live @ Ziggy Club, Torino 08/12/23
+  url: https://www.youtube.com/watch?v=yKdmYtDcUU0
+  channel: Turin Moving Parts
+  kind: full_set
+  year: 2023
+  seconds: 1982
+  views: 280
+  embed:
+    type: youtube
+    video: yKdmYtDcUU0
+members:
+- name: Michele
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Max
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Luciano
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Simone
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Flowers&Shelters
+- label: Discogs
+  url: https://www.discogs.com/artist/6882762-flowersshelters
+- label: Bandcamp
+  url: https://flowersandshelters.bandcamp.com

@@ -1,0 +1,81 @@
+name: Thatcher's 40
+slug: thatcher-s-40
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2014)'
+periods: null
+description: We're a hardcore, screamo, emo violence, punk (whatever you want to call it) band from Minneapolis.
+description_source:
+  label: Bandcamp
+  url: https://thatchers40.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0001143959_10.jpg
+  width: 905
+  height: 1200
+  page: https://thatchers40.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://thatchers40.bandcamp.com
+releases:
+- title: Show me comatose
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2575416830_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thatchers40.bandcamp.com/album/show-me-comatose
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1031680617
+      track: 3086157328
+  source: https://thatchers40.bandcamp.com/album/show-me-comatose
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Buckaroux Banshees
+  cover:
+    url: https://f4.bcbits.com/img/a2362943146_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thatchers40.bandcamp.com/album/buckaroux-banshees-thatchers-40-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3628238148
+      track: 1724042752
+  source: https://thatchers40.bandcamp.com/album/buckaroux-banshees-thatchers-40-split-2
+  with_links:
+  - name: Buckaroux Banshees
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Thatcher%27s+40
+- label: Discogs
+  url: https://www.discogs.com/artist/6364270-Thatchers-40
+- label: Bandcamp
+  url: https://thatchers40.bandcamp.com

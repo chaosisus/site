@@ -1,0 +1,147 @@
+name: Hudsult
+slug: hudsult
+aka:
+- hudsult
+genres:
+- screamo
+tags: []
+country: Denmark
+country_code: DK
+city: Aarhus
+region: null
+geo:
+  lat: 56.1567
+  lon: 10.2108
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Queer screamo/post-hardcore quintet from Aarhus, Denmark.
+description_source:
+  label: Bandcamp
+  url: https://hudsult-aarhus.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0042930185_10.jpg
+  width: 1200
+  height: 1019
+  page: https://hudsult-aarhus.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hudsult-aarhus.bandcamp.com
+releases:
+- title: Tit er jeg glad...
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2222320869_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hudsult-aarhus.bandcamp.com/album/tit-er-jeg-glad
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1287938704
+      track: 4155430869
+  source: https://hudsult-aarhus.bandcamp.com/album/tit-er-jeg-glad
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - och sedan drunknade vi
+  cover:
+    url: https://f4.bcbits.com/img/a3498829735_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ochsedandrunknadevi.bandcamp.com/album/hudsult-och-sedan-drunknade-vi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 671354434
+      track: 1406798101
+  source: https://ochsedandrunknadevi.bandcamp.com/album/hudsult-och-sedan-drunknade-vi
+  with_links:
+  - name: och sedan drunknade vi
+    slug: och-sedan-drunknade-vi
+live:
+- title: hudsult - live @ amok 18/01/25
+  url: https://www.youtube.com/watch?v=vV7gpEH9dXc
+  channel: livevidsaresick
+  kind: full_set
+  year: 2025
+  seconds: 2045
+  views: 296
+  embed:
+    type: youtube
+    video: vV7gpEH9dXc
+- title: hudsult - live @ radar
+  url: https://www.youtube.com/watch?v=PYuC_1SlMCk
+  channel: livevidsaresick
+  kind: full_set
+  year: 2024
+  seconds: 1600
+  views: 455
+  embed:
+    type: youtube
+    video: PYuC_1SlMCk
+- title: Hudsult Live at Smålands Nation 02/05/25
+  url: https://www.youtube.com/watch?v=RUOked_8I9Y
+  channel: kulturiminell
+  kind: full_set
+  year: 2025
+  seconds: 1531
+  views: 91
+  embed:
+    type: youtube
+    video: RUOked_8I9Y
+members:
+- name: Ira Bro Pold
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Diba Khalaj
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Rasmus Rohde
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Gry Steensig
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Thomas Bro Pold
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/16016970-Hudsult
+- label: Bandcamp
+  url: https://hudsult-aarhus.bandcamp.com

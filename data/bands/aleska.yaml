@@ -1,0 +1,149 @@
+name: Aleska
+slug: aleska
+aka:
+- ALESKA
+genres:
+- screamo
+tags:
+- post-hardcore
+country: France
+country_code: FR
+city: Metz
+region: null
+geo:
+  lat: 49.1191
+  lon: 6.1727
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Construire ou détruire (2019)'
+periods: null
+description: Aleska is a screamo/post-hardcore band from Metz, France, including members of dead for a minute, shall not kill and others.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Aleska/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0015244355_10.jpg
+  width: 1200
+  height: 957
+  page: https://aleska.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://aleska.bandcamp.com
+releases:
+- title: The waiting
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2975977806_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aleska.bandcamp.com/album/the-waiting-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 819350517
+      track: 3720372961
+  source: https://aleska.bandcamp.com/album/the-waiting-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Mariesena
+  - Bears
+  cover:
+    url: https://f4.bcbits.com/img/a3757280655_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aleska.bandcamp.com/album/3-way-split-aleska-mariesena-bears
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3640920993
+      track: 2091277994
+  source: https://aleska.bandcamp.com/album/3-way-split-aleska-mariesena-bears
+  with_links:
+  - name: Mariesena
+    slug: mariesena
+  - name: Bears
+    slug: null
+- title: Time is a curse
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1355894292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aleska.bandcamp.com/album/time-is-a-curse-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 798281783
+      track: 2103444804
+  source: https://aleska.bandcamp.com/album/time-is-a-curse-ep
+  with_links: []
+- title: LP
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2970534282_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aleska.bandcamp.com/album/aleska-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 460836904
+      track: 2507861996
+  source: https://aleska.bandcamp.com/album/aleska-lp
+  with_links: []
+- title: Construire ou détruire
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1116312534_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=VaGUFH8r3lI
+    platform: youtube
+    embed:
+      type: youtube
+      video: VaGUFH8r3lI
+  source: https://aleska.bandcamp.com/album/construire-ou-d-truire-lp
+  with_links: []
+live: []
+members:
+- name: Vince
+  id: discogs:3258816
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Strong As Ten
+    slug: null
+  - name: Shall Not Kill
+    slug: null
+  - name: Bud Spencer
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Aleska
+- label: Discogs
+  url: https://www.discogs.com/artist/3853818-Aleska
+- label: Bandcamp
+  url: https://aleska.bandcamp.com

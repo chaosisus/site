@@ -1,0 +1,129 @@
+name: Absent
+slug: absent
+aka:
+- absent
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: York
+region: Pennsylvania
+geo:
+  lat: 39.9626
+  lon: -76.7277
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Amends (2015)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://absent717.bandcamp.com
+releases:
+- title: What I Had & What I've Lost
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1819695585_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://absent717.bandcamp.com/album/what-i-had-what-ive-lost
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4078498546
+      track: 2449561567
+  source: https://absent717.bandcamp.com/album/what-i-had-what-ive-lost
+  with_links: []
+- title: Walking Home Alone
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2729742292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://absent717.bandcamp.com/album/walking-home-alone
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1967955276
+      track: 245877138
+  source: https://absent717.bandcamp.com/album/walking-home-alone
+  with_links: []
+- title: Amends
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3414769116_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://absent717.bandcamp.com/album/amends
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4096645985
+      track: 1957614285
+  source: https://absent717.bandcamp.com/album/amends
+  with_links: []
+live: []
+members:
+- name: Scott
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Shane
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Shad
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Andrew
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Gordon
+  id: null
+  status: former
+  roles:
+  - keyboards
+  years: null
+  also: []
+- name: Dylan
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://absent717.bandcamp.com

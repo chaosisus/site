@@ -1,0 +1,61 @@
+name: Río Bravo
+slug: rio-bravo
+aka: []
+genres:
+- screamo
+tags: []
+country: Spain
+country_code: ES
+city: A Coruña
+region: null
+geo:
+  lat: 43.3713
+  lon: -8.396
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: S/T (2013)'
+periods: null
+description: Río Bravo was a short-lived screamo band from Galicia, Spain. They just released one self-titled EP.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/R%C3%ADo+Bravo/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bce16229d628e91426a5c25ee7da5368.jpg
+  width: 839
+  height: 639
+  page: https://www.last.fm/music/R%C3%ADo+Bravo
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://rioesbravo.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0682944110_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rioesbravo.bandcamp.com/album/s-t-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2381498286
+      track: 3522550430
+  source: https://rioesbravo.bandcamp.com/album/s-t-ep
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b1f9b869-a0bb-46cf-82fc-077cae040edf
+- label: Last.fm
+  url: https://www.last.fm/music/R%C3%ADo+Bravo
+- label: Bandcamp
+  url: https://rioesbravo.bandcamp.com

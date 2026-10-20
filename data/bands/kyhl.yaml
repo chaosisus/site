@@ -1,0 +1,167 @@
+name: KŸHL
+slug: kyhl
+aka:
+- KYHL
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2013
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: nach strich und faden (2023)'
+periods: null
+description: Political skramz from hamburg/hammerstadt.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5077130-KŸHL
+photo:
+  url: https://f4.bcbits.com/img/0038579169_10.jpg
+  width: 1200
+  height: 802
+  page: https://kyhl.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kyhl.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0380137609_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kyhl.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3687104220
+      track: 34249504
+  source: https://kyhl.bandcamp.com/album/s-t
+  with_links: []
+- title: Saus & Braus
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2933662131_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kyhl.bandcamp.com/album/saus-braus
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4104973502
+      track: 4026918508
+  source: https://kyhl.bandcamp.com/album/saus-braus
+  with_links: []
+- title: Drittweltstrauma
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2748017256_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kyhl.bandcamp.com/album/drittweltstrauma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4087929128
+      track: 550623195
+  source: https://kyhl.bandcamp.com/album/drittweltstrauma
+  with_links: []
+- title: nach strich und faden
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2202712703_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/nach-strich-und-faden
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3578825216
+      track: 2842346211
+  source: https://shoverec.bandcamp.com/album/nach-strich-und-faden
+  with_links: []
+live:
+- title: KYHL [Le Désordre C'est Moi Festival | Potsdam 03.09.21]
+  url: https://www.youtube.com/watch?v=Hq1wFffqs_8
+  channel: hasiok records
+  kind: full_set
+  year: 2021
+  seconds: 753
+  views: 221
+  embed:
+    type: youtube
+    video: Hq1wFffqs_8
+members:
+- name: Fine
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Wencke
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Christoph Baudach
+  id: discogs:5572997
+  status: former
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Philip Dziadek
+  id: discogs:5572996
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Saerch
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Freak
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/k%C3%BFhl
+- label: Discogs
+  url: https://www.discogs.com/artist/5077130-KŸHL
+- label: Bandcamp
+  url: https://kyhl.bandcamp.com

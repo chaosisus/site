@@ -1,0 +1,127 @@
+name: Tenants
+slug: tenants
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- noise
+country: United States
+country_code: US
+city: Providence
+region: Rhode Island
+geo:
+  lat: 41.824
+  lon: -71.4128
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Isolationism (2012)'
+periods: null
+description: hailing from Rhode Island, Tenants is a five piece emotional/experimental band.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Tenants/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a570d0a6e4301837cfa6fe420f1a288a.jpg
+  width: 1440
+  height: 1800
+  page: https://www.last.fm/music/Tenants
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://tenantsri.bandcamp.com
+releases:
+- title: Isolationism
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2570811594_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tenantsri.bandcamp.com/album/isolationism
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1770483358
+      track: 2284552300
+  source: https://tenantsri.bandcamp.com/album/isolationism
+  with_links: []
+live: []
+members:
+- name: Matt Tansey
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ryan O'Sullivan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kai Zamora
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dylan Partridge
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Lizzy Callas
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dean
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Jesse
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Greg
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Twan
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Tenants
+- label: Bandcamp
+  url: https://tenantsri.bandcamp.com

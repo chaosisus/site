@@ -1,0 +1,99 @@
+name: Marais
+slug: marais
+aka:
+- MARAIS
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Cologne
+region: null
+geo:
+  lat: 50.9333
+  lon: 6.95
+formed: 2013
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: und ... (2024)'
+periods: null
+description: Screamo/Hardcore band from Cologne, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/926078-Marais
+photo:
+  url: https://i.discogs.com/-pcSYkCFip0inbzsaT-RaUvzOYtdt_u_pe2hU2iCmMQ/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTkyNjA3/OC0xNTE5MzMxOTI5/LTg2MTIuanBlZw.jpeg
+  width: 581
+  height: 599
+  page: https://www.discogs.com/artist/926078-Marais
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://marais.bandcamp.com
+releases:
+- title: MARAIS
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4138712114_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marais.bandcamp.com/album/marais
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2844695999
+      track: 694030870
+  source: https://marais.bandcamp.com/album/marais
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Auszenseiter
+  cover:
+    url: https://f4.bcbits.com/img/a3459717753_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marais.bandcamp.com/album/split-12-with-auszenseiter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 196804778
+      track: 436335970
+  source: https://marais.bandcamp.com/album/split-12-with-auszenseiter
+  with_links:
+  - name: Auszenseiter
+    slug: auszenseiter
+- title: und ...
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3778402639_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marais.bandcamp.com/album/marais-und
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3014285990
+      track: 1745396667
+  source: https://marais.bandcamp.com/album/marais-und
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/926078-Marais
+- label: Bandcamp
+  url: https://marais.bandcamp.com

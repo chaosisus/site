@@ -1,0 +1,79 @@
+name: Barque
+slug: barque
+aka:
+- barque
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: France
+country_code: FR
+city: Lille
+region: null
+geo:
+  lat: 50.6339
+  lon: 3.0551
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: PYRE BUILDERS (2019)'
+periods: null
+description: Barque are a 4-piece neocrust, screamo, dark hardcore band from Lille, France. To date, they have 2 releases; "Coffin Cutters" in 2016 and "Pyre Builders" in 2019.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/barque/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0008231973_10.jpg
+  width: 1200
+  height: 813
+  page: https://barque.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://barque.bandcamp.com
+releases:
+- title: Coffin Cutters
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3263193163_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longrailrecords.bandcamp.com/album/coffin-cutters
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2147914666
+      track: 397408540
+  source: https://longrailrecords.bandcamp.com/album/coffin-cutters
+  with_links: []
+- title: PYRE BUILDERS
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3975621527_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://barque.bandcamp.com/album/pyre-builders
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2326942804
+      track: 1846060937
+  source: https://barque.bandcamp.com/album/pyre-builders
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/barque
+- label: Bandcamp
+  url: https://barque.bandcamp.com

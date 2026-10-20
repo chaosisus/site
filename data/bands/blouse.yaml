@@ -1,0 +1,100 @@
+name: BLOUSE
+slug: blouse
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0032503343_10.jpg
+  width: 993
+  height: 1200
+  page: https://blouse.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://blouse.bandcamp.com
+releases:
+- title: TOLD NOT TO BLOUSE
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0825572091_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blouse.bandcamp.com/album/told-not-to-blouse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 361808445
+      track: 3060947974
+  source: https://blouse.bandcamp.com/album/told-not-to-blouse
+  with_links: []
+live:
+- title: blouse live @ trash bridge 3/29/24
+  url: https://www.youtube.com/watch?v=GpdpNB43ops
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 842
+  views: 2303
+  embed:
+    type: youtube
+    video: GpdpNB43ops
+- title: blouse live @ screamo bbq 12/9/23
+  url: https://www.youtube.com/watch?v=9AD9WrQaCnY
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 944
+  views: 5163
+  embed:
+    type: youtube
+    video: 9AD9WrQaCnY
+members:
+- name: Skunk
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Elliott
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ryan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Brycie
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://blouse.bandcamp.com

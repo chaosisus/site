@@ -1,0 +1,130 @@
+name: Soccer.
+slug: soccer
+aka:
+- SOCCER
+- soccer.
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: (supersadsoccer) is a Japanese screamo band formed in 2021.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/12148705-Soccer
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2675245c753991ad93e65d8994a57bc8.jpg
+  width: 885
+  height: 812
+  page: https://www.last.fm/music/Soccer.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://supersadsoccer.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Sonic Grandmother
+  cover:
+    url: https://i.discogs.com/axf-3xPg1noVLREmkVlzLxZSG9sTvbubpjaIlpIr4Zw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTU5/NTgyLTE3MTQ2MDY5/MjgtMzM1MS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=QHYsCxICZX4
+    platform: youtube
+    embed:
+      type: youtube
+      video: QHYsCxICZX4
+  source: https://www.discogs.com/master/3473860-Soccer-Sonic-Grandmother-Split
+  with_links:
+  - name: Sonic Grandmother
+    slug: null
+- title: Seasons Move Forward
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1547857986_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ungulatestokyo.bandcamp.com/album/ungl-028-soccer-seasons-move-forward
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3741885750
+      track: 2150214168
+  source: https://ungulatestokyo.bandcamp.com/album/ungl-028-soccer-seasons-move-forward
+  with_links: []
+- title: Internet
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1556037706_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/soccer-internet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1203815083
+      track: 101694797
+  source: https://bsdj.bandcamp.com/album/soccer-internet
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Vs Self
+  cover:
+    url: https://i.discogs.com/hjjm-ZrzgpEv7JH-6NWMujnwTT2GQ1-dHR43T-HqMwQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MTE0/MTcyLTE3Njc2NzEw/MjUtOTEwNS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=NMtP4c-Ukio
+    platform: youtube
+    embed:
+      type: youtube
+      video: NMtP4c-Ukio
+  source: https://www.discogs.com/master/4302489-Vs-Self-Soccer-Vs-Self-Soccer
+  with_links:
+  - name: Vs Self
+    slug: vs-self
+live:
+- title: soccer. - Live at Post-Everything Fest, Los Angeles, CA 1/3/2026
+  url: https://www.youtube.com/watch?v=_NwVuxs2CI8
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2026
+  seconds: 1935
+  views: 499
+  embed:
+    type: youtube
+    video: _NwVuxs2CI8
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Soccer.
+- label: Discogs
+  url: https://www.discogs.com/artist/12148705-Soccer
+- label: Bandcamp
+  url: https://supersadsoccer.bandcamp.com

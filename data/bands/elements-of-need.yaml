@@ -1,0 +1,187 @@
+name: Elements of Need
+slug: elements-of-need
+aka:
+- Elements Of Need
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Audubon
+region: Pennsylvania
+geo:
+  lat: 40.1279
+  lon: -75.4318
+formed: 1994
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1995)'
+periods: null
+description: Elements Of Need was a '90s Emo/Hardcore band from Philadelphia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Elements+of+Need/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ceb001a4681f416193e89de95d3d9eb9.jpg
+  width: 522
+  height: 358
+  page: https://www.last.fm/music/Elements+of+Need
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2117425-Elements-Of-Need
+releases:
+- title: Elements Of Need
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/nDrpVec0cM0mvlWtzazFzetohCNoP7h0Q1hklxGwUYE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTkw/NTktMTYyNzEyMTQ0/NC02MjA2LmpwZWc.jpeg
+    width: 600
+    height: 593
+  listen:
+    url: https://www.youtube.com/watch?v=DpdLbs-6EGs
+    platform: youtube
+    embed:
+      type: youtube
+      video: DpdLbs-6EGs
+  source: https://www.discogs.com/release/2999059-Elements-Of-Need-Elements-Of-Need
+  with_links: []
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Frail
+  cover:
+    url: https://i.discogs.com/94mEiP1lZxVvBE8wzD2seX8p_Cx_dAiuxI6T7tq_gWs/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTkw/OTctMTY3NjQxOTkz/My0zODMzLmpwZWc.jpeg
+    width: 600
+    height: 590
+  listen:
+    url: https://www.youtube.com/watch?v=1TaJf8Q-Jj4
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1TaJf8Q-Jj4
+  source: https://www.discogs.com/master/1748978-Elements-Of-Need-Frail-Elements-Of-Need-Frail
+  with_links:
+  - name: Frail
+    slug: null
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Jasemine
+  cover:
+    url: https://i.discogs.com/6cxK9TXKWwmffeUU3coVpZV9COxak6nbvCD7sFooVA4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Nzcz/NDktMTY1NjY0ODMw/OC02NDQxLmpwZWc.jpeg
+    width: 600
+    height: 591
+  listen:
+    url: https://www.youtube.com/watch?v=nWLcaG7FAW0
+    platform: youtube
+    embed:
+      type: youtube
+      video: nWLcaG7FAW0
+  source: https://www.discogs.com/master/3496815-Elements-Of-Need-Jasmine-Elements-Of-Need-Jasmine
+  with_links:
+  - name: Jasemine
+    slug: jasemine
+live:
+- title: Elements of Need Live at U of Arts Philly 10/18/94
+  url: https://www.youtube.com/watch?v=rxrIsc7Bf8w
+  channel: timmorrisvideos
+  kind: full_set
+  year: 1994
+  seconds: 1330
+  views: 2712
+  embed:
+    type: youtube
+    video: rxrIsc7Bf8w
+- title: Elements Of Need - Live at The Chameleon Club 1994
+  url: https://www.youtube.com/watch?v=tm_rg3eKvtk
+  channel: CanadianWasteland
+  kind: full_set
+  year: 1994
+  seconds: 1209
+  views: 178
+  embed:
+    type: youtube
+    video: tm_rg3eKvtk
+- title: Elements of Need - 11.20.94
+  url: https://www.youtube.com/watch?v=hMaB-PZrZBY
+  channel: Paul Havelin
+  kind: full_set
+  year: 1994
+  seconds: 1360
+  views: 211
+  embed:
+    type: youtube
+    video: hMaB-PZrZBY
+members:
+- name: Eric Wareheim
+  id: discogs:1079390
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ink & Dagger
+    slug: null
+  - name: Casey And His Brother
+    slug: null
+  - name: Tim And Eric
+    slug: null
+  - name: Introspect
+    slug: null
+  - name: 12 Tone System
+    slug: null
+  - name: I Am Heaven
+    slug: null
+  - name: Pusswhip Banggang
+    slug: null
+  - name: The Gangplansisteele Quartet
+    slug: null
+- name: Dave Moylan
+  id: discogs:1167527
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: North
+    slug: null
+  - name: The Gangplansisteele Quartet
+    slug: null
+- name: Fred Coldwell
+  id: discogs:2828423
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: My Best Fiend
+    slug: null
+  - name: I Am Heaven
+    slug: null
+- name: Jessica Wareheim
+  id: discogs:5489967
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Gangplansisteele Quartet
+    slug: null
+- name: Paul Havelin
+  id: discogs:15864926
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Introspect
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Elements+of+Need
+- label: Discogs
+  url: https://www.discogs.com/artist/2117425-Elements-Of-Need

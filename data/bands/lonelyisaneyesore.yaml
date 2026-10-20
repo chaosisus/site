@@ -1,0 +1,124 @@
+name: lonelyisaneyesore
+slug: lonelyisaneyesore
+aka:
+- Lonelyisaneyesore
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Boston
+region: Massachusetts
+geo:
+  lat: 42.3584
+  lon: -71.0598
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/37a03cbe0524f6c0b1bd04e0515e02b0.jpg
+  width: 1200
+  height: 897
+  page: https://www.last.fm/music/Lonelyisaneyesore
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lonelyisaneyesore.bandcamp.com
+releases:
+- title: thin skin
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2365482301_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lonelyisaneyesore.bandcamp.com/album/thin-skin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3532213654
+      track: 2909389941
+  source: https://lonelyisaneyesore.bandcamp.com/album/thin-skin
+  with_links: []
+- title: on my last walk home
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2265977715_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vamonosrecords.bandcamp.com/album/on-my-last-walk-home
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3954387504
+      track: 795498437
+  source: https://vamonosrecords.bandcamp.com/album/on-my-last-walk-home
+  with_links: []
+live:
+- title: lonelyisaneyesore - Live at 90 King St, Northampton [2024-01-19]
+  url: https://www.youtube.com/watch?v=wQaEvCqxq7g
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2024
+  seconds: 966
+  views: 106
+  embed:
+    type: youtube
+    video: wQaEvCqxq7g
+- title: Lonelyisaneyesore - Live - October 22nd 2023 - Full Set -
+  url: https://www.youtube.com/watch?v=tkdStfKcK44
+  channel: Montana Media
+  kind: full_set
+  year: 2023
+  seconds: 942
+  views: 245
+  embed:
+    type: youtube
+    video: tkdStfKcK44
+members:
+- name: Justin DeRosa
+  id: discogs:1311352
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: United States
+    slug: null
+  - name: Sometimes Walking, Sometimes Running
+    slug: null
+- name: Charles Kielt
+  id: discogs:17276329
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Justin Kelleher
+  id: discogs:17276332
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lonelyisaneyesore
+- label: Discogs
+  url: https://www.discogs.com/artist/12253027-lonelyisaneyesore
+- label: Bandcamp
+  url: https://lonelyisaneyesore.bandcamp.com

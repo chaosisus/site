@@ -1,0 +1,214 @@
+name: Lickgoldensky
+slug: lickgoldensky
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 1999
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2005
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6cffb51b24cc4ecca20f42123aee744a.jpg
+  width: 1468
+  height: 959
+  page: https://www.last.fm/music/Lickgoldensky
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lickgoldensky.bandcamp.com
+releases:
+- title: Enjoy Terror
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/8VG4K6ZKSqQFO7AGEQ5_SI8E6ODQVcreZYXDjzpV-m4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNjYw/MzgtMTQ2MDIwOTUx/Ny01NzI3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=hQoj5XzH5Xg
+    platform: youtube
+    embed:
+      type: youtube
+      video: hQoj5XzH5Xg
+  source: https://www.discogs.com/release/8366038-Lickgoldensky-Enjoy-Terror
+  with_links: []
+- title: The Beautiful Sounds Of...
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2824467958_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lickgoldensky.bandcamp.com/album/the-beautiful-sounds-of
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1790067151
+      track: 4210859984
+  source: https://lickgoldensky.bandcamp.com/album/the-beautiful-sounds-of
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Hot Cross
+  cover:
+    url: https://f4.bcbits.com/img/a3269628836_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lickgoldensky.bandcamp.com/album/hot-cross-lickgoldensky-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3958532540
+      track: 164706560
+  source: https://lickgoldensky.bandcamp.com/album/hot-cross-lickgoldensky-split
+  with_links:
+  - name: Hot Cross
+    slug: null
+- title: Lickgoldensky
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1102016308_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thearchivistlabel.bandcamp.com/album/lickgoldensky
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 397448263
+      track: 3947712051
+  source: https://thearchivistlabel.bandcamp.com/album/lickgoldensky
+  with_links: []
+live:
+- title: Lickgoldensky live @ All Books Cafe July 2003
+  url: https://www.youtube.com/watch?v=mn-b3FP8LTQ
+  channel: boredelephant
+  kind: full_set
+  year: 2003
+  seconds: 974
+  views: 3090
+  embed:
+    type: youtube
+    video: mn-b3FP8LTQ
+- title: Lickgoldensky Live at the Piss Hole in Newark Delaware 2004
+  url: https://www.youtube.com/watch?v=9MS12D0Bmqo
+  channel: Chris Haug
+  kind: full_set
+  year: 2004
+  seconds: 1147
+  views: 155
+  embed:
+    type: youtube
+    video: 9MS12D0Bmqo
+members:
+- name: Eric McManus
+  id: discogs:681941
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Tornado Of Knives
+    slug: null
+  - name: Kiss It Goodbye
+    slug: null
+  - name: The Glasspack
+    slug: null
+  - name: Lords
+    slug: null
+  - name: Get Fucked
+    slug: null
+  - name: Nixon
+    slug: null
+  - name: Savage Master
+    slug: null
+  - name: Pusher
+    slug: null
+  - name: American Lesions
+    slug: null
+- name: Jamie Getz
+  id: discogs:1484925
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Turmoil
+    slug: null
+  - name: Versoma
+    slug: null
+  - name: Gods And Queens
+    slug: null
+  - name: Outcome
+    slug: null
+  - name: Get Fucked
+    slug: null
+  - name: The Deadly
+    slug: null
+- name: Herb Jowett
+  id: discogs:2169819
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jonathan Hodges
+  id: discogs:2919626
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Turmoil
+    slug: null
+- name: Alexander Lesher
+  id: discogs:3650829
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Get Fucked
+    slug: null
+- name: Harold Estrus Echols
+  id: discogs:2169817
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Drop Anchor
+    slug: null
+  - name: Chine
+    slug: null
+  - name: Imprint
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lickgoldensky
+- label: Discogs
+  url: https://www.discogs.com/artist/1119231-Lickgoldensky
+- label: Bandcamp
+  url: https://lickgoldensky.bandcamp.com

@@ -1,0 +1,70 @@
+{{- $bands := sort (where site.RegularPages "Section" "bands") "Params.name" -}}
+{{- $countries := slice -}}
+{{- range (where $bands "Params.country" "!=" nil).GroupByParam "country" -}}
+  {{- $code := "" }}{{ range .Pages }}{{ with .Params.country_code }}{{ $code = upper . }}{{ end }}{{ end -}}
+  {{- $countries = $countries | append (dict "name" .Key "value" (lower .Key) "code" $code "count" (len .Pages)) -}}
+{{- end -}}
+{{- $countries = sort (sort $countries "value") "count" "desc" -}}
+<main id="catalogue">
+  {{- if $bands }}
+  <button class="filters-toggle" type="button" aria-expanded="false" aria-controls="filters">filters <span class="filters-summary"></span></button>
+  <section class="filters" id="filters" aria-label="filters">
+    <span class="filters-label" id="label-country">country</span>
+    <div class="country">
+      <div class="pills" role="group" aria-labelledby="label-country" id="country-row">
+        <button class="pill" type="button" data-filter="country" data-value="" aria-pressed="true"><span class="l">all countries</span> <span class="n">{{ len $bands }}</span></button>
+        {{- range $countries }}
+        <button class="pill" type="button" data-filter="country" data-value="{{ .value }}" data-code="{{ .code }}" data-count="{{ .count }}" aria-pressed="false"><span class="l">{{ .name }}</span> <span class="n">{{ .count }}</span></button>
+        {{- end }}
+        <button class="pill more" type="button" aria-expanded="false" aria-controls="country-more" hidden>+<span class="more-n">0</span> more</button>
+      </div>
+      <div class="cmore" id="country-more" role="group" aria-label="all countries" hidden>
+        <div class="cmore-top">
+          <label class="vh" for="country-q">filter countries</label>
+          <input id="country-q" type="search" placeholder="type a country" autocomplete="off" spellcheck="false">
+          <button class="cmore-close" type="button">close</button>
+        </div>
+        <div class="regions"></div>
+      </div>
+    </div>
+    <span class="filters-label" id="label-formed">decade</span>
+    <div class="pills" role="group" aria-labelledby="label-formed" aria-describedby="formed-note">
+      <span class="vh" id="formed-note">decade the band formed</span>
+      <button class="pill" type="button" data-filter="formed" data-value="" aria-pressed="true"><span class="l">all</span></button>
+      {{- $decades := slice 1990 2000 2010 2020 }}
+      {{- range $bands }}{{ if eq (partial "band-formation-decade.html" .) 1980 }}{{ $decades = slice 1980 1990 2000 2010 2020 }}{{ break }}{{ end }}{{ end }}
+      {{- range $decades }}
+      {{- $decade := . }}
+      {{- $n := 0 }}{{ range $bands }}{{ if eq (partial "band-formation-decade.html" .) $decade }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+      <button class="pill" type="button" data-filter="formed" data-value="{{ $decade }}" aria-pressed="false"><span class="l">{{ printf "%02ds" (mod $decade 100) }}</span> <span class="n">{{ $n }}</span></button>
+      {{- end }}
+    </div>
+    <span class="filters-label" id="label-status">status</span>
+    <div class="status-row">
+      <div class="pills" role="group" aria-labelledby="label-status">
+        <button class="pill" type="button" data-filter="status" data-value="" aria-pressed="true"><span class="l">all</span></button>
+        {{- range slice "active" "inactive" }}
+        <button class="pill {{ . }}" type="button" data-filter="status" data-value="{{ . }}" aria-pressed="false"><span class="l">{{ . }}</span> <span class="n">{{ len (where $bands "Params.status" .) }}</span></button>
+        {{- end }}
+      </div>
+      <button class="reset" type="button" hidden>clear filters</button>
+    </div>
+    <span class="filters-label" id="label-sort">sort</span>
+    <div class="pills" role="group" aria-labelledby="label-sort">
+      <button class="pill" type="button" data-sort="" aria-pressed="true"><span class="l">popularity</span></button>
+      <button class="pill" type="button" data-sort="az" aria-pressed="false"><span class="l">a–z</span></button>
+      <button class="pill" type="button" data-sort="formed" aria-pressed="false" title="oldest first"><span class="l">formed</span></button>
+    </div>
+  </section>
+  {{- end }}
+  <p class="vh" id="result-count" aria-live="polite"></p>
+  <div class="bands" id="bands" data-index="{{ "search.json" | relURL }}">
+    <div class="list-head" aria-hidden="true"><span></span><span>band</span><span>from</span><span>years</span><span>status</span></div>
+    {{- range $bands }}{{ partial "band-item.html" . }}{{ end }}
+  </div>
+  {{- if $bands }}
+  <p class="empty" id="empty" hidden>nothing matches. <button class="reset" type="button">clear search and filters</button></p>
+  {{- else }}
+  <p class="empty">no bands published yet.</p>
+  {{- end }}
+</main>

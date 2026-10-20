@@ -1,0 +1,117 @@
+name: Onefourthree
+slug: onefourthree
+aka:
+- onefourthree
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Anaheim
+region: California
+geo:
+  lat: 33.8353
+  lon: -117.9145
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: anaheim screamo
+description_source:
+  label: Bandcamp
+  url: https://onefourthree.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0046072699_10.jpg
+  width: 1080
+  height: 810
+  page: https://onefourthree.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://onefourthree.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - plasmahaven
+  cover:
+    url: https://f4.bcbits.com/img/a1300498159_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://onefourthree.bandcamp.com/album/onefourthree-plasmahaven-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3328958735
+      track: 2766483489
+  source: https://onefourthree.bandcamp.com/album/onefourthree-plasmahaven-split
+  with_links:
+  - name: plasmahaven
+    slug: null
+- title: until our lungs collapse
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2454321535_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://onefourthree.bandcamp.com/album/until-our-lungs-collapse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1039553588
+      track: 4209299872
+  source: https://onefourthree.bandcamp.com/album/until-our-lungs-collapse
+  with_links: []
+- title: The Julia Set
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1942213709_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://onefourthree.bandcamp.com/album/the-julia-set
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4241478949
+      track: 4050723439
+  source: https://onefourthree.bandcamp.com/album/the-julia-set
+  with_links: []
+live:
+- title: onefourthree live at Sonido Del Valle 2/22/25
+  url: https://www.youtube.com/watch?v=eN9LeVCA2pg
+  channel: erm derp
+  kind: full_set
+  year: 2025
+  seconds: 904
+  views: 176
+  embed:
+    type: youtube
+    video: eN9LeVCA2pg
+- title: onefourthree live at birthday hoedown 12/21/25
+  url: https://www.youtube.com/watch?v=t8p0J23geVA
+  channel: erm derp
+  kind: full_set
+  year: 2025
+  seconds: 909
+  views: 88
+  embed:
+    type: youtube
+    video: t8p0J23geVA
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Onefourthree
+- label: Bandcamp
+  url: https://onefourthree.bandcamp.com

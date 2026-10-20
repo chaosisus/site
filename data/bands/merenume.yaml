@@ -1,0 +1,76 @@
+name: Merenume
+slug: merenume
+aka: []
+genres:
+- screamo
+tags: []
+country: Finland
+country_code: FI
+city: Turku
+region: null
+geo:
+  lat: 60.4515
+  lon: 22.2687
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: III (2018)'
+periods: null
+description: A Finnish screamo band formed in 2015 previously known as Telekom Basketball.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Merenume/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0007297794_10.jpg
+  width: 1000
+  height: 533
+  page: https://merenume.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://merenume.bandcamp.com
+releases:
+- title: Ja kaihon pisarat
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1353205873_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://merenume.bandcamp.com/album/ja-kaihon-pisarat-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 344057096
+      track: 2505784471
+  source: https://merenume.bandcamp.com/album/ja-kaihon-pisarat-2
+  with_links: []
+- title: III
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3606582818_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://merenume.bandcamp.com/album/iii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2396876203
+      track: 3427193424
+  source: https://merenume.bandcamp.com/album/iii
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Merenume
+- label: Bandcamp
+  url: https://merenume.bandcamp.com

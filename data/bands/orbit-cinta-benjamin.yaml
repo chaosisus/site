@@ -1,0 +1,111 @@
+name: Orbit Cinta Benjamin
+slug: orbit-cinta-benjamin
+aka:
+- ORBITCINTA BENJAMIN
+- Orbitcinta Benjamin
+- orbit cinta benjamin
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2023)'
+periods: null
+description: A screamo band from Kuala Lumpur, Malaysia, Orbit Cinta Benjamin possesses a raw skramz sound of soaring vocals backed by pummeling drums and guitar riffs.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Orbit+Cinta+Benjamin/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7dbd21acfeea42d5aea04f95928e8f4c.jpg
+  width: 600
+  height: 322
+  page: https://www.last.fm/music/Orbit+Cinta+Benjamin/+images/7dbd21acfeea42d5aea04f95928e8f4c
+  credit: Last.fm
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Flirt
+  cover:
+    url: https://f4.bcbits.com/img/a3512908336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://badhealthrecords.bandcamp.com/album/split-orbit-cinta-benjamin-flirt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3662533749
+      track: 1425400687
+  source: https://badhealthrecords.bandcamp.com/album/split-orbit-cinta-benjamin-flirt
+  with_links:
+  - name: Flirt
+    slug: null
+live:
+- title: Orbit Cinta Benjamin Full Set (Piri Reis Ritma Tour 2022) @ Perthlis
+  url: https://www.youtube.com/watch?v=tmoMZbLP4XA
+  channel: abc de
+  kind: full_set
+  year: 2022
+  seconds: 1417
+  views: 569
+  embed:
+    type: youtube
+    video: tmoMZbLP4XA
+members:
+- name: Fadhli
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Faiz
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Falique
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rafique
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Redzwa
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Schloka
+  slug: schloka
+  via:
+  - Ahmad Falique Najmudin
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Orbit+Cinta+Benjamin

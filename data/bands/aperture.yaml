@@ -1,0 +1,127 @@
+name: Aperture
+slug: aperture
+aka:
+- aperture.
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Lewes
+region: Delaware
+geo:
+  lat: 38.7746
+  lon: -75.1393
+formed: 2009
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2010
+description: was a 5 piece screamo band from Lewes, DE (previously Summons to Yomi).
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/aperture./+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/530fdd60ebab4de68b5ef0bc72bbcf52.jpg
+  width: 4000
+  height: 3000
+  page: https://www.last.fm/music/aperture.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://aperturesummonstoyomi.bandcamp.com
+releases:
+- title: Enough Is Enough
+  type: split
+  year: 2010
+  with:
+  - Summons To Yomi
+  cover: null
+  listen:
+    url: https://aperturesummonstoyomi.bandcamp.com/album/enough-is-enough
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1570680278
+  source: https://aperturesummonstoyomi.bandcamp.com/album/enough-is-enough
+  with_links:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
+- title: Epilogue.
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0883830632_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aperturesummonstoyomi.bandcamp.com/album/epilogue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3610273924
+      track: 3412386029
+  source: https://aperturesummonstoyomi.bandcamp.com/album/epilogue
+  with_links: []
+live: []
+members:
+- name: Dylan
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Slater
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jarrett
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Galen
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Sam
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Summons To Yomi
+  slug: summons-to-yomi
+  via:
+  - Slater Clampitt
+  - Jarrett Mcmanus
+  - Dan Maguire
+  - Dylan Murphy
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/aperture.
+- label: Bandcamp
+  url: https://aperturesummonstoyomi.bandcamp.com

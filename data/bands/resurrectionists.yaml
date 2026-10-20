@@ -1,0 +1,313 @@
+name: Resurrectionists
+slug: resurrectionists
+aka:
+- RESURRECTIONISTS
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+country: Germany
+country_code: DE
+city: Münster
+region: null
+geo:
+  lat: 51.9624
+  lon: 7.6257
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2011)'
+periods: null
+description: punk / grindcore / hardcore band from münster, dortmund, etc.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1735834-Resurrectionists
+photo:
+  url: https://i.discogs.com/9uWtUhKMc0sFMg3Sb0zuOxchycGVMQDmf4SVpF5CFHI/rs:fit/g:sm/q:90/h:394/w:525/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3MzU4/MzQtMTI2NzIzNjEz/Ny5qcGVn.jpeg
+  width: 525
+  height: 394
+  page: https://www.discogs.com/artist/1735834-Resurrectionists
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1735834-Resurrectionists
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Merkit
+  cover:
+    url: https://i.discogs.com/ilvQW1vzezlaNb6J-SKVzLSHjcnruglHhFjKt0diF2w/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTcx/NDAtMTU5OTY2MjI5/OC03NDcwLmpwZWc.jpeg
+    width: 591
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=obWAAnlwbew
+    platform: youtube
+    embed:
+      type: youtube
+      video: obWAAnlwbew
+  source: https://www.discogs.com/master/1387946-Merkit-Resurrectionists-Merkit-Resurrectionists
+  with_links:
+  - name: Merkit
+    slug: merkit
+- title: Resurrectionists
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/UJaLVOqQ3xB5V_vTqcIvz9a_Nln9j21L_ha6zfpHj5U/rs:fit/g:sm/q:90/h:591/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDMx/MzgtMTI2OTYwNzI4/Mi5qcGVn.jpeg
+    width: 591
+    height: 591
+  listen:
+    url: https://www.youtube.com/watch?v=l2WHpWT-kSY
+    platform: youtube
+    embed:
+      type: youtube
+      video: l2WHpWT-kSY
+  source: https://www.discogs.com/master/239260-Resurrectionists-Resurrectionists
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Arse Moreira
+  cover:
+    url: https://i.discogs.com/GHDAsYegW4L5ROpPV5RPrGn3Sev3bJQoayrWUqTFOww/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzE3/ODktMTcyNTMwNzU1/MC01NDk0LmpwZWc.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=MsL1FtvoL04
+    platform: youtube
+    embed:
+      type: youtube
+      video: MsL1FtvoL04
+  source: https://www.discogs.com/master/1388804-Resurrectionists-Arse-Moreira-Resurrectionists-Arse-Moreira
+  with_links:
+  - name: Arse Moreira
+    slug: arse-moreira
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Battle Of Wolf 359
+  cover:
+    url: https://i.discogs.com/blLGvdv4LwMGpqrECpnIeTqBpVxyEeeHgNKiF7pULSs/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDMx/NTctMTYxODQzNjI2/Mi0yMDI3LmpwZWc.jpeg
+    width: 596
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=pfT2WyOxaPg
+    platform: youtube
+    embed:
+      type: youtube
+      video: pfT2WyOxaPg
+  source: https://www.discogs.com/master/1191454-Resurrectionists-Battle-Of-Wolf-359-Resurrectionists-Battle-Of-Wolf-359
+  with_links:
+  - name: Battle Of Wolf 359
+    slug: battle-of-wolf-359
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - LICH
+  cover:
+    url: https://f4.bcbits.com/img/a0849540726_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vendetta-records.bandcamp.com/album/split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2918337075
+      track: 2191867817
+  source: https://vendetta-records.bandcamp.com/album/split-2
+  with_links:
+  - name: LICH
+    slug: lich
+live:
+- title: Resurrectionists Live in the Attic. Sept 5, 2020
+  url: https://www.youtube.com/watch?v=htLnfvwAsAc
+  channel: Resurrectionists MKE
+  kind: full_set
+  year: 2020
+  seconds: 1486
+  views: 617
+  embed:
+    type: youtube
+    video: htLnfvwAsAc
+- title: Resurrectionists - Live at X-Ray Arcade (Cudahy, WI) - November 12th, 2021
+  url: https://www.youtube.com/watch?v=jGgooWckJQ4
+  channel: X-Ray Arcade Presents
+  kind: full_set
+  year: 2021
+  seconds: 2399
+  views: 137
+  embed:
+    type: youtube
+    video: jGgooWckJQ4
+- title: Resurrectionists [FULL SET] Live at Hen House, Buffalo, NY, May 17, 2026
+  url: https://www.youtube.com/watch?v=iNofFd1gggY
+  channel: lakeeriemonster
+  kind: full_set
+  year: 2026
+  seconds: 1834
+  views: 52
+  embed:
+    type: youtube
+    video: iNofFd1gggY
+members:
+- name: Sabine Ulbrich
+  id: discogs:1531789
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: Singaia
+    slug: singaia
+  - name: Houses In Texas
+    slug: null
+  - name: Borigor
+    slug: null
+  - name: Profanation
+    slug: null
+  - name: Avengers Of Blood
+    slug: null
+  - name: Aureole Of Ash
+    slug: null
+- name: Lars Ulbrich
+  id: discogs:1531793
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+  - name: Saligia
+    slug: saligia
+  - name: Singaia
+    slug: singaia
+  - name: Republic of Dreams
+    slug: republic-of-dreams
+  - name: Houses In Texas
+    slug: null
+  - name: Cheerleaders Of The Apocalypse
+    slug: null
+  - name: Borigor
+    slug: null
+  - name: Extreme Disgorge
+    slug: null
+  - name: Profanation
+    slug: null
+  - name: Avengers Of Blood
+    slug: null
+  - name: Bambule
+    slug: null
+- name: Björn Rave
+  id: discogs:1649108
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Ding Dong Dead
+    slug: ding-dong-dead
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+  - name: Houses In Texas
+    slug: null
+  - name: Extreme Disgorge
+    slug: null
+  - name: Why We Joined Death
+    slug: null
+- name: Hannes Marks
+  id: discogs:1690576
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: A Fine Boat, That Coffin!
+    slug: a-fine-boat-that-coffin
+  - name: Calling Gina Clark
+    slug: calling-gina-clark
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+- name: Jojo
+  id: discogs:1735833
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ding Dong Dead
+    slug: ding-dong-dead
+  - name: Lentic Waters
+    slug: lentic-waters
+- name: Nils Jasper
+  id: discogs:2089646
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Saligia
+    slug: saligia
+  - name: Vorwärts Schöner Weltenkotzer
+    slug: null
+connected:
+- name: The Apoplexy Twist Orchestra
+  slug: the-apoplexy-twist-orchestra
+  via:
+  - Lars Ulbrich
+  - Björn Rave
+  - Hannes Marks
+- name: Arsen aka König der Monster
+  slug: arsen-aka-konig-der-monster
+  via:
+  - Sabine Ulbrich
+  - Lars Ulbrich
+- name: Ding Dong Dead
+  slug: ding-dong-dead
+  via:
+  - Björn Rave
+  - Jojo
+- name: Saligia
+  slug: saligia
+  via:
+  - Lars Ulbrich
+  - Nils Jasper
+- name: Singaia
+  slug: singaia
+  via:
+  - Sabine Ulbrich
+  - Lars Ulbrich
+- name: A Fine Boat, That Coffin!
+  slug: a-fine-boat-that-coffin
+  via:
+  - Hannes Marks
+- name: Calling Gina Clark
+  slug: calling-gina-clark
+  via:
+  - Hannes Marks
+- name: Lentic Waters
+  slug: lentic-waters
+  via:
+  - Jojo
+- name: Republic of Dreams
+  slug: republic-of-dreams
+  via:
+  - Lars Ulbrich
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1735834-Resurrectionists

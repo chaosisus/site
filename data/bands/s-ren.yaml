@@ -1,0 +1,92 @@
+name: Søren
+slug: s-ren
+aka:
+- SØREN
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Kingdom (2019)'
+periods: null
+description: Long Island Screamo
+description_source:
+  label: Bandcamp
+  url: https://sorenli.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0015173970_10.jpg
+  width: 1200
+  height: 799
+  page: https://sorenli.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sorenli.bandcamp.com
+releases:
+- title: Kingdom
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3402059239_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mourningrecords.bandcamp.com/album/kingdom-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3553770107
+      track: 3156347188
+  source: https://mourningrecords.bandcamp.com/album/kingdom-2
+  with_links: []
+live: []
+members:
+- name: Daniel Lukach
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Matty Poulos
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Nick Cassero
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tim Serr
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tom Lavecchia
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://sorenli.bandcamp.com

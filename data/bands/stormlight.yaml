@@ -1,0 +1,167 @@
+name: Stormlight
+slug: stormlight
+aka:
+- STORMLIGHT
+- StormLight
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: La Verne
+region: California
+geo:
+  lat: 34.1008
+  lon: -117.7678
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Mandatory Vacation (2021)'
+periods: null
+description: Stormlight is a screamo/post-hardcore duo, featuring Sean of Loma Prieta, Mare Island, Elle, Ysidro and Erik of Lord Snow and Lautrec.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/StormLight/+wiki
+photo:
+  url: https://i.ytimg.com/vi/C0DjkfNf-P8/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=C0DjkfNf-P8
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://stormlight.bandcamp.com
+releases:
+- title: Colorblind
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0100034610_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stormlight.bandcamp.com/album/colorblind-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4074544078
+      track: 856493656
+  source: https://stormlight.bandcamp.com/album/colorblind-ep
+  with_links: []
+- title: Natoma
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0373872458_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/natoma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1019815257
+      track: 1593334371
+  source: https://zegemabeachrecords.bandcamp.com/album/natoma
+  with_links: []
+- title: Mandatory Vacation
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0365318556_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stormlight.bandcamp.com/album/mandatory-vacation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3017302414
+      track: 3931082970
+  source: https://stormlight.bandcamp.com/album/mandatory-vacation
+  with_links: []
+live:
+- title: Stormlight Live at Malone's
+  url: https://www.youtube.com/watch?v=C0DjkfNf-P8
+  channel: Stormlight Official
+  kind: full_set
+  year: 2016
+  seconds: 1011
+  views: 408
+  embed:
+    type: youtube
+    video: C0DjkfNf-P8
+members:
+- name: Sean Leary
+  id: discogs:2014543
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Jeromes Dream
+    slug: jeromes-dream
+  - name: Loma Prieta
+    slug: loma-prieta
+  - name: Beau Navire
+    slug: beau-navire
+  - name: Elle
+    slug: elle
+  - name: Mare Island
+    slug: null
+- name: Erik Anderson
+  id: discogs:8229940
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Suffix
+    slug: suffix
+  - name: Lord Snow
+    slug: lord-snow
+  - name: inosuke
+    slug: inosuke
+  - name: Lautrec
+    slug: null
+connected:
+- name: Beau Navire
+  slug: beau-navire
+  via:
+  - Sean Leary
+- name: Elle
+  slug: elle
+  via:
+  - Sean Leary
+- name: inosuke
+  slug: inosuke
+  via:
+  - Erik Anderson
+- name: Jeromes Dream
+  slug: jeromes-dream
+  via:
+  - Sean Leary
+- name: Loma Prieta
+  slug: loma-prieta
+  via:
+  - Sean Leary
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Erik Anderson
+- name: Suffix
+  slug: suffix
+  via:
+  - Erik Anderson
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/StormLight
+- label: Discogs
+  url: https://www.discogs.com/artist/8143060-Stormlight
+- label: Bandcamp
+  url: https://stormlight.bandcamp.com

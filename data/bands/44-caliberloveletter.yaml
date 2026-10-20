@@ -1,0 +1,122 @@
+name: 44.caliberloveletter
+slug: 44-caliberloveletter
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2017
+  - 2021
+- - 2024
+  - null
+description: 44.caliberloveletter isa screamo band from Stockholm (which later relocated to Malmö) which formed on the fall of 2017. They released their well awaited debut album "a hedgehog's dilemma" on 2020. 44.caliberloveletter broke up the 4th of october 2021. They later reunited in 2024 and have since started writing new music.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/44.caliberloveletter/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c367b06c7486890ac8aac9b7f830a990.jpg
+  width: 2048
+  height: 1605
+  page: https://www.last.fm/music/44.caliberloveletter
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://44caliberloveletter.bandcamp.com
+releases:
+- title: a hedgehog's dilemma
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2725029777_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/a-hedgehogs-dilemma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1964760712
+      track: 567445825
+  source: https://larry187.bandcamp.com/album/a-hedgehogs-dilemma
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - LETTERBOMBS
+  - mis sueños son de tu adiós
+  cover:
+    url: https://f4.bcbits.com/img/a3267329467_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/3-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 217528010
+      track: 1857303536
+  source: https://larry187.bandcamp.com/album/3-way-split
+  with_links:
+  - name: LETTERBOMBS
+    slug: letterbombs
+  - name: mis sueños son de tu adiós
+    slug: mis-suenos-son-de-tu-adios
+live: []
+members:
+- name: Camilo Cisternas
+  id: discogs:8054143
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Yamcha
+    slug: null
+- name: Erik Nelsson
+  id: discogs:8054144
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Bleachdrinker
+    slug: null
+  - name: Calcinado
+    slug: null
+- name: Evelyn Cisternas
+  id: discogs:8054145
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Yamcha
+    slug: null
+  - name: Kampsport
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fda1b5d2-ac86-4130-bf10-ddd6c17f6e17
+- label: Last.fm
+  url: https://www.last.fm/music/44.caliberloveletter
+- label: Discogs
+  url: https://www.discogs.com/artist/8526021-44caliberloveletter
+- label: Bandcamp
+  url: https://44caliberloveletter.bandcamp.com

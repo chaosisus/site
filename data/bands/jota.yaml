@@ -1,0 +1,58 @@
+name: JOTA
+slug: jota
+aka:
+- Jota
+genres:
+- screamo
+tags:
+- crust
+country: Germany
+country_code: DE
+city: Halle (Saale)
+region: null
+geo:
+  lat: 51.4816
+  lon: 11.9795
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Jota is screamo / post-hardcore band from Halle (Saale), Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Jota/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031936426_10.jpg
+  width: 1200
+  height: 800
+  page: https://jota-band.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://jota-band.bandcamp.com
+releases:
+- title: Cold Haven
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3988318359_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/cold-haven
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2056833960
+      track: 2607848543
+  source: https://tombtreetapes.bandcamp.com/album/cold-haven
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://jota-band.bandcamp.com

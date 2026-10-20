@@ -1,0 +1,222 @@
+name: Obroa-Skai
+slug: obroa-skai
+aka:
+- OBROA SKAI
+- OBROA-SKAI
+- Obroa-skai
+genres:
+- screamo
+tags:
+- emo
+- noise
+country: Canada
+country_code: CA
+city: Edmonton
+region: Alberta
+geo:
+  lat: 53.5501
+  lon: -113.4687
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Science Progresses One Funeral at a Time (2023)'
+periods: null
+description: OBROA-SKAI is a screamo/harsh noise band from Edmonton, Canada.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Obroa-Skai/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0034109071_10.jpg
+  width: 960
+  height: 1200
+  page: https://obroa-skai.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://obroa-skai.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2164861976_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aughtvoid.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2141620490
+      track: 144408556
+  source: https://aughtvoid.bandcamp.com/album/s-t
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - YSIDRO
+  cover:
+    url: https://f4.bcbits.com/img/a1516238417_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://obroa-skai.bandcamp.com/album/split-w-ysidro
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2530406835
+      track: 3684927519
+  source: https://obroa-skai.bandcamp.com/album/split-w-ysidro
+  with_links:
+  - name: YSIDRO
+    slug: null
+- title: The Cold Promise Of Uncertainty
+  type: split
+  year: 2020
+  with:
+  - 소나기
+  - Indisposed
+  - Coma Regalia
+  cover:
+    url: https://i.discogs.com/FPaDzCMzyUefPp-eAxa3fznCmDK1snWhzenIf8UTfyw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzAy/Mjk4LTE1ODk0MzU1/NTMtNjY0Ny5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=PNQWaW05CR0
+    platform: youtube
+    embed:
+      type: youtube
+      video: PNQWaW05CR0
+  source: https://www.discogs.com/release/15302298-소나기-Obroa-Skai-Indisposed-2-Coma-Regalia-The-Cold-Promise-Of-Uncertainty
+  with_links:
+  - name: 소나기
+    slug: null
+  - name: Indisposed
+    slug: indisposed
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Science Progresses One Funeral at a Time
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2502179722_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/science-progresses-one-funeral-at-a-time
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1542748952
+      track: 3622445254
+  source: https://zegemabeachrecords.bandcamp.com/album/science-progresses-one-funeral-at-a-time
+  with_links: []
+live:
+- title: OBROA-SKAI - New Friends Fest 2022
+  url: https://www.youtube.com/watch?v=HNRbNWIbCK4
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2022
+  seconds: 1640
+  views: 591
+  embed:
+    type: youtube
+    video: HNRbNWIbCK4
+- title: OBROA-SKAI - Bridgeland Riverside Community Association 05/13/2022
+  url: https://www.youtube.com/watch?v=plE1kAnG1f8
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2022
+  seconds: 1142
+  views: 301
+  embed:
+    type: youtube
+    video: plE1kAnG1f8
+- title: ZBR Fest 2019 Day 3 - 8 OBROA-SKAI - 1
+  url: https://www.youtube.com/watch?v=OGb3Wa_q2Lc
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2019
+  seconds: 235
+  views: 17
+  embed:
+    type: youtube
+    video: OGb3Wa_q2Lc
+- title: ZBR Fest 2019 Day 3 - 11 OBROA-SKAI - 4
+  url: https://www.youtube.com/watch?v=uAM3zhXlsTM
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2019
+  seconds: 194
+  views: 11
+  embed:
+    type: youtube
+    video: uAM3zhXlsTM
+members:
+- name: Chris Djuric
+  id: discogs:361342
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Durell Smith
+  id: discogs:2344120
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Mahria
+    slug: mahria
+  - name: Cope
+    slug: null
+  - name: Cygnus
+    slug: null
+  - name: Daydreaming
+    slug: null
+  - name: Falsehood
+    slug: null
+  - name: Anthrodynia
+    slug: null
+- name: Cory Lewis
+  id: discogs:4618237
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - synthesizer
+  years: null
+  also:
+  - name: Rayleigh
+    slug: rayleigh
+- name: Amy Kemp
+  id: discogs:7660011
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+connected:
+- name: Mahria
+  slug: mahria
+  via:
+  - DURELL SMITH
+  - Durell Smith
+- name: Rayleigh
+  slug: rayleigh
+  via:
+  - Cory Lewis
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Obroa-Skai
+- label: Discogs
+  url: https://www.discogs.com/artist/7660010-Obroa-Skai
+- label: Bandcamp
+  url: https://obroa-skai.bandcamp.com

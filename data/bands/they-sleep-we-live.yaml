@@ -1,0 +1,148 @@
+name: They Sleep We Live
+slug: they-sleep-we-live
+aka:
+- THEY SLEEP WE LIVE
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Germany
+country_code: DE
+city: Bremen
+region: null
+geo:
+  lat: 53.0758
+  lon: 8.8072
+formed: 2014
+formed_basis: source
+ended: 2017
+status: inactive
+status_basis: source
+periods:
+- - 2014
+  - 2017
+description: They Sleep We Live was a Collective. Founded in August 2014 - split up early 2017, the motivation of this project was initially to write a couple of songs in the spirit of the 90’s screamo-era and play them for joy and passion without knowing where this is going. Mixing their own musical origins with current influences of different directions this band is trying to create a unique sound.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4969775-They-Sleep-We-Live
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b8af2d1e1fb2bc558f3db4ad1b75a6e9.jpg
+  width: 1024
+  height: 681
+  page: https://www.last.fm/music/They+Sleep+We+Live
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://theysleepwelive2014.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Vi Som Älskade Varandra Så Mycket
+  - Zegema Beach Records
+  cover:
+    url: https://f4.bcbits.com/img/a3385785296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/vi-som-lskade-varandra-s-mycket-they-sleep-we-live-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1413450897
+      track: 2243289725
+  source: https://www.discogs.com/release/8322978-Vi-Som-Älskade-Varandra-Så-Mycket-They-Sleep-We-Live-A-Split-7-Inch
+  with_links:
+  - name: Vi Som Älskade Varandra Så Mycket
+    slug: vi-som-alskade-varandra-sa-mycket
+  - name: Zegema Beach Records
+    slug: null
+- title: Escaping the measures of time
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1457504982_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/escaping-the-measures-of-time
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2555946980
+      track: 1317616320
+  source: https://framecoderecords.bandcamp.com/album/escaping-the-measures-of-time-2
+  with_links: []
+live: []
+members:
+- name: Dirk
+  id: discogs:1339052
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Only for the Sake of Aching
+    slug: only-for-the-sake-of-aching
+  - name: black everest
+    slug: black-everest
+- name: Fabian Schulz
+  id: discogs:4577721
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Reasonist
+    slug: null
+- name: Nico Beqović
+  id: discogs:5646318
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Manku Kapak
+    slug: null
+  - name: Mira
+    slug: null
+  - name: Fljora
+    slug: null
+  - name: We Are On Fire
+    slug: null
+- name: Jens Niehoff
+  id: discogs:7571924
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Only for the Sake of Aching
+    slug: only-for-the-sake-of-aching
+  - name: black everest
+    slug: black-everest
+  - name: BRUECKEN
+    slug: null
+connected:
+- name: black everest
+  slug: black-everest
+  via:
+  - Dirk
+  - Jens Niehoff
+- name: Only for the Sake of Aching
+  slug: only-for-the-sake-of-aching
+  via:
+  - Dirk
+  - Jens Niehoff
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/They+Sleep+We+Live
+- label: Discogs
+  url: https://www.discogs.com/artist/4969775-They-Sleep-We-Live
+- label: Bandcamp
+  url: https://theysleepwelive2014.bandcamp.com

@@ -1,0 +1,190 @@
+name: I Hate Sex
+slug: i-hate-sex
+aka:
+- i hate sex
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Edmonton
+region: Alberta
+geo:
+  lat: 53.5501
+  lon: -113.4687
+formed: 2015
+formed_basis: source
+ended: 2018
+status: inactive
+status_basis: source
+periods:
+- - 2015
+  - 2018
+description: I Hate Sex was a four-piece screamo band from Edmonton, Alberta, Canada. Since their inception in early 2015, I Hate Sex have released an EP titled Circle Thinking, along with three splits with international and local bands and their debut LP, World of Grief, in 2017. They have played many local, national and international shows including a Japanese and European tour.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/I+Hate+Sex/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0018478178_10.jpg
+  width: 552
+  height: 587
+  page: https://ihatesex.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ihatesex.bandcamp.com
+releases:
+- title: Circle Thinking
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0183932168_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pintsizedcollectiverecords.bandcamp.com/album/circle-thinking
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1927340625
+      track: 1910371860
+  source: https://pintsizedcollectiverecords.bandcamp.com/album/circle-thinking
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Low Level
+  cover:
+    url: https://f4.bcbits.com/img/a2500676395_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihatesex.bandcamp.com/album/split-tape-w-low-level
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1553195244
+      track: 3484660989
+  source: https://ihatesex.bandcamp.com/album/split-tape-w-low-level
+  with_links:
+  - name: Low Level
+    slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Algae Bloom
+  - Black Knight Satellite
+  cover:
+    url: https://f4.bcbits.com/img/a0220993310_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihatesex.bandcamp.com/album/i-hate-sex-algae-bloom-black-knight-satellite-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1961134133
+  source: https://ihatesex.bandcamp.com/album/i-hate-sex-algae-bloom-black-knight-satellite-split
+  with_links:
+  - name: Algae Bloom
+    slug: algae-bloom
+  - name: Black Knight Satellite
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - thisismenotthinkingofyou
+  - Yotsuya Kaidan
+  - Ghostlate
+  - Healing Powers
+  cover:
+    url: https://f4.bcbits.com/img/a2813650480_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihatesex.bandcamp.com/album/i-hate-sex-thisismenotthinkingofyou-yotsuya-kaidan-ghostlate-healing-powers-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 732871777
+  source: https://ihatesex.bandcamp.com/album/i-hate-sex-thisismenotthinkingofyou-yotsuya-kaidan-ghostlate-healing-powers-split
+  with_links:
+  - name: thisismenotthinkingofyou
+    slug: thisismenotthinkingofyou
+  - name: Yotsuya Kaidan
+    slug: yotsuya-kaidan
+  - name: Ghostlate
+    slug: null
+  - name: Healing Powers
+    slug: healing-powers
+- title: World of Grief
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3550311626_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daycrush.bandcamp.com/album/world-of-grief
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1018716971
+      track: 1666813449
+  source: https://daycrush.bandcamp.com/album/world-of-grief
+  with_links: []
+live: []
+members:
+- name: Nicole Boychuk
+  id: discogs:5022862
+  status: current
+  roles:
+  - vocals
+  years: '2015'
+  also: []
+- name: Ashton Burns
+  id: discogs:5669290
+  status: current
+  roles:
+  - guitar
+  years: 2015, 2018
+  also: []
+- name: Matt Wayne
+  id: discogs:6136978
+  status: current
+  roles:
+  - bass
+  years: 2015, 2016, 2018
+  also: []
+- name: Byron Mayer
+  id: discogs:4495128
+  status: former
+  roles:
+  - drums
+  years: '2015'
+  also:
+  - name: Time's Tide
+    slug: null
+  - name: A Mourning Star
+    slug: null
+  - name: Place Of Refuge
+    slug: null
+  - name: Unmoved
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/12261a7d-4a2f-434c-be1e-33593c420e1b
+- label: Last.fm
+  url: https://www.last.fm/music/I+Hate+Sex
+- label: Discogs
+  url: https://www.discogs.com/artist/4476370-I-Hate-Sex
+- label: Bandcamp
+  url: https://ihatesex.bandcamp.com

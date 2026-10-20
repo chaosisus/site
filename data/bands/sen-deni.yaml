@@ -1,0 +1,143 @@
+name: Sen Deni
+slug: sen-deni
+aka:
+- sen deni
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+- emo
+country: Belarus
+country_code: BY
+city: Minsk
+region: null
+geo:
+  lat: 53.9002
+  lon: 27.5665
+formed: 2008
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: secret of the sea (2012)'
+periods: null
+description: Belarusian young screamo band from Minsk, founded in 2008.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Sen+Deni/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/66ad36e1c9364f828b861566ff34c4a2.jpg
+  width: 604
+  height: 403
+  page: https://www.last.fm/music/Sen+Deni/+images/66ad36e1c9364f828b861566ff34c4a2
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sendeni.bandcamp.com
+releases:
+- title: no more
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4071671051_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sendeni.bandcamp.com/album/no-more
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3739125100
+      track: 2460709264
+  source: https://sendeni.bandcamp.com/album/no-more
+  with_links: []
+- title: письма
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1163919473_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sendeni.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1901008993
+      track: 4025614964
+  source: https://sendeni.bandcamp.com/album/-
+  with_links: []
+- title: secret of the sea
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2045936162_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sendeni.bandcamp.com/album/secret-of-the-sea
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1600457563
+      track: 2298657864
+  source: https://sendeni.bandcamp.com/album/secret-of-the-sea
+  with_links: []
+live:
+- title: Sen Deni - 2014.09.06 - live @ Troyka fest.
+  url: https://www.youtube.com/watch?v=0fbTtdN3Hvc
+  channel: Антон Родионов
+  kind: full_set
+  year: 2014
+  seconds: 1528
+  views: 1016
+  embed:
+    type: youtube
+    video: 0fbTtdN3Hvc
+members:
+- name: Jan
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Victor
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Stas
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Andrew
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sen+Deni
+- label: Bandcamp
+  url: https://sendeni.bandcamp.com

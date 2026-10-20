@@ -1,0 +1,130 @@
+name: NEW RUINS
+slug: new-ruins
+aka:
+- New Ruins
+- new ruins
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Halifax Regional Municipality
+region: Nova Scotia
+geo: null
+formed: 2018
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: haliXkaliV2 (2018)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0013461051_10.jpg
+  width: 960
+  height: 960
+  page: https://newruinshfx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://newruinshfx.bandcamp.com
+releases:
+- title: haliXkaliV2
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2194533297_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://newruinshfx.bandcamp.com/album/halixkaliv2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2673562414
+      track: 2570389644
+  source: https://newruinshfx.bandcamp.com/album/halixkaliv2
+  with_links: []
+- title: NEW RUINS
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1844008585_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://newruinshfx.bandcamp.com/album/new-ruins
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 987500768
+      track: 2466597637
+  source: https://newruinshfx.bandcamp.com/album/new-ruins
+  with_links: []
+live: []
+members:
+- name: Yousef Mousavi
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lucas FG
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Alex Moore
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: FRAIL HANDS
+    slug: frail-hands
+- name: Nick Jones
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Taylor Jewell
+  id: null
+  status: current
+  roles:
+  - guitar
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Zach Rosenblatt
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Timmy Moreno
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected:
+- name: FRAIL HANDS
+  slug: frail-hands
+  via:
+  - Alex Moore
+sources:
+- label: Bandcamp
+  url: https://newruinshfx.bandcamp.com

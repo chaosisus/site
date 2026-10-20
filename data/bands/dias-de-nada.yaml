@@ -1,0 +1,99 @@
+name: Días de nada
+slug: dias-de-nada
+aka:
+- Días de Nada
+genres:
+- screamo
+tags:
+- post-hardcore
+- shoegaze
+country: Mexico
+country_code: MX
+city: Puebla
+region: null
+geo:
+  lat: 19.0478
+  lon: -98.2072
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0042396959_10.jpg
+  width: 900
+  height: 1200
+  page: https://diasdenadamx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://diasdenadamx.bandcamp.com
+releases:
+- title: Dograss
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2996885017_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diasdenadamx.bandcamp.com/album/dograss
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3338455278
+      track: 2386966075
+  source: https://diasdenadamx.bandcamp.com/album/dograss
+  with_links: []
+- title: Los Últimos Días del Mar
+  type: split
+  year: 2026
+  with:
+  - Mar de Árboles
+  cover:
+    url: https://f4.bcbits.com/img/a2414491865_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diasdenadamx.bandcamp.com/album/split-los-ltimos-d-as-del-mar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2096466424
+      track: 1264514015
+  source: https://diasdenadamx.bandcamp.com/album/split-los-ltimos-d-as-del-mar
+  with_links:
+  - name: Mar de Árboles
+    slug: null
+live: []
+members:
+- name: Alex
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Corey
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Queto
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/D%C3%ADas+de+nada
+- label: Bandcamp
+  url: https://diasdenadamx.bandcamp.com

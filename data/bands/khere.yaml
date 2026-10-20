@@ -1,0 +1,119 @@
+name: KHERE
+slug: khere
+aka:
+- Khere
+genres:
+- screamo
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Arezzo
+region: null
+geo:
+  lat: 43.4628
+  lon: 11.8807
+formed: 2007
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2007)'
+periods: null
+description: Khere is a screamo band from Arezzo, Italy.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1949299-Khere
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/78168358b11c4da59ea45b40782df8c7.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Khere/+images/78168358b11c4da59ea45b40782df8c7
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1949299-Khere
+releases:
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Antithesis
+  cover:
+    url: https://i.discogs.com/UDu2XMHW5dUmSWGK5gQGE8Davq8pZ3ZUwWF9qbaDRqc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzQy/MzctMTI5NDI2MzE4/Mi5qcGVn.jpeg
+    width: 400
+    height: 400
+  listen:
+    url: https://www.youtube.com/watch?v=8Xm37rTP-O4
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8Xm37rTP-O4
+  source: https://www.discogs.com/release/2634237-Antithesis-6-Khere-Antithesis-Khere
+  with_links:
+  - name: Antithesis
+    slug: null
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Her Breath On Glass
+  cover:
+    url: https://i.discogs.com/3iwL8b8MzmVXfCvs6Yf-3ircuuX4PFnedrhiQNS8PK4/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTM0/NTctMTMxNTQwOTEz/Ny5qcGVn.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=LKCJl8G3gPw
+    platform: youtube
+    embed:
+      type: youtube
+      video: LKCJl8G3gPw
+  source: https://www.discogs.com/master/367186-Her-Breath-On-Glass-Khere-Her-Breath-On-Glass-Khere
+  with_links:
+  - name: Her Breath On Glass
+    slug: her-breath-on-glass
+- title: Khere
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/Qd-OOhj5uzwJRT_HFCct-eda5E4diTHrT0yLuiJ3hk0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjU1/OTEtMTQzMjYzMTEy/MS0yMDc5LmpwZWc.jpeg
+    width: 600
+    height: 592
+  listen:
+    url: https://www.youtube.com/watch?v=nBSaWCoWjdE
+    platform: youtube
+    embed:
+      type: youtube
+      video: nBSaWCoWjdE
+  source: https://www.discogs.com/master/622007-Khere-Khere
+  with_links: []
+live: []
+members:
+- name: Andrea Console
+  id: discogs:2261389
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Raein
+    slug: raein
+- name: Riccardo Bresciani
+  id: discogs:12739547
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Raein
+    slug: raein
+connected:
+- name: Raein
+  slug: raein
+  via:
+  - Andrea Console
+  - Riccardo Bresciani
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Khere
+- label: Discogs
+  url: https://www.discogs.com/artist/1949299-Khere

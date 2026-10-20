@@ -1,0 +1,337 @@
+name: City of Caterpillar
+slug: city-of-caterpillar
+aka:
+- City Of Caterpillar
+- City of caterpillar
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+- post-rock
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2000
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2000
+  - 2003
+- - 2016
+  - null
+description: City of Caterpillar is an American post-hardcore band from Richmond, Virginia, formed in 2000. They have released a split with Pg. 99, two studio albums, and a full-length compilation of demos and live tracks. Their songs, some of which are over 10 minutes long, are often characterized by melodic post-rock passages building up into chaotic outbursts.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/City_of_Caterpillar
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Cityofcaterpillarband.jpg
+  width: 1200
+  height: 911
+  page: https://commons.wikimedia.org/wiki/File:Cityofcaterpillarband.jpg
+  credit: AResultOfSignalsBeingCrossed
+  license: CC BY-SA 4.0
+links:
+- label: bandcamp
+  url: https://cityofcaterpillar.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - System2600
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=mzf4MZS-PrM
+    platform: youtube
+    embed:
+      type: youtube
+      video: mzf4MZS-PrM
+  source: https://musicbrainz.org/release-group/8433df1b-0e6b-4fc0-b544-05fd397a4fb1
+  with_links:
+  - name: System2600
+    slug: null
+- title: A Split Personality
+  type: split
+  year: 2001
+  with:
+  - pg.99
+  cover:
+    url: https://coverartarchive.org/release/ff76fff7-e683-49a9-b25c-fcfd1f634be9/42488640198-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=ToKonoA7Kws
+    platform: youtube
+    embed:
+      type: youtube
+      video: ToKonoA7Kws
+  source: https://musicbrainz.org/release-group/bde02ca2-a6d6-345f-8a42-93233c4fe820
+  with_links:
+  - name: pg.99
+    slug: pg-99
+- title: City of Caterpillar
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2588346343_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thearchivistlabel.bandcamp.com/album/city-of-caterpillar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 179997021
+      track: 2447563445
+  source: https://thearchivistlabel.bandcamp.com/album/city-of-caterpillar
+  with_links: []
+- title: Driving Spain Up A Wall
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2884337722_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thearchivistlabel.bandcamp.com/album/driving-spain-up-a-wall-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2138123219
+      track: 1456073003
+  source: https://thearchivistlabel.bandcamp.com/album/driving-spain-up-a-wall-ep
+  with_links: []
+- title: Mystic Sisters
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3218199571_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cityofcaterpillar.bandcamp.com/album/mystic-sisters
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 843338322
+      track: 2710158258
+  source: https://cityofcaterpillar.bandcamp.com/album/mystic-sisters
+  with_links: []
+live:
+- title: city of caterpillar live @ california kicks fest *day 2* 6/15/2025
+  url: https://www.youtube.com/watch?v=OLCWNsm2B-g
+  channel: hotstuff productions
+  kind: full_set
+  year: 2025
+  seconds: 2932
+  views: 1789
+  embed:
+    type: youtube
+    video: OLCWNsm2B-g
+- title: CITY OF CATERPILLAR - New Friends Fest 2019
+  url: https://www.youtube.com/watch?v=tMLJMajkYqs
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2019
+  seconds: 3430
+  views: 3077
+  embed:
+    type: youtube
+    video: tMLJMajkYqs
+- title: City Of Caterpillar @ 924 Gilman - 11/29/2002
+  url: https://www.youtube.com/watch?v=O-eVG7Zq4gU
+  channel: To Live A Lie Records
+  kind: full_set
+  year: 2002
+  seconds: 2200
+  views: 6008
+  embed:
+    type: youtube
+    video: O-eVG7Zq4gU
+- title: City of Caterpillar, Live @ All Books 2002
+  url: https://www.youtube.com/watch?v=1Ppbf5C_b1o
+  channel: boredelephant
+  kind: full_set
+  year: 2002
+  seconds: 1927
+  views: 8506
+  embed:
+    type: youtube
+    video: 1Ppbf5C_b1o
+- title: City of Caterpillar - Live at Cambridge Elks Lodge (Hardcore Stadium), Cambridge, MA, 11/13/22
+  url: https://www.youtube.com/watch?v=Gqh9dNFQWGA
+  channel: Wish U Were Here - Punk Shows and Archival
+  kind: full_set
+  year: 2022
+  seconds: 2917
+  views: 4872
+  embed:
+    type: youtube
+    video: Gqh9dNFQWGA
+- title: City Of Caterpillar @ Che Cafe 6/28/02 (Full Set)
+  url: https://www.youtube.com/watch?v=KR8nO0n5Li4
+  channel: bIoodypingu
+  kind: full_set
+  year: 2002
+  seconds: 2062
+  views: 5571
+  embed:
+    type: youtube
+    video: KR8nO0n5Li4
+members:
+- name: Brandon Evans
+  id: discogs:953992
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: 2000–2003, 2016–present
+  also:
+  - name: Pg.99
+    slug: pg-99
+  - name: Ghastly City Sleep
+    slug: null
+  - name: Kilara
+    slug: null
+  - name: Highness
+    slug: null
+  - name: Skulk Kits
+    slug: null
+  - name: Revival Season
+    slug: null
+- name: Jeff Kane
+  id: discogs:826819
+  status: current
+  roles:
+  - guitar
+  years: 2000–2003, 2016–present
+  also:
+  - name: Malady
+    slug: malady
+  - name: Pg.99
+    slug: pg-99
+  - name: Enemy Soil
+    slug: null
+  - name: Nit-Pic
+    slug: null
+  - name: Haram
+    slug: null
+  - name: Verse En Coma
+    slug: null
+  - name: Turbine
+    slug: null
+- name: Kevin Longendyke
+  id: discogs:1133422
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: 2000–2003, 2016–present
+  also:
+  - name: Pg.99
+    slug: pg-99
+  - name: Malady
+    slug: malady
+  - name: Haram
+    slug: null
+  - name: Verse En Coma
+    slug: null
+  - name: The Ar-Kaics
+    slug: null
+- name: Ryan Parrish
+  id: discogs:590775
+  status: current
+  roles:
+  - drums
+  years: 2000–2002, 2016–present
+  also:
+  - name: Darkest Hour
+    slug: null
+  - name: Suppression
+    slug: null
+  - name: X Cops
+    slug: null
+  - name: Disinterment
+    slug: null
+  - name: Smoke Or Fire
+    slug: null
+  - name: Nerve City
+    slug: null
+  - name: Mammoth Grinder
+    slug: null
+  - name: Verse En Coma
+    slug: null
+  - name: New Millennium's End
+    slug: null
+  - name: Rope Cosmetology
+    slug: null
+  - name: Iron Reagan
+    slug: null
+  - name: Left In Ruins
+    slug: null
+- name: Adam Juresko
+  id: discogs:1303361
+  status: former
+  roles:
+  - bass
+  years: '2000'
+  also:
+  - name: Stop It!!
+    slug: stop-it
+  - name: Killsadie
+    slug: null
+  - name: Kojak
+    slug: null
+  - name: Flesh Eating Creeps
+    slug: null
+  - name: Big No
+    slug: null
+  - name: Future Terror
+    slug: null
+  - name: TERMINAL BLISS
+    slug: null
+connected:
+- name: Pg.99
+  slug: pg-99
+  via:
+  - Brandon Evans
+  - Jeff Kane
+  - Kevin Longendyke
+- name: Malady
+  slug: malady
+  via:
+  - Jeff Kane
+  - Kevin Longendyke
+- name: Majority Rule
+  slug: majority-rule
+  via:
+  - Pat Broderick
+- name: NØ MAN
+  slug: n-man
+  via:
+  - Pat Broderick
+- name: Stop It!!
+  slug: stop-it
+  via:
+  - Adam Juresko
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a39f32cc-1369-4d2b-8236-a2a464332bb2
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/City_of_Caterpillar
+- label: Last.fm
+  url: https://www.last.fm/music/City+of+Caterpillar
+- label: Discogs
+  url: https://www.discogs.com/artist/445143-City-Of-Caterpillar
+- label: Bandcamp
+  url: https://cityofcaterpillar.bandcamp.com

@@ -1,0 +1,119 @@
+name: Sartre
+slug: sartre
+aka:
+- SARTRE
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Ottawa
+region: Ontario
+geo:
+  lat: 45.4112
+  lon: -75.6981
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2012)'
+periods: null
+description: Sartre is a three-piece crust influenced screamo band from Ottawa, Canada. Influences include One Eyed God Prophecy, Celeste, Shikari, Union of Uranus, Portraits of Past, Ampere, etc.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Sartre/+wiki
+photo:
+  url: https://i.discogs.com/fgyUvTXAK-0OmfpXzmkqLO41s1MnhZCXNQr6gv9En-s/rs:fit/g:sm/q:90/h:600/w:337/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI3NjEz/NDItMTMzNzYwNDM4/My0yMDc3LmpwZWc.jpeg
+  width: 337
+  height: 599
+  page: https://www.discogs.com/artist/2761342-Sartre-2
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://mieuxdormir.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Foxmoulder
+  cover:
+    url: https://f4.bcbits.com/img/a2037059166_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mieuxdormir.bandcamp.com/album/foxmoulder-sartre-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3197112494
+      track: 832500783
+  source: https://mieuxdormir.bandcamp.com/album/foxmoulder-sartre-split-7
+  with_links:
+  - name: Foxmoulder
+    slug: foxmoulder
+- title: Sartre
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3440604996_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dwyerrecords.bandcamp.com/album/sartre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 706607557
+      track: 636898423
+  source: https://dwyerrecords.bandcamp.com/album/sartre
+  with_links: []
+live:
+- title: Sartre - Full Set [Live March 1st, 2012]
+  url: https://www.youtube.com/watch?v=bi9HoVyoWcY
+  channel: David Birch
+  kind: full_set
+  year: 2012
+  seconds: 822
+  views: 377
+  embed:
+    type: youtube
+    video: bi9HoVyoWcY
+members:
+- name: Gary Thibert
+  id: discogs:1926172
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Vanishing Act
+    slug: null
+  - name: Alaskan
+    slug: null
+  - name: Hamilton
+    slug: null
+  - name: Rough House
+    slug: null
+  - name: Stay Here
+    slug: null
+  - name: They Grieve
+    slug: null
+- name: Deniz Guvenc
+  id: discogs:2878466
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Stay Here
+    slug: null
+  - name: They Grieve
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2761342-Sartre-2
+- label: Bandcamp
+  url: https://mieuxdormir.bandcamp.com

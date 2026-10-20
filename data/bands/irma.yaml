@@ -1,0 +1,108 @@
+name: Irma
+slug: irma
+aka: []
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Lodi
+region: Lombardy
+geo:
+  lat: 45.3099
+  lon: 9.5008
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/696c515f2a3a31be31f21f8896b1f236.jpg
+  width: 662
+  height: 419
+  page: https://www.last.fm/music/Irma/+images/696c515f2a3a31be31f21f8896b1f236
+  credit: Last.fm user Nordic_Storm
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://irmapunx.bandcamp.com
+releases:
+- title: Del nostro scontento
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2652006865_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr015-del-nostro-scontento
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1613802384
+      track: 719569259
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr015-del-nostro-scontento
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Dievel
+  cover:
+    url: https://f4.bcbits.com/img/a2689981106_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://irmapunx.bandcamp.com/album/irma-dievel
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2785739407
+      track: 1905854466
+  source: https://irmapunx.bandcamp.com/album/irma-dievel
+  with_links:
+  - name: Dievel
+    slug: null
+live: []
+members:
+- name: Andrea Pezzotta
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Marco Guagni
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Riccardo Migliorati
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Antonio Rodio
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/7378dfa0-b656-47f1-b630-889bfc7de409
+- label: Discogs
+  url: https://www.discogs.com/artist/14901508-Irma-30
+- label: Bandcamp
+  url: https://irmapunx.bandcamp.com

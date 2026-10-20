@@ -1,0 +1,72 @@
+name: Lo Que El Tiempo Destruyó
+slug: lo-que-el-tiempo-destruyo
+aka: []
+genres:
+- emoviolence
+tags:
+- chaotic
+country: United States
+country_code: US
+city: Miami
+region: Florida
+geo:
+  lat: 25.7743
+  lon: -80.1937
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://loqueeltiempodestruyo.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3821722435_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loqueeltiempodestruyo.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3506093592
+      track: 2715830883
+  source: https://loqueeltiempodestruyo.bandcamp.com/album/ep
+  with_links: []
+- title: Basado en Hechos Ficticios
+  type: split
+  year: 2024
+  with:
+  - Lágrima de Cristal
+  cover:
+    url: https://f4.bcbits.com/img/a1240685596_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loqueeltiempodestruyo.bandcamp.com/album/basado-en-hechos-ficticios-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 252580369
+      track: 4077573785
+  source: https://loqueeltiempodestruyo.bandcamp.com/album/basado-en-hechos-ficticios-split
+  with_links:
+  - name: Lágrima de Cristal
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lo+Que+El+Tiempo+Destruy%C3%B3
+- label: Bandcamp
+  url: https://loqueeltiempodestruyo.bandcamp.com

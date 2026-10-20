@@ -1,0 +1,98 @@
+name: Ordara
+slug: ordara
+aka:
+- ordara
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Donostia San Sebastian
+region: null
+geo:
+  lat: 43.3128
+  lon: -1.975
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Ordara (2021)'
+periods: null
+description: Screamo from the cantabric sea (Donostia San Sebastian, Spain).
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10823515-Ordara
+photo:
+  url: https://f4.bcbits.com/img/0027130597_10.jpg
+  width: 1200
+  height: 1200
+  page: https://ordara.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ordara.bandcamp.com
+releases:
+- title: Ordara
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3695476254_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://azkarzintak.bandcamp.com/album/ordara
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 722308806
+      track: 35981135
+  source: https://azkarzintak.bandcamp.com/album/ordara
+  with_links: []
+live: []
+members:
+- name: Iker Munduate
+  id: discogs:7877149
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: ezinegon
+    slug: ezinegon
+  - name: Tenpera
+    slug: null
+  - name: Jr Kyushu
+    slug: null
+  - name: xFRUSTUMx
+    slug: null
+  - name: Ardor
+    slug: null
+  - name: Comic Sans
+    slug: null
+  - name: Zeru
+    slug: null
+- name: Mikel Malagon
+  id: discogs:9576637
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: xFRUSTUMx
+    slug: null
+  - name: Ardor
+    slug: null
+connected:
+- name: ezinegon
+  slug: ezinegon
+  via:
+  - Iker Munduate
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ordara
+- label: Discogs
+  url: https://www.discogs.com/artist/10823515-Ordara
+- label: Bandcamp
+  url: https://ordara.bandcamp.com

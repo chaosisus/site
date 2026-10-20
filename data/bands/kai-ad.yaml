@@ -1,0 +1,59 @@
+name: Kai AD
+slug: kai-ad
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Australia
+country_code: AU
+city: Melbourne
+region: null
+geo:
+  lat: -37.814
+  lon: 144.9633
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Traumaporn (2022)'
+periods: null
+description: Melbourne based experimental screamo solo project.
+description_source:
+  label: Bandcamp
+  url: https://kaiad.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0032352268_10.jpg
+  width: 1200
+  height: 605
+  page: https://kaiad.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kaiad.bandcamp.com
+releases:
+- title: Traumaporn
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2184495697_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kaiad.bandcamp.com/album/traumaporn
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 539281856
+      track: 3418201017
+  source: https://kaiad.bandcamp.com/album/traumaporn
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kai+AD
+- label: Bandcamp
+  url: https://kaiad.bandcamp.com

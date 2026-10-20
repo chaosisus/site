@@ -1,0 +1,106 @@
+name: Tempano
+slug: tempano
+aka:
+- TEMPANO
+- Témpano
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: Spain
+country_code: ES
+city: Torrelavega
+region: null
+geo:
+  lat: 43.3494
+  lon: -4.0479
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: Screamo. Torrelavega, Spain
+description_source:
+  label: Bandcamp
+  url: https://tempano3.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0002567271_10.jpg
+  width: 722
+  height: 960
+  page: https://tempano3.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://tempano3.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - te:rs
+  cover:
+    url: https://f4.bcbits.com/img/a0830227861_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lifeisafunnything.bandcamp.com/album/split-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2270679880
+      track: 1623046918
+  source: https://lifeisafunnything.bandcamp.com/album/split-4
+  with_links:
+  - name: te:rs
+    slug: te-rs
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - La Tumba de Nicolas Cage
+  cover:
+    url: https://f4.bcbits.com/img/a2462681436_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tempano3.bandcamp.com/album/split-tempano-la-tumba-de-nicolas-cage
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2288457807
+      track: 1580566866
+  source: https://tempano3.bandcamp.com/album/split-tempano-la-tumba-de-nicolas-cage
+  with_links:
+  - name: La Tumba de Nicolas Cage
+    slug: null
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Eros+Massacre
+  cover:
+    url: https://f4.bcbits.com/img/a2250995615_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tempano3.bandcamp.com/album/split-tempano-eros-massacre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2231767248
+      track: 1150431958
+  source: https://tempano3.bandcamp.com/album/split-tempano-eros-massacre
+  with_links:
+  - name: Eros+Massacre
+    slug: eros-massacre
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/T%C3%A9mpano
+- label: Bandcamp
+  url: https://tempano3.bandcamp.com

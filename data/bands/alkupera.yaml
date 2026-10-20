@@ -1,0 +1,93 @@
+name: Alkuperä
+slug: alkupera
+aka:
+- ALKUPERA
+- Alkupera
+genres:
+- screamo
+tags:
+- noise
+country: Spain
+country_code: ES
+city: Bilbao
+region: null
+geo:
+  lat: 43.2627
+  lon: -2.9253
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Alkuperä was born in Bilbao in 2024.
+description_source:
+  label: Bandcamp
+  url: https://alkupera.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6d4a5dc5327aae9f963495918c1f8a27.jpg
+  width: 1076
+  height: 1014
+  page: https://www.last.fm/music/Alkuper%C3%A4
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://alkupera.bandcamp.com
+releases:
+- title: Sendero Desesperanza
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3679365770_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seasidesuiciderecords.bandcamp.com/album/ssr-025-alkuper-sendero-desesperanza
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 507981361
+      track: 3971561371
+  source: https://seasidesuiciderecords.bandcamp.com/album/ssr-025-alkuper-sendero-desesperanza
+  with_links: []
+live: []
+members:
+- name: Caba
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Iker
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Óscar
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alberto
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Alkuper%C3%A4
+- label: Discogs
+  url: https://www.discogs.com/artist/16485261-Alkuperä
+- label: Bandcamp
+  url: https://alkupera.bandcamp.com

@@ -1,0 +1,121 @@
+name: Dno
+slug: dno
+aka:
+- DNO
+genres:
+- screamo
+tags:
+- crust
+- emo
+country: Czechia
+country_code: CZ
+city: Orlová
+region: null
+geo:
+  lat: 49.8453
+  lon: 18.4301
+formed: 2015
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2015
+  - null
+description: Hardcore/crust punk band from orlová / Czech Republic.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7348846-Dno-7
+photo:
+  url: https://f4.bcbits.com/img/0044339949_10.jpg
+  width: 900
+  height: 1200
+  page: https://dnoband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dnoband.bandcamp.com
+releases:
+- title: Na dně světlo nehledej...
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3497068709_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dnoband.bandcamp.com/album/untitled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2907875916
+      track: 3983453846
+  source: https://dnoband.bandcamp.com/album/untitled
+  with_links: []
+- title: Self-titled
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1138347271_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dnoband.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1420556624
+      track: 2353557526
+  source: https://dnoband.bandcamp.com/album/self-titled
+  with_links: []
+- title: Cena za úsměv
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2443031688_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://owlripperrecordings.bandcamp.com/album/cena-za-sm-v
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1705430180
+      track: 4223618030
+  source: https://owlripperrecordings.bandcamp.com/album/cena-za-sm-v
+  with_links: []
+live: []
+members:
+- name: Winyl
+  id: discogs:1760663
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Sin Of Lilith
+    slug: the-sin-of-lilith
+  - name: Kahkashan
+    slug: null
+  - name: Tupak Amaru
+    slug: null
+  - name: Apolita
+    slug: null
+  - name: Rosa Parks
+    slug: null
+  - name: The Owls
+    slug: null
+connected:
+- name: The Sin Of Lilith
+  slug: the-sin-of-lilith
+  via:
+  - Winyl
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f562d79e-9926-46e4-9766-f31361e2f30f
+- label: Discogs
+  url: https://www.discogs.com/artist/7348846-Dno-7
+- label: Bandcamp
+  url: https://dnoband.bandcamp.com

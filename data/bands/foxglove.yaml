@@ -1,0 +1,125 @@
+name: Foxglove
+slug: foxglove
+aka:
+- foxglove
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Seattle
+region: Washington
+geo:
+  lat: 47.6062
+  lon: -122.3321
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: emotional hardcore from seattle
+description_source:
+  label: Bandcamp
+  url: https://foxglovehc.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0038470591_10.jpg
+  width: 1200
+  height: 800
+  page: https://foxglovehc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://foxglovehc.bandcamp.com
+releases:
+- title: foxglove
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0444027319_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foxglovehc.bandcamp.com/album/foxglove
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3344870203
+      track: 1225602139
+  source: https://foxglovehc.bandcamp.com/album/foxglove
+  with_links: []
+- title: labyrinthine
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1699242354_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foxglovehc.bandcamp.com/album/labyrinthine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 964177356
+      track: 2564683298
+  source: https://foxglovehc.bandcamp.com/album/labyrinthine
+  with_links: []
+live:
+- title: foxglove live @ oblivion, los angeles ca 06/10/26
+  url: https://www.youtube.com/watch?v=hDGDOpDlPDg
+  channel: todaywescream
+  kind: full_set
+  year: 2026
+  seconds: 1432
+  views: 72
+  embed:
+    type: youtube
+    video: hDGDOpDlPDg
+- title: Foxglove | CALIFORNIA KICKS 3 Live @ Neck of the Woods 6.7.26
+  url: https://www.youtube.com/watch?v=BEdL9MKb3h8
+  channel: Counter
+  kind: full_set
+  year: 2026
+  seconds: 1203
+  views: 20
+  embed:
+    type: youtube
+    video: BEdL9MKb3h8
+members:
+- name: alex
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: frank
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: tyler
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: hugh
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15754833-Foxglove-11
+- label: Bandcamp
+  url: https://foxglovehc.bandcamp.com

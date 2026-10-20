@@ -1,0 +1,76 @@
+name: Rumeur
+slug: rumeur
+aka:
+- RUMEUR
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Rennes
+region: null
+geo:
+  lat: 48.1111
+  lon: -1.6743
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: DIY punk screamo.
+description_source:
+  label: Bandcamp
+  url: https://rumeur-punk.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0037435461_10.jpg
+  width: 1200
+  height: 899
+  page: https://rumeur-punk.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://rumeur-punk.bandcamp.com
+releases:
+- title: Démo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1157357088_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rumeur-punk.bandcamp.com/album/d-mo-2024
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1304401465
+      track: 1222398150
+  source: https://rumeur-punk.bandcamp.com/album/d-mo-2024
+  with_links: []
+- title: à nos mains
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3848096500_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rrc-14-rumeur-nos-mains
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2427936756
+      track: 3077647156
+  source: https://remorserecords.bandcamp.com/album/rrc-14-rumeur-nos-mains
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/18168756-RUMEUR
+- label: Bandcamp
+  url: https://rumeur-punk.bandcamp.com

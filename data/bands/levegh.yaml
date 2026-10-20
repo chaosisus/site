@@ -1,0 +1,87 @@
+name: Levegh
+slug: levegh
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- blackened
+country: Ukraine
+country_code: UA
+city: Sumy
+region: null
+geo:
+  lat: 50.9174
+  lon: 34.7991
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: s/t (2016)'
+periods: null
+description: Screamo/hardcore band from Sumy, Ukraine.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7389073-Levegh
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2bfef0ea95a397752802a7281b1a347b.jpg
+  width: 608
+  height: 608
+  page: https://www.last.fm/music/Levegh
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://leveghband.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1244688857_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erythroleukoplakia.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2107523583
+      track: 3122819554
+  source: https://erythroleukoplakia.bandcamp.com/album/s-t
+  with_links: []
+live: []
+members:
+- name: Егор
+  id: discogs:7389464
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Денис
+  id: discogs:7389465
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Витя
+  id: discogs:7389466
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Артём
+  id: discogs:7390130
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Levegh
+- label: Discogs
+  url: https://www.discogs.com/artist/7389073-Levegh
+- label: Bandcamp
+  url: https://leveghband.bandcamp.com

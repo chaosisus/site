@@ -1,0 +1,84 @@
+name: Posthuma
+slug: posthuma
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Madison
+region: Wisconsin
+geo:
+  lat: 43.0731
+  lon: -89.4012
+formed: 2020
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Ruminating (2020)'
+periods: null
+description: Screamo/hardcore band from Madison, Wisconsin US. Posthuma's Debut EP "Ruminating" is a unique take on screamo. Melodic hardcore is the foundation, but a focus on ambient sections lend itself to an ultimately fresh take on atmospheric black metal and noise. The Wisconsin band is self recorded with mixing and mastering by Owen Traynor of Shin Guard.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Posthuma/+wiki
+photo:
+  url: https://i.discogs.com/IpPXJETzh095izvjeYe5MSB5gD2MIAtH4IpSTikbxSM/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyMTYz/MzItMTYxOTAyNDky/Ny0xNjk2LmpwZWc.jpeg
+  width: 450
+  height: 600
+  page: https://www.discogs.com/artist/8216332-Posthuma
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://posthuma.bandcamp.com
+releases:
+- title: Ruminating
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3265141201_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://posthuma.bandcamp.com/album/ruminating
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 826152570
+      track: 3874482198
+  source: https://posthuma.bandcamp.com/album/ruminating
+  with_links: []
+live: []
+members:
+- name: Kyle
+  id: discogs:2472505
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Carson
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jamie
+  id: discogs:2082304
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/0bf0d8b1-06d5-4239-aa80-8e4f6692157a
+- label: Discogs
+  url: https://www.discogs.com/artist/8216332-Posthuma
+- label: Bandcamp
+  url: https://posthuma.bandcamp.com

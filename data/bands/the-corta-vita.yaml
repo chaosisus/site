@@ -1,0 +1,91 @@
+name: The corta vita
+slug: the-corta-vita
+aka:
+- The Corta Vita
+genres:
+- screamo
+- emo
+tags: []
+country: Canada
+country_code: CA
+city: Calgary
+region: Alberta
+geo:
+  lat: 51.0501
+  lon: -114.0853
+formed: 2001
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2001
+  - 2005
+- - 2010
+  - null
+description: The Corta Vita were an emo band, active in Calgary, Alberta, Canada from 2000 to 2004. Taking major breaks in between, having farewell show after farewell show, and being one of the most feared bands in the city were what they were known for. They would release a demo recording before their debut EP, "Communication Is Nothing Without Feedback", on Edmonton's Farway records.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Corta+Vita/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fca40e37ea8fb9427dcb1ce02046b60f.jpg
+  width: 459
+  height: 310
+  page: https://www.last.fm/music/The+Corta+Vita
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://thecortavita.bandcamp.com
+releases:
+- title: Communication is Nothing Without Feedback
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1683520938_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thecortavita.bandcamp.com/album/communication-is-nothing-without-feedback
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 306221167
+      track: 3568851823
+  source: https://thecortavita.bandcamp.com/album/communication-is-nothing-without-feedback
+  with_links: []
+- title: Posthumous
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3363059364_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thecortavita.bandcamp.com/album/posthumous
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2899543326
+      track: 1371696722
+  source: https://thecortavita.bandcamp.com/album/posthumous
+  with_links: []
+live:
+- title: the Corta Vita live @ the BSC Edmonton, Alberta
+  url: https://www.youtube.com/watch?v=suNQNqCzl84
+  channel: The Corta Vita
+  kind: live_song
+  year: 2022
+  seconds: 173
+  views: 278
+  embed:
+    type: youtube
+    video: suNQNqCzl84
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Corta+Vita
+- label: Bandcamp
+  url: https://thecortavita.bandcamp.com

@@ -1,0 +1,116 @@
+name: Angstzustand
+slug: angstzustand
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2000
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2004
+description: North-German, socially-aware, aggressive hardcore with both screaming and spokenword, along the lines of Acme and Uranus. The band broke up in mid 2004. Members went to form crust/hardcore punk band Bombenalarm.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Angstzustand/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e6f320465369415e8fcb4b0f8efaf60b.jpg
+  width: 450
+  height: 646
+  page: https://www.last.fm/music/Angstzustand
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1593673-Angstzustand
+releases:
+- title: Ohne Dich Sind Wir Allein
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/gCROTx-zFzZIEw5jVBSu-bAIpOMNb-NIoTMvsA39BSU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDE3/NTAtMTI5ODcxMDY3/MC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=_9UkJfpxCAg
+    platform: youtube
+    embed:
+      type: youtube
+      video: _9UkJfpxCAg
+  source: https://www.discogs.com/master/233303-Angstzustand-Ohne-Dich-Sind-Wir-Allein
+  with_links: []
+- title: Malen Nach Zahlen
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/ddIW_Nx2mipYo9zd7-aJLTMQStkwINagNxxT5AoQY3U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTg2/NDEtMTI5NzcyMjkx/My5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=l1DzrAalVNA
+    platform: youtube
+    embed:
+      type: youtube
+      video: l1DzrAalVNA
+  source: https://www.discogs.com/master/187752-Angstzustand-Malen-Nach-Zahlen
+  with_links: []
+live: []
+members:
+- name: Nils Mommsen
+  id: discogs:592960
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Marc Doliva
+  id: discogs:1407200
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: Bombenalarm
+    slug: null
+  - name: Moron
+    slug: null
+  - name: Mülltüte
+    slug: null
+  - name: Nothing
+    slug: null
+  - name: Pig//Control
+    slug: null
+  - name: Cage Kicker
+    slug: null
+  - name: La Mamba Moustache
+    slug: null
+- name: Arne Teubel
+  id: discogs:1649523
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: Sick Society
+    slug: null
+connected:
+- name: Arsen aka König der Monster
+  slug: arsen-aka-konig-der-monster
+  via:
+  - Marc Doliva
+  - Arne Teubel
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Angstzustand
+- label: Discogs
+  url: https://www.discogs.com/artist/1593673-Angstzustand

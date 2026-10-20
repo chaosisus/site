@@ -1,0 +1,110 @@
+name: Nepugia
+slug: nepugia
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Chile
+country_code: CL
+city: Punta Arenas
+region: null
+geo:
+  lat: -53.1628
+  lon: -70.9092
+formed: 2016
+formed_basis: source
+ended: 2021
+status: inactive
+status_basis: source
+periods:
+- - 2016
+  - 2021
+description: 'Nepugia was a band that is difficult to define in one word, as their sound mutated into different genres adjacent to emo over the course of 3 EPs: "Bebemos del mismo pozo", something closer to emocore, "Lo que no vi venir" flirting with the sound of neocrust with metal tints and "Cicatrices" which delved fully into metalcore. They were active from their conception in 2016 until 2020, when they released their latest single "Día 246".'
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Nepugia/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/94cfd4e8eca1bfe4d56408f6cfe4fc91.png
+  width: 3264
+  height: 1516
+  page: https://www.last.fm/music/Nepugia
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nepugia.bandcamp.com
+releases:
+- title: Bebemos del mismo pozo
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1057984747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://homepoetrecords.bandcamp.com/album/bebemos-del-mismo-pozo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2837078541
+      track: 3209951997
+  source: https://homepoetrecords.bandcamp.com/album/bebemos-del-mismo-pozo
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Eva Ras
+  - Terror Eyes
+  - tu dicis
+  - Destined
+  cover:
+    url: https://f4.bcbits.com/img/a1404310887_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://confusionspecialistrecords.bandcamp.com/album/five-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 245377284
+      track: 1507602474
+  source: https://confusionspecialistrecords.bandcamp.com/album/five-way-split
+  with_links:
+  - name: Eva Ras
+    slug: eva-ras
+  - name: Terror Eyes
+    slug: terror-eyes
+  - name: tu dicis
+    slug: null
+  - name: Destined
+    slug: null
+- title: Lo Que No Vi Venir
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2699343213_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nepugia.bandcamp.com/album/lo-que-no-vi-venir
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 235724984
+      track: 2935621527
+  source: https://www.discogs.com/release/30121742-Nepugia-Lo-Que-No-Vi-Venir
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nepugia
+- label: Discogs
+  url: https://www.discogs.com/artist/5448722-Nepugia
+- label: Bandcamp
+  url: https://nepugia.bandcamp.com

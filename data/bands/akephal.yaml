@@ -1,0 +1,92 @@
+name: Akephal
+slug: akephal
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Husum
+region: null
+geo:
+  lat: 54.4858
+  lon: 9.0524
+formed: 1995
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Akephal (1997)'
+periods: null
+description: Akephal was a hardcore band from Husum, Germany. Their exact political leanings are anyone's guess, but the lyrics provide a pretty good hint at where these guys were coming from. Their sound is brash and heavy; the closest comparisons that I can think of are Uranus, the layered vocals of Barrit and perhaps a more sinister Unruh. I also have to commend them on their effective use of samples.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Akephal/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2e28f09e91970ed987fb175e52de8d4d.jpg
+  width: 493
+  height: 599
+  page: https://www.last.fm/music/Akephal
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/901021-Akephal
+releases:
+- title: Kopflos
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/dR44rdJ3nW_OjBTy8dyNNUs46eGUy5A5vwQhV_RJbLc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTU0/NTQtMTQxMzIyNjQ2/My02MTM2LmpwZWc.jpeg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=Pb11VxCvLRA
+    platform: youtube
+    embed:
+      type: youtube
+      video: Pb11VxCvLRA
+  source: https://www.discogs.com/release/1795454-Akephal-Kopflos
+  with_links: []
+- title: Akephal
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/5-H1kiCBEvqcPdmEqlV4hMondxKzhrSh3OFD3r5OLO8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzkz/NzMtMTc3OTkxMzMy/My0xNzY5LmpwZWc.jpeg
+    width: 600
+    height: 591
+  listen:
+    url: https://www.youtube.com/watch?v=qa9a033Z4Ws
+    platform: youtube
+    embed:
+      type: youtube
+      video: qa9a033Z4Ws
+  source: https://www.discogs.com/release/2039373-Akephal-Akephal
+  with_links: []
+live: []
+members:
+- name: Hauke Albrecht
+  id: discogs:592962
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Niklas Dommaschk
+  id: discogs:941974
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Phantom Horse
+    slug: null
+  - name: Cops
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Akephal
+- label: Discogs
+  url: https://www.discogs.com/artist/901021-Akephal

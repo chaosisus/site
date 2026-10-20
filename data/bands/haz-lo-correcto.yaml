@@ -1,0 +1,90 @@
+name: Haz Lo Correcto
+slug: haz-lo-correcto
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Fata Morgana (2017)'
+periods: null
+description: Haz Lo Correcto is a new 4 piece band out of Philadelphia that brings to mind bands like Ten Grand and Yaphet Kotto.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Haz+Lo+Correcto/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/be2fe45f380664a06fbca0fef557a10b.jpg
+  width: 430
+  height: 430
+  page: https://www.last.fm/music/Haz+Lo+Correcto
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://hazlocorrecto.bandcamp.com
+releases:
+- title: Fata Morgana
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2296836743_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/fata-morgana
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3830934923
+      track: 3551044243
+  source: https://middlemanrecords.bandcamp.com/album/fata-morgana
+  with_links: []
+live: []
+members:
+- name: john
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: brendan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: scout
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: douglas
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Haz+Lo+Correcto
+- label: Discogs
+  url: https://www.discogs.com/artist/6141252-Haz-Lo-Correcto
+- label: Bandcamp
+  url: https://hazlocorrecto.bandcamp.com

@@ -1,0 +1,53 @@
+name: Bolzenschneider
+slug: bolzenschneider
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Hamburg
+region: null
+geo:
+  lat: 53.5507
+  lon: 9.993
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: ... trotz allem leben (2022)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://bolzenschneider.bandcamp.com
+releases:
+- title: '... trotz allem leben'
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1828665910_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bolzenschneider.bandcamp.com/album/trotz-allem-leben
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 117811686
+      track: 653395236
+  source: https://bolzenschneider.bandcamp.com/album/trotz-allem-leben
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Bolzenschneider
+- label: Bandcamp
+  url: https://bolzenschneider.bandcamp.com

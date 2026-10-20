@@ -1,0 +1,194 @@
+name: Youth Novel
+slug: youth-novel
+aka:
+- YOUTH NOVEL
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2012
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2012
+  - 2016
+- - 2025
+  - null
+description: Youth Novel is an emotive hardcore band founded in 2012 in Ann Arbor, Michigan.
+description_source:
+  label: Bandcamp
+  url: https://youthnovel.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0039007000_10.jpg
+  width: 1200
+  height: 515
+  page: https://youthnovel.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://youthnovel.bandcamp.com
+releases:
+- title: Boyish
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/6e624d92-84a4-4ac2-b0b4-175bef8723ce/17644209056-500.jpg
+    width: 500
+    height: 500
+  listen: null
+  source: https://musicbrainz.org/release-group/a1266a71-66df-4872-b516-9a6c196d9ff0
+  with_links: []
+- title: Turned Around Abruptly Beside a Mirror and Jumped at My Own Reflection
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2674026390_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skeletallightning.bandcamp.com/album/turned-around-abruptly-beside-a-mirror-and-jumped-at-my-own-reflection
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2789346069
+      track: 3618590529
+  source: https://skeletallightning.bandcamp.com/album/turned-around-abruptly-beside-a-mirror-and-jumped-at-my-own-reflection
+  with_links: []
+- title: The Gentle Harm of Tradition
+  type: split
+  year: 2016
+  with:
+  - Coma Regalia
+  cover:
+    url: https://coverartarchive.org/release/ed765862-0d2b-4050-87a6-1d9ca8a1f92c/42620866689-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=LdRxydQ_Mjk
+    platform: youtube
+    embed:
+      type: youtube
+      video: LdRxydQ_Mjk
+  source: https://musicbrainz.org/release-group/330e2949-93f2-433e-858f-f1311a7ff1b5
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Youth Novel
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1781046088_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/youth-novel
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1025833431
+      track: 2851322406
+  source: https://zegemabeachrecords.bandcamp.com/album/youth-novel
+  with_links: []
+- title: I Went Through This Experience Smiling
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2399521837_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youthnovel.bandcamp.com/album/i-went-through-this-experience-smiling
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 74153484
+      track: 1102421334
+  source: https://youthnovel.bandcamp.com/album/i-went-through-this-experience-smiling
+  with_links: []
+live:
+- title: youth novel - Song 9 - Penultimate Show 12/6/2015
+  url: https://www.youtube.com/watch?v=2Ag5p5gFGok
+  channel: Youth Novel
+  kind: live_song
+  year: 2015
+  seconds: 105
+  views: 614
+  embed:
+    type: youtube
+    video: 2Ag5p5gFGok
+members:
+- name: Jon Riley
+  id: discogs:14446091
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Heavenly Blue
+    slug: heavenly-blue
+- name: Andrew Coughlin
+  id: discogs:14446094
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Heavenly Blue
+    slug: heavenly-blue
+  - name: It Happened One Night
+    slug: null
+- name: John Dickinson
+  id: discogs:14446097
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - bass
+  - electronics
+  years: null
+  also: []
+- name: Maya Chun
+  id: discogs:5237185
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Heavenly Blue
+    slug: heavenly-blue
+  - name: Serpent Column
+    slug: null
+  - name: Bonglord
+    slug: null
+- name: Sean Horner
+  id: discogs:15265620
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Heavenly Blue
+  slug: heavenly-blue
+  via:
+  - Jon Riley
+  - Andrew Coughlin
+  - Maya Chun
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/39ccb41b-5396-4edd-ad8f-43f8f44e22f6
+- label: Discogs
+  url: https://www.discogs.com/artist/4325864-Youth-Novel
+- label: Bandcamp
+  url: https://youthnovel.bandcamp.com

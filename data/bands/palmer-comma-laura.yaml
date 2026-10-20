@@ -1,0 +1,63 @@
+name: Palmer Comma Laura
+slug: palmer-comma-laura
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: minneapolis lipstick core
+description_source:
+  label: Bandcamp
+  url: https://palmercommalaura.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://palmercommalaura.bandcamp.com
+releases:
+- title: suck it up, buttercup
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4220343024_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://palmercommalaura.bandcamp.com/album/suck-it-up-buttercup
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 82504191
+      track: 670141582
+  source: https://palmercommalaura.bandcamp.com/album/suck-it-up-buttercup
+  with_links: []
+live:
+- title: palmer comma laura @ seward cafe 6/21/26
+  url: https://www.youtube.com/watch?v=B32SsCZTPhA
+  channel: loudfarter
+  kind: full_set
+  year: 2026
+  seconds: 808
+  views: 128
+  embed:
+    type: youtube
+    video: B32SsCZTPhA
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Palmer+Comma+Laura
+- label: Bandcamp
+  url: https://palmercommalaura.bandcamp.com

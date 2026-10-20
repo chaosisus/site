@@ -1,0 +1,152 @@
+name: Kamara
+slug: kamara
+aka:
+- KAMARA
+genres:
+- emo
+- screamo
+tags: []
+country: Sweden
+country_code: SE
+city: Gävle
+region: null
+geo:
+  lat: 60.6745
+  lon: 17.1417
+formed: 1998
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1998
+  - 2001
+- - 2026
+  - null
+description: Emo-hardcore band from Gävle, Sweden active from the late 90s to the early 2000s.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2111730-Kamara-6
+photo:
+  url: https://f4.bcbits.com/img/0036135201_10.jpg
+  width: 600
+  height: 600
+  page: https://kamara026.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://kamara026.bandcamp.com
+releases:
+- title: The Embrace Of One Last Moviekiss
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/4_9PFX37mi1Df_LEtlAXzemU-Ms_r8lhdHc9HMdvzDI/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTAx/NTQtMTcxMDM2NjU1/OC03MDQwLmpwZWc.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=dWUmPjVmW6Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: dWUmPjVmW6Y
+  source: https://www.discogs.com/release/2690154-Kamara-6-The-Embrace-Of-One-Last-Moviekiss-EP
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - Jason And The Argonauts
+  cover:
+    url: https://i.discogs.com/rIRIytDYpn1sTbMj_GnzD-5y-QxFeyTHKONOmSMm0b4/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc2/Nzk3LTE3MDMwNTQ1/NzctMTY2My5qcGVn.jpeg
+    width: 586
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/13176797-Kamara-Jason-And-The-Argonauts-Split
+  with_links:
+  - name: Jason And The Argonauts
+    slug: null
+live: []
+members:
+- name: Ralf Kuja-Halkola
+  id: discogs:623656
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ikaros
+    slug: null
+- name: David Lehnberg
+  id: discogs:623658
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cicada
+    slug: null
+  - name: Leiah
+    slug: null
+  - name: The Deer Tracks
+    slug: null
+  - name: Ikaros
+    slug: null
+  - name: Alderholmens Futuristiska
+    slug: null
+- name: Jens Räsänen
+  id: discogs:3539396
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Philip Fältström
+  id: discogs:3832663
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gunnar Forsman
+  id: discogs:4334365
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Incognito Pop
+    slug: null
+  - name: Leiah
+    slug: null
+  - name: Ikaros
+    slug: null
+  - name: Terror Attakk
+    slug: null
+- name: Pontus Hammond
+  id: discogs:14360474
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: David Nyman
+  id: discogs:3832668
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Chris Kallojärvi
+  id: discogs:6024514
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2111730-Kamara-6
+- label: Bandcamp
+  url: https://kamara026.bandcamp.com

@@ -1,0 +1,253 @@
+name: Four Hundred Years
+slug: four-hundred-years
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Tucson
+region: Arizona
+geo:
+  lat: 32.2217
+  lon: -110.9265
+formed: 1996
+formed_basis: source
+ended: 2001
+status: inactive
+status_basis: source
+periods:
+- - 1996
+  - 2001
+description: Four Hundred Years (also spelled 400 Years) was an American hardcore punk band from Tucson, Arizona, that was active from 1996 to 2001. The band formed following the breakup of Tucson-based political hardcore outfit Groundwork, and later relocated to Richmond, Virginia, soon after. They toured the United States, Europe, and Japan several times often while performing alongside various bands such as Fugazi, Frodus, Sleepytime Trio, and many others.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Four_Hundred_Years
+photo:
+  url: https://f4.bcbits.com/img/0008777761_10.jpg
+  width: 500
+  height: 330
+  page: https://fourhundredyears.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fourhundredyears.bandcamp.com
+releases:
+- title: Four Hundred Years
+  type: split
+  year: 1997
+  with:
+  - Sleepytime Trio
+  cover:
+    url: https://coverartarchive.org/release/242fa460-3272-486b-87cd-968777a83f7e/11574937450-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=xo1hEhkFVJo,YC0s-NiMnhc,SIXU9hjQauo,2YRJYh3-J88
+    platform: youtube
+    embed:
+      type: youtube
+      video: xo1hEhkFVJo
+      videos:
+      - xo1hEhkFVJo
+      - YC0s-NiMnhc
+      - SIXU9hjQauo
+      - 2YRJYh3-J88
+  source: https://musicbrainz.org/release-group/423c5962-5621-4070-a3fa-0fb5923ac393
+  with_links:
+  - name: Sleepytime Trio
+    slug: sleepytime-trio
+- title: Suture
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/e78e9fef-1292-4b3c-a1a2-2242c976f482/39446204283-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=jq4Fk4nuMPI
+    platform: youtube
+    embed:
+      type: youtube
+      video: jq4Fk4nuMPI
+  source: https://musicbrainz.org/release-group/42245587-1e66-4a59-af38-b4ee29e9ad60
+  with_links: []
+- title: Transmit Failure
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/33f627ec-9730-46b2-9d6c-a1d194a32711/36852025026-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=xgedhhSDkAA
+    platform: youtube
+    embed:
+      type: youtube
+      video: xgedhhSDkAA
+  source: https://musicbrainz.org/release-group/5efb6759-53b6-339b-8c2f-9d1ff797f6fe
+  with_links: []
+- title: The New Imperialism
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/BuMVxx2WEhRkR5DdeBfyoHNnZsq9Lvpn6aFcQll4UuM/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDYy/NzAtMTM0OTEyNzUz/Mi00OTY5LmpwZWc.jpeg
+    width: 600
+    height: 592
+  listen:
+    url: https://www.youtube.com/watch?v=rgUAdTXJbm0
+    platform: youtube
+    embed:
+      type: youtube
+      video: rgUAdTXJbm0
+  source: https://musicbrainz.org/release-group/dbe7b65f-d503-34a2-8a23-da58f94f78f9
+  with_links: []
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Seein' Red
+  cover:
+    url: https://i.discogs.com/X9jGX7VCKiipiXWJ5H6J_RVu-pT24pXTlwJMF959n_4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY3/ODQtMTM0OTEyNzAw/NC01NTUxLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=4xLoP-6NQkI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4xLoP-6NQkI
+  source: https://www.discogs.com/master/476408-Four-Hundred-Years-Seein-Red-Four-Hundred-Years-Seein-Red
+  with_links:
+  - name: Seein' Red
+    slug: null
+live:
+- title: Four Hundred Years live at Buntes Haus Celle 1999
+  url: https://www.youtube.com/watch?v=sU-WErT7AOQ
+  channel: unARTigNYC
+  kind: full_set
+  year: 1999
+  seconds: 2419
+  views: 1272
+  embed:
+    type: youtube
+    video: sU-WErT7AOQ
+- title: 'Four Hundred Years LIVE @ ABC No Rio 5/24/99 :: FULL SHOW'
+  url: https://www.youtube.com/watch?v=L3_-A3TmsGo
+  channel: marino911
+  kind: full_set
+  year: 1999
+  seconds: 2064
+  views: 1032
+  embed:
+    type: youtube
+    video: L3_-A3TmsGo
+- title: FOUR HUNDRED YEARS full set 1998 @ More Than Music Fest, Columbus OH
+  url: https://www.youtube.com/watch?v=SMtxIuHvsEc
+  channel: elle 2.0
+  kind: full_set
+  year: 1998
+  seconds: 1018
+  views: 667
+  embed:
+    type: youtube
+    video: SMtxIuHvsEc
+- title: Four Hundred Years at 1208 W. Franklin St. Richmond, VA 1997
+  url: https://www.youtube.com/watch?v=ORNFrzIZjvA
+  channel: Metal Wolves
+  kind: full_set
+  year: 1997
+  seconds: 1067
+  views: 123
+  embed:
+    type: youtube
+    video: ORNFrzIZjvA
+- title: Four Hundred Years - 8.6.1999 - Wien (EKH)
+  url: https://www.youtube.com/watch?v=G-sPxOQpDCM
+  channel: Christian Gaunersdorfer
+  kind: full_set
+  year: 1999
+  seconds: 762
+  views: 167
+  embed:
+    type: youtube
+    video: G-sPxOQpDCM
+members:
+- name: Daron Hollowell
+  id: discogs:1444508
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: 1996–2001
+  also:
+  - name: Bats & Mice
+    slug: null
+  - name: Soulfish
+    slug: null
+- name: Dave Jackson
+  id: discogs:1627309
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: 1996–2001
+  also:
+  - name: Groundwork
+    slug: null
+  - name: Soulfish
+    slug: null
+- name: Eric Gervasi
+  id: discogs:3331750
+  status: current
+  roles:
+  - bass
+  years: 1999–2001
+  also:
+  - name: Policy Of 3
+    slug: null
+  - name: R.a.m.b.o.
+    slug: null
+  - name: Matter Of Fact
+    slug: null
+- name: Ash Bruce
+  id: discogs:1444507
+  status: current
+  roles:
+  - drums
+  years: 1996–2001
+  also:
+  - name: Bats & Mice
+    slug: null
+- name: Erin Housholder
+  id: discogs:1627308
+  status: former
+  roles:
+  - bass
+  years: 1996–1999
+  also: []
+- name: Darron Hollowell
+  id: mb:4d4fdc1a-6e24-4b46-bcf1-2b99e3b1c83a
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Delegate
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ec217af2-b24d-447b-8d47-7e8df77d23a3
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Four_Hundred_Years
+- label: Last.fm
+  url: https://www.last.fm/music/Four+Hundred+Years
+- label: Discogs
+  url: https://www.discogs.com/artist/1327597-Four-Hundred-Years
+- label: Bandcamp
+  url: https://fourhundredyears.bandcamp.com

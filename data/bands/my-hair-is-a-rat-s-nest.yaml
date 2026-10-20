@@ -1,0 +1,240 @@
+name: My Hair is a Rat's Nest
+slug: my-hair-is-a-rat-s-nest
+aka:
+- MY HAIR IS A RAT'S NEST
+- My Hair Is A Rat's Nest
+- My Hair Is A Rat´s Nest
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-rock
+country: United States
+country_code: US
+city: Albuquerque
+region: New Mexico
+geo:
+  lat: 35.0845
+  lon: -106.6511
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: One-person screamo / blackgaze project based in Albuquerque, New Mexico.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/11495297-My-Hair-Is-A-Rats-Nest
+photo:
+  url: https://i.discogs.com/PjRw3HrGRNrZPGk7tZ23lAu59LlAPhvucfPhP325aJM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExNDk1/Mjk3LTE2NTc1NDU5/OTYtMTE2My5qcGVn.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/11495297-My-Hair-Is-A-Rats-Nest
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://myhairisaratsnest.bandcamp.com
+releases:
+- title: Perpetual Bittersweet
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1531686859_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myhairisaratsnest.bandcamp.com/album/perpetual-bittersweet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1896372236
+      track: 4104302526
+  source: https://myhairisaratsnest.bandcamp.com/album/perpetual-bittersweet
+  with_links: []
+- title: The Gump
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0716147740_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myhairisaratsnest.bandcamp.com/album/the-gump
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 450476351
+  source: https://myhairisaratsnest.bandcamp.com/album/the-gump
+  with_links: []
+- title: I Can See My Breath
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2108801483_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myhairisaratsnest.bandcamp.com/album/i-can-see-my-breath
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 609735050
+      track: 2852578833
+  source: https://myhairisaratsnest.bandcamp.com/album/i-can-see-my-breath
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - moldmouth
+  cover:
+    url: https://f4.bcbits.com/img/a0843456162_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myhairisaratsnest.bandcamp.com/album/moldmouth-my-hair-is-a-rats-nest-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3786686300
+      track: 2330208492
+  source: https://myhairisaratsnest.bandcamp.com/album/moldmouth-my-hair-is-a-rats-nest-split
+  with_links:
+  - name: moldmouth
+    slug: null
+- title: My Hair Is A Rat's Nest
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1196396945_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/my-hair-is-a-rats-nest
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3749341147
+      track: 86417382
+  source: https://tombtreetapes.bandcamp.com/album/my-hair-is-a-rats-nest
+  with_links: []
+- title: The Longing Machine
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0844380382_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/the-longing-machine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3922102382
+  source: https://tombtreetapes.bandcamp.com/album/the-longing-machine
+  with_links: []
+- title: Coldworld
+  type: split
+  year: 2023
+  with:
+  - Sickle Eater
+  - Outside Observer
+  cover:
+    url: https://f4.bcbits.com/img/a0423295044_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myhairisaratsnest.bandcamp.com/album/coldworld
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 375214143
+      track: 699333586
+  source: https://myhairisaratsnest.bandcamp.com/album/coldworld
+  with_links:
+  - name: Sickle Eater
+    slug: null
+  - name: Outside Observer
+    slug: null
+- title: fragment
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2325475665_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/fragment
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3865261574
+      track: 1749148341
+  source: https://tombtreetapes.bandcamp.com/album/fragment
+  with_links: []
+- title: Tornado Siren
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0305961926_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/tornado-siren
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2097023361
+      track: 29345630
+  source: https://tombtreetapes.bandcamp.com/album/tornado-siren
+  with_links: []
+- title: A Life With No Caveats
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4110669090_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myhairisaratsnest.bandcamp.com/album/a-life-with-no-caveats
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1354648650
+      track: 2168893707
+  source: https://myhairisaratsnest.bandcamp.com/album/a-life-with-no-caveats
+  with_links: []
+live: []
+members:
+- name: Jake Campbell
+  id: discogs:11933699
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Sammy Gurule
+  id: discogs:9646267
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/My+Hair+is+a+Rat%27s+Nest
+- label: Discogs
+  url: https://www.discogs.com/artist/11495297-My-Hair-Is-A-Rats-Nest
+- label: Bandcamp
+  url: https://myhairisaratsnest.bandcamp.com

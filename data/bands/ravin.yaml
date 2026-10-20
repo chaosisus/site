@@ -1,0 +1,102 @@
+name: RAVIN
+slug: ravin
+aka:
+- Ravin
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: France
+country_code: FR
+city: Perpignan
+region: null
+geo:
+  lat: 42.6976
+  lon: 2.8954
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Ravin II (2015)'
+periods: null
+description: Screamo, Perpignan
+description_source:
+  label: Bandcamp
+  url: https://ravin.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://ravin.bandcamp.com
+releases:
+- title: Ravin
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2780407231_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ravin.bandcamp.com/album/ravin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1058217607
+      track: 670856179
+  source: https://ravin.bandcamp.com/album/ravin
+  with_links: []
+- title: Ravin II
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2413037293_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ravin.bandcamp.com/album/ravin-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1238267310
+      track: 470094966
+  source: https://ravin.bandcamp.com/album/ravin-ii
+  with_links: []
+live: []
+members:
+- name: Richard
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Simon
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Robin
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Yann
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Romain
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ravin.bandcamp.com

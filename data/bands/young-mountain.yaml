@@ -1,0 +1,222 @@
+name: Young Mountain
+slug: young-mountain
+aka:
+- YOUNG MOUNTAIN
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Gothenburg
+region: null
+geo:
+  lat: 57.7072
+  lon: 11.9668
+formed: 2012
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2012
+  - null
+description: Young Mountain is a five-piece atmospheric screamo / post-rock band from Gothenburg, Sweden. After a series of successful EP’s and a split with La Petite Mort, the band released their debut album ''Lost Tree'' in 2018.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Young+Mountain/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0039278712_10.jpg
+  width: 803
+  height: 1200
+  page: https://youngmountainswe.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://youngmountainswe.bandcamp.com
+releases:
+- title: Fragile
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0092377526_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youngmountainswe.bandcamp.com/album/fragile
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4293030235
+      track: 3219619406
+  source: https://youngmountainswe.bandcamp.com/album/fragile
+  with_links: []
+- title: We're Drowning In Slowmotion
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3134228943_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/were-drowning-in-slowmotion
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2356693466
+      track: 1663682257
+  source: https://throughloverec.bandcamp.com/album/were-drowning-in-slowmotion
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - La Petite Mort/Little Death
+  - Vivre Sa Vie
+  cover:
+    url: https://f4.bcbits.com/img/a0584677069_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youngmountainswe.bandcamp.com/album/young-mountain-x-la-petite-mort-little-death-x-vivre-sa-vie-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 266041077
+      track: 3310216055
+  source: https://youngmountainswe.bandcamp.com/album/young-mountain-x-la-petite-mort-little-death-x-vivre-sa-vie-split
+  with_links:
+  - name: La Petite Mort/Little Death
+    slug: null
+  - name: Vivre Sa Vie
+    slug: vivre-sa-vie
+- title: Lost Tree
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0880465223_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pundonorrecords.bandcamp.com/album/pun22-young-mountain-lost-tree
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 672633072
+      track: 2407707139
+  source: https://pundonorrecords.bandcamp.com/album/pun22-young-mountain-lost-tree
+  with_links: []
+- title: Infraröd
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0169412314_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pundonorrecords.bandcamp.com/album/pun41-young-mountain-infrar-d
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1747738226
+      track: 3793175010
+  source: https://pundonorrecords.bandcamp.com/album/pun41-young-mountain-infrar-d
+  with_links: []
+- title: Heavenly Skin
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1781158464_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youngmountainswe.bandcamp.com/album/heavenly-skin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3544422584
+      track: 1727714194
+  source: https://youngmountainswe.bandcamp.com/album/heavenly-skin
+  with_links: []
+live:
+- title: YOUNG MOUNTAIN - New Friends Fest 2023
+  url: https://www.youtube.com/watch?v=y5W5sjMvDpk
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2023
+  seconds: 1652
+  views: 460
+  embed:
+    type: youtube
+    video: y5W5sjMvDpk
+- title: Young Mountain - Prisma Fest (Full set)
+  url: https://www.youtube.com/watch?v=ur72ZMDqeGM
+  channel: Young Mountain
+  kind: full_set
+  year: 2016
+  seconds: 1565
+  views: 1455
+  embed:
+    type: youtube
+    video: ur72ZMDqeGM
+members:
+- name: Angelo Boszodi
+  id: discogs:4596090
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Eric Jörgensen
+  id: discogs:4596091
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jesper Jungermark Johansson
+  id: discogs:4596092
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Nathan Aeli
+    slug: null
+- name: Kami Kalantari
+  id: discogs:4596093
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Hideous Laughter
+    slug: hideous-laughter
+- name: Joakim Martinsson
+  id: discogs:4596094
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Hideous Laughter
+  slug: hideous-laughter
+  via:
+  - Kami Kalantari
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/60e392bc-d91e-48f4-866d-d48869ccc159
+- label: Discogs
+  url: https://www.discogs.com/artist/4997486-Young-Mountain-2
+- label: Bandcamp
+  url: https://youngmountainswe.bandcamp.com

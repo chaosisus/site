@@ -1,0 +1,234 @@
+name: Republic of Dreams
+slug: republic-of-dreams
+aka:
+- REPUBLIC OF DREAMS
+- Republic Of Dreams
+- republic of dreams
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: Republic of Dreams is an emoviolence / screamo band from Germany / Poland.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Republic+of+Dreams/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0018666042_10.jpg
+  width: 792
+  height: 709
+  page: https://republicofdreamsdiy.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://republicofdreamsdiy.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Beau Navire
+  cover:
+    url: https://f4.bcbits.com/img/a3516558608_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://republicofdreamsdiy.bandcamp.com/album/split-with-beau-navire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1237736103
+      track: 3293226592
+  source: https://republicofdreamsdiy.bandcamp.com/album/split-with-beau-navire
+  with_links:
+  - name: Beau Navire
+    slug: beau-navire
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Cloud Rat
+  cover:
+    url: https://f4.bcbits.com/img/a4165352073_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://republicofdreamsdiy.bandcamp.com/album/split-with-cloud-rat
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2746231609
+      track: 2390795115
+  source: https://republicofdreamsdiy.bandcamp.com/album/split-with-cloud-rat
+  with_links:
+  - name: Cloud Rat
+    slug: null
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Autarkeia
+  cover:
+    url: https://f4.bcbits.com/img/a4272172521_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://republicofdreamsdiy.bandcamp.com/album/split-w-autarkeia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2559977044
+      track: 1128885586
+  source: https://republicofdreamsdiy.bandcamp.com/album/split-w-autarkeia
+  with_links:
+  - name: Autarkeia
+    slug: autarkeia
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - alles brennt
+  cover:
+    url: https://f4.bcbits.com/img/a0194473577_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://republicofdreamsdiy.bandcamp.com/album/split-w-alles-brennt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4227311661
+      track: 3144277026
+  source: https://republicofdreamsdiy.bandcamp.com/album/split-w-alles-brennt
+  with_links:
+  - name: alles brennt
+    slug: alles-brennt
+live:
+- title: REPUBLIC OF DREAMS - Full Set (live at Cry Me A River Fest 2019)
+  url: https://www.youtube.com/watch?v=IAkQ4M6ZVtc
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2019
+  seconds: 707
+  views: 1021
+  embed:
+    type: youtube
+    video: IAkQ4M6ZVtc
+- title: REPUBLIC OF DREAMS - full set (Cry Me A River Fest 2017)
+  url: https://www.youtube.com/watch?v=uRwQtjbNuYY
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2017
+  seconds: 611
+  views: 1193
+  embed:
+    type: youtube
+    video: uRwQtjbNuYY
+- title: Republic Of Dreams live Nashville 7/15/12
+  url: https://www.youtube.com/watch?v=qKTZke1t_D4
+  channel: Messe Jowery
+  kind: full_set
+  year: 2012
+  seconds: 800
+  views: 740
+  embed:
+    type: youtube
+    video: qKTZke1t_D4
+members:
+- name: Lars Ulbrich
+  id: discogs:1531793
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: Saligia
+    slug: saligia
+  - name: Singaia
+    slug: singaia
+  - name: Houses In Texas
+    slug: null
+  - name: Cheerleaders Of The Apocalypse
+    slug: null
+  - name: Borigor
+    slug: null
+  - name: Extreme Disgorge
+    slug: null
+  - name: Profanation
+    slug: null
+  - name: Avengers Of Blood
+    slug: null
+  - name: Bambule
+    slug: null
+- name: Jan Schmalenbach
+  id: discogs:1688971
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Louise Cyphre
+    slug: louise-cyphre
+- name: Sven Haertig
+  id: discogs:2089655
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Louise Cyphre
+    slug: louise-cyphre
+  - name: Tristan Tzara
+    slug: tristan-tzara
+connected:
+- name: Louise Cyphre
+  slug: louise-cyphre
+  via:
+  - Jan Schmalenbach
+  - Sven Haertig
+- name: Arsen aka König der Monster
+  slug: arsen-aka-konig-der-monster
+  via:
+  - Lars Ulbrich
+- name: Resurrectionists
+  slug: resurrectionists
+  via:
+  - Lars Ulbrich
+- name: Saligia
+  slug: saligia
+  via:
+  - Lars Ulbrich
+- name: Singaia
+  slug: singaia
+  via:
+  - Lars Ulbrich
+- name: The Apoplexy Twist Orchestra
+  slug: the-apoplexy-twist-orchestra
+  via:
+  - Lars Ulbrich
+- name: Tristan Tzara
+  slug: tristan-tzara
+  via:
+  - Sven Haertig
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Republic+of+Dreams
+- label: Discogs
+  url: https://www.discogs.com/artist/2634697-Republic-Of-Dreams
+- label: Bandcamp
+  url: https://republicofdreamsdiy.bandcamp.com

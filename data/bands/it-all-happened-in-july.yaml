@@ -1,0 +1,98 @@
+name: it all happened in july
+slug: it-all-happened-in-july
+aka:
+- It All Happened In July
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Oklahoma City
+region: Oklahoma
+geo:
+  lat: 35.4676
+  lon: -97.5164
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: an emotional edge (2023)'
+periods: null
+description: screamo from okc
+description_source:
+  label: Bandcamp
+  url: https://itallhappenedinjuly.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3dc81530734da083d55a646ab971473f.jpg
+  width: 720
+  height: 480
+  page: https://www.last.fm/music/it+all+happened+in+july
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://itallhappenedinjuly.bandcamp.com
+releases:
+- title: an emotional edge
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3745969384_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://itallhappenedinjuly.bandcamp.com/album/an-emotional-edge
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1038935810
+      track: 962429863
+  source: https://itallhappenedinjuly.bandcamp.com/album/an-emotional-edge
+  with_links: []
+live:
+- title: It All Happened In July - January 18th, 2025 (partial set)
+  url: https://www.youtube.com/watch?v=K1aFfdxGG-E
+  channel: Saru.4k
+  kind: full_set
+  year: 2025
+  seconds: 725
+  views: 188
+  embed:
+    type: youtube
+    video: K1aFfdxGG-E
+- title: it all happened in july live @ the sanctuary 3.11.24
+  url: https://www.youtube.com/watch?v=GjsT1dvNqyE
+  channel: dozenblades
+  kind: full_set
+  year: 2024
+  seconds: 1501
+  views: 258
+  embed:
+    type: youtube
+    video: GjsT1dvNqyE
+members:
+- name: andrew
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: ramsey
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/072a6572-18f4-4893-a441-1f69e97c1a55
+- label: Last.fm
+  url: https://www.last.fm/music/it+all+happened+in+july
+- label: Bandcamp
+  url: https://itallhappenedinjuly.bandcamp.com

@@ -1,0 +1,148 @@
+name: Lypurá
+slug: lypura
+aka:
+- lypurá
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Germany
+country_code: DE
+city: Karlsruhe
+region: null
+geo:
+  lat: 49.0094
+  lon: 8.4044
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2014
+  - null
+description: lypurá is a screamo band from Karlsruhe, Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lypur%C3%A1/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0047519592_10.jpg
+  width: 768
+  height: 1024
+  page: https://lypura.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lypura.bandcamp.com
+releases:
+- title: á
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3485464808_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lypura.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3816224605
+      track: 3599206566
+  source: https://lypura.bandcamp.com/album/-
+  with_links: []
+- title: b́
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://i.discogs.com/hr8hB1VBwcwq108FCZlFxVM4l2TDhatzIc_Vpysu-dg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzMw/MzQ4LTE1NTIyMDkw/NzYtNDkyNy5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=R1AwyS-HLf0
+    platform: youtube
+    embed:
+      type: youtube
+      video: R1AwyS-HLf0
+  source: https://www.discogs.com/release/13330348-Lypurá-b
+  with_links: []
+- title: ć
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0764330113_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/--2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 719671601
+      track: 2859456583
+  source: https://throughloverec.bandcamp.com/album/--2
+  with_links: []
+- title: endsongs
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3237056841_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/endsongs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4107007496
+      track: 3827648804
+  source: https://throughloverec.bandcamp.com/album/endsongs
+  with_links: []
+live: []
+members:
+- name: Daniel Baumgartner
+  id: discogs:7599686
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Meißel
+    slug: meissel
+- name: Sebastian Wiemer
+  id: discogs:15832916
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: David Bastong
+  id: discogs:15832919
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Meißel
+    slug: meissel
+connected:
+- name: Meißel
+  slug: meissel
+  via:
+  - Daniel Baumgartner
+  - David Bastong
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lypur%C3%A1
+- label: Discogs
+  url: https://www.discogs.com/artist/4562876-Lypurá
+- label: Bandcamp
+  url: https://lypura.bandcamp.com

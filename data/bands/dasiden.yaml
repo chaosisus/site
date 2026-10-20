@@ -1,0 +1,127 @@
+name: Dasiden
+slug: dasiden
+aka:
+- dasiden
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- blackened
+country: Argentina
+country_code: AR
+city: null
+region: Buenos Aires
+geo: null
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Sexta Etapa (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0003542766_10.jpg
+  width: 960
+  height: 658
+  page: https://dasiden.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dasiden.bandcamp.com
+releases:
+- title: '2014'
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0823879591_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dasiden.bandcamp.com/album/2014
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4263695623
+      track: 427280612
+  source: https://dasiden.bandcamp.com/album/2014
+  with_links: []
+- title: Eterno Retorno
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1440103665_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dasiden.bandcamp.com/album/eterno-retorno
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3158056855
+      track: 2149121728
+  source: https://dasiden.bandcamp.com/album/eterno-retorno
+  with_links: []
+- title: Sexta Etapa
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2218417552_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dasiden.bandcamp.com/album/sexta-etapa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1395016461
+      track: 1338775310
+  source: https://dasiden.bandcamp.com/album/sexta-etapa
+  with_links: []
+live:
+- title: Dasiden 22/02/2014
+  url: https://www.youtube.com/watch?v=8HHbRxHvClA
+  channel: Das Ideen
+  kind: full_set
+  year: 2014
+  seconds: 1329
+  views: 468
+  embed:
+    type: youtube
+    video: 8HHbRxHvClA
+members:
+- name: Federico Manca
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Sergio Aguirre
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ramiro Lencina
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Pablo Andrizzi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/dasiden
+- label: Bandcamp
+  url: https://dasiden.bandcamp.com

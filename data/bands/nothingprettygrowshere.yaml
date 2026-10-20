@@ -1,0 +1,77 @@
+name: nothingprettygrowshere
+slug: nothingprettygrowshere
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Detroit
+region: Michigan
+geo:
+  lat: 42.3314
+  lon: -83.0457
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo/Skramz project from Detroit MI.
+description_source:
+  label: Bandcamp
+  url: https://nothingprettygrowshere.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://nothingprettygrowshere.bandcamp.com
+releases:
+- title: her beauty is that of a dead rose
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3016937784_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nothingprettygrowshere.bandcamp.com/album/her-beauty-is-that-of-a-dead-rose
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4277699697
+      track: 1312852821
+  source: https://nothingprettygrowshere.bandcamp.com/album/her-beauty-is-that-of-a-dead-rose
+  with_links: []
+live: []
+members:
+- name: Christian
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kareem
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Rivers
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - violin
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/nothingprettygrowshere
+- label: Bandcamp
+  url: https://nothingprettygrowshere.bandcamp.com

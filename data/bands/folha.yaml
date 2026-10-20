@@ -1,0 +1,78 @@
+name: Folha
+slug: folha
+aka:
+- FOLHA
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: Brazil
+country_code: BR
+city: null
+region: São Paulo
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3046ae1362b3d8e8e603115fa1a00ae4.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/Folha
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://folha.bandcamp.com
+releases:
+- title: EXSICATA
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3897101676_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://folha.bandcamp.com/album/exsicata
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3798399905
+      track: 3886476549
+  source: https://folha.bandcamp.com/album/exsicata
+  with_links: []
+live: []
+members:
+- name: Szid
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Robin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jay
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Folha
+- label: Bandcamp
+  url: https://folha.bandcamp.com

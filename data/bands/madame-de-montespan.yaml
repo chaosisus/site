@@ -1,0 +1,185 @@
+name: Madame de Montespan
+slug: madame-de-montespan
+aka:
+- Madame De Montespan
+- madame de montespan
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: France
+country_code: FR
+city: Versailles
+region: null
+geo:
+  lat: 48.8036
+  lon: 2.1342
+formed: 2006
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2010
+description: Madam Madame de Montespan was a screamo band from Paris, France.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Madame+de+Montespan/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0014432419_10.jpg
+  width: 604
+  height: 400
+  page: https://madamedemontespan.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://madamedemontespan.bandcamp.com
+releases:
+- title: 1667-1680
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3517384776_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://madamedemontespan.bandcamp.com/album/1667-1680
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2099627592
+      track: 3127934168
+  source: https://madamedemontespan.bandcamp.com/album/1667-1680
+  with_links: []
+- title: Epilogue d'un désastre
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3277103039_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://madamedemontespan.bandcamp.com/album/epilogue-dun-d-sastre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 982607865
+      track: 335519610
+  source: https://madamedemontespan.bandcamp.com/album/epilogue-dun-d-sastre
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Tonight, We Dance!
+  - Medic, Medic!
+  cover:
+    url: https://coverartarchive.org/release/e34df116-b700-428b-9fbb-9a66448b1129/44719364345-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/106f32a5-c4f3-407d-bbc2-c69aa6c003b0
+  with_links:
+  - name: Tonight, We Dance!
+    slug: null
+  - name: Medic, Medic!
+    slug: null
+- title: Tsarskoïe Selo
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3128581975_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://madamedemontespan.bandcamp.com/album/tsarsko-e-selo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1303956058
+      track: 3495837931
+  source: https://madamedemontespan.bandcamp.com/album/tsarsko-e-selo
+  with_links: []
+live: []
+members:
+- name: Matthieu Pelletier
+  id: discogs:2573763
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Naufraage
+    slug: naufraage
+  - name: WuiZit
+    slug: null
+  - name: Cathedraal
+    slug: null
+- name: Eric Mendez
+  id: discogs:2573766
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Euforiah
+    slug: null
+  - name: Etikal Lab
+    slug: null
+  - name: La Mathilde
+    slug: null
+  - name: Cathedraal
+    slug: null
+- name: Sébastien Collet
+  id: discogs:3017524
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Naufraage
+    slug: naufraage
+  - name: Euforiah
+    slug: null
+  - name: Cathedraal
+    slug: null
+- name: Renaud Rodier
+  id: discogs:3226280
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: WuiZit
+    slug: null
+- name: Odéric Delachenal
+  id: discogs:2573738
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Keidola
+    slug: null
+  - name: Cathedraal
+    slug: null
+connected:
+- name: Naufraage
+  slug: naufraage
+  via:
+  - Matthieu Pelletier
+  - Sébastien Collet
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/80903565-cfae-4ea4-a7a8-f3d2985aad7f
+- label: Last.fm
+  url: https://www.last.fm/music/Madame+de+Montespan
+- label: Discogs
+  url: https://www.discogs.com/artist/1275839-Madame-De-Montespan
+- label: Bandcamp
+  url: https://madamedemontespan.bandcamp.com

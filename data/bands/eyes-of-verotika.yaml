@@ -1,0 +1,76 @@
+name: Eyes Of Verotika
+slug: eyes-of-verotika
+aka:
+- EYES OF VEROTIKA
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Omaha
+region: Nebraska
+geo:
+  lat: 41.2563
+  lon: -95.9404
+formed: 2001
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2006
+description: A screamy punk band from Omaha.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Eyes+Of+Verotika/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/da4f2297ff844d3eb981b33bdc3d0f45.jpg
+  width: 600
+  height: 406
+  page: https://www.last.fm/music/Eyes+Of+Verotika
+  credit: Last.fm
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - RICKYFITTS
+  cover:
+    url: https://f4.bcbits.com/img/a0602918925_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/eyes-of-verotika-rickyfiits-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 126266448
+      track: 132682941
+  source: https://initrecords.bandcamp.com/album/eyes-of-verotika-rickyfiits-split
+  with_links:
+  - name: RICKYFITTS
+    slug: null
+live:
+- title: Eyes Of Verotika @ Snookers 10/04/2003
+  url: https://www.youtube.com/watch?v=9sDgJ2khyq0
+  channel: Chino_Melette
+  kind: full_set
+  year: 2003
+  seconds: 1195
+  views: 113
+  embed:
+    type: youtube
+    video: 9sDgJ2khyq0
+members: []
+connected:
+- name: Living Conditions
+  slug: living-conditions
+  via:
+  - Scott Hillabrand
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Eyes+Of+Verotika

@@ -1,0 +1,57 @@
+name: Violent Colours
+slug: violent-colours
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Denmark
+country_code: DK
+city: Copenhagen
+region: null
+geo:
+  lat: 55.6759
+  lon: 12.5655
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/00c15f1b3420dfc85534b2701531d37b.jpg
+  width: 3507
+  height: 5260
+  page: https://www.last.fm/music/Violent+Colours
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://violentcolours.bandcamp.com
+releases:
+- title: Violent Colours
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2133566982_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://violentcolours.bandcamp.com/album/violent-colours
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2398667484
+      track: 990081314
+  source: https://violentcolours.bandcamp.com/album/violent-colours
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Violent+Colours
+- label: Bandcamp
+  url: https://violentcolours.bandcamp.com

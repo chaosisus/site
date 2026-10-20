@@ -1,0 +1,197 @@
+name: Valeska Suratt
+slug: valeska-suratt
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence from the twin cities.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Valeska+Suratt/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0045828459_10.jpg
+  width: 1200
+  height: 893
+  page: https://valeskasuratt.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://valeskasuratt.bandcamp.com
+releases:
+- title: Nameless
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3580415072_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr009-nameless
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3830765198
+      track: 1479766780
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr009-nameless
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Fishing With Explosives
+  cover:
+    url: https://i.discogs.com/o6hxZAaGw15SaXf3MUR1slUp7mnCiD9mY4dwv6pOIhE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTcy/ODU5LTE3MjIxNDA1/MDAtNjEwOS5qcGVn.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=hLvlfl_pQHQ,71fcm4Bpkz8,qsvmFh9cAvo,fiGExtQ3Xqk
+    platform: youtube
+    embed:
+      type: youtube
+      video: hLvlfl_pQHQ
+      videos:
+      - hLvlfl_pQHQ
+      - 71fcm4Bpkz8
+      - qsvmFh9cAvo
+      - fiGExtQ3Xqk
+  source: https://www.discogs.com/release/30972859-Valeska-Suratt-Fishing-With-Explosives-Valeska-Suratt-Fishing-With-Explosives-Split
+  with_links:
+  - name: Fishing With Explosives
+    slug: fishing-with-explosives
+- title: Beyond Recognition
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1331569888_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://valeskasuratt.bandcamp.com/album/beyond-recognition
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1727472732
+      track: 1764037478
+  source: https://valeskasuratt.bandcamp.com/album/beyond-recognition
+  with_links: []
+live:
+- title: Valeska Suratt - Cemetery Ridge - 4/16/2023
+  url: https://www.youtube.com/watch?v=FjUV5W57RcI
+  channel: Noise Horse
+  kind: full_set
+  year: 2023
+  seconds: 1378
+  views: 1380
+  embed:
+    type: youtube
+    video: FjUV5W57RcI
+- title: Valeska Suratt - Pillar Forum Cafe - 8/19/2023
+  url: https://www.youtube.com/watch?v=o956kdh5lds
+  channel: Noise Horse
+  kind: full_set
+  year: 2023
+  seconds: 1339
+  views: 699
+  embed:
+    type: youtube
+    video: o956kdh5lds
+- title: 'Valeska Suratt: Off the Record (Live on Radio K)'
+  url: https://www.youtube.com/watch?v=RZp2FWOHoLM
+  channel: RadioK770
+  kind: session
+  year: 2025
+  seconds: 819
+  views: 354
+  embed:
+    type: youtube
+    video: RZp2FWOHoLM
+- title: Valeska Suratt Full Set at American Legion Minneapolis 11.30.24 | Death in the Midwest
+  url: https://www.youtube.com/watch?v=pMo0MGAOqKE
+  channel: Death in the Midwest
+  kind: full_set
+  year: 2024
+  seconds: 1240
+  views: 225
+  embed:
+    type: youtube
+    video: pMo0MGAOqKE
+- title: Valeska Suratt live in Los Angeles 2024
+  url: https://www.youtube.com/watch?v=BYv_dz_oTRw
+  channel: Rock Shroomies
+  kind: full_set
+  year: 2024
+  seconds: 1464
+  views: 210
+  embed:
+    type: youtube
+    video: BYv_dz_oTRw
+- title: Valeska Suratt Full Set Live at Snow & Flurry Day 2 | 10.14.23 | Death in the Midwest
+  url: https://www.youtube.com/watch?v=AQN6RH0mhHI
+  channel: Death in the Midwest
+  kind: full_set
+  year: 2023
+  seconds: 1004
+  views: 206
+  embed:
+    type: youtube
+    video: AQN6RH0mhHI
+members:
+- name: Grant Mussman
+  id: discogs:14643351
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ryan Mewhorter
+  id: discogs:14643348
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jack Owen
+  id: discogs:18004959
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Mold
+    slug: mold
+- name: Max Myrvik
+  id: discogs:14219740
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Mold
+  slug: mold
+  via:
+  - Jack Owen
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Valeska+Suratt
+- label: Discogs
+  url: https://www.discogs.com/artist/13354491-Valeska-Suratt
+- label: Bandcamp
+  url: https://valeskasuratt.bandcamp.com

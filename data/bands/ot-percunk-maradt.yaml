@@ -1,0 +1,75 @@
+name: Öt Percünk Maradt
+slug: ot-percunk-maradt
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Hungary
+country_code: HU
+city: Eger
+region: null
+geo:
+  lat: 47.9027
+  lon: 20.3733
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2012)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/773d6509ed864956abdd84aea927eeed.jpg
+  width: 480
+  height: 720
+  page: https://www.last.fm/music/%C3%96t+Perc%C3%BCnk+Maradt
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://otperchc.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Look, It's A Giraffe!
+  cover:
+    url: https://f4.bcbits.com/img/a1942027188_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://otperchc.bandcamp.com/album/split-with-look-its-a-giraffe
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1008311872
+      track: 3486008520
+  source: https://otperchc.bandcamp.com/album/split-with-look-its-a-giraffe
+  with_links:
+  - name: Look, It's A Giraffe!
+    slug: look-it-s-a-giraffe
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Mite de Cimetiére
+  cover:
+    url: https://f4.bcbits.com/img/a2241885355_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://otperchc.bandcamp.com/album/split-with-mite-de-cimeti-re
+  with_links:
+  - name: Mite de Cimetiére
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%C3%96t+Perc%C3%BCnk+Maradt
+- label: Bandcamp
+  url: https://otperchc.bandcamp.com

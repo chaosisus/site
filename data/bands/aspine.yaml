@@ -1,0 +1,89 @@
+name: Aspine
+slug: aspine
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Long Island
+region: New York
+geo: null
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: How Quickly It Can Change (2017)'
+periods: null
+description: 4 piece post hardcore/screamo from Long Island, NY + Queens, NY.
+description_source:
+  label: Bandcamp
+  url: https://aspine.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b1816f9453a28ed1ffd2e1a0c2c944e1.jpg
+  width: 640
+  height: 960
+  page: https://www.last.fm/music/aSpine
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://aspine.bandcamp.com
+releases:
+- title: How Quickly It Can Change
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1727833228_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aspine.bandcamp.com/album/how-quickly-it-can-change
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2992810762
+      track: 1524538954
+  source: https://aspine.bandcamp.com/album/how-quickly-it-can-change
+  with_links: []
+live: []
+members:
+- name: Joe Gomez
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Jeff O' Neill
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Mike Donato
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mike Macchione
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/aSpine
+- label: Discogs
+  url: https://www.discogs.com/artist/5898884-Aspine
+- label: Bandcamp
+  url: https://aspine.bandcamp.com

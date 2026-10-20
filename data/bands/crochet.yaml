@@ -1,0 +1,135 @@
+name: Crochet
+slug: crochet
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+- post-rock
+country: United States
+country_code: US
+city: Las Vegas
+region: Nevada
+geo:
+  lat: 36.175
+  lon: -115.1372
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Crochet is a screamo/math rock band hailing from Las Vegas.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Crochet/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0037910816_10.jpg
+  width: 1200
+  height: 778
+  page: https://702crochet.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://702crochet.bandcamp.com
+releases:
+- title: Birth Piece
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0216077479_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/crochet-birth-piece
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4062786628
+      track: 3390825282
+  source: https://bsdj.bandcamp.com/album/crochet-birth-piece
+  with_links: []
+- title: Cherish
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3911138546_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://702crochet.bandcamp.com/album/cherish
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3364236470
+      track: 1491887241
+  source: https://702crochet.bandcamp.com/album/cherish
+  with_links: []
+live:
+- title: crochet live @ 1720 12/16/23 *multi-cam*
+  url: https://www.youtube.com/watch?v=JUhswRWGjz4
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1853
+  views: 2454
+  embed:
+    type: youtube
+    video: JUhswRWGjz4
+members:
+- name: Zach Tarzi
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Gavin Skougard
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Abigail Villaruz
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jacob Adelmund
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: airon gauff
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: mario garfias
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4a484d9f-6903-4af4-acea-1e297c3162bf
+- label: Last.fm
+  url: https://www.last.fm/music/Crochet
+- label: Discogs
+  url: https://www.discogs.com/artist/14750263-Crochet-5
+- label: Bandcamp
+  url: https://702crochet.bandcamp.com

@@ -1,0 +1,95 @@
+name: Coven
+slug: coven
+aka:
+- COVEN
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: South Burgundy
+region: null
+geo: null
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2020
+  - null
+description: Coven is a French screamo/post-hardcore band started in 2020.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Coven/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c65da8c8f46bf3d728818d8e8aefdb0d.jpg
+  width: 1200
+  height: 800
+  page: https://www.last.fm/music/Coven/+images/c65da8c8f46bf3d728818d8e8aefdb0d
+  credit: Last.fm user DAFEKOP
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://covenscreamo.bandcamp.com
+releases:
+- title: La chaleur nous accable
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4064374037_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://covenscreamo.bandcamp.com/album/la-chaleur-nous-accable
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1137878971
+      track: 2386685006
+  source: https://covenscreamo.bandcamp.com/album/la-chaleur-nous-accable
+  with_links: []
+- title: Le Blizzard Persiste
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3364851574_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rr-03-coven-le-blizzard-persiste
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3981026935
+      track: 3766718572
+  source: https://remorserecords.bandcamp.com/album/rr-03-coven-le-blizzard-persiste
+  with_links: []
+- title: Après l'orage
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0430807286_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nowayasso.bandcamp.com/album/apr-s-lorage
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4112526035
+      track: 244960929
+  source: https://nowayasso.bandcamp.com/album/apr-s-lorage
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/9990469-Coven-16
+- label: Bandcamp
+  url: https://covenscreamo.bandcamp.com

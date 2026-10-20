@@ -1,0 +1,104 @@
+name: Bymyside
+slug: bymyside
+aka:
+- BYMYSIDE
+genres:
+- screamo
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Cesena
+region: Emilia-Romagna
+geo:
+  lat: 44.1391
+  lon: 12.2431
+formed: 2012
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2012
+  - null
+description: Italian screamo hardcore band from Cesena, Emilia-Romagna. Founded in 2012.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5164153-Bymyside
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e49e70fd5230b13e25da0fc5f5b135ee.jpg
+  width: 1822
+  height: 1218
+  page: https://www.last.fm/music/Bymyside
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://bymyside.bandcamp.com
+releases:
+- title: La Negazione della Realtà
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3602326137_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bymyside.bandcamp.com/album/la-negazione-della-realt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4113427172
+      track: 261525064
+  source: https://bymyside.bandcamp.com/album/la-negazione-della-realt
+  with_links: []
+- title: Affogare, Risalire, Ricadere
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3649312320_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pundonorrecords.bandcamp.com/album/pun02-bymyside-affogare-risalire-ricadere
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3244805692
+      track: 3395209563
+  source: https://pundonorrecords.bandcamp.com/album/pun02-bymyside-affogare-risalire-ricadere
+  with_links: []
+- title: Insieme Ricostruire
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1655721745_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vinarecords.bandcamp.com/album/insieme-ricostruire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1617842150
+      track: 2339900434
+  source: https://vinarecords.bandcamp.com/album/insieme-ricostruire
+  with_links: []
+live: []
+members:
+- name: Franz Antonelli
+  id: discogs:10565557
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Bymyside
+- label: Discogs
+  url: https://www.discogs.com/artist/5164153-Bymyside
+- label: Bandcamp
+  url: https://bymyside.bandcamp.com

@@ -1,0 +1,85 @@
+name: '...och sedan drunknade vi'
+slug: och-sedan-drunknade-vi
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Malmö
+region: null
+geo:
+  lat: 55.6059
+  lon: 13.0007
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: …och sedan drunknade vi (Swedish for "…and then we drowned") is a screamo band based in Malmö, Sweden. Formed in 2021.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/...och+sedan+drunknade+vi/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6afa9f1bbb7c49c3ea792d50f3002b0e.jpg
+  width: 2160
+  height: 1440
+  page: https://www.last.fm/music/...och+sedan+drunknade+vi
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://ochsedandrunknadevi.bandcamp.com
+releases:
+- title: liljekonvalj split
+  type: split
+  year: 2022
+  with:
+  - abliss
+  cover:
+    url: https://f4.bcbits.com/img/a1276861043_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seeyounextsummer.bandcamp.com/album/liljekonvalj-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2978807940
+      track: 2403589228
+  source: https://seeyounextsummer.bandcamp.com/album/liljekonvalj-split
+  with_links:
+  - name: abliss
+    slug: null
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - hudsult
+  cover:
+    url: https://f4.bcbits.com/img/a3498829735_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ochsedandrunknadevi.bandcamp.com/album/hudsult-och-sedan-drunknade-vi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 671354434
+      track: 1406798101
+  source: https://ochsedandrunknadevi.bandcamp.com/album/hudsult-och-sedan-drunknade-vi
+  with_links:
+  - name: hudsult
+    slug: hudsult
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/...och+sedan+drunknade+vi
+- label: Discogs
+  url: https://www.discogs.com/artist/14805341-Och-Sedan-Drunknade-Vi

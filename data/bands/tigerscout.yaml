@@ -1,0 +1,117 @@
+name: Tigerscout
+slug: tigerscout
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2010
+formed_basis: source
+ended: 2013
+status: inactive
+status_basis: source
+periods:
+- - 2010
+  - 2013
+description: Tigerscout is a screamo band from various parts of Maryland.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Tigerscout/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003499358_10.jpg
+  width: 634
+  height: 421
+  page: https://tigerscout.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://tigerscout.bandcamp.com
+releases:
+- title: HOME LESS
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3857535874_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tigerscout.bandcamp.com/album/home-less
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 764658019
+      track: 3490900273
+  source: https://tigerscout.bandcamp.com/album/home-less
+  with_links: []
+- title: Were and Always Will Be
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3105364031_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tigerscout.bandcamp.com/album/were-and-always-will-be
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3287216703
+      track: 515721656
+  source: https://tigerscout.bandcamp.com/album/were-and-always-will-be
+  with_links: []
+live:
+- title: TIGERSCOUT live at The Acheron Mar.28th, 2013
+  url: https://www.youtube.com/watch?v=jkuoCw-F510
+  channel: Max Volume Silence
+  kind: live_song
+  year: 2013
+  seconds: 169
+  views: 120
+  embed:
+    type: youtube
+    video: jkuoCw-F510
+members:
+- name: Colin Campbell
+  id: discogs:5657993
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Age Sixteen
+    slug: age-sixteen
+  - name: SWEETHEARTS
+    slug: sweethearts
+- name: Zachariah Bauer
+  id: discogs:14598575
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: For Her I Can Be A Hero
+    slug: null
+connected:
+- name: SWEETHEARTS
+  slug: sweethearts
+  via:
+  - Colin Campbell
+- name: Age Sixteen
+  slug: age-sixteen
+  via:
+  - Colin Campbell
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Tigerscout
+- label: Discogs
+  url: https://www.discogs.com/artist/3594464-Tigerscout
+- label: Bandcamp
+  url: https://tigerscout.bandcamp.com

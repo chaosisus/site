@@ -1,0 +1,117 @@
+name: The Hareste
+slug: the-hareste
+aka:
+- The Haresté
+genres:
+- screamo
+- emoviolence
+tags:
+- grind
+country: United States
+country_code: US
+city: Sioux Falls
+region: South Dakota
+geo:
+  lat: 43.5437
+  lon: -96.728
+formed: 1999
+formed_basis: source
+ended: 2000
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2000
+description: The Hareste was a short-live screamo band, hailing from Sioux Falls, South Dakota. They were active from 1999-2000, and only made two releases. A five track self-titled 7", and a six track CDr, A Symphony of Horrors, of what was supposed to be for a three-way split with Pg. 99 and Love Lost But Not Forgotten that never happened.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Hareste/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0f13d6e99bea4a73b2700ea54ea835cb.jpg
+  width: 594
+  height: 472
+  page: https://www.last.fm/music/The+Hareste
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://thehareste.bandcamp.com
+releases:
+- title: Self-Titled
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2076755617_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thehareste.bandcamp.com/album/self-titled-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3192513509
+      track: 2074498972
+  source: https://thehareste.bandcamp.com/album/self-titled-7
+  with_links: []
+- title: a symphony of horrors
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0779089974_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thehareste.bandcamp.com/album/a-symphony-of-horrors
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 933698079
+      track: 748540559
+  source: https://thehareste.bandcamp.com/album/a-symphony-of-horrors
+  with_links: []
+live: []
+members:
+- name: Carissa Vanderlinde
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt Burns
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Patrick Pate
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Orland Mcfarland
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Shawn Mcfarland
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Hareste
+- label: Bandcamp
+  url: https://thehareste.bandcamp.com

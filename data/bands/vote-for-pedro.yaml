@@ -1,0 +1,140 @@
+name: Vote For Pedro
+slug: vote-for-pedro
+aka:
+- VoteForPedro
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United Kingdom
+country_code: GB
+city: Manchester
+region: null
+geo:
+  lat: 53.4809
+  lon: -2.2374
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence band from Manchester, England.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16798540-Vote-For-Pedro
+photo:
+  url: https://voteforpedro.neocities.org/gang.jpg
+  width: 1364
+  height: 908
+  page: https://voteforpedro.neocities.org/
+  credit: Vote For Pedro
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://voteforpedro1.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Countless Rooftops
+  cover:
+    url: https://f4.bcbits.com/img/a2434257005_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voteforpedro1.bandcamp.com/album/split-with-xcountlessrooftopsx
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4182592754
+      track: 2645953199
+  source: https://voteforpedro1.bandcamp.com/album/split-with-xcountlessrooftopsx
+  with_links:
+  - name: Countless Rooftops
+    slug: null
+- title: A Requiem for Rhys John Jones
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2495000152_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voteforpedro1.bandcamp.com/album/a-requiem-for-rhys-john-jones
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 240214165
+      track: 2341586123
+  source: https://voteforpedro1.bandcamp.com/album/a-requiem-for-rhys-john-jones
+  with_links: []
+live:
+- title: 2026-09-26 Vote For Pedro Set 1 LIVE! Acoustic Fingers
+  url: https://www.youtube.com/watch?v=7zLdaD2qUhM
+  channel: Crazy Fingers
+  kind: full_set
+  year: 2026
+  seconds: 4887
+  views: 348
+  embed:
+    type: youtube
+    video: 7zLdaD2qUhM
+- title: Vote For Pedro - Live @ Centrala, Birmingham 13/4/2025
+  url: https://www.youtube.com/watch?v=LMcec4brQjU
+  channel: snuffpuff2005
+  kind: full_set
+  year: 2025
+  seconds: 992
+  views: 316
+  embed:
+    type: youtube
+    video: LMcec4brQjU
+- title: VOTE FOR PEDRO Live at Yellow Arch, Sheffield 27/4/25
+  url: https://www.youtube.com/watch?v=cUte9btY2Sg
+  channel: served cold
+  kind: full_set
+  year: 2025
+  seconds: 894
+  views: 163
+  embed:
+    type: youtube
+    video: cUte9btY2Sg
+members:
+- name: Freya Golden
+  id: discogs:16798543
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Miles Smith
+  id: discogs:16798549
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Archie Owen
+  id: discogs:16798552
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Frank Scott
+  id: discogs:16798558
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/16798540-Vote-For-Pedro
+- label: Bandcamp
+  url: https://voteforpedro1.bandcamp.com

@@ -1,0 +1,132 @@
+name: Trueth
+slug: trueth
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Penzance
+region: null
+geo:
+  lat: 50.1186
+  lon: -5.5371
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: Punk from Cornwall / Plymouth, UK.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Trueth/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/05407ef9bb6845cbc5891988278a9e1c.jpg
+  width: 916
+  height: 638
+  page: https://www.last.fm/music/Trueth
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4474802-Trueth
+releases:
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Healing Powers
+  - Akallabêth
+  cover:
+    url: https://f4.bcbits.com/img/a2646300942_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wolftowndiy.bandcamp.com/album/split-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1092555616
+      track: 4206768760
+  source: https://wolftowndiy.bandcamp.com/album/split-12
+  with_links:
+  - name: Healing Powers
+    slug: healing-powers
+  - name: Akallabêth
+    slug: null
+live: []
+members:
+- name: Mikee Parker
+  id: discogs:4010335
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Soma
+    slug: soma
+  - name: Ravachol
+    slug: ravachol
+  - name: Crows-An-Wra
+    slug: crows-an-wra
+  - name: Wild Stallions
+    slug: null
+  - name: Mia Hope
+    slug: null
+  - name: Serena Joy
+    slug: null
+  - name: Missiles Of Uncertain Destinations
+    slug: null
+  - name: Boxkite
+    slug: null
+  - name: Grim Harvest
+    slug: null
+  - name: Peat Boggs
+    slug: null
+- name: Taliesin Leboutillier
+  id: discogs:4215842
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Soma
+    slug: soma
+  - name: We Came Out Like Tigers
+    slug: we-came-out-like-tigers
+  - name: No Omega
+    slug: null
+  - name: Goodtime Boys
+    slug: null
+  - name: Samoans
+    slug: null
+  - name: Questionable Youth
+    slug: null
+  - name: The Constellation Lyra
+    slug: null
+  - name: Sick Again
+    slug: null
+connected:
+- name: Soma
+  slug: soma
+  via:
+  - Mikee Parker
+  - Taliesin Leboutillier
+- name: Crows-An-Wra
+  slug: crows-an-wra
+  via:
+  - Mikee Parker
+- name: Ravachol
+  slug: ravachol
+  via:
+  - Mikee Parker
+- name: We Came Out Like Tigers
+  slug: we-came-out-like-tigers
+  via:
+  - Taliesin Leboutillier
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Trueth
+- label: Discogs
+  url: https://www.discogs.com/artist/4474802-Trueth

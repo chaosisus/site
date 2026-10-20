@@ -1,0 +1,145 @@
+name: Flowersfightforsunshine
+slug: flowersfightforsunshine
+aka:
+- flowersfightforsunshine
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: null
+region: Ontario
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence Duo from Canada
+description_source:
+  label: Bandcamp
+  url: https://flowersfightforsunshine.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6cfc500d64ed99a8828279a1fbba29ec.jpg
+  width: 1080
+  height: 1350
+  page: https://www.last.fm/music/Flowersfightforsunshine
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://flowersfightforsunshine.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Obscured Wingtip Memoir
+  cover:
+    url: https://f4.bcbits.com/img/a3045299826_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowersfightforsunshine.bandcamp.com/album/split-with-obscured-wingtip-memoir
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4172065793
+      track: 2801484119
+  source: https://flowersfightforsunshine.bandcamp.com/album/split-with-obscured-wingtip-memoir
+  with_links:
+  - name: Obscured Wingtip Memoir
+    slug: obscured-wingtip-memoir
+- title: s/t
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2364517697_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/flowersfightforsunshine-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 954994396
+      track: 465770622
+  source: https://bsdj.bandcamp.com/album/flowersfightforsunshine-s-t
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - badtz maru
+  cover:
+    url: https://f4.bcbits.com/img/a1869766580_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowersfightforsunshine.bandcamp.com/album/split-with-badtzmaru
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 364681607
+      track: 310606728
+  source: https://flowersfightforsunshine.bandcamp.com/album/split-with-badtzmaru
+  with_links:
+  - name: badtz maru
+    slug: badtz-maru
+live:
+- title: flowersfightforsunshine, Live at SOS Fest. Hamilton, Ontario 2024
+  url: https://www.youtube.com/watch?v=UTcBCrcW1YQ
+  channel: User Friendly Recordings
+  kind: full_set
+  year: 2024
+  seconds: 1382
+  views: 45
+  embed:
+    type: youtube
+    video: UTcBCrcW1YQ
+members:
+- name: Nolan
+  id: null
+  status: current
+  roles:
+  - vocals
+  - noise
+  years: null
+  also: []
+- name: Bea
+  id: null
+  status: current
+  roles:
+  - guitar
+  - noise
+  - synthesizer
+  years: null
+  also: []
+- name: Tedone
+  id: null
+  status: former
+  roles:
+  - vocals
+  - noise
+  years: null
+  also: []
+- name: Fui
+  id: null
+  status: former
+  roles:
+  - guitar
+  - synthesizer
+  - noise
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Flowersfightforsunshine
+- label: Discogs
+  url: https://www.discogs.com/artist/13486489-flowersfightforsunshine
+- label: Bandcamp
+  url: https://flowersfightforsunshine.bandcamp.com

@@ -1,0 +1,148 @@
+name: Wreathe
+slug: wreathe
+aka: []
+genres:
+- emo-crust
+tags:
+- crust
+country: United Kingdom
+country_code: GB
+city: London
+region: null
+geo:
+  lat: 51.5085
+  lon: -0.1257
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: The Land Is Not An Idle God (2023)'
+periods: null
+description: Anti-fascist emo crust from London, UK.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Wreathe/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0035757928_10.jpg
+  width: 1200
+  height: 800
+  page: https://wreathepunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wreathepunx.bandcamp.com
+releases:
+- title: The Land Is Not An Idle God
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3200588751_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wreathepunx.bandcamp.com/album/the-land-is-not-an-idle-god
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3237793833
+      track: 1998349449
+  source: https://wreathepunx.bandcamp.com/album/the-land-is-not-an-idle-god
+  with_links: []
+live: []
+members:
+- name: Alex Bradshaw
+  id: discogs:935521
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Anopheli
+    slug: anopheli
+  - name: Morrow
+    slug: null
+  - name: Fall Of Efrafa
+    slug: null
+  - name: Light Bearer
+    slug: null
+  - name: Momentum
+    slug: null
+  - name: Carnist
+    slug: null
+  - name: Archivist
+    slug: null
+  - name: Eleleth
+    slug: null
+  - name: Worst Witch
+    slug: null
+  - name: Urskek
+    slug: null
+  - name: Dinomania
+    slug: null
+  - name: Median Rot
+    slug: null
+- name: Dave Robinson
+  id: discogs:4814410
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Morrow
+    slug: null
+  - name: Fireapple Red
+    slug: null
+  - name: Mahumodo
+    slug: null
+  - name: Devil Sold His Soul
+    slug: null
+  - name: '*Shels'
+    slug: null
+  - name: Carnist
+    slug: null
+  - name: Hope & State
+    slug: null
+  - name: March Of The Raptors
+    slug: null
+- name: Mark
+  id: discogs:6765350
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jose Ortega Quilez
+  id: discogs:7247540
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Arboricidio
+    slug: arboricidio
+  - name: Morrow
+    slug: null
+- name: Greg
+  id: discogs:13314306
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Anopheli
+  slug: anopheli
+  via:
+  - Alex Bradshaw
+- name: Arboricidio
+  slug: arboricidio
+  via:
+  - Jose Ortega Quilez
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/13314303-Wreathe
+- label: Bandcamp
+  url: https://wreathepunx.bandcamp.com

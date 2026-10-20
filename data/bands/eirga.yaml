@@ -1,0 +1,97 @@
+name: EIRGA
+slug: eirga
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2013
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2013
+  - 2015
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0004210353_10.jpg
+  width: 1200
+  height: 800
+  page: https://eirga.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://eirga.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - YСПЕХ!
+  cover:
+    url: https://f4.bcbits.com/img/a0205643169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eirga.bandcamp.com/album/eirga-y-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 128405665
+      track: 2994534677
+  source: https://eirga.bandcamp.com/album/eirga-y-split
+  with_links:
+  - name: YСПЕХ!
+    slug: null
+- title: TWARZ
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3177331919_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://leadriversrecords.bandcamp.com/album/twarz
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3619699822
+      track: 1630932580
+  source: https://leadriversrecords.bandcamp.com/album/twarz
+  with_links: []
+- title: \ Good Mourning! \ Ревность
+  type: split
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0426151780_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eirga.bandcamp.com/album/eirga-good-mourning-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2200376180
+      track: 3132299998
+  source: https://eirga.bandcamp.com/album/eirga-good-mourning-split
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/EIRGA
+- label: Bandcamp
+  url: https://eirga.bandcamp.com

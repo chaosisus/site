@@ -1,0 +1,172 @@
+name: Heroin
+slug: heroin
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 1989
+formed_basis: source
+ended: 1993
+status: inactive
+status_basis: source
+periods:
+- - 1989
+  - 1993
+description: Heroin was an American hardcore punk band formed in San Diego, California, in 1989 within the underground Californian punk scene. They released 17 songs before breaking up in 1993, pioneering the screamo genre.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Heroin_%28band%29
+photo:
+  url: https://f4.bcbits.com/img/0032869219_10.jpg
+  width: 1200
+  height: 805
+  page: https://heroinsl.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://heroinsl.bandcamp.com
+releases:
+- title: All About Heroin
+  type: ep
+  year: 1991
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/427e4228-88ef-4cb8-9da3-5c3722debe6e/43363733606-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=d0PeuLEsM-k
+    platform: youtube
+    embed:
+      type: youtube
+      video: d0PeuLEsM-k
+  source: https://musicbrainz.org/release-group/869cc369-0485-30b7-abeb-eb06c2f97dbb
+  with_links: []
+- title: Heroin
+  type: lp
+  year: 1993
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/7e768907-c36c-40d2-9f66-588f07e2b837/13219383936-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=lDgJZZEsUsQ,OvZzhBMnx3Q,b-ZSL6WBVcg,d2RUUtuMc8U,z4SqeVwvics,wolF6gz4Q2c
+    platform: youtube
+    embed:
+      type: youtube
+      video: lDgJZZEsUsQ
+      videos:
+      - lDgJZZEsUsQ
+      - OvZzhBMnx3Q
+      - b-ZSL6WBVcg
+      - d2RUUtuMc8U
+      - z4SqeVwvics
+      - wolF6gz4Q2c
+  source: https://musicbrainz.org/release-group/3d67a250-8626-314e-a869-4748c4c38c9f
+  with_links: []
+live: []
+members:
+- name: Matt Anderson
+  id: discogs:478322
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Rice
+    slug: null
+  - name: Spacehorse
+    slug: null
+  - name: End of the Line
+    slug: null
+  - name: Battalion Of Saints
+    slug: null
+  - name: Crossed Out
+    slug: null
+  - name: Sloog
+    slug: null
+  - name: Mannekin Piss
+    slug: null
+  - name: Tap And Die
+    slug: null
+- name: Scott Bartoloni
+  id: discogs:1458057
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Clikatat Ikatowi
+    slug: clikatat-ikatowi
+  - name: End of the Line
+    slug: null
+  - name: Statue
+    slug: null
+  - name: Forced Down
+    slug: null
+  - name: Spacehorse
+    slug: null
+  - name: Battalion of Saints
+    slug: null
+  - name: Mannekin Piss
+    slug: null
+- name: Ron Johnson
+  id: discogs:2644647
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Second Story Window
+    slug: null
+- name: Aaron Montaigne
+  id: discogs:544693
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Antioch Arrow
+    slug: antioch-arrow
+  - name: Tarot Bolero
+    slug: null
+  - name: End of the Line
+    slug: null
+  - name: The Chandeliers
+    slug: null
+  - name: Dangerous Boys Club
+    slug: null
+  - name: VR Sex
+    slug: null
+  - name: Decapitated Lovers
+    slug: null
+connected:
+- name: Antioch Arrow
+  slug: antioch-arrow
+  via:
+  - Aaron Montaigne
+- name: Clikatat Ikatowi
+  slug: clikatat-ikatowi
+  via:
+  - Scott Bartoloni
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b0731d32-dbee-43fe-93df-5c9cef923eb4
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Heroin_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Heroin
+- label: Discogs
+  url: https://www.discogs.com/artist/596046-Heroin-3
+- label: Bandcamp
+  url: https://heroinsl.bandcamp.com

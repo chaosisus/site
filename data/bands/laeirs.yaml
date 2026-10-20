@@ -1,0 +1,155 @@
+name: Laeirs
+slug: laeirs
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Sunshine Coast
+region: null
+geo:
+  lat: -26.6568
+  lon: 153.0796
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: Three-piece band from Sunshine Coast, Australia. Born autumn 2010.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Laeirs/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e6f1e60c611068493a898c540e309273.jpg
+  width: 480
+  height: 720
+  page: https://www.last.fm/music/Laeirs
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3107109-Laeirs
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Diploid
+  cover:
+    url: https://i.discogs.com/zy91VPcHivfv_xcU22XiNCq2EMKqV2zkFWN5ikF-I70/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzYx/MDE2LTE1MDM4Mzk3/MDQtMTk0OC5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen: null
+  source: https://www.discogs.com/release/10761016-Diploid-Laeirs-Diploid-Laeirs
+  with_links:
+  - name: Diploid
+    slug: null
+- title: Laeirs
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/TMu6D2m5rtFJH9S-ojXbYwt9ZjO7AqTjW-5SGgNXSlk/rs:fit/g:sm/q:90/h:600/w:433/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MzE3/MzctMTM2NDcwODgw/NC01OTkxLmpwZWc.jpeg
+    width: 433
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=LfQ7i2_w2Xg
+    platform: youtube
+    embed:
+      type: youtube
+      video: LfQ7i2_w2Xg
+  source: https://www.discogs.com/master/1155533-Laeirs-Laeirs
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Coma Regalia
+  cover:
+    url: https://i.discogs.com/D0Qr3To_SV0QQ75YYANfh-54YDwSaybZMUXW55A3C5g/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODc1/NzgtMTM5NzY0Nzg2/My04MDY2LmpwZWc.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=VNFIdL0GCtw
+    platform: youtube
+    embed:
+      type: youtube
+      video: VNFIdL0GCtw
+  source: https://www.discogs.com/master/558264-Coma-Regalia-Laeirs-Coma-Regalia-Laeirs-Split
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Emotional Blackmail
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://i.discogs.com/uinr2J7wajYEhrhiM7g3dpydLihb61MO36hsF0bBxo4/rs:fit/g:sm/q:90/h:454/w:457/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MzE3/NjktMTM2NDcxMDUy/MS0yNDU1LmpwZWc.jpeg
+    width: 457
+    height: 454
+  listen: null
+  source: https://www.discogs.com/release/4431769-Laeirs-Emotional-Blackmail
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Minaret
+  cover:
+    url: https://i.discogs.com/NDYqRgqLP13h6lDDV4HaXHdtjsHXQkoEq-WAMcJ3n5A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMzI0/NjctMTM4ODI2MDQ5/OC0zMjYyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=91TerRpFNCU
+    platform: youtube
+    embed:
+      type: youtube
+      video: 91TerRpFNCU
+  source: https://www.discogs.com/master/876227-Minaret-2-Laeirs-Minaret-Laeirs
+  with_links:
+  - name: Minaret
+    slug: minaret
+live:
+- title: Laeirs (Rhys's House Show)
+  url: https://www.youtube.com/watch?v=KzIs7mfR-wM
+  channel: SunshineCoastHC
+  kind: full_set
+  year: 2011
+  seconds: 841
+  views: 808
+  embed:
+    type: youtube
+    video: KzIs7mfR-wM
+members:
+- name: Jarrad Williams
+  id: discogs:3222973
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Fraser Biden
+  id: discogs:3222975
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Zach Mccallum
+  id: discogs:3223084
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Laeirs
+- label: Discogs
+  url: https://www.discogs.com/artist/3107109-Laeirs

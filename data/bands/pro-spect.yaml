@@ -1,0 +1,172 @@
+name: Pro'Spect
+slug: pro-spect
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Sankt-Peterburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2003
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 2003
+  - 2007
+description: PRO'spect is a russian emo \ screamo band from St. Petersburg, Russia. The history of the band called PRO'spect began in the end of 2003.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Pro%27Spect/+wiki
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/13370676-ProSpect
+releases:
+- title: 07.EP
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/BHJUesil7s1rD_lcsc0T3lSJX0vgZfieaippN0peANs/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTMy/ODQxLTE3MDA0NzQ2/OTMtNDQ2Ny5qcGVn.jpeg
+    width: 600
+    height: 542
+  listen:
+    url: https://www.youtube.com/watch?v=VsSa2rZhQBQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: VsSa2rZhQBQ
+  source: https://www.discogs.com/release/27932841-ProSpect-07EP
+  with_links: []
+- title: Pro'Spect
+  type: ep
+  year: 2007
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=8HQQL5XS4kw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8HQQL5XS4kw
+  source: https://musicbrainz.org/release-group/622a7688-2bb5-414e-b5ad-18b346aaba17
+  with_links: []
+- title: 07. ƐP not for sɑle
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://i.discogs.com/5Q-419XfPdyXTp0qIfGXOSZXTkm1bnV7g--z4LrEqVc/rs:fit/g:sm/q:90/h:415/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTY3/MjQ3LTE3NzE2NjEy/OTItOTgwNS5qcGVn.jpeg
+    width: 412
+    height: 415
+  listen: null
+  source: https://www.discogs.com/release/36567247-ProSpect-07-ƐP-not-for-sɑle
+  with_links: []
+live: []
+members:
+- name: Дмитрий Тащилин
+  id: mb:298d76d5-f75a-4146-a478-273c0a863822
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Olše
+    slug: olse
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+  - name: Aurora
+    slug: null
+- name: Александр Вершинин
+  id: mb:a6a32a2c-8065-47f7-b1c3-0256034324bc
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Olše
+    slug: olse
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+  - name: Show Me a Dinosaur
+    slug: null
+connected:
+- name: Olše
+  slug: olse
+  via:
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+  - Дмитрий Тащилин
+  - Александр Вершинин
+- name: Marschak
+  slug: marschak
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Дмитрий Тащилин
+  - Александр Вершинин
+- name: Diving Into The Wall
+  slug: diving-into-the-wall
+  via:
+  - Дмитрий Тащилин
+  - Александр Вершинин
+  - Михаил Сердюков
+- name: Every Time She Lied
+  slug: every-time-she-lied
+  via:
+  - Дмитрий Тащилин
+  - Александр Вершинин
+  - Имам Шахбанов
+- name: SHOT TWICE
+  slug: shot-twice
+  via:
+  - Дмитрий Тащилин
+  - Александр Вершинин
+  - Роман Саенко
+- name: Tarkovsky
+  slug: tarkovsky
+  via:
+  - Прощальный релиз группы
+  - Дмитрий Тащилин
+  - Александр Вершинин
+- name: The Bride of Changes
+  slug: the-bride-of-changes
+  via:
+  - Вадим Брайдов
+  - Дмитрий Тащилин
+  - Александр Вершинин
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/38edd72b-5029-4bb0-a0ef-4d00e7b48c6d
+- label: Last.fm
+  url: https://www.last.fm/music/Pro%27Spect
+- label: Discogs
+  url: https://www.discogs.com/artist/13370676-ProSpect

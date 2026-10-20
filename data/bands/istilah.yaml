@@ -1,0 +1,130 @@
+name: istilah
+slug: istilah
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Singapore
+country_code: SG
+city: null
+region: null
+geo: null
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Dark Hours (2024)'
+periods: null
+description: Istilah is a 4-piece screamo band from Singapore.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5164163-Istilah
+photo:
+  url: https://f4.bcbits.com/img/0036980710_10.jpg
+  width: 1200
+  height: 800
+  page: https://istilah.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://istilah.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - rûth
+  - ilill
+  cover:
+    url: https://f4.bcbits.com/img/a1138589420_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://istilah.bandcamp.com/album/4-way-split-with-5000-r-th-ilill
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3115949913
+      track: 518372904
+  source: https://istilah.bandcamp.com/album/4-way-split-with-5000-r-th-ilill
+  with_links:
+  - name: rûth
+    slug: ruth
+  - name: ilill
+    slug: ilill
+- title: Fill The Void
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3575103614_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://istilah.bandcamp.com/album/fill-the-void-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1927728006
+      track: 2846891044
+  source: https://istilah.bandcamp.com/album/fill-the-void-ep
+  with_links: []
+- title: Dark Hours
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3341340258_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/istilah-dark-hours
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3722004872
+      track: 549725765
+  source: https://bsdj.bandcamp.com/album/istilah-dark-hours
+  with_links: []
+live:
+- title: ISTILAH Live @ Room 526. A Tour Devine
+  url: https://www.youtube.com/watch?v=9XbJQ4JCkIQ
+  channel: Amatos Sotama
+  kind: full_set
+  year: 2025
+  seconds: 1315
+  views: 175
+  embed:
+    type: youtube
+    video: 9XbJQ4JCkIQ
+members:
+- name: Amatos
+  id: discogs:6169930
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Sjanse
+    slug: sjanse
+  - name: Pathos
+    slug: pathos
+  - name: RATAA
+    slug: null
+connected:
+- name: Pathos
+  slug: pathos
+  via:
+  - Amatos
+- name: Sjanse
+  slug: sjanse
+  via:
+  - Amatos
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Istilah
+- label: Discogs
+  url: https://www.discogs.com/artist/5164163-Istilah
+- label: Bandcamp
+  url: https://istilah.bandcamp.com

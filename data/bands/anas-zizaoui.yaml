@@ -1,0 +1,113 @@
+name: Anas Zizaoui
+slug: anas-zizaoui
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Spain
+country_code: ES
+city: Valencia
+region: null
+geo:
+  lat: 39.4739
+  lon: -0.3797
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence band from Valencia, Spain.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15890555-Anas-Zizaoui
+photo:
+  url: https://f4.bcbits.com/img/0037160465_10.jpg
+  width: 900
+  height: 1200
+  page: https://anaszizaoui.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://anaszizaoui.bandcamp.com
+releases:
+- title: 'Kansas (Misuri): Lo que perdimos'
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3455815077_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tarrarecords.bandcamp.com/album/kansas-misuri-lo-que-perdimos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3837111675
+      track: 3310520812
+  source: https://tarrarecords.bandcamp.com/album/kansas-misuri-lo-que-perdimos
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Hummm
+  - Comisario Cosme
+  cover:
+    url: https://f4.bcbits.com/img/a3017484582_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anaszizaoui.bandcamp.com/album/split-w-hummm-comisario-cosme
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1658636741
+  source: https://anaszizaoui.bandcamp.com/album/split-w-hummm-comisario-cosme
+  with_links:
+  - name: Hummm
+    slug: null
+  - name: Comisario Cosme
+    slug: comisario-cosme
+live:
+- title: Anas Zizaoui 21.12.25
+  url: https://www.youtube.com/watch?v=DCSTnRjF2vg
+  channel: ślimak
+  kind: full_set
+  year: 2025
+  seconds: 938
+  views: 415
+  embed:
+    type: youtube
+    video: DCSTnRjF2vg
+- title: Anas Zizaoui live (CSOA l'Horta 12-14-24)
+  url: https://www.youtube.com/watch?v=3mtq-hqOkzY
+  channel: nsg
+  kind: full_set
+  year: 2024
+  seconds: 1173
+  views: 304
+  embed:
+    type: youtube
+    video: 3mtq-hqOkzY
+- title: Anas Zizaoui live somewhere 2024
+  url: https://www.youtube.com/watch?v=rE4bbC9-HvM
+  channel: jg. par
+  kind: full_set
+  year: 2024
+  seconds: 1118
+  views: 407
+  embed:
+    type: youtube
+    video: rE4bbC9-HvM
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Anas+Zizaoui
+- label: Discogs
+  url: https://www.discogs.com/artist/15890555-Anas-Zizaoui
+- label: Bandcamp
+  url: https://anaszizaoui.bandcamp.com

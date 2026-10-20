@@ -1,0 +1,228 @@
+name: Cease Upon The Capitol
+slug: cease-upon-the-capitol
+aka:
+- Cease Upon the Capitol
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Nashville
+region: Tennessee
+geo:
+  lat: 36.1659
+  lon: -86.7844
+formed: 2004
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2007
+description: Cease Upon the Capitol was a band from Nashville, Tennessee. They played screamo/punk/post-rock like La Quiete, Raein, Rodan & Envy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cease+Upon+the+Capitol/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/549625b5f23ff400d0ed767a9ca16472.jpg
+  width: 763
+  height: 504
+  page: https://www.last.fm/music/Cease+Upon+the+Capitol/+images/549625b5f23ff400d0ed767a9ca16472
+  credit: Last.fm user xanatankumi
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ceaseuponthecapitol.bandcamp.com
+releases:
+- title: The End of History
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0872427747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meatcubelabel.bandcamp.com/album/the-end-of-history
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2828458922
+      track: 2947534182
+  source: https://meatcubelabel.bandcamp.com/album/the-end-of-history
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Silbato
+  cover:
+    url: https://i.discogs.com/CreZuhAuQoShsfxsbwnDumW5WJjdxH1BgWNMmIBDEt0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDEx/MzQtMTUxNTI5MzY4/OC0xMTYzLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=CMHH-nkt-0I
+    platform: youtube
+    embed:
+      type: youtube
+      video: CMHH-nkt-0I
+  source: https://www.discogs.com/release/2841134-Silbato-Cease-Upon-The-Capitol-Silbato-Cease-Upon-The-Capitol
+  with_links:
+  - name: Silbato
+    slug: silbato
+- title: Single Series
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/msv00BJsZ3p-mVxNk9egKHHl1Lc55b-DDF0kMhIgvjg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDAz/MjctMTUzODkyMzc4/OS05OTQzLnBuZw.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=cpE1tVk7A_g
+    platform: youtube
+    embed:
+      type: youtube
+      video: cpE1tVk7A_g
+  source: https://www.discogs.com/master/767358-Cease-Upon-The-Capitol-Single-Series
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Trikorona
+  cover:
+    url: https://i.discogs.com/6oX5uY28d1XQk4ZlXhLgsmChqB8HsUUwocgO5c1aQ-A/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTE5/MjEtMTc0MzUyMzQ5/NC0yMjgzLmpwZWc.jpeg
+    width: 579
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=EXAV5msJ8rc
+    platform: youtube
+    embed:
+      type: youtube
+      video: EXAV5msJ8rc
+  source: https://www.discogs.com/release/3551921-Cease-Upon-The-Capitol-Trikorona-Cease-Upon-The-Capitol-Trikorona
+  with_links:
+  - name: Trikorona
+    slug: null
+live:
+- title: Cease Upon The Capitol -  Munich, DE - 06.08.2006
+  url: https://www.youtube.com/watch?v=ObqSuJOELng
+  channel: ryanmurakami
+  kind: full_set
+  year: 2006
+  seconds: 1581
+  views: 223
+  embed:
+    type: youtube
+    video: ObqSuJOELng
+- title: Cease Upon The Capitol - Donauwörth, DE - 06.09.2006
+  url: https://www.youtube.com/watch?v=CvJVGwcspXI
+  channel: ryanmurakami
+  kind: full_set
+  year: 2006
+  seconds: 1258
+  views: 212
+  embed:
+    type: youtube
+    video: CvJVGwcspXI
+members:
+- name: Sean Conley
+  id: discogs:1475404
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Dolcim
+    slug: dolcim
+  - name: ENDAMORI
+    slug: endamori
+- name: Matt Strickland
+  id: discogs:1735832
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Dolcim
+    slug: dolcim
+  - name: SUBJECTS/RULERS
+    slug: subjects-rulers
+- name: Ryan Lewis
+  id: discogs:2118139
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Singaia
+    slug: singaia
+  - name: Sanctions
+    slug: null
+  - name: The Baldwin Mass Suicide
+    slug: null
+- name: Roy Batts
+  id: discogs:2177038
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Dolcim
+    slug: dolcim
+  - name: SUBJECTS/RULERS
+    slug: subjects-rulers
+  - name: Altar Of Complaints
+    slug: null
+  - name: Sightblinder
+    slug: null
+- name: Ian Gallagher
+  id: discogs:2107412
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ben Johnson
+  id: discogs:2118149
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Dolcim
+  slug: dolcim
+  via:
+  - Sean Conley
+  - Matt Strickland
+  - Roy Batts
+- name: ENDAMORI
+  slug: endamori
+  via:
+  - Sean Conley
+  - sean conley
+- name: SUBJECTS/RULERS
+  slug: subjects-rulers
+  via:
+  - Matt Strickland
+  - Roy Batts
+- name: Singaia
+  slug: singaia
+  via:
+  - Ryan Lewis
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cease+Upon+the+Capitol
+- label: Discogs
+  url: https://www.discogs.com/artist/1015571-Cease-Upon-The-Capitol
+- label: Bandcamp
+  url: https://ceaseuponthecapitol.bandcamp.com

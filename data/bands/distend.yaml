@@ -1,0 +1,114 @@
+name: Distend
+slug: distend
+aka:
+- distend
+genres:
+- screamo
+tags:
+- blackened
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: IX (2023)'
+periods: null
+description: Blackgaze/Screamo, USA (Baltimore).
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/8215389-Distend
+photo:
+  url: https://f4.bcbits.com/img/0034437285_10.jpg
+  width: 843
+  height: 1086
+  page: https://distendmd.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://distendmd.bandcamp.com
+releases:
+- title: Distend
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1051219443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://distendmd.bandcamp.com/album/distend
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1043763112
+      track: 1839895014
+  source: https://distendmd.bandcamp.com/album/distend
+  with_links: []
+- title: Kill The Future; Fuck Yourself
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1917084567_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://distendmd.bandcamp.com/album/kill-the-future-fuck-yourself
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1817423189
+      track: 3140203802
+  source: https://distendmd.bandcamp.com/album/kill-the-future-fuck-yourself
+  with_links: []
+- title: is
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3716356301_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://distendmd.bandcamp.com/album/is
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3295187365
+      track: 3464561564
+  source: https://distendmd.bandcamp.com/album/is
+  with_links: []
+- title: IX
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3748100550_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fiadh.bandcamp.com/album/ix
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3041616636
+      track: 2772136003
+  source: https://fiadh.bandcamp.com/album/ix
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/distend
+- label: Discogs
+  url: https://www.discogs.com/artist/8215389-Distend
+- label: Bandcamp
+  url: https://distendmd.bandcamp.com

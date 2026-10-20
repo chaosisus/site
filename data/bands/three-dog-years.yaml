@@ -1,0 +1,91 @@
+name: Three Dog Years
+slug: three-dog-years
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: screamo band from Indianapolis.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17927451-Three-Dog-Years
+photo:
+  url: https://f4.bcbits.com/img/0046770301_10.jpg
+  width: 1200
+  height: 900
+  page: https://threedogyears.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://threedogyears.bandcamp.com
+releases:
+- title: Girly Songs
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0425947027_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://threedogyears.bandcamp.com/album/girly-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1633030850
+      track: 1202772361
+  source: https://threedogyears.bandcamp.com/album/girly-songs
+  with_links: []
+live: []
+members:
+- name: Eston Inskeep
+  id: discogs:16628381
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also:
+  - name: starsfadingoutquietly
+    slug: starsfadingoutquietly
+- name: Dorian Arellano-Aviles
+  id: discogs:17927454
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Jamie Miller
+  id: discogs:17927463
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected:
+- name: starsfadingoutquietly
+  slug: starsfadingoutquietly
+  via:
+  - Eston Inskeep
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Three+Dog+Years
+- label: Discogs
+  url: https://www.discogs.com/artist/17927451-Three-Dog-Years
+- label: Bandcamp
+  url: https://threedogyears.bandcamp.com

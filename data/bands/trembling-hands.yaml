@@ -1,0 +1,170 @@
+name: Trembling Hands
+slug: trembling-hands
+aka:
+- trembling hands
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Gothenburg
+region: null
+geo:
+  lat: 57.7072
+  lon: 11.9668
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: LP (2014)'
+periods: null
+description: Trembling Hands is a three-piece band from Gothenburg, Sweden with members of Suis La Lune and Tjuvjakt. In their music they combine elements from screamo, emo, hardcore and post-rock.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Trembling+Hands/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003404686_10.jpg
+  width: 1200
+  height: 803
+  page: https://tremblinghands.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://tremblinghands.bandcamp.com
+releases:
+- title: Nights/Days
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1539586016_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tremblinghands.bandcamp.com/album/nights-days
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3424555937
+      track: 896318091
+  source: https://tremblinghands.bandcamp.com/album/nights-days
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Wits End
+  cover:
+    url: https://f4.bcbits.com/img/a1357238025_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tremblinghands.bandcamp.com/album/split-7-with-wits-end
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 714556209
+  source: https://tremblinghands.bandcamp.com/album/split-7-with-wits-end
+  with_links:
+  - name: Wits End
+    slug: null
+- title: LP
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2732525985_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tremblinghands.bandcamp.com/album/lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 922461773
+      track: 2661356082
+  source: https://tremblinghands.bandcamp.com/album/lp
+  with_links: []
+live: []
+members:
+- name: Henning Runolf
+  id: discogs:948213
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Suis La Lune
+    slug: suis-la-lune
+  - name: Mixtapes & Cellmates
+    slug: null
+  - name: Years Passing
+    slug: null
+  - name: Sore Eyelids
+    slug: null
+  - name: Edweena
+    slug: null
+  - name: Räd
+    slug: null
+  - name: Regnmoln
+    slug: null
+  - name: New Decade
+    slug: null
+  - name: Skeletor
+    slug: null
+  - name: Helvete Också
+    slug: null
+  - name: Guilt Casket
+    slug: null
+  - name: left in-between
+    slug: null
+- name: Johan Dyrssen
+  id: discogs:2801136
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Ephemera
+    slug: ephemera
+- name: Henrik Michelson
+  id: discogs:2801137
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Daniel Pettersson
+  id: discogs:4903822
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Suis La Lune
+    slug: suis-la-lune
+  - name: September Malevolence
+    slug: null
+  - name: Malysz
+    slug: null
+  - name: Bruksorkestern
+    slug: null
+connected:
+- name: Suis La Lune
+  slug: suis-la-lune
+  via:
+  - Henning Runolf
+  - Daniel Pettersson
+- name: Ephemera
+  slug: ephemera
+  via:
+  - Johan Dyrssen
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Trembling+Hands
+- label: Discogs
+  url: https://www.discogs.com/artist/2801138-Trembling-Hands
+- label: Bandcamp
+  url: https://tremblinghands.bandcamp.com

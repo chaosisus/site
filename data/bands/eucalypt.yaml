@@ -1,0 +1,196 @@
+name: Eucalypt
+slug: eucalypt
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Sydney
+region: null
+geo:
+  lat: -33.8678
+  lon: 151.2073
+formed: 2006
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Leave Nothing But Footprints, Take Nothing But Photographs - Chapter II (2012)'
+periods: null
+description: Eucalypt was a screamo band from Sydney and Newcastle, New South Wales, often compared to European bands such as La Quiete and Raein. Formed in 2006, the band has released a 3" Demo CD (November 2006), a split with Melbourne's Needletail (February 2007), and a split with Brisbane's Sophora (June 2007). The band's guitarists take the unusual step (as far as screamo bands go) of playing entirely without distortion, despite a number of fast-paced sections and the aggressive drumming that punctuates most of their songs.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Eucalypt/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0000938108_10.jpg
+  width: 956
+  height: 618
+  page: https://eucalypt.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://eucalypt.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Needletail
+  cover:
+    url: https://i.discogs.com/-MQoksKqoMtQTmWOtcXkz8pSfAiJ036METSu5ns0n-U/rs:fit/g:sm/q:90/h:336/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTUx/MjctMTMxMjAxOTAx/NC5qcGVn.jpeg
+    width: 336
+    height: 336
+  listen:
+    url: https://www.youtube.com/watch?v=HY1tzpjBZhI
+    platform: youtube
+    embed:
+      type: youtube
+      video: HY1tzpjBZhI
+  source: https://www.discogs.com/master/3474268-Eucalypt-Needletail-Eucalypt-Needletail
+  with_links:
+  - name: Needletail
+    slug: null
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Sophora
+  cover:
+    url: https://i.discogs.com/Br3e0yfxZVgENPdRZ6wMVqQl7NOsvHJ_81sBPfsZ7Q8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTA2/MTQtMTcxNDMwNDI4/Ny01NTU5LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=6VrMG9h1ArI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6VrMG9h1ArI
+  source: https://www.discogs.com/master/837937-Eucalypt-Sophora-Eucalypt-Sophora
+  with_links:
+  - name: Sophora
+    slug: null
+- title: Connections
+  type: split
+  year: 2008
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=WJyFaC6wCSA
+    platform: youtube
+    embed:
+      type: youtube
+      video: WJyFaC6wCSA
+  source: https://www.youtube.com/watch?v=WJyFaC6wCSA
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Majorca
+  cover:
+    url: https://i.discogs.com/CumNiokyHuFUcR0eT6C7gWJ3oSqH1xvdBOMVFR8ramY/rs:fit/g:sm/q:90/h:600/w:569/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQ3/NTItMTYzODEwNzEx/NS0zMzEwLmpwZWc.jpeg
+    width: 569
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=s-ixyUU2ef4
+    platform: youtube
+    embed:
+      type: youtube
+      video: s-ixyUU2ef4
+  source: https://www.discogs.com/release/3244752-Eucalypt-Majorca-3-Eucalypt-Majorca
+  with_links:
+  - name: Majorca
+    slug: null
+- title: Leave Nothing But Footprints, Take Nothing But Photographs - Chapter II
+  type: split
+  year: 2012
+  with:
+  - The Rabbit Theory
+  - Kids Return
+  - Duct Hearts
+  cover:
+    url: https://i.discogs.com/Z0r-aIZgvqxYObLGGCoNzV0jqmj8hO1-6IVKbPNnZMk/rs:fit/g:sm/q:90/h:392/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjYy/NDQtMTMzNTUzNzk5/NS5qcGVn.jpeg
+    width: 400
+    height: 392
+  listen: null
+  source: https://www.discogs.com/master/612270-The-Rabbit-Theory-Kids-Return-2-Duct-Hearts-Eucalypt-Leave-Nothing-But-Footprints-Take-Nothing-But-P
+  with_links:
+  - name: The Rabbit Theory
+    slug: null
+  - name: Kids Return
+    slug: null
+  - name: Duct Hearts
+    slug: null
+live:
+- title: Eucalypt - Super8 Diaries Launch (full set - 22mins)
+  url: https://www.youtube.com/watch?v=PqCk2kNbO8Q
+  channel: Matt Richards
+  kind: full_set
+  year: 2008
+  seconds: 1284
+  views: 2107
+  embed:
+    type: youtube
+    video: PqCk2kNbO8Q
+members:
+- name: Kerry Robinson
+  id: discogs:1972599
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Tailings
+    slug: null
+- name: Lawrence Hall
+  id: discogs:3215219
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Royal Headache
+    slug: null
+  - name: Bene Gesserit
+    slug: null
+  - name: Mariposa
+    slug: null
+  - name: Royal Sitars
+    slug: null
+- name: Dennis Santiago
+  id: discogs:3231003
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Absolute Boys
+    slug: null
+  - name: Circular Keys
+    slug: null
+- name: Alex Szorkovszky
+  id: discogs:6727949
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Tangle
+    slug: null
+  - name: Hee Haw
+    slug: null
+  - name: Do Not Resuscitate
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1420240-Eucalypt
+- label: Bandcamp
+  url: https://eucalypt.bandcamp.com

@@ -1,0 +1,83 @@
+name: Falesia
+slug: falesia
+aka:
+- FALESIA
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Italy
+country_code: IT
+city: Trieste
+region: null
+geo:
+  lat: 45.6495
+  lon: 13.7768
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: screamo quintet based in Trieste, Italy
+description_source:
+  label: Bandcamp
+  url: https://falesiaskramz.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0042933228_10.jpg
+  width: 900
+  height: 1200
+  page: https://falesiaskramz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://falesiaskramz.bandcamp.com
+releases:
+- title: Falesia
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2008521565_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://falesiaskramz.bandcamp.com/album/falesia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3016947241
+      track: 198360676
+  source: https://falesiaskramz.bandcamp.com/album/falesia
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Zbrucz
+  cover:
+    url: https://f4.bcbits.com/img/a4067271463_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://falesiaskramz.bandcamp.com/album/split-w-zbrucz
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1407151238
+      track: 1160796055
+  source: https://falesiaskramz.bandcamp.com/album/split-w-zbrucz
+  with_links:
+  - name: Zbrucz
+    slug: zbrucz
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/FALESIA
+- label: Discogs
+  url: https://www.discogs.com/artist/16711336-Falesia
+- label: Bandcamp
+  url: https://falesiaskramz.bandcamp.com

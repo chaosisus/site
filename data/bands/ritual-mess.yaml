@@ -1,0 +1,192 @@
+name: Ritual Mess
+slug: ritual-mess
+aka:
+- RITUAL MESS
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Amherst
+region: Massachusetts
+geo:
+  lat: 42.3672
+  lon: -72.5185
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: vile art (2015)'
+periods: null
+description: Ritual Mess play a style of music that incorporates elements of hardcore punk and screamo within their sound. Musically, Ritual Mess' sound harkens back to Gravity records / 90's San Diego emotive hardcore.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ritual+Mess/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c529577e021fa76678d6c89321cd072d.jpg
+  width: 1080
+  height: 809
+  page: https://www.last.fm/music/Ritual+Mess
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3041045-Ritual-Mess
+releases:
+- title: Ritual Mess
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://i.discogs.com/6eulPJ1t8iug2d9kRV6jKcWe98KoITnB842A3Abh99U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODQ3/MjctMTM1NDcyMDI4/Ny0xMDE3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=uUCG1ynczGg
+    platform: youtube
+    embed:
+      type: youtube
+      video: uUCG1ynczGg
+  source: https://www.discogs.com/master/734688-Ritual-Mess-Ritual-Mess
+  with_links: []
+- title: vile art
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2926846020_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adagio830-records.bandcamp.com/album/vile-art
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4059996326
+      track: 1107022415
+  source: https://adagio830-records.bandcamp.com/album/vile-art
+  with_links: []
+live: []
+members:
+- name: Will Killingsworth
+  id: discogs:495765
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: Orchid
+    slug: orchid
+  - name: Laceration
+    slug: null
+  - name: Vaccine
+    slug: null
+  - name: Bucket Full Of Teeth
+    slug: null
+  - name: Failures
+    slug: null
+  - name: The Toll
+    slug: null
+  - name: Complaints
+    slug: null
+  - name: No Faith
+    slug: null
+  - name: Won't Belong
+    slug: null
+  - name: Longings
+    slug: null
+  - name: Demonbrother
+    slug: null
+- name: Geoff Garlock
+  id: discogs:751214
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Orchid
+    slug: orchid
+  - name: Panthers
+    slug: null
+  - name: All I Ask
+    slug: null
+  - name: Low Estate
+    slug: null
+- name: Jayson Green
+  id: discogs:751217
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Orchid
+    slug: orchid
+  - name: Violent Bullshit
+    slug: violent-bullshit
+  - name: Panthers
+    slug: null
+  - name: Cheeseburger
+    slug: null
+  - name: All I Ask
+    slug: null
+- name: Andy Skelly
+  id: discogs:1332032
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: Wolves
+    slug: wolves
+  - name: The Last Forty Seconds
+    slug: the-last-forty-seconds
+  - name: Landing
+    slug: null
+  - name: Dweller On The Threshold
+    slug: null
+  - name: Kindling
+    slug: null
+- name: James Clarke
+  id: discogs:3041046
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Majorca
+    slug: null
+connected:
+- name: Orchid
+  slug: orchid
+  via:
+  - Jayson Green
+  - Will Killingsworth
+  - Geoff Garlock
+- name: Ampere
+  slug: ampere
+  via:
+  - Will Killingsworth
+  - Andy Skelly
+- name: The Last Forty Seconds
+  slug: the-last-forty-seconds
+  via:
+  - Andy Skelly
+- name: Violent Bullshit
+  slug: violent-bullshit
+  via:
+  - Jayson Green
+- name: Wolves
+  slug: wolves
+  via:
+  - Andy Skelly
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ritual+Mess
+- label: Discogs
+  url: https://www.discogs.com/artist/3041045-Ritual-Mess

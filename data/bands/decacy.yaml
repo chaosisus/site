@@ -1,0 +1,61 @@
+name: Decacy
+slug: decacy
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Vicenza
+region: null
+geo:
+  lat: 45.5467
+  lon: 11.5475
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Non Cambierà (2020)'
+periods: null
+description: Decacy is a three-piece screamo band from Vicenza, Italy, formed in 2017.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Decacy/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ea8e20ce098eb1fc6bb6be008b1dfc18.jpg
+  width: 598
+  height: 441
+  page: https://www.last.fm/music/Decacy
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://decacyhc.bandcamp.com
+releases:
+- title: Non Cambierà
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3968986248_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longrailrecords.bandcamp.com/album/non-cambier
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3729988720
+      track: 2716223822
+  source: https://longrailrecords.bandcamp.com/album/non-cambier
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Decacy
+- label: Bandcamp
+  url: https://decacyhc.bandcamp.com

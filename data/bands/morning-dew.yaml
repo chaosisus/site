@@ -1,0 +1,151 @@
+name: Morning Dew
+slug: morning-dew
+aka:
+- morning dew
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Pittsburgh
+region: Pennsylvania
+geo:
+  lat: 40.4406
+  lon: -79.9959
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Two piece punk band from Fallston Maryland
+description_source:
+  label: Bandcamp
+  url: https://morningdewmaryland.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0032107481_10.jpg
+  width: 900
+  height: 1200
+  page: https://morningdewmaryland.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://morningdewmaryland.bandcamp.com
+releases:
+- title: Gulp
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0599206653_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://honeysucklerecords.bandcamp.com/album/gulp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2032230984
+      track: 2931732811
+  source: https://honeysucklerecords.bandcamp.com/album/gulp
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Middling
+  - Leonardo Decapitated
+  cover:
+    url: https://f4.bcbits.com/img/a1502044201_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morningdewmaryland.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3169481704
+      track: 1268297809
+  source: https://morningdewmaryland.bandcamp.com/album/four-way-split
+  with_links:
+  - name: Middling
+    slug: middling
+  - name: Leonardo Decapitated
+    slug: null
+- title: You Left the Light on in the Van
+  type: split
+  year: 2025
+  with:
+  - Bored to Tears
+  - Smokies
+  cover:
+    url: https://i.discogs.com/3DQTPLMnS_NYdCARz7fjot8NgaUWMPsY6YD5TnIgrHY/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDI0/MTkyLTE3NzAzOTQ5/ODMtMTg4My5qcGVn.jpeg
+    width: 400
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/36424192-Bored-to-Tears-Smokies-Morning-Dew-8-You-Left-the-Light-on-in-the-Van
+  with_links:
+  - name: Bored to Tears
+    slug: null
+  - name: Smokies
+    slug: null
+live:
+- title: '"Morning Dew" - Phil Lesh & Friends ft. Marcus King | The Capitol Theatre | 10/29/22 | Relix'
+  url: https://www.youtube.com/watch?v=3dy0noeKGU0
+  channel: Relix
+  kind: full_set
+  year: 2022
+  seconds: 791
+  views: 31250
+  embed:
+    type: youtube
+    video: 3dy0noeKGU0
+- title: '"Morning Dew" - Oteil & Friends ft Lara Cwass | The Capitol Theatre | 10/3/25 | Relix'
+  url: https://www.youtube.com/watch?v=o1pq9fH75u4
+  channel: Relix
+  kind: full_set
+  year: 2025
+  seconds: 749
+  views: 17071
+  embed:
+    type: youtube
+    video: o1pq9fH75u4
+- title: Morning Dew (Live at Citi Field, Queens, NY, 6/22/23)
+  url: https://www.youtube.com/watch?v=0mGU-jd2oqQ
+  channel: Dead & Company - Topic
+  kind: full_set
+  year: 2023
+  seconds: 834
+  views: 3241
+  embed:
+    type: youtube
+    video: 0mGU-jd2oqQ
+- title: Morning Dew (Live at Citizen's Bank Park, Philadelphia, PA 8/21/21)
+  url: https://www.youtube.com/watch?v=YMFp8YVJcvE
+  channel: Dead & Company - Topic
+  kind: full_set
+  year: 2021
+  seconds: 918
+  views: 3099
+  embed:
+    type: youtube
+    video: YMFp8YVJcvE
+- title: Morning Dew (Full Session) | Dark Farm Studios
+  url: https://www.youtube.com/watch?v=mtaFQlzyiLE
+  channel: Dark Farm Studios
+  kind: session
+  year: 2023
+  seconds: 581
+  views: 592
+  embed:
+    type: youtube
+    video: mtaFQlzyiLE
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/6495165-Morning-Dew-8
+- label: Bandcamp
+  url: https://morningdewmaryland.bandcamp.com

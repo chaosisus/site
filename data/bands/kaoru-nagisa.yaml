@@ -1,0 +1,160 @@
+name: Kaoru Nagisa
+slug: kaoru-nagisa
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Annandale
+region: Virginia
+geo:
+  lat: 38.8304
+  lon: -77.1964
+formed: 2012
+formed_basis: source
+ended: 2016
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2016
+description: 7 piece screamo from annandale, va.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kaoru+Nagisa/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0001556220_10.jpg
+  width: 1200
+  height: 800
+  page: https://kaorunagisa.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kaorunagisa.bandcamp.com
+releases:
+- title: Concessive
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2805950526_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kaorunagisa.bandcamp.com/album/concessive
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2110299437
+      track: 4091401836
+  source: https://kaorunagisa.bandcamp.com/album/concessive
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Swan Of Tuonela
+  - probably not
+  cover:
+    url: https://f4.bcbits.com/img/a0968965376_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kaorunagisa.bandcamp.com/album/kaoru-nagisa-swan-of-tuonela-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3924359424
+      track: 3343939824
+  source: https://kaorunagisa.bandcamp.com/album/kaoru-nagisa-swan-of-tuonela-split
+  with_links:
+  - name: Swan Of Tuonela
+    slug: swan-of-tuonela
+  - name: probably not
+    slug: null
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a4071788046_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kaorunagisa.bandcamp.com/album/kaoru-nagisa-coma-regalia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3145686173
+      track: 4019076737
+  source: https://kaorunagisa.bandcamp.com/album/kaoru-nagisa-coma-regalia-split
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+live: []
+members:
+- name: Ted
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: John
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Erich
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Rebecca
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Chris
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - John Crogan
+  - Chris Morgan
+- name: 60659-c
+  slug: 60659-c
+  via:
+  - Christopher Morgan
+- name: Age Sixteen
+  slug: age-sixteen
+  via:
+  - John Crogan
+- name: Caust
+  slug: caust
+  via:
+  - Christopher Morgan
+- name: Ostraca
+  slug: ostraca
+  via:
+  - John Crogan
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kaoru+Nagisa
+- label: Bandcamp
+  url: https://kaorunagisa.bandcamp.com

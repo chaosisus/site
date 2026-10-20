@@ -1,0 +1,94 @@
+name: Tundra
+slug: tundra
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Boston
+region: Massachusetts
+geo:
+  lat: 42.3584
+  lon: -71.0598
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 01746 (2015)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://abandcalledtundra.bandcamp.com
+releases:
+- title: The Giving Tree
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2846696260_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundedgalaxy.bandcamp.com/album/wg-01-the-giving-tree
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 605474081
+      track: 2562380158
+  source: https://woundedgalaxy.bandcamp.com/album/wg-01-the-giving-tree
+  with_links: []
+- title: '01746'
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0318405047_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://abandcalledtundra.bandcamp.com/album/01746
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1237273064
+  source: https://abandcalledtundra.bandcamp.com/album/01746
+  with_links: []
+live: []
+members:
+- name: Brad Nixon
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ethan Leaver
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Duncan Nobile
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Angus Pratt
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://abandcalledtundra.bandcamp.com

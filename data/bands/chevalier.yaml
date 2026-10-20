@@ -1,0 +1,132 @@
+name: Chevalier
+slug: chevalier
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Forli
+region: null
+geo:
+  lat: 44.2218
+  lon: 12.0414
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: An Emoviolence / Skramz project from Forlì, Emilia-Romagna, Italy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Chevalier/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0047288954_10.jpg
+  width: 1200
+  height: 1200
+  page: https://chevalieremoviolence.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://chevalieremoviolence.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Bowie
+  cover:
+    url: https://f4.bcbits.com/img/a0092118409_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chevalieremoviolence.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3580493876
+      track: 2972423209
+  source: https://chevalieremoviolence.bandcamp.com/album/split
+  with_links:
+  - name: Bowie
+    slug: null
+- title: Un dolore a cui non so dare nome
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4087042346_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chevalieremoviolence.bandcamp.com/album/un-dolore-a-cui-non-so-dare-nome
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 765630833
+      track: 1315833982
+  source: https://chevalieremoviolence.bandcamp.com/album/un-dolore-a-cui-non-so-dare-nome
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Letterbombs
+  - absent from the morning headcount
+  cover:
+    url: https://f4.bcbits.com/img/a1843312662_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://incorrectiveconsciousness.bandcamp.com/album/3-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3630827455
+      track: 60932785
+  source: https://incorrectiveconsciousness.bandcamp.com/album/3-way-split
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+  - name: absent from the morning headcount
+    slug: absent-from-the-morning-headcount
+live:
+- title: CHEVALIER - live Venezia Hardcore Fest 16/05/2025
+  url: https://www.youtube.com/watch?v=884uiiMXSIg
+  channel: Chevalier
+  kind: full_set
+  year: 2025
+  seconds: 1008
+  views: 935
+  embed:
+    type: youtube
+    video: 884uiiMXSIg
+- title: CHEVALIER (ITA) - Live at Le Klub, Paris, France 07-04-2026
+  url: https://www.youtube.com/watch?v=V-66eEkfbYQ
+  channel: FAYAFEL
+  kind: full_set
+  year: 2026
+  seconds: 1408
+  views: 380
+  embed:
+    type: youtube
+    video: V-66eEkfbYQ
+- title: Chevalier - Katowice, Drzwi Zwane Koniem - 08.07.2026
+  url: https://www.youtube.com/watch?v=b9NzPR-LL54
+  channel: KorzeńRecords
+  kind: full_set
+  year: 2026
+  seconds: 1254
+  views: 324
+  embed:
+    type: youtube
+    video: b9NzPR-LL54
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://chevalieremoviolence.bandcamp.com

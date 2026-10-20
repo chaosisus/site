@@ -1,0 +1,91 @@
+name: The Weight of Water
+slug: the-weight-of-water
+aka: []
+genres:
+- screamo
+tags: []
+country: Austria
+country_code: AT
+city: Vienna
+region: null
+geo:
+  lat: 48.2085
+  lon: 16.3721
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: the weight of water (2015)'
+periods: null
+description: Austrian band from Vienna.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/8076424-The-Weight-Of-Water
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/31b3748cc9854489c43145d2a51578a4.jpg
+  width: 960
+  height: 720
+  page: https://www.last.fm/music/The+Weight+of+Water
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://theweightofwater.bandcamp.com
+releases:
+- title: the weight of water
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2119759326_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theweightofwater.bandcamp.com/album/the-weight-of-water
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2742329749
+      track: 3528568239
+  source: https://theweightofwater.bandcamp.com/album/the-weight-of-water
+  with_links: []
+live: []
+members:
+- name: Dominik Schmaderer
+  id: discogs:8076446
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Kevin Aschauer
+  id: discogs:8076447
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Manuel Weißenberger
+  id: discogs:8076448
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Thomas Hackl
+  id: discogs:8076449
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Daniel Tremel
+  id: discogs:8076450
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Weight+of+Water
+- label: Discogs
+  url: https://www.discogs.com/artist/8076424-The-Weight-Of-Water
+- label: Bandcamp
+  url: https://theweightofwater.bandcamp.com

@@ -1,0 +1,88 @@
+name: Quantis
+slug: quantis
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2010)'
+periods: null
+description: Based in Kuala Lumpur, Malaysia. Formed in February 2009.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Quantis/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6a8b186da4c24e3dbfbfb7ea0c4f9f8b.jpg
+  width: 600
+  height: 399
+  page: https://www.last.fm/music/Quantis
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2842669-Quantis
+releases:
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Coma Regalia
+  cover:
+    url: https://i.discogs.com/scoy5s4XuoFd9okgKAAQe-fVkzMTnfC5TBcqLapHyco/rs:fit/g:sm/q:90/h:485/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDU0/MTItMTM0MjY0NTA4/Ni02Mzg1LmpwZWc.jpeg
+    width: 483
+    height: 485
+  listen:
+    url: https://www.youtube.com/watch?v=2F-RI-Iewb8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2F-RI-Iewb8
+  source: https://www.discogs.com/master/863993-Quantis-Coma-Regalia-Quantis-Coma-Regalia
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+live: []
+members:
+- name: Azwari Zainal
+  id: discogs:1472482
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kias Fansuri
+    slug: kias-fansuri
+  - name: Utarid
+    slug: utarid
+  - name: Piri Reis
+    slug: piri-reis
+  - name: Second Combat
+    slug: null
+connected:
+- name: Kias Fansuri
+  slug: kias-fansuri
+  via:
+  - Azwari Zainal
+- name: Piri Reis
+  slug: piri-reis
+  via:
+  - Azwari Zainal
+- name: Utarid
+  slug: utarid
+  via:
+  - Azwari Zainal
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Quantis
+- label: Discogs
+  url: https://www.discogs.com/artist/2842669-Quantis

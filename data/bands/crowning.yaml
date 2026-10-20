@@ -1,0 +1,326 @@
+name: Crowning
+slug: crowning
+aka:
+- CROWNING
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2017
+  - null
+description: Crowning is a five-piece screamo / emoviolence band from Chicago, Illinois.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Crowning/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0022503098_10.jpg
+  width: 1200
+  height: 801
+  page: https://crowningpool.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://crowningpool.bandcamp.com
+releases:
+- title: Funeral Designs
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0234257417_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/funeral-designs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3808873822
+      track: 3748616956
+  source: https://tombtreetapes.bandcamp.com/album/funeral-designs
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Marée Noire
+  cover:
+    url: https://f4.bcbits.com/img/a1027981028_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crowningpool.bandcamp.com/album/mar-e-noire-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3507064379
+      track: 1132806895
+  source: https://crowningpool.bandcamp.com/album/mar-e-noire-split
+  with_links:
+  - name: Marée Noire
+    slug: maree-noire
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Swallows Nest
+  cover:
+    url: https://f4.bcbits.com/img/a3243935219_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crowningpool.bandcamp.com/album/swallows-nest-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2395306817
+      track: 3357608426
+  source: https://crowningpool.bandcamp.com/album/swallows-nest-split
+  with_links:
+  - name: Swallows Nest
+    slug: swallows-nest
+- title: 'Meditations In Affinity: Bond'
+  type: split
+  year: 2019
+  with:
+  - Life In Vacuum
+  - Canyons
+  - Hundreds of AU
+  cover:
+    url: https://i.discogs.com/BpoYybe19wTLXm9aekEE7X6e6N5Aia69jFTk6VujXbc/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTEz/Mjg4LTE2NTc2Njky/MTQtMzI3MC5qcGVn.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=MzRvWX6YVA4
+    platform: youtube
+    embed:
+      type: youtube
+      video: MzRvWX6YVA4
+  source: https://www.discogs.com/master/1581230-Life-In-Vacuum-Canyons-3-Crowning-Hundreds-of-AU-Meditations-In-Affinity-Bond
+  with_links:
+  - name: Life In Vacuum
+    slug: null
+  - name: Canyons
+    slug: null
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+- title: Survival/Sickness
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3997814126_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/survival-sickness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 198449771
+      track: 3547367482
+  source: https://zegemabeachrecords.bandcamp.com/album/survival-sickness
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Eyelet
+  cover:
+    url: https://f4.bcbits.com/img/a1751558857_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crowningpool.bandcamp.com/album/eyelet-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1171973254
+      track: 862011171
+  source: https://crowningpool.bandcamp.com/album/eyelet-split
+  with_links:
+  - name: Eyelet
+    slug: eyelet
+- title: Rayau
+  type: split
+  year: 2022
+  with:
+  - Naedr
+  cover:
+    url: https://f4.bcbits.com/img/a0621420115_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crowningpool.bandcamp.com/album/rayau
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 290236094
+      track: 537519203
+  source: https://crowningpool.bandcamp.com/album/rayau
+  with_links:
+  - name: Naedr
+    slug: naedr
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Oaktails
+  cover:
+    url: https://f4.bcbits.com/img/a0484003818_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crowningpool.bandcamp.com/album/oaktails-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2221778912
+      track: 150757197
+  source: https://crowningpool.bandcamp.com/album/oaktails-split
+  with_links:
+  - name: Oaktails
+    slug: oaktails
+live:
+- title: CROWNING - New Friends Fest 2023
+  url: https://www.youtube.com/watch?v=ctgD_VyEj2c
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2023
+  seconds: 996
+  views: 1145
+  embed:
+    type: youtube
+    video: ctgD_VyEj2c
+- title: CROWNING - 12/12/25 (Live at HEALER)
+  url: https://www.youtube.com/watch?v=9yMFRcjFxlU
+  channel: Plural Pictures
+  kind: full_set
+  year: 2025
+  seconds: 1252
+  views: 84
+  embed:
+    type: youtube
+    video: 9yMFRcjFxlU
+- title: CROWNING - live at Zegema Beach Records Fest Mid-West (Chicago 2022)
+  url: https://www.youtube.com/watch?v=Qfa2iCU82FU
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2022
+  seconds: 373
+  views: 1925
+  embed:
+    type: youtube
+    video: Qfa2iCU82FU
+- title: CROWNING - new1 (live at Cry Me A River Fest 2019)
+  url: https://www.youtube.com/watch?v=JxxlyCE78vc
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2019
+  seconds: 137
+  views: 515
+  embed:
+    type: youtube
+    video: JxxlyCE78vc
+members:
+- name: Vanessa Valadez
+  id: discogs:7280912
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lowell Shaffer
+  id: discogs:7327711
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Frail Body
+    slug: frail-body
+  - name: Biological Fathers
+    slug: biological-fathers
+  - name: Bleached Cross
+    slug: null
+- name: Dave Cullen
+  id: discogs:7525553
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Biological Fathers
+    slug: biological-fathers
+- name: Paul Shaffer
+  id: discogs:8964430
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Anzio
+    slug: anzio
+- name: Justin Orr
+  id: discogs:11538662
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: GHOLA
+    slug: ghola
+- name: James Robert
+  id: discogs:11538665
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Trilly James
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: GHOLA
+    slug: ghola
+connected:
+- name: Biological Fathers
+  slug: biological-fathers
+  via:
+  - Lowell Shaffer
+  - Dave Cullen
+- name: GHOLA
+  slug: ghola
+  via:
+  - Justin Orr
+  - Trilly James
+- name: Anzio
+  slug: anzio
+  via:
+  - Paul Shaffer
+- name: Frail Body
+  slug: frail-body
+  via:
+  - Lowell Shaffer
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Crowning
+- label: Discogs
+  url: https://www.discogs.com/artist/5838440-Crowning
+- label: Bandcamp
+  url: https://crowningpool.bandcamp.com

@@ -1,0 +1,219 @@
+{{- $name := .Params.name | default .Title -}}
+{{- $status := lower (string (.Params.status | default "")) -}}
+{{- $known := in (slice "active" "inactive") $status -}}
+{{- $years := partial "years.html" . -}}
+{{- $slug := .Params.slug -}}
+{{- $releases := slice -}}
+{{- range $i, $r := .Params.releases }}{{ if reflect.IsMap $r }}{{ $listen := dict }}{{ with $r.listen }}{{ if and (reflect.IsMap .) .url }}{{ $listen = . }}{{ end }}{{ end }}{{ $releases = $releases | append (dict "i" $i "r" $r "listen" $listen) }}{{ end }}{{ end -}}
+{{- $playable := false -}}
+{{- range $releases }}{{ if and .listen.embed (in (slice "bandcamp" "youtube") (lower (.listen.platform | default ""))) }}{{ $playable = true }}{{ end }}{{ end -}}
+{{- $place := slice -}}
+{{- range slice .Params.city .Params.region .Params.country }}{{ with . }}{{ $place = $place | append . }}{{ end }}{{ end -}}
+
+{{- $aka := slice -}}
+{{- $seen := slice (replaceRE `[^\pL\pN]+` "" (lower $name)) -}}
+{{- range $caps := slice false true }}{{ range $.Params.aka }}{{ if eq $caps (eq . (upper .)) }}{{ $k := replaceRE `[^\pL\pN]+` "" (lower .) }}{{ if and $k (not (in $seen $k)) }}{{ $aka = $aka | append . }}{{ $seen = $seen | append $k }}{{ end }}{{ end }}{{ end }}{{ end -}}
+{{- $members := slice -}}
+{{- range .Params.members }}{{ if and (reflect.IsMap .) .name }}{{ $members = $members | append . }}{{ end }}{{ end -}}
+{{- $connected := slice -}}
+{{- range .Params.connected }}{{ if and (reflect.IsMap .) .name .slug (ne .slug $slug) }}{{ $connected = $connected | append . }}{{ end }}{{ end -}}
+<article class="profile" data-slug="{{ $slug }}">
+  <header class="ehead">
+    <h1 id="profile-name" tabindex="-1" style="--nl:{{ partial "name-length.html" $name }}">{{ $name }}</h1>
+    {{- if $playable }}
+    <button class="play-btn hplay" type="button" data-play-band="{{ $slug }}" aria-label="play {{ $name }}">▶ play</button>
+    {{- end }}
+  </header>
+
+  <div class="etop">
+    {{- $photo := dict -}}
+    {{- with .Params.photo }}{{ if and (reflect.IsMap .) .url }}{{ $photo = . }}{{ end }}{{ end }}
+    {{- if $photo.url }}
+    <figure class="ephoto">
+      {{- $img := partial "image.html" (dict "url" $photo.url "width" $photo.width "fit" true) }}
+      <img src="{{ $img.src }}"{{ if ne $img.src $photo.url }} data-full="{{ $photo.url }}"{{ end }} alt="photo of {{ $name }}"{{ with $photo.width }} width="{{ . }}"{{ end }}{{ with $photo.height }} height="{{ . }}"{{ end }} decoding="async">
+      {{- if or $photo.credit $photo.page }}
+      <figcaption>{{ with $photo.page }}<a href="{{ . }}" rel="noreferrer" target="_blank">{{ lower ($photo.credit | default "photo source") }} ↗</a>{{ else }}{{ $photo.credit }}{{ end }}</figcaption>
+      {{- end }}
+    </figure>
+    {{- else }}
+    <div class="ephoto">{{ partial "flyer.html" (dict "name" $name) }}</div>
+    {{- end }}
+
+    <dl class="facts">
+      <div class="fact"><dt>from</dt><dd>{{ with $place }}{{ delimit . ", " }}{{ else }}<span class="unk">unknown</span>{{ end }}</dd></div>
+      <div class="fact"{{ if eq .Params.formed_basis "first_release" }} title="year of the first record"{{ end }}><dt>formed</dt><dd>{{ with .Params.formed }}{{ . }}{{ else }}<span class="unk">unknown</span>{{ end }}</dd></div>
+      <div class="fact"><dt>status</dt><dd>{{ if $known }}{{ $likely := eq .Params.status_basis "last_release" }}{{ $quote := .Params.status_note | default "" }}<span class="status {{ $status }}{{ if $likely }} likely{{ end }}"{{ if and $likely $quote }} title="{{ $quote }}"{{ end }}>{{ $status }}</span>{{ else }}<span class="status unknown">unknown</span>{{ end }}{{ with $years }} <span class="per">{{ . }}</span>{{ end }}</dd></div>
+      {{- with $aka }}
+      <div class="fact"><dt>aka</dt><dd>{{ delimit . ", " }}</dd></div>
+      {{- end }}
+      {{- with $connected }}
+      <div class="fact"><dt>shares members</dt><dd>{{ range $j, $c := . }}{{ if $j }}, {{ end }}<a class="partner" href="{{ printf "/bands/%s/" $c.slug | relURL }}"{{ with $c.via }} title="via {{ delimit . ", " }}"{{ end }}>{{ $c.name }}</a>{{ end }}</dd></div>
+      {{- end }}
+    </dl>
+  </div>
+
+  {{- if templates.Exists "partials/profile-extra.html" }}{{ partial "profile-extra.html" . }}{{ end }}
+
+  {{- with .Params.description }}
+  <div class="desc">
+    <p>{{ . }}</p>
+    {{- with $.Params.description_source }}{{ if reflect.IsMap . }}
+    <p class="via">— via {{ with .url }}<a href="{{ . }}" rel="noreferrer" target="_blank">{{ lower ($.Params.description_source.label | default "source") }} ↗</a>{{ else }}{{ lower (.label | default "source") }}{{ end }}</p>
+    {{- end }}{{ end }}
+  </div>
+  {{- end }}
+
+  {{- $preferred := slice -}}
+  {{- $discogs := slice -}}
+  {{- range .Params.links -}}
+    {{- if and (reflect.IsMap .) .url -}}
+      {{- if or (eq (lower (.label | default "")) "discogs") (in .url "discogs.com") -}}
+        {{- $discogs = $discogs | append . -}}
+      {{- else -}}
+        {{- $preferred = $preferred | append . -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with $preferred | default $discogs }}
+  <nav class="elinks" aria-label="band links">
+    {{- range . }}<a href="{{ .url }}" rel="noreferrer" target="_blank">{{ lower (.label | default "link") }} ↗</a>{{ end -}}
+  </nav>
+  {{- end }}
+
+  {{- $live := slice -}}
+  {{- $kinds := dict "session" "session" "full_set" "full set" "live_song" "live song" -}}
+  {{- range .Params.live }}{{ if and (reflect.IsMap .) .url -}}
+    {{- $video := "" -}}
+    {{- with .embed }}{{ if and (reflect.IsMap .) (eq .type "youtube") .video }}{{ $video = string .video }}{{ end }}{{ end -}}
+    {{- $id := $video | default ((urls.Parse .url).Query.Get "v") -}}
+    {{- if not (findRE `^[\w-]{6,64}$` $id) }}{{ $id = "" }}{{ $video = "" }}{{ end -}}
+    {{- $meta := slice -}}
+    {{- with .kind }}{{ $meta = $meta | append (index $kinds . | default (replace . "_" " ")) }}{{ end -}}
+    {{- with .channel }}{{ $meta = $meta | append (lower .) }}{{ end -}}
+    {{- with .year }}{{ $meta = $meta | append (string .) }}{{ end -}}
+    {{- $length := "" }}{{ with .seconds }}{{ $t := int . }}{{ $h := div $t 3600 }}{{ $m := div (mod $t 3600) 60 }}{{ $length = cond (gt $h 0) (printf "%d:%02d:%02d" $h $m (mod $t 60)) (printf "%d:%02d" $m (mod $t 60)) }}{{ end -}}
+    {{- $live = $live | append (dict "title" (.title | default "live video") "url" .url "thumb" $id "video" $video "length" $length) -}}
+  {{- end }}{{ end }}
+  
+  {{- $tabbed := or $live $members -}}
+  {{- $tabNames := slice "records" -}}
+  {{- with $live }}{{ $tabNames = $tabNames | append "live videos" }}{{ end -}}
+  {{- with $members }}{{ $tabNames = $tabNames | append "members" }}{{ end }}
+  <section class="records{{ if $tabbed }} tabbed{{ end }}" aria-labelledby="records-h">
+    {{- if $tabbed }}
+    <div class="rtabs" role="tablist" aria-label="{{ delimit $tabNames ", " " and " }}">
+      <button type="button" role="tab" id="tab-records" aria-controls="tp-records" aria-selected="true" data-tab="records">records <span class="n">{{ len $releases }}</span></button>
+      {{- with $live }}
+      <button type="button" role="tab" id="tab-live" aria-controls="tp-live" aria-selected="false" tabindex="-1" data-tab="live">live <span class="n">{{ len . }}</span></button>
+      {{- end }}
+      {{- with $members }}
+      <button type="button" role="tab" id="tab-members" aria-controls="tp-members" aria-selected="false" tabindex="-1" data-tab="members">members</button>
+      {{- end }}
+    </div>
+    {{- end }}
+    <div class="tpanel" id="tp-records"{{ if $tabbed }} role="tabpanel" aria-labelledby="tab-records"{{ end }}>
+      <h2 id="records-h">records <span class="unk">{{ len $releases }}</span></h2>
+      {{- if $releases }}
+      <ul class="rels">
+        {{- range $releases }}
+        {{- $r := .r }}{{ $listen := .listen -}}
+        {{- $platform := lower ($listen.platform | default "") -}}
+        {{- $cover := "" -}}
+        {{- with $r.cover }}{{ if reflect.IsMap . }}{{ $cover = .url }}{{ end }}{{ end }}
+        <li class="rec{{ if not $listen.url }} nostream{{ end }}">
+          {{- $saved := dict "key" (partial "record-key.html" (dict "slug" $slug "release" $r)) "slug" $slug "title" $r.title "year" ($r.year | default "") "type" ($r.type | default "") "cover" $cover "url" ($listen.url | default "") -}}
+          <button type="button" class="record-save" data-save-record="{{ $saved | jsonify }}" aria-pressed="false" aria-label="save {{ $r.title }}">save</button>
+          {{- $meta := slice }}{{ with $r.year }}{{ $meta = $meta | append (string .) }}{{ end }}{{ with $r.type }}{{ $meta = $meta | append (lower .) }}{{ end }}
+          {{- if $listen.url }}<a class="tile-link" href="{{ $listen.url }}" rel="noreferrer" target="_blank">{{ else }}<div class="tile-link">{{ end }}
+            <span class="cover">{{ with $cover }}{{ $img := partial "image.html" (dict "url" . "width" $r.cover.width) }}<img src="{{ $img.src }}"{{ if ne $img.src . }} data-full="{{ . }}"{{ end }}{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 760px) 45vw, 260px"{{ end }} alt="" loading="lazy" decoding="async">{{ else }}<span class="nocover">no cover</span>{{ end }}</span>
+            <span class="rmeta">{{ delimit $meta " · " }}</span>
+            <span class="rtitle">{{ $r.title }}</span>
+          {{- if $listen.url }}<span class="vh">, play on {{ $platform | default "the web" }}</span></a>{{ else }}</div>{{ end }}
+          {{- $partners := slice }}
+          {{- with $r.with_links }}{{ range . }}{{ if reflect.IsMap . }}{{ $partners = $partners | append . }}{{ end }}{{ end }}{{ end }}
+          {{- if not $partners }}{{ range $r.with }}{{ $partners = $partners | append (dict "name" .) }}{{ end }}{{ end }}
+          {{- with $partners }}
+          <span class="rwith">with {{ range $j, $w := . }}{{ if $j }}, {{ end }}{{ if $w.slug }}<a class="partner" href="{{ printf "/bands/%s/" $w.slug | relURL }}">{{ $w.name }}</a>{{ else }}{{ $w.name }}{{ end }}{{ end }}</span>
+          {{- end }}
+          {{- if $listen.url }}
+          <a class="play" href="{{ $listen.url }}" rel="noreferrer" target="_blank" tabindex="-1" aria-hidden="true">play on {{ $platform | default "the web" }} ↗</a>
+          {{- else }}
+          <span class="rnone">no stream yet</span>
+          {{- with $r.source }}<a class="rsource" href="{{ . }}" rel="noreferrer" target="_blank">source ↗</a>{{ end }}
+          {{- end }}
+          {{- if and $listen.url $listen.embed (in (slice "bandcamp" "youtube") $platform) }}
+          <span class="pwrap"><button class="play-btn" type="button" data-play-band="{{ $slug }}" data-play-release="{{ .i }}" aria-label="play {{ $r.title }}">▶ play</button></span>
+          {{- end }}
+        </li>
+        {{- end }}
+      </ul>
+      {{- else }}
+      <p class="unk">no records listed yet.</p>
+      {{- end }}
+    </div>
+    {{- with $live }}
+    <div class="tpanel" id="tp-live" role="tabpanel" aria-labelledby="tab-live" hidden>
+      <h2 id="live-h">live <span class="unk">{{ len . }}</span></h2>
+      <ul class="rels vids">
+        {{- range $j, $v := . }}
+        <li class="vid">
+          <a class="tile-link" href="{{ $v.url }}" rel="noreferrer" target="_blank">
+            <span class="cover">{{ with $v.thumb }}<img src="https://i.ytimg.com/vi/{{ . }}/hqdefault.jpg" alt="" loading="lazy" decoding="async">{{ else }}<span class="nocover">no thumbnail</span>{{ end }}</span>
+            <span class="rtitle">{{ $v.title }}{{ with $v.length }} <span class="vlen">({{ . }})</span>{{ end }}</span><span class="vh">, watch on youtube</span>
+          </a>
+          <a class="play" href="{{ $v.url }}" rel="noreferrer" target="_blank" tabindex="-1" aria-hidden="true">youtube ↗</a>
+          {{- if $v.video }}
+          <span class="pwrap"><button class="play-btn" type="button" data-play-band="{{ $slug }}" data-play-live="{{ $j }}" aria-label="play {{ $v.title }}">▶ play</button></span>
+          {{- end }}
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+    {{- with $members }}
+    <div class="tpanel" id="tp-members" role="tabpanel" aria-labelledby="tab-members" hidden>
+      <h2 id="members-h">members</h2>
+      {{- $groups := slice -}}
+      {{- range $group := slice "current" "former" "unknown" -}}
+        {{- $rows := slice -}}
+        {{- range $members -}}
+          {{- $s := lower (string (.status | default "")) -}}
+          {{- if not (in (slice "current" "former") $s) }}{{ $s = "unknown" }}{{ end -}}
+          {{- if eq $s $group }}{{ $rows = $rows | append . }}{{ end -}}
+        {{- end -}}
+        {{- with $rows }}{{ $groups = $groups | append (dict "name" $group "rows" .) }}{{ end -}}
+      {{- end }}
+      <div class="members">
+        {{- range $groups }}
+        
+        {{- if or (gt (len $groups) 1) (ne .name "unknown") }}
+        <h3>{{ .name }}</h3>
+        {{- end }}
+        <ul>
+          {{- range .rows }}
+          {{- $also := slice -}}
+          {{- range .also }}{{ if and (reflect.IsMap .) .name (ne (.slug | default "") $slug) }}{{ $also = $also | append . }}{{ end }}{{ end }}
+          <li class="member"><b class="mname">{{ .name }}</b>
+            {{- if or .roles .years }}<span class="mrole">{{ with .roles }}{{ delimit . ", " }}{{ end }}{{ with .years }}<span class="myears">{{ . }}</span>{{ end }}</span>{{ end }}
+            {{- with $also }}<span class="malso">also in {{ range $j, $a := . }}{{ if $j }}, {{ end }}{{ if $a.slug }}<a class="partner" href="{{ printf "/bands/%s/" $a.slug | relURL }}">{{ $a.name }}</a>{{ else }}{{ $a.name }}{{ end }}{{ end }}</span>{{ end }}</li>
+          {{- end }}
+        </ul>
+        {{- end }}
+      </div>
+    </div>
+    {{- end }}
+  </section>
+
+  {{- $sourceLinks := slice -}}
+  {{- range .Params.sources -}}
+    {{- if reflect.IsMap . -}}
+      {{- if .url }}{{ $sourceLinks = $sourceLinks | append (dict "label" (.label | default (urls.Parse .url).Host) "url" .url) }}{{ end -}}
+    {{- else if . -}}
+      {{- $sourceLinks = $sourceLinks | append (dict "label" (strings.TrimPrefix "www." (urls.Parse .).Host) "url" .) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $sourceLinks }}
+  <p class="sources"><span>sources:</span>{{ range $sourceLinks }} <a href="{{ .url }}" rel="noreferrer" target="_blank">{{ lower .label }} ↗</a>{{ end }}</p>
+  {{- end }}
+</article>

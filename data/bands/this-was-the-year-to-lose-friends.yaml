@@ -1,0 +1,152 @@
+name: This Was The Year To Lose Friends
+slug: this-was-the-year-to-lose-friends
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- grind
+country: United States
+country_code: US
+city: Norman
+region: Oklahoma
+geo:
+  lat: 35.2226
+  lon: -97.4395
+formed: 2004
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Sssnakes (2006)'
+periods: null
+description: This Was The Year To Lose Friends was a screamo band from Norman, Oklahoma.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/This+Was+The+Year+To+Lose+Friends/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b31cabcbc1c5425597c7fa9f1d88f074.jpg
+  width: 468
+  height: 351
+  page: https://www.last.fm/music/This+Was+The+Year+To+Lose+Friends
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2165728-This-Was-The-Year-To-Lose-Friends
+releases:
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Tears Like Atreyu
+  cover:
+    url: https://i.discogs.com/ubn--RnAYE8FHNgmoR07nOevN5Rt606mQ5OK9eqV4g0/rs:fit/g:sm/q:90/h:503/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzM3/NjItMTYwNTkwNTEy/MC03NDY3LmpwZWc.jpeg
+    width: 600
+    height: 503
+  listen:
+    url: https://www.youtube.com/watch?v=GiReGUDaMiU
+    platform: youtube
+    embed:
+      type: youtube
+      video: GiReGUDaMiU
+  source: https://www.discogs.com/release/2773762-Tears-Like-Atreyu-This-Was-The-Year-To-Lose-Friends-Split
+  with_links:
+  - name: Tears Like Atreyu
+    slug: tears-like-atreyu
+- title: Sssnakes
+  type: split
+  year: 2006
+  with:
+  - El Paso Hot Button
+  cover:
+    url: https://i.discogs.com/4D81tO0exiLJTXlIYcQds7pA3WmaenhKlnwXKnczPj0/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzM3/OTktMTc1MDI2MjE0/NC0zOTI3LmpwZWc.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=TLG03EFYTGc
+    platform: youtube
+    embed:
+      type: youtube
+      video: TLG03EFYTGc
+  source: https://www.discogs.com/release/2773799-This-Was-The-Year-To-Lose-Friends-El-Paso-Hot-Button-Sssnakes-LP
+  with_links:
+  - name: El Paso Hot Button
+    slug: null
+live:
+- title: This Was The Year To Lose Friends - Early Live Tracks
+  url: https://www.youtube.com/watch?v=lP3AHXhTjgI
+  channel: This Endless Breath
+  kind: full_set
+  year: 2022
+  seconds: 837
+  views: 548
+  embed:
+    type: youtube
+    video: lP3AHXhTjgI
+- title: This Was The Year To Lose Friends - Live in Oklahoma City 2004 [Full Concert]
+  url: https://www.youtube.com/watch?v=-zjOD3Z4nzs
+  channel: UntergrundTube - The Fourth Crusade
+  kind: full_set
+  year: 2004
+  seconds: 837
+  views: 33
+  embed:
+    type: youtube
+    video: -zjOD3Z4nzs
+members:
+- name: Seth McCarroll
+  id: discogs:2566343
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Tears Like Atreyu
+    slug: tears-like-atreyu
+  - name: Umbrellas
+    slug: null
+  - name: Subatomic Pieces
+    slug: null
+  - name: Student Film
+    slug: null
+  - name: Gentle Ghost
+    slug: null
+  - name: Power Pyramid
+    slug: null
+- name: Colin Ingersol
+  id: discogs:4894246
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Jake Breathwit
+  id: discogs:16282864
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Corey Ray
+  id: discogs:5529612
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Destroyer Destroyer
+    slug: null
+  - name: Convert
+    slug: null
+connected:
+- name: Tears Like Atreyu
+  slug: tears-like-atreyu
+  via:
+  - Seth McCarroll
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/This+Was+The+Year+To+Lose+Friends
+- label: Discogs
+  url: https://www.discogs.com/artist/2165728-This-Was-The-Year-To-Lose-Friends

@@ -1,0 +1,225 @@
+name: Examination of the...
+slug: examination-of-the
+aka:
+- Examination of the
+genres:
+- screamo
+- emo
+tags:
+- sludge
+country: United States
+country_code: US
+city: Sioux Falls
+region: South Dakota
+geo:
+  lat: 43.5437
+  lon: -96.728
+formed: 2001
+formed_basis: first_release
+ended: 2003
+status: inactive
+status_basis: source
+periods: null
+description: Examination Of The… started off in Sioux Falls, South Dakota in July 2000. In time, the band began to head in a different direction, drawing heavy influence from bands like Neurosis and Isis, which can be heard on their last full length.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Examination+of+the.../+wiki
+photo:
+  url: https://f4.bcbits.com/img/0018527418_10.jpg
+  width: 480
+  height: 360
+  page: https://examinationofthe.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://examinationofthe.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - In Loving Memory
+  cover:
+    url: https://i.discogs.com/xZgjaMTZx9L_hn-UXxYSJXQhqp0N3PMQ14gkJdL5B5o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTA2/MzQtMTQyNjI2NjY3/OC0zMTE3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=bsswtgAlZ0c
+    platform: youtube
+    embed:
+      type: youtube
+      video: bsswtgAlZ0c
+  source: https://www.discogs.com/release/1910634-Examination-Of-The-In-Loving-Memory-Examination-Of-The-In-Loving-Memory
+  with_links:
+  - name: In Loving Memory
+    slug: in-loving-memory
+- title: We Are The Architects Of Desire
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3694291410_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://forgeagainrecords.bandcamp.com/album/we-are-the-architects-of-desire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1270004409
+      track: 2565485264
+  source: https://forgeagainrecords.bandcamp.com/album/we-are-the-architects-of-desire
+  with_links: []
+- title: Lady In The Radiator
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/ddUVnM-tHFAT8ukSXzSBQqJ3-nwXBtw8Y8oqPwdnQSM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjU2/MTUtMTcxMTkwMjY2/NC00OTIyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=32mk06agkk8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 32mk06agkk8
+  source: https://www.discogs.com/master/430637-Examination-Of-The-Lady-In-The-Radiator
+  with_links: []
+- title: The Whitest of Elephants
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4111958321_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://examinationofthe.bandcamp.com/album/the-whitest-of-elephants
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2571928566
+      track: 465051623
+  source: https://examinationofthe.bandcamp.com/album/the-whitest-of-elephants
+  with_links: []
+live:
+- title: Examination of the... Live @ DePaul Chicago 2001-10-09
+  url: https://www.youtube.com/watch?v=eLX75WenB90
+  channel: Forge Again Records
+  kind: full_set
+  year: 2001
+  seconds: 1117
+  views: 2722
+  embed:
+    type: youtube
+    video: eLX75WenB90
+- title: EXAMINATION OF THE......... EXAM BAND LIVE CHE CAFE SAN DIEGO, CA
+  url: https://www.youtube.com/watch?v=vLgzs3GJung
+  channel: Darel McFadyen
+  kind: full_set
+  year: 2024
+  seconds: 2078
+  views: 181
+  embed:
+    type: youtube
+    video: vLgzs3GJung
+members:
+- name: Erik Torkelson
+  id: discogs:1544780
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Vanhelsing
+    slug: null
+  - name: Words Not Spoken
+    slug: null
+- name: Tanner Olson
+  id: discogs:1544889
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: In Loving Memory
+    slug: in-loving-memory
+  - name: The Spirit of Versailles
+    slug: the-spirit-of-versailles
+  - name: Eclipse of Eden
+    slug: eclipse-of-eden
+  - name: Across Tundras
+    slug: null
+  - name: Brightstar
+    slug: null
+  - name: Transpire
+    slug: null
+  - name: Owldaemon
+    slug: null
+  - name: Billy Blake Band
+    slug: null
+- name: Tim Jewell
+  id: discogs:1550114
+  status: current
+  roles:
+  - bass
+  years: 2001–2002
+  also:
+  - name: The Spirit of Versailles
+    slug: the-spirit-of-versailles
+  - name: Saqqara
+    slug: null
+- name: Dustin Bushon
+  id: discogs:1556399
+  status: current
+  roles:
+  - piano
+  - guitar
+  years: null
+  also: []
+- name: Dan Nissen
+  id: discogs:1556401
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Edict of Milan
+    slug: edict-of-milan
+- name: Jonathan Tvrdik
+  id: discogs:1636318
+  status: current
+  roles:
+  - electronics
+  years: null
+  also:
+  - name: Back When
+    slug: null
+connected:
+- name: Edict of Milan
+  slug: edict-of-milan
+  via:
+  - Dan Nissen
+- name: The Spirit of Versailles
+  slug: the-spirit-of-versailles
+  via:
+  - Tim Jewell
+  - Tanner Olson
+- name: Eclipse of Eden
+  slug: eclipse-of-eden
+  via:
+  - Tanner Olson
+- name: In Loving Memory
+  slug: in-loving-memory
+  via:
+  - Tanner Olson
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Examination+of+the...
+- label: Discogs
+  url: https://www.discogs.com/artist/1556398-Examination-Of-The
+- label: Bandcamp
+  url: https://examinationofthe.bandcamp.com

@@ -1,0 +1,204 @@
+name: Majorel
+slug: majorel
+aka:
+- MAJOREL
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Desolate Hands Move The Hour (2018)'
+periods: null
+description: Screamo-hardcore band from Richmond, Virginia. Members of Swan Of Tuonela, Caust, Van Hagar, and Mothlight. In the vein of Sed Non Satiata/Daïtro with wanton "neocrust" + "metalcore" elements.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Majorel/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0010013025_10.jpg
+  width: 1000
+  height: 665
+  page: https://majorel.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://majorel.bandcamp.com
+releases:
+- title: Restless in Memory
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2229974474_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/restless-in-memory-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1407693831
+      track: 2079906782
+  source: https://zegemabeachrecords.bandcamp.com/album/restless-in-memory-2
+  with_links: []
+- title: Desolate Hands Move The Hour
+  type: split
+  year: 2018
+  with:
+  - CADY
+  - Agak
+  - Coma Regalia
+  cover:
+    url: https://i.discogs.com/EDdEC3bDXPkHVaRXebu2rL2jhDiMwKFsuAHLKyZV9jM/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODk2/OTk2LTE1MjQzMzAw/MTEtNzY4Mi5qcGVn.jpeg
+    width: 600
+    height: 588
+  listen:
+    url: https://www.youtube.com/watch?v=0ikYbPOiK7g
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0ikYbPOiK7g
+  source: https://www.discogs.com/master/1351825-CADY-Majorel-Agak-Coma-Regalia-Desolate-Hands-Move-The-Hour
+  with_links:
+  - name: CADY
+    slug: cady
+  - name: Agak
+    slug: agak
+  - name: Coma Regalia
+    slug: coma-regalia
+live: []
+members:
+- name: Jesse
+  id: discogs:2153092
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Karoshi
+    slug: null
+  - name: Dawn
+    slug: null
+  - name: Meka
+    slug: null
+  - name: Altar Of Complaints
+    slug: null
+  - name: Van Hagar
+    slug: null
+  - name: Marj!
+    slug: null
+  - name: Sightblinder
+    slug: null
+  - name: Lowry
+    slug: null
+- name: Christian Marchant
+  id: discogs:4220352
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Swan of Tuonela
+    slug: swan-of-tuonela
+- name: Will Neer
+  id: discogs:4220355
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Caust
+    slug: caust
+  - name: Swan of Tuonela
+    slug: swan-of-tuonela
+- name: Thomas Carney
+  id: discogs:5503506
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+  - name: Yusuke
+    slug: yusuke
+  - name: GOTHLIGHT
+    slug: gothlight
+  - name: 60659-c
+    slug: 60659-c
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: I'm Dead To Me
+    slug: null
+connected:
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Jesse
+  - Thomas Carney
+- name: Swan of Tuonela
+  slug: swan-of-tuonela
+  via:
+  - Christian Marchant
+  - Will Neer
+- name: 60659-c
+  slug: 60659-c
+  via:
+  - Thomas Carney
+- name: Apostles Of Eris
+  slug: apostles-of-eris
+  via:
+  - Jesse
+- name: Caust
+  slug: caust
+  via:
+  - Will Neer
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Jesse
+- name: Gas Up Yr Hearse!
+  slug: gas-up-yr-hearse
+  via:
+  - Thomas Carney
+- name: GOTHLIGHT
+  slug: gothlight
+  via:
+  - Thomas Carney
+- name: Our Future Is An Absolute Shadow
+  slug: our-future-is-an-absolute-shadow
+  via:
+  - Jesse
+- name: Yusuke
+  slug: yusuke
+  via:
+  - Thomas Carney
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Majorel
+- label: Discogs
+  url: https://www.discogs.com/artist/5898883-Majorel
+- label: Bandcamp
+  url: https://majorel.bandcamp.com

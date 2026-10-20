@@ -1,0 +1,72 @@
+name: Century
+slug: century
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Freiburg
+region: null
+geo:
+  lat: 47.9959
+  lon: 7.8522
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Glas & Stein (2014)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0002704720_10.jpg
+  width: 1200
+  height: 675
+  page: https://centuryhc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://centuryhc.bandcamp.com
+releases:
+- title: memories
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3274642655_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://centuryhc.bandcamp.com/album/memories
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 508031422
+      track: 1558018005
+  source: https://centuryhc.bandcamp.com/album/memories
+  with_links: []
+- title: Glas & Stein
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2182576022_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://centuryhc.bandcamp.com/album/glas-stein
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 906830489
+      track: 2397465187
+  source: https://centuryhc.bandcamp.com/album/glas-stein
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://centuryhc.bandcamp.com

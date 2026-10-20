@@ -1,0 +1,87 @@
+name: nabosoposkle
+slug: nabosoposkle
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Slovakia
+country_code: SK
+city: null
+region: null
+geo: null
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0039402192_10.jpg
+  width: 1070
+  height: 713
+  page: https://nbspskl.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nbspskl.bandcamp.com
+releases:
+- title: nabosoposkle
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0443794164_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mimikry.bandcamp.com/album/nabosoposkle
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3841369449
+      track: 4192428972
+  source: https://mimikry.bandcamp.com/album/nabosoposkle
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Astris Lapsus
+  cover:
+    url: https://f4.bcbits.com/img/a2475748090_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nbspskl.bandcamp.com/album/split-ep-w-astris-lapsus
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1639582978
+      track: 3567861263
+  source: https://nbspskl.bandcamp.com/album/split-ep-w-astris-lapsus
+  with_links:
+  - name: Astris Lapsus
+    slug: null
+live: []
+members:
+- name: Tomi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Šimon
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/nabosoposkle
+- label: Bandcamp
+  url: https://nbspskl.bandcamp.com

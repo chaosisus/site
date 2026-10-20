@@ -1,0 +1,76 @@
+name: Anhendia
+slug: anhendia
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Pathetic attempt at blending screamo, midwest emo, skramz, and shoegaze.
+description_source:
+  label: Bandcamp
+  url: https://anhndia.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0046646658_10.jpg
+  width: 1200
+  height: 900
+  page: https://anhndia.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://anhndia.bandcamp.com
+releases:
+- title: My problems are Insignificant I am Insignificant
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0924987773_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anhndia.bandcamp.com/album/my-problems-are-insignificant-i-am-insignificant
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3591862828
+      track: 2422747643
+  source: https://anhndia.bandcamp.com/album/my-problems-are-insignificant-i-am-insignificant
+  with_links: []
+- title: Tunnels and Rooftops
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0517391978_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anhndia.bandcamp.com/album/tunnels-and-rooftops
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 426152930
+      track: 571275358
+  source: https://anhndia.bandcamp.com/album/tunnels-and-rooftops
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Anhendia
+- label: Bandcamp
+  url: https://anhndia.bandcamp.com

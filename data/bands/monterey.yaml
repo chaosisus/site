@@ -1,0 +1,138 @@
+name: Monterey
+slug: monterey
+aka:
+- MONTEREY
+- Monterey.
+- monterey.
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Orlando
+region: Florida
+geo:
+  lat: 28.5383
+  lon: -81.3792
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0044961259_10.jpg
+  width: 1170
+  height: 886
+  page: https://montereyfl.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://montereyfl.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Keep Reaching
+  cover:
+    url: https://f4.bcbits.com/img/a0556315815_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://montereyfl.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2022821081
+      track: 1936587327
+  source: https://montereyfl.bandcamp.com/album/split
+  with_links:
+  - name: Keep Reaching
+    slug: null
+- title: it always passes over me
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1125153854_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/it-always-passes-over-me
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 453197800
+      track: 58530279
+  source: https://zegemabeachrecords.bandcamp.com/album/it-always-passes-over-me
+  with_links: []
+live: []
+members:
+- name: Fabrizio Langel
+  id: discogs:15703701
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Blockade
+    slug: null
+  - name: Daturas Embrace
+    slug: null
+- name: Samuel Cortes
+  id: discogs:15703749
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Rosemary nods upon the grave
+    slug: rosemary-nods-upon-the-grave
+- name: Evan Crawford
+  id: discogs:16677736
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: concealer.
+    slug: null
+- name: Cavin Dobson
+  id: discogs:16720702
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Tracheotomy
+    slug: null
+  - name: Self Inflicted Wound
+    slug: null
+- name: Reid Barna
+  id: discogs:15703746
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Emanuel Bostan
+  id: discogs:15703752
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Rosemary nods upon the grave
+  slug: rosemary-nods-upon-the-grave
+  via:
+  - Samuel Cortes
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15703743-monterey
+- label: Bandcamp
+  url: https://montereyfl.bandcamp.com

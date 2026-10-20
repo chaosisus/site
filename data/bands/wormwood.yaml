@@ -1,0 +1,96 @@
+name: wormwood
+slug: wormwood
+aka: []
+genres:
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: regina
+region: Saskatchewan
+geo:
+  lat: 50.4501
+  lon: -104.6178
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: wormwood (2015)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/E_GMSkBvLlM/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=E_GMSkBvLlM
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://wormwoodpunx.bandcamp.com
+releases:
+- title: wormwood
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1651294673_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wormwoodpunx.bandcamp.com/album/wormwood
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 348940487
+      track: 4146883276
+  source: https://wormwoodpunx.bandcamp.com/album/wormwood
+  with_links: []
+live:
+- title: WORMWOOD live at Saint Vitus Bar, Oct. 19th, 2017 (FULL SET)
+  url: https://www.youtube.com/watch?v=E_GMSkBvLlM
+  channel: Max Volume Silence
+  kind: full_set
+  year: 2017
+  seconds: 1845
+  views: 2735
+  embed:
+    type: youtube
+    video: E_GMSkBvLlM
+members:
+- name: Tristan
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Brett
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Brandon
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Cruz
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://wormwoodpunx.bandcamp.com

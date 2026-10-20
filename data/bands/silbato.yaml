@@ -1,0 +1,87 @@
+name: Silbato
+slug: silbato
+aka:
+- SILBATO
+genres:
+- emoviolence
+- screamo
+tags:
+- crust
+country: Italy
+country_code: IT
+city: Venezia
+region: Veneto
+geo:
+  lat: 45.4371
+  lon: 12.3326
+formed: 2001
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2005
+description: Silbato was an Italian screamo hardcore band from Mestre, disbanded in 2005.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Silbato/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/55d79a74678a47d6998a034065596202.jpg
+  width: 567
+  height: 425
+  page: https://www.last.fm/music/Silbato
+  credit: Last.fm
+links: []
+releases:
+- title: '5.4'
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3085531731_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/54
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 719997052
+      track: 2824566805
+  source: https://shoverec.bandcamp.com/album/54
+  with_links: []
+live: []
+members:
+- name: enrico pisciutta
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: daniele scarano
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2002–2005
+  also: []
+- name: filippo milosevich
+  id: null
+  status: former
+  roles:
+  - bass
+  years: 2000–2002
+  also: []
+- name: federico drigo
+  id: null
+  status: former
+  roles:
+  - bass
+  years: 2003–2005
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Silbato

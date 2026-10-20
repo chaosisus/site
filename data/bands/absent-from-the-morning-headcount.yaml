@@ -1,0 +1,158 @@
+name: Absent From The Morning Headcount
+slug: absent-from-the-morning-headcount
+aka:
+- Absent From the Morning Headcount
+- Absent from the Morning Headcount
+- absent from the morning headcount
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Austria
+country_code: AT
+city: Vienna
+region: null
+geo:
+  lat: 48.2085
+  lon: 16.3721
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Vienna based emoviolence outfit
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16984837-Absent-From-The-Morning-Headcount
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/07074888207be9f25efe0075a72e6796.jpg
+  width: 4608
+  height: 3456
+  page: https://www.last.fm/music/Absent+From+The+Morning+Headcount
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://aftmhc.bandcamp.com
+releases:
+- title: compos mentis
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3469475051_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theburdenofreflectingrecords.bandcamp.com/album/compos-mentis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 617925700
+      track: 2959353066
+  source: https://theburdenofreflectingrecords.bandcamp.com/album/compos-mentis
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Chevalier
+  - Letterbombs
+  cover:
+    url: https://f4.bcbits.com/img/a2871689934_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aftmhc.bandcamp.com/album/3-way-split-w-chevalier-and-letterbombs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2320738047
+      track: 2316220704
+  source: https://aftmhc.bandcamp.com/album/3-way-split-w-chevalier-and-letterbombs
+  with_links:
+  - name: Chevalier
+    slug: chevalier
+  - name: Letterbombs
+    slug: letterbombs
+live:
+- title: absent from the morning headcount live @ Park In, Hall in Tirol 28/11/25
+  url: https://www.youtube.com/watch?v=sxD6q0C4dwM
+  channel: emgeka
+  kind: full_set
+  year: 2025
+  seconds: 1016
+  views: 317
+  embed:
+    type: youtube
+    video: sxD6q0C4dwM
+- title: Absent From The Morning Headcount - Katowice, Drzwi Zwane Koniem - 08.07.2026
+  url: https://www.youtube.com/watch?v=2kgxTVcqQBw
+  channel: KorzeńRecords
+  kind: full_set
+  year: 2026
+  seconds: 1256
+  views: 147
+  embed:
+    type: youtube
+    video: 2kgxTVcqQBw
+- title: absent from the morning headcount - FULL SET live @ Venster 99 in Vienna, Austria | 15.05.2025
+  url: https://www.youtube.com/watch?v=bv-a8Zs8XRY
+  channel: MikeysaurusRex
+  kind: full_set
+  year: 2025
+  seconds: 786
+  views: 131
+  embed:
+    type: youtube
+    video: bv-a8Zs8XRY
+- title: absent from the morning headcount - FULL SET live @ rhiz in Vienna, Austria | 13.04.2025
+  url: https://www.youtube.com/watch?v=32O-EF32MRg
+  channel: MikeysaurusRex
+  kind: full_set
+  year: 2025
+  seconds: 542
+  views: 66
+  embed:
+    type: youtube
+    video: 32O-EF32MRg
+members:
+- name: kai
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: melli
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: felix
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: wolle
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/0b828b8f-29a3-4099-86a1-45f115de6c13
+- label: Last.fm
+  url: https://www.last.fm/music/Absent+From+The+Morning+Headcount
+- label: Discogs
+  url: https://www.discogs.com/artist/16984837-Absent-From-The-Morning-Headcount
+- label: Bandcamp
+  url: https://aftmhc.bandcamp.com

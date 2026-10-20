@@ -1,0 +1,251 @@
+name: You and I
+slug: you-and-i
+aka:
+- You & I
+- You And I
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: New Brunswick
+region: New Jersey
+geo:
+  lat: 40.4862
+  lon: -74.4518
+formed: 1996
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1996
+  - 1999
+description: You and I was a band from New Jersey from 1996 until 1999.
+description_source:
+  label: Bandcamp
+  url: https://youandi.bandcamp.com
+photo:
+  url: https://i.discogs.com/1nxO-VkvP7YQxtfkxMOtKqt9VO8bhY54xQSJ8SO4hBc/rs:fit/g:sm/q:90/h:600/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1NDA2/MTctMTY2NTU4NDMw/Mi03ODYwLnBuZw.jpeg
+  width: 502
+  height: 600
+  page: https://www.discogs.com/artist/1540617-You-And-I-3
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://youandi.bandcamp.com
+releases:
+- title: You and I
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4211272710_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youandi.bandcamp.com/album/hearts-on-paper-the-first-seven-inch
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 742002848
+      track: 2801263679
+  source: https://youandi.bandcamp.com/album/hearts-on-paper-the-first-seven-inch
+  with_links: []
+- title: Saturday's Cab Ride Home
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4273670274_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youandi.bandcamp.com/album/saturdays-cab-ride-home
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 6720442
+      track: 2578229469
+  source: https://youandi.bandcamp.com/album/saturdays-cab-ride-home
+  with_links: []
+- title: Within The Frame
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1152341530_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youandi.bandcamp.com/album/within-the-frame
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2315848670
+      track: 2674077703
+  source: https://youandi.bandcamp.com/album/within-the-frame
+  with_links: []
+- title: The Curtain Falls
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3804380025_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youandi.bandcamp.com/album/the-curtain-falls
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1618427862
+      track: 827075967
+  source: https://youandi.bandcamp.com/album/the-curtain-falls
+  with_links: []
+live: []
+members:
+- name: Casey Boland
+  id: discogs:1107518
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Hot Cross
+    slug: null
+  - name: Sky Falls Down
+    slug: null
+- name: Justin Hock
+  id: discogs:1540614
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Instil
+    slug: null
+  - name: NY In 64
+    slug: null
+- name: Chris Boland
+  id: discogs:3603866
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Sky Falls Down
+    slug: null
+- name: Thomas Schlatter
+  id: discogs:294017
+  status: former
+  roles:
+  - guitar
+  years: 1996–1999
+  also:
+  - name: The Assistant
+    slug: the-assistant
+  - name: Saetia
+    slug: saetia
+  - name: Metastatic
+    slug: metastatic
+  - name: This Ship Will Sink
+    slug: this-ship-will-sink
+  - name: Capacities
+    slug: capacities
+  - name: What of Us
+    slug: what-of-us
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Sevin
+    slug: null
+  - name: Instil
+    slug: null
+- name: Jon Marinari
+  id: discogs:1409771
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+  - name: Instil
+    slug: null
+- name: Charles Butera
+  id: discogs:1540618
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Hundreds of AU
+  slug: hundreds-of-au
+  via:
+  - Justin Hock
+  - Thomas Schlatter
+- name: Capacities
+  slug: capacities
+  via:
+  - Thomas Schlatter
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Thomas Schlatter
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Thomas Schlatter
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Thomas Schlatter
+- name: Neil Perry
+  slug: neil-perry
+  via:
+  - Jon Marinari
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Thomas Schlatter
+- name: Saetia
+  slug: saetia
+  via:
+  - Thomas Schlatter
+- name: The Assistant
+  slug: the-assistant
+  via:
+  - Thomas Schlatter
+- name: This Ship Will Sink
+  slug: this-ship-will-sink
+  via:
+  - Thomas Schlatter
+- name: Welcome the Plague Year
+  slug: welcome-the-plague-year
+  via:
+  - Jon Marinari
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Thomas Schlatter
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f14daebf-77c0-4f63-8fe0-ea1d56800cc8
+- label: Discogs
+  url: https://www.discogs.com/artist/1540617-You-And-I-3
+- label: Bandcamp
+  url: https://youandi.bandcamp.com

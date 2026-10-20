@@ -1,0 +1,224 @@
+name: Moreru
+slug: moreru
+aka:
+- moreru
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- blackened
+- noise
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2018
+  - null
+description: Hailing from Tokyo, moreru make breathtakingly intense noise-rock speckled with debris from shoegaze, hardcore, post-rock, black metal, and more.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Moreru/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bd1a63bceb17a23f8bdb2df151ea6e1b.jpg
+  width: 1242
+  height: 1218
+  page: https://www.last.fm/music/Moreru
+  credit: Last.fm
+links:
+- label: official site
+  url: https://moreru.info/
+- label: bandcamp
+  url: https://moreru.bandcamp.com
+releases:
+- title: itsunohinikabokunokotowoomoidasugaii そして……
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3777848654_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moreru.bandcamp.com/album/itsunohinikabokunokotowoomoidasugaii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1155110396
+      track: 3504474140
+  source: https://moreru.bandcamp.com/album/itsunohinikabokunokotowoomoidasugaii
+  with_links: []
+- title: 闇の軽音楽で包丁を弾く
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3461049009_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lefthandlabel.bandcamp.com/album/lhl037-moreru-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2149531625
+      track: 2926291687
+  source: https://lefthandlabel.bandcamp.com/album/lhl037-moreru-ep
+  with_links: []
+- title: l0V3L3$$R0BxT
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3340984195_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moreru.bandcamp.com/album/l0v3l3-r0bxt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2054726106
+      track: 2575035193
+  source: https://moreru.bandcamp.com/album/l0v3l3-r0bxt
+  with_links: []
+live:
+- title: Moreru Live in Tokyo - 2024
+  url: https://www.youtube.com/watch?v=m_dNhm4W-tg
+  channel: NOUMENAL ROOM
+  kind: full_set
+  year: 2024
+  seconds: 1780
+  views: 5625
+  embed:
+    type: youtube
+    video: m_dNhm4W-tg
+- title: moreru 20251214 live@shiomokitazawa ERA
+  url: https://www.youtube.com/watch?v=uJubqbORF6s
+  channel: samurailastnamerec
+  kind: full_set
+  year: 2025
+  seconds: 2507
+  views: 5564
+  embed:
+    type: youtube
+    video: uJubqbORF6s
+- title: moreru live 20260504 incomplete BLIND EQUATION / PALE Japan Tour 2026
+  url: https://www.youtube.com/watch?v=OC7wL_RDM9g
+  channel: samurailastnamerec
+  kind: full_set
+  year: 2026
+  seconds: 1890
+  views: 1428
+  embed:
+    type: youtube
+    video: OC7wL_RDM9g
+members:
+- name: Dex
+  id: mb:54108bdf-11ba-4355-80a9-f503102ffdb0
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: 2018–present
+  also:
+  - name: Sheoldred
+    slug: sheoldred
+  - name: Dark Inferno
+    slug: null
+- name: Atsuwo Kojima
+  id: mb:e45d2fb1-616f-4ffa-bba8-01004409c815
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: 2018–present
+  also:
+  - name: 偶人
+    slug: null
+- name: Michiru Yumesaki
+  id: discogs:10816843
+  status: current
+  roles:
+  - vocals
+  years: 2018–present
+  also: []
+- name: 石肉
+  id: discogs:11118374
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: 2019–present
+  also: []
+- name: タガ
+  id: discogs:10574851
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: 2019–present
+  also: []
+- name: 岩本雪斗
+  id: discogs:13843078
+  status: current
+  roles:
+  - backing vocals
+  years: 2023–present
+  also: []
+- name: Dex(40)
+  id: discogs:10572205
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: アツヲ
+  id: discogs:11118371
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: DxHxS
+  id: mb:27585527-2176-4274-aa69-081992b5bebc
+  status: former
+  roles:
+  - backing vocals
+  years: 2021–2023
+  also:
+  - name: hYouU€a(phouca?)
+    slug: null
+  - name: ANALSKULLFUCK
+    slug: null
+- name: しる
+  id: discogs:10572031
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Sheoldred
+  slug: sheoldred
+  via:
+  - Dex
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/5b0b6c1b-aef4-47c0-8cee-203223dee319
+- label: Last.fm
+  url: https://www.last.fm/music/Moreru
+- label: Discogs
+  url: https://www.discogs.com/artist/3387770-Moreru
+- label: Bandcamp
+  url: https://moreru.bandcamp.com

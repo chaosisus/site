@@ -1,0 +1,141 @@
+name: Chaos Is...
+slug: chaos-is
+aka:
+- Chaos Is
+genres:
+- screamo
+- emoviolence
+tags: []
+country: France
+country_code: FR
+city: Strasbourg
+region: null
+geo:
+  lat: 48.5839
+  lon: 7.7455
+formed: 2007
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: EP (2011)'
+periods: null
+description: Chaos Is… is a Screamo/Swing band from Alsace, France.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Chaos+Is.../+wiki
+photo:
+  url: https://f4.bcbits.com/img/0000189076_10.jpg
+  width: 700
+  height: 471
+  page: https://chaosishxc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://chaosishxc.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/UHcplg4PqdcQ0NU9DkmloTgB92V9sGPivQmUfsbFt2g/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTE2/NTk3LTE1MTAxNTMz/NjYtNjk2OS5qcGVn.jpeg
+    width: 200
+    height: 200
+  listen: null
+  source: https://www.discogs.com/release/11116597-Chaos-Is-st
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Fuck, Wolves!
+  cover:
+    url: https://f4.bcbits.com/img/a2554617400_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chaosishxc.bandcamp.com/album/split-lp-w-fuck-wolves-2008
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 600310421
+      track: 2927860342
+  source: https://chaosishxc.bandcamp.com/album/split-lp-w-fuck-wolves-2008
+  with_links:
+  - name: Fuck, Wolves!
+    slug: fuck-wolves
+- title: EP
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4294434034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chaosishxc.bandcamp.com/album/ep-2011
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1120231848
+      track: 1550259400
+  source: https://chaosishxc.bandcamp.com/album/ep-2011
+  with_links: []
+live: []
+members:
+- name: Bobo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Matthieu
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Sebastien
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Simon
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Ianik
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matth
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Chaos+Is...
+- label: Discogs
+  url: https://www.discogs.com/artist/2118457-Chaos-Is
+- label: Bandcamp
+  url: https://chaosishxc.bandcamp.com

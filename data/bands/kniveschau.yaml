@@ -1,0 +1,150 @@
+name: Kniveschau
+slug: kniveschau
+aka:
+- kniveschau
+genres:
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: Dundee
+region: null
+geo:
+  lat: 56.4691
+  lon: -2.9749
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: kniveschau (formerly known as Knives Chau Fan Club) are a screamo band from Dundee, Scotland.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/kniveschau/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031730624_10.jpg
+  width: 1200
+  height: 810
+  page: https://kniveschau.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kniveschau.bandcamp.com
+releases:
+- title: Things Haven't Been The Same
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2697060638_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kniveschau.bandcamp.com/album/things-havent-been-the-same
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 404676696
+      track: 1066166302
+  source: https://kniveschau.bandcamp.com/album/things-havent-been-the-same
+  with_links: []
+- title: iwishihadyourstrength
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1893506371_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kniveschau.bandcamp.com/album/iwishihadyourstrength
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1042866155
+      track: 1186033458
+  source: https://kniveschau.bandcamp.com/album/iwishihadyourstrength
+  with_links: []
+- title: inspiteofthecircumstances
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4171447923_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kniveschau.bandcamp.com/album/inspiteofthecircumstances
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2345654465
+      track: 4120271321
+  source: https://kniveschau.bandcamp.com/album/inspiteofthecircumstances
+  with_links: []
+live:
+- title: Kniveschau at the Audio Lounge, Glasgow - 10/05/2026
+  url: https://www.youtube.com/watch?v=ufOUU85Im2M
+  channel: John Orosco
+  kind: full_set
+  year: 2026
+  seconds: 2075
+  views: 149
+  embed:
+    type: youtube
+    video: ufOUU85Im2M
+members:
+- name: Matthew Aston
+  id: discogs:12158962
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Knives Chau Fan Club
+    slug: null
+- name: Matthew Tonner
+  id: discogs:12158965
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Knives Chau Fan Club
+    slug: null
+  - name: Wreaking Joy
+    slug: null
+  - name: Allmylifeneededwasasenseofsomeplacetogo
+    slug: null
+- name: Andrew Hart
+  id: discogs:12158971
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Knives Chau Fan Club
+    slug: null
+  - name: Allmylifeneededwasasenseofsomeplacetogo
+    slug: null
+- name: Rohan Keir
+  id: discogs:15018472
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: igetbulliedbytheghostinmyattic
+  slug: igetbulliedbytheghostinmyattic
+  via:
+  - Thick Skin
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/kniveschau
+- label: Discogs
+  url: https://www.discogs.com/artist/17198662-Kniveschau
+- label: Bandcamp
+  url: https://kniveschau.bandcamp.com

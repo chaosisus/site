@@ -1,0 +1,124 @@
+name: Nakusa
+slug: nakusa
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Athens
+region: Georgia
+geo:
+  lat: 33.9609
+  lon: -83.3779
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Buried Beneath Those Years (2012)'
+periods: null
+description: Nakusa was a screamo from Athens, Georgia featuring members of Some Mistakes and Antpile.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Nakusa/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1d6e6cd37bcd49caab5b818a96083bc1.jpg
+  width: 960
+  height: 720
+  page: https://www.last.fm/music/Nakusa
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nakusa.bandcamp.com
+releases:
+- title: Buried Beneath Those Years
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0690677060_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://driftwoodrecords.bandcamp.com/album/dwr42-buried-beneath-those-years-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2414794783
+      track: 3148459458
+  source: https://driftwoodrecords.bandcamp.com/album/dwr42-buried-beneath-those-years-2
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Chinesedream
+  cover:
+    url: https://f4.bcbits.com/img/a1271616469_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nakusa.bandcamp.com/album/nakusa-chinesedream-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4292798675
+  source: https://nakusa.bandcamp.com/album/nakusa-chinesedream-split
+  with_links:
+  - name: Chinesedream
+    slug: chinesedream
+live: []
+members:
+- name: Joseph Turner
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Under A Sky So Blue
+    slug: under-a-sky-so-blue
+- name: Richard Hunsinger
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Derek Wells
+  id: discogs:14641248
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Brian McGhee
+  id: discogs:443738
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Antpile
+    slug: null
+- name: Nathaniel Malcolm
+  id: discogs:14641230
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Under A Sky So Blue
+  slug: under-a-sky-so-blue
+  via:
+  - Joseph Turner
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nakusa
+- label: Discogs
+  url: https://www.discogs.com/artist/4976435-Nakusa
+- label: Bandcamp
+  url: https://nakusa.bandcamp.com

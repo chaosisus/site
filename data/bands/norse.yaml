@@ -1,0 +1,114 @@
+name: norse
+slug: norse
+aka:
+- NORSE
+- Norse
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Biella
+region: null
+geo:
+  lat: 45.563
+  lon: 8.058
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2018
+  - null
+description: Norse is a screamo-driven punk trio from Biella, Piemonte, active since 2018. Rooted in hardcore but unafraid to experiment, their sound collides dark screamo intensity with shades of noise-rock, post-punk, and even psychedelic textures. Screamed Italian lyrics and a raw, DIY production approach give their music a visceral edge, while their commitment to physical formats like cassettes and vinyl highlights their underground ethos.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Norse/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0021636481_10.jpg
+  width: 1200
+  height: 1200
+  page: https://norseband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://norseband.bandcamp.com
+releases:
+- title: S/T
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0107617035_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mhrecords.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1941556013
+      track: 1297894452
+  source: https://mhrecords.bandcamp.com/album/s-t
+  with_links: []
+- title: blu
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1838287243_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freshoutbreak.bandcamp.com/album/blu
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3026886674
+      track: 4228559636
+  source: https://freshoutbreak.bandcamp.com/album/blu
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - abandoncy
+  cover:
+    url: https://f4.bcbits.com/img/a1496701464_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://norseband.bandcamp.com/album/split-w-abandoncy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 517014623
+      track: 2126470654
+  source: https://norseband.bandcamp.com/album/split-w-abandoncy
+  with_links:
+  - name: abandoncy
+    slug: null
+- title: H
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1496204098_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theghostisclearrecords.bandcamp.com/album/h-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1976203399
+      track: 3253581574
+  source: https://theghostisclearrecords.bandcamp.com/album/h-2
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://norseband.bandcamp.com

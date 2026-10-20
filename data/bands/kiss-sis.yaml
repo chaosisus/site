@@ -1,0 +1,123 @@
+name: kiss×sis
+slug: kiss-sis
+aka:
+- Kiss×sis
+genres:
+- screamo
+- emoviolence
+tags:
+- sludge
+- emo
+country: Russia
+country_code: RU
+city: Nizhny Novgorod
+region: null
+geo:
+  lat: 56.3287
+  lon: 44.002
+formed: 2016
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Kintsugi (2020)'
+periods: null
+description: kiss×sis is an emoviolence band from Nizhny Novgorod, Russia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/kiss%C3%97sis/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5519f152a5858c4c8412f715b7cffff7.jpg
+  width: 2284
+  height: 1479
+  page: https://www.last.fm/music/kiss%C3%97sis
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kissxsis.bandcamp.com
+releases:
+- title: Giant
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3345882334_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kissxsis.bandcamp.com/album/giant
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2725211937
+      track: 2622139573
+  source: https://kissxsis.bandcamp.com/album/giant
+  with_links: []
+- title: He Who is Destined to Lie in a Coffin Will Fall Into It
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4102153219_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kissxsis.bandcamp.com/album/he-who-is-destined-to-lie-in-a-coffin-will-fall-into-it
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4242889235
+      track: 3229085210
+  source: https://kissxsis.bandcamp.com/album/he-who-is-destined-to-lie-in-a-coffin-will-fall-into-it
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - taches noire de la sclerotica
+  - ревность
+  cover:
+    url: https://f4.bcbits.com/img/a1751492180_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kissxsis.bandcamp.com/album/taches-noire-de-la-sclerotica-kiss-sis-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2989508922
+  source: https://kissxsis.bandcamp.com/album/taches-noire-de-la-sclerotica-kiss-sis-split
+  with_links:
+  - name: taches noire de la sclerotica
+    slug: null
+  - name: ревность
+    slug: null
+- title: Kintsugi
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2545566331_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kissxsis.bandcamp.com/album/kintsugi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1189178833
+      track: 3689873777
+  source: https://kissxsis.bandcamp.com/album/kintsugi
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fdcf6898-b549-4b26-b0c8-fe9e34e75388
+- label: Last.fm
+  url: https://www.last.fm/music/kiss%C3%97sis
+- label: Discogs
+  url: https://www.discogs.com/artist/7070848-Kisssis
+- label: Bandcamp
+  url: https://kissxsis.bandcamp.com

@@ -1,0 +1,103 @@
+name: Confluence
+slug: confluence
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Eugene
+region: Oregon
+geo:
+  lat: 44.0521
+  lon: -123.0867
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Confluence is a screamo/ post hardcore band based in Eugene, Oregon. Established in the spring of 2021. We create music that is vulnerable and authentic blending emo, post hardcore, screamo, and something else.
+description_source:
+  label: Bandcamp
+  url: https://confluencetheband.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0033085962_10.jpg
+  width: 750
+  height: 785
+  page: https://confluencetheband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://confluencetheband.bandcamp.com
+releases:
+- title: Affirmations
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1790637435_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://confluencetheband.bandcamp.com/album/affirmations
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1833247497
+      track: 2768804722
+  source: https://confluencetheband.bandcamp.com/album/affirmations
+  with_links: []
+- title: The Understory
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1939930560_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://confluencetheband.bandcamp.com/album/the-understory
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2908365674
+      track: 3075629190
+  source: https://confluencetheband.bandcamp.com/album/the-understory
+  with_links: []
+live: []
+members:
+- name: Summer Shield
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ian Brooks
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Austin Carter
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matt DeBellis
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://confluencetheband.bandcamp.com

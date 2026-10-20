@@ -1,0 +1,52 @@
+name: LIP
+slug: lip
+aka:
+- lip
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: London
+region: null
+geo:
+  lat: 51.5085
+  lon: -0.1257
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://lipliplip.bandcamp.com
+releases:
+- title: LOATHE
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0394304595_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lipliplip.bandcamp.com/album/loathe
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2034505421
+      track: 1001427711
+  source: https://lipliplip.bandcamp.com/album/loathe
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://lipliplip.bandcamp.com

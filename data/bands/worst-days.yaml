@@ -1,0 +1,161 @@
+name: Worst Days
+slug: worst-days
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- powerviolence
+country: United States
+country_code: US
+city: Providence
+region: Rhode Island
+geo:
+  lat: 41.824
+  lon: -71.4128
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Sleep Paralysis (2020)'
+periods: null
+description: American screamo-hardcore band from Providence, Rhode Island.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5765421-Worst-Days
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8c95eaeb007fe73570e349741178c515.jpg
+  width: 720
+  height: 479
+  page: https://www.last.fm/music/Worst+Days
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://worstdays.bandcamp.com
+releases:
+- title: Separation Anxiety
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3128948265_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://worstdays.bandcamp.com/album/separation-anxiety
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 495800300
+      track: 2247992759
+  source: https://worstdays.bandcamp.com/album/separation-anxiety
+  with_links: []
+- title: Someone Has It Worse
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3390121712_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://worstdays.bandcamp.com/album/someone-has-it-worse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1226096637
+      track: 3323819819
+  source: https://worstdays.bandcamp.com/album/someone-has-it-worse
+  with_links: []
+- title: Sleep Paralysis
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2705517815_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://worstdays.bandcamp.com/album/sleep-paralysis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2012951824
+      track: 3277459631
+  source: https://worstdays.bandcamp.com/album/sleep-paralysis
+  with_links: []
+live: []
+members:
+- name: Josh Marsie
+  id: discogs:3245819
+  status: current
+  roles:
+  - bass
+  - vocals
+  - noise
+  years: null
+  also:
+  - name: David Carradine
+    slug: null
+- name: Matthew Morales
+  id: discogs:5765427
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Terror Eyes
+    slug: terror-eyes
+  - name: Tall Ships Set Sail
+    slug: tall-ships-set-sail
+  - name: Agapé
+    slug: agape
+  - name: A Mola Mola
+    slug: a-mola-mola
+  - name: Amitié
+    slug: amitie
+- name: Alan Hague
+  id: discogs:5765428
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - noise
+  years: null
+  also: []
+- name: Chris Matherly
+  id: discogs:5765429
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: A Mola Mola
+  slug: a-mola-mola
+  via:
+  - Matthew Morales
+- name: Agapé
+  slug: agape
+  via:
+  - Matthew Morales
+- name: Amitié
+  slug: amitie
+  via:
+  - Matthew Morales
+- name: Tall Ships Set Sail
+  slug: tall-ships-set-sail
+  via:
+  - Matthew Morales
+- name: Terror Eyes
+  slug: terror-eyes
+  via:
+  - Matthew Morales
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Worst+Days
+- label: Discogs
+  url: https://www.discogs.com/artist/5765421-Worst-Days
+- label: Bandcamp
+  url: https://worstdays.bandcamp.com

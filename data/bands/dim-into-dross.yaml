@@ -1,0 +1,119 @@
+name: DIM INTO DROSS
+slug: dim-into-dross
+aka:
+- Dim Into Dross
+- Dim into Dross
+- dim into dross
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+country: United States
+country_code: US
+city: null
+region: New Jersey
+geo: null
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Specters of Indifference (2019)'
+periods: null
+description: American screamo / post-hardcore band from New Jersey.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6962247-Dim-Into-Dross
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6a4eb664f57c5ffc34b2a529e8afa4b4.jpg
+  width: 960
+  height: 720
+  page: https://www.last.fm/music/Dim+into+Dross
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://dimintodross.bandcamp.com
+releases:
+- title: Specters of Indifference
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0974634891_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/specters-of-indifference
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 193722893
+      track: 4087547463
+  source: https://zegemabeachrecords.bandcamp.com/album/specters-of-indifference
+  with_links: []
+live: []
+members:
+- name: Joe Scala
+  id: discogs:3548932
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Best Of The Worst
+    slug: null
+- name: Adam Kaniper
+  id: discogs:4888533
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Stress Spells
+    slug: stress-spells
+  - name: Disseriph
+    slug: null
+  - name: Insouciant
+    slug: null
+  - name: Hell Mary
+    slug: null
+  - name: Permanent Tension
+    slug: null
+  - name: Off Camber
+    slug: null
+  - name: Russell
+    slug: null
+  - name: Scary Stories
+    slug: null
+  - name: Bury Yourself
+    slug: null
+  - name: Entia
+    slug: null
+  - name: a break in the fence
+    slug: null
+  - name: Reynolds 853
+    slug: null
+- name: Allen Nunez
+  id: discogs:5493475
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Massa Nera
+    slug: massa-nera
+connected:
+- name: Massa Nera
+  slug: massa-nera
+  via:
+  - Allen Núñez
+  - Allen Nunez
+- name: Stress Spells
+  slug: stress-spells
+  via:
+  - Adam Kaniper
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Dim+into+Dross
+- label: Discogs
+  url: https://www.discogs.com/artist/6962247-Dim-Into-Dross
+- label: Bandcamp
+  url: https://dimintodross.bandcamp.com

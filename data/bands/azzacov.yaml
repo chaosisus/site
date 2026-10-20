@@ -1,0 +1,115 @@
+name: Azzacov
+slug: azzacov
+aka:
+- AZZACOV
+- azzacov
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Nuremberg
+region: null
+geo:
+  lat: 49.4542
+  lon: 11.0775
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2019
+  - null
+description: Azzacov are a screamo/emoviolence trio from Nuremberg, Germany. Formed in 2019/2020.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/azzacov/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0028479851_10.jpg
+  width: 650
+  height: 650
+  page: https://azzacovpunx.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://azzacovpunx.bandcamp.com
+releases:
+- title: Fragmente
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0055688832_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/fragmente
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1426796887
+      track: 3109792483
+  source: https://tombtreetapes.bandcamp.com/album/fragmente
+  with_links: []
+- title: stagnating
+  type: split
+  year: 2025
+  with:
+  - Ikigai
+  - Apousia
+  - meißel
+  - portrëit
+  cover:
+    url: https://f4.bcbits.com/img/a3542324310_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://azzacovpunx.bandcamp.com/album/stagnating-5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3661157809
+      track: 628497885
+  source: https://azzacovpunx.bandcamp.com/album/stagnating-5-way-split
+  with_links:
+  - name: Ikigai
+    slug: ikigai
+  - name: Apousia
+    slug: apousia
+  - name: meißel
+    slug: meissel
+  - name: portrëit
+    slug: portreit
+live: []
+members:
+- name: Jan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Simon
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Phil
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/azzacov
+- label: Discogs
+  url: https://www.discogs.com/artist/11311226-Azzacov
+- label: Bandcamp
+  url: https://azzacovpunx.bandcamp.com

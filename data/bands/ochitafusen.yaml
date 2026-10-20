@@ -1,0 +1,83 @@
+name: ochitafusen.
+slug: ochitafusen
+aka: []
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Kushiro
+region: null
+geo:
+  lat: 42.975
+  lon: 144.3747
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0045993941_10.jpg
+  width: 1200
+  height: 1200
+  page: https://sadballoon.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sadballoon.bandcamp.com
+releases:
+- title: Still
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2139363459_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadballoon.bandcamp.com/album/still
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 78787075
+      track: 1831598574
+  source: https://sadballoon.bandcamp.com/album/still
+  with_links: []
+live:
+- title: ochitafusen. / Closed (Live Video)
+  url: https://www.youtube.com/watch?v=Hn39dMkiRu0
+  channel: ochitafusen.
+  kind: live_song
+  year: 2026
+  seconds: 193
+  views: 601
+  embed:
+    type: youtube
+    video: Hn39dMkiRu0
+- title: ochitafusen. / future oh no... 【LIVE VIDEO】
+  url: https://www.youtube.com/watch?v=TKXb4FL_VlY
+  channel: ochitafusen.
+  kind: live_song
+  year: 2026
+  seconds: 160
+  views: 111
+  embed:
+    type: youtube
+    video: TKXb4FL_VlY
+members:
+- name: Koshie
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ochitafusen.
+- label: Bandcamp
+  url: https://sadballoon.bandcamp.com

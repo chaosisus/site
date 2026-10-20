@@ -1,0 +1,114 @@
+name: MONT-DORE
+slug: mont-dore
+aka:
+- Mont-Doré
+genres:
+- screamo
+tags: []
+country: Belgium
+country_code: BE
+city: City Of Brussels
+region: null
+geo:
+  lat: 50.8505
+  lon: 4.3488
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Fractures (2016)'
+periods: null
+description: Belgian screamo/postrock/hardcore band based in Brussels.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3587484-Mont-Doré
+photo: null
+links:
+- label: bandcamp
+  url: https://montdore.bandcamp.com
+releases:
+- title: Escalades
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3360406563_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://montdore.bandcamp.com/album/escalades
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2563480894
+      track: 2759271336
+  source: https://montdore.bandcamp.com/album/escalades
+  with_links: []
+- title: Fractures
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1802893205_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blackbassetrecords.bandcamp.com/album/fractures
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3455671571
+      track: 2073805251
+  source: https://blackbassetrecords.bandcamp.com/album/fractures
+  with_links: []
+live: []
+members:
+- name: Paul Marique
+  id: discogs:3489667
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Benjamin Elleboudt
+  id: discogs:3587486
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Animales
+    slug: null
+- name: Pierre Toussaint
+  id: discogs:3637846
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cere
+    slug: null
+- name: Jérôme Considérant
+  id: discogs:4304484
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Castles
+    slug: null
+- name: Antoine Ghisoland
+  id: discogs:5048038
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mont-Dore
+- label: Discogs
+  url: https://www.discogs.com/artist/3587484-Mont-Doré
+- label: Bandcamp
+  url: https://montdore.bandcamp.com

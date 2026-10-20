@@ -1,0 +1,155 @@
+name: Echoes of Amara
+slug: echoes-of-amara
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Las Vegas
+region: Nevada
+geo:
+  lat: 36.175
+  lon: -115.1372
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9d25dbe5f4889ff3771025f546198e4f.jpg
+  width: 1080
+  height: 770
+  page: https://www.last.fm/music/Echoes+Of+Amara
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://echoesofamara.bandcamp.com
+releases:
+- title: The Abyss
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0990192405_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echoesofamara.bandcamp.com/album/the-abyss
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2671362852
+      track: 3425432453
+  source: https://echoesofamara.bandcamp.com/album/the-abyss
+  with_links: []
+- title: The Forgotten
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2231640549_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echoesofamara.bandcamp.com/album/the-forgotten
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2667374196
+      track: 1506309640
+  source: https://echoesofamara.bandcamp.com/album/the-forgotten
+  with_links: []
+- title: Nothing Happened Here
+  type: split
+  year: 2026
+  with:
+  - Sincerely Yours
+  cover:
+    url: https://f4.bcbits.com/img/a2778409575_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echoesofamara.bandcamp.com/album/nothing-happened-here
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2718201787
+      track: 4033179569
+  source: https://echoesofamara.bandcamp.com/album/nothing-happened-here
+  with_links:
+  - name: Sincerely Yours
+    slug: null
+live:
+- title: Echoes of Amara (First Set) and Oscopy 06/21/23
+  url: https://www.youtube.com/watch?v=WZm1IwW0Nao
+  channel: Lil Gabe Media
+  kind: full_set
+  year: 2023
+  seconds: 1437
+  views: 521
+  embed:
+    type: youtube
+    video: WZm1IwW0Nao
+- title: Echoes of Amara (Full Set) 12-4-25, Las Vegas NV
+  url: https://www.youtube.com/watch?v=RzmvsluMJKQ
+  channel: sh00kones
+  kind: full_set
+  year: 2025
+  seconds: 1577
+  views: 109
+  embed:
+    type: youtube
+    video: RzmvsluMJKQ
+- title: Echoes of Amara (Full Set) 8-23-26, Las Vegas
+  url: https://www.youtube.com/watch?v=Vp9cu_afd3k
+  channel: sh00kones
+  kind: full_set
+  year: 2026
+  seconds: 1236
+  views: 49
+  embed:
+    type: youtube
+    video: Vp9cu_afd3k
+members:
+- name: Sergio Lopez
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Roman Candle
+    slug: roman-candle
+- name: Joaquin Ortiz Jr
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Noah Andrews
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Roman Candle
+  slug: roman-candle
+  via:
+  - Sergio Lopez
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/055bf28d-a8da-4764-8ab2-5ebe942d35cf
+- label: Last.fm
+  url: https://www.last.fm/music/Echoes+Of+Amara
+- label: Bandcamp
+  url: https://echoesofamara.bandcamp.com

@@ -1,0 +1,211 @@
+name: Slow Fire Pistol
+slug: slow-fire-pistol
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 2016
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: Atlanta, Georgia’s Slow Fire Pistol began in 2016 with its members also sharing roots in hardcore and an appreciation of first wave screamo. Those influences coalesced into songs that incorporate both visceral aggression and stunning moments of melody.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Slow+Fire+Pistol/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0008535850_10.jpg
+  width: 960
+  height: 884
+  page: https://slowfirepistol.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://slowfirepistol.bandcamp.com
+releases:
+- title: Moment Of Clarity
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1125333563_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parkinglotrecords.bandcamp.com/album/moment-of-clarity
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2596652847
+      track: 1897224747
+  source: https://parkinglotrecords.bandcamp.com/album/moment-of-clarity
+  with_links: []
+- title: Beauty
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2454981292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://slowfirepistol.bandcamp.com/album/beauty
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3714369099
+      track: 680460232
+  source: https://slowfirepistol.bandcamp.com/album/beauty
+  with_links: []
+- title: Love Riddled With Conditions
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1093045549_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://slowfirepistol.bandcamp.com/album/love-riddled-with-conditions-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3100525014
+      track: 847997041
+  source: https://slowfirepistol.bandcamp.com/album/love-riddled-with-conditions-2
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - portrayal of guilt
+  cover:
+    url: https://f4.bcbits.com/img/a3564583549_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://slowfirepistol.bandcamp.com/album/portrayal-of-guilt-slow-fire-pistol-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3261341659
+      track: 3834507596
+  source: https://slowfirepistol.bandcamp.com/album/portrayal-of-guilt-slow-fire-pistol-split
+  with_links:
+  - name: portrayal of guilt
+    slug: portrayal-of-guilt
+live:
+- title: '[hate5six] Slow Fire Pistol - November 27, 2021'
+  url: https://www.youtube.com/watch?v=40cvEBliv0A
+  channel: hate5six
+  kind: full_set
+  year: 2021
+  seconds: 1510
+  views: 4946
+  embed:
+    type: youtube
+    video: 40cvEBliv0A
+- title: '[hate5six] Slow Fire Pistol - December 05, 2016'
+  url: https://www.youtube.com/watch?v=WfEMP7heKCE
+  channel: hate5six
+  kind: full_set
+  year: 2016
+  seconds: 1358
+  views: 2962
+  embed:
+    type: youtube
+    video: WfEMP7heKCE
+- title: SLOW FIRE PISTOL - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=DY_xmEqqA-c
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 1865
+  views: 432
+  embed:
+    type: youtube
+    video: DY_xmEqqA-c
+- title: Slow Fire Pistol at FYA Fest 2017
+  url: https://www.youtube.com/watch?v=8wc1ylgWWAs
+  channel: Cameron Nunez
+  kind: full_set
+  year: 2017
+  seconds: 1184
+  views: 2670
+  embed:
+    type: youtube
+    video: 8wc1ylgWWAs
+- title: Slow Fire Pistol • FULL SET • Sweet Valley, Pa • 11.27.21
+  url: https://www.youtube.com/watch?v=qIlV-Wubz1M
+  channel: Feet First Productions
+  kind: full_set
+  year: 2021
+  seconds: 1554
+  views: 969
+  embed:
+    type: youtube
+    video: qIlV-Wubz1M
+- title: Slow Fire Pistol 9/21/18
+  url: https://www.youtube.com/watch?v=DtaGcoPS4qI
+  channel: Connor McFall
+  kind: full_set
+  year: 2018
+  seconds: 1667
+  views: 1092
+  embed:
+    type: youtube
+    video: DtaGcoPS4qI
+members:
+- name: Hank Pratt
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ben Jordan
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: .22LR
+    slug: 22lr
+- name: Connor McFall
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Blake Hall
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: .22LR
+  slug: 22lr
+  via:
+  - Ben Jordan
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Slow+Fire+Pistol
+- label: Bandcamp
+  url: https://slowfirepistol.bandcamp.com

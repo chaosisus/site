@@ -1,0 +1,95 @@
+name: Fútbol Peruano 97
+slug: futbol-peruano-97
+aka:
+- Futbol Peruano 97
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Peru
+country_code: PE
+city: Lima
+region: null
+geo:
+  lat: -12.0432
+  lon: -77.0282
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Lo que paso en 1997 , se queda en 1997. (2017)'
+periods: null
+description: Fútbol Peruano 97 is a peruvian screamo band from Lima.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/F%C3%BAtbol+Peruano+97/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3da56be2205b914128cc29d658dcea2d.jpg
+  width: 618
+  height: 460
+  page: https://www.last.fm/music/F%C3%BAtbol+Peruano+97
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://futbolperuano97.bandcamp.com
+releases:
+- title: Lo que paso en 1997 , se queda en 1997.
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1310120016_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://futbolperuano97.bandcamp.com/album/lo-que-paso-en-1997-se-queda-en-1997
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1100592257
+      track: 1966888478
+  source: https://futbolperuano97.bandcamp.com/album/lo-que-paso-en-1997-se-queda-en-1997
+  with_links: []
+live: []
+members:
+- name: Anggelo Pella
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Francesco Pozo
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Jose Cespedes
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Renzo Ramirez
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/9ecd6f64-9def-4f75-a8b5-7cc7b274ee6d
+- label: Last.fm
+  url: https://www.last.fm/music/F%C3%BAtbol+Peruano+97
+- label: Bandcamp
+  url: https://futbolperuano97.bandcamp.com

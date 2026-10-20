@@ -1,0 +1,240 @@
+name: Mahria
+slug: mahria
+aka:
+- MAHRIA
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Edmonton
+region: Alberta
+geo:
+  lat: 53.5501
+  lon: -113.4687
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Analemma (2017)'
+periods: null
+description: Mahria were a Hardcore/Emo band from Edmonton, AB who formed in late 2010. They played music reminiscent of Loma Prieta and Yaphet Kotto. Records, and Dog Knights Productions. The band's first self titled album was released on tape limited to 100 copies by the Bart Records & Revolution Winter label, and 12" vinyl limited to 300 copies by Forged In Iron. Their second and final release, Analemma, was released on Bandcamp in 2017.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mahria/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0000191004_10.jpg
+  width: 720
+  height: 480
+  page: https://mahriaskram.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mahriaskram.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Todos Caerán
+  cover:
+    url: https://f4.bcbits.com/img/a3548834804_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mahriaskram.bandcamp.com/album/split-10-w-todos-caer-n
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2754254431
+      track: 538668623
+  source: https://mahriaskram.bandcamp.com/album/split-10-w-todos-caer-n
+  with_links:
+  - name: Todos Caerán
+    slug: todos-caeran
+- title: Self-Titled
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0090952052_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mahriaskram.bandcamp.com/album/self-titled-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2125835997
+      track: 966571086
+  source: https://mahriaskram.bandcamp.com/album/self-titled-lp
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Watcher
+  cover:
+    url: https://f4.bcbits.com/img/a2828530928_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mahriaskram.bandcamp.com/album/split-7-w-watcher
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 200077263
+      track: 37139007
+  source: https://mahriaskram.bandcamp.com/album/split-7-w-watcher
+  with_links:
+  - name: Watcher
+    slug: null
+- title: Split
+  type: split
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2751694451_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mahriaskram.bandcamp.com/album/7-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2781558337
+      track: 1509905616
+  source: https://mahriaskram.bandcamp.com/album/7-split
+  with_links: []
+- title: Analemma
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1188740403_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://polarxsummer.bandcamp.com/album/analemma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 977421881
+      track: 2657095709
+  source: https://polarxsummer.bandcamp.com/album/analemma
+  with_links: []
+live:
+- title: Mahria FULL LIVE SET 7/10/12
+  url: https://www.youtube.com/watch?v=8sEIl6iL6qQ
+  channel: Jacob Lee
+  kind: full_set
+  year: 2012
+  seconds: 983
+  views: 2608
+  embed:
+    type: youtube
+    video: 8sEIl6iL6qQ
+members:
+- name: CORBY BURNETT
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Feed Dogs
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: STACY BURNETT
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: PAUL M
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: DURELL SMITH
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Obroa-Skai
+    slug: obroa-skai
+- name: MICHAEL WAGNER
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Rayleigh
+    slug: rayleigh
+- name: Prince Bunny
+  id: null
+  status: current
+  roles:
+  - synthesizer
+  years: null
+  also: []
+- name: Truster
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Rayleigh
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Obroa-Skai
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Falsehood
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Rayleigh
+  slug: rayleigh
+  via:
+  - MICHAEL WAGNER
+  - Paul Maas
+  - Michael Wagner
+- name: Obroa-Skai
+  slug: obroa-skai
+  via:
+  - DURELL SMITH
+  - Durell Smith
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mahria
+- label: Bandcamp
+  url: https://mahriaskram.bandcamp.com

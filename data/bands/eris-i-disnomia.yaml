@@ -1,0 +1,163 @@
+name: Eris I Disnomia
+slug: eris-i-disnomia
+aka:
+- Eris i disnomia
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: Peru
+country_code: PE
+city: Ica
+region: null
+geo:
+  lat: -14.0754
+  lon: -75.7342
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: Post-Hardcore/Screamo Band From Ica, Perú / Since 2022
+description_source:
+  label: Bandcamp
+  url: https://erisidisnomia.bandcamp.com
+photo:
+  url: https://i.discogs.com/xC7WdG8yTarCL0rK7Zw_J0Fzc7N-55-w7_8dRecwp7U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0OTc5/ODcxLTE3NjYxMDIx/ODUtNjIzOS5wbmc.jpeg
+  width: 600
+  height: 594
+  page: https://www.discogs.com/artist/14979871-Eris-I-Disnomia
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://erisidisnomia.bandcamp.com
+releases:
+- title: Humboldt
+  type: split
+  year: 2023
+  with:
+  - Derain
+  - La Chica de las Camelias
+  - Niño Symbol Ohhh!
+  cover:
+    url: https://f4.bcbits.com/img/a0418503332_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erisidisnomia.bandcamp.com/album/humboldt-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 226240321
+      track: 706157635
+  source: https://erisidisnomia.bandcamp.com/album/humboldt-4-way-split
+  with_links:
+  - name: Derain
+    slug: derain
+  - name: La Chica de las Camelias
+    slug: null
+  - name: Niño Symbol Ohhh!
+    slug: nino-symbol-ohhh
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Piot.
+  - Drive your plow over the bones of the dead
+  - Tng
+  - Plein de vie
+  cover:
+    url: https://f4.bcbits.com/img/a1886169884_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/6-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3306973003
+      track: 970851295
+  source: https://mcdla.bandcamp.com/album/6-way-split
+  with_links:
+  - name: Piot.
+    slug: piot
+  - name: Drive your plow over the bones of the dead
+    slug: drive-your-plow-over-the-bones-of-the-dead
+  - name: Tng
+    slug: tng
+  - name: Plein de vie
+    slug: plein-de-vie
+live:
+- title: Eris I Disnomia (MDCLA Fest 2025)
+  url: https://www.youtube.com/watch?v=K40POg5Hij0
+  channel: Archivo Escenero
+  kind: full_set
+  year: 2025
+  seconds: 1719
+  views: 273
+  embed:
+    type: youtube
+    video: K40POg5Hij0
+- title: Eris I Disnomia @ La Viña Restobar, Ica - 10.09.2023
+  url: https://www.youtube.com/watch?v=xIYVpV3jetM
+  channel: Eris I Disnomia
+  kind: full_set
+  year: 2023
+  seconds: 1284
+  views: 273
+  embed:
+    type: youtube
+    video: xIYVpV3jetM
+- title: Eris I Disnomia @ BlackMonkey, Ica - 07.05.2023
+  url: https://www.youtube.com/watch?v=OvYAfh7yFns
+  channel: Eris I Disnomia
+  kind: live_song
+  year: 2023
+  seconds: 395
+  views: 324
+  embed:
+    type: youtube
+    video: OvYAfh7yFns
+members:
+- name: Jorge Murguía
+  id: discogs:6397172
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Angkor Wat
+    slug: angkor-wat
+  - name: LÖRI
+    slug: lori
+  - name: tempdomain172
+    slug: tempdomain172
+connected:
+- name: tempdomain172
+  slug: tempdomain172
+  via:
+  - Jorge Murguía
+  - Jorge Murguia
+- name: Angkor Wat
+  slug: angkor-wat
+  via:
+  - Jorge Murguía
+- name: LÖRI
+  slug: lori
+  via:
+  - Jorge Murguía
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Eris+I+Disnomia
+- label: Discogs
+  url: https://www.discogs.com/artist/14979871-Eris-I-Disnomia
+- label: Bandcamp
+  url: https://erisidisnomia.bandcamp.com

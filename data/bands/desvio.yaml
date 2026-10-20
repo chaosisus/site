@@ -1,0 +1,154 @@
+name: Desvio
+slug: desvio
+aka:
+- desvio
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: Brazil
+country_code: BR
+city: Vitoria
+region: null
+geo:
+  lat: -20.3194
+  lon: -40.3378
+formed: 2023
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Noise between hardcore and screamo 2023 - 2025.
+description_source:
+  label: Bandcamp, translated
+  url: https://desvionoise.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0035100262_10.jpg
+  width: 837
+  height: 1200
+  page: https://desvionoise.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://desvionoise.bandcamp.com
+releases:
+- title: seu curso é fixo
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0541870166_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desvionoise.bandcamp.com/album/seu-curso-fixo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3331686293
+      track: 1649762765
+  source: https://desvionoise.bandcamp.com/album/seu-curso-fixo
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1692647313_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desvionoise.bandcamp.com/album/3-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1140119907
+      track: 434922838
+  source: https://desvionoise.bandcamp.com/album/3-way-split
+  with_links: []
+- title: Reação Violenta
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1271251700_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desvionoise.bandcamp.com/album/rea-o-violenta
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2295462999
+      track: 3615172629
+  source: https://desvionoise.bandcamp.com/album/rea-o-violenta
+  with_links: []
+- title: a última dança
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4000414672_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desvionoise.bandcamp.com/album/a-ltima-dan-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2460582899
+      track: 647434226
+  source: https://desvionoise.bandcamp.com/album/a-ltima-dan-a
+  with_links: []
+live:
+- title: desvio - Último show @ Casa Caipora, Vitória/ES (FULL SET)
+  url: https://www.youtube.com/watch?v=c3Ub4bV5IQA
+  channel: desvio
+  kind: full_set
+  year: 2025
+  seconds: 1710
+  views: 263
+  embed:
+    type: youtube
+    video: c3Ub4bV5IQA
+- title: desvio ao vivo em São Paulo - a última dança mini tour (FULL SET)
+  url: https://www.youtube.com/watch?v=scyfFGfhksY
+  channel: desvio
+  kind: full_set
+  year: 2025
+  seconds: 1842
+  views: 276
+  embed:
+    type: youtube
+    video: scyfFGfhksY
+members:
+- name: Fernando Nandolfo
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Vitor Toledo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - drums
+  years: null
+  also: []
+- name: Igor Allochio
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Desvio
+- label: Bandcamp
+  url: https://desvionoise.bandcamp.com

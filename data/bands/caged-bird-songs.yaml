@@ -1,0 +1,78 @@
+name: Caged Bird Songs
+slug: caged-bird-songs
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Laramie
+region: Wyoming
+geo:
+  lat: 41.3114
+  lon: -105.5911
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: pyre (2015)'
+periods: null
+description: Wyoming post hardcore
+description_source:
+  label: Bandcamp
+  url: https://cagedbirdsongshc.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0003881537_10.jpg
+  width: 1200
+  height: 800
+  page: https://cagedbirdsongshc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://cagedbirdsongshc.bandcamp.com
+releases:
+- title: Dead Pursuits
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0509873193_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cagedbirdsongshc.bandcamp.com/album/dead-pursuits
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1237277778
+      track: 819569872
+  source: https://cagedbirdsongshc.bandcamp.com/album/dead-pursuits
+  with_links: []
+- title: pyre
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2419520162_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cagedbirdsongshc.bandcamp.com/album/pyre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3199733732
+      track: 1741607530
+  source: https://cagedbirdsongshc.bandcamp.com/album/pyre
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Caged+Bird+Songs
+- label: Discogs
+  url: https://www.discogs.com/artist/18252597-Caged-Bird-Songs
+- label: Bandcamp
+  url: https://cagedbirdsongshc.bandcamp.com

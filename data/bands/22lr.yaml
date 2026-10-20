@@ -1,0 +1,157 @@
+name: .22LR
+slug: 22lr
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Atlanta, GA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/14878878-22LR
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/59eca262d9eb35c379f741140ccde89b.jpg
+  width: 1400
+  height: 934
+  page: https://www.last.fm/music/.22LR
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://22lr.bandcamp.com
+releases:
+- title: Self Titled
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1233795264_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mevzurecords.bandcamp.com/album/self-titled-mr116
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1948529629
+      track: 3246554958
+  source: https://mevzurecords.bandcamp.com/album/self-titled-mr116
+  with_links: []
+- title: Relief
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2190562593_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://22lr.bandcamp.com/album/relief
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1274551829
+      track: 1887819374
+  source: https://22lr.bandcamp.com/album/relief
+  with_links: []
+live:
+- title: .22LR @ eyedrum (full set)
+  url: https://www.youtube.com/watch?v=22Zso8CBaa8
+  channel: Connor McFall
+  kind: full_set
+  year: 2025
+  seconds: 1104
+  views: 118
+  embed:
+    type: youtube
+    video: 22Zso8CBaa8
+- title: .22LR - Atlanta, Georgia - 2025 - Live
+  url: https://www.youtube.com/watch?v=iAXgYsq9gHE
+  channel: Cross My Hearth With A Knife — CMHWAK
+  kind: full_set
+  year: 2025
+  seconds: 1007
+  views: 65
+  embed: null
+members:
+- name: Onur Guzel
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jake Isaac
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ben Jordan
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Slow Fire Pistol
+    slug: slow-fire-pistol
+- name: Matt Daniell
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chris Kingsbury
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Andrew Spann
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Atlanta
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Istanbul
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Slow Fire Pistol
+  slug: slow-fire-pistol
+  via:
+  - Ben Jordan
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/.22LR
+- label: Discogs
+  url: https://www.discogs.com/artist/14878878-22LR
+- label: Bandcamp
+  url: https://22lr.bandcamp.com

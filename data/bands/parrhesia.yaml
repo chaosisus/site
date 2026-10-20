@@ -1,0 +1,160 @@
+name: Parrhesia
+slug: parrhesia
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: null
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2008
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/189b0d360ab24a71b46a5fe184d4567d.jpg
+  width: 953
+  height: 683
+  page: https://www.last.fm/music/Parrhesia
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://parrhesia.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2008
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=lDCleYtnV74
+    platform: youtube
+    embed:
+      type: youtube
+      video: lDCleYtnV74
+  source: https://www.youtube.com/watch?v=lDCleYtnV74
+  with_links: []
+- title: For Everything to Be Consummated, For Me to Feel Less Alone, I Had Only to Wish That There Be A Large Crowd Of Spectators The Day of My Execution And That They Greet Me With Cries of Hate
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2181615365_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iceagerecords.bandcamp.com/album/for-everything-to-be-consummated-for-me-to-feel-less-alone-i-had-only-to-wish-that-there-be-a-large-crowd-of-spectators-the-day-of-my-execution-and-that-they-greet-me-with-cries-of-hate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3018013250
+      track: 1697496728
+  source: https://iceagerecords.bandcamp.com/album/for-everything-to-be-consummated-for-me-to-feel-less-alone-i-had-only-to-wish-that-there-be-a-large-crowd-of-spectators-the-day-of-my-execution-and-that-they-greet-me-with-cries-of-hate
+  with_links: []
+- title: For Everything to Be Consummated,For Me to Feel Less Alone
+  type: ep
+  year: 2009
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=3mhB5ZHlzmM
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3mhB5ZHlzmM
+  source: https://www.youtube.com/watch?v=3mhB5ZHlzmM
+  with_links: []
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Torrential Downpour
+  cover:
+    url: https://i.discogs.com/4qekHSlzLoxT_3mm8A9YDVXXaeRylpzoOC70f_cygFE/rs:fit/g:sm/q:90/h:480/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzI4/NDYtMTM1MDUyNjY0/My03ODIwLmpwZWc.jpeg
+    width: 300
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=tEFtQ6Tky1s
+    platform: youtube
+    embed:
+      type: youtube
+      video: tEFtQ6Tky1s
+  source: https://www.discogs.com/release/3232846-Torrential-Downpour-2-Parrhesia-Torrential-Downpour-Parrhesia
+  with_links:
+  - name: Torrential Downpour
+    slug: null
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Alessa
+  cover:
+    url: https://f4.bcbits.com/img/a3359365878_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parrhesia.bandcamp.com/album/alessa-parrhesia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2871659418
+      track: 418187966
+  source: https://parrhesia.bandcamp.com/album/alessa-parrhesia-split
+  with_links:
+  - name: Alessa
+    slug: alessa
+- title: June
+  type: ep
+  year: 2010
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=f1c7uGrLRgw
+    platform: youtube
+    embed:
+      type: youtube
+      video: f1c7uGrLRgw
+  source: https://www.youtube.com/watch?v=f1c7uGrLRgw
+  with_links: []
+live: []
+members:
+- name: Kris Di Benedetto
+  id: discogs:2377244
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Boilerman
+    slug: null
+  - name: Sweet Talk
+    slug: null
+  - name: Strangers
+    slug: null
+  - name: The Valenteens
+    slug: null
+  - name: Military Police
+    slug: null
+  - name: Sensual World
+    slug: null
+  - name: Lovesick
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/5f0db49d-2769-4483-b616-5124ddca6bf9
+- label: Last.fm
+  url: https://www.last.fm/music/Parrhesia
+- label: Discogs
+  url: https://www.discogs.com/artist/2500431-Parrhesia
+- label: Bandcamp
+  url: https://parrhesia.bandcamp.com

@@ -1,0 +1,83 @@
+name: Avari
+slug: avari
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 2012
+formed_basis: source
+ended: 2013
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2013
+description: Avari was a screamo/emo band from San Diego that played from around 2012-2013.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Avari/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0005962049_10.jpg
+  width: 960
+  height: 695
+  page: https://avariband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://avariband.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Malon
+  cover:
+    url: https://f4.bcbits.com/img/a4015551562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://avariband.bandcamp.com/album/malon-avari-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2291644741
+      track: 1704000273
+  source: https://avariband.bandcamp.com/album/malon-avari-split
+  with_links:
+  - name: Malon
+    slug: null
+- title: Structures/Agony
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3723584188_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://avariband.bandcamp.com/album/structures-agony-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3724129628
+      track: 3485038440
+  source: https://avariband.bandcamp.com/album/structures-agony-ep
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/bc37a1dc-3805-4611-8d31-73eed0de8832
+- label: Last.fm
+  url: https://www.last.fm/music/Avari
+- label: Bandcamp
+  url: https://avariband.bandcamp.com

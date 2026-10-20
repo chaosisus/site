@@ -1,0 +1,134 @@
+name: Colours Octave
+slug: colours-octave
+aka: []
+genres:
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: Johore
+region: Johor
+geo:
+  lat: 1.4655
+  lon: 103.7578
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Self Titled (2023)'
+periods: null
+description: Malaysian screamo band from Johore.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/11405315-Colours-Octave
+photo:
+  url: https://i.discogs.com/GAVKMUkYGXiLAuRWonPCuxOE0C3vv4pkrEIYbiPYrak/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExNDA1/MzE1LTE3MjQzNjE2/NzktNjE1NS5qcGVn.jpeg
+  width: 600
+  height: 450
+  page: https://www.discogs.com/artist/11405315-Colours-Octave
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://coloursoctave-knr.bandcamp.com
+releases:
+- title: Self Titled
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2889767540_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desperateinfantrecords.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2808969484
+      track: 1013654307
+  source: https://desperateinfantrecords.bandcamp.com/album/self-titled
+  with_links: []
+live:
+- title: COLOURS OCTAVE @ Noise Cave Studio (Kuantan) , Oct 2022
+  url: https://www.youtube.com/watch?v=Mn3u24RLDfU
+  channel: Loq.Project
+  kind: full_set
+  year: 2022
+  seconds: 1011
+  views: 1540
+  embed:
+    type: youtube
+    video: Mn3u24RLDfU
+- title: COLOURS OCTAVE @ THE WALL , Batu Pahat , June 2022
+  url: https://www.youtube.com/watch?v=Lu4--bp8rSU
+  channel: Loq.Project
+  kind: full_set
+  year: 2022
+  seconds: 1012
+  views: 548
+  embed:
+    type: youtube
+    video: Lu4--bp8rSU
+members:
+- name: Bujal
+  id: discogs:1049604
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Halal
+    slug: halal
+  - name: Banzai 606
+    slug: null
+- name: Herryyadi Pahing
+  id: discogs:10947485
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Old Unit
+    slug: null
+- name: Suffi
+  id: discogs:10947497
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+  - name: Halal
+    slug: halal
+  - name: The Monaco Heartattack
+    slug: null
+- name: Taufiq Hussein
+  id: discogs:10947500
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+  - name: Halal
+    slug: halal
+  - name: Halal/Hadhari
+    slug: null
+connected:
+- name: Halal
+  slug: halal
+  via:
+  - Bujal
+  - Suffi
+  - Taufiq Hussein
+- name: Impression Year
+  slug: impression-year
+  via:
+  - Suffi
+  - Taufiq Hussein
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Colours+Octave
+- label: Discogs
+  url: https://www.discogs.com/artist/11405315-Colours-Octave
+- label: Bandcamp
+  url: https://coloursoctave-knr.bandcamp.com

@@ -1,0 +1,65 @@
+name: Zeami
+slug: zeami
+aka:
+- zeami
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: null
+region: null
+geo: null
+formed: 2019
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: Screamo / Hardcore band from japan
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/892431ad-3e32-4d10-aa34-ed191e74cfc0
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e210d40f103c35a0de02d0bd303a725d.jpg
+  width: 640
+  height: 427
+  page: https://www.last.fm/music/Zeami
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://zeami.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Gensenkan
+  cover:
+    url: https://f4.bcbits.com/img/a3286385446_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zeami.bandcamp.com/album/split-gensenkan-zeami
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1703546054
+      track: 2828639839
+  source: https://zeami.bandcamp.com/album/split-gensenkan-zeami
+  with_links:
+  - name: Gensenkan
+    slug: gensenkan
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/892431ad-3e32-4d10-aa34-ed191e74cfc0
+- label: Last.fm
+  url: https://www.last.fm/music/Zeami
+- label: Bandcamp
+  url: https://zeami.bandcamp.com

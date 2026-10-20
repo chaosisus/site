@@ -1,0 +1,93 @@
+name: youreyesinmine
+slug: youreyesinmine
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0040977679_10.jpg
+  width: 960
+  height: 1200
+  page: https://youreyesinmine.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://youreyesinmine.bandcamp.com
+releases:
+- title: youreyesinmine
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0693398446_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://c86drecs.bandcamp.com/album/youreyesinmine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 501604817
+      track: 293614687
+  source: https://c86drecs.bandcamp.com/album/youreyesinmine
+  with_links: []
+live: []
+members:
+- name: Damian Ojeda
+  id: discogs:5523743
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: letterstoyou
+    slug: letterstoyou
+  - name: Life
+    slug: life
+  - name: Born An Abomination
+    slug: null
+  - name: Barbelith
+    slug: null
+  - name: An Open Letter
+    slug: null
+  - name: Kaskaskia
+    slug: null
+  - name: Rpg'97
+    slug: null
+- name: Nathan Carr
+  id: discogs:17488150
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: letterstoyou
+  slug: letterstoyou
+  via:
+  - Damian Ojeda
+- name: Life
+  slug: life
+  via:
+  - Damian Ojeda
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/youreyesinmine
+- label: Discogs
+  url: https://www.discogs.com/artist/17488147-youreyesinmine
+- label: Bandcamp
+  url: https://youreyesinmine.bandcamp.com

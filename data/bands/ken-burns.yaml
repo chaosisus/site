@@ -1,0 +1,140 @@
+name: Ken Burns
+slug: ken-burns
+aka:
+- KEN BURNS
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Boston
+region: Massachusetts
+geo:
+  lat: 42.3584
+  lon: -71.0598
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Ken Burns (2015)'
+periods: null
+description: Ken Burns was a short lived project based out of Boston, MA that lasted between the end of 2012 and the beginning of 2015. Having played fewer than ten shows in that span of time, KB focused most of its final year crafting what would be the last three songs we’ve written and recorded. While the inspiration behind these songs are a part of the past, the bonds between the people we’ve been surrounded by will continue to grow. Just as the seasons change, so do we.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ken+Burns/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0021194100_10.jpg
+  width: 1200
+  height: 806
+  page: https://kenburnsma.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kenburnsma.bandcamp.com
+releases:
+- title: Ken Burns
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1134377176_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/ken-burns
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1400030438
+      track: 1449623926
+  source: https://zegemabeachrecords.bandcamp.com/album/ken-burns
+  with_links: []
+live: []
+members:
+- name: Danny Boyd
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Eric Roebuck
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Michael Van Buren
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Andrew Menz
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: tags
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Ape Up
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Paper Heaven
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Bedroom Eyes
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Buck Lonesome
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: previously
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Fórn
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Callow
+  slug: callow
+  via:
+  - Mike Van Buren
+- name: Lessener
+  slug: lessener
+  via:
+  - Mike Van Buren
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ken+Burns
+- label: Bandcamp
+  url: https://kenburnsma.bandcamp.com

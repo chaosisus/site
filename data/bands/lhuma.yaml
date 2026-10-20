@@ -1,0 +1,93 @@
+name: Lhuma
+slug: lhuma
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: Germany
+country_code: DE
+city: Dresden
+region: null
+geo:
+  lat: 51.0509
+  lon: 13.7383
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: snarling screamo from dresden, germany
+description_source:
+  label: Bandcamp
+  url: https://lhumanoise.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0040240086_10.jpg
+  width: 1200
+  height: 804
+  page: https://lhumanoise.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lhumanoise.bandcamp.com
+releases:
+- title: SELF-HARM
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0616825566_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lhumanoise.bandcamp.com/album/self-harm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2999276188
+      track: 538866697
+  source: https://lhumanoise.bandcamp.com/album/self-harm
+  with_links: []
+- title: Springer
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0214964884_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lhumanoise.bandcamp.com/album/springer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 674500709
+      track: 2555029
+  source: https://lhumanoise.bandcamp.com/album/springer
+  with_links: []
+- title: AMOR & PSYCHOSE SPLIT
+  type: split
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1296398754_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lhumanoise.bandcamp.com/album/amor-psychose-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1614663199
+      track: 2430569727
+  source: https://lhumanoise.bandcamp.com/album/amor-psychose-split
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lhuma
+- label: Bandcamp
+  url: https://lhumanoise.bandcamp.com

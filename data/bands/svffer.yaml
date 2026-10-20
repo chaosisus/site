@@ -1,0 +1,150 @@
+name: Svffer
+slug: svffer
+aka:
+- SVFFER
+genres:
+- emoviolence
+tags:
+- powerviolence
+- grind
+- crust
+country: Germany
+country_code: DE
+city: Münster
+region: null
+geo:
+  lat: 51.9624
+  lon: 7.6257
+formed: 2012
+formed_basis: source
+ended: 2025
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2025
+description: Svffer are from Münster // Berlin // Cologne. Founded in 2012. Farewell in 2025.
+description_source:
+  label: Bandcamp
+  url: https://svffer.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0006163872_10.jpg
+  width: 960
+  height: 643
+  page: https://svffer.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://svffer.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2406414629_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://svffer.bandcamp.com/album/s-t-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3138266307
+      track: 2905433484
+  source: https://svffer.bandcamp.com/album/s-t-7
+  with_links: []
+- title: empathist
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2704508331_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vendetta-records.bandcamp.com/album/empathist
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2466156351
+      track: 1551609819
+  source: https://vendetta-records.bandcamp.com/album/empathist
+  with_links: []
+- title: Eternity Moment
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1128168030_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diyordie.bandcamp.com/album/eternity-moment
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 114094261
+      track: 942315463
+  source: https://diyordie.bandcamp.com/album/eternity-moment
+  with_links: []
+live:
+- title: Svffer @ Fluff Fest 2015 2nd Part
+  url: https://www.youtube.com/watch?v=Ca2-yX3Ki8U
+  channel: TheBananaramaBanana
+  kind: full_set
+  year: 2015
+  seconds: 770
+  views: 2745
+  embed:
+    type: youtube
+    video: Ca2-yX3Ki8U
+members:
+- name: Leonie Marie Löllmann
+  id: discogs:4598183
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Yacht Communism
+    slug: null
+- name: Benny
+  id: discogs:4623341
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Alpinist
+    slug: null
+- name: Jan Hendrik Hagemann
+  id: discogs:8939467
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Chuck Damage
+    slug: null
+  - name: Nervous Breakdown
+    slug: null
+  - name: Toxic Revolution
+    slug: null
+  - name: Unrest
+    slug: null
+  - name: Dismalfucker
+    slug: null
+  - name: Aureole Of Ash
+    slug: null
+  - name: Dystopia Konfetti
+    slug: null
+  - name: Heretic Warfare
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Svffer
+- label: Discogs
+  url: https://www.discogs.com/artist/3421743-Svffer
+- label: Bandcamp
+  url: https://svffer.bandcamp.com

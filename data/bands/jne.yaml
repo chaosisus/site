@@ -1,0 +1,255 @@
+name: Øjne
+slug: jne
+aka:
+- OJNE
+- Ojne
+- ØJNE
+- øjne
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Italy
+country_code: IT
+city: Milano
+region: null
+geo:
+  lat: 45.4643
+  lon: 9.1895
+formed: 2011
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Sogno #3 (2023)'
+periods: null
+description: Øjne are an Italian screamo band from Milan, Lombardy. Formed in November 2011, the band released their debut single Undici/Dodici in 2013, followed by Sotto i Tigli in 2014 & Da Qualche Parte, Nel Momento Giusto in 2015. They released their debut conceptional full-length Prima Che Tutto Bruci through Through Love Records in 2017. Øjne has also released split records with bands such as Улыбайся Ветру & Rainmaker.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/%C3%B8jne/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0032671364_10.jpg
+  width: 810
+  height: 540
+  page: https://ojne.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ojne.bandcamp.com
+releases:
+- title: Undici/Dodici
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3935392816_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stereodasein.bandcamp.com/album/undici-dodici-12-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2430694429
+      track: 1319099707
+  source: https://stereodasein.bandcamp.com/album/undici-dodici-12-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Улыбайся Ветру
+  cover:
+    url: https://f4.bcbits.com/img/a2351418623_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ojne.bandcamp.com/album/jne-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3507732254
+  source: https://ojne.bandcamp.com/album/jne-split
+  with_links:
+  - name: Улыбайся Ветру
+    slug: null
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Rainmaker
+  cover:
+    url: https://f4.bcbits.com/img/a2146922549_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk075-rainmaker-jne-split-7-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3668838221
+      track: 3828802718
+  source: https://dogknightsproductions.bandcamp.com/album/dk075-rainmaker-jne-split-7-ep
+  with_links:
+  - name: Rainmaker
+    slug: rainmaker
+- title: Prima Che Tutto Bruci
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1059986167_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hardcoreforthelosers.bandcamp.com/album/hc4l035-jne-prima-che-tutto-bruci-lp-12-2018
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 641125537
+      track: 382656261
+  source: https://hardcoreforthelosers.bandcamp.com/album/hc4l035-jne-prima-che-tutto-bruci-lp-12-2018
+  with_links: []
+- title: 'Sogno #3'
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1444878334_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lefthandlabel.bandcamp.com/album/lhl034-jne-sogno-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 119353856
+      track: 3034960450
+  source: https://lefthandlabel.bandcamp.com/album/lhl034-jne-sogno-3
+  with_links: []
+live:
+- title: ØJNE live @ Life Is Strage Fest 2023
+  url: https://www.youtube.com/watch?v=I3oGvvrXOlY
+  channel: FullHC
+  kind: full_set
+  year: 2023
+  seconds: 1256
+  views: 6151
+  embed:
+    type: youtube
+    video: I3oGvvrXOlY
+- title: ØJNE live @ Second Impact, Carpi
+  url: https://www.youtube.com/watch?v=ZIzoGIgeOak
+  channel: FullHC
+  kind: full_set
+  year: 2024
+  seconds: 899
+  views: 3316
+  embed:
+    type: youtube
+    video: ZIzoGIgeOak
+- title: ØJNE - Full set live @ Bloom - Milan (IT), 04/30/24 [4K]
+  url: https://www.youtube.com/watch?v=rtYtiAMqswc
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2024
+  seconds: 1758
+  views: 955
+  embed:
+    type: youtube
+    video: rtYtiAMqswc
+- title: Øjne - Full Set (2021) | Studio Session
+  url: https://www.youtube.com/watch?v=ozXyHSAXoTY
+  channel: Øjne
+  kind: session
+  year: 2021
+  seconds: 1787
+  views: 25267
+  embed:
+    type: youtube
+    video: ozXyHSAXoTY
+- title: ØJNE || live in Modena 05.01.2023
+  url: https://www.youtube.com/watch?v=_uRvA32LSAI
+  channel: nervkodama
+  kind: full_set
+  year: 2023
+  seconds: 2353
+  views: 3044
+  embed:
+    type: youtube
+    video: _uRvA32LSAI
+- title: Øjne - Live at CSO L' Astilla - L`Hospitalet de Llobregat (24-05-2019).
+  url: https://www.youtube.com/watch?v=Gi2e16ofrFk
+  channel: Cisnes Salvajes
+  kind: full_set
+  year: 2019
+  seconds: 1939
+  views: 1785
+  embed:
+    type: youtube
+    video: Gi2e16ofrFk
+members:
+- name: Mario Rizzotto
+  id: discogs:6231575
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Radura
+    slug: radura
+  - name: Self Isolation Family
+    slug: null
+- name: Alessandro Ilic Mezza
+  id: discogs:8740690
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Self Isolation Family
+    slug: null
+- name: Jacopo Sanna
+  id: discogs:13249626
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Giacomo Parodi
+  id: discogs:15981246
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Radura
+    slug: radura
+  - name: Blame Art
+    slug: null
+- name: Gianluca Nicastro
+  id: discogs:9186535
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Peep
+    slug: null
+  - name: A Faded Glory
+    slug: null
+connected:
+- name: Radura
+  slug: radura
+  via:
+  - Mario Rizzotto
+  - Giacomo Parodi
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/1a074e6e-0132-4387-b8d9-1ea52194a991
+- label: Last.fm
+  url: https://www.last.fm/music/%C3%B8jne
+- label: Discogs
+  url: https://www.discogs.com/artist/3606488-Øjne
+- label: Bandcamp
+  url: https://ojne.bandcamp.com

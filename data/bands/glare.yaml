@@ -1,0 +1,154 @@
+name: glare
+slug: glare
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Indonesia
+country_code: ID
+city: Bandung
+region: null
+geo:
+  lat: -6.9222
+  lon: 107.6069
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: GLARE is a hardcore punk band from Bandung, Indonesia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Glare/+wiki
+photo:
+  url: https://i.discogs.com/aPb31ZLhsrEeivctIWkAN3-7iHWK3OEPMviD0utQn_U/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ5OTYy/OTQtMTUxMjgyNjE0/My01NzgzLmpwZWc.jpeg
+  width: 599
+  height: 544
+  page: https://www.discogs.com/artist/4996294-glare-3
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://glareeeee.bandcamp.com
+releases:
+- title: La Dialettica
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0363404025_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://benalurecords.bandcamp.com/album/la-dialettica
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1757814951
+      track: 2104588942
+  source: https://benalurecords.bandcamp.com/album/la-dialettica
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Warmouth
+  cover:
+    url: https://f4.bcbits.com/img/a3293844525_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glareeeee.bandcamp.com/album/split-with-warmouth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3238691201
+      track: 2537874796
+  source: https://glareeeee.bandcamp.com/album/split-with-warmouth
+  with_links:
+  - name: Warmouth
+    slug: null
+live:
+- title: Glare on Audiotree Live (Full Session)
+  url: https://www.youtube.com/watch?v=Cz3iXXb-BCw
+  channel: Audiotree
+  kind: session
+  year: 2025
+  seconds: 2409
+  views: 36976
+  embed:
+    type: youtube
+    video: Cz3iXXb-BCw
+- title: '[hate5six] Glare - March 09, 2024'
+  url: https://www.youtube.com/watch?v=Vz3Wicq2BZs
+  channel: hate5six
+  kind: full_set
+  year: 2024
+  seconds: 1229
+  views: 6079
+  embed:
+    type: youtube
+    video: Vz3Wicq2BZs
+- title: GLARE - Live at Dickens Pub 06/07/2019
+  url: https://www.youtube.com/watch?v=t9C53EPtNrE
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2019
+  seconds: 1822
+  views: 540
+  embed:
+    type: youtube
+    video: t9C53EPtNrE
+- title: Glare - Blank | Audiotree Live
+  url: https://www.youtube.com/watch?v=w5i2LKt7hvI
+  channel: Audiotree
+  kind: live_song
+  year: 2025
+  seconds: 220
+  views: 27911
+  embed:
+    type: youtube
+    video: w5i2LKt7hvI
+members:
+- name: Akbar Karunia Budi Raspati
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Rafi Rahman
+  id: null
+  status: former
+  roles:
+  - bass
+  - guitar
+  years: null
+  also:
+  - name: Gauth
+    slug: gauth
+  - name: SWARM
+    slug: swarm
+- name: Mochammad Latif Prabowo
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Gauth
+  slug: gauth
+  via:
+  - Rafi Rahman
+- name: SWARM
+  slug: swarm
+  via:
+  - Rafi Rahman
+sources:
+- label: Bandcamp
+  url: https://glareeeee.bandcamp.com

@@ -1,0 +1,162 @@
+name: Barrow
+slug: barrow
+aka:
+- BARROW
+genres:
+- screamo
+tags:
+- post-rock
+- post-hardcore
+country: United States
+country_code: US
+city: Greensboro
+region: North Carolina
+geo:
+  lat: 36.0726
+  lon: -79.792
+formed: 2009
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2009
+  - null
+description: 'Screamo band based in Greensboro, NC, USA. Active Years: 2009-present.'
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2679183-Barrow
+photo:
+  url: https://f4.bcbits.com/img/0035370670_10.jpg
+  width: 1200
+  height: 800
+  page: https://barrowband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://barrowband.bandcamp.com
+releases:
+- title: Being Without
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1233006665_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://barrowband.bandcamp.com/album/being-without
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3748096305
+      track: 3469641806
+  source: https://barrowband.bandcamp.com/album/being-without
+  with_links: []
+- title: Though I'm Alone
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0653121126_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://barrowband.bandcamp.com/album/though-im-alone-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3251095710
+      track: 1808791846
+  source: https://barrowband.bandcamp.com/album/though-im-alone-2
+  with_links: []
+live:
+- title: Barrow FULL SET at Localfest 2014
+  url: https://www.youtube.com/watch?v=glqrDRZKA3Y
+  channel: Composure Media
+  kind: full_set
+  year: 2014
+  seconds: 1398
+  views: 545
+  embed:
+    type: youtube
+    video: glqrDRZKA3Y
+members:
+- name: Jacob Beeson
+  id: discogs:7293888
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Rotting In Dirt
+    slug: null
+- name: Zach Tobin
+  id: discogs:9257884
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Lark Schuster
+  id: discogs:13847998
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Rotting In Dirt
+    slug: null
+  - name: Fastest Kid In Fifth Grade
+    slug: null
+- name: Adam Caudle
+  id: discogs:17505421
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Rotting In Dirt
+    slug: null
+- name: Matt Doran
+  id: discogs:2427742
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: My Epic
+    slug: null
+- name: Corey Doran
+  id: discogs:3252327
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: To Speak Of Wolves
+    slug: null
+  - name: Mutant Strain
+    slug: null
+  - name: Whispering Man
+    slug: null
+- name: Matthew Clark
+  id: discogs:9257881
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Fastest Kid In Fifth Grade
+    slug: null
+- name: Tyler Ingram
+  id: discogs:9257887
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2679183-Barrow
+- label: Bandcamp
+  url: https://barrowband.bandcamp.com

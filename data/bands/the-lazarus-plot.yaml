@@ -1,0 +1,134 @@
+name: The Lazarus Plot
+slug: the-lazarus-plot
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Elgin
+region: Illinois
+geo:
+  lat: 42.0373
+  lon: -88.2812
+formed: 1997
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1997
+  - 1999
+description: American emo-hardcore band from Elgin, Illinois.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1076071-The-Lazarus-Plot
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c23dc0c9be5b694aaded03fb01f682ce.jpg
+  width: 1218
+  height: 864
+  page: https://www.last.fm/music/The+Lazarus+Plot
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1076071
+releases:
+- title: The Lazarus Plot
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/bb8f56c7-411f-4c03-9c4e-ee12cfed9a13/37662052270-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=PLVepQnElugUogeemkvlhpRyQeSnlefwAW
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: PLVepQnElugUogeemkvlhpRyQeSnlefwAW
+  source: https://musicbrainz.org/release-group/a151c0b3-e208-4ed2-8ab7-d5095d083662
+  with_links: []
+- title: The End
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/a2a7f4aa-f02b-4021-b717-4ea35ae05e39/35679698799-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=mpRvW3NIfAk
+    platform: youtube
+    embed:
+      type: youtube
+      video: mpRvW3NIfAk
+  source: https://musicbrainz.org/release-group/0c6bc250-9071-496f-9285-fecd211347d1
+  with_links: []
+live:
+- title: The Lazarus Plot - Last Show (Live 1998)
+  url: https://www.youtube.com/watch?v=30biFITVKq8
+  channel: CanadianWasteland
+  kind: full_set
+  year: 1998
+  seconds: 1683
+  views: 13695
+  embed:
+    type: youtube
+    video: 30biFITVKq8
+members:
+- name: Kenny Rasmussen
+  id: discogs:1424198
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Anatomy Of Habit
+    slug: null
+  - name: No Funeral
+    slug: null
+  - name: Lilac
+    slug: null
+  - name: Radar Eyes
+    slug: null
+- name: Laura Laurent
+  id: discogs:2081703
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Simon Czerwinskyj
+  id: discogs:3179494
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Dangermouse
+    slug: null
+  - name: Social Coma
+    slug: null
+  - name: Long Live Nothing
+    slug: null
+  - name: Iron Reminders
+    slug: null
+  - name: Edge-Ucate
+    slug: null
+  - name: No Funeral
+    slug: null
+  - name: Stranger Moves East
+    slug: null
+- name: Mark Newton
+  id: discogs:7166612
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/7d6653fb-ef6d-4920-ab81-258b17581f64
+- label: Last.fm
+  url: https://www.last.fm/music/The+Lazarus+Plot
+- label: Discogs
+  url: https://www.discogs.com/artist/1076071-The-Lazarus-Plot

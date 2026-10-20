@@ -1,0 +1,99 @@
+name: Victoria Silente
+slug: victoria-silente
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Mexico
+country_code: MX
+city: Mérida
+region: null
+geo:
+  lat: 20.967
+  lon: -89.6232
+formed: 2017
+formed_basis: source
+ended: 2021
+status: inactive
+status_basis: source
+periods:
+- - 2017
+  - 2021
+description: Screamo band from Merida, Yucatan.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15662103-Victoria-Silente
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/590b056910dd281e80ce2f7f0f0d6568.jpg
+  width: 1188
+  height: 798
+  page: https://www.last.fm/music/Victoria+Silente
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://victoriasilente.bandcamp.com
+releases:
+- title: Partida
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4107023506_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://victoriasilente.bandcamp.com/album/partida
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 450652109
+      track: 316982932
+  source: https://victoriasilente.bandcamp.com/album/partida
+  with_links: []
+live:
+- title: Victoria Silente @最低-Clan 16.02.19
+  url: https://www.youtube.com/watch?v=-ss03TTKA-4
+  channel: CDXX Producciones MID
+  kind: full_set
+  year: 2019
+  seconds: 968
+  views: 83
+  embed: null
+members:
+- name: Ian
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mario
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sam
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dani
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Victoria+Silente
+- label: Discogs
+  url: https://www.discogs.com/artist/15662103-Victoria-Silente
+- label: Bandcamp
+  url: https://victoriasilente.bandcamp.com

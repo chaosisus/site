@@ -1,0 +1,159 @@
+name: Swan of Tuonela
+slug: swan-of-tuonela
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+- emo
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: an incomplete portrait (2014)'
+periods: null
+description: Richmond, VA band formed in 2012
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Swan+of+Tuonela/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0005670596_10.jpg
+  width: 1024
+  height: 679
+  page: https://swanoftuonela.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://swanoftuonela.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Kaoru Nagisa
+  cover:
+    url: https://f4.bcbits.com/img/a2139782521_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swanoftuonela.bandcamp.com/album/kaoru-nagisa-swan-of-tuonela-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3445756389
+      track: 1385231354
+  source: https://swanoftuonela.bandcamp.com/album/kaoru-nagisa-swan-of-tuonela-split
+  with_links:
+  - name: Kaoru Nagisa
+    slug: kaoru-nagisa
+- title: Swan of Tuonela
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1558476092_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swanoftuonela.bandcamp.com/album/swan-of-tuonela
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1424405963
+      track: 931980974
+  source: https://swanoftuonela.bandcamp.com/album/swan-of-tuonela
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - War Crimes
+  cover:
+    url: https://f4.bcbits.com/img/a3468630668_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swanoftuonela.bandcamp.com/album/swan-of-tuonela-war-crimes-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2716101472
+      track: 4103825870
+  source: https://swanoftuonela.bandcamp.com/album/swan-of-tuonela-war-crimes-split
+  with_links:
+  - name: War Crimes
+    slug: null
+- title: an incomplete portrait
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0584618039_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swanoftuonela.bandcamp.com/album/an-incomplete-portrait
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 266759423
+      track: 3688471859
+  source: https://swanoftuonela.bandcamp.com/album/an-incomplete-portrait
+  with_links: []
+live: []
+members:
+- name: Christian Marchant
+  id: discogs:4220352
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Majorel
+    slug: majorel
+- name: Chris Suarez
+  id: discogs:4220354
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Unsacred
+    slug: null
+- name: Will Neer
+  id: discogs:4220355
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Caust
+    slug: caust
+  - name: Majorel
+    slug: majorel
+connected:
+- name: Majorel
+  slug: majorel
+  via:
+  - Christian Marchant
+  - Will Neer
+- name: Caust
+  slug: caust
+  via:
+  - Will Neer
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Swan+of+Tuonela
+- label: Discogs
+  url: https://www.discogs.com/artist/3270241-Swan-Of-Tuonela
+- label: Bandcamp
+  url: https://swanoftuonela.bandcamp.com

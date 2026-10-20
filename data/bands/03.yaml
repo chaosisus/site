@@ -1,0 +1,76 @@
+name: '03'
+slug: '03'
+aka: []
+genres:
+- screamo
+tags: []
+country: Russia
+country_code: RU
+city: Stupino
+region: null
+geo:
+  lat: 54.8974
+  lon: 38.068
+formed: 2018
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Путь (2019)'
+periods: null
+description: Screamo, Emo, Punk Band from Stupino, Russian Federation.
+description_source:
+  label: Bandcamp
+  url: https://03official.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0017873265_10.jpg
+  width: 1200
+  height: 1200
+  page: https://03official.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://03official.bandcamp.com
+releases:
+- title: Unsaid
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3651306566_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://03official.bandcamp.com/album/unsaid
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 198700046
+      track: 946821536
+  source: https://03official.bandcamp.com/album/unsaid
+  with_links: []
+- title: Путь
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2789825977_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://03official.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4273415157
+      track: 1541421045
+  source: https://03official.bandcamp.com/album/-
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://03official.bandcamp.com

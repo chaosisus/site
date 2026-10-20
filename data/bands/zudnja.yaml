@@ -1,0 +1,83 @@
+name: Žudnja
+slug: zudnja
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Serbia
+country_code: RS
+city: Novi Sad
+region: null
+geo:
+  lat: 45.2517
+  lon: 19.8369
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Nervoza // Nekroza (2015)'
+periods: null
+description: Hardcore/Screamo band from Novi Sad, Belgrade.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4314976-Žudnja
+photo:
+  url: https://f4.bcbits.com/img/0004729393_10.jpg
+  width: 960
+  height: 643
+  page: https://zudnja.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://zudnja.bandcamp.com
+releases:
+- title: Nervoza // Nekroza
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0776512786_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zudnja.bandcamp.com/album/nervoza-nekroza
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3633826279
+      track: 603225746
+  source: https://zudnja.bandcamp.com/album/nervoza-nekroza
+  with_links: []
+live: []
+members:
+- name: Mladen
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Marko
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Vuk
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%C5%BDudnja
+- label: Discogs
+  url: https://www.discogs.com/artist/4314976-Žudnja
+- label: Bandcamp
+  url: https://zudnja.bandcamp.com

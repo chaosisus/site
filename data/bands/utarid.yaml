@@ -1,0 +1,186 @@
+name: Utarid
+slug: utarid
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2004
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2006)'
+periods: null
+description: Utarid were a screamo band from Kuala Lumpur, Malaysia. Throughout their existence they released one 4-track demo, a split with the band Tiala from Tokyo, Australian screamo band Sophora, a split with Am I Dead Yet? And a 4 way split with The Mock Heroic, Am I Dead Yet? and A Fine Boat, That Coffin. They also had a number of tracks across various compilations. 2013 they are back with covering Orchid song from the Gatefold album; Anaïs Nin by Numbers for Orchid Tribute 12" LP that released by Dog Knight Productions.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Utarid/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/071670fade684525aac328ffa1ad3dca.jpg
+  width: 413
+  height: 550
+  page: https://www.last.fm/music/Utarid
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1847932-Utarid
+releases:
+- title: de[ad]mo
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0276717414_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=nYv9IvJyM3M
+    platform: youtube
+    embed:
+      type: youtube
+      video: nYv9IvJyM3M
+  source: https://framecoderecords.bandcamp.com/album/de-ad-mo
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Tiala
+  cover:
+    url: https://i.discogs.com/T2vptZy3TKeXvrFQg6Af00rYcbRxGj02EKTse_82Xrg/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTc5/MjEtMTQyODEyMzIw/OC0zMzQ0LmpwZWc.jpeg
+    width: 300
+    height: 299
+  listen:
+    url: https://www.youtube.com/watch?v=phZep83O_Rw
+    platform: youtube
+    embed:
+      type: youtube
+      video: phZep83O_Rw
+  source: https://www.discogs.com/master/391829-Tiala-2-Utarid-Split
+  with_links:
+  - name: Tiala
+    slug: null
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Sophora
+  cover:
+    url: https://i.discogs.com/SZhUWV-0dl_JS4GND7ul-bfOxj_23Irm7FFJIDI4Ofo/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzM4/MTMtMTU5OTc4MDY1/Ny0xNjI2LmpwZWc.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=fLLICovGnEI
+    platform: youtube
+    embed:
+      type: youtube
+      video: fLLICovGnEI
+  source: https://www.discogs.com/release/3573813-Sophora-Utarid-SophoraUtarid
+  with_links:
+  - name: Sophora
+    slug: null
+- title: The Art Of Chaos
+  type: split
+  year: 2005
+  with:
+  - Am I Dead Yet
+  cover:
+    url: https://i.discogs.com/_OJn2ZBtd4_Npjqa__-KpI0m76rn9qZF2Yv4vYuhSM0/rs:fit/g:sm/q:90/h:375/w:413/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjI2/NjEtMTMxMzk1NDY1/Ni5qcGVn.jpeg
+    width: 413
+    height: 375
+  listen:
+    url: https://www.youtube.com/watch?v=ednp2Eit6kw
+    platform: youtube
+    embed:
+      type: youtube
+      video: ednp2Eit6kw
+  source: https://www.discogs.com/release/3062661-Am-I-Dead-Yet-Utarid-The-Art-Of-Chaos
+  with_links:
+  - name: Am I Dead Yet
+    slug: am-i-dead-yet
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Am I Dead Yet
+  - The Mock Heroic
+  - A Fine Boat, That Coffin!
+  cover:
+    url: https://i.discogs.com/hl026Yg1s-W4YtAdmXNah_LhIbtIScNuBoH1lvvhYm0/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDk0/MTgtMTI4OTk1NzE0/OS5qcGVn.jpeg
+    width: 567
+    height: 567
+  listen:
+    url: https://www.youtube.com/watch?v=FLENMBmwtBI
+    platform: youtube
+    embed:
+      type: youtube
+      video: FLENMBmwtBI
+  source: https://www.discogs.com/master/1407525-Utarid-Am-I-Dead-Yet-The-Mock-Heroic-A-Fine-Boat-That-Coffin-4-Way-Split
+  with_links:
+  - name: Am I Dead Yet
+    slug: am-i-dead-yet
+  - name: The Mock Heroic
+    slug: the-mock-heroic
+  - name: A Fine Boat, That Coffin!
+    slug: a-fine-boat-that-coffin
+live: []
+members:
+- name: Azwari Zainal
+  id: discogs:1472482
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kias Fansuri
+    slug: kias-fansuri
+  - name: Quantis
+    slug: quantis
+  - name: Piri Reis
+    slug: piri-reis
+  - name: Second Combat
+    slug: null
+- name: Arwith
+  id: discogs:1474122
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Smek Almohdzar
+  id: discogs:7703606
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Killeur Calculateur
+    slug: null
+  - name: No Good
+    slug: null
+  - name: Sgt. Weener Arms
+    slug: null
+connected:
+- name: Kias Fansuri
+  slug: kias-fansuri
+  via:
+  - Azwari Zainal
+- name: Piri Reis
+  slug: piri-reis
+  via:
+  - Azwari Zainal
+- name: Quantis
+  slug: quantis
+  via:
+  - Azwari Zainal
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Utarid
+- label: Discogs
+  url: https://www.discogs.com/artist/1847932-Utarid

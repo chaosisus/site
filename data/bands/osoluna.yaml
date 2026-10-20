@@ -1,0 +1,81 @@
+name: OsoLuna
+slug: osoluna
+aka:
+- OSOLUNA
+- Osoluna
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-metal
+country: Spain
+country_code: ES
+city: Torrelavega
+region: null
+geo:
+  lat: 43.3494
+  lon: -4.0479
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: s/t (2015)'
+periods: null
+description: Screamo band from Torrelavega, Spain.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4370947-OsoLuna
+photo:
+  url: https://f4.bcbits.com/img/0003943751_10.jpg
+  width: 1200
+  height: 905
+  page: https://osoluna.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://osoluna.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1068518318_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://osoluna.bandcamp.com/album/s-t-2014
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1517726414
+      track: 2726686022
+  source: https://osoluna.bandcamp.com/album/s-t-2014
+  with_links: []
+live: []
+members:
+- name: Elsa
+  id: discogs:10994870
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Drei Affen
+    slug: drei-affen
+connected:
+- name: Drei Affen
+  slug: drei-affen
+  via:
+  - Elsa
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/9f644dca-d77e-4ce8-85d7-f248756ad3ea
+- label: Last.fm
+  url: https://www.last.fm/music/Osoluna
+- label: Discogs
+  url: https://www.discogs.com/artist/4370947-OsoLuna
+- label: Bandcamp
+  url: https://osoluna.bandcamp.com

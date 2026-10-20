@@ -1,0 +1,81 @@
+name: Cemento
+slug: cemento
+aka: []
+genres:
+- screamo
+tags:
+- chaotic
+- mathy
+- post-hardcore
+country: Italy
+country_code: IT
+city: Pordenone
+region: null
+geo:
+  lat: 45.9569
+  lon: 12.6605
+formed: 2008
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Speranza (2013)'
+periods: null
+description: CementO are a technical chaotic hardcore band from Pordenone, Italy. They have released 2 eps to date; Vite in 2011, and Speranza in 2013.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cemento/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d7ad5364f266dd621a435734b411fda4.jpg
+  width: 1200
+  height: 900
+  page: https://www.last.fm/music/Cemento
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cemento.bandcamp.com
+releases:
+- title: Vite
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3868037182_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cemento.bandcamp.com/album/vite
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 162337139
+      track: 2845255592
+  source: https://cemento.bandcamp.com/album/vite
+  with_links: []
+- title: Speranza
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0799601523_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cemento.bandcamp.com/album/speranza
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4044841450
+      track: 3112832326
+  source: https://cemento.bandcamp.com/album/speranza
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/35a45b0d-ef01-471c-ba2d-103899dfccaf
+- label: Last.fm
+  url: https://www.last.fm/music/Cemento
+- label: Bandcamp
+  url: https://cemento.bandcamp.com

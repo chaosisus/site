@@ -1,0 +1,866 @@
+(function () {
+  "use strict";
+  if (window.screamoPlayer) return;
+
+  var script = document.currentScript;
+  var SRC = new URL((script && script.getAttribute("data-bands")) || "/search.json", location.href).href;
+  var KEY = "screamo-player";
+  var KEY_OPEN = "screamo-player-open";
+  var YT_FAIL = { 2: 1, 5: 1, 100: 1, 101: 1, 150: 1, 153: 1 };
+  var KIND = { session: "session", full_set: "full set", live_song: "live song" };
+  var ID = /^[\w-]{6,64}$/;
+  var root = document.documentElement;
+
+  var bySlug = null;
+  var loading = null;
+  var legacy = false;
+  var band = null;
+  var queue = [];
+  var pos = -1;
+  var ui = null;
+  var yt = null;
+  var ytOk = false;
+  var ytApi = null;
+  var seq = 0;
+  var expanded = read(KEY_OPEN) === "1";
+  var basePad = null;
+  var baseInline = "";
+  var observer = null;
+  var ticker = null;
+  var dragging = false;
+
+  var ICON = {
+    prev: '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 2h2v12H3zM14 2v12L6 8z"/></svg>',
+    next: '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M11 2h2v12h-2zM2 2v12l8-6z"/></svg>',
+    play: '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 2v12l10-6z"/></svg>',
+    pause: '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg>'
+  };
+
+  function read(k) {
+    try { return window.localStorage.getItem(k); } catch (e) { return null; }
+  }
+  function write(k, v) {
+    try {
+      if (v == null) window.localStorage.removeItem(k);
+      else window.localStorage.setItem(k, v);
+    } catch (e) {}
+  }
+  var files = {};
+  function index(url) {
+    if (!files[url]) {
+      files[url] = fetch(url, { credentials: "same-origin" }).then(function (r) {
+        if (!r.ok) throw new Error("bands " + r.status);
+        return r.json();
+      });
+      files[url].catch(function () { delete files[url]; });
+    }
+    return files[url];
+  }
+
+  function load() {
+    if (loading) return loading;
+    loading = index(SRC)
+      .then(function (data) {
+        var list = Array.isArray(data) ? data : (data && data.bands) || [];
+        var map = new Map();
+        var anyEmbed = false;
+        list.forEach(function (b) {
+          if (!b || !b.slug) return;
+          map.set(String(b.slug), b);
+          (b.releases || []).forEach(function (r) {
+            if (r && r.listen && r.listen.embed) anyEmbed = true;
+          });
+        });
+        legacy = !anyEmbed;
+        bySlug = map;
+        return map;
+      });
+    loading.catch(function () { loading = null; });
+    return loading;
+  }
+
+  function fromUrl(u) {
+    try {
+      var x = new URL(u);
+      var h = x.hostname.replace(/^(www|m|music)\./, "");
+      if (h === "youtu.be") {
+        var id = x.pathname.slice(1).split("/")[0];
+        return ID.test(id) ? { type: "youtube", video: id } : null;
+      }
+      if (h !== "youtube.com" && h !== "youtube-nocookie.com") return null;
+      var v = x.searchParams.get("v");
+      var list = x.searchParams.get("list");
+      if (v && ID.test(v)) return { type: "youtube", video: v };
+      if (list && ID.test(list)) return { type: "youtube", playlist: list };
+      var m = x.pathname.match(/^\/embed\/([\w-]+)/);
+      if (m && ID.test(m[1])) return { type: "youtube", video: m[1] };
+    } catch (e) {}
+    return null;
+  }
+
+  function embedOf(r) {
+    var l = r && r.listen;
+    if (!l || !l.url) return null;
+    var e = l.embed;
+    if (e && e.type === "bandcamp" && /^\d+$/.test(String(e.album))) return { type: "bandcamp", album: String(e.album), track: String(e.track || "") };
+    if (e && e.type === "youtube" && Array.isArray(e.videos)) {
+      var ids = e.videos.filter(function (v) { return ID.test(v); });
+      if (ids.length > 1) return { type: "youtube", video: ids[0], videos: ids };
+    }
+    if (e && e.type === "youtube" && e.video && ID.test(e.video)) return { type: "youtube", video: e.video };
+    if (e && e.type === "youtube" && e.playlist && ID.test(e.playlist)) return { type: "youtube", playlist: e.playlist };
+    if (!e && legacy && l.platform === "youtube") return fromUrl(l.url);
+    return null;
+  }
+  function liveFor(b) {
+    var q = [];
+    (b.live || []).forEach(function (v, i) {
+      var e = v && v.url && v.embed;
+      if (!e || e.type !== "youtube" || !ID.test(e.video)) return;
+      var r = { title: v.title || "live video", year: v.year, type: KIND[v.kind] || "", listen: { url: v.url } };
+      q.push({ i: i, live: true, r: r, e: { type: "youtube", video: e.video } });
+    });
+    return q;
+  }
+
+  function queueFor(b, live) {
+    if (live) return liveFor(b);
+    var q = [];
+    (b.releases || []).forEach(function (r, i) {
+      var e = embedOf(r);
+      if (e) q.push({ i: i, r: r, e: e });
+    });
+    return q;
+  }
+
+  function locate(slug, index, live) {
+    var b = bySlug && bySlug.get(String(slug));
+    if (!b) return null;
+    var q = queueFor(b, live);
+    if (!q.length) return null;
+    var p = 0;
+    if (index != null && index !== "") {
+      var n = Number(index);
+      p = -1;
+      for (var k = 0; k < q.length; k++) if (q[k].i === n) p = k;
+    }
+    return p < 0 ? null : { band: b, queue: q, pos: p };
+  }
+
+  function outUrl(slug, index, live) {
+    var b = bySlug && bySlug.get(String(slug));
+    if (!b) return null;
+    if (live) {
+      var v = (b.live || [])[Number(index)];
+      return v && v.url ? v.url : null;
+    }
+    var rels = b.releases || [];
+    if (index != null && index !== "") {
+      var r = rels[Number(index)];
+      return r && r.listen && r.listen.url ? r.listen.url : null;
+    }
+    for (var i = 0; i < rels.length; i++) if (rels[i] && rels[i].listen && rels[i].listen.url) return rels[i].listen.url;
+    return null;
+  }
+  function profileUrl(slug) {
+    return SRC.replace(/[^\/]*$/, "") + "bands/" + encodeURIComponent(slug) + "/";
+  }
+
+  function openProfile(event) {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = window.catalogue && band && document.querySelector('a.band[href$="/bands/' + band.slug + '/"]');
+    if (!link) return;
+    event.preventDefault();
+    window.catalogue.open(link);
+  }
+
+  function openOut(slug, index, live) {
+    var u = outUrl(slug, index, live);
+    if (u) window.open(u, "_blank", "noopener");
+  }
+
+  function el(tag, cls, html) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (html != null) n.innerHTML = html;
+    return n;
+  }
+
+  function btn(cls, label, html) {
+    var b = el("button", "sxp-btn " + cls, html);
+    b.type = "button";
+    if (label) b.setAttribute("aria-label", label);
+    return b;
+  }
+
+  function build() {
+    if (ui) return ui;
+    var bar = el("section", "sxp");
+    bar.setAttribute("aria-label", "player");
+    bar.hidden = true;
+    var embed = el("div", "sxp-embed");
+    embed.id = "sxp-embed";
+    var frame = el("div", "sxp-frame");
+    embed.appendChild(frame);
+
+    var main = el("div", "sxp-main");
+    var bc = el("div", "sxp-bcslot");
+    var meta = el("div", "sxp-meta");
+    var line = el("p", "sxp-line");
+    line.setAttribute("aria-live", "polite");
+    line.setAttribute("aria-atomic", "true");
+    var title = el("span", "sxp-title");
+    var name = el("a", "sxp-band");
+    name.addEventListener("click", openProfile);
+    line.appendChild(title);
+    line.appendChild(document.createTextNode(" "));
+    line.appendChild(name);
+    var msg = el("p", "sxp-msg");
+    msg.hidden = true;
+    meta.appendChild(line);
+    meta.appendChild(msg);
+
+    var seek = el("div", "sxp-seek");
+    var toggle = btn("sxp-toggle", "play", ICON.play);
+    var range = el("input", "sxp-range");
+    range.type = "range";
+    range.min = "0";
+    range.max = "0";
+    range.step = "1";
+    range.value = "0";
+    range.disabled = true;
+    range.setAttribute("aria-label", "seek");
+    var times = el("span", "sxp-times");
+    var cur = el("span", "sxp-time sxp-cur", "0:00");
+    var dur = el("span", "sxp-time sxp-dur", "0:00");
+    times.appendChild(cur);
+    times.appendChild(document.createTextNode(" / "));
+    times.appendChild(dur);
+    var track = el("span", "sxp-track");
+    var tprev = btn("sxp-tprev", "previous track", ICON.prev);
+    var tnext = btn("sxp-tnext", "next track", ICON.next);
+    [toggle, range, times, track, tprev, tnext].forEach(function (n) { seek.appendChild(n); });
+    main.appendChild(bc);
+    main.appendChild(meta);
+    main.appendChild(seek);
+
+    var side = el("div", "sxp-side");
+    var sub = el("p", "sxp-sub");
+    var info = el("span", "sxp-info");
+    var hint = el("span", "sxp-hint");
+    var out = el("a", "sxp-out");
+    out.target = "_blank";
+    out.rel = "noopener";
+    var side2 = el("a", "sxp-band-side");
+    side2.addEventListener("click", openProfile);
+    var subline = el("span", "sxp-subline");
+    subline.appendChild(info);
+    subline.appendChild(out);
+    subline.appendChild(hint);
+    sub.appendChild(side2);
+    sub.appendChild(subline);
+    var ctrl = el("div", "sxp-ctrl");
+    var prev = btn("sxp-prev", "previous release", ICON.prev);
+    var next = btn("sxp-next", "next release", ICON.next);
+    var more = btn("sxp-more", null, "");
+    more.setAttribute("aria-controls", embed.id);
+    var close = btn("sxp-close", "close player", "\u00d7");
+    [prev, next, more, close].forEach(function (b) { ctrl.appendChild(b); });
+    side.appendChild(sub);
+    side.appendChild(ctrl);
+
+    bar.appendChild(embed);
+    bar.appendChild(main);
+    bar.appendChild(side);
+
+    var resume = el("div", "sxp-resume");
+    resume.hidden = true;
+    var rplay = btn("sxp-rplay", null, "");
+    var rx = btn("sxp-rx", "dismiss", "\u00d7");
+    resume.appendChild(rplay);
+    resume.appendChild(rx);
+
+    prev.addEventListener("click", function () { if (prev.getAttribute("aria-disabled") !== "true") api.prev(); });
+    next.addEventListener("click", function () { if (next.getAttribute("aria-disabled") !== "true") api.next(); });
+    toggle.addEventListener("click", togglePlay);
+    more.addEventListener("click", function () { setExpanded(!expanded); });
+    close.addEventListener("click", function () { api.close(); });
+    rplay.addEventListener("click", function () {
+      var s = saved();
+      if (!s) return hideResume();
+      play(s.slug, s.index, s.live).then(function (ok) { if (!ok) { write(KEY, null); hideResume(); } }, hideResume);
+    });
+    rx.addEventListener("click", function () { write(KEY, null); hideResume(); });
+    range.addEventListener("input", function () {
+      dragging = true;
+      showTime(Number(range.value), Number(range.max));
+    });
+    range.addEventListener("change", function () {
+      dragging = false;
+      seekTo(Number(range.value));
+    });
+    range.addEventListener("blur", function () { dragging = false; });
+    range.addEventListener("keydown", function (ev) {
+      var step = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5, PageDown: -30, PageUp: 30 }[ev.key];
+      var d = Number(range.max);
+      var t = Number(range.value);
+      if (step) t += step;
+      else if (ev.key === "Home") t = 0;
+      else if (ev.key === "End") t = d;
+      else return;
+      ev.preventDefault();
+      seekTo(t);
+    });
+    tprev.addEventListener("click", function () { trackStep(-1); });
+    tnext.addEventListener("click", function () { trackStep(1); });
+
+    document.body.appendChild(bar);
+    document.body.appendChild(resume);
+
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(pad);
+      ro.observe(bar);
+      ro.observe(resume);
+    }
+    window.addEventListener("resize", pad);
+
+    ui = { bar: bar, embed: embed, frame: frame, bc: bc, msg: msg, name: name, title: title, info: info, hint: hint, out: out,
+      prev: prev, name2: side2, toggle: toggle, next: next, more: more, close: close, resume: resume, rplay: rplay,
+      seek: seek, range: range, cur: cur, dur: dur, track: track, tprev: tprev, tnext: tnext };
+    return ui;
+  }
+
+  function pad() {
+    var b = document.body;
+    if (!b || !ui) return;
+    var shown = !ui.bar.hidden ? ui.bar : !ui.resume.hidden ? ui.resume : null;
+    var h = 0;
+    if (shown) h = Math.ceil(shown.offsetHeight + (parseFloat(getComputedStyle(shown).bottom) || 0));
+    if (h > 0) {
+      if (basePad === null) {
+        baseInline = b.style.paddingBottom;
+        b.style.paddingBottom = "";
+        basePad = parseFloat(getComputedStyle(b).paddingBottom) || 0;
+      }
+      b.style.paddingBottom = basePad + h + "px";
+      root.classList.add("player-open");
+      root.style.setProperty("--player-offset", h + "px");
+    } else if (basePad !== null) {
+      b.style.paddingBottom = baseInline;
+      basePad = null;
+      root.classList.remove("player-open");
+      root.style.removeProperty("--player-offset");
+    }
+  }
+
+  function hex(prop, fallback) {
+    var t = document.createElement("span");
+    t.style.color = "var(" + prop + ")";
+    t.style.display = "none";
+    ui.bar.appendChild(t);
+    var c = getComputedStyle(t).color;
+    t.remove();
+    var m = c && c.match(/rgba?\(\s*(\d+)[,\s]+(\d+)[,\s]+(\d+)/);
+    if (!m) return fallback;
+    return [m[1], m[2], m[3]].map(function (v) { return ("0" + Number(v).toString(16)).slice(-2); }).join("");
+  }
+
+  function setExpanded(v) {
+    expanded = !!v;
+    write(KEY_OPEN, expanded ? "1" : null);
+    if (!ui) return;
+    ui.bar.classList.toggle("sxp-open", expanded);
+    ui.more.setAttribute("aria-expanded", String(expanded));
+    labelMore();
+    pad();
+  }
+
+  function labelMore() {
+    var item = queue[pos];
+    var bc = item && item.e.type === "bandcamp";
+    ui.more.textContent = expanded ? "less" : bc ? "tracks" : "video";
+    ui.more.setAttribute("aria-label", expanded ? (bc ? "hide tracklist" : "smaller video") : (bc ? "show tracklist" : "larger video"));
+  }
+
+  function setState(s) {
+    ui.bar.setAttribute("data-sxp-state", s);
+    var playing = s === "playing" || s === "buffering";
+    ui.toggle.innerHTML = playing ? ICON.pause : ICON.play;
+    ui.toggle.setAttribute("aria-label", playing ? "pause" : "play");
+    ui.toggle.setAttribute("aria-disabled", String(s === "error" || s === "loading"));
+    document.querySelectorAll("[data-play-band][data-playing]").forEach(function (n) { n.setAttribute("data-playing", s); });
+  }
+
+  function showMsg(item) {
+    var a = el("a", null, "open on " + item.e.type + " \u2197");
+    a.href = item.r.listen.url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    ui.msg.textContent = "can't play here \u2014 ";
+    ui.msg.appendChild(a);
+    ui.msg.hidden = false;
+    setState("error");
+  }
+
+  function clock(t) {
+    t = Math.max(0, Math.floor(t || 0));
+    var h = Math.floor(t / 3600);
+    var m = Math.floor((t % 3600) / 60);
+    var s = ("0" + (t % 60)).slice(-2);
+    return h ? h + ":" + ("0" + m).slice(-2) + ":" + s : m + ":" + s;
+  }
+
+  function showTime(t, d) {
+    ui.cur.textContent = clock(t);
+    ui.dur.textContent = clock(d);
+    ui.range.style.setProperty("--sxp-p", (d > 0 ? Math.min(100, (t / d) * 100) : 0) + "%");
+    ui.range.setAttribute("aria-valuetext", clock(t) + " of " + clock(d));
+  }
+
+  function resetSeek() {
+    dragging = false;
+    ui.range.max = "0";
+    ui.range.value = "0";
+    ui.range.disabled = true;
+    ui.track.textContent = "";
+    ui.tprev.hidden = ui.tnext.hidden = true;
+    showTime(0, 0);
+  }
+
+  function seekTo(t) {
+    if (!yt || !ytOk) return;
+    var d = Number(ui.range.max) || 0;
+    t = Math.max(0, Math.min(d, t));
+    try { yt.seekTo(t, true); } catch (e) { return; }
+    ui.range.value = String(t);
+    showTime(t, d);
+  }
+
+  function trackStep(dir) {
+    var btnEl = dir < 0 ? ui.tprev : ui.tnext;
+    if (!yt || !ytOk || btnEl.getAttribute("aria-disabled") === "true") return;
+    try { if (dir < 0) yt.previousVideo(); else yt.nextVideo(); } catch (e) {}
+  }
+
+  function tick() {
+    var item = queue[pos];
+    if (!yt || !ytOk || !item || item.e.type !== "youtube" || typeof yt.getDuration !== "function") return;
+    var d = 0, t = 0;
+    try { d = yt.getDuration() || 0; t = yt.getCurrentTime() || 0; } catch (e) { return; }
+    ui.range.disabled = !(d > 0);
+    if (!dragging) {
+      ui.range.max = String(Math.floor(d));
+      ui.range.value = String(Math.min(t, d));
+      showTime(t, d);
+    }
+    if (item.e.playlist || item.e.videos) {
+      var list = null, i = -1;
+      try { list = yt.getPlaylist(); i = yt.getPlaylistIndex(); } catch (e) {}
+      var n = list ? list.length : 0;
+      ui.track.textContent = n && i > -1 ? "track " + (i + 1) + "/" + n : "";
+      ui.tprev.hidden = ui.tnext.hidden = !n;
+      ui.tprev.setAttribute("aria-disabled", String(!(i > 0)));
+      ui.tnext.setAttribute("aria-disabled", String(!(n && i < n - 1)));
+    }
+  }
+
+  function ticking(on) {
+    if (on && !ticker) ticker = setInterval(tick, 250);
+    else if (!on && ticker) { clearInterval(ticker); ticker = null; }
+  }
+
+  function api_yt() {
+    if (window.YT && window.YT.Player) return Promise.resolve(window.YT);
+    if (ytApi) return ytApi;
+    ytApi = new Promise(function (resolve, reject) {
+      var prior = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function () {
+        if (typeof prior === "function") { try { prior(); } catch (e) {} }
+        resolve(window.YT);
+      };
+      var s = document.createElement("script");
+      s.src = "https://www.youtube.com/iframe_api";
+      s.async = true;
+      s.onerror = function () { ytApi = null; reject(new Error("yt api")); };
+      document.head.appendChild(s);
+      setTimeout(function () {
+        if (!(window.YT && window.YT.Player)) { ytApi = null; reject(new Error("yt api timeout")); }
+      }, 15000);
+    });
+    return ytApi;
+  }
+
+  function destroyYT() {
+    seq++;
+    if (yt) { try { yt.destroy(); } catch (e) {} }
+    yt = null;
+    ytOk = false;
+  }
+
+  function mountYouTube(item) {
+    var e = item.e;
+    if (yt && ytOk) {
+      seq++;
+      try {
+        if (e.videos) yt.loadPlaylist(e.videos, 0);
+        else if (e.video) yt.loadVideoById(e.video);
+        else yt.loadPlaylist({ list: e.playlist, listType: "playlist", index: 0 });
+        return;
+      } catch (err) {}
+    }
+    destroyYT();
+    var token = seq;
+    ui.frame.textContent = "";
+    ui.bc.textContent = "";
+    var host = el("div", "sxp-yt");
+    ui.frame.appendChild(host);
+    var vars = { autoplay: 1, playsinline: 1, rel: 0, iv_load_policy: 3 };
+    if (location.origin && location.origin !== "null") vars.origin = location.origin;
+    if (e.playlist) { vars.listType = "playlist"; vars.list = e.playlist; }
+    else if (e.videos) vars.playlist = e.videos.slice(1).join(",");
+    api_yt().then(function (YT) {
+      if (token !== seq || queue[pos] !== item) return;
+      var opts = {
+        host: "https://www.youtube-nocookie.com",
+        width: "100%",
+        height: "100%",
+        playerVars: vars,
+        events: {
+          onReady: function (ev) {
+            if (token !== seq) return;
+            ytOk = true;
+            var f = ev.target.getIframe && ev.target.getIframe();
+            if (f) f.setAttribute("title", "youtube player");
+            try { ev.target.playVideo(); } catch (err) {}
+          },
+          onStateChange: onYTState,
+          onError: function (ev) {
+            if (YT_FAIL[ev.data] && queue[pos]) showMsg(queue[pos]);
+          }
+        }
+      };
+      if (e.video) opts.videoId = e.video;
+      try { yt = new YT.Player(host, opts); } catch (err) { showMsg(item); }
+    }, function () {
+      if (token === seq && queue[pos] === item) showMsg(item);
+    });
+  }
+
+  function onYTState(ev) {
+    var s = ev.data;
+    var cur = queue[pos];
+    if (!cur || cur.e.type !== "youtube") return;
+    if (ui.bar.getAttribute("data-sxp-state") === "error" && s !== 1) return;
+    if (s === 1) { ui.msg.hidden = true; setState("playing"); }
+    else if (s === 2) setState("paused");
+    else if (s === 3) setState("buffering");
+    else if (s === 5 || s === -1) setState("ready");
+    else if (s === 0) {
+      if (cur.e.playlist || cur.e.videos) {
+        try {
+          var list = yt.getPlaylist();
+          var i = yt.getPlaylistIndex();
+          if (list && i > -1 && i < list.length - 1) return;
+        } catch (e) {}
+      }
+      setState("ended");
+      if (pos < queue.length - 1) api.next();
+    }
+  }
+  function activated() {
+    var u = navigator.userActivation;
+    return !u || u.hasBeenActive;
+  }
+  function bandcampSrc(item, auto) {
+    var parts = ["album=" + item.e.album, "size=large", "artwork=none", "tracklist=true",
+      "bgcol=" + hex("--player-bg", "121211"), "linkcol=" + hex("--player-panel-fg", "ede9e0")];
+    if (/^\d+$/.test(String(item.e.track))) parts.push("track=" + item.e.track);
+    if (auto) parts.push("facebook.com=true");
+    return "https://bandcamp.com/EmbeddedPlayer/" + parts.join("/") + "/";
+  }
+
+  function mountBandcamp(item) {
+    var auto = activated();
+    var token = ++seq;
+    ui.frame.textContent = "";
+    ui.bc.textContent = "";
+    var c = item.r.cover && item.r.cover.url;
+    if (c && /^https:\/\//.test(c)) {
+      var img = el("img", "sxp-cover");
+      img.alt = "";
+      img.decoding = "async";
+      img.src = c.replace(/^(https:\/\/f\d\.bcbits\.com\/img\/a?\d+)_\d+\.jpg$/, "$1_2.jpg");
+      ui.frame.appendChild(img);
+    }
+    var f = el("iframe", "sxp-bc");
+    f.setAttribute("title", "bandcamp player: " + item.r.title);
+    f.setAttribute("allow", "autoplay; encrypted-media");
+    var done = function () {
+      if (token !== seq || queue[pos] !== item) return;
+      if (ui.bar.getAttribute("data-sxp-state") === "loading") setState(auto ? "playing" : "ready");
+    };
+    f.addEventListener("load", function () { setTimeout(done, 400); });
+    f.src = bandcampSrc(item, auto);
+    ui.bc.appendChild(f);
+    return auto;
+  }
+
+  window.addEventListener("message", function (ev) {
+    if (ev.origin !== "https://bandcamp.com" || ev.data !== "playerinited" || !ui) return;
+    var f = ui.bc.querySelector("iframe.sxp-bc");
+    if (f && ev.source === f.contentWindow && ui.bar.getAttribute("data-sxp-state") === "loading") {
+      setState(f.src.indexOf("facebook.com=true") > -1 ? "playing" : "ready");
+    }
+  });
+
+  function describe(r) {
+    var bits = [];
+    if (r.year) bits.push(r.year);
+    if (r.type) bits.push(r.type);
+    if (queue.length > 1) bits.push(pos + 1 + "/" + queue.length);
+    return bits.join(" \u00b7 ");
+  }
+
+  function start() {
+    build();
+    hideResume(true);
+    var item = queue[pos];
+    var r = item.r;
+    var bc = item.e.type === "bandcamp";
+    ui.bar.setAttribute("data-sxp-platform", item.e.type);
+    ui.bar.classList.toggle("sxp-open", expanded);
+    ui.more.setAttribute("aria-expanded", String(expanded));
+    ui.msg.hidden = true;
+    ui.name.textContent = band.name;
+    ui.name.href = profileUrl(band.slug);
+    ui.name.title = "open " + band.name;
+    ui.name2.textContent = band.name;
+    ui.name2.href = ui.name.href;
+    ui.name2.title = ui.name.title;
+    var t = r.title || "";
+    if (r.type === "split" && r.with && r.with.length) t += " w/ " + r.with.join(", ");
+    ui.title.textContent = t;
+    ui.info.textContent = describe(r);
+    ui.out.href = r.listen.url;
+    ui.out.textContent = (bc ? "bandcamp" : "youtube") + " \u2197";
+    ui.out.setAttribute("aria-label", "open on " + (bc ? "bandcamp" : "youtube") + " (new tab)");
+    ui.toggle.hidden = bc;
+    ui.prev.setAttribute("aria-label", item.live ? "previous video" : "previous release");
+    ui.next.setAttribute("aria-label", item.live ? "next video" : "next release");
+    ui.prev.setAttribute("aria-disabled", String(pos <= 0));
+    ui.next.setAttribute("aria-disabled", String(pos >= queue.length - 1));
+    labelMore();
+    setState("loading");
+    resetSeek();
+    ticking(!bc);
+    var auto = true;
+    if (bc) {
+      destroyYT();
+      auto = mountBandcamp(item);
+    } else {
+      mountYouTube(item);
+    }
+    ui.hint.textContent = auto ? "" : "press play in the bandcamp player";
+    ui.hint.hidden = auto;
+    ui.bar.hidden = false;
+    pad();
+    write(KEY, JSON.stringify({ slug: band.slug, index: item.i, live: !!item.live, band: band.name, title: r.title }));
+    mark();
+    watch(true);
+    emit();
+  }
+
+  function mark() {
+    var cur = queue[pos];
+    var slug = cur ? String(band.slug) : null;
+    var state = (ui && ui.bar.getAttribute("data-sxp-state")) || "true";
+    document.querySelectorAll("[data-play-band]").forEach(function (n) {
+      var rel = n.getAttribute("data-play-release");
+      var lv = n.getAttribute("data-play-live");
+      var on = slug !== null && n.getAttribute("data-play-band") === slug && (lv !== null && lv !== ""
+        ? !!cur.live && Number(lv) === cur.i
+        : rel === null || rel === "" || (!cur.live && Number(rel) === cur.i));
+      if (on) { if (!n.hasAttribute("data-playing")) n.setAttribute("data-playing", state); }
+      else if (n.hasAttribute("data-playing")) n.removeAttribute("data-playing");
+    });
+  }
+
+  function watch(on) {
+    if (!window.MutationObserver) return;
+    if (on && !observer) {
+      var pending = false;
+      var adds = function (records) {
+        return records.some(function (r) {
+          for (var i = 0; i < r.addedNodes.length; i++) {
+            var n = r.addedNodes[i];
+            if (n.nodeType === 1 && (n.matches("[data-play-band]") || n.querySelector("[data-play-band]"))) return true;
+          }
+          return false;
+        });
+      };
+      observer = new MutationObserver(function (records) {
+        if (pending || !adds(records)) return;
+        pending = true;
+        requestAnimationFrame(function () { pending = false; mark(); });
+      });
+      observer.observe(document.body, { childList: true, subtree: true });
+    } else if (!on && observer) {
+      observer.disconnect();
+      observer = null;
+    }
+  }
+
+  function emit() {
+    var cur = queue[pos];
+    document.dispatchEvent(new CustomEvent("player:change", {
+      detail: cur
+        ? { slug: band.slug, index: cur.i, live: !!cur.live, band: band.name, title: cur.r.title, platform: cur.e.type }
+        : { slug: null, index: null }
+    }));
+  }
+
+  function togglePlay() {
+    if (!yt || !ytOk || ui.toggle.getAttribute("aria-disabled") === "true") return;
+    try {
+      var s = yt.getPlayerState();
+      if (s === 1 || s === 3) yt.pauseVideo();
+      else yt.playVideo();
+    } catch (e) {}
+  }
+
+  function saved() {
+    try {
+      var s = JSON.parse(read(KEY));
+      return s && s.slug ? s : null;
+    } catch (e) { return null; }
+  }
+
+  function showResume() {
+    var s = saved();
+    if (!s || (ui && !ui.bar.hidden)) return;
+    build();
+    ui.rplay.innerHTML = ICON.play + '<span class="sxp-rlabel">resume</span> <span class="sxp-rwhat"></span>';
+    ui.rplay.querySelector(".sxp-rwhat").textContent = [s.band, s.title].filter(Boolean).join(" \u2014 ");
+    ui.rplay.setAttribute("aria-label", "resume " + [s.band, s.title].filter(Boolean).join(", "));
+    ui.resume.hidden = false;
+    pad();
+  }
+
+  function hideResume(silent) {
+    if (!ui) return;
+    ui.resume.hidden = true;
+    if (silent !== true) pad();
+  }
+
+  function play(slug, index, live) {
+    return load().then(function () {
+      var hit = locate(slug, index, live);
+      if (!hit) return false;
+      band = hit.band;
+      queue = hit.queue;
+      pos = hit.pos;
+      start();
+      return true;
+    });
+  }
+
+  var api = {
+    play: function (slug, index, live) {
+      return play(slug, index, live).catch(function () { return false; });
+    },
+    next: function () {
+      if (pos < 0 || pos >= queue.length - 1) return false;
+      pos++;
+      start();
+      return true;
+    },
+    prev: function () {
+      if (pos <= 0) return false;
+      pos--;
+      start();
+      return true;
+    },
+    close: function () {
+      if (!ui || ui.bar.hidden) return;
+      destroyYT();
+      ticking(false);
+      ui.frame.textContent = "";
+      ui.bc.textContent = "";
+      ui.bar.hidden = true;
+      ui.bar.removeAttribute("data-sxp-state");
+      queue = [];
+      pos = -1;
+      band = null;
+      mark();
+      watch(false);
+      pad();
+      emit();
+    }
+  };
+  Object.defineProperty(api, "current", {
+    get: function () {
+      var cur = queue[pos];
+      return cur ? { slug: band.slug, index: cur.i, live: !!cur.live, platform: cur.e.type, state: ui.bar.getAttribute("data-sxp-state") } : null;
+    }
+  });
+  api.index = index;
+  window.screamoPlayer = api;
+
+  function follow(n) {
+    var t = n.getAttribute("target");
+    if (t && t !== "_self") window.open(n.href, t, "noopener");
+    else location.assign(n.href);
+  }
+
+  function isLink(n) {
+    return n.tagName === "A" && n.hasAttribute("href");
+  }
+
+  document.addEventListener("click", function (ev) {
+    var n = ev.target && ev.target.closest ? ev.target.closest("[data-play-band]") : null;
+    if (!n) return;
+    var link = isLink(n);
+    if (link && (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey)) return;
+    var slug = n.getAttribute("data-play-band");
+    var lv = n.getAttribute("data-play-live");
+    var live = lv !== null && lv !== "";
+    var rel = live ? lv : n.getAttribute("data-play-release");
+    var index = rel === null || rel === "" ? null : Number(rel);
+    if (bySlug) {
+      if (locate(slug, index, live)) {
+        ev.preventDefault();
+        play(slug, index, live);
+      } else if (!link) {
+        ev.preventDefault();
+        openOut(slug, index, live);
+      }
+      return;
+    }
+    ev.preventDefault();
+    play(slug, index, live).then(function (ok) {
+      if (ok) return;
+      if (link) follow(n);
+      else openOut(slug, index, live);
+    }, function () {
+      if (link) follow(n);
+    });
+  });
+
+  function warm(ev) {
+    if (bySlug || loading) return;
+    var t = ev.target;
+    if (t && t.closest && t.closest("[data-play-band]")) load().catch(function () {});
+  }
+  document.addEventListener("pointerover", warm, { passive: true });
+  document.addEventListener("focusin", warm);
+
+  function init() {
+    showResume();
+    var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 1200); };
+    idle(function () {
+      if (!bySlug && document.querySelector("[data-play-band]")) load().catch(function () {});
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();

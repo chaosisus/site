@@ -1,0 +1,197 @@
+name: Ànteros
+slug: anteros
+aka:
+- Ánteros
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-rock
+country: Spain
+country_code: ES
+city: Barcelona
+region: null
+geo:
+  lat: 41.3888
+  lon: 2.159
+formed: 2015
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Montenegro (2023)'
+periods: null
+description: Barcelona-based post-hardcore project
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/%C3%80nteros/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9b51ccd11a7a8da0e9c3d353f90bf730.jpg
+  width: 600
+  height: 400
+  page: https://www.last.fm/music/%C3%80nteros
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://anteros.bandcamp.com
+releases:
+- title: Lunas
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2611350497_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pundonorrecords.bandcamp.com/album/pun06-nteros-lunas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2190545164
+      track: 3786267773
+  source: https://pundonorrecords.bandcamp.com/album/pun06-nteros-lunas
+  with_links: []
+- title: Cuerpos Celestes
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1997114248_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://radixrecords.bandcamp.com/album/cuerpos-celestes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1178747638
+      track: 3251426542
+  source: https://radixrecords.bandcamp.com/album/cuerpos-celestes
+  with_links: []
+- title: Coventa
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://i.discogs.com/lKI2PkHxN6M7aSb2SA4z5zWqcw7GjuLri7-qhnaagOU/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTMy/NTY4LTE1MzcxMTIw/NzgtNzUyMC5qcGVn.jpeg
+    width: 600
+    height: 590
+  listen:
+    url: https://www.youtube.com/watch?v=pVR4K6h2YKw
+    platform: youtube
+    embed:
+      type: youtube
+      video: pVR4K6h2YKw
+  source: https://www.discogs.com/master/4174954-Ànteros-Coventa
+  with_links: []
+- title: '...y en paz la oscuridad'
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4244080369_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aloudmusic.bandcamp.com/album/y-en-paz-la-oscuridad
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2909658462
+      track: 578438857
+  source: https://aloudmusic.bandcamp.com/album/y-en-paz-la-oscuridad
+  with_links: []
+- title: Montenegro
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0472443758_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aloudmusic.bandcamp.com/album/montenegro
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1937082241
+      track: 2970179996
+  source: https://aloudmusic.bandcamp.com/album/montenegro
+  with_links: []
+live:
+- title: Ànteros @ 7Barbas Live Sessions
+  url: https://www.youtube.com/watch?v=EnYIiz5yHaU
+  channel: Siete Barbas Estudio
+  kind: session
+  year: 2024
+  seconds: 779
+  views: 1499
+  embed:
+    type: youtube
+    video: EnYIiz5yHaU
+- title: Ànteros, full set live Barcelona 06-12-2020, Castell de Montjuïc AMFest Sala Barcelona
+  url: https://www.youtube.com/watch?v=uHkkKdwqF7U
+  channel: El Arranzio
+  kind: full_set
+  year: 2020
+  seconds: 3458
+  views: 1624
+  embed:
+    type: youtube
+    video: uHkkKdwqF7U
+- title: Ânteros | D9Radio Live Sessions
+  url: https://www.youtube.com/watch?v=Y2vJEF3FPX8
+  channel: D9RadioTV
+  kind: session
+  year: 2018
+  seconds: 1075
+  views: 280
+  embed:
+    type: youtube
+    video: Y2vJEF3FPX8
+members:
+- name: Oskar Caselles
+  id: discogs:4913381
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Syberia
+    slug: null
+- name: Mauro Barbazza
+  id: discogs:6115046
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Rubén Martínez López
+  id: discogs:7186543
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Viven
+    slug: null
+- name: Cándido Gálvez
+  id: discogs:4990986
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Viva Belgrado
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%C3%80nteros
+- label: Discogs
+  url: https://www.discogs.com/artist/5259259-Ànteros
+- label: Bandcamp
+  url: https://anteros.bandcamp.com

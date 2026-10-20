@@ -1,0 +1,177 @@
+name: Vibora
+slug: vibora
+aka:
+- VIBORA
+- VÍBORA
+- Víbora
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Vitoria Gasteiz
+region: null
+geo:
+  lat: 42.85
+  lon: -2.6727
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: VIBORA is an emotional hardcore band from Vitoria Gasteiz, Spain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Vibora/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042073003_10.jpg
+  width: 1200
+  height: 800
+  page: https://viborahc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://viborahc.bandcamp.com
+releases:
+- title: SINCVRV
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1685810462_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://viborahc.bandcamp.com/album/sincvrv
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3357620556
+      track: 611212366
+  source: https://viborahc.bandcamp.com/album/sincvrv
+  with_links: []
+- title: BOTÁNICA
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0040583556_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uglyandproudrecords.bandcamp.com/album/bot-nica
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 917575561
+      track: 1905201201
+  source: https://uglyandproudrecords.bandcamp.com/album/bot-nica
+  with_links: []
+- title: Pena
+  type: split
+  year: 2022
+  with:
+  - Crossed
+  cover:
+    url: https://f4.bcbits.com/img/a3463931165_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://firefliesfall.bandcamp.com/album/ff027-pena
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3137280632
+      track: 3522781330
+  source: https://firefliesfall.bandcamp.com/album/ff027-pena
+  with_links:
+  - name: Crossed
+    slug: crossed
+- title: Zaldi Beltza
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1392034456_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/zaldi-beltza
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3273404626
+      track: 2533627982
+  source: https://throughloverec.bandcamp.com/album/zaldi-beltza
+  with_links: []
+- title: Egin Ez Dugun Guztia
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2464019342_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/egin-ez-dugun-guztia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3662440684
+      track: 1123830805
+  source: https://zegemabeachrecords.bandcamp.com/album/egin-ez-dugun-guztia
+  with_links: []
+live:
+- title: Pioggiadanza Sessions - Vibora // Crossed @ Trai Studio
+  url: https://www.youtube.com/watch?v=A812OXMErfc
+  channel: Pioggiadanza Produzioni
+  kind: session
+  year: 2023
+  seconds: 655
+  views: 3356
+  embed:
+    type: youtube
+    video: A812OXMErfc
+- title: VIBORA - LIVE @ PURGATORY 4/28/24
+  url: https://www.youtube.com/watch?v=60zmtQjKTPY
+  channel: SHITGAZER
+  kind: full_set
+  year: 2024
+  seconds: 1805
+  views: 112
+  embed:
+    type: youtube
+    video: 60zmtQjKTPY
+members:
+- name: Xabi Arratibel
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jorge González
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Fabio Oñate
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Goio Saenz
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Vibora
+- label: Bandcamp
+  url: https://viborahc.bandcamp.com

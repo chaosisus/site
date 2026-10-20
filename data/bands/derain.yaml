@@ -1,0 +1,128 @@
+name: Derain
+slug: derain
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Peru
+country_code: PE
+city: Lima
+region: null
+geo:
+  lat: -12.0432
+  lon: -77.0282
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Lima, Peru.
+description_source:
+  label: Bandcamp
+  url: https://deraindiy.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/08e35748846fd1e6f747dd46d73e2440.jpg
+  width: 1382
+  height: 921
+  page: https://www.last.fm/music/Derain
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://deraindiy.bandcamp.com
+releases:
+- title: Habita Tus Fantasmas
+  type: split
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2715116903_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deraindiy.bandcamp.com/album/4-way-split-habita-tus-fantasmas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2819658362
+      track: 4135693700
+  source: https://deraindiy.bandcamp.com/album/4-way-split-habita-tus-fantasmas
+  with_links: []
+- title: Humboldt
+  type: split
+  year: 2023
+  with:
+  - La Chica de las Camelias
+  - Eris I Disnomia
+  - Niño Symbol Ohhh!
+  cover:
+    url: https://f4.bcbits.com/img/a1360083574_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/4-way-split-humboldt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3067202983
+      track: 2177029436
+  source: https://bsdj.bandcamp.com/album/4-way-split-humboldt
+  with_links:
+  - name: La Chica de las Camelias
+    slug: null
+  - name: Eris I Disnomia
+    slug: eris-i-disnomia
+  - name: Niño Symbol Ohhh!
+    slug: nino-symbol-ohhh
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - NQEA
+  - CWD
+  cover:
+    url: https://f4.bcbits.com/img/a1378518757_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deraindiy.bandcamp.com/album/3-way-split-nqea-cwd-derain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 333048160
+      track: 2800133714
+  source: https://deraindiy.bandcamp.com/album/3-way-split-nqea-cwd-derain
+  with_links:
+  - name: NQEA
+    slug: null
+  - name: CWD
+    slug: null
+- title: Des couleurs au-delà du regard humain
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0485518057_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deraindiy.bandcamp.com/album/des-couleurs-au-del-du-regard-humain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1531577801
+      track: 1603882550
+  source: https://deraindiy.bandcamp.com/album/des-couleurs-au-del-du-regard-humain
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Derain
+- label: Discogs
+  url: https://www.discogs.com/artist/14152774-Derain
+- label: Bandcamp
+  url: https://deraindiy.bandcamp.com

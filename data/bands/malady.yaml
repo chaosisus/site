@@ -1,0 +1,148 @@
+name: Malady
+slug: malady
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: null
+region: Virginia
+geo: null
+formed: 2004
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2005
+description: Malady were a screamo/post-hardcore band from Virginia that formed in 2004 and ended in 2005. They are most known for being the band that members of pg.99 and City of Caterpillar formed after both bands broke up. Despite coming immediately after the aforementioned bands, they had already shown drastic signs of progression. Malady isn't quite as quick and chaotic as pg.99, but not as drawn-out and dynamic as City of Caterpillar.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1471620-Malady
+photo:
+  url: https://i.discogs.com/ifqq8oZIVbamnXVfOtiWmSvYKNv_Vbt1tevt7yrh5L8/rs:fit/g:sm/q:90/h:385/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NzE2/MjAtMTY3NDQ3NjUw/Mi01MTM3LmpwZWc.jpeg
+  width: 600
+  height: 385
+  page: https://www.discogs.com/artist/1471620-Malady
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1471620-Malady
+releases:
+- title: Malady
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/FfiRjMwcb5YicKREqM36-KtiOOsJdaSlLJv-2kyIewE/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjU3/MDktMTc3NDUzNzc1/OS0zMDk3LmpwZWc.jpeg
+    width: 600
+    height: 539
+  listen:
+    url: https://www.youtube.com/watch?v=GnbFIr-MBWA
+    platform: youtube
+    embed:
+      type: youtube
+      video: GnbFIr-MBWA
+  source: https://www.discogs.com/master/180036-Malady-Malady
+  with_links: []
+live: []
+members:
+- name: Chris Taylor
+  id: discogs:359446
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Pg.99
+    slug: pg-99
+  - name: Nit-Pic
+    slug: null
+  - name: Pygmy Lush
+    slug: null
+  - name: Mannequin
+    slug: null
+  - name: Big Hush
+    slug: null
+  - name: TERMINAL BLISS
+    slug: null
+- name: Jeff Kane
+  id: discogs:826819
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: City of Caterpillar
+    slug: city-of-caterpillar
+  - name: Pg.99
+    slug: pg-99
+  - name: Enemy Soil
+    slug: null
+  - name: Nit-Pic
+    slug: null
+  - name: Haram
+    slug: null
+  - name: Verse En Coma
+    slug: null
+  - name: Turbine
+    slug: null
+- name: Jonathan Moore
+  id: discogs:925865
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Pg.99
+    slug: pg-99
+  - name: Nit-Pic
+    slug: null
+  - name: Verse En Coma
+    slug: null
+- name: Kevin Longendyke
+  id: discogs:1133422
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: City of Caterpillar
+    slug: city-of-caterpillar
+  - name: Pg.99
+    slug: pg-99
+  - name: Haram
+    slug: null
+  - name: Verse En Coma
+    slug: null
+  - name: The Ar-Kaics
+    slug: null
+- name: Johnny Ward
+  id: discogs:1457250
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Pg.99
+    slug: pg-99
+  - name: Pygmy Lush
+    slug: null
+  - name: The Ar-Kaics
+    slug: null
+connected:
+- name: Pg.99
+  slug: pg-99
+  via:
+  - Chris Taylor
+  - Jonathan Moore
+  - Johnny Ward
+  - Jeff Kane
+  - Kevin Longendyke
+- name: City of Caterpillar
+  slug: city-of-caterpillar
+  via:
+  - Jeff Kane
+  - Kevin Longendyke
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1471620-Malady

@@ -1,0 +1,145 @@
+name: Wallside
+slug: wallside
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Livonia
+region: Michigan
+geo:
+  lat: 42.3684
+  lon: -83.3527
+formed: 1994
+formed_basis: source
+ended: 1998
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 1998
+description: .wallside hailed from livonia michigan in the mid-late 90s and played some hyperactive emo tinged screaming hardcore that was musically similar to "steal the jet keys" era trans megetti with more noise, intensity, and harsher vocals…..they also had a bit of a sabbath thing going at times too, which would be much more evident in the post-wallside band, inside five minutes.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Wallside/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0020433991_10.jpg
+  width: 640
+  height: 499
+  page: https://wallside.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wallside.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2875626619_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wallside.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 20031564
+      track: 349188293
+  source: https://wallside.bandcamp.com/album/s-t
+  with_links: []
+- title: Idiot Savants
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0461451976_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wallside.bandcamp.com/album/idiot-savants
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2802934792
+      track: 4098156909
+  source: https://wallside.bandcamp.com/album/idiot-savants
+  with_links: []
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Shag Van Club
+  cover:
+    url: https://f4.bcbits.com/img/a1572580790_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wallside.bandcamp.com/album/split-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3330171325
+      track: 977041650
+  source: https://wallside.bandcamp.com/album/split-lp
+  with_links:
+  - name: Shag Van Club
+    slug: null
+- title: From The Sky
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2767492304_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wallside.bandcamp.com/album/from-the-sky
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1539790587
+      track: 3230121327
+  source: https://wallside.bandcamp.com/album/from-the-sky
+  with_links: []
+live: []
+members:
+- name: Josh
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Matt
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Hofmann
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Aron
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Scott
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Wallside
+- label: Bandcamp
+  url: https://wallside.bandcamp.com

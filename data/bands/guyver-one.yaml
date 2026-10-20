@@ -1,0 +1,123 @@
+name: Guyver-One
+slug: guyver-one
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 1997
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Obsessed With.... (1997)'
+periods: null
+description: Emo-hardcore band from San Diego, California, US.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/966895-Guyver-One
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e91581eeb837491b94e41baec19aaf81.jpg
+  width: 1205
+  height: 737
+  page: https://www.last.fm/music/Guyver-One/+images/e91581eeb837491b94e41baec19aaf81
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/966895-Guyver-One
+releases:
+- title: Obsessed With....
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/xhXVuDmgLjh8ipCBao51SMGQB7JMJ1jWj4WHf7vGGu4/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzI2/OTItMTY4NTk5Mjcy/My0xNzc0LmpwZWc.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=27jeH0n-wpE
+    platform: youtube
+    embed:
+      type: youtube
+      video: 27jeH0n-wpE
+  source: https://www.discogs.com/release/1632692-Guyver-One-Obsessed-With
+  with_links: []
+live: []
+members:
+- name: Kory Ross
+  id: discogs:496101
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cabrini
+    slug: null
+  - name: Audio Armada
+    slug: null
+- name: Mike Cooper
+  id: discogs:2584634
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Crimson Curse
+    slug: null
+- name: Eddie Castro
+  id: discogs:2584635
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt Frederickson
+  id: discogs:2584637
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Holy Kiss
+    slug: null
+- name: Jimmy LaValle
+  id: discogs:360159
+  status: former
+  roles:
+  - guitar
+  years: '1996'
+  also:
+  - name: Swing Kids
+    slug: swing-kids
+  - name: Tristeza
+    slug: null
+  - name: The Locust
+    slug: null
+  - name: GoGoGo Airheart
+    slug: null
+  - name: The Crimson Curse
+    slug: null
+- name: Steve Alexander
+  id: discogs:5001990
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Swing Kids
+  slug: swing-kids
+  via:
+  - Jimmy LaValle
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Guyver-One
+- label: Discogs
+  url: https://www.discogs.com/artist/966895-Guyver-One

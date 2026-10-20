@@ -1,0 +1,197 @@
+name: Plague Walker
+slug: plague-walker
+aka:
+- PLAGUE WALKER
+- plague walker
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Indiana
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Para Mis Enemigos (2020)'
+periods: null
+description: Plague Walker is a screamo side-project of Shawn Decker's Coma Regalia, with their friend Anaï doing the vocals.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/plague+walker/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/54a6f0c7c49545d2bae121cda9da642b.jpg
+  width: 960
+  height: 720
+  page: https://www.last.fm/music/plague+walker
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4976425-Plague-Walker
+releases:
+- title: Saludos
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://i.discogs.com/6WDtcNy4L7NwzZM9cIrzwgqqRg2HtlHYvWtOy_El72k/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMzg2/MDEtMTQ1OTY2MDY3/NC02NjI5LmpwZWc.jpeg
+    width: 400
+    height: 398
+  listen: null
+  source: https://www.discogs.com/release/8338601-Plague-Walker-Saludos
+  with_links: []
+- title: palomas
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3321316661_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://quietyearrecords.bandcamp.com/album/palomas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2841814897
+      track: 923533872
+  source: https://quietyearrecords.bandcamp.com/album/palomas
+  with_links: []
+- title: Bajo Su Control
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0065214545_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadreact.bandcamp.com/album/bajo-su-control
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1500312291
+      track: 294824637
+  source: https://sadreact.bandcamp.com/album/bajo-su-control
+  with_links: []
+- title: Para Mis Enemigos
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1005153420_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icorruptrecords.bandcamp.com/album/para-mis-enemigos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3965506487
+      track: 1532271357
+  source: https://icorruptrecords.bandcamp.com/album/para-mis-enemigos
+  with_links: []
+live: []
+members:
+- name: Shawn Michael Decker
+  id: discogs:3073793
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: kaki.o.badi
+    slug: kaki-o-badi
+  - name: Hex Lariat
+    slug: hex-lariat
+  - name: It Kills Me
+    slug: it-kills-me
+  - name: Body Of Wasps
+    slug: body-of-wasps
+  - name: Grave of Errors
+    slug: grave-of-errors
+  - name: Déraciné
+    slug: deracine
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: The Longer We Stray From The Light
+    slug: the-longer-we-stray-from-the-light
+  - name: Dance And Destroy
+    slug: null
+  - name: Deracine
+    slug: null
+- name: Steph Maldonado
+  id: discogs:6353133
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Lord Snow
+    slug: lord-snow
+- name: Anai Sigala
+  id: discogs:6353134
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Body Of Wasps
+  slug: body-of-wasps
+  via:
+  - Shawn Michael Decker
+- name: Coma Regalia
+  slug: coma-regalia
+  via:
+  - Shawn Michael Decker
+- name: Déraciné
+  slug: deracine
+  via:
+  - Shawn Michael Decker
+- name: Grave of Errors
+  slug: grave-of-errors
+  via:
+  - Shawn Michael Decker
+- name: Hex Lariat
+  slug: hex-lariat
+  via:
+  - Shawn Michael Decker
+- name: It Kills Me
+  slug: it-kills-me
+  via:
+  - Shawn Michael Decker
+- name: kaki.o.badi
+  slug: kaki-o-badi
+  via:
+  - Shawn Michael Decker
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Shawn Michael Decker
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Steph Maldonado
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Shawn Michael Decker
+- name: The Longer We Stray From The Light
+  slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Michael Decker
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/plague+walker
+- label: Discogs
+  url: https://www.discogs.com/artist/4976425-Plague-Walker

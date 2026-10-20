@@ -1,0 +1,198 @@
+name: Descubriendo a Mr.Mime
+slug: descubriendo-a-mr-mime
+aka:
+- DESCUBRIENDO A MR. MIME
+- DESCUBRIENDO A MR.MIME
+- Descubriendo A Mr. Mime
+- Descubriendo a Mr. Mime
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2008
+formed_basis: source
+ended: 2018
+status: inactive
+status_basis: source
+periods:
+- - 2008
+  - 2018
+description: 2008 -2018 / Screamo band from Spain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Descubriendo+a+Mr.Mime/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0006955361_10.jpg
+  width: 1200
+  height: 795
+  page: https://descubriendoamrmime.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://descubriendoamrmime.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - ¡Silencio, Ahora, Silencio!
+  cover:
+    url: https://f4.bcbits.com/img/a1287072666_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://descubriendoamrmime.bandcamp.com/album/descubriendo-a-mr-mime-silencio-ahora-silencio-7-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4148413803
+      track: 2341916059
+  source: https://descubriendoamrmime.bandcamp.com/album/descubriendo-a-mr-mime-silencio-ahora-silencio-7-split
+  with_links:
+  - name: ¡Silencio, Ahora, Silencio!
+    slug: silencio-ahora-silencio
+- title: '... y ya no me quedan dientes por arrancarme.'
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0229353695_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://descubriendoamrmime.bandcamp.com/album/y-ya-no-me-quedan-dientes-por-arrancarme
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3791896042
+      track: 4010595213
+  source: https://descubriendoamrmime.bandcamp.com/album/y-ya-no-me-quedan-dientes-por-arrancarme
+  with_links: []
+- title: DMM & H SPLIT
+  type: split
+  year: 2016
+  with:
+  - Hurricäde
+  cover:
+    url: https://f4.bcbits.com/img/a1528575088_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://descubriendoamrmime.bandcamp.com/album/dmm-h-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3230324343
+      track: 779592493
+  source: https://descubriendoamrmime.bandcamp.com/album/dmm-h-split
+  with_links:
+  - name: Hurricäde
+    slug: hurricade
+- title: f
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1333929726_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk114-descubriendo-a-mr-mime-f-12-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 329063742
+      track: 2318173909
+  source: https://dogknightsproductions.bandcamp.com/album/dk114-descubriendo-a-mr-mime-f-12-lp
+  with_links: []
+live:
+- title: 'Descubriendo a Mr.Mime Full Session | Sunsetter Sessions #8'
+  url: https://www.youtube.com/watch?v=ktlO8aN6CyI
+  channel: Sunsetter Recording Studio
+  kind: session
+  year: 2018
+  seconds: 892
+  views: 2988
+  embed:
+    type: youtube
+    video: ktlO8aN6CyI
+- title: DESCUBRIENDO A MR MIME@The Rincón Pío Sound Don Benito 27/1/2018 www.radiorag.net
+  url: https://www.youtube.com/watch?v=_cT8J4kWIr8
+  channel: Radio RAG
+  kind: full_set
+  year: 2018
+  seconds: 1995
+  views: 813
+  embed:
+    type: youtube
+    video: _cT8J4kWIr8
+- title: Descubriendo a Mr. Mime - 27.03.2016 (full show)
+  url: https://www.youtube.com/watch?v=5eo7VSJOvxw
+  channel: kishote
+  kind: full_set
+  year: 2016
+  seconds: 1969
+  views: 583
+  embed:
+    type: youtube
+    video: 5eo7VSJOvxw
+members:
+- name: Rodrigo Almanegra
+  id: discogs:3380435
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Crossed
+    slug: crossed
+- name: Daniel
+  id: discogs:4066602
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Crossed
+    slug: crossed
+- name: Blito
+  id: discogs:4262929
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: William
+  id: discogs:4262930
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Norberto
+  id: discogs:4262931
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Crossed
+  slug: crossed
+  via:
+  - Rodrigo Almanegra
+  - Daniel
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Descubriendo+a+Mr.Mime
+- label: Discogs
+  url: https://www.discogs.com/artist/2554746-Descubriendo-A-Mr-Mime
+- label: Bandcamp
+  url: https://descubriendoamrmime.bandcamp.com

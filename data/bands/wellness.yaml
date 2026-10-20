@@ -1,0 +1,76 @@
+name: Wellness
+slug: wellness
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Chaotic mathcore made by and for the girls, the nerds, and the freaks.
+description_source:
+  label: Bandcamp
+  url: https://wellnessnyc.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0047432883_10.jpg
+  width: 1200
+  height: 800
+  page: https://wellnessnyc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wellnessnyc.bandcamp.com
+releases:
+- title: Wellness
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2945956688_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wellnessnyc.bandcamp.com/album/wellness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4223216793
+      track: 1472324167
+  source: https://wellnessnyc.bandcamp.com/album/wellness
+  with_links: []
+live: []
+members:
+- name: Leo Didkovsky
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Morgan Miller
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Aeryn Jade Santillan
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://wellnessnyc.bandcamp.com

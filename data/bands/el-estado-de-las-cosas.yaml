@@ -1,0 +1,117 @@
+name: El estado de las cosas
+slug: el-estado-de-las-cosas
+aka:
+- El Estado de las Cosas
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Argentina
+country_code: AR
+city: Buenos Aires
+region: null
+geo:
+  lat: -34.6131
+  lon: -58.3772
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7f426e368235bc7a37614e95a3d09fdf.jpg
+  width: 4160
+  height: 2773
+  page: https://www.last.fm/music/El+estado+de+las+cosas
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://elestadodelascosas.bandcamp.com
+releases:
+- title: El camino del no volver
+  type: split
+  year: 2026
+  with:
+  - Un viejo arcoíris
+  - Busco trabajo
+  - Mar de árboles
+  cover:
+    url: https://f4.bcbits.com/img/a1415249824_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/4-way-split-el-camino-del-no-volver
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 86104003
+      track: 3580465230
+  source: https://mcdla.bandcamp.com/album/4-way-split-el-camino-del-no-volver
+  with_links:
+  - name: Un viejo arcoíris
+    slug: null
+  - name: Busco trabajo
+    slug: null
+  - name: Mar de árboles
+    slug: null
+live:
+- title: el estado de las cosas @ screaming hearts vol. 8 31.01.26 (FULL SET
+  url: https://www.youtube.com/watch?v=a4ijnSkLJGg
+  channel: marm0ta
+  kind: full_set
+  year: 2026
+  seconds: 1478
+  views: 219
+  embed:
+    type: youtube
+    video: a4ijnSkLJGg
+- title: el estado de las cosas (debut) en el tortuguitas noise 21.02.2025
+  url: https://www.youtube.com/watch?v=KgOGDoga8Es
+  channel: LARS
+  kind: full_set
+  year: 2025
+  seconds: 1445
+  views: 309
+  embed:
+    type: youtube
+    video: KgOGDoga8Es
+- title: El Estado de Las Cosas - Vivo en Vuela el Pez 06.03.25 (Full Set Ciclo Impermanente Vol. 5)
+  url: https://www.youtube.com/watch?v=TjlRiaBssdg
+  channel: S. IMPERMANENTE
+  kind: full_set
+  year: 2025
+  seconds: 1178
+  views: 281
+  embed:
+    type: youtube
+    video: TjlRiaBssdg
+- title: El Estado de las Cosas - Vivo 06.03.2025
+  url: https://www.youtube.com/watch?v=W8-iQJkR9ro
+  channel: El Estado de las Cosas
+  kind: full_set
+  year: 2025
+  seconds: 1289
+  views: 240
+  embed:
+    type: youtube
+    video: W8-iQJkR9ro
+- title: el estado de las cosas (full set) - vuela el pez 9.10.25
+  url: https://www.youtube.com/watch?v=P-qFwPBTo8w
+  channel: Julian Vandxlay
+  kind: full_set
+  year: 2025
+  seconds: 1349
+  views: 42
+  embed:
+    type: youtube
+    video: P-qFwPBTo8w
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/El+estado+de+las+cosas
+- label: Bandcamp
+  url: https://elestadodelascosas.bandcamp.com

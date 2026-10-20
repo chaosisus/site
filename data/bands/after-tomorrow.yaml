@@ -1,0 +1,63 @@
+name: AFTER TOMORROW
+slug: after-tomorrow
+aka:
+- After Tomorrow
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Tucson
+region: null
+geo:
+  lat: 32.2217
+  lon: -110.9265
+formed: 2023
+formed_basis: source
+ended: 2026
+status: inactive
+status_basis: source
+periods:
+- - 2023
+  - 2004
+description: Screamo band from Tuscon, Arizona
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/698d55e0-99a9-48c1-92e2-ecbfff3625c5
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5fa63c423bb3571fa4d1a3ab2cf12c3f.jpg
+  width: 1179
+  height: 804
+  page: https://www.last.fm/music/After+Tomorrow/+images/5fa63c423bb3571fa4d1a3ab2cf12c3f
+  credit: Last.fm user yungjesuswdp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://aftertomorrowaz.bandcamp.com
+releases:
+- title: a collection of sounds and thoughts
+  type: comp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4051000058_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aftertomorrowaz.bandcamp.com/album/a-collection-of-sounds-and-thoughts-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1526448645
+      track: 2422289577
+  source: https://aftertomorrowaz.bandcamp.com/album/a-collection-of-sounds-and-thoughts-ep
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/698d55e0-99a9-48c1-92e2-ecbfff3625c5
+- label: Bandcamp
+  url: https://aftertomorrowaz.bandcamp.com

@@ -1,0 +1,94 @@
+name: Fluoride
+slug: fluoride
+aka:
+- fluoride
+genres:
+- emoviolence
+- screamo
+tags:
+- grind
+- crust
+- powerviolence
+country: United States
+country_code: US
+city: New York City
+region: New York
+geo:
+  lat: 40.7143
+  lon: -74.006
+formed: 2016
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: disentanglement (2019)'
+periods: null
+description: Fluoride is a three-piece grindviolence band originally from New Brunswick, New Jersey, now based in New York City, New York.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Fluoride/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0017031110_10.jpg
+  width: 1200
+  height: 800
+  page: https://fluoridegrind.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fluoridegrind.bandcamp.com
+releases:
+- title: fluoride
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0715674489_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fluoridegrind.bandcamp.com/album/fluoride
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3292061884
+      track: 4243949487
+  source: https://fluoridegrind.bandcamp.com/album/fluoride
+  with_links: []
+- title: disentanglement
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1687906233_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fluoridegrind.bandcamp.com/album/disentanglement
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3125633029
+      track: 1078867703
+  source: https://fluoridegrind.bandcamp.com/album/disentanglement
+  with_links: []
+live: []
+members:
+- name: Emmett Ceglia
+  id: mb:f7145bef-a321-4a80-b00b-ac307bea52bd
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Semaphore
+    slug: null
+  - name: Mutilation Rites
+    slug: null
+  - name: Detach the Islands
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/dc6f3546-ac60-438f-a13f-63b2e2fe6081
+- label: Bandcamp
+  url: https://fluoridegrind.bandcamp.com

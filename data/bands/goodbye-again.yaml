@@ -1,0 +1,70 @@
+name: Goodbye, Again
+slug: goodbye-again
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Dallas
+region: Texas
+geo:
+  lat: 32.7831
+  lon: -96.8067
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: emotionally hardcore people of TX
+description_source:
+  label: Bandcamp
+  url: https://goodbyeagaintx.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0041550594_10.jpg
+  width: 1200
+  height: 806
+  page: https://goodbyeagaintx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://goodbyeagaintx.bandcamp.com
+releases:
+- title: memento mori
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3571646811_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://goodbyeagaintx.bandcamp.com/album/memento-mori
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 331487516
+      track: 2943505050
+  source: https://goodbyeagaintx.bandcamp.com/album/memento-mori
+  with_links: []
+live:
+- title: Goodbye, Again - Live At Pine Studios
+  url: https://www.youtube.com/watch?v=5o0J5sEypco
+  channel: Pine Studios
+  kind: full_set
+  year: 2026
+  seconds: 1231
+  views: 108
+  embed:
+    type: youtube
+    video: 5o0J5sEypco
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/44c6aa66-1909-4047-b3da-50c347bc63f9
+- label: Last.fm
+  url: https://www.last.fm/music/goodbye,+again
+- label: Bandcamp
+  url: https://goodbyeagaintx.bandcamp.com

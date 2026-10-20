@@ -1,0 +1,161 @@
+name: Regarding Ambiguity
+slug: regarding-ambiguity
+aka:
+- REGARDING AMBIGUITY
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Denmark
+country_code: DK
+city: Copenhagen
+region: null
+geo:
+  lat: 55.6759
+  lon: 12.5655
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Abyss (2023)'
+periods: null
+description: Regarding Ambiguity is a post-hardcore band from Copenhagen, Denmark.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Regarding+Ambiguity/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b8898f2a86d96ad4f9e9dad3eafcc59d.jpg
+  width: 768
+  height: 960
+  page: https://www.last.fm/music/Regarding+Ambiguity
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://regardingambiguity.bandcamp.com
+releases:
+- title: Flayed
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0675003651_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/flayed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 704072895
+      track: 2087281644
+  source: https://larry187.bandcamp.com/album/flayed
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - DISILLUSIONIST
+  cover:
+    url: https://f4.bcbits.com/img/a1426770849_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://disillusionist.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 519915070
+      track: 59579366
+  source: https://disillusionist.bandcamp.com/album/split
+  with_links:
+  - name: DISILLUSIONIST
+    slug: null
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Demersal
+  cover:
+    url: https://f4.bcbits.com/img/a3325161677_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://regardingambiguity.bandcamp.com/album/regarding-ambiguity-x-demersal
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1756651950
+      track: 3420949748
+  source: https://regardingambiguity.bandcamp.com/album/regarding-ambiguity-x-demersal
+  with_links:
+  - name: Demersal
+    slug: demersal
+- title: Abyss
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1701611972_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://regardingambiguity.bandcamp.com/album/abyss
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2575325642
+      track: 1917836068
+  source: https://regardingambiguity.bandcamp.com/album/abyss
+  with_links: []
+live:
+- title: 'Regarding Ambiguity Full Session | Sunsetter Sessions #11'
+  url: https://www.youtube.com/watch?v=rg7mQMVcTVQ
+  channel: Sunsetter Recording Studio
+  kind: session
+  year: 2019
+  seconds: 760
+  views: 899
+  embed:
+    type: youtube
+    video: rg7mQMVcTVQ
+members:
+- name: Mikkel Jensen
+  id: discogs:7041449
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Direct Youth
+    slug: null
+  - name: Blood Snorter
+    slug: null
+  - name: Decorticate
+    slug: null
+- name: Mathias Andersen
+  id: discogs:7041450
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jakob Høy
+  id: discogs:7041451
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Phillip Friis Petersen
+  id: discogs:7041452
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Regarding+Ambiguity
+- label: Discogs
+  url: https://www.discogs.com/artist/7024541-Regarding-Ambiguity
+- label: Bandcamp
+  url: https://regardingambiguity.bandcamp.com

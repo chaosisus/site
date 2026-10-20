@@ -1,0 +1,118 @@
+name: Oshera
+slug: oshera
+aka:
+- OSHERA
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+- post-rock
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Austin, TX screamo
+description_source:
+  label: Bandcamp
+  url: https://oshera.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8a4a38371f9b0b8b194cc35eb3c66754.jpg
+  width: 538
+  height: 640
+  page: https://www.last.fm/music/Oshera
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://oshera.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - tamsen
+  cover:
+    url: https://f4.bcbits.com/img/a1427417257_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oshera.bandcamp.com/album/tamsen-oshera-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3108796891
+      track: 3788054993
+  source: https://oshera.bandcamp.com/album/tamsen-oshera-split
+  with_links:
+  - name: tamsen
+    slug: tamsen
+- title: On Love and Ruin
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3739332288_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oshera.bandcamp.com/album/on-love-and-ruin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3824697547
+      track: 3245020770
+  source: https://oshera.bandcamp.com/album/on-love-and-ruin
+  with_links: []
+live:
+- title: Oshera (Full Set) - Live at Alienated Majesty - September 13, 2024
+  url: https://www.youtube.com/watch?v=6pkWNA6nsxE
+  channel: Tiny Sounds Collective
+  kind: full_set
+  year: 2024
+  seconds: 2153
+  views: 336
+  embed:
+    type: youtube
+    video: 6pkWNA6nsxE
+- title: Oshera Live at The House With No Name 5/21/26
+  url: https://www.youtube.com/watch?v=vWKCWf2RI7g
+  channel: Conor
+  kind: full_set
+  year: 2026
+  seconds: 1697
+  views: 91
+  embed:
+    type: youtube
+    video: vWKCWf2RI7g
+members:
+- name: Corey Halbert
+  id: discogs:16522460
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Middle Mass
+    slug: null
+  - name: Marathon Runner
+    slug: null
+  - name: No Evil
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fb26e13e-004b-483c-896c-882f5826718e
+- label: Last.fm
+  url: https://www.last.fm/music/Oshera
+- label: Discogs
+  url: https://www.discogs.com/artist/16642718-Oshera
+- label: Bandcamp
+  url: https://oshera.bandcamp.com

@@ -1,0 +1,122 @@
+name: Cortarmao
+slug: cortarmao
+aka: []
+genres:
+- screamo
+tags:
+- mathy
+- post-hardcore
+country: Germany
+country_code: DE
+city: Jena
+region: Thuringia
+geo:
+  lat: 50.9288
+  lon: 11.5899
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Sliver & Gòld (2021)'
+periods: null
+description: Cortarmao is a mathcore/skramz band from Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cortarmao/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/cd1d904086d3ca231f4b350b15e0ee13.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Cortarmao
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cortarmao.bandcamp.com
+releases:
+- title: Herzmaschine
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3859766416_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cortarmao.bandcamp.com/album/herzmaschine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1628131114
+      track: 494732789
+  source: https://cortarmao.bandcamp.com/album/herzmaschine
+  with_links: []
+- title: Sliver & Gòld
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1498797818_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cortarmao.bandcamp.com/album/sliver-g-ld
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1485986784
+      track: 258685016
+  source: https://cortarmao.bandcamp.com/album/sliver-g-ld
+  with_links: []
+live: []
+members:
+- name: Christian Schuster
+  id: null
+  status: current
+  roles:
+  - vocals
+  - synthesizer
+  - percussion
+  years: null
+  also: []
+- name: Hannes Hoffmann
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Julian Dimmler
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Franz Katzer
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mihail Buzatu
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Martin
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cortarmao
+- label: Bandcamp
+  url: https://cortarmao.bandcamp.com

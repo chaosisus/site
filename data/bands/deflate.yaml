@@ -1,0 +1,77 @@
+name: Deflate
+slug: deflate
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Connecticut
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: You Can''t Sleep This Off (2015)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://deflatect.bandcamp.com
+releases:
+- title: You Can't Sleep This Off
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1847611876_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deflatect.bandcamp.com/album/you-cant-sleep-this-off
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3454018697
+      track: 1542367876
+  source: https://deflatect.bandcamp.com/album/you-cant-sleep-this-off
+  with_links: []
+live: []
+members:
+- name: Perry Maltese
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Evan McDougal
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Peter Blanchet
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Christian Fountain
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://deflatect.bandcamp.com

@@ -1,0 +1,150 @@
+name: Mr. Willis of Ohio
+slug: mr-willis-of-ohio
+aka:
+- Mr. Willis Of Ohio
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Switzerland
+country_code: CH
+city: null
+region: null
+geo: null
+formed: 2004
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2008
+description: Willis Of Ohio was a four-piece screamo band from Switzerland. They formed in 2004 and broke up in 2009 after releasing two demos, two solo EPs, and two splits with Austrian screamo band I Not Dance.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1599125-Mr-Willis-Of-Ohio
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1599125-Mr-Willis-Of-Ohio
+releases:
+- title: Mr. Willis Of Ohio
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/C_rWqpKgJ1I6ERiKgT9WhA0x44Zlf78U4lkK6SMjfnw/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Njgy/NTktMTM3MTY1MTMz/OS03NDg2LmpwZWc.jpeg
+    width: 600
+    height: 525
+  listen:
+    url: https://www.youtube.com/watch?v=GRyADMydXD4
+    platform: youtube
+    embed:
+      type: youtube
+      video: GRyADMydXD4
+  source: https://www.discogs.com/release/4668259-Mr-Willis-Of-Ohio-Mr-Willis-Of-Ohio
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - I Not Dance
+  cover:
+    url: https://i.discogs.com/d0g3gSIBG96Y8eaYFRjb9eVFdL81eSIkK5KKTA6Xguc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzEy/MzUyLTE1MjEwOTg1/NTEtMTEwNC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Dg2QQLVHJgQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: Dg2QQLVHJgQ
+  source: https://www.discogs.com/release/11712352-Mr-Willis-Of-Ohio-I-Not-Dance-I-Not-Dance-Mr-Willis-Of-Ohio
+  with_links:
+  - name: I Not Dance
+    slug: null
+- title: Eure Welt
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/A8ssw2P21RPE52VXlDYkZb83PSQsMCtlKC1KEZJzt4k/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTcz/NDEtMTU5OTY2Mzcz/Mi0zNzkwLmpwZWc.jpeg
+    width: 587
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Nc9pSBi3xAA
+    platform: youtube
+    embed:
+      type: youtube
+      video: Nc9pSBi3xAA
+  source: https://www.discogs.com/master/2666123-MRWILLISOFOHIO-Eure-Welt
+  with_links: []
+live: []
+members:
+- name: Marianne Hofstetter
+  id: discogs:1760752
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: FERGUSON
+    slug: ferguson
+  - name: Profax
+    slug: null
+  - name: Sundowner
+    slug: null
+  - name: Farrokh Bulsara
+    slug: null
+- name: Andreas Gehringer
+  id: discogs:1760753
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Fall Apart
+    slug: null
+- name: Ivo Münger
+  id: discogs:2222049
+  status: current
+  roles:
+  - drums
+  - electronics
+  years: null
+  also:
+  - name: Eno
+    slug: null
+- name: Ralph Ehrbar
+  id: discogs:4404879
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Stefan Schöne
+  id: discogs:4404880
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Dying In Motion
+    slug: dying-in-motion
+connected:
+- name: Dying In Motion
+  slug: dying-in-motion
+  via:
+  - Stefan Schöne
+- name: FERGUSON
+  slug: ferguson
+  via:
+  - Marianne Hofstetter
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mr.+Willis+of+Ohio
+- label: Discogs
+  url: https://www.discogs.com/artist/1599125-Mr-Willis-Of-Ohio

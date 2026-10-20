@@ -1,0 +1,128 @@
+name: Five Stars For Failure
+slug: five-stars-for-failure
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 1999
+formed_basis: source
+ended: 2001
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2001
+description: Five Stars For Failure was a Philadelphia, PA area hardcore band that was formed in February 1999, and existed until April 2001, then from September through November of the same year.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Five+Stars+For+Failure/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0004011778_10.jpg
+  width: 705
+  height: 472
+  page: https://fsff.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fsff.bandcamp.com
+releases:
+- title: Five Stars For Failure
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/MSzQnWXXgzUk7LJUWBAFRg6PWcI9BTCXorgKs7urqsk/rs:fit/g:sm/q:90/h:361/w:357/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDQ2/MjItMTM2MDc4Mjk4/My05NzQxLmpwZWc.jpeg
+    width: 357
+    height: 361
+  listen:
+    url: https://www.youtube.com/watch?v=iuQ-htIAzdY
+    platform: youtube
+    embed:
+      type: youtube
+      video: iuQ-htIAzdY
+  source: https://www.discogs.com/release/4104622-Five-Stars-For-Failure-Five-Stars-For-Failure
+  with_links: []
+live:
+- title: Five Stars For Failure 07/16/99 @ The Killtime in Philadelphia, PA (full set)
+  url: https://www.youtube.com/watch?v=RoOwhYA8Aww
+  channel: waxeater
+  kind: full_set
+  year: 1999
+  seconds: 720
+  views: 631
+  embed:
+    type: youtube
+    video: RoOwhYA8Aww
+- title: Five Stars For Failure 08/26/00 @ Alexander T's in Reading, PA (full set)
+  url: https://www.youtube.com/watch?v=qww_dMtRW6g
+  channel: waxeater
+  kind: full_set
+  year: 2000
+  seconds: 1480
+  views: 411
+  embed:
+    type: youtube
+    video: qww_dMtRW6g
+members:
+- name: Jay Donahue
+  id: discogs:826765
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: I Bleed For This?
+    slug: null
+- name: Matthew Reilly
+  id: discogs:1544498
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: NATIONALE
+    slug: nationale
+  - name: Fighter Hayabusa
+    slug: null
+  - name: King Slender
+    slug: null
+- name: Justin Labarge
+  id: discogs:1544500
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: I Bleed For This?
+    slug: null
+  - name: The Minor Times
+    slug: null
+  - name: Fighter Hayabusa
+    slug: null
+  - name: The Micronauts
+    slug: null
+  - name: King Slender
+    slug: null
+connected:
+- name: NATIONALE
+  slug: nationale
+  via:
+  - Matthew Reilly
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Five+Stars+For+Failure
+- label: Discogs
+  url: https://www.discogs.com/artist/2195255-Five-Stars-For-Failure
+- label: Bandcamp
+  url: https://fsff.bandcamp.com

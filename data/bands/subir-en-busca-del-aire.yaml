@@ -1,0 +1,177 @@
+name: Subir en Busca del Aire
+slug: subir-en-busca-del-aire
+aka:
+- Subir En Busca Del Aire
+- Subir en busca del aire
+genres:
+- screamo
+tags:
+- emo
+country: Chile
+country_code: CL
+city: Talcahuano
+region: Bío-Bío
+geo:
+  lat: -36.7249
+  lon: -73.1168
+formed: 2003
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2006)'
+periods: null
+description: Subir En Busca Del Aire is a screamo band from Chile.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Subir+En+Busca+Del+Aire/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/baa4973db72a4d4c806a58b350414763.jpg
+  width: 700
+  height: 525
+  page: https://www.last.fm/music/Subir+En+Busca+Del+Aire
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3160799
+releases:
+- title: Subir en busca del aire
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/1ZF-fpWZrUz4g7RMj_gaF0uDw80UzBac_zGh5UW1hv8/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDk4/ODUtMTM2MTM5NDgz/NC05MjIzLmpwZWc.jpeg
+    width: 583
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=w4jpbFo9hxQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: w4jpbFo9hxQ
+  source: https://musicbrainz.org/release-group/69cfcb90-4f6c-4a1c-b37b-dc6a21715cf4
+  with_links: []
+- title: El Eco de Los Pasos
+  type: ep
+  year: 2005
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=1XJhdWJDhAM
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1XJhdWJDhAM
+  source: https://www.discogs.com/release/17155912-Subir-en-Busca-del-Aire-El-Eco-de-Los-Pasos
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Teoría de un Sueño Muerto
+  cover:
+    url: https://i.discogs.com/SDkJA1SAzYN3NwDX3pmSCrzXUm8Q9_lP02PGeALrcv4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTIw/MjEwLTE1MTc3ODI0/ODUtNTI5Mi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=iKU-qojExGo
+    platform: youtube
+    embed:
+      type: youtube
+      video: iKU-qojExGo
+  source: https://musicbrainz.org/release-group/340de119-2372-4243-8219-95dfde582040
+  with_links:
+  - name: Teoría de un Sueño Muerto
+    slug: teoria-de-un-sueno-muerto
+live:
+- title: SUBIR EN BUSCA DEL AIRE | Show reunión Concepcion 2026
+  url: https://www.youtube.com/watch?v=7b3JdwlXars
+  channel: Mingv
+  kind: full_set
+  year: 2026
+  seconds: 2057
+  views: 539
+  embed:
+    type: youtube
+    video: 7b3JdwlXars
+- title: Subir en Busca del Aire - En vivo en Sala Pelctrum, Santiago (18.07.26)
+  url: https://www.youtube.com/watch?v=OCZp8vfRPYQ
+  channel: Cisnes Salvajes
+  kind: full_set
+  year: 2026
+  seconds: 2029
+  views: 518
+  embed:
+    type: youtube
+    video: OCZp8vfRPYQ
+- title: subir en busca del aire | full set audio @ zar studios | 16.05.26 | concepción, chile
+  url: https://www.youtube.com/watch?v=UIEVdq57Zuw
+  channel: tkyu
+  kind: full_set
+  year: 2026
+  seconds: 2085
+  views: 266
+  embed:
+    type: youtube
+    video: UIEVdq57Zuw
+members:
+- name: Mauricio Romero
+  id: discogs:4205471
+  status: current
+  roles:
+  - vocals
+  years: 2003–2006, 2012–2013
+  also:
+  - name: Una Temporada en el Infierno
+    slug: null
+- name: Gustavo Aracena
+  id: discogs:9168160
+  status: current
+  roles:
+  - bass
+  years: 2003–2006, 2012–2013
+  also:
+  - name: Una Temporada en el Infierno
+    slug: null
+- name: Carlos Yévenes Guerra
+  id: discogs:17348608
+  status: current
+  roles:
+  - drums
+  years: 2003–2006
+  also: []
+- name: Valentina Villaroel Ambiado
+  id: discogs:1778562
+  status: current
+  roles:
+  - guitar
+  years: '2003'
+  also:
+  - name: a.hop
+    slug: null
+- name: Gustavo Castro Elgueta
+  id: discogs:17348611
+  status: former
+  roles:
+  - guitar
+  - backing vocals
+  years: 2003–2006, 2012–2013
+  also: []
+- name: Claudio Castro Elgueta
+  id: discogs:17348626
+  status: former
+  roles:
+  - drums
+  - guitar
+  years: 2004–2006, 2012–2013
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3b1fa47a-2db9-47d0-a2c8-cde407aa5210
+- label: Wikipedia
+  url: https://es.wikipedia.org/wiki/Subir_En_Busca_Del_Aire
+- label: Last.fm
+  url: https://www.last.fm/music/Subir+En+Busca+Del+Aire
+- label: Discogs
+  url: https://www.discogs.com/artist/3160799-Subir-En-Busca-Del-Aire

@@ -1,0 +1,251 @@
+name: Kidcrash
+slug: kidcrash
+aka:
+- KIDCRASH
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+- mathy
+- blackened
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Naps (2011)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/801d004964225284d7f0a5296f50e6b6.jpg
+  width: 700
+  height: 467
+  page: https://www.last.fm/music/Kidcrash
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1214021
+releases:
+- title: The Kidcrash
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/ab28a5bd-29ac-4f49-aa3e-e25b9bea7d05/38840425126-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=mtAUszcdTuE
+    platform: youtube
+    embed:
+      type: youtube
+      video: mtAUszcdTuE
+  source: https://musicbrainz.org/release-group/3695c0f3-d969-44b9-92fd-a451b2c2218d
+  with_links: []
+- title: New Ruins
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/3dd13456-73e0-4c49-9408-a760523f9044/36881657524-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_m0skMSwdMeFhwTJLdTZzJbl7FW2klJ37g
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_m0skMSwdMeFhwTJLdTZzJbl7FW2klJ37g
+  source: https://musicbrainz.org/release-group/5d022993-36b2-3cea-97a2-1ddc3c34ec27
+  with_links: []
+- title: I Haven't Had a Date in 4 Years Goldie Hawn...
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/33c6ce96-bc6d-49f4-8de7-5d814d262917/43847346961-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=LIApVV8soQ0
+    platform: youtube
+    embed:
+      type: youtube
+      video: LIApVV8soQ0
+  source: https://musicbrainz.org/release-group/16cda551-ccfd-4117-89e0-2d399860cdf1
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Coffin Dancer
+  cover:
+    url: https://i.discogs.com/sdfBfLDkGE01FVQaKK3kdspkEDaChWyfJ_q7G9r1Pvs/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTAz/ODAtMTY0NjQ1OTI4/Ni0xMjAzLmpwZWc.jpeg
+    width: 600
+    height: 584
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=pM9pbC2nE-o,tVbrvfSkTNE
+    platform: youtube
+    embed:
+      type: youtube
+      video: pM9pbC2nE-o
+      videos:
+      - pM9pbC2nE-o
+      - tVbrvfSkTNE
+  source: https://www.discogs.com/master/633414-Coffin-Dancer-Kidcrash-Coffin-Dancer-Kidcrash
+  with_links:
+  - name: Coffin Dancer
+    slug: null
+- title: Jokes
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0311275015_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/jokes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3038440540
+      track: 2044863353
+  source: https://initrecords.bandcamp.com/album/jokes
+  with_links: []
+- title: Misspellings
+  type: split
+  year: 2007
+  with:
+  - Arse Moreira
+  cover:
+    url: https://coverartarchive.org/release/9cfdf6d2-33ca-469b-80cd-0abf03835386/42823902231-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=W38rGUVlaLk
+    platform: youtube
+    embed:
+      type: youtube
+      video: W38rGUVlaLk
+  source: https://musicbrainz.org/release-group/aad8a3f8-ab6f-475a-8c4d-84e6f49be5de
+  with_links:
+  - name: Arse Moreira
+    slug: arse-moreira
+- title: Heavy Nugs And Heady Chugs
+  type: split
+  year: 2008
+  with:
+  - L'Antietam
+  cover:
+    url: https://coverartarchive.org/release/eed92ab4-5fd2-4dbd-a3b5-1949fac743e8/42344441781-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=wriFyF5Cuck,Cj7ltI4ab_o
+    platform: youtube
+    embed:
+      type: youtube
+      video: wriFyF5Cuck
+      videos:
+      - wriFyF5Cuck
+      - Cj7ltI4ab_o
+  source: https://musicbrainz.org/release-group/755bc02e-3984-4f78-8381-fb438b164042
+  with_links:
+  - name: L'Antietam
+    slug: l-antietam
+- title: Snacks
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3147532462_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/snacks
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2825930217
+      track: 3906423498
+  source: https://initrecords.bandcamp.com/album/snacks
+  with_links: []
+- title: Naps
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0659839791_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/naps
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2030346685
+      track: 2649297271
+  source: https://initrecords.bandcamp.com/album/naps
+  with_links: []
+live: []
+members:
+- name: Kevin Brouse
+  id: discogs:743402
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alex Gaziano
+  id: discogs:743416
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Logs
+    slug: null
+  - name: Dreamdecay
+    slug: null
+  - name: Wild Guess
+    slug: null
+- name: Buster Ross
+  id: discogs:743413
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: John Gee
+  id: discogs:743422
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Carrion Spring
+    slug: carrion-spring
+connected:
+- name: Carrion Spring
+  slug: carrion-spring
+  via:
+  - John Gee
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c37db180-aa3c-4c53-85a2-92644660d2d6
+- label: Last.fm
+  url: https://www.last.fm/music/Kidcrash
+- label: Discogs
+  url: https://www.discogs.com/artist/1214021-Kidcrash

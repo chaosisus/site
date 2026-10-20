@@ -1,0 +1,390 @@
+name: Saetia
+slug: saetia
+aka:
+- SAETIA
+- saetia
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: New York City
+region: New York
+geo:
+  lat: 40.7143
+  lon: -74.006
+formed: 1997
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1997
+  - 1999
+- - 2022
+  - null
+description: Saetia (SAY-shə) is a New York City-based screamo band. While relatively unknown during their initial existence, the band is now seen as one of the most critically lauded bands of the late-1990s screamo scene.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Saetia
+photo:
+  url: https://i.discogs.com/RYgcRen0mn6v8SwHI4Nv3rwa89GdnEKpatO4yUHZI1Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMDc1/MjYtMTUwMDU4Mjgw/OC0yMDI4LmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/1107526-Saetia
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://saetianyc.bandcamp.com
+releases:
+- title: Saetia
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/ae2a32de-4b0a-49f4-a974-4364a125a375/33857844278-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=WCQepi4ZUEs
+    platform: youtube
+    embed:
+      type: youtube
+      video: WCQepi4ZUEs
+  source: https://musicbrainz.org/release-group/444f44f3-be55-3e51-acf0-1e041df85c90
+  with_links: []
+- title: Eronel
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/4xuLIpAN4TNYUVa796MEV9KTv8oT3e9jxbzbSTFH1kk/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDA5/MjAtMTMzOTUxMzUz/NC02Njg1LmpwZWc.jpeg
+    width: 586
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=7HnH2etuGHY
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7HnH2etuGHY
+  source: https://musicbrainz.org/release-group/78378253-d1fd-4696-8b67-bfe6745d52ec
+  with_links: []
+- title: Tendrils
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://i.discogs.com/krCvSBB3tYKA5AXwMucCqSoxHc47sIImsHfc8ANAQ-I/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODIw/OTI5LTE3NDcwNDY2/MDAtNzQ3MS5qcGVn.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=h05w_g8SKow
+    platform: youtube
+    embed:
+      type: youtube
+      video: h05w_g8SKow
+  source: https://musicbrainz.org/release-group/fe9a467b-38bc-4eb4-a81d-bb28da59fd32
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Portraits of Past
+  cover:
+    url: https://coverartarchive.org/release/4575a468-a1c5-43ab-a0db-50821ed049d4/45053047325-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=q2qxhYoKTfo
+    platform: youtube
+    embed:
+      type: youtube
+      video: q2qxhYoKTfo
+  source: https://musicbrainz.org/release-group/7eb7c568-1104-473d-86fa-a0a2d4ba03b3
+  with_links:
+  - name: Portraits of Past
+    slug: portraits-of-past
+live:
+- title: 'Saetia - Full Live Set: May, ''97 on Crucial Chaos (1st show)'
+  url: https://www.youtube.com/watch?v=UPIY_pRn0hk
+  channel: lanvids
+  kind: full_set
+  year: 1997
+  seconds: 1518
+  views: 62792
+  embed:
+    type: youtube
+    video: UPIY_pRn0hk
+- title: 'Saetia - Full Live Set: 6/7/97 NYC, NY at ABC no Rio'
+  url: https://www.youtube.com/watch?v=AGz7R7j9oFk
+  channel: lanvids
+  kind: full_set
+  year: 1997
+  seconds: 978
+  views: 25106
+  embed:
+    type: youtube
+    video: AGz7R7j9oFk
+- title: '[hate5six] Saetia - October 05, 2025 (Punks For Palestine 2025)'
+  url: https://www.youtube.com/watch?v=EgEAkHmmq7Y
+  channel: hate5six
+  kind: full_set
+  year: 2025
+  seconds: 2449
+  views: 10069
+  embed:
+    type: youtube
+    video: EgEAkHmmq7Y
+- title: SAETIA - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=M8QJe_XWb-0
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 3733
+  views: 3681
+  embed:
+    type: youtube
+    video: M8QJe_XWb-0
+- title: Saetia - Live - June 22nd 2024 - Full Set -
+  url: https://www.youtube.com/watch?v=U1_MDEEPphs
+  channel: Montana Media
+  kind: full_set
+  year: 2024
+  seconds: 3544
+  views: 3690
+  embed:
+    type: youtube
+    video: U1_MDEEPphs
+- title: Saetia | Live at @ABC-NO-RIO L.E.S. NYC (1997)
+  url: https://www.youtube.com/watch?v=52OhXld2bxs
+  channel: Tomás Nada
+  kind: full_set
+  year: 1997
+  seconds: 1055
+  views: 1426
+  embed:
+    type: youtube
+    video: 52OhXld2bxs
+members:
+- name: Billy Werner
+  id: discogs:1107517
+  status: current
+  roles:
+  - vocals
+  years: 1997–1999, 2022–present
+  also:
+  - name: Hot Cross
+    slug: null
+- name: Adam Marino
+  id: discogs:1038122
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 1997–1999, 2022–present
+  also:
+  - name: Instruction
+    slug: null
+  - name: Errortype:Eleven
+    slug: null
+  - name: Fires
+    slug: null
+- name: Colin Bartoldus
+  id: discogs:1107525
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: 1997–1999, 2022–present
+  also:
+  - name: The Fiction
+    slug: null
+- name: Steve Roche
+  id: discogs:417888
+  status: current
+  roles:
+  - bass
+  - guitar
+  - drums
+  years: 1999, 2022–present
+  also:
+  - name: Off Minor
+    slug: off-minor
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: Books Lie
+    slug: null
+  - name: Yo Man Go!
+    slug: null
+  - name: Amateur Party
+    slug: null
+  - name: Pink Coffins
+    slug: null
+  - name: Bore War
+    slug: null
+  - name: War Emblem
+    slug: null
+  - name: Ordinary Lives
+    slug: null
+  - name: Crossed Keys
+    slug: null
+  - name: None But Equals
+    slug: null
+  - name: Xanax
+    slug: null
+- name: Tom Schlatter
+  id: discogs:294017
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2022–present
+  also:
+  - name: The Assistant
+    slug: the-assistant
+  - name: Metastatic
+    slug: metastatic
+  - name: You and I
+    slug: you-and-i
+  - name: This Ship Will Sink
+    slug: this-ship-will-sink
+  - name: Capacities
+    slug: capacities
+  - name: What of Us
+    slug: what-of-us
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Sevin
+    slug: null
+  - name: Instil
+    slug: null
+- name: Greg Drudy
+  id: discogs:1107516
+  status: former
+  roles:
+  - drums
+  years: 1997–1999
+  also:
+  - name: Interpol
+    slug: null
+  - name: Hot Cross
+    slug: null
+  - name: Versoma
+    slug: null
+- name: Jamie Behar
+  id: discogs:1107524
+  status: former
+  roles:
+  - guitar
+  years: 1997–1999, 2022
+  also:
+  - name: Off Minor
+    slug: off-minor
+  - name: Lytic
+    slug: lytic
+  - name: Coercion
+    slug: null
+  - name: Olde Ghost
+    slug: null
+  - name: Tapeworm
+    slug: null
+  - name: Guns Don't Run
+    slug: null
+  - name: Pembroke
+    slug: null
+- name: Alex Madara
+  id: discogs:1651554
+  status: former
+  roles:
+  - bass
+  years: '1997'
+  also: []
+- name: Matt Smith
+  id: discogs:1107520
+  status: former
+  roles:
+  - bass
+  years: '1999'
+  also:
+  - name: Off Minor
+    slug: off-minor
+  - name: Hot Cross
+    slug: null
+  - name: Total Fucking Destruction
+    slug: null
+connected:
+- name: Off Minor
+  slug: off-minor
+  via:
+  - Steve Roche
+  - Jamie Behar
+  - Matt Smith
+- name: Capacities
+  slug: capacities
+  via:
+  - Tom Schlatter
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Tom Schlatter
+- name: Hundreds of AU
+  slug: hundreds-of-au
+  via:
+  - Tom Schlatter
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Tom Schlatter
+- name: Lytic
+  slug: lytic
+  via:
+  - Jamie Behar
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Tom Schlatter
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Tom Schlatter
+- name: The Assistant
+  slug: the-assistant
+  via:
+  - Tom Schlatter
+- name: This Ship Will Sink
+  slug: this-ship-will-sink
+  via:
+  - Tom Schlatter
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Tom Schlatter
+- name: Yaphet Kotto
+  slug: yaphet-kotto
+  via:
+  - Steve Roche
+- name: You and I
+  slug: you-and-i
+  via:
+  - Tom Schlatter
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/cd4f7c44-9ff3-4660-9f93-170fef83edfd
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Saetia
+- label: Last.fm
+  url: https://www.last.fm/music/Saetia
+- label: Discogs
+  url: https://www.discogs.com/artist/1107526-Saetia
+- label: Bandcamp
+  url: https://saetianyc.bandcamp.com

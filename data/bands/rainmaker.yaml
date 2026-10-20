@@ -1,0 +1,109 @@
+name: Rainmaker
+slug: rainmaker
+aka:
+- RAINMAKER
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Eslöv
+region: null
+geo:
+  lat: 55.8393
+  lon: 13.3039
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: Screamo band from Eslöv, Sweden formed in 2012.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3329660-Rainmaker-8
+photo:
+  url: https://i.discogs.com/8WaWT6jFb6gjhn7tGYsGHlRXRGZlfEkxFTgvzfFjOKo/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzMjk2/NjAtMTQ5Njg1OTU5/NS0yNjY5LmpwZWc.jpeg
+  width: 600
+  height: 400
+  page: https://www.discogs.com/artist/3329660-Rainmaker-8
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://rainmakerband.bandcamp.com
+releases:
+- title: Alienation
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1465390863_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk047-rainmaker-alienation-12-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2930741159
+      track: 339152935
+  source: https://dogknightsproductions.bandcamp.com/album/dk047-rainmaker-alienation-12-lp
+  with_links: []
+- title: one more winter
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3765519074_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rainmakerband.bandcamp.com/album/one-more-winter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1019925095
+      track: 513794842
+  source: https://rainmakerband.bandcamp.com/album/one-more-winter
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Øjne
+  cover:
+    url: https://f4.bcbits.com/img/a2146922549_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk075-rainmaker-jne-split-7-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3668838221
+      track: 3828802718
+  source: https://dogknightsproductions.bandcamp.com/album/dk075-rainmaker-jne-split-7-ep
+  with_links:
+  - name: Øjne
+    slug: jne
+live:
+- title: Rainmaker - Full Set @ Liceo Mutante
+  url: https://www.youtube.com/watch?v=MLJsphCrr30
+  channel: Flaco Fláquez
+  kind: full_set
+  year: 2014
+  seconds: 1637
+  views: 414
+  embed:
+    type: youtube
+    video: MLJsphCrr30
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3329660-Rainmaker-8
+- label: Bandcamp
+  url: https://rainmakerband.bandcamp.com

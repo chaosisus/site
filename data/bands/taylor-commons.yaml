@@ -1,0 +1,95 @@
+name: Taylor Commons
+slug: taylor-commons
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Princeton
+region: New Jersey
+geo:
+  lat: 40.3487
+  lon: -74.659
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Skramz duo project out of mercer county.
+description_source:
+  label: Bandcamp
+  url: https://taylorcommons.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0045352116_10.jpg
+  width: 900
+  height: 1200
+  page: https://taylorcommons.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://taylorcommons.bandcamp.com
+releases:
+- title: Taylor Commons
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0785192244_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://taylorcommons.bandcamp.com/album/taylor-commons
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 912293160
+      track: 3935307084
+  source: https://taylorcommons.bandcamp.com/album/taylor-commons
+  with_links: []
+live:
+- title: 2026.07.19 Taylor Commons
+  url: https://www.youtube.com/watch?v=8WXewzUeH3E
+  channel: NJC Monitor
+  kind: full_set
+  year: 2026
+  seconds: 1266
+  views: 5
+  embed:
+    type: youtube
+    video: 8WXewzUeH3E
+- title: 2026.06.21 Taylor Commons
+  url: https://www.youtube.com/watch?v=ucNE3zg8cdc
+  channel: NJC Monitor
+  kind: full_set
+  year: 2026
+  seconds: 727
+  views: 5
+  embed:
+    type: youtube
+    video: ucNE3zg8cdc
+members:
+- name: Nick Vulpi
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Quinn Edwards
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  - synthesizer
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Taylor+Commons
+- label: Bandcamp
+  url: https://taylorcommons.bandcamp.com

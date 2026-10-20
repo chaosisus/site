@@ -1,0 +1,78 @@
+name: Chinbo
+slug: chinbo
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Magenta
+region: null
+geo:
+  lat: 45.4646
+  lon: 8.8845
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Sintesi (2024)'
+periods: null
+description: Post hc from Magenta, Italy
+description_source:
+  label: Bandcamp
+  url: https://chinboposthc.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/619c7a300972cdf5223e27dfa452f893.jpg
+  width: 828
+  height: 828
+  page: https://www.last.fm/music/chinbo
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://chinboposthc.bandcamp.com
+releases:
+- title: Sintesi
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0797754349_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mondotrashorec.bandcamp.com/album/mt-05-chinbo-sintesi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1332285221
+      track: 3838848108
+  source: https://mondotrashorec.bandcamp.com/album/mt-05-chinbo-sintesi
+  with_links: []
+live: []
+members:
+- name: Matteo Bianchi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Davide Borello
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Gilberto Giannacchi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/chinbo
+- label: Bandcamp
+  url: https://chinboposthc.bandcamp.com

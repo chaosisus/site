@@ -1,0 +1,134 @@
+name: Tall Ships Set Sail
+slug: tall-ships-set-sail
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Providence
+region: Rhode Island
+geo:
+  lat: 41.824
+  lon: -71.4128
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: I''d Have Money If I Didn''t Spend it All (2014)'
+periods: null
+description: Tall Ship Set Sail were a 4 piece emo/screamo band from Providence, RI. Throughout their lifespan, they released a 4-way Split with Shizune, Infro, Things Fall Apart and an EP titled I'd Have Money If I Didn't Spend It All before they went on to a new phase with a new band name amitié.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Tall+Ships+Set+Sail/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0f7f59e6e9c58e608bfb830de6823c02.jpg
+  width: 579
+  height: 540
+  page: https://www.last.fm/music/Tall+Ships+Set+Sail
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://tallshipsetsail.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Shizune
+  - Infro
+  - Things Fall Apart
+  cover:
+    url: https://f4.bcbits.com/img/a0376693161_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tallshipsetsail.bandcamp.com/album/split-w-shizune-infro-things-fall-apart
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2642539503
+      track: 3848228326
+  source: https://tallshipsetsail.bandcamp.com/album/split-w-shizune-infro-things-fall-apart
+  with_links:
+  - name: Shizune
+    slug: shizune
+  - name: Infro
+    slug: null
+  - name: Things Fall Apart
+    slug: null
+- title: I'd Have Money If I Didn't Spend it All
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3617025511_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tallshipsetsail.bandcamp.com/album/id-have-money-if-i-didnt-spend-it-all
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3142312886
+      track: 3283059168
+  source: https://tallshipsetsail.bandcamp.com/album/id-have-money-if-i-didnt-spend-it-all
+  with_links: []
+live:
+- title: Tall Ships Set Sail at the Funky Jungle (12/20/12) END OF THE WORLD
+  url: https://www.youtube.com/watch?v=8VX_rN-zSoA
+  channel: josh cormier
+  kind: full_set
+  year: 2012
+  seconds: 852
+  views: 148
+  embed:
+    type: youtube
+    video: 8VX_rN-zSoA
+members:
+- name: Matthew Morales
+  id: discogs:5765427
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Terror Eyes
+    slug: terror-eyes
+  - name: Agapé
+    slug: agape
+  - name: A Mola Mola
+    slug: a-mola-mola
+  - name: Worst Days
+    slug: worst-days
+  - name: Amitié
+    slug: amitie
+connected:
+- name: A Mola Mola
+  slug: a-mola-mola
+  via:
+  - Matthew Morales
+- name: Agapé
+  slug: agape
+  via:
+  - Matthew Morales
+- name: Amitié
+  slug: amitie
+  via:
+  - Matthew Morales
+- name: Terror Eyes
+  slug: terror-eyes
+  via:
+  - Matthew Morales
+- name: Worst Days
+  slug: worst-days
+  via:
+  - Matthew Morales
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Tall+Ships+Set+Sail
+- label: Discogs
+  url: https://www.discogs.com/artist/3973570-Tall-Ships-Set-Sail
+- label: Bandcamp
+  url: https://tallshipsetsail.bandcamp.com

@@ -1,0 +1,423 @@
+name: Loma Prieta
+slug: loma-prieta
+aka:
+- loma prieta
+genres:
+- screamo
+- emoviolence
+tags:
+- powerviolence
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: San Francisco
+region: California
+geo:
+  lat: 37.7749
+  lon: -122.4194
+formed: 2005
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2005
+  - null
+description: Loma Prieta (translates to "Dark Hill" from Spanish) is an American hardcore punk band that formed in 2005. The group is based in San Francisco, California and derived their name from the 1989 Loma Prieta earthquake. Loma Prieta has toured the US, Mexico, Canada, Europe and Japan. They share members with Punch. Their often dark and emotionally charged music blends a range of styles, most prominently screamo and powerviolence. In June 2011, Loma Prieta recorded music for their fourth studio album with Jack Shirley.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Loma_Prieta_%28band%29
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Loma_Prieta.jpg/1280px-Loma_Prieta.jpg
+  width: 1200
+  height: 800
+  page: https://commons.wikimedia.org/wiki/File:Loma_Prieta.jpg
+  credit: Bene Riobó
+  license: CC BY-SA 3.0
+links:
+- label: bandcamp
+  url: https://lomaprietaband.bandcamp.com
+releases:
+- title: Our LP Is Your
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3936291508_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://inkblotrecords.bandcamp.com/album/ibr-002-loma-prieta-our-lp-is-your-ep-cdep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 906295161
+      track: 564746168
+  source: https://inkblotrecords.bandcamp.com/album/ibr-002-loma-prieta-our-lp-is-your-ep-cdep
+  with_links: []
+- title: Matrimony
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/5643c4ac-130b-425c-9eba-999c6ad52f29/36060092855-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=Ap3CpSp0d3U
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ap3CpSp0d3U
+  source: https://musicbrainz.org/release-group/8646e959-6ee6-4ddd-b952-68dbb09de11b
+  with_links: []
+- title: Last City
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1993732770_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://roklokrecords.bandcamp.com/album/last-city
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1730845710
+      track: 1922555774
+  source: https://roklokrecords.bandcamp.com/album/last-city
+  with_links: []
+- title: Dark Mountain
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/8ab94d0c-6bf2-4578-9d6f-8344b1f3772a/22075624073-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=ew8nPHq_wA8
+    platform: youtube
+    embed:
+      type: youtube
+      video: ew8nPHq_wA8
+  source: https://musicbrainz.org/release-group/931324c2-e111-47b8-a757-0b2139942618
+  with_links: []
+- title: Life/Less
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/6e7ede29-226f-4b43-aa0e-eeb3d520b52d/34711634738-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=xqUEczXoL1g
+    platform: youtube
+    embed:
+      type: youtube
+      video: xqUEczXoL1g
+  source: https://musicbrainz.org/release-group/4399ce5c-cc8a-47cc-a21a-f2026b8c7f1b
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Punch
+  cover:
+    url: https://coverartarchive.org/release/d2f252a4-f5a2-4d13-abb2-026b5a4ce6e9/36060096068-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=2NTPaYIqIcY
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2NTPaYIqIcY
+  source: https://musicbrainz.org/release-group/4840ac54-96bc-4872-b0fb-982c6931d2d2
+  with_links:
+  - name: Punch
+    slug: null
+- title: I.V.
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0130747856_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lomaprietaband.bandcamp.com/album/i-v
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 444545088
+      track: 3589653926
+  source: https://lomaprietaband.bandcamp.com/album/i-v
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Raein
+  cover:
+    url: https://f4.bcbits.com/img/a2389263965_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lomaprietaband.bandcamp.com/album/loma-prieta-raein-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3498396654
+      track: 4163410921
+  source: https://lomaprietaband.bandcamp.com/album/loma-prieta-raein-split
+  with_links:
+  - name: Raein
+    slug: raein
+- title: Love
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://i.discogs.com/EtLMilcXZFRStYu039LiQ7TC_krp7eIGC1QuhQeq87U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMzAw/NTctMTQzOTA1MjYz/MS0xOTkwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=KxDjNKwg-Hw
+    platform: youtube
+    embed:
+      type: youtube
+      video: KxDjNKwg-Hw
+  source: https://www.discogs.com/release/7330057-Loma-Prieta-Love
+  with_links: []
+- title: Self Portrait
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1468573006_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lomaprietaband.bandcamp.com/album/self-portrait
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 618448284
+      track: 4224901825
+  source: https://lomaprietaband.bandcamp.com/album/self-portrait
+  with_links: []
+- title: Continuum B/W Fate
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/20734eb4-cc7d-4805-8eed-8f6291033957/33193721253-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=-m2173-KWAo,U7eBtap2ReM
+    platform: youtube
+    embed:
+      type: youtube
+      video: -m2173-KWAo
+      videos:
+      - -m2173-KWAo
+      - U7eBtap2ReM
+  source: https://musicbrainz.org/release-group/4e295de8-8b62-470c-9198-176fed13a880
+  with_links: []
+- title: Last
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0565491199_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lomaprietaband.bandcamp.com/album/last
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2028262591
+      track: 504583159
+  source: https://lomaprietaband.bandcamp.com/album/last
+  with_links: []
+live:
+- title: Loma Prieta @ Moscow 2013/09/03
+  url: https://www.youtube.com/watch?v=ps3sEEpHCis
+  channel: Nervous Video
+  kind: full_set
+  year: 2013
+  seconds: 1822
+  views: 22921
+  embed:
+    type: youtube
+    video: ps3sEEpHCis
+- title: '[hate5six] Loma Prieta - April 13, 2012'
+  url: https://www.youtube.com/watch?v=hUpci6vaT-E
+  channel: hate5six
+  kind: full_set
+  year: 2012
+  seconds: 1826
+  views: 9190
+  embed:
+    type: youtube
+    video: hUpci6vaT-E
+- title: Loma Prieta FULL SET (Live Luigi's Fungarden 10.17.10)
+  url: https://www.youtube.com/watch?v=RBet_qoagQA
+  channel: Cavis Tapes
+  kind: full_set
+  year: 2010
+  seconds: 867
+  views: 10502
+  embed:
+    type: youtube
+    video: RBet_qoagQA
+- title: 'Loma Prieta - Full Set: Live at Milkboy (7.8.23)'
+  url: https://www.youtube.com/watch?v=bNRTKueVkl4
+  channel: Cemetery Tapes
+  kind: full_set
+  year: 2023
+  seconds: 2438
+  views: 4472
+  embed:
+    type: youtube
+    video: bNRTKueVkl4
+- title: LOMA PRIETA - New Friends Fest 2022
+  url: https://www.youtube.com/watch?v=D1ajmhOmnMU
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2022
+  seconds: 2609
+  views: 2764
+  embed:
+    type: youtube
+    video: D1ajmhOmnMU
+- title: Loma Prieta - [FULL SET] LIVE @ Epic Problem (Tampa, FL)
+  url: https://www.youtube.com/watch?v=RsPmuz5bfCY
+  channel: Costello Films
+  kind: full_set
+  year: 2013
+  seconds: 1909
+  views: 4661
+  embed:
+    type: youtube
+    video: RsPmuz5bfCY
+members:
+- name: Sean Leary
+  id: discogs:2014543
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2005–present
+  also:
+  - name: Jeromes Dream
+    slug: jeromes-dream
+  - name: Beau Navire
+    slug: beau-navire
+  - name: Elle
+    slug: elle
+  - name: Stormlight
+    slug: stormlight
+  - name: Mare Island
+    slug: null
+- name: Valeriano Saucedo
+  id: discogs:2313553
+  status: current
+  roles:
+  - drums
+  years: 2005–present
+  also:
+  - name: Punch
+    slug: null
+  - name: Living Eyes
+    slug: null
+  - name: XTRMST
+    slug: null
+  - name: Ex Youth
+    slug: null
+- name: Brian Kanagaki
+  id: discogs:2313554
+  status: current
+  roles:
+  - backing vocals
+  - bass
+  - guitar
+  years: 2008–present
+  also:
+  - name: Punch
+    slug: null
+- name: James Siboni
+  id: discogs:2576156
+  status: current
+  roles:
+  - bass
+  years: 2014–present
+  also:
+  - name: Bane
+    slug: null
+  - name: Casey Jones
+    slug: null
+- name: David Fung
+  id: discogs:4447451
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: 2005–2007
+  also:
+  - name: Get Get Go
+    slug: null
+- name: Derrick Chao
+  id: discogs:5361426
+  status: former
+  roles:
+  - guitar
+  years: 2005–2009
+  also:
+  - name: Mare Island
+    slug: null
+- name: Jake Spek
+  id: discogs:3743056
+  status: former
+  roles:
+  - bass
+  years: 2011–2014
+  also:
+  - name: Lewd Acts
+    slug: null
+  - name: Nervous
+    slug: null
+connected:
+- name: Beau Navire
+  slug: beau-navire
+  via:
+  - Sean Leary
+- name: Elle
+  slug: elle
+  via:
+  - Sean Leary
+- name: Jeromes Dream
+  slug: jeromes-dream
+  via:
+  - Sean Leary
+- name: Stormlight
+  slug: stormlight
+  via:
+  - Sean Leary
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d6d553f5-53d4-4d51-9875-1722b7a4c88c
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Loma_Prieta_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Loma+Prieta
+- label: Discogs
+  url: https://www.discogs.com/artist/1496681-Loma-Prieta
+- label: Bandcamp
+  url: https://lomaprietaband.bandcamp.com

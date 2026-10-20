@@ -1,0 +1,98 @@
+name: What It Felt Like
+slug: what-it-felt-like
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Nu Skramz from Chicago.
+description_source:
+  label: Bandcamp
+  url: https://whatitfeltlike.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0043529967_10.jpg
+  width: 960
+  height: 1200
+  page: https://whatitfeltlike.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://whatitfeltlike.bandcamp.com
+releases:
+- title: Remember...
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2413113996_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://whatitfeltlike.bandcamp.com/album/remember
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1622296695
+      track: 4127774242
+  source: https://whatitfeltlike.bandcamp.com/album/remember
+  with_links: []
+- title: Toluca Lake / Death By A Million Fucks
+  type: split
+  year: 2025
+  with:
+  - illily
+  cover:
+    url: https://f4.bcbits.com/img/a2632743288_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://whatitfeltlike.bandcamp.com/album/toluca-lake-death-by-a-million-fucks
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2062677206
+      track: 3193206089
+  source: https://whatitfeltlike.bandcamp.com/album/toluca-lake-death-by-a-million-fucks
+  with_links:
+  - name: illily
+    slug: null
+- title: And The Great Lakes Split
+  type: split
+  year: 2026
+  with:
+  - The World In Broken Glass
+  cover:
+    url: https://f4.bcbits.com/img/a2570021283_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://whatitfeltlike.bandcamp.com/album/and-the-great-lakes-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4096348283
+      track: 3539612041
+  source: https://whatitfeltlike.bandcamp.com/album/and-the-great-lakes-split
+  with_links:
+  - name: The World In Broken Glass
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/What+It+Felt+Like
+- label: Bandcamp
+  url: https://whatitfeltlike.bandcamp.com

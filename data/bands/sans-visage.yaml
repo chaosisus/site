@@ -1,0 +1,235 @@
+name: Sans Visage
+slug: sans-visage
+aka:
+- SANS VISAGE
+- sans visage
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2013
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2013
+  - null
+description: sans visage is a Japanese post-hardcore/screamo band from Tokyo, Japan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/sans+visage/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ac455e74fb624d99cdfcf2ec64d0dede.jpg
+  width: 640
+  height: 640
+  page: https://www.last.fm/music/sans+visage
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sansvisage.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Careless
+  - Det är därför vi bygger städer
+  cover:
+    url: https://f4.bcbits.com/img/a1594137824_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sansvisage.bandcamp.com/album/split-with-careless-det-r-d-rf-r-vi-bygger-st-der
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1437670930
+      track: 4124761434
+  source: https://sansvisage.bandcamp.com/album/split-with-careless-det-r-d-rf-r-vi-bygger-st-der
+  with_links:
+  - name: Careless
+    slug: careless
+  - name: Det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Blind Girls
+  cover:
+    url: https://f4.bcbits.com/img/a0516841829_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sansvisage.bandcamp.com/album/split-with-blind-girls
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3654162946
+      track: 1287367952
+  source: https://sansvisage.bandcamp.com/album/split-with-blind-girls
+  with_links:
+  - name: Blind Girls
+    slug: blind-girls
+- title: Moments
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4000994325_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk119-sans-visage-moments-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3188290819
+      track: 121159059
+  source: https://dogknightsproductions.bandcamp.com/album/dk119-sans-visage-moments-lp
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Look at moment
+  cover:
+    url: https://f4.bcbits.com/img/a0787231257_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sansvisage.bandcamp.com/album/split-with-look-at-moment
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 238182920
+      track: 3205957190
+  source: https://sansvisage.bandcamp.com/album/split-with-look-at-moment
+  with_links:
+  - name: Look at moment
+    slug: look-at-moment
+- title: drowned / resistance
+  type: split
+  year: 2025
+  with:
+  - drowned
+  - resistance
+  cover:
+    url: https://f4.bcbits.com/img/a3075786471_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk192-sans-visage-drowned-resistance-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1914618234
+      track: 777407938
+  source: https://dogknightsproductions.bandcamp.com/album/dk192-sans-visage-drowned-resistance-ep
+  with_links:
+  - name: drowned
+    slug: null
+  - name: resistance
+    slug: null
+live:
+- title: sans visage live at Guangzhou Sunny Heart
+  url: https://www.youtube.com/watch?v=2qIJysN9rBU
+  channel: South Nerd Film
+  kind: full_set
+  year: 2019
+  seconds: 1166
+  views: 3414
+  embed:
+    type: youtube
+    video: 2qIJysN9rBU
+- title: Sans Visage [ Fullset ] 05.04.19
+  url: https://www.youtube.com/watch?v=KjwNkTAFRyo
+  channel: Hardcore Hope
+  kind: full_set
+  year: 2019
+  seconds: 1520
+  views: 1292
+  embed:
+    type: youtube
+    video: KjwNkTAFRyo
+- title: Sans Visage - Full Set - Feb 19 2017
+  url: https://www.youtube.com/watch?v=0b6uEK8fpiI
+  channel: Kou Nakagawa | Drummer / Gear / Touring
+  kind: full_set
+  year: 2017
+  seconds: 2194
+  views: 685
+  embed:
+    type: youtube
+    video: 0b6uEK8fpiI
+members:
+- name: Yohei Kamiyama
+  id: discogs:5173642
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Gensenkan
+    slug: gensenkan
+- name: Kou Nakagawa
+  id: discogs:5812327
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Hollow Suns
+    slug: null
+  - name: as a sketch pad
+    slug: null
+- name: Koki Higuchi
+  id: discogs:5812330
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Peelingwards
+    slug: null
+  - name: uri gagarn
+    slug: null
+  - name: Yudachi
+    slug: null
+  - name: Nengu
+    slug: null
+  - name: Nougat
+    slug: null
+- name: Kotaro Baba
+  id: discogs:5905224
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Nengu
+    slug: null
+connected:
+- name: Gensenkan
+  slug: gensenkan
+  via:
+  - Yohei Kamiyama
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sans+visage
+- label: Discogs
+  url: https://www.discogs.com/artist/4263491-Sans-Visage
+- label: Bandcamp
+  url: https://sansvisage.bandcamp.com

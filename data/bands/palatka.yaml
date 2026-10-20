@@ -1,0 +1,197 @@
+name: Palatka
+slug: palatka
+aka:
+- PALATKA
+genres:
+- emo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Gainesville
+region: Florida
+geo:
+  lat: 29.6516
+  lon: -82.3248
+formed: 1994
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 1999
+description: Palatka (1994-1999) was a hardcore band formed in Gainesville by five students of the University Of Florida who moved there from other areas of the aforementioned state.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/270815-Palatka
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8ca2b6e35a5619f209876411b989c00c.jpg
+  width: 1080
+  height: 1350
+  page: https://www.last.fm/music/Palatka/+images/8ca2b6e35a5619f209876411b989c00c
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://palatka.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - AssholeParade
+  cover:
+    url: https://f4.bcbits.com/img/a3471678555_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://palatka.bandcamp.com/album/palatka-assholeparade-split-palatka-side
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2799941676
+      track: 3878065974
+  source: https://palatka.bandcamp.com/album/palatka-assholeparade-split-palatka-side
+  with_links:
+  - name: AssholeParade
+    slug: null
+- title: End of Irony
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0005390649_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://palatka.bandcamp.com/album/end-of-irony
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 932491903
+      track: 363627806
+  source: https://palatka.bandcamp.com/album/end-of-irony
+  with_links: []
+- title: Possessed to Skate
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2005968543_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://palatka.bandcamp.com/album/possessed-to-skate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1498880481
+      track: 1528556243
+  source: https://palatka.bandcamp.com/album/possessed-to-skate
+  with_links: []
+live: []
+members:
+- name: Mike Taylor
+  id: discogs:2430175
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: True Feedback Story
+    slug: null
+  - name: Halo Perfecto
+    slug: null
+  - name: The Kelley Affair
+    slug: null
+  - name: The K. Shipley
+    slug: null
+  - name: Flaws
+    slug: null
+  - name: Stab That Motherfucker
+    slug: null
+  - name: Young Ruins
+    slug: null
+  - name: Terror Management Band
+    slug: null
+- name: Kurt Burja
+  id: discogs:2470897
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mark Rodriguez
+  id: discogs:2580354
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: TRUE NORTH
+    slug: true-north
+  - name: The Kelley Affair
+    slug: null
+  - name: The K. Shipley
+    slug: null
+  - name: So Pastel
+    slug: null
+  - name: Bitemarks
+    slug: null
+  - name: Gels
+    slug: null
+  - name: LOL Deth
+    slug: null
+  - name: Future Forms
+    slug: null
+- name: Ryan Murphy
+  id: discogs:2580355
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: I Hate Myself
+    slug: i-hate-myself
+  - name: TRUE NORTH
+    slug: true-north
+  - name: Waltz
+    slug: null
+  - name: Hope Springs Eternal
+    slug: null
+  - name: Stressface
+    slug: null
+  - name: The K. Shipley
+    slug: null
+  - name: Deadaires
+    slug: null
+- name: Jason Teisinger
+  id: discogs:2580633
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Kissability
+    slug: null
+  - name: Dead Sea Lords
+    slug: null
+connected:
+- name: TRUE NORTH
+  slug: true-north
+  via:
+  - Mark Rodriguez
+  - Ryan Murphy
+- name: I Hate Myself
+  slug: i-hate-myself
+  via:
+  - Ryan Murphy
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Palatka
+- label: Discogs
+  url: https://www.discogs.com/artist/270815-Palatka
+- label: Bandcamp
+  url: https://palatka.bandcamp.com

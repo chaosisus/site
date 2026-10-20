@@ -1,0 +1,98 @@
+name: Parent(s)
+slug: parent-s
+aka:
+- Parents
+genres:
+- screamo
+tags:
+- emo
+country: New Zealand
+country_code: NZ
+city: Auckland
+region: null
+geo:
+  lat: -36.8485
+  lon: 174.7635
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Great Reward (2016)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0020792082_10.jpg
+  width: 500
+  height: 418
+  page: https://parentsnz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://parentsnz.bandcamp.com
+releases:
+- title: Parents
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3215873484_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parentsnz.bandcamp.com/album/parents
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2511002904
+      track: 3353418511
+  source: https://parentsnz.bandcamp.com/album/parents
+  with_links: []
+- title: Low Life
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0427534827_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parentsnz.bandcamp.com/album/low-life
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3423285160
+      track: 2488426946
+  source: https://parentsnz.bandcamp.com/album/low-life
+  with_links: []
+- title: Great Reward
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0642987523_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parentsnz.bandcamp.com/album/great-reward
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2929231858
+      track: 2821771203
+  source: https://parentsnz.bandcamp.com/album/great-reward
+  with_links: []
+live: []
+members: []
+connected:
+- name: Long Distance Runner
+  slug: long-distance-runner
+  via:
+  - Simon Oswald
+  - Jono Glenday
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Parent(s)
+- label: Bandcamp
+  url: https://parentsnz.bandcamp.com

@@ -1,0 +1,209 @@
+name: Lost Generation, Last Revolution
+slug: lost-generation-last-revolution
+aka:
+- Lost Generation Last Revolution
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+- grind
+country: Russia
+country_code: RU
+city: null
+region: null
+geo: null
+formed: 2011
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0027072373_10.jpg
+  width: 1200
+  height: 800
+  page: https://lglr.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lglr.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Aspergers
+  cover:
+    url: https://f4.bcbits.com/img/a1185215467_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lglr.bandcamp.com/album/split-w-aspergers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1226086117
+      track: 2770773522
+  source: https://lglr.bandcamp.com/album/split-w-aspergers
+  with_links:
+  - name: Aspergers
+    slug: aspergers
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Gendarme
+  cover:
+    url: https://f4.bcbits.com/img/a4113589574_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lglr.bandcamp.com/album/split-w-gendarme
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2434061041
+      track: 4126890980
+  source: https://lglr.bandcamp.com/album/split-w-gendarme
+  with_links:
+  - name: Gendarme
+    slug: null
+- title: Ты Пожалеешь
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0330135124_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadtape.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2737289274
+      track: 2026833103
+  source: https://sadtape.bandcamp.com/album/-
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Ложка Дёгтя
+  - My Aprils
+  cover:
+    url: https://f4.bcbits.com/img/a1476450184_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lglr.bandcamp.com/album/split-w-my-aprils
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4061668764
+      track: 990318291
+  source: https://lglr.bandcamp.com/album/split-w-my-aprils
+  with_links:
+  - name: Ложка Дёгтя
+    slug: null
+  - name: My Aprils
+    slug: null
+live:
+- title: LOST GENERATION, LAST REVOLUTION * live at Fish Fabrique nouvelle  *  11.09.2026
+  url: https://www.youtube.com/watch?v=XLi_U0wzZkI
+  channel: GG Galya movies
+  kind: full_set
+  year: 2026
+  seconds: 1073
+  views: 282
+  embed:
+    type: youtube
+    video: XLi_U0wzZkI
+- title: Lost Generation, Last Revolution@Peaksound (09.12.2023)
+  url: https://www.youtube.com/watch?v=Ummz2y5Yppo
+  channel: Andrew Below
+  kind: full_set
+  year: 2023
+  seconds: 803
+  views: 399
+  embed:
+    type: youtube
+    video: Ummz2y5Yppo
+- title: Lost Generation, Last Revolution in Peak Sound (22.01.2022)
+  url: https://www.youtube.com/watch?v=Y-UlT2eq2bk
+  channel: Andrew Below
+  kind: full_set
+  year: 2022
+  seconds: 1035
+  views: 245
+  embed:
+    type: youtube
+    video: Y-UlT2eq2bk
+- title: Lost Generation , Last Revolution - live  @ Shallow Grave X 30.07.2026
+  url: https://www.youtube.com/watch?v=krCd--aX2lk
+  channel: Pavel Kireev
+  kind: full_set
+  year: 2026
+  seconds: 726
+  views: 143
+  embed:
+    type: youtube
+    video: krCd--aX2lk
+- title: Lost Generation, Last Revolution  *  live at  Linza Loft  *  утерянная тьма  I  *  26.09.2025
+  url: https://www.youtube.com/watch?v=UbCGfyQ0Kog
+  channel: GG Galya movies
+  kind: full_set
+  year: 2025
+  seconds: 882
+  views: 112
+  embed:
+    type: youtube
+    video: UbCGfyQ0Kog
+- title: Lost generation, Last revolution Full live set in@Джао Да 15.04.2023
+  url: https://www.youtube.com/watch?v=4oNX8_lKzkQ
+  channel: Weedy Wizard
+  kind: full_set
+  year: 2023
+  seconds: 811
+  views: 121
+  embed:
+    type: youtube
+    video: 4oNX8_lKzkQ
+members:
+- name: Vsevolod
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Makar
+  id: discogs:3006581
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kirill
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Vitaliy
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2954047-Lost-Generation-Last-Revolution
+- label: Bandcamp
+  url: https://lglr.bandcamp.com

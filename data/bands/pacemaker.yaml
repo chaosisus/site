@@ -1,0 +1,47 @@
+name: pacemaker
+slug: pacemaker
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: New Hampshire
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://xpacemakerx.bandcamp.com
+releases:
+- title: four reasons
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0109515726_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://xpacemakerx.bandcamp.com/album/four-reasons
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4284647090
+      track: 433277582
+  source: https://xpacemakerx.bandcamp.com/album/four-reasons
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://xpacemakerx.bandcamp.com

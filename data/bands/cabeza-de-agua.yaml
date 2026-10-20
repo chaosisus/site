@@ -1,0 +1,99 @@
+name: Cabeza de Agua
+slug: cabeza-de-agua
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Costa Rica
+country_code: CR
+city: San José
+region: null
+geo:
+  lat: 9.9339
+  lon: -84.0849
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Cabeza de Agua (2023)'
+periods: null
+description: Screamo/Post-Hardcore act from San José, Costa Rica.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/13298547-Cabeza-De-Agua
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8b8728294b8fad941b5624ae60745bb5.jpg
+  width: 716
+  height: 716
+  page: https://www.last.fm/music/Cabeza+de+Agua
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cabezadeagua.bandcamp.com
+releases:
+- title: Cabeza de Agua
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3067747156_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cabezadeagua.bandcamp.com/album/cabeza-de-agua
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1088634092
+      track: 2333401866
+  source: https://cabezadeagua.bandcamp.com/album/cabeza-de-agua
+  with_links: []
+live: []
+members:
+- name: Emanuel Mora
+  id: discogs:8842639
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Adiós Cometa
+    slug: null
+  - name: Sereno
+    slug: null
+- name: Diego Cubillo
+  id: discogs:13311804
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: contraflores
+    slug: contraflores
+- name: Mauricio Alvarado
+  id: discogs:14911886
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: contraflores
+    slug: contraflores
+connected:
+- name: contraflores
+  slug: contraflores
+  via:
+  - Diego Cubillo
+  - Mauricio Alvarado
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cabeza+de+Agua
+- label: Discogs
+  url: https://www.discogs.com/artist/13298547-Cabeza-De-Agua
+- label: Bandcamp
+  url: https://cabezadeagua.bandcamp.com

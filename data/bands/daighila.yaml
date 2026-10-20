@@ -1,0 +1,241 @@
+name: daighila
+slug: daighila
+aka:
+- Daighila
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: null
+region: null
+geo: null
+formed: 2001
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: S/T (2022)'
+periods: null
+description: Daighila was formed in 2001. It all started when 5 friends from a small town called Rembau, Duan, Amie, Mudik, Fika and Epit decided to devote their life in the hardcore/punk scene and started to form a band. They recorded their first ever rehearsal tape and gave it to promoters, gig organizers and friends. After that, everything snowballed and they started to extensively play gigs all around Malaysia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/daighila/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6b9751cd2c8c4c3384029c100f7f4ec7.jpg
+  width: 500
+  height: 334
+  page: https://www.last.fm/music/daighila
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://daighila.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - FANZUI XIANGFA
+  cover:
+    url: https://f4.bcbits.com/img/a1786954817_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daighila.bandcamp.com/album/split-w-fanzui-xiangfa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2784833976
+  source: https://daighila.bandcamp.com/album/split-w-fanzui-xiangfa
+  with_links:
+  - name: FANZUI XIANGFA
+    slug: null
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - CIRCUITS
+  cover:
+    url: https://f4.bcbits.com/img/a0527537597_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daighila.bandcamp.com/album/split-w-circuits
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1119207263
+  source: https://daighila.bandcamp.com/album/split-w-circuits
+  with_links:
+  - name: CIRCUITS
+    slug: null
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - GRINDING HALT
+  cover:
+    url: https://f4.bcbits.com/img/a2709757515_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daighila.bandcamp.com/album/split-w-grinding-halt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2408031965
+      track: 2497125070
+  source: https://daighila.bandcamp.com/album/split-w-grinding-halt
+  with_links:
+  - name: GRINDING HALT
+    slug: grinding-halt
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - PAZAHORA
+  cover:
+    url: https://f4.bcbits.com/img/a1838092463_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daighila.bandcamp.com/album/split-w-pazahora
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2597775170
+      track: 1159438844
+  source: https://daighila.bandcamp.com/album/split-w-pazahora
+  with_links:
+  - name: PAZAHORA
+    slug: null
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - THIS IS ATLANTIS
+  cover:
+    url: https://f4.bcbits.com/img/a1028396158_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daighila.bandcamp.com/album/split-w-this-is-atlantis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2376689066
+  source: https://daighila.bandcamp.com/album/split-w-this-is-atlantis
+  with_links:
+  - name: THIS IS ATLANTIS
+    slug: null
+- title: S/T
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0053198208_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daighila.bandcamp.com/album/s-t-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4111127690
+      track: 5548955
+  source: https://daighila.bandcamp.com/album/s-t-lp
+  with_links: []
+live:
+- title: Daighila Live at Tripping Hazard! Volume 2 [Fullset]
+  url: https://www.youtube.com/watch?v=8rqyeBxXNh0
+  channel: Khairin Syafiq
+  kind: full_set
+  year: 2014
+  seconds: 1710
+  views: 4934
+  embed:
+    type: youtube
+    video: 8rqyeBxXNh0
+- title: Daighila live @ Rumah Api - December 28, 2025 [CIRA Vol. 8]
+  url: https://www.youtube.com/watch?v=lupB3fCYRRE
+  channel: Locust Parade
+  kind: full_set
+  year: 2025
+  seconds: 1980
+  views: 943
+  embed:
+    type: youtube
+    video: lupB3fCYRRE
+- title: Daighila live @ Rumah Api - June 30, 2024 [Multicam / Full Set]
+  url: https://www.youtube.com/watch?v=VaGXLzAGIMI
+  channel: Locust Parade
+  kind: full_set
+  year: 2024
+  seconds: 2095
+  views: 1344
+  embed:
+    type: youtube
+    video: VaGXLzAGIMI
+- title: DAIGHILA - live at DrumAsia kl 2024
+  url: https://www.youtube.com/watch?v=LqrScwWM_K4
+  channel: Think B4HD
+  kind: full_set
+  year: 2024
+  seconds: 1158
+  views: 716
+  embed:
+    type: youtube
+    video: LqrScwWM_K4
+- title: DAIGHILA live (fullset) December 2023
+  url: https://www.youtube.com/watch?v=cPJEHljKZRg
+  channel: azfar sepet
+  kind: full_set
+  year: 2023
+  seconds: 1597
+  views: 1460
+  embed:
+    type: youtube
+    video: cPJEHljKZRg
+members:
+- name: Duan
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Amie
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mudik
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Fika
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Epit
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/daighila
+- label: Bandcamp
+  url: https://daighila.bandcamp.com

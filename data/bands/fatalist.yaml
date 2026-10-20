@@ -1,0 +1,94 @@
+name: Fatalist
+slug: fatalist
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Denver
+region: Colorado
+geo:
+  lat: 39.7392
+  lon: -104.9847
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo violence band from Denver, Colorado.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16199731-Fatalist-8
+photo:
+  url: https://i.discogs.com/-oLoSy-KGcE2HxSVj7X5xbCtdNX-oKbp2hgBd6rl9dA/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2MTk5/NzMxLTE3NDg1NTY2/NjctNTM4MS5qcGVn.jpeg
+  width: 600
+  height: 450
+  page: https://www.discogs.com/artist/16199731-Fatalist-8
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://fatalistviolence.bandcamp.com
+releases:
+- title: Fatalist
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0191085562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fatalistviolence.bandcamp.com/album/fatalist
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1847343392
+      track: 3912779721
+  source: https://fatalistviolence.bandcamp.com/album/fatalist
+  with_links: []
+live: []
+members:
+- name: Ian Ancelin
+  id: discogs:7093819
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Product Lust
+    slug: null
+- name: Mathew Meyer
+  id: discogs:16199824
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: athousandangelsandseven
+    slug: null
+- name: Kendrick Lemke
+  id: discogs:16199827
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: athousandangelsandseven
+    slug: null
+- name: Joshua Redmond
+  id: discogs:16199821
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/16199731-Fatalist-8
+- label: Bandcamp
+  url: https://fatalistviolence.bandcamp.com

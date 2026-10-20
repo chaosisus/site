@@ -1,0 +1,149 @@
+name: The Flying Worker!
+slug: the-flying-worker
+aka:
+- The Flying Worker
+genres:
+- screamo
+- emoviolence
+tags: []
+country: France
+country_code: FR
+city: Rennes
+region: null
+geo:
+  lat: 48.1111
+  lon: -1.6743
+formed: 2003
+formed_basis: first_release
+ended: 2004
+status: inactive
+status_basis: source
+periods: null
+description: The Flying Worker were a emo violence band from France who are often compared to Orchid and Reversal of Man. They released a number of 7”s and splits before disbanding.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Flying+Worker!/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ac6e086462e693a4dfe9cab5d668cdba.jpg
+  width: 768
+  height: 459
+  page: https://www.last.fm/music/The+Flying+Worker!/+images/ac6e086462e693a4dfe9cab5d668cdba
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/726121-The-Flying-Worker
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - The Death Of Anna Karina
+  cover:
+    url: https://i.discogs.com/1-Ek_yMVbiP9hMQRQV5nP6jQVc905oR_3xFUcWYVMFY/rs:fit/g:sm/q:90/h:600/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODg0/NjItMTQzMjYzNzU4/MC02MTM1LmpwZWc.jpeg
+    width: 449
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=wmGilC0RKzo
+    platform: youtube
+    embed:
+      type: youtube
+      video: wmGilC0RKzo
+  source: https://www.discogs.com/master/464339-The-Death-Of-Anna-Karina-The-FlyingWorker-The-Death-Of-Anna-Karina-The-FlyingWorker
+  with_links:
+  - name: The Death Of Anna Karina
+    slug: the-death-of-anna-karina
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Seven Feet Four
+  cover:
+    url: https://i.discogs.com/ItCyDHjgrvylzGVIvkVlssT4CK4N05e3iiimpdi7qV8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4NTE3/MS0xMjUxNDYyMDIz/LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=9-1gylC6u9E
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9-1gylC6u9E
+  source: https://www.discogs.com/release/885171-The-Flying-Worker-Seven-Feet-Four-The-Flying-Worker-Seven-Feet-Four
+  with_links:
+  - name: Seven Feet Four
+    slug: null
+- title: The Flying Worker
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/p9WViUraEsT5evOdaXlnZMm7TH_tcvp6PqCvBHgV7SI/rs:fit/g:sm/q:90/h:593/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzYw/MzMtMTQxMjE0MjM4/Ny0yMjcxLmpwZWc.jpeg
+    width: 598
+    height: 593
+  listen:
+    url: https://www.youtube.com/watch?v=2JloT3tJuLc
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2JloT3tJuLc
+  source: https://www.discogs.com/master/387432-The-Flying-Worker-The-Flying-Worker
+  with_links: []
+live: []
+members:
+- name: Hugues Le Corre
+  id: discogs:1466190
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Baron Noir
+    slug: baron-noir
+  - name: 12XU
+    slug: null
+  - name: Veuve SS
+    slug: null
+  - name: Neige Morte
+    slug: null
+  - name: Die Hölle
+    slug: null
+  - name: Dewaere
+    slug: null
+  - name: Meat Shirt
+    slug: null
+- name: Felix
+  id: discogs:1546977
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Thomas
+  id: discogs:1751708
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Passion Armée
+    slug: null
+- name: Yann Le Fur
+  id: discogs:1970339
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kiss The Bottle
+    slug: null
+- name: Manu
+  id: discogs:6314797
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Baron Noir
+  slug: baron-noir
+  via:
+  - Hugues Le Corre
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Flying+Worker!
+- label: Discogs
+  url: https://www.discogs.com/artist/726121-The-Flying-Worker

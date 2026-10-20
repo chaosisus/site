@@ -1,0 +1,88 @@
+name: George Booth
+slug: george-booth
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Newcastle
+region: null
+geo:
+  lat: -32.9295
+  lon: 151.7801
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: I Love Stargazing But I Hate The Winter (2016)'
+periods: null
+description: 4 man skramz band from Newcastle, Australia.
+description_source:
+  label: Bandcamp
+  url: https://georgebooth.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/45d7be69d527133d3ce670108c77f587.jpg
+  width: 960
+  height: 639
+  page: https://www.last.fm/music/George+Booth
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://georgebooth.bandcamp.com
+releases:
+- title: I Love Stargazing But I Hate The Winter
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0067533998_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://georgebooth.bandcamp.com/album/i-love-stargazing-but-i-hate-the-winter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3207181663
+      track: 1741606375
+  source: https://georgebooth.bandcamp.com/album/i-love-stargazing-but-i-hate-the-winter
+  with_links: []
+live: []
+members:
+- name: Jed Kirbyshire
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jack Clark
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dylan Davidson
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Patrick Jensen
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/George+Booth
+- label: Bandcamp
+  url: https://georgebooth.bandcamp.com

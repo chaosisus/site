@@ -1,0 +1,178 @@
+name: closeface
+slug: closeface
+aka:
+- Closeface
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Jacksonville
+region: Florida
+geo:
+  lat: 30.3322
+  lon: -81.6556
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ccf7d51dd80f6d3d2a671c6a790fcde4.jpg
+  width: 1080
+  height: 720
+  page: https://www.last.fm/music/Closeface
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://closefacefl.bandcamp.com
+releases:
+- title: '&i''llbitemytongue'
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1912733179_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://closefacefl.bandcamp.com/album/illbitemytongue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 801747204
+      track: 4217399959
+  source: https://closefacefl.bandcamp.com/album/illbitemytongue
+  with_links: []
+- title: House Split
+  type: split
+  year: 2025
+  with:
+  - trust.
+  cover:
+    url: https://f4.bcbits.com/img/a3784772535_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://closefacefl.bandcamp.com/album/house-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 595652264
+      track: 1515894105
+  source: https://closefacefl.bandcamp.com/album/house-split
+  with_links:
+  - name: trust.
+    slug: null
+live:
+- title: CLOSEFACE LIVE AT THE NEST | JANUARY 9, 2025 | ST. PETERSBURG, FL | SHOT ON Hi8
+  url: https://www.youtube.com/watch?v=WWaiGlnP3ew
+  channel: Playbck Video Archive
+  kind: full_set
+  year: 2025
+  seconds: 1571
+  views: 574
+  embed:
+    type: youtube
+    video: WWaiGlnP3ew
+- title: CLOSEFACE LIVE AT DA HOUSE | MAY 16, 2025 | ORLANDO, FL | SHOT ON MiniDV & Hi8
+  url: https://www.youtube.com/watch?v=n067Qd3KdlU
+  channel: Playbck Video Archive
+  kind: full_set
+  year: 2025
+  seconds: 930
+  views: 182
+  embed:
+    type: youtube
+    video: n067Qd3KdlU
+- title: closeface at the Nest (St. Pete, FL, 1/9/24)
+  url: https://www.youtube.com/watch?v=nF9DvD8zCLc
+  channel: closeface
+  kind: full_set
+  year: 2024
+  seconds: 1586
+  views: 136
+  embed:
+    type: youtube
+    video: nF9DvD8zCLc
+- title: closeface - Live at Arte Tattoo 2nd Location (Full Set) 04-05-2025
+  url: https://www.youtube.com/watch?v=LbK8Dh3Ah-A
+  channel: Toxic Stoke Collective
+  kind: full_set
+  year: 2025
+  seconds: 1538
+  views: 102
+  embed:
+    type: youtube
+    video: LbK8Dh3Ah-A
+- title: Closeface Live in Greenville SC
+  url: https://www.youtube.com/watch?v=Tomgn4KMjPw
+  channel: coolcat2516
+  kind: full_set
+  year: 2025
+  seconds: 1273
+  views: 73
+  embed:
+    type: youtube
+    video: Tomgn4KMjPw
+- title: Closeface on May 14, 2024 at How Bazar, Gainesville, FL
+  url: https://www.youtube.com/watch?v=-3TMIaPMWlM
+  channel: Andrew Chadwick Archives
+  kind: full_set
+  year: 2024
+  seconds: 1602
+  views: 164
+  embed:
+    type: youtube
+    video: -3TMIaPMWlM
+members:
+- name: Jay Webster
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Mal Allen
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Gabe Peralta
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Byron Nelson
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Vera Vandenbord
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Joey Eltzroth
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8d268d90-bc97-430a-8ec9-6da140f72e59
+- label: Last.fm
+  url: https://www.last.fm/music/Closeface
+- label: Discogs
+  url: https://www.discogs.com/artist/16922317-closeface
+- label: Bandcamp
+  url: https://closefacefl.bandcamp.com

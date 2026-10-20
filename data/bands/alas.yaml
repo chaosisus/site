@@ -1,0 +1,249 @@
+name: Alas
+slug: alas
+aka:
+- ALAS
+- alas
+genres:
+- screamo
+tags: []
+country: Finland
+country_code: FI
+city: Jyväskylä
+region: null
+geo:
+  lat: 62.2415
+  lon: 25.7209
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2020
+  - null
+description: Alas is a screamo band from Finland, formed in 2020. All songs on EP are written by Oula Maaranen and Ruben Mustonen. Recorded, mixed and mastered by Oula Maaranen.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Alas/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0021244264_10.jpg
+  width: 1200
+  height: 800
+  page: https://alasyhtye.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://alasyhtye.bandcamp.com
+releases:
+- title: Alas
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0863253987_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voiceoftheunheard.bandcamp.com/album/votu057-alas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1164782671
+      track: 1778774603
+  source: https://voiceoftheunheard.bandcamp.com/album/votu057-alas
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - To Be Gentle
+  - Armywives
+  - Mirin Bide
+  cover:
+    url: https://f4.bcbits.com/img/a1402631128_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alasyhtye.bandcamp.com/album/alas-to-be-gentle-armywives-mirin-bide-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3307625710
+      track: 4157094690
+  source: https://alasyhtye.bandcamp.com/album/alas-to-be-gentle-armywives-mirin-bide-split
+  with_links:
+  - name: To Be Gentle
+    slug: to-be-gentle
+  - name: Armywives
+    slug: armywives
+  - name: Mirin Bide
+    slug: mirin-bide
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Claire Voyancé
+  cover:
+    url: https://f4.bcbits.com/img/a2538980251_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alasyhtye.bandcamp.com/album/alas-claire-voyanc-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3798134293
+      track: 466742878
+  source: https://alasyhtye.bandcamp.com/album/alas-claire-voyanc-split
+  with_links:
+  - name: Claire Voyancé
+    slug: null
+- title: Uusi Vuosi
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4028290931_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voiceoftheunheard.bandcamp.com/album/votu063-uusi-vuosi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 793829123
+      track: 2440238387
+  source: https://voiceoftheunheard.bandcamp.com/album/votu063-uusi-vuosi
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Maremarcio
+  cover:
+    url: https://f4.bcbits.com/img/a0038499713_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alasyhtye.bandcamp.com/album/alas-maremarcio-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4278640829
+      track: 259839405
+  source: https://alasyhtye.bandcamp.com/album/alas-maremarcio-split
+  with_links:
+  - name: Maremarcio
+    slug: maremarcio
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Karnabahar
+  cover:
+    url: https://f4.bcbits.com/img/a2107521560_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://khyarecords.bandcamp.com/album/split-6
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 565992627
+      track: 2009895352
+  source: https://khyarecords.bandcamp.com/album/split-6
+  with_links:
+  - name: Karnabahar
+    slug: karnabahar
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - moshimoshi
+  cover:
+    url: https://f4.bcbits.com/img/a1968871335_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alasyhtye.bandcamp.com/album/moshimoshi-alas-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3064331642
+      track: 3065300508
+  source: https://alasyhtye.bandcamp.com/album/moshimoshi-alas-split-ep
+  with_links:
+  - name: moshimoshi
+    slug: null
+- title: Anatomia
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1060056437_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alasyhtye.bandcamp.com/album/anatomia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2010381013
+      track: 545856108
+  source: https://alasyhtye.bandcamp.com/album/anatomia
+  with_links: []
+live:
+- title: Alas! - Live @ Zengőkert
+  url: https://www.youtube.com/watch?v=Yq3SjL-am_8
+  channel: Alas!
+  kind: full_set
+  year: 2023
+  seconds: 3027
+  views: 2994
+  embed:
+    type: youtube
+    video: Yq3SjL-am_8
+- title: Alas - Violetti (live at Kenneli DIY)
+  url: https://www.youtube.com/watch?v=nK1vcru2BrA
+  channel: Alas Band
+  kind: live_song
+  year: 2022
+  seconds: 170
+  views: 318
+  embed:
+    type: youtube
+    video: nK1vcru2BrA
+members:
+- name: Ruben
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Oula
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ville
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jaakko
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://alasyhtye.bandcamp.com

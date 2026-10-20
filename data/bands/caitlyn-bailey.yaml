@@ -1,0 +1,112 @@
+name: Caitlyn Bailey
+slug: caitlyn-bailey
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- chaotic
+country: Philippines
+country_code: PH
+city: Davao City
+region: Davao (Region XI)
+geo:
+  lat: 7.0731
+  lon: 125.6128
+formed: 2007
+formed_basis: source
+ended: 2011
+status: inactive
+status_basis: source
+periods:
+- - 2007
+  - 2011
+description: Caitlyn Bailey was a chaotic hardcore band from Davao City, Philippines. They were active from 2006 to 2011, before regrouping in 2014 and splitting once again a year later.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Caitlyn+Bailey/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9662907e385c481eafae2333b1f01591.jpg
+  width: 1000
+  height: 666
+  page: https://www.last.fm/music/Caitlyn+Bailey
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://caitlynbailey.bandcamp.com
+releases:
+- title: Fuego!
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2904242563_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caitlynbailey.bandcamp.com/album/fuego
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 963841503
+      track: 1680258025
+  source: https://caitlynbailey.bandcamp.com/album/fuego
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Lizards Have Personalities
+  - Orion Pax
+  - Viceversa
+  cover:
+    url: https://f4.bcbits.com/img/a3359848622_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caitlynbailey.bandcamp.com/album/caitlyn-bailey-lizards-have-personalities-orion-pax-viceversa-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3610441326
+      track: 583945275
+  source: https://caitlynbailey.bandcamp.com/album/caitlyn-bailey-lizards-have-personalities-orion-pax-viceversa-split
+  with_links:
+  - name: Lizards Have Personalities
+    slug: null
+  - name: Orion Pax
+    slug: null
+  - name: Viceversa
+    slug: null
+live:
+- title: Caitlyn Bailey - Full Set (2010)
+  url: https://www.youtube.com/watch?v=SH3EELIJNW0
+  channel: F Maria Regalado
+  kind: full_set
+  year: 2010
+  seconds: 1255
+  views: 374
+  embed:
+    type: youtube
+    video: SH3EELIJNW0
+members:
+- name: Francis Maria Regalado
+  id: discogs:7453254
+  status: current
+  roles:
+  - vocals
+  - electronics
+  years: null
+  also:
+  - name: Mount Analogue
+    slug: null
+  - name: Beast Jesus
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Caitlyn+Bailey
+- label: Discogs
+  url: https://www.discogs.com/artist/2913413-Caitlyn-Bailey
+- label: Bandcamp
+  url: https://caitlynbailey.bandcamp.com

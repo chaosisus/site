@@ -1,0 +1,200 @@
+name: Callow
+slug: callow
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2012
+formed_basis: source
+ended: 2016
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2016
+description: Callow was a hardcore punk band from Philadelphia, Pennsylvania that existed from 2012 to 2016. During their time as a band, they released an EP on cassette entitled Disappear Here and a split 7" with Jungbluth from Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Callow/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003524283_10.jpg
+  width: 480
+  height: 480
+  page: https://wearecallow.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wearecallow.bandcamp.com
+releases:
+- title: Disappear Here
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0017277270_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://itsatraprecords.bandcamp.com/album/disappear-here
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 544694213
+      track: 2572028762
+  source: https://itsatraprecords.bandcamp.com/album/disappear-here
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Jungbluth
+  cover:
+    url: https://i.discogs.com/hL0XB8r4PDj1WP8GKYSb5iNahx2_cOec4cN-Vrr7ebA/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTc0/NDYtMTM5Mzg1NzI0/NS00NTU4LmpwZWc.jpeg
+    width: 600
+    height: 588
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=eAANDMDqMt0,erifa2FrZZ0,_eg2ealBPi8,Hsv3j6LdS0A
+    platform: youtube
+    embed:
+      type: youtube
+      video: eAANDMDqMt0
+      videos:
+      - eAANDMDqMt0
+      - erifa2FrZZ0
+      - _eg2ealBPi8
+      - Hsv3j6LdS0A
+  source: https://www.discogs.com/master/660415-Callow-2-Jungbluth-Callow-Jungbluth-Split
+  with_links:
+  - name: Jungbluth
+    slug: jungbluth
+live: []
+members:
+- name: Zach Weeks
+  id: discogs:2803105
+  status: current
+  roles:
+  - backing vocals
+  - drums
+  years: null
+  also:
+  - name: Lovechild
+    slug: null
+  - name: Cerce
+    slug: null
+  - name: Terminal Crisis
+    slug: null
+  - name: Featherweight
+    slug: null
+  - name: Animal Flag
+    slug: null
+  - name: Burglary Years
+    slug: null
+- name: Tim Altieri
+  id: discogs:3079527
+  status: current
+  roles:
+  - backing vocals
+  - bass
+  - guitar
+  years: null
+  also:
+  - name: Lovechild
+    slug: null
+  - name: Cerce
+    slug: null
+  - name: Featherweight
+    slug: null
+  - name: Dying
+    slug: null
+- name: Anthony Perillo
+  id: discogs:3568901
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: John Sepa
+  id: discogs:3568931
+  status: current
+  roles:
+  - backing vocals
+  - drums
+  years: null
+  also:
+  - name: Congenital Death
+    slug: null
+  - name: Grower
+    slug: null
+  - name: Bea$ters
+    slug: null
+  - name: Total Invasion
+    slug: null
+- name: Dave Zisser
+  id: discogs:3719333
+  status: current
+  roles:
+  - backing vocals
+  - bass
+  years: null
+  also:
+  - name: Grower
+    slug: null
+- name: Mike Van Buren
+  id: discogs:1646527
+  status: former
+  roles:
+  - backing vocals
+  years: null
+  also:
+  - name: Ken Burns
+    slug: ken-burns
+  - name: Lessener
+    slug: lessener
+  - name: Nya Städer
+    slug: nya-stader
+  - name: The Saddest Landscape
+    slug: null
+  - name: Districts
+    slug: null
+  - name: Caffeine Patch
+    slug: null
+- name: Michael J. Walsh
+  id: discogs:4872091
+  status: former
+  roles:
+  - backing vocals
+  - drums
+  years: null
+  also:
+  - name: Caffeine
+    slug: null
+  - name: Grower
+    slug: null
+  - name: Chemical Fix
+    slug: null
+connected:
+- name: Ken Burns
+  slug: ken-burns
+  via:
+  - Mike Van Buren
+- name: Lessener
+  slug: lessener
+  via:
+  - Mike Van Buren
+- name: Nya Städer
+  slug: nya-stader
+  via:
+  - Mike Van Buren
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3497965-Callow-2
+- label: Bandcamp
+  url: https://wearecallow.bandcamp.com

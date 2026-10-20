@@ -1,0 +1,495 @@
+name: Letterbombs
+slug: letterbombs
+aka:
+- LETTERBOMBS
+- letterbombs
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Finland
+country_code: FI
+city: null
+region: null
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence band from Finland.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Letterbombs/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2609e8c13ceb6fee33611de369e5ee7d.jpg
+  width: 1170
+  height: 862
+  page: https://www.last.fm/music/Letterbombs
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://letterbombs.bandcamp.com
+releases:
+- title: Burn This Poem After Reading
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2707542964_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/burn-this-poem-after-reading
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1884077956
+      track: 3015474739
+  source: https://tombtreetapes.bandcamp.com/album/burn-this-poem-after-reading
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - portrëit
+  cover:
+    url: https://f4.bcbits.com/img/a1993271396_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/split-with-portr-it
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1584552535
+      track: 3888094811
+  source: https://letterbombs.bandcamp.com/album/split-with-portr-it
+  with_links:
+  - name: portrëit
+    slug: portreit
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - 44.caliberloveletter
+  - mis sueños son de tu adiós
+  cover:
+    url: https://f4.bcbits.com/img/a3267329467_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/3-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 217528010
+      track: 1857303536
+  source: https://larry187.bandcamp.com/album/3-way-split
+  with_links:
+  - name: 44.caliberloveletter
+    slug: 44-caliberloveletter
+  - name: mis sueños son de tu adiós
+    slug: mis-suenos-son-de-tu-adios
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Demersal
+  - Piet Onthel
+  - Vientre
+  cover:
+    url: https://f4.bcbits.com/img/a3838493264_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://witchelmrecords.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 604503942
+      track: 41770409
+  source: https://witchelmrecords.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Demersal
+    slug: demersal
+  - name: Piet Onthel
+    slug: piet-onthel
+  - name: Vientre
+    slug: vientre
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Empatía
+  cover:
+    url: https://f4.bcbits.com/img/a3557429842_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/split-with-empat-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2014403791
+      track: 167816547
+  source: https://letterbombs.bandcamp.com/album/split-with-empat-a
+  with_links:
+  - name: Empatía
+    slug: empatia
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - LÖRI
+  cover:
+    url: https://f4.bcbits.com/img/a1367817004_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adagio830-records.bandcamp.com/album/split-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 459767772
+      track: 2481464624
+  source: https://adagio830-records.bandcamp.com/album/split-4
+  with_links:
+  - name: LÖRI
+    slug: lori
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - In Wolves' Clothing
+  cover:
+    url: https://f4.bcbits.com/img/a0199590925_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/split-with-in-wolves-clothing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2739201075
+      track: 291118638
+  source: https://letterbombs.bandcamp.com/album/split-with-in-wolves-clothing
+  with_links:
+  - name: In Wolves' Clothing
+    slug: in-wolves-clothing
+- title: 4-way split 2
+  type: split
+  year: 2023
+  with:
+  - Alas
+  - Hetta
+  - Apostles of Eris
+  cover:
+    url: https://f4.bcbits.com/img/a0306111368_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/4-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3829489971
+      track: 2716101656
+  source: https://letterbombs.bandcamp.com/album/4-way-split-2
+  with_links:
+  - name: Alas
+    slug: alas
+  - name: Hetta
+    slug: hetta
+  - name: Apostles of Eris
+    slug: apostles-of-eris
+- title: LACK
+  type: split
+  year: 2023
+  with:
+  - Atameo
+  - Coma Regalia
+  - Keratin
+  cover:
+    url: https://f4.bcbits.com/img/a1680646535_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/lack-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 323709621
+      track: 3902434368
+  source: https://letterbombs.bandcamp.com/album/lack-4-way-split
+  with_links:
+  - name: Atameo
+    slug: atameo
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Keratin
+    slug: keratin
+- title: Väkivaltaisesti sinun
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1970465692_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/v-kivaltaisesti-sinun
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2048080305
+      track: 2161137441
+  source: https://tombtreetapes.bandcamp.com/album/v-kivaltaisesti-sinun
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Gil Cerrone
+  cover:
+    url: https://f4.bcbits.com/img/a3918544864_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/split-with-gil-cerrone
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 803707031
+      track: 2794751178
+  source: https://letterbombs.bandcamp.com/album/split-with-gil-cerrone
+  with_links:
+  - name: Gil Cerrone
+    slug: gil-cerrone
+- title: the world is crossed...
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2134259415_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/the-world-is-crossed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1632025827
+      track: 2359365747
+  source: https://shoverec.bandcamp.com/album/the-world-is-crossed
+  with_links: []
+- title: Burial Letter
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4202941956_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/burial-letter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3572633664
+      track: 401476039
+  source: https://letterbombs.bandcamp.com/album/burial-letter
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Claire Voyancé
+  cover:
+    url: https://f4.bcbits.com/img/a2054910488_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/letterbombs-claire-voyanc
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 869963655
+      track: 3479602087
+  source: https://letterbombs.bandcamp.com/album/letterbombs-claire-voyanc
+  with_links:
+  - name: Claire Voyancé
+    slug: null
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - LÖRI
+  cover:
+    url: https://f4.bcbits.com/img/a2663351975_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/split-with-l-ri
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4260369039
+      track: 3355625803
+  source: https://letterbombs.bandcamp.com/album/split-with-l-ri
+  with_links:
+  - name: LÖRI
+    slug: lori
+- title: PALLA
+  type: split
+  year: 2026
+  with:
+  - heaven through violence
+  cover:
+    url: https://f4.bcbits.com/img/a0995301839_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr026-palla
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3665446007
+      track: 3236008434
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr026-palla
+  with_links:
+  - name: heaven through violence
+    slug: heaven-through-violence
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Camelia
+  cover:
+    url: https://f4.bcbits.com/img/a3198968762_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/split-with-camelia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2742964379
+  source: https://letterbombs.bandcamp.com/album/split-with-camelia
+  with_links:
+  - name: Camelia
+    slug: camelia
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Tunkio
+  cover:
+    url: https://f4.bcbits.com/img/a0463477365_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/split-with-tunkio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3098623377
+      track: 1321753835
+  source: https://letterbombs.bandcamp.com/album/split-with-tunkio
+  with_links:
+  - name: Tunkio
+    slug: null
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Återstod
+  cover:
+    url: https://f4.bcbits.com/img/a1991956355_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/split-with-terstod
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2111525336
+  source: https://letterbombs.bandcamp.com/album/split-with-terstod
+  with_links:
+  - name: Återstod
+    slug: aterstod
+live: []
+members:
+- name: Jussi Pohjanen
+  id: discogs:2611943
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Nistikko
+    slug: null
+  - name: Harmer
+    slug: null
+  - name: Temppeliherrat
+    slug: null
+  - name: Cold Hell
+    slug: null
+- name: Roope Palve
+  id: discogs:2907450
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Home Junior
+    slug: null
+  - name: Hävitys
+    slug: null
+  - name: Molemminpuoleinen Varma Tuho
+    slug: null
+  - name: Aaltoja
+    slug: null
+  - name: Frail Petals
+    slug: null
+- name: Eetu Viita
+  id: discogs:3300095
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Piot.
+    slug: piot
+  - name: Nistikko
+    slug: null
+  - name: Qwälen
+    slug: null
+- name: Christopher Livingstone
+  id: discogs:7932531
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Piot.
+    slug: piot
+  - name: Mustasuo
+    slug: null
+connected:
+- name: Piot.
+  slug: piot
+  via:
+  - Eetu Viita
+  - Christopher Livingstone
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Letterbombs
+- label: Discogs
+  url: https://www.discogs.com/artist/9134356-Letterbombs
+- label: Bandcamp
+  url: https://letterbombs.bandcamp.com

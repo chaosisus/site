@@ -1,0 +1,145 @@
+name: John Cota
+slug: john-cota
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Oakland
+region: California
+geo:
+  lat: 37.8044
+  lon: -122.2708
+formed: 2009
+formed_basis: source
+ended: 2013
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2013
+description: John Cota was a band from California.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/John+Cota/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/380eae35492046699b0bdd62b6e8c495.jpg
+  width: 600
+  height: 408
+  page: https://www.last.fm/music/John+Cota
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://johncota.bandcamp.com
+releases:
+- title: '2009'
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2005900868_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://johncota.bandcamp.com/album/2009
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 997289634
+      track: 2120194556
+  source: https://johncota.bandcamp.com/album/2009
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Ten Thousand Leagues
+  cover:
+    url: https://f4.bcbits.com/img/a1767986104_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://johncota.bandcamp.com/album/john-cota-ten-thousand-leagues-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3452989008
+      track: 1041103639
+  source: https://johncota.bandcamp.com/album/john-cota-ten-thousand-leagues-10
+  with_links:
+  - name: Ten Thousand Leagues
+    slug: null
+- title: III
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3034623085_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://johncota.bandcamp.com/album/iii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3391534748
+      track: 1819521579
+  source: https://johncota.bandcamp.com/album/iii
+  with_links: []
+live:
+- title: John Cota (Entire Set at Mama Buzz in Oakland)
+  url: https://www.youtube.com/watch?v=8tY6lGa71KY
+  channel: jhowell710
+  kind: full_set
+  year: 2011
+  seconds: 900
+  views: 867
+  embed:
+    type: youtube
+    video: 8tY6lGa71KY
+members:
+- name: Max Senna
+  id: discogs:3468096
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Unconditional Arms
+    slug: null
+  - name: Facet
+    slug: null
+- name: Conrad Nichols
+  id: discogs:4623576
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Glowing Brain
+    slug: null
+- name: Kyle Yaskovitch
+  id: discogs:4623625
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ryan Berggren
+  id: discogs:4625064
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/John+Cota
+- label: Discogs
+  url: https://www.discogs.com/artist/7668746-John-Cota-3
+- label: Bandcamp
+  url: https://johncota.bandcamp.com

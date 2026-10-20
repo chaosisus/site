@@ -1,0 +1,106 @@
+name: pembe
+slug: pembe
+aka:
+- Pembe
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+- post-hardcore
+country: Turkey
+country_code: TR
+city: Istanbul
+region: null
+geo:
+  lat: 41.0138
+  lon: 28.9497
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Hepimizin Evi (2022)'
+periods: null
+description: Pembe (Turkish for pink) is a screamo band from Istanbul, Turkey.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/PEMBE/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f8bb8d7359ba776dcd6f832f7abeb994.jpg
+  width: 640
+  height: 480
+  page: https://www.last.fm/music/PEMBE
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://pembe-knr.bandcamp.com
+releases:
+- title: Yalnız Hissedersen
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1907960243_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mevzurecords.bandcamp.com/album/yaln-z-hissedersen-mr094
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 196371882
+      track: 853986968
+  source: https://mevzurecords.bandcamp.com/album/yaln-z-hissedersen-mr094
+  with_links: []
+- title: Hepimizin Evi
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1514777959_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nastycutrecords.bandcamp.com/album/hepimizin-evi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2496965505
+      track: 40188229
+  source: https://nastycutrecords.bandcamp.com/album/hepimizin-evi
+  with_links: []
+live:
+- title: pembe - hand2pawfest (Full Set)
+  url: https://www.youtube.com/watch?v=KkEjbSrgxH8
+  channel: pembe
+  kind: full_set
+  year: 2022
+  seconds: 963
+  views: 572
+  embed:
+    type: youtube
+    video: KkEjbSrgxH8
+members:
+- name: fast
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: aggressive
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c3d5327f-5fc4-4178-aa39-2f1d8714c8c9
+- label: Last.fm
+  url: https://www.last.fm/music/PEMBE
+- label: Discogs
+  url: https://www.discogs.com/artist/11241608-Pembe
+- label: Bandcamp
+  url: https://pembe-knr.bandcamp.com

@@ -1,0 +1,193 @@
+name: Keratin
+slug: keratin
+aka:
+- KERATIN
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Australia
+country_code: AU
+city: Melbourne
+region: null
+geo:
+  lat: -37.814
+  lon: 144.9633
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emotional, melodic and cathartic post-hardcore/skramz band from Naarm/Melbourne, Australia.
+description_source:
+  label: Bandcamp
+  url: https://keratin.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0030316806_10.jpg
+  width: 750
+  height: 502
+  page: https://keratin.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://keratin.bandcamp.com
+releases:
+- title: Only Eye
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0686986952_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/only-eye
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2340374900
+      track: 3942060836
+  source: https://tombtreetapes.bandcamp.com/album/only-eye
+  with_links: []
+- title: LACK
+  type: split
+  year: 2023
+  with:
+  - Atameo
+  - Letterbombs
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a1545764004_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://keratin.bandcamp.com/album/lack-four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4121084587
+      track: 3911120505
+  source: https://keratin.bandcamp.com/album/lack-four-way-split
+  with_links:
+  - name: Atameo
+    slug: atameo
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Death & Rebirth
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2158144430_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/death-rebirth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 165291850
+      track: 1476123550
+  source: https://zegemabeachrecords.bandcamp.com/album/death-rebirth
+  with_links: []
+live: []
+members:
+- name: Jasper Hunt
+  id: discogs:2439646
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Septic Surge
+    slug: null
+  - name: Word Of Life Church SS
+    slug: null
+- name: Joshua Strange
+  id: discogs:3640184
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Quiet Steps
+    slug: quiet-steps
+  - name: Gil Cerrone
+    slug: gil-cerrone
+  - name: To The North
+    slug: null
+  - name: Stress Waves
+    slug: null
+  - name: Nature Trails
+    slug: null
+  - name: Make More
+    slug: null
+  - name: Requin
+    slug: null
+  - name: Jazz Tiger
+    slug: null
+  - name: Craning
+    slug: null
+- name: Ned Claridge
+  id: discogs:6707558
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Stockades
+    slug: null
+  - name: Tumour
+    slug: null
+- name: Jesse Tatterson
+  id: discogs:12361498
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Jazz Tiger
+    slug: null
+  - name: Ansieta'
+    slug: null
+- name: Jacob Long
+  id: discogs:12952524
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Jazz Tiger
+    slug: null
+- name: Errol Hoffman
+  id: discogs:3036763
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: To The North
+    slug: null
+  - name: Stress Waves
+    slug: null
+  - name: Make More
+    slug: null
+connected:
+- name: Gil Cerrone
+  slug: gil-cerrone
+  via:
+  - Joshua Strange
+- name: Quiet Steps
+  slug: quiet-steps
+  via:
+  - Joshua Strange
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Keratin
+- label: Discogs
+  url: https://www.discogs.com/artist/16481541-Keratin-2
+- label: Bandcamp
+  url: https://keratin.bandcamp.com

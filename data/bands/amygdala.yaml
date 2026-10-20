@@ -1,0 +1,232 @@
+name: Amygdala
+slug: amygdala
+aka:
+- AMYGDALA
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: San Antonio
+region: Texas
+geo:
+  lat: 29.4241
+  lon: -98.4936
+formed: 2014
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Besitos Para Todos Mis Haters (2022)'
+periods: null
+description: Punk/screamo band from San Antonio, Texas.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Amygdala/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0037359773_10.jpg
+  width: 1200
+  height: 1200
+  page: https://amygdalatx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://amygdalatx.bandcamp.com
+releases:
+- title: The Horror Of Never Being Able To Forget
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3543244669_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amygdalatx.bandcamp.com/album/the-horror-of-never-being-able-to-forget
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2469391828
+      track: 1322857811
+  source: https://amygdalatx.bandcamp.com/album/the-horror-of-never-being-able-to-forget
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Saligia
+  cover:
+    url: https://f4.bcbits.com/img/a2395115984_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amygdalatx.bandcamp.com/album/split-7-with-saligia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 338509811
+      track: 3738185474
+  source: https://amygdalatx.bandcamp.com/album/split-7-with-saligia
+  with_links:
+  - name: Saligia
+    slug: saligia
+- title: Population Control
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1956437191_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deadtankrecords.bandcamp.com/album/population-control
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3421795137
+      track: 2576043284
+  source: https://deadtankrecords.bandcamp.com/album/population-control
+  with_links: []
+- title: Our Voices Will Soar Forever
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3139375020_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amygdalatx.bandcamp.com/album/our-voices-will-soar-forever
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 567499255
+      track: 1641522340
+  source: https://amygdalatx.bandcamp.com/album/our-voices-will-soar-forever
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Listless
+  cover:
+    url: https://coverartarchive.org/release/5fd2553a-2d30-435b-a0b7-fdca73003fe3/41030999244-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=IdhTVjD9hYQ,8UkiuJJyGDQ,XxVtfulSLHk,cCN-6IqTd5c,nHjvBXleO4k
+    platform: youtube
+    embed:
+      type: youtube
+      video: IdhTVjD9hYQ
+      videos:
+      - IdhTVjD9hYQ
+      - 8UkiuJJyGDQ
+      - XxVtfulSLHk
+      - cCN-6IqTd5c
+      - nHjvBXleO4k
+  source: https://musicbrainz.org/release-group/4d971068-0f5c-4d4c-aaf5-768a168a8eea
+  with_links:
+  - name: Listless
+    slug: null
+- title: Besitos Para Todos Mis Haters
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/4dade18f-abe2-4c2f-978a-214fcc8d6df1/41031055318-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=NXsAlMscyHk,CFFsFIMor_w
+    platform: youtube
+  source: https://musicbrainz.org/release-group/e015dbd9-41cb-420e-abf6-16057e3fd82f
+  with_links: []
+live:
+- title: Amygdala on Audiotree Live (Full Session)
+  url: https://www.youtube.com/watch?v=bbxPDMmY1nk
+  channel: Audiotree
+  kind: session
+  year: 2021
+  seconds: 1300
+  views: 6841
+  embed:
+    type: youtube
+    video: bbxPDMmY1nk
+- title: '[hate5six] Amygdala - June 18, 2023'
+  url: https://www.youtube.com/watch?v=gf87FN3VXiQ
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1059
+  views: 1812
+  embed:
+    type: youtube
+    video: gf87FN3VXiQ
+- title: '[hate5six] Amygdala - June 19, 2022'
+  url: https://www.youtube.com/watch?v=4rw559X2ciw
+  channel: hate5six
+  kind: full_set
+  year: 2022
+  seconds: 1356
+  views: 4949
+  embed:
+    type: youtube
+    video: 4rw559X2ciw
+- title: Amygdala - Floricanto | Audiotree Live
+  url: https://www.youtube.com/watch?v=I9DADI_4gN8
+  channel: Audiotree
+  kind: live_song
+  year: 2021
+  seconds: 198
+  views: 2413
+  embed:
+    type: youtube
+    video: I9DADI_4gN8
+members:
+- name: Jose Yole Centeno
+  id: discogs:2645794
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Discretions
+    slug: null
+  - name: Faulty Cognitions
+    slug: null
+- name: Bianca Quiñones
+  id: discogs:8085317
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Carlos Zamora
+  id: discogs:8085318
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Discretions
+    slug: null
+- name: Cesar Bernal
+  id: discogs:8085319
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Alex Vazquez
+  id: discogs:8085316
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Ruptures
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8ae4fba3-1c14-42b6-a329-5092d71c9705
+- label: Discogs
+  url: https://www.discogs.com/artist/4431245-Amygdala-12
+- label: Bandcamp
+  url: https://amygdalatx.bandcamp.com

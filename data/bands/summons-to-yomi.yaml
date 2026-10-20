@@ -1,0 +1,156 @@
+name: Summons To Yomi
+slug: summons-to-yomi
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Lewes
+region: Delaware
+geo:
+  lat: 38.7746
+  lon: -75.1393
+formed: 2009
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2010
+description: Summons to Yomi was a 5 member screamo band from Lewes, Delaware. Changed name to aperture.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Summons+To+Yomi/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/59036f054d51490cbcf0b710f3386a8c.jpg
+  width: 721
+  height: 462
+  page: https://www.last.fm/music/Summons+To+Yomi
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/11167565-Summons-To-Yomi
+releases:
+- title: Prologue
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3154695956_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aperturesummonstoyomi.bandcamp.com/album/prologue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1373091429
+      track: 869808984
+  source: https://aperturesummonstoyomi.bandcamp.com/album/prologue
+  with_links: []
+live: []
+members:
+- name: Slater Clampitt
+  id: discogs:7281338
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Aperture
+    slug: aperture
+  - name: Spoiled Brat
+    slug: null
+  - name: Girl Jerk
+    slug: null
+  - name: Lazar Wulf
+    slug: null
+  - name: Peace & Love
+    slug: null
+- name: Avery Mallon
+  id: discogs:7430122
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Waller
+    slug: waller
+  - name: Frasier Fir
+    slug: null
+  - name: Dirt Woman
+    slug: null
+  - name: Centerpiece
+    slug: null
+  - name: Shin Diesel
+    slug: null
+- name: Jarrett Mcmanus
+  id: discogs:11167541
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Aperture
+    slug: aperture
+  - name: Centerpiece
+    slug: null
+  - name: Lazar Wulf
+    slug: null
+- name: Dan Maguire
+  id: discogs:11167568
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Aperture
+    slug: aperture
+  - name: UIRE
+    slug: null
+- name: Dylan Murphy
+  id: discogs:11167571
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Ghia
+    slug: ghia
+  - name: Aperture
+    slug: aperture
+  - name: Lazar Wulf
+    slug: null
+- name: Sam Van Heest
+  id: discogs:11167586
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Lazar Wulf
+    slug: null
+connected:
+- name: Aperture
+  slug: aperture
+  via:
+  - Slater Clampitt
+  - Jarrett Mcmanus
+  - Dan Maguire
+  - Dylan Murphy
+- name: Ghia
+  slug: ghia
+  via:
+  - Dylan Murphy
+- name: Waller
+  slug: waller
+  via:
+  - Avery Mallon
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Summons+To+Yomi
+- label: Discogs
+  url: https://www.discogs.com/artist/11167565-Summons-To-Yomi

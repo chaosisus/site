@@ -1,0 +1,65 @@
+name: Synodus Horrenda
+slug: synodus-horrenda
+aka:
+- SYNODUS HORRENDA
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: Screamo band from Baltimore, Maryland.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5686030-Synodus-Horrenda
+photo:
+  url: https://f4.bcbits.com/img/0011074113_10.jpg
+  width: 811
+  height: 809
+  page: https://synodushorrenda.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://synodushorrenda.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - MRTEX
+  cover:
+    url: https://f4.bcbits.com/img/a3533391713_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://synodushorrenda.bandcamp.com/album/split-with-mrtex
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1458479938
+      track: 3258099815
+  source: https://synodushorrenda.bandcamp.com/album/split-with-mrtex
+  with_links:
+  - name: MRTEX
+    slug: mrtex
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5686030-Synodus-Horrenda
+- label: Bandcamp
+  url: https://synodushorrenda.bandcamp.com

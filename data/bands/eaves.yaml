@@ -1,0 +1,165 @@
+name: Eaves
+slug: eaves
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Höhenangst (2004)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/ZBLIZOvwDKOUNW7UsQaycE6RX3Yv7n-TV8EiHcOaCUk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1MTIw/NzUtMTYxNDA3NTEz/MC0xODM0LmpwZWc.jpeg
+  width: 600
+  height: 450
+  page: https://www.discogs.com/artist/1512075-Eaves
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1512075-Eaves
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Atrox
+  cover:
+    url: https://i.discogs.com/4RHfesS-Hg3daj6X9hArU0qKPEzI1gti18VIqTErkdc/rs:fit/g:sm/q:90/h:540/w:552/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzI0/MDItMTM0MzQ5Njkx/NC0yNTM1LmpwZWc.jpeg
+    width: 552
+    height: 540
+  listen:
+    url: https://www.youtube.com/watch?v=vyPlRvBuuQY
+    platform: youtube
+    embed:
+      type: youtube
+      video: vyPlRvBuuQY
+  source: https://www.discogs.com/master/440090-Atrox-4-Eaves-Atrox-Vs-Eaves
+  with_links:
+  - name: Atrox
+    slug: null
+- title: Meyoui.(Revolt).Mankind
+  type: split
+  year: 2003
+  with:
+  - Francis Brady
+  cover:
+    url: https://i.discogs.com/0zphF-LX0cn5ltfX4BjS5dPspXzSFc1Ct16a-xCBCjA/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzQz/MTctMTMwMjg3MDQx/NC5qcGVn.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=DkPQnMH3ssI
+    platform: youtube
+    embed:
+      type: youtube
+      video: DkPQnMH3ssI
+  source: https://www.discogs.com/release/1934317-Eaves-Francis-Brady-MeyouiRevoltMankind
+  with_links:
+  - name: Francis Brady
+    slug: francis-brady
+- title: Höhenangst
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/ZFMHETxWbUYUpqXQSgUmwXAf2C8Quy4J3qgHphxMa_4/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDA5/MzUtMTU4ODUxODA4/Mi04MTk0LmpwZWc.jpeg
+    width: 597
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nJSP81nnYnooedzjCOMV8jW4RMpEBvuwY
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nJSP81nnYnooedzjCOMV8jW4RMpEBvuwY
+  source: https://www.discogs.com/master/276898-Eaves-Höhenangst
+  with_links: []
+live: []
+members:
+- name: Martin Wilhelmi
+  id: discogs:684810
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Deleometer
+    slug: deleometer
+  - name: Seven Bowls Of Wrath
+    slug: null
+  - name: Katyn
+    slug: null
+- name: Pauzel Dlugosiewicz
+  id: discogs:1660458
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Marc Aufderstrasse
+  id: discogs:1660461
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Trainwreck
+    slug: trainwreck
+  - name: Glasses
+    slug: null
+  - name: Knifefight!
+    slug: null
+  - name: The Tidal Sleep
+    slug: null
+  - name: Gift
+    slug: null
+- name: Jochen Greitsch
+  id: discogs:1660462
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Felix Guillot
+  id: discogs:1660465
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Francis Brady
+    slug: francis-brady
+  - name: Trainwreck
+    slug: trainwreck
+- name: Alex Scholl
+  id: discogs:1660466
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Trainwreck
+  slug: trainwreck
+  via:
+  - Marc Aufderstrasse
+  - Felix Guillot
+- name: Deleometer
+  slug: deleometer
+  via:
+  - Martin Wilhelmi
+- name: Francis Brady
+  slug: francis-brady
+  via:
+  - Felix Guillot
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1512075-Eaves

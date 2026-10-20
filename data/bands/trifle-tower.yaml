@@ -1,0 +1,180 @@
+name: Trifle Tower
+slug: trifle-tower
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+country: United States
+country_code: US
+city: Denton
+region: Texas
+geo:
+  lat: 33.2148
+  lon: -97.1331
+formed: 2005
+formed_basis: source
+ended: 2009
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2009
+description: Trifle Tower is a Dallas, TX Screamo band.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Trifle+Tower/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/770x0/71d0bca10ee4458997d4cc2f4a183195.jpg#71d0bca10ee4458997d4cc2f4a183195
+  width: 770
+  height: 393
+  page: https://www.discogs.com/artist/1993553-Trifle-Tower
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://trifletower.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Steeples
+  cover:
+    url: https://f4.bcbits.com/img/a2183577443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trifletower.bandcamp.com/album/trifle-tower-steeples-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2157088091
+      track: 3114478849
+  source: https://trifletower.bandcamp.com/album/trifle-tower-steeples-split
+  with_links:
+  - name: Steeples
+    slug: steeples
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Killeur Calculateur
+  cover:
+    url: https://f4.bcbits.com/img/a2345384330_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trifletower.bandcamp.com/album/split-with-killeur-calculateur
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 238051030
+  source: https://trifletower.bandcamp.com/album/split-with-killeur-calculateur
+  with_links:
+  - name: Killeur Calculateur
+    slug: null
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Antilles
+  cover:
+    url: https://f4.bcbits.com/img/a0061574526_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trifletower.bandcamp.com/album/trifle-tower-antilles-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 522531844
+  source: https://trifletower.bandcamp.com/album/trifle-tower-antilles-split
+  with_links:
+  - name: Antilles
+    slug: antilles
+- title: Final
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2778381134_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trifletower.bandcamp.com/album/final-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3032821856
+      track: 247942700
+  source: https://trifletower.bandcamp.com/album/final-ep
+  with_links: []
+live:
+- title: Trifle Tower - 07/23/2009 - Wadzilla Mansion - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=6e5Bztpf3fA
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2009
+  seconds: 998
+  views: 101
+  embed:
+    type: youtube
+    video: 6e5Bztpf3fA
+- title: Trifle Tower at 1919
+  url: https://www.youtube.com/watch?v=si93cvRvcdE
+  channel: Michael Briggs Audio
+  kind: full_set
+  year: 2012
+  seconds: 980
+  views: 912
+  embed:
+    type: youtube
+    video: si93cvRvcdE
+members:
+- name: Dan
+  id: discogs:2231451
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Chris Pickering
+  id: discogs:4045607
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Resigned To Fate
+    slug: null
+  - name: Teenage Cool Kids
+    slug: null
+  - name: Future Punx
+    slug: null
+- name: Zamir Alif
+  id: discogs:7703610
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Killeur Calculateur
+    slug: null
+- name: Alex Mitchell
+  id: discogs:13535638
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Party Static
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/9af9b59e-531d-4516-97fd-16c103935d58
+- label: Last.fm
+  url: https://www.last.fm/music/Trifle+Tower
+- label: Discogs
+  url: https://www.discogs.com/artist/1993553-Trifle-Tower
+- label: Bandcamp
+  url: https://trifletower.bandcamp.com

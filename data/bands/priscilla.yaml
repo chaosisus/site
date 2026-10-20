@@ -1,0 +1,75 @@
+name: Priscilla
+slug: priscilla
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Portland
+region: null
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0038417872_10.jpg
+  width: 975
+  height: 599
+  page: https://priscillascreams.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://priscillascreams.bandcamp.com
+releases:
+- title: Fading Away Like The Rest Of Them
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1762031989_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://priscillascreams.bandcamp.com/album/fading-away-like-the-rest-of-them
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4056066080
+  source: https://priscillascreams.bandcamp.com/album/fading-away-like-the-rest-of-them
+  with_links: []
+live: []
+members:
+- name: Emme Worthy
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mallach Fishman
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Damián Monroy
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://priscillascreams.bandcamp.com

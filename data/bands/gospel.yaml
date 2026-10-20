@@ -1,0 +1,212 @@
+name: Gospel
+slug: gospel
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Brooklyn
+region: New York City
+geo:
+  lat: 40.6501
+  lon: -73.9496
+formed: 2003
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2003
+  - 2006
+- - 2009
+  - 2010
+- - 2018
+  - null
+description: Gospel is an American hardcore punk band. Gospel's debut album, The Moon Is a Dead World, was released in 2005 to positive reviews, though the band later broke up in late 2006 due to conflicts over the band's creative direction. The band reformed briefly in 2009 and attempted to work on new material, but disbanded again a year later. In 2018, the band reformed for a third time, and have since released a new studio album, The Loser, in 2022.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Gospel_%28band%29
+photo:
+  url: https://f4.bcbits.com/img/0029433526_10.jpg
+  width: 1200
+  height: 800
+  page: https://gospel.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gospel.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - The Kodan Armada
+  cover:
+    url: https://coverartarchive.org/release/579ac828-f554-449f-b4a8-7a5c7d3d61da/29908766422-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/e365e517-4c33-354a-8670-d6bd69ef16eb
+  with_links:
+  - name: The Kodan Armada
+    slug: kodan-armada
+- title: Lived
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/f998d310-5946-483d-a0e1-f96939220da8/43284739819-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=Ki4PtesWXXQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ki4PtesWXXQ
+  source: https://musicbrainz.org/release-group/a68976bc-4123-452e-b0bd-2861bede7f1e
+  with_links: []
+- title: the moon is a dead world
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/I6qOKxK5MPANzf7j-yMnCH3vM2ynKUD0BWk9HVemplc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Nzk0/MjctMTQ0OTg5MDQw/NS03MjE2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://gospel.bandcamp.com/album/the-moon-is-a-dead-world
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2148414276
+      track: 664416044
+  source: https://gospel.bandcamp.com/album/the-moon-is-a-dead-world
+  with_links: []
+- title: LIVIDII
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/OCmmi6aHTnFebGJ82McE7Wej35HOLMfR3tA1SaP4y1E/rs:fit/g:sm/q:90/h:225/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDQ2/NzctMTM4NDYxNzg3/Mi01OTc3LmpwZWc.jpeg
+    width: 300
+    height: 225
+  listen: null
+  source: https://www.discogs.com/release/5104677-Gospel-LIVIDII
+  with_links: []
+- title: 'MVDM: The Magical Volumes Vol.1: The Magick Volume of Dark Madder or Magic Volume of Dark Matter or Just Magic Volume'
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4256822995_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gospel.bandcamp.com/album/mvdm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3518515828
+  source: https://gospel.bandcamp.com/album/mvdm
+  with_links: []
+- title: The Loser
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1281987747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gospel.bandcamp.com/album/the-loser
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 653487916
+      track: 561352850
+  source: https://gospel.bandcamp.com/album/the-loser
+  with_links: []
+- title: The Magic Volume
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://i.discogs.com/1Y9NL8UTeS3wWyWQUMOBOFe1rcnizakKEHEk1mNg1dc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTI1/ODIxLTE2NTgxNjgy/NTAtOTcyNC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=1NyGsnPTCss
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1NyGsnPTCss
+  source: https://www.discogs.com/master/2714711-Gospel-The-Magic-Volume
+  with_links: []
+live: []
+members:
+- name: Adam Edward Dooling
+  id: discogs:1484694
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: 2003–2006, 2009–2010, 2018–present
+  also:
+  - name: Watership Down
+    slug: null
+  - name: I Am The Resurrection
+    slug: null
+  - name: Knives And Greenwater
+    slug: null
+- name: Sean Edward Miller
+  id: discogs:1484695
+  status: current
+  roles:
+  - bass
+  years: 2003–2006, 2009–2010, 2018–present
+  also:
+  - name: Helen of Troy
+    slug: helen-of-troy
+  - name: Kaiju Daisenso
+    slug: null
+- name: Vincent Walter Roseboom
+  id: discogs:1484696
+  status: current
+  roles:
+  - drums
+  years: 2003–2006, 2009–2010, 2018–present
+  also:
+  - name: Helen of Troy
+    slug: helen-of-troy
+  - name: Medicinal
+    slug: null
+  - name: Death Certificate
+    slug: null
+- name: Johnathan Andrew Pastir
+  id: null
+  status: current
+  roles:
+  - keyboards
+  - guitar
+  years: 2004–2006, 2009–2010, 2018–present
+  also: []
+connected:
+- name: Helen of Troy
+  slug: helen-of-troy
+  via:
+  - Sean Edward Miller
+  - Vincent Walter Roseboom
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/1de8f38b-ed8a-4c33-a921-3cdb9fa777a7
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Gospel_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Gospel
+- label: Discogs
+  url: https://www.discogs.com/artist/206619-Gospel
+- label: Bandcamp
+  url: https://gospel.bandcamp.com

@@ -1,0 +1,133 @@
+name: Sad Affleck
+slug: sad-affleck
+aka: []
+genres:
+- screamo
+tags: []
+country: Colombia
+country_code: CO
+city: null
+region: Antioquia
+geo: null
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Bucle (2024)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a94571c9cfa68153484d7ce8a1a72190.jpg
+  width: 547
+  height: 365
+  page: https://www.last.fm/music/Sad+Affleck
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sadaffleck.bandcamp.com
+releases:
+- title: En Qué Momento Todo Cambió
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0759933141_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadaffleck.bandcamp.com/album/en-qu-momento-todo-cambi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4082100678
+      track: 3969924455
+  source: https://sadaffleck.bandcamp.com/album/en-qu-momento-todo-cambi
+  with_links: []
+- title: Helio
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3602056816_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://siemprellueve.bandcamp.com/album/helio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1959041963
+      track: 2371064377
+  source: https://siemprellueve.bandcamp.com/album/helio
+  with_links: []
+- title: Bucle
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1844222150_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadaffleck.bandcamp.com/album/bucle
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1662955532
+      track: 2521460176
+  source: https://sadaffleck.bandcamp.com/album/bucle
+  with_links: []
+live: []
+members:
+- name: Alvaro Portillo
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Lucas Herrera
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Daniel Martónez
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Santiago Perez
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Pablo Salazar
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Andres Castro
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sad+Affleck
+- label: Bandcamp
+  url: https://sadaffleck.bandcamp.com

@@ -1,0 +1,156 @@
+name: Inverted Clap
+slug: inverted-clap
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Inverted Clap are a chaotic sceamo band from Tokyo, Japan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/INverted+Clap/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0041317666_10.jpg
+  width: 720
+  height: 483
+  page: https://invertedclap.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://invertedclap.bandcamp.com
+releases:
+- title: Vain Brave and Lost Knowledge
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0155218840_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://invertedclap.bandcamp.com/album/vain-brave-and-lost-knowledge
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2329726372
+      track: 2011024744
+  source: https://invertedclap.bandcamp.com/album/vain-brave-and-lost-knowledge
+  with_links: []
+- title: Purification and Prophecy
+  type: split
+  year: 2022
+  with:
+  - Draw
+  cover:
+    url: https://f4.bcbits.com/img/a1733661285_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://invertedclap.bandcamp.com/album/purification-and-prophecy-split-with-draw
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3387185120
+      track: 902687364
+  source: https://invertedclap.bandcamp.com/album/purification-and-prophecy-split-with-draw
+  with_links:
+  - name: Draw
+    slug: null
+- title: Struggle to fabrication
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0344624413_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://invertedclap.bandcamp.com/album/struggle-to-fabrication
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 398459237
+      track: 1261377520
+  source: https://invertedclap.bandcamp.com/album/struggle-to-fabrication
+  with_links: []
+live:
+- title: '[OST] INVERTED CLAP - APRIL 26, 2025'
+  url: https://www.youtube.com/watch?v=FHZTOmJR_Aw
+  channel: Okinawa Snuff Tapes
+  kind: full_set
+  year: 2025
+  seconds: 1694
+  views: 509
+  embed:
+    type: youtube
+    video: FHZTOmJR_Aw
+- title: INVERTED CLAP @ PIT BAR nishi-ogikubo 2019-9/16
+  url: https://www.youtube.com/watch?v=hUstPsvNO7I
+  channel: lena kuzuha
+  kind: full_set
+  year: 2019
+  seconds: 1422
+  views: 353
+  embed:
+    type: youtube
+    video: hUstPsvNO7I
+- title: Inverted Clap @ FLAT nishi-ogikubo 2018-8/11
+  url: https://www.youtube.com/watch?v=n-ZY6qwu3xQ
+  channel: lena kuzuha
+  kind: full_set
+  year: 2018
+  seconds: 1015
+  views: 239
+  embed:
+    type: youtube
+    video: n-ZY6qwu3xQ
+- title: Inverted Clap 2020.10.04 buzz pre." 縁" @二万電圧
+  url: https://www.youtube.com/watch?v=7FXgS13TY4E
+  channel: tAkadeadchannel
+  kind: full_set
+  year: 2020
+  seconds: 2130
+  views: 142
+  embed:
+    type: youtube
+    video: 7FXgS13TY4E
+members:
+- name: Eda
+  id: discogs:4347056
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Omawarisan
+    slug: null
+  - name: ゆれつずける
+    slug: null
+  - name: Klonns
+    slug: null
+  - name: Her Vomit Is Modern...
+    slug: null
+  - name: Souk
+    slug: null
+  - name: Yokujitsu
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/INverted+Clap
+- label: Discogs
+  url: https://www.discogs.com/artist/7895739-Inverted-Clap
+- label: Bandcamp
+  url: https://invertedclap.bandcamp.com

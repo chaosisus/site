@@ -1,0 +1,84 @@
+name: GRAIL.
+slug: grail
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0047449061_10.jpg
+  width: 1200
+  height: 1200
+  page: https://grail0666.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://grail0666.bandcamp.com
+releases:
+- title: far, from you
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1155524899_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://grail0666.bandcamp.com/album/far-from-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1049623588
+      track: 1199307224
+  source: https://grail0666.bandcamp.com/album/far-from-you
+  with_links: []
+live: []
+members:
+- name: G Yukna
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: F Yukna
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: F Loverde
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: B Vacek
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/GRAIL.
+- label: Bandcamp
+  url: https://grail0666.bandcamp.com

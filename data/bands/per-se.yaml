@@ -1,0 +1,104 @@
+name: Per se
+slug: per-se
+aka:
+- Per Se
+genres:
+- screamo
+tags:
+- post-rock
+country: Mexico
+country_code: MX
+city: Mérida
+region: null
+geo:
+  lat: 20.967
+  lon: -89.6232
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: En círculos split. (2012)'
+periods: null
+description: Mexican screamo/hardcore band from Mérida.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Per+Se/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/39cc100bbd564e67b4097de31fbd8307.jpg
+  width: 530
+  height: 540
+  page: https://www.last.fm/music/Per+Se/+images/39cc100bbd564e67b4097de31fbd8307
+  credit: Last.fm user R0d13
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://perseskram.bandcamp.com
+releases:
+- title: En círculos split.
+  type: split
+  year: 2012
+  with:
+  - En círculos
+  cover:
+    url: https://f4.bcbits.com/img/a1482359546_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://perseskram.bandcamp.com/album/per-se-en-c-rculos-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3891148300
+      track: 3550270805
+  source: https://perseskram.bandcamp.com/album/per-se-en-c-rculos-split
+  with_links:
+  - name: En círculos
+    slug: null
+- title: Ep
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2090321475_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://perseskram.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3652895408
+      track: 657610077
+  source: https://perseskram.bandcamp.com/album/ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Junior Healy
+  - Moholy Nagy
+  cover:
+    url: https://f4.bcbits.com/img/a0556726194_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://perseskram.bandcamp.com/album/three-way-split-junior-healy-moholy-nagy-per-se
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1198290420
+      track: 3994528526
+  source: https://perseskram.bandcamp.com/album/three-way-split-junior-healy-moholy-nagy-per-se
+  with_links:
+  - name: Junior Healy
+    slug: null
+  - name: Moholy Nagy
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://perseskram.bandcamp.com

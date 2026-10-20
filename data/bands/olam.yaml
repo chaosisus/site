@@ -1,0 +1,132 @@
+name: OLAM
+slug: olam
+aka:
+- Olam
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- blackened
+- mathy
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: I Will Guide Thy Hand (2019)'
+periods: null
+description: OLAM is a trio based in Indianapolis, Indiana. Their sound blurs the lines across multiple aggressive genres. It embodies the dynamics and weight of bands such as Refused, Converge, and Botch as well as the lush and ominous textures of bands like Russian Circles and This Will Destroy You, among others. The band’s sound is uncompromising and assertive, yet nuanced and detailed, revealing their broad creative approach.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Olam/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4ba919f4cbe83df682b41a75989d2943.jpg
+  width: 720
+  height: 960
+  page: https://www.last.fm/music/Olam
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://olam.bandcamp.com
+releases:
+- title: I Will Guide Thy Hand
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4144741810_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/i-will-guide-thy-hand
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2186004501
+      track: 3552719456
+  source: https://zegemabeachrecords.bandcamp.com/album/i-will-guide-thy-hand
+  with_links: []
+live:
+- title: OLAM full set 11/4/17 @ The Phillip, Pittsboro
+  url: https://www.youtube.com/watch?v=N791O_jmFIU
+  channel: elle 2.0
+  kind: full_set
+  year: 2017
+  seconds: 1656
+  views: 147
+  embed:
+    type: youtube
+    video: N791O_jmFIU
+- title: OLAM full set 3/14/20 @ Black Circle Brewing, Indianapolis
+  url: https://www.youtube.com/watch?v=xeMarehpXwI
+  channel: elle 2.0
+  kind: full_set
+  year: 2020
+  seconds: 1563
+  views: 27
+  embed:
+    type: youtube
+    video: xeMarehpXwI
+members:
+- name: Danny Parker
+  id: discogs:787563
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Chris Gestrin Quartet
+    slug: null
+  - name: Ōlam
+    slug: null
+  - name: Scott Robertson Trio
+    slug: null
+- name: Ron Thompson
+  id: discogs:3743169
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Gypsalero
+    slug: null
+  - name: Ōlam
+    slug: null
+  - name: Scott Robertson Trio
+    slug: null
+- name: Nathan Monk
+  id: discogs:7529902
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Josh Batts
+  id: discogs:7529903
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jake Hahn
+  id: discogs:7529988
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Olam
+- label: Discogs
+  url: https://www.discogs.com/artist/7529905-OLAM
+- label: Bandcamp
+  url: https://olam.bandcamp.com

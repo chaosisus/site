@@ -1,0 +1,147 @@
+name: Tristan Tzara
+slug: tristan-tzara
+aka:
+- TRISTAN TZARA
+- Tristan tzara
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Dortmund
+region: null
+geo:
+  lat: 51.5149
+  lon: 7.466
+formed: 2000
+formed_basis: source
+ended: 2002
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2002
+description: Tristan Tzara was a screamo / hardcore band from Dortmund, Germany, started in 2000. They have recorded two studio LP records before their ending in year 2002.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Tristan+Tzara/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042822519_10.jpg
+  width: 333
+  height: 493
+  page: https://tristantzara.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://tristantzara.bandcamp.com
+releases:
+- title: Omorina Nad Evropom
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3697669802_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://listentoaylin.bandcamp.com/album/ltape02-tristan-tzara-omorina-nad-evropom-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2386153914
+      track: 3434003713
+  source: https://listentoaylin.bandcamp.com/album/ltape02-tristan-tzara-omorina-nad-evropom-tape
+  with_links: []
+- title: Da Ne Zaboraviš
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2826941505_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tristantzara.bandcamp.com/album/da-ne-zaboravi-us-repress
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3342263239
+      track: 1435098281
+  source: https://tristantzara.bandcamp.com/album/da-ne-zaboravi-us-repress
+  with_links: []
+live:
+- title: Tristan Tzara - Press Room [live]
+  url: https://www.youtube.com/watch?v=aaNZFJ9Nohk
+  channel: Tristan Tzara
+  kind: live_song
+  year: 2016
+  seconds: 186
+  views: 175
+  embed:
+    type: youtube
+    video: aaNZFJ9Nohk
+members:
+- name: Nils Quak
+  id: discogs:1218625
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kobra Khan
+    slug: kobra-khan
+  - name: Beth Kleist
+    slug: null
+  - name: Perfect Peace
+    slug: null
+- name: Sven Haertig
+  id: discogs:2089655
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Louise Cyphre
+    slug: louise-cyphre
+  - name: Republic of Dreams
+    slug: republic-of-dreams
+- name: Ines
+  id: discogs:2261410
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Francis Brady
+    slug: francis-brady
+- name: Ronny Glühwein
+  id: discogs:4391520
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kobra Khan
+    slug: kobra-khan
+connected:
+- name: Kobra Khan
+  slug: kobra-khan
+  via:
+  - Nils Quak
+  - Ronny Glühwein
+- name: Francis Brady
+  slug: francis-brady
+  via:
+  - Ines
+- name: Louise Cyphre
+  slug: louise-cyphre
+  via:
+  - Sven Haertig
+- name: Republic of Dreams
+  slug: republic-of-dreams
+  via:
+  - Sven Haertig
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/1d3e125f-a326-44d7-9b30-c0d7fd962720
+- label: Discogs
+  url: https://www.discogs.com/artist/1498849-Tristan-Tzara-3
+- label: Bandcamp
+  url: https://tristantzara.bandcamp.com

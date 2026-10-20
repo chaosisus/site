@@ -1,0 +1,109 @@
+name: H.ISS
+slug: h-iss
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Brazil
+country_code: BR
+city: Uberlândia
+region: null
+geo:
+  lat: -18.9186
+  lon: -48.2772
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: HISS = Hushed, Incessant, Sharp, Shrill post-hardcore / metalcore / screamo band from Uberlândia, Minas Gerais, Brazil featuring members of Counterraid, Deadtrack, Desventura, and Eu Sozinho.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/H.ISS/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042876012_10.jpg
+  width: 800
+  height: 1200
+  page: https://hiss-screamo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hiss-screamo.bandcamp.com
+releases:
+- title: '...And Everything Is Falling Again'
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4108622288_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hiss-screamo.bandcamp.com/album/and-everything-is-falling-again
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 370287879
+      track: 3611995642
+  source: https://hiss-screamo.bandcamp.com/album/and-everything-is-falling-again
+  with_links: []
+- title: This Exhaustion Is Not Ours!
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4263948753_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hiss-screamo.bandcamp.com/album/this-exhaustion-is-not-ours
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2999312193
+      track: 3564746703
+  source: https://hiss-screamo.bandcamp.com/album/this-exhaustion-is-not-ours
+  with_links: []
+live: []
+members:
+- name: Herison Borges
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: João Felipe Prestes
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Leonardo Mendes
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Michel Fagner
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/H.ISS
+- label: Discogs
+  url: https://www.discogs.com/artist/16546658-HISS
+- label: Bandcamp
+  url: https://hiss-screamo.bandcamp.com

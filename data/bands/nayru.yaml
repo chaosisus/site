@@ -1,0 +1,112 @@
+name: Nayru
+slug: nayru
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- noise
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 2013
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2013
+  - 2015
+description: Nayru is a screamo band based out of California, that was started in 2013.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Nayru/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3ee5f283a75941ca957137e3da40dd01.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Nayru
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nayru.bandcamp.com
+releases:
+- title: Recollections
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3620865542_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nayru.bandcamp.com/album/recollections
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 751840441
+      track: 1346978418
+  source: https://nayru.bandcamp.com/album/recollections
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Meryl Streaker
+  cover:
+    url: https://f4.bcbits.com/img/a2019872788_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nayru.bandcamp.com/album/nayru-meryl-streaker-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1623637636
+      track: 1371451407
+  source: https://nayru.bandcamp.com/album/nayru-meryl-streaker-split
+  with_links:
+  - name: Meryl Streaker
+    slug: meryl-streaker
+- title: This Disease of Language
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2427053203_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/this-disease-of-language
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3162037018
+      track: 4282237783
+  source: https://larry187.bandcamp.com/album/this-disease-of-language
+  with_links: []
+live:
+- title: nayru @ DBA
+  url: https://www.youtube.com/watch?v=Zo6FOxd_U9g
+  channel: Jacob Botsford
+  kind: full_set
+  year: 2014
+  seconds: 805
+  views: 588
+  embed:
+    type: youtube
+    video: Zo6FOxd_U9g
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nayru
+- label: Discogs
+  url: https://www.discogs.com/artist/5377560-Nayru
+- label: Bandcamp
+  url: https://nayru.bandcamp.com

@@ -1,0 +1,159 @@
+name: Anomie
+slug: anomie
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: France
+country_code: FR
+city: Orléans
+region: Centre-Val de Loire
+geo:
+  lat: 47.9025
+  lon: 1.9041
+formed: 1994
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Anomie (1997)'
+periods: null
+description: French emocore band from Orléans, Loiret, active in the mid 1990's.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/933833-Anomie-2
+photo:
+  url: https://i.discogs.com/exzNHPnYOQb6Fpu6ZOCSzHA6msTulBa7WPMaTnYBgT8/rs:fit/g:sm/q:90/h:544/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTkzMzgz/My0xNDExNDg0Njcw/LTk3NDkuanBlZw.jpeg
+  width: 400
+  height: 544
+  page: https://www.discogs.com/artist/933833-Anomie-2
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/933833
+releases:
+- title: Anomie
+  type: lp
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/37MgHEjhqlhId16TvkuvDnuepmeXau0djFfSfzJt_4U/rs:fit/g:sm/q:90/h:600/w:392/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjc3/NTEtMTQxOTU3MzQ3/Ny04NDc2LmpwZWc.jpeg
+    width: 392
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=QElPl4mE1bE
+    platform: youtube
+    embed:
+      type: youtube
+      video: QElPl4mE1bE
+  source: https://musicbrainz.org/release-group/e87c69fb-78ff-4b9b-8e98-f26dd4cbdc1d
+  with_links: []
+- title: Friendly Split Corporation
+  type: split
+  year: 1995
+  with:
+  - Peu Etre
+  cover:
+    url: https://coverartarchive.org/release/842db4e4-edc4-474b-a75c-bef96ae096cb/43696617514-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=-kiWrXUwQ-g
+    platform: youtube
+    embed:
+      type: youtube
+      video: -kiWrXUwQ-g
+  source: https://musicbrainz.org/release-group/25f3733c-d66e-4cd4-96c8-37a63e73457d
+  with_links:
+  - name: Peu Etre
+    slug: peu-etre
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Peace of Mind
+  cover:
+    url: https://coverartarchive.org/release/ece89935-4cd2-4101-9a4f-91d93a845e27/43696680980-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=xmVt_AEUZEM
+    platform: youtube
+    embed:
+      type: youtube
+      video: xmVt_AEUZEM
+  source: https://musicbrainz.org/release-group/5b0eb8b7-96ba-4189-bfcd-6b48d94021cd
+  with_links:
+  - name: Peace of Mind
+    slug: null
+- title: Anomie
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/jhwu6hUQkMeyq4zRFXq5Xymmp-ZIcaFLSkaUeotkM9w/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTUw/ODMtMTYxNzAwMjA2/NC03MDI1LmpwZWc.jpeg
+    width: 589
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=IRSLnP6q4Ew
+    platform: youtube
+    embed:
+      type: youtube
+      video: IRSLnP6q4Ew
+  source: https://www.discogs.com/release/3255083-Anomie-2-Anomie
+  with_links: []
+live: []
+members:
+- name: Gilles Auvinet
+  id: discogs:1203089
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Aside
+    slug: null
+  - name: Cromwell O
+    slug: null
+  - name: An-Attâ
+    slug: null
+  - name: Escape
+    slug: null
+- name: Rémi Chaumet
+  id: discogs:1281467
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: An-Attâ
+    slug: null
+- name: Johnny Vellaine
+  id: discogs:1281469
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also:
+  - name: An-Attâ
+    slug: null
+- name: Kathleen Simonneau
+  id: discogs:3914051
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Escape
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e62476eb-3c11-45f1-88f9-3740c470c3e5
+- label: Wikipedia
+  url: https://de.wikipedia.org/wiki/Anomie_%28Band%29
+- label: Discogs
+  url: https://www.discogs.com/artist/933833-Anomie-2

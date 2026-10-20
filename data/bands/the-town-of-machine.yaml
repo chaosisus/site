@@ -1,0 +1,64 @@
+name: The Town of Machine
+slug: the-town-of-machine
+aka:
+- The Town Of Machine
+genres:
+- screamo
+- emo
+tags: []
+country: Germany
+country_code: DE
+city: Bremen
+region: null
+geo:
+  lat: 53.0758
+  lon: 8.8072
+formed: 1999
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2012
+description: The Town Of Machine is a hardcore band from Bremen, Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Town+of+Machine/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0b996b64672d44deb9d0c1fd06052d0d.jpg
+  width: 640
+  height: 480
+  page: https://www.last.fm/music/The+Town+of+Machine
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://thetownofmachine.bandcamp.com
+releases:
+- title: Self Titled
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2153408969_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thetownofmachine.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1027984960
+      track: 2375075977
+  source: https://thetownofmachine.bandcamp.com/album/self-titled
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Town+of+Machine
+- label: Discogs
+  url: https://www.discogs.com/artist/2721862-The-Town-Of-Machine
+- label: Bandcamp
+  url: https://thetownofmachine.bandcamp.com

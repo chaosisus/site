@@ -1,0 +1,107 @@
+name: Riversleem
+slug: riversleem
+aka:
+- RIVERSLEEM
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Saskatoon
+region: Saskatchewan
+geo:
+  lat: 52.1324
+  lon: -106.6689
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: A Second Release by Riversleem (2023)'
+periods: null
+description: Canadian punk/hardcore band from Saskatoon, Saskatchewan.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/9486829-Riversleem
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d3b1bb0449fe29c12799899ad8ad006b.jpg
+  width: 1200
+  height: 1200
+  page: https://www.last.fm/music/Riversleem
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://riversleem.bandcamp.com
+releases:
+- title: A Debut Release by Riversleem
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3971496511_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://riversleem.bandcamp.com/album/a-debut-release-by-riversleem
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 687656736
+      track: 2190503959
+  source: https://riversleem.bandcamp.com/album/a-debut-release-by-riversleem
+  with_links: []
+- title: A Second Release by Riversleem
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2132258670_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/a-second-release-by-riversleem
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1526348876
+      track: 334369844
+  source: https://zegemabeachrecords.bandcamp.com/album/a-second-release-by-riversleem
+  with_links: []
+live:
+- title: RIVERSLEEM Live at Amigos Cantina (September 25, 2021)
+  url: https://www.youtube.com/watch?v=iCnFygq41-I
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2021
+  seconds: 1633
+  views: 1196
+  embed:
+    type: youtube
+    video: iCnFygq41-I
+- title: Riversleem - Food Drive Throwdown (Live Set)
+  url: https://www.youtube.com/watch?v=I_cYG4yBz7A
+  channel: Crate Diving
+  kind: full_set
+  year: 2023
+  seconds: 807
+  views: 331
+  embed:
+    type: youtube
+    video: I_cYG4yBz7A
+members:
+- name: Drew Fitzgerald
+  id: discogs:11860436
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Riversleem
+- label: Discogs
+  url: https://www.discogs.com/artist/9486829-Riversleem
+- label: Bandcamp
+  url: https://riversleem.bandcamp.com

@@ -1,0 +1,142 @@
+name: Long Distance Runner
+slug: long-distance-runner
+aka: []
+genres:
+- screamo
+tags: []
+country: New Zealand
+country_code: NZ
+city: Auckland
+region: null
+geo:
+  lat: -36.8485
+  lon: 174.7635
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Shadow (2022)'
+periods: null
+description: Screamo / post-hardcore band from Auckland, New Zealand.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7217579-Long-Distance-Runner-2
+photo:
+  url: https://f4.bcbits.com/img/0029284501_10.jpg
+  width: 1200
+  height: 1200
+  page: https://longdistancerunnernz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://longdistancerunnernz.bandcamp.com
+releases:
+- title: No Value
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2588870381_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longdistancerunnernz.bandcamp.com/album/no-value
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4215061582
+      track: 693138871
+  source: https://longdistancerunnernz.bandcamp.com/album/no-value
+  with_links: []
+- title: No Escape
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2429596805_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longdistancerunnernz.bandcamp.com/album/no-escape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3608905412
+      track: 2919308511
+  source: https://longdistancerunnernz.bandcamp.com/album/no-escape
+  with_links: []
+- title: Shadow
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0070702660_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longdistancerunnernz.bandcamp.com/album/shadow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3724965533
+      track: 2998116291
+  source: https://longdistancerunnernz.bandcamp.com/album/shadow
+  with_links: []
+live: []
+members:
+- name: Simon Oswald
+  id: discogs:3404704
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Parent(s)
+    slug: parent-s
+  - name: Malenky Robot
+    slug: null
+  - name: Shitripper
+    slug: null
+- name: Jono Glenday
+  id: discogs:4888689
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Parent(s)
+    slug: parent-s
+- name: Sam Cussen
+  id: discogs:8973103
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: God Bows To Math
+    slug: null
+  - name: Sherpa
+    slug: null
+  - name: How Get
+    slug: null
+- name: Sam Shepland
+  id: discogs:13017264
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: How Get
+    slug: null
+  - name: Team Ugly
+    slug: null
+connected:
+- name: Parent(s)
+  slug: parent-s
+  via:
+  - Simon Oswald
+  - Jono Glenday
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/beb95dd8-2d39-4660-a662-4c621c5984dd
+- label: Discogs
+  url: https://www.discogs.com/artist/7217579-Long-Distance-Runner-2
+- label: Bandcamp
+  url: https://longdistancerunnernz.bandcamp.com

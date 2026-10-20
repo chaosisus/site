@@ -1,0 +1,82 @@
+name: Jowls
+slug: jowls
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: null
+region: Michigan
+geo: null
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2011)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/89cd1a8bbb1d4312874696ce53a6cb35.jpg
+  width: 900
+  height: 600
+  page: https://www.last.fm/music/Jowls
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://jowls.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - The Reptilian
+  cover:
+    url: https://f4.bcbits.com/img/a2256805120_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theghostisclearrecords.bandcamp.com/album/jowls-the-reptilian-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2105525455
+      track: 3393183311
+  source: https://theghostisclearrecords.bandcamp.com/album/jowls-the-reptilian-split
+  with_links:
+  - name: The Reptilian
+    slug: null
+live: []
+members:
+- name: Ryan Martin
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jeff Kraus
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: John Harmon
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Jowls
+- label: Bandcamp
+  url: https://jowls.bandcamp.com

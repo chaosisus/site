@@ -1,0 +1,85 @@
+name: slamdunk
+slug: slamdunk
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Brazil
+country_code: BR
+city: null
+region: Rio Grande do Sul
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://slamdunknoise.bandcamp.com
+releases:
+- title: 534ep
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0170614723_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://slamdunknoise.bandcamp.com/album/534ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4235325338
+      track: 2255990727
+  source: https://slamdunknoise.bandcamp.com/album/534ep
+  with_links: []
+- title: oitomusicasaovivo
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0752782698_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://slamdunknoise.bandcamp.com/album/oitomusicasaovivo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2118448535
+      track: 1508691616
+  source: https://slamdunknoise.bandcamp.com/album/oitomusicasaovivo
+  with_links: []
+live: []
+members:
+- name: douglas
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: erick
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: leo
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://slamdunknoise.bandcamp.com

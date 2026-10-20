@@ -1,0 +1,171 @@
+name: Erai
+slug: erai
+aka:
+- erai
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2022)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0033046839_10.jpg
+  width: 1200
+  height: 671
+  page: https://eraibln.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://eraibln.bandcamp.com
+releases:
+- title: S/T
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2109905870_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lifeisafunnything.bandcamp.com/album/s-t-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2292393277
+      track: 549396883
+  source: https://lifeisafunnything.bandcamp.com/album/s-t-7
+  with_links: []
+- title: Before We Were Wise And Unhappy
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3530222376_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lifeisafunnything.bandcamp.com/album/before-we-were-wise-and-unhappy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1743729063
+      track: 2061629817
+  source: https://lifeisafunnything.bandcamp.com/album/before-we-were-wise-and-unhappy
+  with_links: []
+- title: Only Future
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4142547965_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lifeisafunnything.bandcamp.com/album/only-future
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2783892354
+      track: 1837016754
+  source: https://lifeisafunnything.bandcamp.com/album/only-future
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - And Then I Feel Nothing
+  cover:
+    url: https://f4.bcbits.com/img/a2270833818_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eraibln.bandcamp.com/album/erai-and-then-i-feel-nothing-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2693440776
+      track: 580109112
+  source: https://eraibln.bandcamp.com/album/erai-and-then-i-feel-nothing-split
+  with_links:
+  - name: And Then I Feel Nothing
+    slug: and-then-i-feel-nothing
+live: []
+members:
+- name: Peter Nowak
+  id: discogs:2356327
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Atka
+    slug: null
+- name: Andrey Gankin
+  id: discogs:4037554
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Rouven
+  id: discogs:4782970
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Martin Thiele
+  id: discogs:5866777
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: GROW GROW
+    slug: null
+- name: Nico
+  id: discogs:6304385
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Lorenz Grolig
+  id: discogs:2343151
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Mon Petit Chou Chou
+    slug: null
+- name: Mike T West
+  id: discogs:5367854
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Seek Nothing
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/6147312-Erai
+- label: Bandcamp
+  url: https://eraibln.bandcamp.com

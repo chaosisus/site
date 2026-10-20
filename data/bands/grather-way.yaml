@@ -1,0 +1,103 @@
+name: Grather Way
+slug: grather-way
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Denver
+region: Colorado
+geo:
+  lat: 39.7392
+  lon: -104.9847
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Denver, Colorado.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15100907-Grather-Way
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f188e5fb3bd0595512e23416a6813078.jpg
+  width: 1080
+  height: 731
+  page: https://www.last.fm/music/Grather+Way/+images/f188e5fb3bd0595512e23416a6813078
+  credit: Last.fm user DAFEKOP
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://gratherway.bandcamp.com
+releases:
+- title: Time is a Flat Circle
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4229408813_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gratherway.bandcamp.com/album/time-is-a-flat-circle
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3116034848
+      track: 1083040653
+  source: https://gratherway.bandcamp.com/album/time-is-a-flat-circle
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Please Sleep
+  cover:
+    url: https://f4.bcbits.com/img/a2430070502_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gratherway.bandcamp.com/album/grather-way-please-sleep-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3939275802
+      track: 3917143682
+  source: https://gratherway.bandcamp.com/album/grather-way-please-sleep-split
+  with_links:
+  - name: Please Sleep
+    slug: null
+- title: GW II
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2010118981_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gratherway.bandcamp.com/album/gw-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 283407968
+      track: 472038004
+  source: https://gratherway.bandcamp.com/album/gw-ii
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b4f4d11d-ac96-4657-83c5-8608458a735e
+- label: Last.fm
+  url: https://www.last.fm/music/Grather+Way
+- label: Discogs
+  url: https://www.discogs.com/artist/15100907-Grather-Way
+- label: Bandcamp
+  url: https://gratherway.bandcamp.com

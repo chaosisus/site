@@ -1,0 +1,85 @@
+name: Followed By 37 Seconds of Happiness
+slug: followed-by-37-seconds-of-happiness
+aka:
+- Followed By 37 Seconds Of Happiness
+- Followed by 37 Seconds of Happiness
+genres:
+- screamo
+tags:
+- post-rock
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2007
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Death Of Oceans (2007)'
+periods: null
+description: FB37SOH was a hardcore/screamo band from Stockholm, Sweden. They have released one self-titled 7" record which contains four songs.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Followed+By+37+Seconds+of+Happiness/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ac32dfd44ee945a2aff4ab16d566b733.jpg
+  width: 516
+  height: 768
+  page: https://www.last.fm/music/Followed+By+37+Seconds+of+Happiness
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1881196-Followed-By-37-Seconds-Of-Happiness
+releases:
+- title: Death Of Oceans
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/sc31k1yGdHk83bXPL6xVlSOTdTxICg8mCYD-d0ddow4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTcx/MTktMTMyODE0NTIz/Mi5qcGVn.jpeg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=fBsubWWbhFY
+    platform: youtube
+    embed:
+      type: youtube
+      video: fBsubWWbhFY
+  source: https://www.discogs.com/master/1688229-Followed-By-37-Seconds-Of-Happiness-Death-Of-Oceans
+  with_links: []
+live: []
+members:
+- name: Toffy
+  id: discogs:1881198
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: My Serene
+    slug: null
+- name: Gabriel Bergman Lahovary
+  id: discogs:4747675
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Ephemera
+    slug: ephemera
+  - name: Heart On My Sleeve
+    slug: null
+connected:
+- name: Ephemera
+  slug: ephemera
+  via:
+  - Gabriel Bergman Lahovary
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Followed+By+37+Seconds+of+Happiness
+- label: Discogs
+  url: https://www.discogs.com/artist/1881196-Followed-By-37-Seconds-Of-Happiness

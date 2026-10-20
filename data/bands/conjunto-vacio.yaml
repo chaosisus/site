@@ -1,0 +1,81 @@
+name: Conjunto Vacío
+slug: conjunto-vacio
+aka:
+- Conjunto vacío
+- conjunto vacio
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Chile
+country_code: CL
+city: San Carlos
+region: null
+geo:
+  lat: -36.4248
+  lon: -71.958
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Conjunto vacío is a band born in the winter of 2022, in San. They debuted in July of that same year at a friend's house and at local gigs. Through sonic passages that swing between chaos and melody, it portrays the unease, boredom and daily anguish left by the emptiness of existence.
+description_source:
+  label: Bandcamp, translated
+  url: https://conjunto-vacio.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0034076962_10.jpg
+  width: 1200
+  height: 800
+  page: https://conjunto-vacio.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://conjunto-vacio.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Niño symbol ohhh!
+  cover:
+    url: https://f4.bcbits.com/img/a0180072977_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://conjunto-vacio.bandcamp.com/album/split-ni-o-symbol-ohhh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 432821244
+      track: 328845304
+  source: https://conjunto-vacio.bandcamp.com/album/split-ni-o-symbol-ohhh
+  with_links:
+  - name: Niño symbol ohhh!
+    slug: nino-symbol-ohhh
+- title: En mis manos la soledad
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0235861579_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://conjunto-vacio.bandcamp.com/album/en-mis-manos-la-soledad
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2171198135
+      track: 3554221667
+  source: https://conjunto-vacio.bandcamp.com/album/en-mis-manos-la-soledad
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Conjunto+Vac%C3%ADo
+- label: Bandcamp
+  url: https://conjunto-vacio.bandcamp.com

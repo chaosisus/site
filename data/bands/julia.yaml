@@ -1,0 +1,175 @@
+name: Julia
+slug: julia
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 1993
+formed_basis: source
+ended: 1998
+status: inactive
+status_basis: source
+periods:
+- - 1993
+  - 1998
+description: Julia was an emo-hardcore band from San Diego, California. They were active from 1993 - 1998.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/831964-Julia-17
+photo:
+  url: https://i.discogs.com/QiQfkzEyEH5SsMwjyzAGJL9V2-1HSktT4A1B5_8vXZc/rs:fit/g:sm/q:90/h:333/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgzMTk2/NC0xMTg5MzAxNTcw/LmpwZWc.jpeg
+  width: 500
+  height: 333
+  page: https://www.discogs.com/artist/831964-Julia-17
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/831964
+releases:
+- title: Untitled
+  type: ep
+  year: 1993
+  with: []
+  cover:
+    url: https://i.discogs.com/vDEnxr6-82Q55x31Pe-YpAQPNInpwevULUk6Bh1Ng_k/rs:fit/g:sm/q:90/h:600/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjU3/MDQwLTE3NjEzNDk1/NDQtODcwMy5qcGVn.jpeg
+    width: 391
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=J8Q2L5FuMoA
+    platform: youtube
+    embed:
+      type: youtube
+      video: J8Q2L5FuMoA
+  source: https://www.discogs.com/release/12657040-Julia-17-Untitled
+  with_links: []
+- title: '...At The Window Of Vulnerability'
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/MGOINS6p1I--Iqvc4Oijwel6C6XJWt94IGWQgI8B71s/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzk2/NDgtMTY1NjY0NzEz/Ny0xODI5LmpwZWc.jpeg
+    width: 600
+    height: 590
+  listen:
+    url: https://www.youtube.com/watch?v=5ILJohL8bfE
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5ILJohL8bfE
+  source: https://www.discogs.com/master/1352513-Julia-17-At-The-Window-Of-Vulnerability
+  with_links: []
+- title: Julia
+  type: lp
+  year: 1994
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/51c37a8d-8c5a-4dce-9c31-a3015a3e27ea/43618868200-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=kG5jRrfVTzU
+    platform: youtube
+    embed:
+      type: youtube
+      video: kG5jRrfVTzU
+  source: https://musicbrainz.org/release-group/3891731c-5c19-345b-8947-042e6e892253
+  with_links: []
+- title: Astral Love / Our Last Song
+  type: split
+  year: 1996
+  with:
+  - Sunshine
+  cover:
+    url: https://coverartarchive.org/release/35274a17-baf8-4c53-977c-ead0a3a91e7d/43618903578-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=NA3Hv77Knxc
+    platform: youtube
+    embed:
+      type: youtube
+      video: NA3Hv77Knxc
+  source: https://musicbrainz.org/release-group/705eb7f1-a291-3c0d-8c4f-b6708651b0e0
+  with_links:
+  - name: Sunshine
+    slug: null
+live: []
+members:
+- name: Noah Wilson
+  id: discogs:745720
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Lowlights
+    slug: null
+  - name: Rocketship
+    slug: null
+  - name: Lumber
+    slug: null
+  - name: Purl
+    slug: null
+- name: Jeremy Miller
+  id: discogs:3088409
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Lumber
+    slug: null
+  - name: Blackjackaction
+    slug: null
+  - name: Purl
+    slug: null
+- name: Matt Yeager
+  id: discogs:3088522
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Chad Haley
+  id: discogs:3088523
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Purl
+    slug: null
+- name: Steven Miller
+  id: discogs:793733
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Unbroken
+    slug: null
+  - name: Gehenna
+    slug: null
+  - name: Kill Holiday
+    slug: null
+  - name: Mean Season
+    slug: null
+  - name: The Landslide
+    slug: null
+  - name: Crushed On You
+    slug: null
+  - name: Tap And Die
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/bef614e4-3dfa-46a6-bf7e-fe0da1cd61d6
+- label: Discogs
+  url: https://www.discogs.com/artist/831964-Julia-17

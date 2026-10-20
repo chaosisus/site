@@ -1,0 +1,168 @@
+name: OLTH
+slug: olth
+aka:
+- Olth
+- olth
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7f27612c090d3ac46d353a6016591d1a.jpg
+  width: 4592
+  height: 3056
+  page: https://www.last.fm/music/olth/+images/7f27612c090d3ac46d353a6016591d1a
+  credit: Last.fm user unicorb
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://olth.bandcamp.com
+releases:
+- title: EVERY DAY IS SOMEONES SPECIAL DAY
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1172616863_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/every-day-is-someones-special-day
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1098313391
+      track: 2065885281
+  source: https://larry187.bandcamp.com/album/every-day-is-someones-special-day
+  with_links: []
+- title: O.
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0082674974_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://olth.bandcamp.com/album/o
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3637849609
+      track: 4125410088
+  source: https://olth.bandcamp.com/album/o
+  with_links: []
+live:
+- title: '[hate5six] OLTH - December 01, 2023'
+  url: https://www.youtube.com/watch?v=MgKwCq-9eYA
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1249
+  views: 10808
+  embed:
+    type: youtube
+    video: MgKwCq-9eYA
+- title: olth live @ al dios *RIP* 10/21/23
+  url: https://www.youtube.com/watch?v=H0bN8IpLTEw
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1136
+  views: 6825
+  embed:
+    type: youtube
+    video: H0bN8IpLTEw
+- title: olth live @ emo night in as220 2/17
+  url: https://www.youtube.com/watch?v=qBVpCSGQQUU
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1093
+  views: 6656
+  embed:
+    type: youtube
+    video: qBVpCSGQQUU
+- title: OLTH - 08/25/2023 live @ EmoNite 2 As220 Providence
+  url: https://www.youtube.com/watch?v=hol2lnFwz7g
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2023
+  seconds: 1716
+  views: 1744
+  embed:
+    type: youtube
+    video: hol2lnFwz7g
+- title: OLTH - 08/26/2023 live @ TST Boston
+  url: https://www.youtube.com/watch?v=ZiZ2PbYP3y4
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2023
+  seconds: 1681
+  views: 1415
+  embed:
+    type: youtube
+    video: ZiZ2PbYP3y4
+- title: OLTH @ The Kingsland - Brooklyn, NY 11/18/2023
+  url: https://www.youtube.com/watch?v=yWk18ABi_8w
+  channel: Front Row Poster
+  kind: full_set
+  year: 2023
+  seconds: 1609
+  views: 343
+  embed:
+    type: youtube
+    video: yWk18ABi_8w
+members:
+- name: Danny Evans
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ben Finkelstein
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Malcolm Hoyt
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Sean Kennedy
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Dean Violante
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/olth
+- label: Bandcamp
+  url: https://olth.bandcamp.com

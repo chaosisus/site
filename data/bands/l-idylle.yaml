@@ -1,0 +1,166 @@
+name: L'Idylle
+slug: l-idylle
+aka:
+- L'idylle
+- L’IDYLLE
+genres:
+- screamo
+- emoviolence
+tags: []
+country: France
+country_code: FR
+city: Rouen
+region: null
+geo:
+  lat: 49.4431
+  lon: 1.0993
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from France.
+description_source:
+  label: Bandcamp
+  url: https://lidylle.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ea29e836c47bb75ef69da51018b269fa.jpg
+  width: 1080
+  height: 645
+  page: https://www.last.fm/music/L%27idylle
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lidylle.bandcamp.com
+releases:
+- title: ROMANCE / VIOLENCE
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1215509289_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lidylle.bandcamp.com/album/romance-violence
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2341589256
+      track: 679461399
+  source: https://lidylle.bandcamp.com/album/romance-violence
+  with_links: []
+- title: Pardon pour mon absence, je suis allé mourir à l'abri des regards.
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2873712715_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://spleencorerecords.bandcamp.com/album/sc30-pardon-pour-mon-absence-je-suis-all-mourir-labri-des-regards
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3063649539
+      track: 1649738838
+  source: https://spleencorerecords.bandcamp.com/album/sc30-pardon-pour-mon-absence-je-suis-all-mourir-labri-des-regards
+  with_links: []
+live:
+- title: L'IDYLLE - LIVE AU CCL
+  url: https://www.youtube.com/watch?v=Hqbzy2fetPI
+  channel: CRAMÉ. / Sur Les Cendres
+  kind: full_set
+  year: 2026
+  seconds: 2086
+  views: 371
+  embed:
+    type: youtube
+    video: Hqbzy2fetPI
+- title: L'IDYLLE (FRA) - Live at Le Klub, Paris, France 07-04-2026
+  url: https://www.youtube.com/watch?v=_I4KAQQEHTw
+  channel: FAYAFEL
+  kind: full_set
+  year: 2026
+  seconds: 896
+  views: 223
+  embed:
+    type: youtube
+    video: _I4KAQQEHTw
+- title: L'IDYLLE - Darwin Skatepark - 01/08/2025
+  url: https://www.youtube.com/watch?v=kqFM6PIvCiY
+  channel: Resonance Vault
+  kind: full_set
+  year: 2025
+  seconds: 1740
+  views: 231
+  embed:
+    type: youtube
+    video: kqFM6PIvCiY
+- title: L'Idylle / Live El Camino Caen / 23.02.2023
+  url: https://www.youtube.com/watch?v=LZZ9pgEcRwQ
+  channel: Anna // Barbie Frankenstein
+  kind: full_set
+  year: 2023
+  seconds: 1564
+  views: 236
+  embed:
+    type: youtube
+    video: LZZ9pgEcRwQ
+- title: L'Idylle / Live Le 3 Pièces Rouen / 02.11.22
+  url: https://www.youtube.com/watch?v=I1YftIh1aaY
+  channel: Anna // Barbie Frankenstein
+  kind: full_set
+  year: 2022
+  seconds: 1333
+  views: 228
+  embed:
+    type: youtube
+    video: I1YftIh1aaY
+- title: L'IDYLLE (FRA) - Live at Le Cirque Électrique, Paris, France 16-07-2025
+  url: https://www.youtube.com/watch?v=kAb51tLHQMc
+  channel: FAYAFEL
+  kind: full_set
+  year: 2025
+  seconds: 1052
+  views: 160
+  embed:
+    type: youtube
+    video: kAb51tLHQMc
+members:
+- name: Mathilde Rivet
+  id: discogs:15110636
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: We Hate You Please Die
+    slug: null
+- name: Louis Requier
+  id: discogs:17703402
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Nolwen Challes
+  id: discogs:17703405
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Thibaut Infray
+  id: discogs:17703408
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/L%27idylle
+- label: Discogs
+  url: https://www.discogs.com/artist/12180322-LIdylle
+- label: Bandcamp
+  url: https://lidylle.bandcamp.com

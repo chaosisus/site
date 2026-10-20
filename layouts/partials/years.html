@@ -1,0 +1,15 @@
+{{- $runs := slice -}}
+{{- with .Params.periods -}}
+  {{- range . -}}
+    {{- $start := index . 0 | default "?" -}}
+    {{- $end := "" }}{{ if gt (len .) 1 }}{{ with index . 1 }}{{ $end = . }}{{ end }}{{ end -}}
+    {{- if eq (string $start) (string $end) }}{{ $runs = $runs | append (string $start) -}}
+    {{- else }}{{ $runs = $runs | append (printf "%v–%v" $start $end) }}{{ end -}}
+  {{- end -}}
+{{- else -}}
+  {{- with .Params.formed -}}
+    {{- if eq $.Params.status "active" }}{{ $runs = slice (printf "%v–" .) -}}
+    {{- else if $.Params.ended }}{{ $runs = slice (printf "%v–%v" . $.Params.ended) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return delimit $runs ", " -}}

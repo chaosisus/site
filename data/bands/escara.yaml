@@ -1,0 +1,217 @@
+name: Escara
+slug: escara
+aka:
+- escara
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+- crust
+country: Colombia
+country_code: CO
+city: Cali
+region: null
+geo:
+  lat: 3.4305
+  lon: -76.5199
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2018
+  - null
+description: Hailing from Cali and active since 2018, this power trio delivers a raw and atmospheric blackened screamo that blends the emotional urgency of screamo/skramz with the icy darkness of black metal, post-hardcore drive, and subtle shoegaze textures.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Escara/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/66c4e63e9c2c36e0d6a77e09309bc64b.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/Escara
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://escaraband.bandcamp.com
+releases:
+- title: Muro de Ódio
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://i.discogs.com/ZEl9iZmTLX-YqEpuO6bmxjFZGPRx6CwVmDITGWh_kOk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTE1/MzExLTE2MDM2NzIx/MjAtODI0OS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=CwloTug-1oQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: CwloTug-1oQ
+  source: https://www.discogs.com/release/16115311-Escara-2-Muro-de-Ódio-
+  with_links: []
+- title: Otredad
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0483139116_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://escaraband.bandcamp.com/album/otredad
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2856358126
+      track: 165352425
+  source: https://escaraband.bandcamp.com/album/otredad
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Deshuesadero
+  cover:
+    url: https://f4.bcbits.com/img/a0902915702_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://escaraband.bandcamp.com/album/split-w-deshuesadero
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1155294062
+      track: 4050275968
+  source: https://escaraband.bandcamp.com/album/split-w-deshuesadero
+  with_links:
+  - name: Deshuesadero
+    slug: null
+- title: Ente Vigía
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2106025562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://escaraband.bandcamp.com/album/ente-vig-a-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1379153431
+      track: 941575145
+  source: https://escaraband.bandcamp.com/album/ente-vig-a-2
+  with_links: []
+- title: ronda 8 cantos
+  type: split
+  year: 2025
+  with:
+  - Cielöscuro
+  - Emily!Brontë
+  - Malenia
+  - Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+  - Impulso Feral
+  - Kattleya
+  - Nunca pasa nada
+  cover:
+    url: https://f4.bcbits.com/img/a4157596749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1057128619
+      track: 309791179
+  source: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+  with_links:
+  - name: Cielöscuro
+    slug: cieloscuro
+  - name: Emily!Brontë
+    slug: emily-bronte
+  - name: Malenia
+    slug: malenia
+  - name: Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: Impulso Feral
+    slug: impulso-feral
+  - name: Kattleya
+    slug: kattleya
+  - name: Nunca pasa nada
+    slug: nunca-pasa-nada
+- title: memorias previas a la extinción
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2511565567_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nidofisicos.bandcamp.com/album/escara-memorias-previas-a-la-extinci-n
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4257358392
+      track: 1562688960
+  source: https://nidofisicos.bandcamp.com/album/escara-memorias-previas-a-la-extinci-n
+  with_links: []
+live:
+- title: Escara | Estruendo Antifascista Live Vol. II
+  url: https://www.youtube.com/watch?v=TWZBNhIosF4
+  channel: Escara
+  kind: full_set
+  year: 2021
+  seconds: 753
+  views: 1252
+  embed:
+    type: youtube
+    video: TWZBNhIosF4
+- title: ESCARA en vivo desde Pirata - MEMORIAS SONORAS - Powered by Nido de Ratas
+  url: https://www.youtube.com/watch?v=EY7V7acPubU
+  channel: Pirata Music
+  kind: full_set
+  year: 2026
+  seconds: 773
+  views: 247
+  embed:
+    type: youtube
+    video: EY7V7acPubU
+members:
+- name: Sebastián Osorio
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Joshua Campaz
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Juan José Moya
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Escara
+- label: Discogs
+  url: https://www.discogs.com/artist/8226651-Escara-2
+- label: Bandcamp
+  url: https://escaraband.bandcamp.com

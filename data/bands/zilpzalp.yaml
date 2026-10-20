@@ -1,0 +1,95 @@
+name: ZilpZalp
+slug: zilpzalp
+aka:
+- Zilp Zalp
+- Zilpzalp
+genres:
+- screamo
+tags:
+- emo
+- mathy
+country: Germany
+country_code: DE
+city: Dortmund
+region: null
+geo:
+  lat: 51.5149
+  lon: 7.466
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: ...unter dem Eis (2020)'
+periods: null
+description: ZilpZalp is a screamo band from Dortmund, Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Zilpzalp/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0019741064_10.jpg
+  width: 1200
+  height: 900
+  page: https://zilpzalp.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://zilpzalp.bandcamp.com
+releases:
+- title: '...auf den Versen'
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1648451727_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/auf-den-versen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2795100993
+      track: 3563650990
+  source: https://zzdiy.bandcamp.com/album/auf-den-versen
+  with_links: []
+- title: '...unter dem Eis'
+  type: split
+  year: 2020
+  with:
+  - Probably Not
+  cover:
+    url: https://f4.bcbits.com/img/a4135662901_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zilpzalp.bandcamp.com/album/unter-dem-eis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1001233637
+      track: 3643770753
+  source: https://zilpzalp.bandcamp.com/album/unter-dem-eis
+  with_links:
+  - name: Probably Not
+    slug: null
+live:
+- title: 'ZilpZalp Full Session | Sunsetter Sessions #17'
+  url: https://www.youtube.com/watch?v=8vlpSvwuHb8
+  channel: Sunsetter Recording Studio
+  kind: session
+  year: 2020
+  seconds: 505
+  views: 995
+  embed:
+    type: youtube
+    video: 8vlpSvwuHb8
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Zilpzalp
+- label: Discogs
+  url: https://www.discogs.com/artist/6028972-ZilpZalp
+- label: Bandcamp
+  url: https://zilpzalp.bandcamp.com

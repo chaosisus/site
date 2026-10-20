@@ -1,0 +1,76 @@
+name: Cuck
+slug: cuck
+aka:
+- CUCK
+genres:
+- screamo
+tags:
+- grind
+- powerviolence
+country: New Zealand
+country_code: NZ
+city: Dunedin
+region: null
+geo:
+  lat: -45.8742
+  lon: 170.5036
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Cuck (2022)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4b94a8d9e33c16a43c9c4bd6f7ac3409.jpg
+  width: 1600
+  height: 1600
+  page: https://www.last.fm/music/Cuck
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://gocuckyourself.bandcamp.com
+releases:
+- title: Cuck
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3570765292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dhdc.bandcamp.com/album/cuck
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2683517630
+      track: 1609010189
+  source: https://dhdc.bandcamp.com/album/cuck
+  with_links: []
+live: []
+members:
+- name: Lana
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gabe
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cuck
+- label: Discogs
+  url: https://www.discogs.com/artist/7640121-Cuck-2
+- label: Bandcamp
+  url: https://gocuckyourself.bandcamp.com

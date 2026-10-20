@@ -1,0 +1,128 @@
+name: thorn tire
+slug: thorn-tire
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Georgia
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Flint Spark Fire & Ashes (2022)'
+periods: null
+description: Thorn Tire is a solo bedroom-skramz project by Carter Brown from Georgia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/thorn+tire/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0018447510_10.jpg
+  width: 522
+  height: 378
+  page: https://thorntire.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://thorntire.bandcamp.com
+releases:
+- title: i miss the water tower
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3692233046_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thorntire.bandcamp.com/album/i-miss-the-water-tower
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1808491845
+      track: 3933115442
+  source: https://thorntire.bandcamp.com/album/i-miss-the-water-tower
+  with_links: []
+- title: Flint Spark Fire & Ashes
+  type: split
+  year: 2022
+  with:
+  - Kerosene Heights
+  - Drunk Uncle
+  - Rose Ceremony
+  cover:
+    url: https://i.discogs.com/l6qWrip6jT_PgNqCvHBvLu9eVdPW5lzhbmzysmCVpsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzc1/MzI0LTE2ODY2ODc3/NjUtOTgzMy5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_lsnGWWXz4Wuv5Ab48eLxycS-dOl25OqMQ
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_lsnGWWXz4Wuv5Ab48eLxycS-dOl25OqMQ
+  source: https://www.discogs.com/release/27375324-Kerosene-Heights-Drunk-Uncle-2-Thorn-Tire-Rose-Ceremony-Flint-Spark-Fire-Ashes
+  with_links:
+  - name: Kerosene Heights
+    slug: null
+  - name: Drunk Uncle
+    slug: null
+  - name: Rose Ceremony
+    slug: rose-ceremony
+- title: look death in the eyes and spit
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2668648646_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thorntire.bandcamp.com/album/look-death-in-the-eyes-and-spit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1867112013
+      track: 2649884883
+  source: https://thorntire.bandcamp.com/album/look-death-in-the-eyes-and-spit
+  with_links: []
+live: []
+members:
+- name: Carter Brown
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  - drums
+  years: null
+  also: []
+- name: good will hunting
+  id: null
+  status: current
+  roles:
+  - electronics
+  years: null
+  also: []
+- name: cowboy bebop movie
+  id: null
+  status: current
+  roles:
+  - electronics
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/thorn+tire
+- label: Discogs
+  url: https://www.discogs.com/artist/9542752-Thorn-Tire
+- label: Bandcamp
+  url: https://thorntire.bandcamp.com

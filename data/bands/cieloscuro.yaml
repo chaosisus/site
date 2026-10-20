@@ -1,0 +1,114 @@
+name: Cielöscuro
+slug: cieloscuro
+aka:
+- Cieloscuro
+genres:
+- screamo
+tags:
+- emo
+- blackened
+country: Colombia
+country_code: CO
+city: Bogotá
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fae48dc28717958f4a2201f4d8c3f503.jpg
+  width: 1065
+  height: 710
+  page: https://www.last.fm/music/Cieloscuro
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cielscuroskramz.bandcamp.com
+releases:
+- title: ronda 8 cantos
+  type: split
+  year: 2025
+  with:
+  - Emily!Brontë
+  - Escara
+  - Malenia
+  - Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+  - Impulso Feral
+  - Kattleya
+  - Nunca pasa nada
+  cover:
+    url: https://f4.bcbits.com/img/a4157596749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1057128619
+      track: 309791179
+  source: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+  with_links:
+  - name: Emily!Brontë
+    slug: emily-bronte
+  - name: Escara
+    slug: escara
+  - name: Malenia
+    slug: malenia
+  - name: Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: Impulso Feral
+    slug: impulso-feral
+  - name: Kattleya
+    slug: kattleya
+  - name: Nunca pasa nada
+    slug: nunca-pasa-nada
+- title: Lo Que Extrañas Ya No Existe
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0272699292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cielscuroskramz.bandcamp.com/album/lo-que-extra-as-ya-no-existe
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2429722317
+      track: 665086271
+  source: https://cielscuroskramz.bandcamp.com/album/lo-que-extra-as-ya-no-existe
+  with_links: []
+- title: Vivir al Borde, Contemplar al Vacío
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0165077309_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cielscuroskramz.bandcamp.com/album/vivir-al-borde-contemplar-al-vac-o
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1900483987
+      track: 3459978129
+  source: https://cielscuroskramz.bandcamp.com/album/vivir-al-borde-contemplar-al-vac-o
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cieloscuro
+- label: Bandcamp
+  url: https://cielscuroskramz.bandcamp.com

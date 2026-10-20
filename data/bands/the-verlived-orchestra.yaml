@@ -1,0 +1,103 @@
+name: the verlived orchestra
+slug: the-verlived-orchestra
+aka:
+- The Verlived Orchestra
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Indonesia
+country_code: ID
+city: Bandung
+region: null
+geo:
+  lat: -6.9222
+  lon: 107.6069
+formed: 2013
+formed_basis: source
+ended: 2016
+status: inactive
+status_basis: source
+periods:
+- - 2013
+  - 2016
+description: Kashiwa Yukina tribute band from Bandung, Indonesia. Their music described as stop-and-go, raw, and dramatic, with a lot of sound sampling on many of their songs.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/the+verlived+orchestra/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/72adfd014a3a8ea2d667f72a7f38bc00.jpg
+  width: 4272
+  height: 2848
+  page: https://www.last.fm/music/the+verlived+orchestra
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://theverlivedorchestra.bandcamp.com
+releases:
+- title: ECLIPSE split
+  type: split
+  year: 2015
+  with:
+  - SiFulan
+  - Inquiry Last Scenery
+  cover:
+    url: https://f4.bcbits.com/img/a3689095157_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theverlivedorchestra.bandcamp.com/album/eclipse-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2131442618
+      track: 1142916256
+  source: https://theverlivedorchestra.bandcamp.com/album/eclipse-split
+  with_links:
+  - name: SiFulan
+    slug: null
+  - name: Inquiry Last Scenery
+    slug: inquiry-last-scenery
+- title: she is actually a lot more expressive, why don't you search for her
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3991096203_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://benalurecords.bandcamp.com/album/she-is-actually-a-lot-more-expressive-why-dont-you-search-for-her-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 72242439
+      track: 913304368
+  source: https://benalurecords.bandcamp.com/album/she-is-actually-a-lot-more-expressive-why-dont-you-search-for-her-ep
+  with_links: []
+live: []
+members:
+- name: Dimaz Ramadhan Putra
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - bass
+  - programming
+  years: null
+  also: []
+- name: EZRobo
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/the+verlived+orchestra
+- label: Bandcamp
+  url: https://theverlivedorchestra.bandcamp.com

@@ -1,0 +1,110 @@
+name: Gatecrash
+slug: gatecrash
+aka:
+- gatecrash
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Geelong
+region: null
+geo:
+  lat: -38.1471
+  lon: 144.3607
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: flood (2024)'
+periods: null
+description: geelong screamo.
+description_source:
+  label: Bandcamp
+  url: https://gatecrash1.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3544f59b12cf49869a924397ae72be78.jpg
+  width: 676
+  height: 545
+  page: https://www.last.fm/music/Gatecrash
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://gatecrash1.bandcamp.com
+releases:
+- title: flood
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0981750187_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gatecrash1.bandcamp.com/album/flood
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 542871581
+      track: 3810783122
+  source: https://gatecrash1.bandcamp.com/album/flood
+  with_links: []
+- title: the life that lies between
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1043269133_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gatecrash1.bandcamp.com/album/the-life-that-lies-between
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 303036792
+      track: 3713065883
+  source: https://gatecrash1.bandcamp.com/album/the-life-that-lies-between
+  with_links: []
+live: []
+members:
+- name: ASHER BENSON
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: DARCY FLETCHER
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: ALLISTAIRE LANG
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: riley illingworth
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Gatecrash
+- label: Discogs
+  url: https://www.discogs.com/artist/18087510-Gatecrash-5
+- label: Bandcamp
+  url: https://gatecrash1.bandcamp.com

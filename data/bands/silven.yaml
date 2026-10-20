@@ -1,0 +1,67 @@
+name: Silven
+slug: silven
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Grand Rapids
+region: Michigan
+geo:
+  lat: 42.9634
+  lon: -85.6681
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0039556083_10.jpg
+  width: 800
+  height: 1200
+  page: https://silven.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://silven.bandcamp.com
+releases:
+- title: 2X4 Split
+  type: split
+  year: 2025
+  with:
+  - Norfair
+  - Snowbirds
+  - Rosacade
+  cover:
+    url: https://f4.bcbits.com/img/a1048000748_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blackdicerecords.bandcamp.com/album/2x4-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2420995946
+      track: 2516081647
+  source: https://blackdicerecords.bandcamp.com/album/2x4-split
+  with_links:
+  - name: Norfair
+    slug: norfair
+  - name: Snowbirds
+    slug: null
+  - name: Rosacade
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Silven
+- label: Discogs
+  url: https://www.discogs.com/artist/17271910-Silven
+- label: Bandcamp
+  url: https://silven.bandcamp.com

@@ -1,0 +1,90 @@
+name: GlitterGutz
+slug: glittergutz
+aka:
+- Glittergutz
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Brattleboro
+region: Vermont
+geo:
+  lat: 42.8509
+  lon: -72.5579
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Gut Rock (2017)'
+periods: null
+description: Brattleboro Vermont Punky Screamo
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/18270153-Glittergutz
+photo:
+  url: https://f4.bcbits.com/img/0009463381_10.jpg
+  width: 1200
+  height: 798
+  page: https://glittergutz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://glittergutz.bandcamp.com
+releases:
+- title: Gut Rock
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3475833749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glittergutz.bandcamp.com/album/gut-rock
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3147738744
+      track: 1709094026
+  source: https://glittergutz.bandcamp.com/album/gut-rock
+  with_links: []
+live: []
+members:
+- name: Little Jon
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Eddi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Adam
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Kenzi
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/GlitterGutz
+- label: Discogs
+  url: https://www.discogs.com/artist/18270153-Glittergutz
+- label: Bandcamp
+  url: https://glittergutz.bandcamp.com

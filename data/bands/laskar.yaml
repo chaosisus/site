@@ -1,0 +1,73 @@
+name: laskar
+slug: laskar
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Slovakia
+country_code: SK
+city: Prievidza
+region: null
+geo:
+  lat: 48.7745
+  lon: 18.6275
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: horná nitra screamo
+description_source:
+  label: Bandcamp
+  url: https://laskarband.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://laskarband.bandcamp.com
+releases:
+- title: laskar
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1756051271_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laskarband.bandcamp.com/album/laskar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3122350668
+      track: 2249469615
+  source: https://laskarband.bandcamp.com/album/laskar
+  with_links: []
+live: []
+members:
+- name: adam
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: filip
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: kiko
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Laskar
+- label: Bandcamp
+  url: https://laskarband.bandcamp.com

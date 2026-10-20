@@ -1,0 +1,114 @@
+name: SeeYouSoon
+slug: seeyousoon
+aka:
+- Seeyousoon
+- seeyousoon.
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Edmonton
+region: Alberta
+geo:
+  lat: 53.5501
+  lon: -113.4687
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Edmonton, Alberta.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17955867-Seeyousoon-2
+photo:
+  url: https://f4.bcbits.com/img/0040072611_10.jpg
+  width: 1094
+  height: 900
+  page: https://seeyousoonyeg.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://seeyousoonyeg.bandcamp.com
+releases:
+- title: we'll race the kids we hate into heaven
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1401375527_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seeyousoonyeg.bandcamp.com/album/well-race-the-kids-we-hate-into-heaven
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2396963002
+      track: 1204055132
+  source: https://seeyousoonyeg.bandcamp.com/album/well-race-the-kids-we-hate-into-heaven
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Wounded Deer
+  cover:
+    url: https://f4.bcbits.com/img/a1617954720_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seeyousoonyeg.bandcamp.com/album/wounded-deer-seeyousoon-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 252415109
+      track: 1756401613
+  source: https://seeyousoonyeg.bandcamp.com/album/wounded-deer-seeyousoon-split
+  with_links:
+  - name: Wounded Deer
+    slug: wounded-deer
+live:
+- title: seeyousoon. live @ the aviary
+  url: https://www.youtube.com/watch?v=qBTUq52OvcQ
+  channel: Ben B
+  kind: full_set
+  year: 2025
+  seconds: 1696
+  views: 66
+  embed:
+    type: youtube
+    video: qBTUq52OvcQ
+members:
+- name: Jack Dickson
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Jeremy Oliver
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Ben Bunker
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/17955867-Seeyousoon-2
+- label: Bandcamp
+  url: https://seeyousoonyeg.bandcamp.com

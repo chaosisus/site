@@ -1,0 +1,117 @@
+name: Mesa Verde
+slug: mesa-verde
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+- emo
+country: United Kingdom
+country_code: GB
+city: Glasgow
+region: null
+geo:
+  lat: 55.8651
+  lon: -4.2576
+formed: 2004
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2010
+description: Screamo band from Glasgow, United Kingdom active in 2004-2010.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2266559-Mesa-Verde
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e12ddc9a58e24b7bae5110c01f77a3e5.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Mesa+Verde
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2266559-Mesa-Verde
+releases:
+- title: In This Silence We Will Slow Dance
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/7DSb2R9xPjZ60oEraLqUUrFktjPMb0M84etTpNE8KG8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mjkz/NTUtMTQwNjU3OTM1/OC0xNDQyLmpwZWc.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=qmvN4bX-6_o,4xs88_S2LZU,LApJ7NfWo4o,LHDm7tTBpak
+    platform: youtube
+    embed:
+      type: youtube
+      video: qmvN4bX-6_o
+      videos:
+      - qmvN4bX-6_o
+      - 4xs88_S2LZU
+      - LApJ7NfWo4o
+      - LHDm7tTBpak
+  source: https://www.discogs.com/release/5929355-Mesa-Verde-In-This-Silence-We-Will-Slow-Dance
+  with_links: []
+- title: Amor Fati
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/oj6ozrtQqJ4c_9fZjuSopI9PNyBC8UWBm2R1CLVtBKI/rs:fit/g:sm/q:90/h:480/w:485/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTA0/NTYtMTMwNjg0OTc4/MC5qcGVn.jpeg
+    width: 485
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=qUhiq9BdXjs
+    platform: youtube
+    embed:
+      type: youtube
+      video: qUhiq9BdXjs
+  source: https://www.discogs.com/release/2910456-Mesa-Verde-Amor-Fati
+  with_links: []
+- title: The Old Road
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/_UDxehUZzvHWu0aLnRZ5ohFjnCY2SNawL6pxuafg4NQ/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTg1/MjAtMTU0MDY0MDY3/OC02MzU2LmpwZWc.jpeg
+    width: 600
+    height: 585
+  listen:
+    url: https://www.youtube.com/watch?v=nvm90SWffbw
+    platform: youtube
+    embed:
+      type: youtube
+      video: nvm90SWffbw
+  source: https://www.discogs.com/release/4158520-Mesa-Verde-The-Old-Road
+  with_links: []
+live: []
+members:
+- name: David McLeod
+  id: discogs:6779268
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Thomas Paterson
+  id: discogs:6779270
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Derek Reid
+  id: discogs:6779272
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mesa+Verde
+- label: Discogs
+  url: https://www.discogs.com/artist/2266559-Mesa-Verde

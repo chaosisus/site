@@ -1,0 +1,75 @@
+name: Triste
+slug: triste
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: EP (2019)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://tristeband.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3623415091_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tristeband.bandcamp.com/album/triste-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3702977554
+      track: 3168285954
+  source: https://tristeband.bandcamp.com/album/triste-ep
+  with_links: []
+live: []
+members:
+- name: Falique
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Redzwa
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Fadli
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Allan
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://tristeband.bandcamp.com

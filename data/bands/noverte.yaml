@@ -1,0 +1,131 @@
+name: Noverte
+slug: noverte
+aka:
+- NOVERTE
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: Italy
+country_code: IT
+city: Bologna
+region: null
+geo:
+  lat: 44.4938
+  lon: 11.3387
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Five beating hearts stand together to form Noverte, a unique sight on reality, an intense depiction of interior worlds. Noverte is widely inspired by screamo and emo songs, combining them to intricate and dissonant sounds from post-hardcore.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Noverte/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0039021236_10.jpg
+  width: 1200
+  height: 800
+  page: https://noverte.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://noverte.bandcamp.com
+releases:
+- title: Con uno sguardo solo
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2353658946_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rrc-03-noverte-con-uno-sguardo-solo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3855333632
+      track: 838099367
+  source: https://remorserecords.bandcamp.com/album/rrc-03-noverte-con-uno-sguardo-solo
+  with_links: []
+- title: Life in minor
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1313637778_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/life-in-minor
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1240167436
+      track: 3942727855
+  source: https://zzdiy.bandcamp.com/album/life-in-minor
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - shizune
+  cover:
+    url: https://f4.bcbits.com/img/a0496790246_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shizune.bandcamp.com/album/noverte-shizune-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2026995901
+      track: 720209779
+  source: https://shizune.bandcamp.com/album/noverte-shizune-split
+  with_links:
+  - name: shizune
+    slug: shizune
+live:
+- title: Noverte live at CS Bocciodromo, Vicenza
+  url: https://www.youtube.com/watch?v=cKYHe9u5tZE
+  channel: FullHC
+  kind: full_set
+  year: 2023
+  seconds: 1284
+  views: 1573
+  embed:
+    type: youtube
+    video: cKYHe9u5tZE
+- title: Noverte @Freakout
+  url: https://www.youtube.com/watch?v=SKduckKJzvs
+  channel: Vittorio Marchetti
+  kind: full_set
+  year: 2025
+  seconds: 1927
+  views: 905
+  embed:
+    type: youtube
+    video: SKduckKJzvs
+- title: Noverte - live @ Magazzino sul Po, Torino 02/11/24
+  url: https://www.youtube.com/watch?v=-7O0vfkKn_I
+  channel: Turin Moving Parts
+  kind: full_set
+  year: 2024
+  seconds: 1862
+  views: 604
+  embed:
+    type: youtube
+    video: -7O0vfkKn_I
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Noverte
+- label: Discogs
+  url: https://www.discogs.com/artist/13612996-Noverte
+- label: Bandcamp
+  url: https://noverte.bandcamp.com

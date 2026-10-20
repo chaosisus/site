@@ -1,0 +1,94 @@
+name: Eyrie
+slug: eyrie
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Untitled (2015)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/voYtWGuN8sWWYKOVTzv107WHwNfxdrXze8fBVZszPAA/rs:fit/g:sm/q:90/h:600/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5MzAw/MTMtMTQzNzI5NDQ3/Mi02MTUyLmpwZWc.jpeg
+  width: 387
+  height: 600
+  page: https://www.discogs.com/artist/2930013-Eyrie
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2930013-Eyrie
+releases:
+- title: Untitled
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://i.discogs.com/6KqOhHUadtdQeHHyNZIOyIiQ5fKgnq1UeVUiLA-dpNc/rs:fit/g:sm/q:90/h:360/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MTAw/MjktMTQ0ODE2NzM2/MC0zOTk5LmpwZWc.jpeg
+    width: 600
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=nddAfxOSPbs
+    platform: youtube
+    embed:
+      type: youtube
+      video: nddAfxOSPbs
+  source: https://www.discogs.com/release/7710029-Eyrie-Untitled
+  with_links: []
+live:
+- title: Eyrie. Live in Oldschoolbar. SpB. 24.03.2013
+  url: https://www.youtube.com/watch?v=srjaAUaj1hA
+  channel: pengvin86
+  kind: full_set
+  year: 2013
+  seconds: 887
+  views: 794
+  embed:
+    type: youtube
+    video: srjaAUaj1hA
+- title: Eyrie 25.08.13 BlurCafe
+  url: https://www.youtube.com/watch?v=w6fKKsWicBQ
+  channel: S D
+  kind: full_set
+  year: 2013
+  seconds: 1095
+  views: 698
+  embed:
+    type: youtube
+    video: w6fKKsWicBQ
+members:
+- name: Haunted
+  id: discogs:3714186
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rapist
+    slug: null
+  - name: Skin Repulsion
+    slug: null
+  - name: Whoredom
+    slug: null
+- name: Haut
+  id: discogs:7267476
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2930013-Eyrie

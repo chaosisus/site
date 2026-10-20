@@ -1,0 +1,112 @@
+name: The Jhai Alai
+slug: the-jhai-alai
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: Singapore
+country_code: SG
+city: null
+region: null
+geo: null
+formed: 1997
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Death To Boring Metal (2002)'
+periods: null
+description: Emotional hardcore band from Singapore.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2382868-The-Jhai-Alai
+photo:
+  url: https://i.discogs.com/d5-K_gthUGhTGRG8IDaNlCW1TojZTdfI6ebLFVCL5jc/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIzODI4/NjgtMTczMzg3NTcz/OC00NTExLmpwZWc.jpeg
+  width: 599
+  height: 561
+  page: https://www.discogs.com/artist/2382868-The-Jhai-Alai
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2382868
+releases:
+- title: The Jhai Alai
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/0dfa68dc-d65d-4073-9c22-7333cd0466fd/42565881479-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=XnefjM_OBr4
+    platform: youtube
+    embed:
+      type: youtube
+      video: XnefjM_OBr4
+  source: https://musicbrainz.org/release-group/ac747f2c-243b-45bd-8cef-3072cb1bec3d
+  with_links: []
+- title: Death To Boring Metal
+  type: split
+  year: 2002
+  with:
+  - Secret Seven
+  - Jahilia
+  cover:
+    url: https://i.discogs.com/aO9Dy2PzTOkuyfWa6klMexB0wDjCqkCtOKyEMPF548E/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTk5/MzAxLTE1NDk4MDgy/NDAtMTI5NC5qcGVn.jpeg
+    width: 600
+    height: 587
+  listen: null
+  source: https://www.discogs.com/release/13199301-Secret-Seven-Jahilia-Jhai-Alai-Death-To-Boring-Metal
+  with_links:
+  - name: Secret Seven
+    slug: null
+  - name: Jahilia
+    slug: null
+live: []
+members:
+- name: Nizam Sukri
+  id: discogs:6715164
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Plainsunset
+    slug: null
+- name: Ronny Laily
+  id: discogs:6715165
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: My Precious
+    slug: null
+  - name: Plainsunset
+    slug: null
+  - name: Kindread
+    slug: null
+- name: Yamani
+  id: discogs:6766089
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Arvind
+  id: discogs:7838200
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/0cdaadf9-731d-44b1-942c-b719750cdcce
+- label: Last.fm
+  url: https://www.last.fm/music/The+Jhai+Alai
+- label: Discogs
+  url: https://www.discogs.com/artist/2382868-The-Jhai-Alai

@@ -1,0 +1,76 @@
+name: emes
+slug: emes
+aka:
+- Emes
+genres:
+- screamo
+tags: []
+country: Switzerland
+country_code: CH
+city: Zürich
+region: null
+geo:
+  lat: 47.3667
+  lon: 8.55
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0045272526_10.jpg
+  width: 500
+  height: 500
+  page: https://emesisaband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://emesisaband.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - plastic bags for helmets
+  cover:
+    url: https://f4.bcbits.com/img/a1056387898_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ruraltrauma.bandcamp.com/album/split-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3701512710
+      track: 2000499793
+  source: https://ruraltrauma.bandcamp.com/album/split-tape
+  with_links:
+  - name: plastic bags for helmets
+    slug: null
+live: []
+members:
+- name: laura
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: daniel
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: basil
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://emesisaband.bandcamp.com

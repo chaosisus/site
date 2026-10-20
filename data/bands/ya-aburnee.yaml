@@ -1,0 +1,74 @@
+name: Ya'aburnee
+slug: ya-aburnee
+aka: []
+genres:
+- screamo
+tags:
+- blackened
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 3 songs (2013)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a56125d12b4b500969c983983a603951.jpg
+  width: 4096
+  height: 2733
+  page: https://www.last.fm/music/Ya%27aburnee
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://yaaburnee.bandcamp.com
+releases:
+- title: 3 songs
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1619190364_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yaaburnee.bandcamp.com/album/3-songs-cassette
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2124588943
+      track: 3117265083
+  source: https://yaaburnee.bandcamp.com/album/3-songs-cassette
+  with_links: []
+live: []
+members:
+- name: Landry
+  id: discogs:3146136
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Khan
+    slug: null
+  - name: Albatros
+    slug: null
+  - name: Mortläch
+    slug: null
+  - name: Sedimentum
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ya%27aburnee
+- label: Discogs
+  url: https://www.discogs.com/artist/4137500-Yaaburnee
+- label: Bandcamp
+  url: https://yaaburnee.bandcamp.com

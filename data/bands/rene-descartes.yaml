@@ -1,0 +1,128 @@
+name: René Descartes
+slug: rene-descartes
+aka:
+- RENÉ DESCARTES
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Francisco
+region: California
+geo:
+  lat: 37.7749
+  lon: -122.4194
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: René Descartes (2017)'
+periods: null
+description: 4 piece Anarcho Queer Screamo band from San Francisco. members of allmywisheswerethrowndownawellandshoulddiethere and Flowers Taped To Pens/Meryl Streaker.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ren%C3%A9+Descartes/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2b0a0bd137e7836287440a2c6b826b5d.jpg
+  width: 2144
+  height: 1424
+  page: https://www.last.fm/music/Ren%C3%A9+Descartes
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://renedescartes.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4070122713_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://renedescartes.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3829211367
+      track: 1454277281
+  source: https://renedescartes.bandcamp.com/album/demo-2
+  with_links: []
+- title: René Descartes
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1524066589_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/ren-descartes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1965555699
+      track: 108979396
+  source: https://zegemabeachrecords.bandcamp.com/album/ren-descartes
+  with_links: []
+live: []
+members:
+- name: Connie Sgarbossa
+  id: discogs:5016872
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Flowers Taped to Pens
+    slug: flowers-taped-to-pens
+  - name: Meryl Streaker
+    slug: meryl-streaker
+  - name: SeeYouSpaceCowboy
+    slug: null
+- name: Ethan Sgarbossa
+  id: discogs:5016874
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Flowers Taped to Pens
+    slug: flowers-taped-to-pens
+  - name: SeeYouSpaceCowboy
+    slug: null
+  - name: Staining The Twilight Black
+    slug: null
+- name: Silas Smith
+  id: discogs:5016873
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Flowers Taped to Pens
+    slug: flowers-taped-to-pens
+  - name: Meryl Streaker
+    slug: meryl-streaker
+connected:
+- name: Flowers Taped to Pens
+  slug: flowers-taped-to-pens
+  via:
+  - Silas Smith
+  - Connie Sgarbossa
+  - Ethan Sgarbossa
+- name: Meryl Streaker
+  slug: meryl-streaker
+  via:
+  - Connie Sgarbossa
+  - Silas Smith
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ren%C3%A9+Descartes
+- label: Discogs
+  url: https://www.discogs.com/artist/5012318-René-Descartes-2
+- label: Bandcamp
+  url: https://renedescartes.bandcamp.com

@@ -1,0 +1,97 @@
+name: Lang
+slug: lang
+aka:
+- lang
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: Tokyo
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: L (2021)'
+periods: null
+description: lang is a screamo/ hardcore band from Tokyo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lang/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/89b440f73d6401a775ac9e8fc7e08635.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Lang
+  credit: Last.fm
+links: []
+releases:
+- title: Cahier
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1683414021_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk148-lang-cahier-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1669949168
+      track: 269423519
+  source: https://dogknightsproductions.bandcamp.com/album/dk148-lang-cahier-ep
+  with_links: []
+- title: There Is No Reply, But Sweet Wind Blew
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1703216310_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk146-lang-there-is-no-reply-but-sweet-wind-blew-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3913587730
+      track: 1621740994
+  source: https://dogknightsproductions.bandcamp.com/album/dk146-lang-there-is-no-reply-but-sweet-wind-blew-lp
+  with_links: []
+- title: L
+  type: split
+  year: 2021
+  with:
+  - Enrai
+  - 遠来
+  cover:
+    url: https://f4.bcbits.com/img/a1029994154_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk155-l-lang-enrai-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2365380125
+      track: 3881865969
+  source: https://dogknightsproductions.bandcamp.com/album/dk155-l-lang-enrai-ep
+  with_links:
+  - name: Enrai
+    slug: null
+  - name: 遠来
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lang

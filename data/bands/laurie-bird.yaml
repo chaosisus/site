@@ -1,0 +1,87 @@
+name: laurie bird
+slug: laurie-bird
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Italy
+country_code: IT
+city: Rome
+region: null
+geo:
+  lat: 41.8919
+  lon: 12.5113
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Rome, Italy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Laurie+Bird/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c7b80683a085a8c4e95a5f60d3567cf3.jpg
+  width: 1066
+  height: 1421
+  page: https://www.last.fm/music/Laurie+Bird/+images/c7b80683a085a8c4e95a5f60d3567cf3
+  credit: Last.fm user jaimet0me
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://lauriebirdband.bandcamp.com
+releases:
+- title: mistake them for flying swans
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2482204073_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lauriebirdband.bandcamp.com/album/mistake-them-for-flying-swans
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4005190856
+      track: 3414780081
+  source: https://lauriebirdband.bandcamp.com/album/mistake-them-for-flying-swans
+  with_links: []
+live: []
+members:
+- name: Davide
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Edoardo
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Francesco
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mattia
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://lauriebirdband.bandcamp.com

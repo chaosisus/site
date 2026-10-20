@@ -1,0 +1,122 @@
+name: old pride
+slug: old-pride
+aka:
+- Old Pride
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United Kingdom
+country_code: GB
+city: Bristol
+region: null
+geo:
+  lat: 51.4552
+  lon: -2.5966
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Solo screamo/slowcore from Bristol, UK.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Old+Pride/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0045294451_10.jpg
+  width: 1200
+  height: 860
+  page: https://old-pride.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://old-pride.bandcamp.com
+releases:
+- title: bloom
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0374512751_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/bloom
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3182413637
+      track: 3776952882
+  source: https://larry187.bandcamp.com/album/bloom
+  with_links: []
+- title: i hope so./old pride
+  type: split
+  year: 2021
+  with:
+  - i hope so.
+  cover:
+    url: https://f4.bcbits.com/img/a1238011277_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://old-pride.bandcamp.com/album/i-hope-so-old-pride
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 72605121
+      track: 439978834
+  source: https://old-pride.bandcamp.com/album/i-hope-so-old-pride
+  with_links:
+  - name: i hope so.
+    slug: null
+- title: Worlds Collide
+  type: split
+  year: 2022
+  with:
+  - The Civil War in France
+  - Face Turn
+  - Summer 2000
+  - To Be Gentle
+  cover:
+    url: https://f4.bcbits.com/img/a3308800700_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://faceturntx.bandcamp.com/album/worlds-collide
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1222349122
+      track: 794368218
+  source: https://faceturntx.bandcamp.com/album/worlds-collide
+  with_links:
+  - name: The Civil War in France
+    slug: the-civil-war-in-france
+  - name: Face Turn
+    slug: null
+  - name: Summer 2000
+    slug: null
+  - name: To Be Gentle
+    slug: to-be-gentle
+live: []
+members:
+- name: Dan Melizan
+  id: discogs:8914831
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Belleza
+    slug: null
+  - name: Bitter Pill
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/7701759-Old-Pride
+- label: Bandcamp
+  url: https://old-pride.bandcamp.com

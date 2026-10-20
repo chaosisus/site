@@ -1,0 +1,218 @@
+name: Emma Goldman
+slug: emma-goldman
+aka:
+- EMMA GOLDMAN
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- noise
+country: Canada
+country_code: CA
+city: Vancouver
+region: British Columbia
+geo:
+  lat: 49.2497
+  lon: -123.1193
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Band from Vancouver, British Columbia (BC)
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6510343-Emma-Goldman-3
+photo:
+  url: https://f4.bcbits.com/img/0038353019_10.jpg
+  width: 600
+  height: 600
+  page: https://emma-goldman.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://emma-goldman.bandcamp.com
+releases:
+- title: Emma Goldman
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2267040376_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emma-goldman.bandcamp.com/album/emma-goldman
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2870827493
+      track: 133515003
+  source: https://emma-goldman.bandcamp.com/album/emma-goldman
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Clavel
+  cover:
+    url: https://f4.bcbits.com/img/a2535694226_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emma-goldman.bandcamp.com/album/emma-goldman-clavel-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2949460937
+      track: 2070240686
+  source: https://emma-goldman.bandcamp.com/album/emma-goldman-clavel-split
+  with_links:
+  - name: Clavel
+    slug: clavel
+- title: Meditations in Affinity | Solicitude
+  type: split
+  year: 2020
+  with:
+  - Almanac Man
+  - Abandoncy
+  - BIGHAND
+  - BIGKNIFE
+  cover:
+    url: https://f4.bcbits.com/img/a3720573867_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emma-goldman.bandcamp.com/album/meditations-in-affinity-solicitude
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2396926560
+  source: https://emma-goldman.bandcamp.com/album/meditations-in-affinity-solicitude
+  with_links:
+  - name: Almanac Man
+    slug: null
+  - name: Abandoncy
+    slug: null
+  - name: BIGHAND
+    slug: null
+  - name: BIGKNIFE
+    slug: null
+- title: all you are is we
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0582121592_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/all-you-are-is-we
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3263745863
+      track: 38611480
+  source: https://zegemabeachrecords.bandcamp.com/album/all-you-are-is-we
+  with_links: []
+live:
+- title: EMMA GOLDMAN - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=iOmXNxcRauQ
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1546
+  views: 1467
+  embed:
+    type: youtube
+    video: iOmXNxcRauQ
+- title: EMMA GOLDMAN - Feb 10, 2024 (full set)
+  url: https://www.youtube.com/watch?v=_S6l95WSmPQ
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2024
+  seconds: 1282
+  views: 437
+  embed:
+    type: youtube
+    video: _S6l95WSmPQ
+- title: EMMA GOLDMAN - full set (May 16 2018 st tape release show)
+  url: https://www.youtube.com/watch?v=inLKtVne0DY
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2018
+  seconds: 1151
+  views: 525
+  embed:
+    type: youtube
+    video: inLKtVne0DY
+- title: Emma Goldman @ Red Gate 2025/04/11
+  url: https://www.youtube.com/watch?v=oIDvZfx5p2s
+  channel: YYJcore
+  kind: full_set
+  year: 2025
+  seconds: 1364
+  views: 297
+  embed:
+    type: youtube
+    video: oIDvZfx5p2s
+- title: Emma Goldman "My Disillusionment in Russia"  Chapter 5. Meeting People
+  url: https://www.youtube.com/watch?v=n9iivEpnuos
+  channel: Audio Library of Anarchism
+  kind: full_set
+  year: 2019
+  seconds: 763
+  views: 203
+  embed:
+    type: youtube
+    video: n9iivEpnuos
+- title: emma goldman live @ coa t28 28/06
+  url: https://www.youtube.com/watch?v=x1-4Z3KkT5w
+  channel: diego
+  kind: full_set
+  year: 2026
+  seconds: 1005
+  views: 164
+  embed:
+    type: youtube
+    video: x1-4Z3KkT5w
+members:
+- name: Pavel Ganapolsky
+  id: discogs:8661138
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Victoria Brindise
+  id: discogs:10923439
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Felix Ruiz de la Orden
+  id: discogs:10923442
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Hayley Schmidt
+  id: discogs:16093758
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/47dd117f-0e1d-4911-aad4-e84a40c37798
+- label: Discogs
+  url: https://www.discogs.com/artist/6510343-Emma-Goldman-3
+- label: Bandcamp
+  url: https://emma-goldman.bandcamp.com

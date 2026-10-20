@@ -1,0 +1,58 @@
+name: EMPATHETIC
+slug: empathetic
+aka:
+- Empathetic
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: null
+region: null
+geo: null
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Emoviolence from Vancouver
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/c2f4ee9d-deb8-425f-8fe3-041f20bcdff7
+photo: null
+links:
+- label: bandcamp
+  url: https://empathetic-bc.bandcamp.com
+releases:
+- title: The Room Collapses Quietly
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2783558970_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/the-room-collapses-quietly
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 377655270
+      track: 1337523034
+  source: https://zegemabeachrecords.bandcamp.com/album/the-room-collapses-quietly
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c2f4ee9d-deb8-425f-8fe3-041f20bcdff7
+- label: Last.fm
+  url: https://www.last.fm/music/Empathetic
+- label: Bandcamp
+  url: https://empathetic-bc.bandcamp.com

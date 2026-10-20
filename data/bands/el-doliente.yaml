@@ -1,0 +1,71 @@
+name: el doliente
+slug: el-doliente
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: chiaroscuro - el doliente side (2024)'
+periods: null
+description: godless screamo from the midwest
+description_source:
+  label: Bandcamp
+  url: https://eldoliente.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://eldoliente.bandcamp.com
+releases:
+- title: chiaroscuro - el doliente side
+  type: split
+  year: 2024
+  with:
+  - deprivationn
+  - etternal sunnshine
+  - empty memories
+  cover:
+    url: https://f4.bcbits.com/img/a2304525135_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eldoliente.bandcamp.com/album/chiaroscuro-el-doliente-side
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1848174303
+      track: 148355226
+  source: https://eldoliente.bandcamp.com/album/chiaroscuro-el-doliente-side
+  with_links:
+  - name: deprivationn
+    slug: null
+  - name: etternal sunnshine
+    slug: null
+  - name: empty memories
+    slug: null
+live: []
+members:
+- name: DARIA
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/El+Doliente
+- label: Bandcamp
+  url: https://eldoliente.bandcamp.com

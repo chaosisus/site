@@ -1,0 +1,67 @@
+name: maintainer.
+slug: maintainer
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Denver
+region: Colorado
+geo:
+  lat: 39.7392
+  lon: -104.9847
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Punished for Falling Asleep (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b789f2ee6eb185709fc64df744068901.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/maintainer.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://maintainer.bandcamp.com
+releases:
+- title: Punished for Falling Asleep
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2545961114_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maintainer.bandcamp.com/album/punished-for-falling-asleep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1991600661
+      track: 82618092
+  source: https://maintainer.bandcamp.com/album/punished-for-falling-asleep
+  with_links: []
+live:
+- title: maintainer live @ d3 5/31/23
+  url: https://www.youtube.com/watch?v=ne_t5NYWrfw
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1046
+  views: 887
+  embed:
+    type: youtube
+    video: ne_t5NYWrfw
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/maintainer.
+- label: Bandcamp
+  url: https://maintainer.bandcamp.com

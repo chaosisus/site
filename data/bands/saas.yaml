@@ -1,0 +1,58 @@
+name: SAÄS
+slug: saas
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Israel
+country_code: IL
+city: Tel Aviv Yafo
+region: null
+geo:
+  lat: 32.0809
+  lon: 34.7806
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0036545130_10.jpg
+  width: 1200
+  height: 800
+  page: https://saassy.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://saassy.bandcamp.com
+releases:
+- title: Bodyheartminding
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2924733932_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shukri.bandcamp.com/album/bodyheartminding
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 153612491
+      track: 2133169605
+  source: https://shukri.bandcamp.com/album/bodyheartminding
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/SA%C3%84S
+- label: Bandcamp
+  url: https://saassy.bandcamp.com

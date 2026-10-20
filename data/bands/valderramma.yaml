@@ -1,0 +1,112 @@
+name: Valderramma
+slug: valderramma
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Chile
+country_code: CL
+city: Santiago
+region: null
+geo:
+  lat: -33.4569
+  lon: -70.6483
+formed: 2012
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2015
+description: Screamo/punk from Santiago de Chile, active between 2012 and 2015.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4968356-Valderramma-3
+photo:
+  url: https://f4.bcbits.com/img/0003474001_10.jpg
+  width: 960
+  height: 640
+  page: https://valderramma.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://valderramma.bandcamp.com
+releases:
+- title: Cinco Canciones
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3909899308_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=KtRw0xxS0gE
+    platform: youtube
+    embed:
+      type: youtube
+      video: KtRw0xxS0gE
+  source: https://valderramma.bandcamp.com/album/cinco-canciones
+  with_links: []
+- title: Hombres con Corazón de Mujer
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4218971194_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://valderramma.bandcamp.com/album/hombres-con-coraz-n-de-mujer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1889144509
+      track: 4218528261
+  source: https://valderramma.bandcamp.com/album/hombres-con-coraz-n-de-mujer
+  with_links: []
+live: []
+members:
+- name: Gonzalo Vera
+  id: discogs:14704305
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Naves
+    slug: null
+- name: Robert Rivas
+  id: discogs:15755136
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lautaro Seguel
+  id: discogs:15755157
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Matías Larrea
+  id: discogs:17377822
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Revolte
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Valderramma
+- label: Discogs
+  url: https://www.discogs.com/artist/4968356-Valderramma-3
+- label: Bandcamp
+  url: https://valderramma.bandcamp.com

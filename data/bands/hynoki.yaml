@@ -1,0 +1,88 @@
+name: Hynoki
+slug: hynoki
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Hynoki is an emoviolence band from Richmond, VA. They played their first show in January 2025 and released their debut single Phasmophobia soon after.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Hynoki/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b327a737dc2a2de883dac963e76dcb59.jpg
+  width: 1440
+  height: 1440
+  page: https://www.last.fm/music/Hynoki
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://hynoki.bandcamp.com
+releases:
+- title: Everything You Hold Dear
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0924407309_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hynoki.bandcamp.com/album/everything-you-hold-dear
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3455705299
+      track: 770118476
+  source: https://hynoki.bandcamp.com/album/everything-you-hold-dear
+  with_links: []
+live: []
+members:
+- name: Clem
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Wesley
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jon
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Clara
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Hynoki
+- label: Bandcamp
+  url: https://hynoki.bandcamp.com

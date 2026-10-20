@@ -1,0 +1,222 @@
+name: Boneflower
+slug: boneflower
+aka:
+- BONEFLOWER
+- boneflower
+genres:
+- screamo
+tags:
+- post-rock
+- post-hardcore
+- emo
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2015
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2015
+  - null
+description: Boneflower are an emotionally charged post-hardcore band from Madrid, Spain formed in 2015. Since their formation, Boneflower have embraced a hard-working DIY ethos, touring extensively across Europe and sharing the stage with bands like Touche Amore, Loma Prieta, State Faults, Trauma Ray, and others. Their commitment to their craft and the underground scene has earned them a loyal following.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Boneflower/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0026782092_10.jpg
+  width: 796
+  height: 1200
+  page: https://boneflower.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://boneflower.bandcamp.com
+releases:
+- title: I'll Be The Bones, You'll Be The Soul
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3593429322_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lifeisafunnything.bandcamp.com/album/ill-be-the-bones-youll-be-the-soul
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1617460122
+      track: 3575836572
+  source: https://lifeisafunnything.bandcamp.com/album/ill-be-the-bones-youll-be-the-soul
+  with_links: []
+- title: Empty Rooms, Full Bodies
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0437035922_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://walkingisstillhonestdiy.bandcamp.com/album/boneflower-empty-rooms-full-bodies
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1765558625
+      track: 822889403
+  source: https://walkingisstillhonestdiy.bandcamp.com/album/boneflower-empty-rooms-full-bodies
+  with_links: []
+- title: Armour
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1089872769_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boneflower.bandcamp.com/album/armour
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1027603660
+      track: 3848853586
+  source: https://boneflower.bandcamp.com/album/armour
+  with_links: []
+- title: Dolor / 遠来
+  type: split
+  year: 2021
+  with:
+  - Lang
+  cover:
+    url: https://f4.bcbits.com/img/a1406175104_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boneflower.bandcamp.com/album/dolor
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2879888335
+      track: 2924557259
+  source: https://boneflower.bandcamp.com/album/dolor
+  with_links:
+  - name: Lang
+    slug: lang
+- title: Reveries
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3490075260_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boneflower.bandcamp.com/album/reveries-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2235790623
+      track: 1565229349
+  source: https://boneflower.bandcamp.com/album/reveries-2
+  with_links: []
+live:
+- title: BONEFlOWER - New Friends Fest 2023
+  url: https://www.youtube.com/watch?v=USvKuiWJjMI
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2023
+  seconds: 2162
+  views: 2894
+  embed:
+    type: youtube
+    video: USvKuiWJjMI
+- title: BONEFLOWER live @ Life Is Strage Fest 2024
+  url: https://www.youtube.com/watch?v=r_JtaRvWabQ
+  channel: FullHC
+  kind: full_set
+  year: 2024
+  seconds: 840
+  views: 1009
+  embed:
+    type: youtube
+    video: r_JtaRvWabQ
+- title: 'Boneflower Full Session | Sunsetter Sessions #6'
+  url: https://www.youtube.com/watch?v=z72e8c2LDK0
+  channel: Sunsetter Recording Studio
+  kind: session
+  year: 2018
+  seconds: 971
+  views: 8373
+  embed:
+    type: youtube
+    video: z72e8c2LDK0
+- title: BONEFLOWER - 4K - MULTICAM FULL SET - CATHOUSE, GLASGOW - 06.09.24
+  url: https://www.youtube.com/watch?v=G2pV8JEX2XY
+  channel: Dai Tan Films
+  kind: full_set
+  year: 2024
+  seconds: 2016
+  views: 2016
+  embed:
+    type: youtube
+    video: G2pV8JEX2XY
+- title: BONEFLOWER@The Rincón Pío Sound Don Benito 27/1/2018 www.radiorag.net
+  url: https://www.youtube.com/watch?v=Famj57M8Pm0
+  channel: Radio RAG
+  kind: full_set
+  year: 2018
+  seconds: 2938
+  views: 2051
+  embed:
+    type: youtube
+    video: Famj57M8Pm0
+- title: BONEFLOWER (full set)@The Rincón Pío Sound Don Benito 9/9/2016 www.radiorag.net
+  url: https://www.youtube.com/watch?v=ElQmvzfNu_8
+  channel: Radio RAG
+  kind: full_set
+  year: 2016
+  seconds: 2518
+  views: 1823
+  embed:
+    type: youtube
+    video: ElQmvzfNu_8
+members:
+- name: Eric Montejo
+  id: discogs:6749576
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ruben Desan
+  id: discogs:6749577
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Crossed
+    slug: crossed
+connected:
+- name: Crossed
+  slug: crossed
+  via:
+  - Ruben Desan
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/bdd6df50-d868-4ce1-9852-617fa2d0f500
+- label: Last.fm
+  url: https://www.last.fm/music/Boneflower
+- label: Discogs
+  url: https://www.discogs.com/artist/4671521-Boneflower
+- label: Bandcamp
+  url: https://boneflower.bandcamp.com

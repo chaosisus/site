@@ -1,0 +1,105 @@
+name: Edgar
+slug: edgar
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Oceanside
+region: New York
+geo:
+  lat: 40.6387
+  lon: -73.6401
+formed: 1994
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1994
+  - 1996
+- - 2019
+  - null
+description: American hardcore band from Oceanside, New York.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2821740-Edgar-17
+photo:
+  url: https://f4.bcbits.com/img/0037184609_10.jpg
+  width: 1200
+  height: 675
+  page: https://edgar94.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://edgar94.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Tetsuo
+  cover:
+    url: https://i.discogs.com/6iKsJlZD6FOzTiqBMgvsBdFpb1jUdgAD4bGNuu2avaw/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTI5/MTgtMTcxNTcwNDgx/My0xMjU1LmpwZWc.jpeg
+    width: 596
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=EugSOs10Puk
+    platform: youtube
+    embed:
+      type: youtube
+      video: EugSOs10Puk
+  source: https://www.discogs.com/release/3712918-Edgar-17-Tetsuo-17-Edgar-Tetsuo
+  with_links:
+  - name: Tetsuo
+    slug: null
+live: []
+members:
+- name: Robert English
+  id: discogs:2184762
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: The State Secedes
+    slug: the-state-secedes
+- name: Corey Martin
+  id: discogs:2392841
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Irony Of Lightfoot
+    slug: null
+  - name: Last Days of August
+    slug: null
+- name: Justin Wasserman
+  id: discogs:10402585
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: John English
+  id: discogs:10726468
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: The Color Bars
+    slug: null
+connected:
+- name: The State Secedes
+  slug: the-state-secedes
+  via:
+  - Robert English
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2821740-Edgar-17
+- label: Bandcamp
+  url: https://edgar94.bandcamp.com

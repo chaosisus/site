@@ -1,0 +1,88 @@
+name: Pilot Episode
+slug: pilot-episode
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Charlottetown
+region: Prince Edward Island
+geo:
+  lat: 46.2346
+  lon: -63.1256
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: S/T (2012)'
+periods: null
+description: Pilot Episode is a screamo/hardcore band from PEI, Canada. Influenced by Joshua Fit for Battle, Funeral Diner, Hot Cross, Shikari and other late 90s and early 2000 screamo bands.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Pilot+Episode/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0000096394_10.jpg
+  width: 640
+  height: 424
+  page: https://pilotepisode.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://pilotepisode.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0054660539_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pilotepisode.bandcamp.com/album/s-t-e-p
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1979951487
+      track: 3551752187
+  source: https://pilotepisode.bandcamp.com/album/s-t-e-p
+  with_links: []
+live: []
+members:
+- name: Adam Stanley
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dylan Chew
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Calvin Monaghan
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Kyle Gallagher
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Pilot+Episode
+- label: Bandcamp
+  url: https://pilotepisode.bandcamp.com

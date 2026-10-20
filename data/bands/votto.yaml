@@ -1,0 +1,158 @@
+name: Votto
+slug: votto
+aka:
+- "\U0001F499 Votto"
+genres:
+- screamo
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Piacenza
+region: null
+geo:
+  lat: 45.0524
+  lon: 9.6934
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Gli ultimi istanti delle nostre vite precedenti (2024)'
+periods: null
+description: Piacenza based screamo band
+description_source:
+  label: Bandcamp
+  url: https://votto.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0d4143f6da2bc5d9c1d199e55fece1d1.jpg
+  width: 1105
+  height: 1099
+  page: https://www.last.fm/music/Votto
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://votto.bandcamp.com
+releases:
+- title: Panbauletto
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2307074295_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://votto.bandcamp.com/album/panbauletto-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2789925244
+      track: 2228847328
+  source: https://votto.bandcamp.com/album/panbauletto-2
+  with_links: []
+- title: Quindi Noi Sbagliando Facemmo Giusto
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1954857417_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desperateinfantrecords.bandcamp.com/album/quindi-noi-sbagliando-facemmo-giusto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2755704047
+      track: 1364523603
+  source: https://desperateinfantrecords.bandcamp.com/album/quindi-noi-sbagliando-facemmo-giusto
+  with_links: []
+- title: Gli ultimi istanti delle nostre vite precedenti
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2845339091_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://votto.bandcamp.com/album/gli-ultimi-istanti-delle-nostre-vite-precedenti
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 101654026
+      track: 2857414214
+  source: https://votto.bandcamp.com/album/gli-ultimi-istanti-delle-nostre-vite-precedenti
+  with_links: []
+live:
+- title: Votto live @ Life is Strage Fest
+  url: https://www.youtube.com/watch?v=VYV_RQ1V_ac
+  channel: FullHC
+  kind: full_set
+  year: 2023
+  seconds: 524
+  views: 1261
+  embed:
+    type: youtube
+    video: VYV_RQ1V_ac
+- title: VOTTO - Fune di Fuga - 4K 60fps - live @Bloom Mezzago (IT) - 04/12/24
+  url: https://www.youtube.com/watch?v=SOhs-i6W7YM
+  channel: STICK TIGHT Productions
+  kind: live_song
+  year: 2024
+  seconds: 192
+  views: 155
+  embed:
+    type: youtube
+    video: SOhs-i6W7YM
+- title: VOTTO - Il Nastro Di Möbius - 4K 60fps - live @Bloom Mezzago (IT) - 04/12/24
+  url: https://www.youtube.com/watch?v=pAqnpbC0jN4
+  channel: STICK TIGHT Productions
+  kind: live_song
+  year: 2024
+  seconds: 166
+  views: 76
+  embed:
+    type: youtube
+    video: pAqnpbC0jN4
+members:
+- name: Daniele Molinari
+  id: discogs:6805192
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Francesco Galli
+  id: discogs:15975843
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Samuele Tosi
+  id: discogs:15975846
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Matteo Marchi
+  id: discogs:15975849
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Votto
+- label: Discogs
+  url: https://www.discogs.com/artist/9585823-Votto
+- label: Bandcamp
+  url: https://votto.bandcamp.com

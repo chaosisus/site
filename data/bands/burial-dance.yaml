@@ -1,0 +1,136 @@
+name: Burial Dance
+slug: burial-dance
+aka:
+- BURIAL DANCE
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: null
+region: New Jersey
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: STRUCTURES (2021)'
+periods: null
+description: American screamo hardcore band from New Jersey.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7534453-Burial-Dance-2
+photo:
+  url: https://f4.bcbits.com/img/0018003476_10.jpg
+  width: 1200
+  height: 775
+  page: https://burialdancenj.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://burialdancenj.bandcamp.com
+releases:
+- title: STRUCTURES
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4113185562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://burialdancenj.bandcamp.com/album/structures
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 441828715
+      track: 2243352122
+  source: https://burialdancenj.bandcamp.com/album/structures
+  with_links: []
+live:
+- title: BURIAL DANCE - 3/18/23 - Riverside, CA
+  url: https://www.youtube.com/watch?v=0dNEMciTTpo
+  channel: E A
+  kind: full_set
+  year: 2023
+  seconds: 1131
+  views: 222
+  embed:
+    type: youtube
+    video: 0dNEMciTTpo
+members:
+- name: Eric Mauro
+  id: discogs:2860393
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Capacities
+    slug: capacities
+  - name: What of Us
+    slug: what-of-us
+  - name: The Saddest Landscape
+    slug: null
+  - name: mute.
+    slug: null
+  - name: Birth Screams
+    slug: null
+  - name: Bury Yourself
+    slug: null
+  - name: 소나기
+    slug: null
+  - name: Lástima
+    slug: null
+- name: Eric Annicchiarico
+  id: discogs:4988959
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: What of Us
+    slug: what-of-us
+  - name: Au Revoir
+    slug: null
+- name: Ross Hamilton
+  id: discogs:5206918
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: What of Us
+    slug: what-of-us
+- name: Alex Lee
+  id: discogs:5377972
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: A Film In Color
+    slug: null
+connected:
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Eric Mauro
+  - Eric Annicchiarico
+  - Ross Hamilton
+- name: Capacities
+  slug: capacities
+  via:
+  - Eric Mauro
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Burial+Dance
+- label: Discogs
+  url: https://www.discogs.com/artist/7534453-Burial-Dance-2
+- label: Bandcamp
+  url: https://burialdancenj.bandcamp.com

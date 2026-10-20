@@ -1,0 +1,86 @@
+name: Paramorte
+slug: paramorte
+aka:
+- paramorte
+genres:
+- screamo
+tags: []
+country: Brazil
+country_code: BR
+city: Curitiba
+region: null
+geo:
+  lat: -25.4278
+  lon: -49.2731
+formed: 2010
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Sine qua non (2024)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0035872868_10.jpg
+  width: 1200
+  height: 900
+  page: https://paramorte.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://paramorte.bandcamp.com
+releases:
+- title: Sine qua non
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1641144854_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://paramorte.bandcamp.com/album/sine-qua-non
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1986679343
+      track: 3995718326
+  source: https://paramorte.bandcamp.com/album/sine-qua-non
+  with_links: []
+live: []
+members:
+- name: Rafael Bodziak
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Vinicius Marques
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Artur Coelho
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Daniel Coelho
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/paramorte
+- label: Bandcamp
+  url: https://paramorte.bandcamp.com

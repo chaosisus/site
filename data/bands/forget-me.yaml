@@ -1,0 +1,98 @@
+name: Forget Me.
+slug: forget-me
+aka:
+- Forget Me
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Asheville
+region: North Carolina
+geo:
+  lat: 35.6009
+  lon: -82.554
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Forget Me (2011)'
+periods: null
+description: Hardcore/screamo band out of Asheville, NC.
+description_source:
+  label: Bandcamp
+  url: https://forgetme.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://forgetme.bandcamp.com
+releases:
+- title: Forget Me
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1866339284_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://forgetme.bandcamp.com/album/forget-me
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2932658702
+      track: 1186618507
+  source: https://forgetme.bandcamp.com/album/forget-me
+  with_links: []
+live: []
+members:
+- name: Sergio DeLaGuera
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Marcos Barrera
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Adam Gross
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Weak Wrists
+    slug: weak-wrists
+- name: Britt Field
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Andrew Krepelka
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Weak Wrists
+  slug: weak-wrists
+  via:
+  - Adam Gross
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Forget+Me.
+- label: Bandcamp
+  url: https://forgetme.bandcamp.com

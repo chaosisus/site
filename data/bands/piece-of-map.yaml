@@ -1,0 +1,68 @@
+name: PIECE OF MAP
+slug: piece-of-map
+aka: []
+genres:
+- screamo
+tags:
+- mathy
+country: France
+country_code: FR
+city: Laval
+region: null
+geo:
+  lat: 48.0725
+  lon: -0.7702
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Wrong Way/Nice Trip (2013)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://pieceofmap.bandcamp.com
+releases:
+- title: Wrong Way/Nice Trip
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3142044444_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pieceofmap.bandcamp.com/album/wrong-way-nice-trip-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1385738973
+      track: 2086485064
+  source: https://pieceofmap.bandcamp.com/album/wrong-way-nice-trip-2
+  with_links: []
+live: []
+members:
+- name: Jim Fournier
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Antoine Boisard
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Piece+of+Map
+- label: Bandcamp
+  url: https://pieceofmap.bandcamp.com

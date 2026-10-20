@@ -1,0 +1,80 @@
+name: Bear and the Butterfly
+slug: bear-and-the-butterfly
+aka:
+- Bear And The Butterfly
+- bear and the butterfly
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Washington
+region: District of Columbia
+geo:
+  lat: 38.8951
+  lon: -77.0364
+formed: 2005
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Bear and the Butterfly were an emo-screamo band from, Washington, D.C.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16401400-Bear-And-The-Butterfly
+photo:
+  url: https://i.discogs.com/X9E38pkg1ccqZ1cP_NRlUW6jOc0ZTkr_2aABne-PHY0/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2NDAx/NDAwLTE3NjY3Mjc3/NzctOTE3OS5qcGVn.jpeg
+  width: 599
+  height: 450
+  page: https://www.discogs.com/artist/16401400-Bear-And-The-Butterfly
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://bearandthebutterfly.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - The Author
+  cover:
+    url: https://i.discogs.com/OY7Lbfjau4D_50ha8tO6NhBaw8zouwFDrogRjDiQMrQ/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDE5/NTczLTE3NjY3Mjcx/NTQtNDg2OC5qcGVn.jpeg
+    width: 600
+    height: 469
+  listen:
+    url: https://www.youtube.com/watch?v=aQ2OlWg60DM
+    platform: youtube
+    embed:
+      type: youtube
+      video: aQ2OlWg60DM
+  source: https://www.discogs.com/release/36019573-The-Author-6-Bear-And-The-Butterfly-Split-Tape
+  with_links:
+  - name: The Author
+    slug: null
+- title: les biologiques
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0501356751_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bearandthebutterfly.bandcamp.com/album/les-biologiques
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1522360060
+      track: 1151555047
+  source: https://bearandthebutterfly.bandcamp.com/album/les-biologiques
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/16401400-Bear-And-The-Butterfly
+- label: Bandcamp
+  url: https://bearandthebutterfly.bandcamp.com

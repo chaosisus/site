@@ -1,0 +1,120 @@
+name: Zainichi!
+slug: zainichi
+aka:
+- Zainichi
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Singapore
+country_code: SG
+city: null
+region: null
+geo: null
+formed: 2008
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Forward, We March Together (2008)'
+periods: null
+description: Zainichi was a screamo band from Singapore, founded in 2008 by ex members of Four Four. The band later changed their name to The Ant Hill Kids Commune.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/11348036-Zainichi
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/cb480af67ebb4fd3b472616466fb2826.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Zainichi!
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/11348036-Zainichi
+releases:
+- title: Forward, We March Together
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/aEDVEB9bu8BgR85o4h634FmMmiCDGo24LjyAXPWCQ-4/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODMy/MTc4LTE3NjQ3ODE3/MTMtMjkyNS5qcGVn.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=alSKo_3rmIc
+    platform: youtube
+    embed:
+      type: youtube
+      video: alSKo_3rmIc
+  source: https://www.discogs.com/release/35832178-Zainichi-Forward-We-March-Together
+  with_links: []
+live: []
+members:
+- name: Darul
+  id: discogs:5018363
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Sjanse
+    slug: sjanse
+  - name: rûth
+    slug: ruth
+- name: Wall Probo
+  id: discogs:6169820
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Sjanse
+    slug: sjanse
+  - name: Pathos
+    slug: pathos
+  - name: Lubricant
+    slug: null
+  - name: Urgent Matter
+    slug: null
+- name: Khai
+  id: discogs:11348039
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: TS
+  id: discogs:11348042
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Terrence
+  id: discogs:11348045
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Sjanse
+  slug: sjanse
+  via:
+  - Darul
+  - Wall Probo
+- name: Pathos
+  slug: pathos
+  via:
+  - Wall Probo
+- name: rûth
+  slug: ruth
+  via:
+  - Darul
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Zainichi!
+- label: Discogs
+  url: https://www.discogs.com/artist/11348036-Zainichi

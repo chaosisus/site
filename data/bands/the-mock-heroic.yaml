@@ -1,0 +1,168 @@
+name: The Mock Heroic
+slug: the-mock-heroic
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Norwich
+region: England
+geo:
+  lat: 52.6278
+  lon: 1.2983
+formed: 2005
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Dignified Exits (2007)'
+periods: null
+description: The Mock Heroic are a screamo band from Norwich, England.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Mock+Heroic/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/604a8b14ec6b455fb6c1331c40696afa.jpg
+  width: 720
+  height: 480
+  page: https://www.last.fm/music/The+Mock+Heroic
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1603256-The-Mock-Heroic
+releases:
+- title: Four Songs
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/EePS6-zbzF7Hpvno7CapcAXWt5hx0pklWHP5g38c3dk/rs:fit/g:sm/q:90/h:421/w:413/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODEx/NjQtMTI3NDE5NDA3/MC5qcGVn.jpeg
+    width: 413
+    height: 421
+  listen:
+    url: https://www.youtube.com/watch?v=HzfKebFJdEw
+    platform: youtube
+    embed:
+      type: youtube
+      video: HzfKebFJdEw
+  source: https://www.discogs.com/release/2281164-The-Mock-Heroic-Four-Songs
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Utarid
+  - Am I Dead Yet
+  - A Fine Boat, That Coffin!
+  cover:
+    url: https://i.discogs.com/hl026Yg1s-W4YtAdmXNah_LhIbtIScNuBoH1lvvhYm0/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDk0/MTgtMTI4OTk1NzE0/OS5qcGVn.jpeg
+    width: 567
+    height: 567
+  listen:
+    url: https://www.youtube.com/watch?v=FLENMBmwtBI
+    platform: youtube
+    embed:
+      type: youtube
+      video: FLENMBmwtBI
+  source: https://www.discogs.com/master/1407525-Utarid-Am-I-Dead-Yet-The-Mock-Heroic-A-Fine-Boat-That-Coffin-4-Way-Split
+  with_links:
+  - name: Utarid
+    slug: utarid
+  - name: Am I Dead Yet
+    slug: am-i-dead-yet
+  - name: A Fine Boat, That Coffin!
+    slug: a-fine-boat-that-coffin
+- title: Dignified Exits
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1465348521_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://superfirecords.bandcamp.com/album/dignified-exits
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 291405579
+      track: 825915096
+  source: https://superfirecords.bandcamp.com/album/dignified-exits
+  with_links: []
+live: []
+members:
+- name: Thomas Hunter
+  id: discogs:1499330
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also:
+  - name: Am I Dead Yet
+    slug: am-i-dead-yet
+  - name: Long Live
+    slug: null
+- name: Jop
+  id: discogs:2016693
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: We Close Our Eyes
+    slug: null
+  - name: Long Live
+    slug: null
+- name: Conor Rickford
+  id: discogs:5213364
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Mob Rules
+    slug: null
+- name: Ralph Simmonds
+  id: discogs:5520693
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Satellites Of Love
+    slug: null
+  - name: 'No'
+    slug: null
+  - name: The Sceptres
+    slug: null
+  - name: Die
+    slug: null
+  - name: Permission
+    slug: null
+- name: Oliver Milk
+  id: discogs:17061445
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: We Close Our Eyes
+    slug: null
+  - name: Long Live
+    slug: null
+connected:
+- name: Am I Dead Yet
+  slug: am-i-dead-yet
+  via:
+  - Thomas Hunter
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Mock+Heroic
+- label: Discogs
+  url: https://www.discogs.com/artist/1603256-The-Mock-Heroic

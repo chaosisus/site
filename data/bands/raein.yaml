@@ -1,0 +1,423 @@
+name: Raein
+slug: raein
+aka:
+- RAEIN
+- raein
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Forli
+region: null
+geo:
+  lat: 44.2218
+  lon: 12.0414
+formed: 2002
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2002
+  - 2005
+- - 2007
+  - null
+description: Raein is an Italian hardcore punk band that includes members of La Quiete, and the post-rock band Neil on Impression. The band broke up in late 2005, but after 2-year hiatus (during which they played 2 shows) they regrouped in September 2007. Raein is often credited for bringing the screamo genre to Europe following its peak in the United States, during the careers of bands in the genre such as Orchid and Saetia.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Raein
+photo:
+  url: https://i.discogs.com/jxXwhObJvIpLgEUoHE4n6do4SPLGHIpzg1VNW0VZ-v8/rs:fit/g:sm/q:90/h:383/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwODgy/NzMtMTc2MDY0ODM2/MC04Mjk3LmpwZWc.jpeg
+  width: 599
+  height: 383
+  page: https://www.discogs.com/artist/1088273-Raein
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://raeinband.bandcamp.com
+releases:
+- title: S/T
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1858619578_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3964856141
+      track: 308429042
+  source: https://raeinband.bandcamp.com/album/s-t
+  with_links: []
+- title: Il n'y a pas d'orchestre
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1970333448_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/il-ny-a-pas-de-orchestre-remastered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2974593288
+      track: 3149943646
+  source: https://raeinband.bandcamp.com/album/il-ny-a-pas-de-orchestre-remastered
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Funeral Diner
+  cover:
+    url: https://coverartarchive.org/release/32eada85-a5fd-4a99-8567-29e5ebd5a942/41925335235-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=a1OQyuxYj4Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: a1OQyuxYj4Q
+  source: https://musicbrainz.org/release-group/ba23873e-65b0-4bd3-ae71-93bbc777286e
+  with_links:
+  - name: Funeral Diner
+    slug: funeral-diner
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - PHOENIX BODIES
+  cover:
+    url: https://f4.bcbits.com/img/a1880676472_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/phoenix-bodies-raein-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2670968627
+      track: 2449901538
+  source: https://initrecords.bandcamp.com/album/phoenix-bodies-raein-split
+  with_links:
+  - name: PHOENIX BODIES
+    slug: phoenix-bodies
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Daïtro
+  cover:
+    url: https://f4.bcbits.com/img/a3812228998_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/raein-daitro-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2681064496
+      track: 2590521946
+  source: https://raeinband.bandcamp.com/album/raein-daitro-split
+  with_links:
+  - name: Daïtro
+    slug: daitro
+- title: The Harsh Words as the Sun
+  type: split
+  year: 2004
+  with:
+  - Lhasa
+  - Daïtro
+  cover:
+    url: https://coverartarchive.org/release/f1f3a928-f1bd-48d4-aec0-abbc7c0fe4e8/3274082432-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=eRd_XZiYaIQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: eRd_XZiYaIQ
+  source: https://musicbrainz.org/release-group/63d2442b-8287-3198-af3c-038f25dc0e3f
+  with_links:
+  - name: Lhasa
+    slug: null
+  - name: Daïtro
+    slug: daitro
+- title: Ogni nuovo inizio
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4031828815_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/ogni-nuovo-inizio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2577165432
+      track: 3364997814
+  source: https://raeinband.bandcamp.com/album/ogni-nuovo-inizio
+  with_links: []
+- title: Sulla linea dell'orizzonte fra questa mia vita e quella di tutti gli altri
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3033264881_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/sulla-linea-dorizzonte-tra-questa-mia-vita-e-quella-di-tutti
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 218344295
+      track: 1617551452
+  source: https://raeinband.bandcamp.com/album/sulla-linea-dorizzonte-tra-questa-mia-vita-e-quella-di-tutti
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Loma Prieta
+  cover:
+    url: https://f4.bcbits.com/img/a2373745697_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/raein-loma-prieta-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1931265247
+  source: https://raeinband.bandcamp.com/album/raein-loma-prieta-split
+  with_links:
+  - name: Loma Prieta
+    slug: loma-prieta
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Ampere
+  cover:
+    url: https://f4.bcbits.com/img/a3382406761_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/split-with-ampere
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3343700873
+      track: 643560623
+  source: https://raeinband.bandcamp.com/album/split-with-ampere
+  with_links:
+  - name: Ampere
+    slug: ampere
+- title: Perpetuum
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3619097020_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/perpetuum
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 852866794
+      track: 611924248
+  source: https://raeinband.bandcamp.com/album/perpetuum
+  with_links: []
+- title: Forme Sommerse
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4026398597_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raeinband.bandcamp.com/album/forme-sommerse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 714815895
+      track: 992995483
+  source: https://raeinband.bandcamp.com/album/forme-sommerse
+  with_links: []
+live:
+- title: Raein live @ Venezia Hardcore Fest 2023
+  url: https://www.youtube.com/watch?v=p5FDfmlH8eU
+  channel: FullHC
+  kind: full_set
+  year: 2023
+  seconds: 1933
+  views: 15419
+  embed:
+    type: youtube
+    video: p5FDfmlH8eU
+- title: RAEIN - full set @ Circolo Magnolia - Milan (IT), 12/06/2025 [1080p]
+  url: https://www.youtube.com/watch?v=kO_8FE8TZL0
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2025
+  seconds: 3082
+  views: 1826
+  embed:
+    type: youtube
+    video: kO_8FE8TZL0
+- title: RAEIN - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=0u0kvTmFlmU
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 2987
+  views: 3324
+  embed:
+    type: youtube
+    video: 0u0kvTmFlmU
+- title: Raein live @ Cs Rivolta, Venezia
+  url: https://www.youtube.com/watch?v=F83wCzrBqI8
+  channel: FullHC
+  kind: full_set
+  year: 2025
+  seconds: 1520
+  views: 867
+  embed:
+    type: youtube
+    video: F83wCzrBqI8
+- title: Raein - 12/10/2009 - Marsh House - Amherst, MA (live, full set)
+  url: https://www.youtube.com/watch?v=2JQvHA7tAl4
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2009
+  seconds: 1839
+  views: 286
+  embed:
+    type: youtube
+    video: 2JQvHA7tAl4
+- title: Raein in Portland, Oregon @ Laughing Horse Books
+  url: https://www.youtube.com/watch?v=nkPuAN_0IU0
+  channel: Reid Stubblefield
+  kind: full_set
+  year: 2013
+  seconds: 2216
+  views: 47243
+  embed:
+    type: youtube
+    video: nkPuAN_0IU0
+members:
+- name: Alessio Valmori
+  id: discogs:2261401
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2002–present
+  also:
+  - name: Neil On Impression
+    slug: null
+- name: Andrea Console
+  id: discogs:2261389
+  status: current
+  roles:
+  - vocals
+  years: 2002–present
+  also:
+  - name: KHERE
+    slug: khere
+- name: Giuseppe Coluccelli
+  id: discogs:4685771
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2002–present
+  also:
+  - name: Venezia
+    slug: null
+- name: Nicola Amadori
+  id: discogs:2261391
+  status: current
+  roles:
+  - bass
+  years: 2009–present
+  also: []
+- name: Michele Camorani
+  id: discogs:1481295
+  status: current
+  roles:
+  - drums
+  years: 2002–present
+  also:
+  - name: La Quiete
+    slug: la-quiete
+  - name: Contrasto
+    slug: null
+  - name: Roid
+    slug: null
+  - name: Scena
+    slug: null
+- name: Marco Montesano
+  id: discogs:3580721
+  status: former
+  roles:
+  - bass
+  years: 2002–2009
+  also:
+  - name: Killtime
+    slug: null
+  - name: Caltiki
+    slug: null
+  - name: Grey Blue Ashes
+    slug: null
+- name: Taylor
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Riccardo Bresciani
+  id: discogs:12739547
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: KHERE
+    slug: khere
+connected:
+- name: KHERE
+  slug: khere
+  via:
+  - Andrea Console
+  - Riccardo Bresciani
+- name: La Quiete
+  slug: la-quiete
+  via:
+  - Michele Camorani
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ca787256-eec1-48d0-b60a-e21bf033a58f
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Raein
+- label: Discogs
+  url: https://www.discogs.com/artist/1088273-Raein
+- label: Bandcamp
+  url: https://raeinband.bandcamp.com

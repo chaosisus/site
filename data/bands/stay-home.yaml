@@ -1,0 +1,64 @@
+name: Stay Home
+slug: stay-home
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Moline
+region: Illinois
+geo:
+  lat: 41.5067
+  lon: -90.5151
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: You''ve Seemed Sad Lately (2015)'
+periods: null
+description: stay home is a minimalist take on hardcore from Albany, New York.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Stay+Home/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0004489390_10.jpg
+  width: 640
+  height: 640
+  page: https://stayhomeqc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://stayhomeqc.bandcamp.com
+releases:
+- title: You've Seemed Sad Lately
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0304343612_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stayhomeqc.bandcamp.com/album/youve-seemed-sad-lately
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 245265654
+      track: 1085337705
+  source: https://stayhomeqc.bandcamp.com/album/youve-seemed-sad-lately
+  with_links: []
+live: []
+members:
+- name: carter
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://stayhomeqc.bandcamp.com

@@ -1,0 +1,205 @@
+name: Glass Bones
+slug: glass-bones
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Akron
+region: Ohio
+geo:
+  lat: 41.0814
+  lon: -81.519
+formed: 2011
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Glass Bones (2023)'
+periods: null
+description: Glass Bones (fka CityCop.) are a band from Akron, Ohio.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Glass+Bones/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031737222_10.jpg
+  width: 1200
+  height: 800
+  page: https://glassbonestheband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://glassbonestheband.bandcamp.com
+releases:
+- title: The Hope In Forgiving & Giving Up Hope
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3676707846_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glassbonestheband.bandcamp.com/album/the-hope-in-forgiving-giving-up-hope-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2384583393
+      track: 3965761091
+  source: https://glassbonestheband.bandcamp.com/album/the-hope-in-forgiving-giving-up-hope-2
+  with_links: []
+- title: Seasons
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2328453725_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glassbonestheband.bandcamp.com/album/seasons-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1176626649
+      track: 8218534
+  source: https://glassbonestheband.bandcamp.com/album/seasons-2
+  with_links: []
+- title: Loner
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2611538830_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glassbonestheband.bandcamp.com/album/loner-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1766365636
+      track: 945034503
+  source: https://glassbonestheband.bandcamp.com/album/loner-2
+  with_links: []
+- title: The Same Stories That Never Get Old
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0527169037_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=bLnpCOVMuc0
+    platform: youtube
+    embed:
+      type: youtube
+      video: bLnpCOVMuc0
+  source: https://glassbonestheband.bandcamp.com/album/the-same-stories-that-never-get-old
+  with_links: []
+- title: Nesh
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3635370445_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glassbonestheband.bandcamp.com/album/nesh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1386973594
+      track: 3596569202
+  source: https://glassbonestheband.bandcamp.com/album/nesh
+  with_links: []
+- title: Glass Bones
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1389482356_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glassbonestheband.bandcamp.com/album/glass-bones-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3641721392
+      track: 2080594828
+  source: https://glassbonestheband.bandcamp.com/album/glass-bones-3
+  with_links: []
+live:
+- title: Glass Bones - Shoestring Session [2014]
+  url: https://www.youtube.com/watch?v=SnfGYFHVS18
+  channel: B-side Archive (Obscure Music & Lost Media)
+  kind: session
+  year: 2014
+  seconds: 512
+  views: 326
+  embed:
+    type: youtube
+    video: SnfGYFHVS18
+members:
+- name: Cody Mikesell
+  id: discogs:3948265
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: CityCop
+    slug: citycop
+  - name: lowmeninyellowcoats
+    slug: lowmeninyellowcoats
+- name: Eddie Gancos
+  id: discogs:3948267
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: CityCop
+    slug: citycop
+  - name: I Hate It Too
+    slug: null
+- name: Max Adams
+  id: discogs:14155654
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: CityCop
+    slug: citycop
+- name: CJ Thompson
+  id: discogs:15954147
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected:
+- name: CityCop
+  slug: citycop
+  via:
+  - Cody Mikesell
+  - Eddie Gancos
+  - Max Adams
+- name: lowmeninyellowcoats
+  slug: lowmeninyellowcoats
+  via:
+  - Cody Mikesell
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Glass+Bones
+- label: Discogs
+  url: https://www.discogs.com/artist/15946560-Glass-Bones
+- label: Bandcamp
+  url: https://glassbonestheband.bandcamp.com

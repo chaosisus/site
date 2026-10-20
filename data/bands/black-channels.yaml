@@ -1,0 +1,94 @@
+name: Black Channels
+slug: black-channels
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United Kingdom
+country_code: GB
+city: Glasgow
+region: null
+geo:
+  lat: 55.8651
+  lon: -4.2576
+formed: 2008
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2008
+  - 2010
+description: Black Channels were a 5 piece screamo punk band from Glasgow/Perth Scotland.
+description_source:
+  label: Bandcamp
+  url: https://blackchannelsboat.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0025446597_10.jpg
+  width: 600
+  height: 399
+  page: https://blackchannelsboat.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://blackchannelsboat.bandcamp.com
+releases:
+- title: Black Channels
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0636378482_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blackchannelsboat.bandcamp.com/album/black-channels
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 224918256
+      track: 3388925428
+  source: https://blackchannelsboat.bandcamp.com/album/black-channels
+  with_links: []
+live: []
+members:
+- name: Matt Evans
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tom Mitchell
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tom Betteridge
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gary Thom
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dave McLeod
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://blackchannelsboat.bandcamp.com

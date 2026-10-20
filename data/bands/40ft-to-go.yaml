@@ -1,0 +1,211 @@
+name: 40ft to go
+slug: 40ft-to-go
+aka:
+- 40ft To Go
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Detroit
+region: Michigan
+geo:
+  lat: 42.3314
+  lon: -83.0457
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: Screamo band from Detroit, Michigan that formed in August of 2022.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/40ft+To+Go/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/45fef6ed3e602e11429b6bbf2be9fba4.jpg
+  width: 1200
+  height: 1200
+  page: https://www.last.fm/music/40ft+To+Go
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://40fttogo.bandcamp.com
+releases:
+- title: place twigs on the dead
+  type: split
+  year: 2023
+  with:
+  - mis sueños son de tu adiós
+  cover:
+    url: https://f4.bcbits.com/img/a1756459363_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mssdta.bandcamp.com/album/place-twigs-on-the-dead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1544758336
+      track: 4015041221
+  source: https://mssdta.bandcamp.com/album/place-twigs-on-the-dead
+  with_links:
+  - name: mis sueños son de tu adiós
+    slug: mis-suenos-son-de-tu-adios
+- title: The warmth that I felt as I crossed the frozen tracks. I'm humming your song
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1537004887_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/40ft-to-go-the-warmth-that-i-felt-as-i-crossed-the-frozen-tracks-im-humming-your-song
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3344298106
+      track: 3649496779
+  source: https://bsdj.bandcamp.com/album/40ft-to-go-the-warmth-that-i-felt-as-i-crossed-the-frozen-tracks-im-humming-your-song
+  with_links: []
+- title: 40ft to go
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3156900190_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://40fttogo.bandcamp.com/album/40ft-to-go
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1554846783
+      track: 4133533389
+  source: https://40fttogo.bandcamp.com/album/40ft-to-go
+  with_links: []
+live:
+- title: 40ft to go at Pugfest 4 (06/20/2026)
+  url: https://www.youtube.com/watch?v=_93gVqSUiaA
+  channel: 40ft to go
+  kind: full_set
+  year: 2026
+  seconds: 1728
+  views: 335
+  embed:
+    type: youtube
+    video: _93gVqSUiaA
+- title: 40ft to go. Flint MI. Totem Books. LIve!!
+  url: https://www.youtube.com/watch?v=qrcIGts4vSQ
+  channel: Kenneth
+  kind: full_set
+  year: 2023
+  seconds: 1153
+  views: 297
+  embed:
+    type: youtube
+    video: qrcIGts4vSQ
+- title: 40ft to go Live at Refuge Skate Shop 1-20-26
+  url: https://www.youtube.com/watch?v=gomzHq0FAM0
+  channel: LUCID DREAMER
+  kind: full_set
+  year: 2026
+  seconds: 1298
+  views: 136
+  embed:
+    type: youtube
+    video: gomzHq0FAM0
+- title: 40ft to go - Live at Reware Vintage, Berkely, MI - 2026/08/07 [MULTICAM]
+  url: https://www.youtube.com/watch?v=VAZL7uzgqUk
+  channel: sindangerously
+  kind: full_set
+  year: 2026
+  seconds: 1463
+  views: 114
+  embed:
+    type: youtube
+    video: VAZL7uzgqUk
+- title: 40ft to go live at The Crypt Detroit, Michigan 7/9/26 (Full Set)
+  url: https://www.youtube.com/watch?v=LY9Zi2DOL78
+  channel: accident prone productions
+  kind: full_set
+  year: 2026
+  seconds: 1789
+  views: 65
+  embed:
+    type: youtube
+    video: LY9Zi2DOL78
+- title: 40ft to go live at The Pike Room Pontiac, Michigan 7/31/26 (Full Set)
+  url: https://www.youtube.com/watch?v=H1afR3762iY
+  channel: accident prone productions
+  kind: full_set
+  year: 2026
+  seconds: 1607
+  views: 36
+  embed:
+    type: youtube
+    video: H1afR3762iY
+members:
+- name: Dylan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Emili
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nadia
+  id: null
+  status: current
+  roles:
+  - drums
+  - synthesizer
+  years: null
+  also: []
+- name: ems
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: mia
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: emi
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: kat
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/40ft+To+Go
+- label: Bandcamp
+  url: https://40fttogo.bandcamp.com

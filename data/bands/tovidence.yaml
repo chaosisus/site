@@ -1,0 +1,98 @@
+name: Tovidence
+slug: tovidence
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Sacramento
+region: California
+geo:
+  lat: 38.5816
+  lon: -121.4944
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Some sort of hardcore from California
+description_source:
+  label: Bandcamp
+  url: https://tovidence.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3f9969119a92a6fda9a9632f41729515.jpg
+  width: 1200
+  height: 1200
+  page: https://www.last.fm/music/Tovidence
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://tovidence.bandcamp.com
+releases:
+- title: EP '25
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1827914785_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tovidence.bandcamp.com/album/ep-25
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 954454496
+      track: 1675466953
+  source: https://tovidence.bandcamp.com/album/ep-25
+  with_links: []
+live:
+- title: Tovidence - Live @ The Day Room 2/7/25
+  url: https://www.youtube.com/watch?v=PmFqCF3TwNg
+  channel: Tovidence
+  kind: full_set
+  year: 2025
+  seconds: 1392
+  views: 91
+  embed:
+    type: youtube
+    video: PmFqCF3TwNg
+members:
+- name: miles
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: nate
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: matt
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Tovidence
+- label: Discogs
+  url: https://www.discogs.com/artist/14789948-Tovidence
+- label: Bandcamp
+  url: https://tovidence.bandcamp.com

@@ -1,0 +1,57 @@
+name: the bookbinder
+slug: the-bookbinder
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Kalamazoo
+region: Michigan
+geo:
+  lat: 42.2917
+  lon: -85.5872
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: s/t (2020)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0019649763_10.jpg
+  width: 1200
+  height: 675
+  page: https://thebookbinder.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://thebookbinder.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1619647754_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thebookbinder.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3073645266
+      track: 237969266
+  source: https://thebookbinder.bandcamp.com/album/s-t
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/the+bookbinder
+- label: Bandcamp
+  url: https://thebookbinder.bandcamp.com

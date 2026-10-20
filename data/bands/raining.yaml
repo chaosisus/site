@@ -1,0 +1,89 @@
+name: Raining
+slug: raining
+aka:
+- RAINING
+- raining
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: New Zealand
+country_code: NZ
+city: Dunedin
+region: null
+geo:
+  lat: -45.8742
+  lon: 170.5036
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://raining.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Apostles of Eris
+  cover:
+    url: https://f4.bcbits.com/img/a1558373483_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/apostles-of-eris-raining-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 841946140
+      track: 3603581995
+  source: https://larry187.bandcamp.com/album/apostles-of-eris-raining-split
+  with_links:
+  - name: Apostles of Eris
+    slug: apostles-of-eris
+live: []
+members:
+- name: tom mccone
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: tom rawstorn
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: rory
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: bewildered
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3444608-Raining
+- label: Bandcamp
+  url: https://raining.bandcamp.com

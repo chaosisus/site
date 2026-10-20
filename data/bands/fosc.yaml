@@ -1,0 +1,146 @@
+name: FOSCØ
+slug: fosc
+aka:
+- Foscø
+genres:
+- screamo
+tags: []
+country: Spain
+country_code: ES
+city: Elche
+region: null
+geo:
+  lat: 38.2622
+  lon: -0.7011
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Check Screamo from Elche, Spain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Fosc%C3%B8/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042848487_10.jpg
+  width: 1121
+  height: 1200
+  page: https://fosco.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fosco.bandcamp.com
+releases:
+- title: Puro
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1559561349_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tormorecords.bandcamp.com/album/puro
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 129245811
+      track: 2050759414
+  source: https://tormorecords.bandcamp.com/album/puro
+  with_links: []
+- title: Grieta
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3912428946_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hombremontana.bandcamp.com/album/hm-031-grieta
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2047711448
+      track: 1115231677
+  source: https://hombremontana.bandcamp.com/album/hm-031-grieta
+  with_links: []
+- title: Tres Estacas
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4148331339_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://radixrecords.bandcamp.com/album/tres-estacas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2143884413
+      track: 2124909132
+  source: https://radixrecords.bandcamp.com/album/tres-estacas
+  with_links: []
+live:
+- title: Foscø - April 19, 2024 (Valencia) by pogofreezone
+  url: https://www.youtube.com/watch?v=dTshkrFqavc
+  channel: pogofreezone
+  kind: full_set
+  year: 2024
+  seconds: 2475
+  views: 281
+  embed:
+    type: youtube
+    video: dTshkrFqavc
+- title: FOSCØ Live @ Tronkobar, Pontemuiños 15/11/25
+  url: https://www.youtube.com/watch?v=q1CVICcMY1E
+  channel: pepeelgras
+  kind: full_set
+  year: 2025
+  seconds: 1907
+  views: 28
+  embed:
+    type: youtube
+    video: q1CVICcMY1E
+members:
+- name: Iván
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Aitor
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Carmen
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Gar
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fosc%C3%B8
+- label: Discogs
+  url: https://www.discogs.com/artist/12465589-FOSCØ
+- label: Bandcamp
+  url: https://fosco.bandcamp.com

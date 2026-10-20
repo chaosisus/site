@@ -1,0 +1,98 @@
+name: Blue Noise
+slug: blue-noise
+aka:
+- BLUE NOISE
+- blue noise
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+country: United States
+country_code: US
+city: Detroit
+region: Michigan
+geo:
+  lat: 42.3314
+  lon: -83.0457
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: world of harm (2020)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/MSbAn5CXDHLBEsBXG9APf1uDHcaNUY9HdVcWVSdSvEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTczMzI3/NjktMTc4OTQ0MTc2/My01MjUxLmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/7332769-Blue-Noise-6
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://bluenoisemi.bandcamp.com
+releases:
+- title: everyone goes away eventually
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2538687097_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://musicisreallydumb.bandcamp.com/album/everyone-goes-away-eventually
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3907919042
+      track: 370126849
+  source: https://musicisreallydumb.bandcamp.com/album/everyone-goes-away-eventually
+  with_links: []
+- title: world of harm
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4253707259_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/world-of-harm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1716004456
+      track: 992967998
+  source: https://musicisreallydumb.bandcamp.com/album/world-of-harm-2
+  with_links: []
+live:
+- title: Blue Noise - Prime Time Blues (live session)
+  url: https://www.youtube.com/watch?v=KHHAZNf3buE
+  channel: Blue Noise
+  kind: live_song
+  year: 2023
+  seconds: 210
+  views: 981
+  embed:
+    type: youtube
+    video: KHHAZNf3buE
+- title: Blue Noise - Gemiler Giresune (live session)
+  url: https://www.youtube.com/watch?v=XMIdAlegh5o
+  channel: Blue Noise
+  kind: live_song
+  year: 2023
+  seconds: 179
+  views: 741
+  embed:
+    type: youtube
+    video: XMIdAlegh5o
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/7332769-Blue-Noise-6
+- label: Bandcamp
+  url: https://bluenoisemi.bandcamp.com

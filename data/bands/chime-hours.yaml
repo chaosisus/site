@@ -1,0 +1,60 @@
+name: CHIME HOURS
+slug: chime-hours
+aka:
+- Chime Hours
+genres:
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: Newcastle Upon Tyne
+region: null
+geo:
+  lat: 54.9733
+  lon: -1.614
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Black Dog in the Sky (2021)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d8396b55160447bb8941060ddcfca3bc.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Chime+Hours/+images/d8396b55160447bb8941060ddcfca3bc
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://chimehoursdiy.bandcamp.com
+releases:
+- title: Black Dog in the Sky
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2961066942_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://witchelmrecords.bandcamp.com/album/black-dog-in-the-sky
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2888013780
+      track: 3884085972
+  source: https://witchelmrecords.bandcamp.com/album/black-dog-in-the-sky
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Chime+Hours
+- label: Discogs
+  url: https://www.discogs.com/artist/10596544-Chime-Hours-2
+- label: Bandcamp
+  url: https://chimehoursdiy.bandcamp.com

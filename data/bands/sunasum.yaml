@@ -1,0 +1,68 @@
+name: sunasum
+slug: sunasum
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://sunasum.bandcamp.com
+releases:
+- title: Two Days
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0807266758_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sunasum.bandcamp.com/album/two-days
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3654168472
+      track: 2066360686
+  source: https://sunasum.bandcamp.com/album/two-days
+  with_links: []
+live: []
+members:
+- name: Ayden
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - drums
+  years: null
+  also: []
+- name: Adam
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sunasum
+- label: Bandcamp
+  url: https://sunasum.bandcamp.com

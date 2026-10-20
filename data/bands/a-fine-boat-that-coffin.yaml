@@ -1,0 +1,218 @@
+name: A Fine Boat, That Coffin!
+slug: a-fine-boat-that-coffin
+aka:
+- A Fine Boat That Coffin
+- A Fine Boat, That Coffin
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+country: Germany
+country_code: DE
+city: Lübeck
+region: null
+geo:
+  lat: 53.8689
+  lon: 10.6873
+formed: 2006
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Morse Zeichen (2008)'
+periods: null
+description: A German progressive jazz-grind/hardcore punk band
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1599566-A-Fine-Boat-That-Coffin!
+photo:
+  url: https://f4.bcbits.com/img/0021795425_10.jpg
+  width: 378
+  height: 576
+  page: https://afineboatthatcoffin.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://afineboatthatcoffin.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Utarid
+  - Am I Dead Yet
+  - The Mock Heroic
+  cover:
+    url: https://f4.bcbits.com/img/a2803860893_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afineboatthatcoffin.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 906319702
+  source: https://afineboatthatcoffin.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Utarid
+    slug: utarid
+  - name: Am I Dead Yet
+    slug: am-i-dead-yet
+  - name: The Mock Heroic
+    slug: the-mock-heroic
+- title: second nail
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0321765172_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afineboatthatcoffin.bandcamp.com/album/second-nail
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 511633073
+      track: 2181474299
+  source: https://afineboatthatcoffin.bandcamp.com/album/second-nail
+  with_links: []
+- title: Morse Zeichen
+  type: split
+  year: 2008
+  with:
+  - Angel Eyes
+  cover:
+    url: https://f4.bcbits.com/img/a4134786666_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://torjohnsonrecords.bandcamp.com/album/morse-zeichen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 96354371
+      track: 2549393531
+  source: https://torjohnsonrecords.bandcamp.com/album/morse-zeichen
+  with_links:
+  - name: Angel Eyes
+    slug: null
+- title: A Fine Boat, That Coffin!
+  type: ep
+  year: null
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=mD4K0g1Uuvk
+    platform: youtube
+    embed:
+      type: youtube
+      video: mD4K0g1Uuvk
+  source: https://musicbrainz.org/release-group/f264f8ef-8b62-3c41-b351-bf57ee19d3d2
+  with_links: []
+live:
+- title: a fine boat, that coffin! 13.11.2004, Hamburg / Rote Flora (FULL SET)
+  url: https://www.youtube.com/watch?v=OPFabBkZFbU
+  channel: gegenyouth
+  kind: full_set
+  year: 2004
+  seconds: 1260
+  views: 418
+  embed:
+    type: youtube
+    video: OPFabBkZFbU
+members:
+- name: Christoph Ulbrich
+  id: discogs:1531792
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+  - name: Morlock
+    slug: null
+  - name: Borigor
+    slug: null
+  - name: Extreme Disgorge
+    slug: null
+  - name: Profanation
+    slug: null
+  - name: Avengers Of Blood
+    slug: null
+  - name: Bambule
+    slug: null
+- name: Hannes Marks
+  id: discogs:1690576
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also:
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: Calling Gina Clark
+    slug: calling-gina-clark
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+- name: Hendrik Nieter
+  id: discogs:1791002
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Calling Gina Clark
+    slug: calling-gina-clark
+  - name: Einermusstot
+    slug: null
+- name: Mirco Rosenbaum
+  id: discogs:2612086
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Calling Gina Clark
+    slug: calling-gina-clark
+  - name: Einermusstot
+    slug: null
+  - name: Infested
+    slug: null
+  - name: Solace Beats My Starvation
+    slug: null
+connected:
+- name: Calling Gina Clark
+  slug: calling-gina-clark
+  via:
+  - Hannes Marks
+  - Hendrik Nieter
+  - Mirco Rosenbaum
+- name: The Apoplexy Twist Orchestra
+  slug: the-apoplexy-twist-orchestra
+  via:
+  - Christoph Ulbrich
+  - Hannes Marks
+- name: Arsen aka König der Monster
+  slug: arsen-aka-konig-der-monster
+  via:
+  - Christoph Ulbrich
+- name: Resurrectionists
+  slug: resurrectionists
+  via:
+  - Hannes Marks
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8bd66ece-7cab-4e6f-b9a8-55e9f2baea47
+- label: Last.fm
+  url: https://www.last.fm/music/A+Fine+Boat,+That+Coffin!
+- label: Discogs
+  url: https://www.discogs.com/artist/1599566-A-Fine-Boat-That-Coffin!
+- label: Bandcamp
+  url: https://afineboatthatcoffin.bandcamp.com

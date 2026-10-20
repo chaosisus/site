@@ -1,0 +1,159 @@
+name: boxcutter
+slug: boxcutter
+aka:
+- Boxcutter
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Toronto
+region: Ontario
+geo:
+  lat: 43.7064
+  lon: -79.3986
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: boxcutter - screamo band from Toronto, Canada.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Boxcutter/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0044209022_10.jpg
+  width: 800
+  height: 1200
+  page: https://boxxy.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://boxxy.bandcamp.com
+releases:
+- title: it's more like embracing
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1614889077_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boxxy.bandcamp.com/album/its-more-like-embracing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3594671657
+      track: 2478692499
+  source: https://boxxy.bandcamp.com/album/its-more-like-embracing
+  with_links: []
+- title: drugs marijuana government ov canada
+  type: split
+  year: 2023
+  with:
+  - Treehouse of Horror
+  cover:
+    url: https://f4.bcbits.com/img/a1131748294_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boxxy.bandcamp.com/album/drugs-marijuana-government-ov-canada
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1120756334
+  source: https://boxxy.bandcamp.com/album/drugs-marijuana-government-ov-canada
+  with_links:
+  - name: Treehouse of Horror
+    slug: null
+- title: What Good Does Getting Angry Do?
+  type: split
+  year: 2023
+  with:
+  - Treehouse of Horror
+  - Please Don't Crash
+  cover:
+    url: https://f4.bcbits.com/img/a1380519516_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boxxy.bandcamp.com/album/what-good-does-getting-angry-do
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1895593018
+      track: 910403085
+  source: https://boxxy.bandcamp.com/album/what-good-does-getting-angry-do
+  with_links:
+  - name: Treehouse of Horror
+    slug: null
+  - name: Please Don't Crash
+    slug: null
+- title: the ruthless criticism of all that exists
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2217416990_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boxxy.bandcamp.com/album/the-ruthless-criticism-of-all-that-exists
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2878133253
+      track: 701234139
+  source: https://boxxy.bandcamp.com/album/the-ruthless-criticism-of-all-that-exists
+  with_links: []
+live:
+- title: BOXCUTTER - New Friends Fest 2023
+  url: https://www.youtube.com/watch?v=o3Ao6jTQAB8
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2023
+  seconds: 1503
+  views: 1243
+  embed:
+    type: youtube
+    video: o3Ao6jTQAB8
+- title: boxcutter - Live @ Emmanuel United Church 28 June 2025
+  url: https://www.youtube.com/watch?v=Yr4iBIGaUSY
+  channel: Public Seating
+  kind: full_set
+  year: 2025
+  seconds: 1582
+  views: 977
+  embed:
+    type: youtube
+    video: Yr4iBIGaUSY
+members:
+- name: toast
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: faith
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: kai
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://boxxy.bandcamp.com

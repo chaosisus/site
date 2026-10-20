@@ -1,0 +1,62 @@
+name: Inkwell
+slug: inkwell
+aka:
+- inkwell
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 1994
+formed_basis: source
+ended: 1996
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 1996
+description: Inkwell was an emo band from Atlanta, Georgia that existed from early 1994 to mid 1996. They released two 7 inches, a split 7 with The Hal al Shedad and a song on a compilation 7.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Inkwell/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0032002271_10.jpg
+  width: 800
+  height: 540
+  page: https://inkwellhc.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://inkwellhc.bandcamp.com
+releases:
+- title: rememberance
+  type: lp
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0891760324_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://inkwellhc.bandcamp.com/album/rememberance
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4185873471
+      track: 2116748488
+  source: https://inkwellhc.bandcamp.com/album/rememberance
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://inkwellhc.bandcamp.com

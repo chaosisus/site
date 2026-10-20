@@ -1,0 +1,137 @@
+name: journal
+slug: journal
+aka:
+- Journal
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Phoenix
+region: Arizona
+geo:
+  lat: 33.4484
+  lon: -112.074
+formed: 2024
+formed_basis: source
+ended: 2025
+status: inactive
+status_basis: source
+periods:
+- - 2024
+  - 2025
+description: Emotional hardcore band based in Phoenix, Arizona.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/14767199-journal-3
+photo:
+  url: https://f4.bcbits.com/img/0040818158_10.jpg
+  width: 1135
+  height: 636
+  page: https://journalband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://journalband.bandcamp.com
+releases:
+- title: journal
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1795978952_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk179-journal-self-titled-mlp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2819908496
+      track: 1350098891
+  source: https://dogknightsproductions.bandcamp.com/album/dk179-journal-self-titled-mlp
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - seahorsechoke
+  cover:
+    url: https://coverartarchive.org/release/0cd405c7-1dda-4b96-958c-a276b4f8c4e3/39048939538-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=cOmqaCNEkS8,shwDx0n26i4,xCI483RiBzU,JcFoD2srjPc
+    platform: youtube
+    embed:
+      type: youtube
+      video: cOmqaCNEkS8
+      videos:
+      - cOmqaCNEkS8
+      - shwDx0n26i4
+      - xCI483RiBzU
+      - JcFoD2srjPc
+  source: https://musicbrainz.org/release-group/b928a2b7-4c8b-4e7b-bc18-1686852b676c
+  with_links:
+  - name: seahorsechoke
+    slug: seahorsechoke
+live:
+- title: journal live @ your renaissance fest in 1720 5/24/24
+  url: https://www.youtube.com/watch?v=yiNE54rYy9s
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 739
+  views: 1910
+  embed:
+    type: youtube
+    video: yiNE54rYy9s
+- title: Journal LIVE @ Ground Zero Studios (4/18/2024) [FULL SET]
+  url: https://www.youtube.com/watch?v=O_sAlkI4uE4
+  channel: InTheEyes
+  kind: full_set
+  year: 2024
+  seconds: 1342
+  views: 1082
+  embed:
+    type: youtube
+    video: O_sAlkI4uE4
+- title: journal Live @ Harb Hair (12/13/24)
+  url: https://www.youtube.com/watch?v=Z4dUYUkCiM0
+  channel: ShoeLaced Media
+  kind: full_set
+  year: 2024
+  seconds: 1068
+  views: 996
+  embed:
+    type: youtube
+    video: Z4dUYUkCiM0
+members:
+- name: Jack Grant
+  id: discogs:16442341
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Love Marovich
+  id: discogs:16442344
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Zander Morrison
+  id: discogs:16442347
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/cfbe65f1-8b5b-470b-bbb6-d59be4f07765
+- label: Discogs
+  url: https://www.discogs.com/artist/14767199-journal-3
+- label: Bandcamp
+  url: https://journalband.bandcamp.com

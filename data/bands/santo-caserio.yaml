@@ -1,0 +1,125 @@
+name: Santo Caserio
+slug: santo-caserio
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-rock
+country: United Kingdom
+country_code: GB
+city: null
+region: Scotland
+geo: null
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Santo Caserio (2018)'
+periods: null
+description: Screamo / emo band from United Kingdom. Santo Caserio is a DIY hardcore band from Scotland (Glasgow/Edinburgh). Think Witching Hour style emoviolence with quieter melodic passages.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Santo+Caserio/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0011085381_10.jpg
+  width: 500
+  height: 343
+  page: https://santocaserio.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://santocaserio.bandcamp.com
+releases:
+- title: the first victim
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0300211172_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://santocaserio.bandcamp.com/album/the-first-victim
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3742267362
+      track: 2309968736
+  source: https://santocaserio.bandcamp.com/album/the-first-victim
+  with_links: []
+- title: Santo Caserio
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2100841370_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://santocaserio.bandcamp.com/album/santo-caserio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3009070665
+      track: 3734839837
+  source: https://santocaserio.bandcamp.com/album/santo-caserio
+  with_links: []
+live:
+- title: Santo Caserio - Live in Newcastle
+  url: https://www.youtube.com/watch?v=YaeByxUFDR0
+  channel: Midnight Sun
+  kind: full_set
+  year: 2014
+  seconds: 872
+  views: 456
+  embed:
+    type: youtube
+    video: YaeByxUFDR0
+- title: Santo Caserio - Live at Nice N Sleazy (emoviolence/screamo/post hardcore 2004 full live set)
+  url: https://www.youtube.com/watch?v=FsVlHScFEvc
+  channel: Xskramz_archivistX
+  kind: full_set
+  year: 2004
+  seconds: 1127
+  views: 133
+  embed:
+    type: youtube
+    video: FsVlHScFEvc
+members:
+- name: Graham Young
+  id: discogs:2370943
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Snowblood
+    slug: null
+  - name: Forgotten Shipbuilders
+    slug: null
+  - name: The Distance Collective
+    slug: null
+- name: Euan Ramage
+  id: discogs:4916105
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Forgotten Shipbuilders
+    slug: null
+  - name: Year At Sea
+    slug: null
+  - name: The Distance Collective
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Santo+Caserio
+- label: Discogs
+  url: https://www.discogs.com/artist/2521932-Santo-Caserio
+- label: Bandcamp
+  url: https://santocaserio.bandcamp.com

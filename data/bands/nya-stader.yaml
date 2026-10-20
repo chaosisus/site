@@ -1,0 +1,132 @@
+name: Nya Städer
+slug: nya-stader
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Nya Städer (2019)'
+periods: null
+description: Screamo hardcore band from Stockholm, Sweden.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7552320-Nya-Städer
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/dd540edf623ca3635b5701fd3cd3191f.jpg
+  width: 1080
+  height: 809
+  page: https://www.last.fm/music/Nya+St%C3%A4der
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nyastader.bandcamp.com
+releases:
+- title: Nya Städer
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3906845929_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nyastader.bandcamp.com/album/nya-st-der
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2259583478
+      track: 3747991372
+  source: https://nyastader.bandcamp.com/album/nya-st-der
+  with_links: []
+live: []
+members:
+- name: Mike Van Buren
+  id: discogs:1646527
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Callow
+    slug: callow
+  - name: Lessener
+    slug: lessener
+  - name: The Saddest Landscape
+    slug: null
+  - name: Districts
+    slug: null
+  - name: Ken Burns
+    slug: null
+  - name: Caffeine Patch
+    slug: null
+- name: Måns Järneström
+  id: discogs:3736837
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Careless
+    slug: careless
+  - name: Det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+- name: André Ampuero
+  id: discogs:4777246
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Careless
+    slug: careless
+  - name: Tomorrow, St. Peter
+    slug: null
+- name: Simon Ampuero
+  id: discogs:4777292
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Tomorrow, St. Peter
+    slug: null
+connected:
+- name: Careless
+  slug: careless
+  via:
+  - Måns Järneström
+  - André Ampuero
+- name: Callow
+  slug: callow
+  via:
+  - Mike Van Buren
+- name: Det är därför vi bygger städer
+  slug: det-ar-darfor-vi-bygger-stader
+  via:
+  - Måns Järneström
+- name: Lessener
+  slug: lessener
+  via:
+  - Mike Van Buren
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nya+St%C3%A4der
+- label: Discogs
+  url: https://www.discogs.com/artist/7552320-Nya-Städer
+- label: Bandcamp
+  url: https://nyastader.bandcamp.com

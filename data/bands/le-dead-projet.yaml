@@ -1,0 +1,114 @@
+name: LE DEAD PROJET
+slug: le-dead-projet
+aka:
+- Le Dead Projet
+genres:
+- screamo
+tags:
+- post-hardcore
+country: France
+country_code: FR
+city: Paris
+region: null
+geo:
+  lat: 48.8534
+  lon: 2.3488
+formed: 2003
+formed_basis: source
+ended: 2013
+status: inactive
+status_basis: source
+periods:
+- - 2003
+  - 2013
+description: French chaotic hardcore band from Paris formed in 2003, Disbanded in 2013.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2548692-Le-Dead-Projet
+photo:
+  url: https://f4.bcbits.com/img/0006668588_10.jpg
+  width: 900
+  height: 600
+  page: https://ledeadprojet.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ledeadprojet.bandcamp.com
+releases:
+- title: '1673'
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4239406556_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ledeadprojet.bandcamp.com/album/1673
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 356997230
+      track: 876685840
+  source: https://ledeadprojet.bandcamp.com/album/1673
+  with_links: []
+- title: Ailleurs d'ou je seche
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3971362576_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ledeadprojet.bandcamp.com/album/ailleurs-dou-je-seche
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2407383282
+      track: 2200511323
+  source: https://ledeadprojet.bandcamp.com/album/ailleurs-dou-je-seche
+  with_links: []
+- title: KEEP ON LIVING
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1070074017_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ledeadprojet.bandcamp.com/album/keep-on-living
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1045469194
+      track: 2568745807
+  source: https://ledeadprojet.bandcamp.com/album/keep-on-living
+  with_links: []
+live: []
+members:
+- name: Florent Charissoux
+  id: discogs:1732724
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Morne Dmjc
+  id: discogs:4261849
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: No Place Like Road
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/LE+DEAD+PROJET
+- label: Discogs
+  url: https://www.discogs.com/artist/2548692-Le-Dead-Projet
+- label: Bandcamp
+  url: https://ledeadprojet.bandcamp.com

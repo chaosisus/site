@@ -1,0 +1,175 @@
+name: dontcryformeimalreadydead
+slug: dontcryformeimalreadydead
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: United States
+country_code: US
+city: Fresno
+region: California
+geo:
+  lat: 36.7477
+  lon: -119.7724
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: dontcrygoingrace (2023)'
+periods: null
+description: central valley screamo
+description_source:
+  label: Bandcamp
+  url: https://dontcryformeimalreadydead.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0027218093_10.jpg
+  width: 720
+  height: 537
+  page: https://dontcryformeimalreadydead.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dontcryformeimalreadydead.bandcamp.com
+releases:
+- title: dontcryformeimalreadydead
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0357899781_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontcryformeimalreadydead.bandcamp.com/album/dontcryformeimalreadydead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3010739470
+      track: 1352207072
+  source: https://dontcryformeimalreadydead.bandcamp.com/album/dontcryformeimalreadydead
+  with_links: []
+- title: dontcrygoingrace
+  type: split
+  year: 2023
+  with:
+  - go in grace.
+  cover:
+    url: https://f4.bcbits.com/img/a3011442375_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontcryformeimalreadydead.bandcamp.com/album/dontcrygoingrace
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3075353707
+      track: 1736437289
+  source: https://dontcryformeimalreadydead.bandcamp.com/album/dontcrygoingrace
+  with_links:
+  - name: go in grace.
+    slug: null
+live:
+- title: DONTCRYFORMEIMALREADYDEAD @ Sourmilk (Fresno, CA)  *RELEASE SHOW*
+  url: https://www.youtube.com/watch?v=8OJMQqMwYWU
+  channel: IMORA TV
+  kind: full_set
+  year: 2023
+  seconds: 1513
+  views: 97
+  embed:
+    type: youtube
+    video: 8OJMQqMwYWU
+- title: dontcryformeimalreadydead 8/17/2024
+  url: https://www.youtube.com/watch?v=MiMFhyIYl5I
+  channel: EightShotTragedy
+  kind: full_set
+  year: 2024
+  seconds: 1039
+  views: 49
+  embed:
+    type: youtube
+    video: MiMFhyIYl5I
+- title: Dontcryformeimalreadydead live at cafe colonial 4/24/23
+  url: https://www.youtube.com/watch?v=wGAukV-lnY0
+  channel: Pete Ruacho
+  kind: full_set
+  year: 2023
+  seconds: 1262
+  views: 53
+  embed:
+    type: youtube
+    video: wGAukV-lnY0
+members:
+- name: Isla Dudley
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jonah Vera
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ryan Urquidez
+  id: discogs:7801312
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - bass
+  years: null
+  also:
+  - name: Cabin Fire
+    slug: cabin-fire
+  - name: Midwest Moms
+    slug: null
+  - name: Sleeve
+    slug: null
+- name: Chris Parisi
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jacob Lee
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Peter Raucho
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Emilio Contreras
+  id: discogs:10149208
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Cabin Fire
+  slug: cabin-fire
+  via:
+  - Ryan Urquidez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/dontcryformeimalreadydead
+- label: Discogs
+  url: https://www.discogs.com/artist/9325888-dontcryformeimalreadydead
+- label: Bandcamp
+  url: https://dontcryformeimalreadydead.bandcamp.com

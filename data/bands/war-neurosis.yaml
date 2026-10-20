@@ -1,0 +1,80 @@
+name: War Neurosis
+slug: war-neurosis
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Iowa City
+region: Iowa
+geo:
+  lat: 41.6611
+  lon: -91.5302
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Brother (2020)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://warneurosis.bandcamp.com
+releases:
+- title: Atrophy
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0918916301_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://warneurosis.bandcamp.com/album/atrophy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1087785052
+      track: 3933417273
+  source: https://warneurosis.bandcamp.com/album/atrophy
+  with_links: []
+- title: Brother
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1570397701_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://warneurosis.bandcamp.com/album/brother
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3886593615
+      track: 3519525629
+  source: https://warneurosis.bandcamp.com/album/brother
+  with_links: []
+live: []
+members:
+- name: Morrison Prophetstown
+  id: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/War+Neurosis
+- label: Bandcamp
+  url: https://warneurosis.bandcamp.com

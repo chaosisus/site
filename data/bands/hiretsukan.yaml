@@ -1,0 +1,123 @@
+name: Hiretsukan
+slug: hiretsukan
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Washington
+region: District of Columbia
+geo:
+  lat: 38.8951
+  lon: -77.0364
+formed: 1998
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2002
+- - 2002
+  - 2005
+description: 'Hiretsukan (from the Japanese: 卑劣漢 meaning "vicious man" or "despicable person") was an American, New York-based band, that formed in 1998 just outside Washington, D.C., United States. In the following years, they recorded their "Brown Bag" demo, and went out on a few small tours. The band performs a form of hardcore punk, incorporating melodic indie rock style riffs, often in 68 time. Michelle Proffit''s vocal style consists mostly of screaming and screeching the lyrics.'
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Hiretsukan
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a1a3be1ebe944e34b901e26b567394b6.jpg
+  width: 500
+  height: 326
+  page: https://www.last.fm/music/Hiretsukan
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1204210-Hiretsukan
+releases:
+- title: Invasive//Exotic
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/9jnOtoZP82mZ6q_UWiFkM81FTnSgRKugKZ5-zWCAFIM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODk0/MjQtMTM0ODQ0MjY2/NC02MDg3LmpwZWc.jpeg
+    width: 600
+    height: 594
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=6qPTtU_EF2A,0rC8JyZglYA,1OV8nxCBXkI,TJTtC5HRYcA,WXkweb6_fao,vM2fn3Zzwj0,vdwccbWxH4M
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6qPTtU_EF2A
+      videos:
+      - 6qPTtU_EF2A
+      - 0rC8JyZglYA
+      - 1OV8nxCBXkI
+      - TJTtC5HRYcA
+      - WXkweb6_fao
+      - vM2fn3Zzwj0
+      - vdwccbWxH4M
+  source: https://www.discogs.com/release/3889424-Hiretsukan-InvasiveExotic
+  with_links: []
+- title: End States
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/RTuzU44exiT0JaWgQxUaV_c03g5VLAe8Nml6r8blLaE/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzgz/NzItMTIxOTczNjAw/NC5qcGVn.jpeg
+    width: 200
+    height: 200
+  listen:
+    url: https://www.youtube.com/watch?v=zkwqmibJvlY
+    platform: youtube
+    embed:
+      type: youtube
+      video: zkwqmibJvlY
+  source: https://www.discogs.com/master/776629-Hiretsukan-End-States
+  with_links: []
+live: []
+members:
+- name: Michelle Proffit
+  id: discogs:1204211
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Forgetters
+    slug: null
+- name: Dave Sanders
+  id: discogs:1204212
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Snollygoster
+    slug: null
+- name: Derek Wimble
+  id: discogs:1204214
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Snollygoster
+    slug: null
+- name: Justin Williams
+  id: discogs:1204213
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Hiretsukan
+- label: Last.fm
+  url: https://www.last.fm/music/Hiretsukan
+- label: Discogs
+  url: https://www.discogs.com/artist/1204210-Hiretsukan

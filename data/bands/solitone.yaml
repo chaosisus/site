@@ -1,0 +1,101 @@
+name: Solitone
+slug: solitone
+aka:
+- SOLITONE
+genres:
+- screamo
+tags:
+- post-hardcore
+country: France
+country_code: FR
+city: Bordeaux
+region: null
+geo:
+  lat: 44.8412
+  lon: -0.5805
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 4 guys playing a mix between screamo, hardcore, post hardcore in Bordeaux, France.
+description_source:
+  label: Bandcamp
+  url: https://solitone.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0035888202_10.jpg
+  width: 1200
+  height: 800
+  page: https://solitone.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://solitone.bandcamp.com
+releases:
+- title: Lame De Fond
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0260444688_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hardcoreforthelosers.bandcamp.com/album/hc4l043-solitone-lame-de-fond-ep-12-2018
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3266990304
+      track: 3968196282
+  source: https://hardcoreforthelosers.bandcamp.com/album/hc4l043-solitone-lame-de-fond-ep-12-2018
+  with_links: []
+- title: Le champ des possibles
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1902216882_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://solitone.bandcamp.com/album/le-champ-des-possibles
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 339001451
+      track: 2002797672
+  source: https://solitone.bandcamp.com/album/le-champ-des-possibles
+  with_links: []
+live: []
+members:
+- name: Yannick
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Pierre
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Hugo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Solitone
+- label: Discogs
+  url: https://www.discogs.com/artist/5747560-Solitone-2
+- label: Bandcamp
+  url: https://solitone.bandcamp.com

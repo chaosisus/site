@@ -1,0 +1,74 @@
+name: heavensgateninetyseven
+slug: heavensgateninetyseven
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Oklahoma City
+region: Oklahoma
+geo:
+  lat: 35.4676
+  lon: -97.5164
+formed: 1997
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: flesh vehicles (1997)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://heavensgateninetyseven.bandcamp.com
+releases:
+- title: flesh vehicles
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4141750220_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://heavensgateninetyseven.bandcamp.com/album/flesh-vehicles
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 202187892
+      track: 3656750598
+  source: https://heavensgateninetyseven.bandcamp.com/album/flesh-vehicles
+  with_links: []
+live: []
+members:
+- name: Sean David
+  id: discogs:14980618
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Love Begotten
+    slug: null
+  - name: The Tooth
+    slug: null
+  - name: waning
+    slug: null
+  - name: hex
+    slug: null
+  - name: bystander
+    slug: null
+  - name: Respair
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/heavensgateninetyseven
+- label: Discogs
+  url: https://www.discogs.com/artist/14980669-heavensgateninetyseven
+- label: Bandcamp
+  url: https://heavensgateninetyseven.bandcamp.com

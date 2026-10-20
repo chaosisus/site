@@ -1,0 +1,111 @@
+name: contraflores
+slug: contraflores
+aka: []
+genres:
+- screamo
+tags: []
+country: Costa Rica
+country_code: CR
+city: null
+region: null
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Bitácora del derrumbe y sus escombros (2020)'
+periods: null
+description: Screamo/hardcore band from Costa Rica.
+description_source:
+  label: Bandcamp
+  url: https://contrafloreshc.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0015253667_10.jpg
+  width: 960
+  height: 1200
+  page: https://contrafloreshc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://contrafloreshc.bandcamp.com
+releases:
+- title: Bitácora del derrumbe y sus escombros
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0276657736_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://contrafloreshc.bandcamp.com/album/bit-cora-del-derrumbe-y-sus-escombros
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3639561966
+      track: 546935306
+  source: https://contrafloreshc.bandcamp.com/album/bit-cora-del-derrumbe-y-sus-escombros
+  with_links: []
+live:
+- title: CONTRAFLORES - [FULL SET 31/8/24]
+  url: https://www.youtube.com/watch?v=lrYFgJtz_lI
+  channel: fabián cerdas
+  kind: full_set
+  year: 2024
+  seconds: 1850
+  views: 650
+  embed:
+    type: youtube
+    video: lrYFgJtz_lI
+members:
+- name: Diego Cubillo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cabeza de Agua
+    slug: cabeza-de-agua
+- name: Jose Enrique Tortos
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kevin Vega
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mauricio Alvarado
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Cabeza de Agua
+    slug: cabeza-de-agua
+- name: Steven Soto
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Cabeza de Agua
+  slug: cabeza-de-agua
+  via:
+  - Diego Cubillo
+  - Mauricio Alvarado
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Contraflores
+- label: Bandcamp
+  url: https://contrafloreshc.bandcamp.com

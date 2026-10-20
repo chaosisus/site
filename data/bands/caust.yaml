@@ -1,0 +1,230 @@
+name: Caust
+slug: caust
+aka:
+- CAUST
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Virginia
+geo: null
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Anatomy & Dissection (2015)'
+periods: null
+description: American screamo hardcore band from Richmond / northern Virginia, started Winter 2011.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3012609-Caust
+photo:
+  url: https://f4.bcbits.com/img/0006278941_10.jpg
+  width: 1200
+  height: 1132
+  page: https://caustva.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://caustva.bandcamp.com
+releases:
+- title: Page Turner
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2723363220_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caustva.bandcamp.com/album/page-turner
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 582686393
+      track: 394048136
+  source: https://caustva.bandcamp.com/album/page-turner
+  with_links: []
+- title: Maryland And Virginia
+  type: split
+  year: 2012
+  with:
+  - Montpellier
+  cover:
+    url: https://i.discogs.com/0xsxjyB-1vhOxloX1YawQFdfhW5PpYFMZ3vO6eIKOe0/rs:fit/g:sm/q:90/h:600/w:440/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NjAz/OTAtMTc3NTM4NTgz/My0xOTU4LmpwZWc.jpeg
+    width: 440
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=1FY1eNgzO2k,PeW1Us7P9Zk
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1FY1eNgzO2k
+      videos:
+      - 1FY1eNgzO2k
+      - PeW1Us7P9Zk
+  source: https://www.discogs.com/release/6560390-Montpellier-Caust-Maryland-And-Virginia-A-Split-Tape
+  with_links:
+  - name: Montpellier
+    slug: null
+- title: Mass Graves (We Would Be Better Off)
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1747358182_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://itsatraprecords.bandcamp.com/album/mass-graves-we-would-be-better-off
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1446387209
+      track: 311079248
+  source: https://itsatraprecords.bandcamp.com/album/mass-graves-we-would-be-better-off
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - '[This is not for you.]'
+  cover:
+    url: https://f4.bcbits.com/img/a3187778435_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caustva.bandcamp.com/album/caust-this-is-not-for-you-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1470139153
+      track: 3542001453
+  source: https://caustva.bandcamp.com/album/caust-this-is-not-for-you-split
+  with_links:
+  - name: '[This is not for you.]'
+    slug: this-is-not-for-you
+- title: Anatomy & Dissection
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3736205369_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caustva.bandcamp.com/album/anatomy-dissection
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3274827767
+      track: 1676476292
+  source: https://caustva.bandcamp.com/album/anatomy-dissection
+  with_links: []
+live: []
+members:
+- name: Gus Caldwell
+  id: discogs:4220353
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Ostraca
+    slug: ostraca
+- name: Will Neer
+  id: discogs:4220355
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Swan of Tuonela
+    slug: swan-of-tuonela
+  - name: Majorel
+    slug: majorel
+- name: Christopher Morgan
+  id: discogs:4220365
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Kaoru Nagisa
+    slug: kaoru-nagisa
+  - name: .gif from god
+    slug: gif-from-god
+  - name: 60659-c
+    slug: 60659-c
+  - name: Studying
+    slug: null
+- name: DJ Condon
+  id: discogs:4229430
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Brian Russo
+  id: discogs:6650441
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ostraca
+    slug: ostraca
+  - name: .gif from god
+    slug: gif-from-god
+- name: Phil Edfors
+  id: discogs:3598484
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Makeshift Shelters
+    slug: null
+- name: Alex Florence
+  id: discogs:4229431
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - Christopher Morgan
+  - Brian Russo
+- name: Ostraca
+  slug: ostraca
+  via:
+  - Gus Caldwell
+  - Brian Russo
+- name: 60659-c
+  slug: 60659-c
+  via:
+  - Christopher Morgan
+- name: Kaoru Nagisa
+  slug: kaoru-nagisa
+  via:
+  - Christopher Morgan
+- name: Majorel
+  slug: majorel
+  via:
+  - Will Neer
+- name: Swan of Tuonela
+  slug: swan-of-tuonela
+  via:
+  - Will Neer
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3012609-Caust
+- label: Bandcamp
+  url: https://caustva.bandcamp.com

@@ -1,0 +1,88 @@
+name: '[This is not for you.]'
+slug: this-is-not-for-you
+aka:
+- '[This Is Not For You.]'
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Ocean City
+region: Maryland
+geo:
+  lat: 38.3365
+  lon: -75.0849
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: Screamo band from Ocean City, MD.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/%5BThis+is+not+for+you.%5D/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2de008b0785243a6c3e1b27c99a26cb7.jpg
+  width: 604
+  height: 453
+  page: https://www.last.fm/music/%5BThis+is+not+for+you.%5D
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3057685-This-Is-Not-For-You
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Caust
+  cover:
+    url: https://f4.bcbits.com/img/a2787133760_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://itsatraprecords.bandcamp.com/album/split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4250419751
+      track: 1142291269
+  source: https://itsatraprecords.bandcamp.com/album/split-2
+  with_links:
+  - name: Caust
+    slug: caust
+live: []
+members:
+- name: Ian Gillin
+  id: discogs:4992581
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Waller
+    slug: waller
+  - name: Sunstroke
+    slug: null
+  - name: Spoiled Brat
+    slug: null
+  - name: Big Boy
+    slug: null
+  - name: Different Jenny
+    slug: null
+  - name: Girl Jerk
+    slug: null
+connected:
+- name: Waller
+  slug: waller
+  via:
+  - Ian Gillin
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%5BThis+is+not+for+you.%5D
+- label: Discogs
+  url: https://www.discogs.com/artist/3057685-This-Is-Not-For-You

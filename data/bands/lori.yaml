@@ -1,0 +1,263 @@
+name: LÖRI
+slug: lori
+aka:
+- Löri
+- Löri Berensön
+genres:
+- screamo
+tags:
+- emo
+- post-metal
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2013
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2013
+  - null
+description: Four-piece DIY band blending screamo, melodic crust, and post-metal, with intense, emotionally driven hardcore energy. The band originally formed in Lima, Peru and after a 4-year hiatus, we are back in 2023, with some members and new members now residing in Berlin.
+description_source:
+  label: Bandcamp
+  url: https://loritheband.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0038433316_10.jpg
+  width: 1200
+  height: 801
+  page: https://loritheband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://loritheband.bandcamp.com
+releases:
+- title: Es Nuestra Propia Injusticia La Que Se Revela Contra Nosotros Mismos
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2249111844_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loritheband.bandcamp.com/album/es-nuestra-propia-injusticia-la-que-se-revela-contra-nosotros-mismos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 902568616
+      track: 4174872722
+  source: https://loritheband.bandcamp.com/album/es-nuestra-propia-injusticia-la-que-se-revela-contra-nosotros-mismos
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Escaleras
+  cover:
+    url: https://f4.bcbits.com/img/a0710270157_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loritheband.bandcamp.com/album/split-with-escaleras
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 418884072
+      track: 994148005
+  source: https://loritheband.bandcamp.com/album/split-with-escaleras
+  with_links:
+  - name: Escaleras
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Yusuke
+  cover:
+    url: https://f4.bcbits.com/img/a2329169582_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loritheband.bandcamp.com/album/split-12-with-yusuke
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1785763738
+      track: 3442756006
+  source: https://loritheband.bandcamp.com/album/split-12-with-yusuke
+  with_links:
+  - name: Yusuke
+    slug: yusuke
+- title: OBTUSION//AVERSION
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3670743841_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loritheband.bandcamp.com/album/obtusion-aversion
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1921155961
+      track: 1643450055
+  source: https://loritheband.bandcamp.com/album/obtusion-aversion
+  with_links: []
+- title: s/t
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1375900485_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adagio830-records.bandcamp.com/album/s-t-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1975538977
+      track: 3161886109
+  source: https://adagio830-records.bandcamp.com/album/s-t-7
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Jamais Vu
+  - Razones para el olvido
+  - Portia
+  - Ümit
+  cover:
+    url: https://f4.bcbits.com/img/a2421611179_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/5-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2343365160
+      track: 4156747701
+  source: https://mcdla.bandcamp.com/album/5-way-split-2
+  with_links:
+  - name: Jamais Vu
+    slug: jamais-vu
+  - name: Razones para el olvido
+    slug: razones-para-el-olvido
+  - name: Portia
+    slug: null
+  - name: Ümit
+    slug: umit
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Letterbombs
+  cover:
+    url: https://f4.bcbits.com/img/a1032965328_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loritheband.bandcamp.com/album/l-ri-letterbombs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 586785404
+      track: 3200374931
+  source: https://loritheband.bandcamp.com/album/l-ri-letterbombs
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+live: []
+members:
+- name: Hugo
+  id: discogs:3343380
+  status: current
+  roles:
+  - noise
+  - guitar
+  years: null
+  also:
+  - name: Reciklaje
+    slug: null
+  - name: SOPLON
+    slug: null
+- name: Donovan
+  id: null
+  status: current
+  roles:
+  - noise
+  - drums
+  years: null
+  also: []
+- name: Kobi
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Yaryna
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Nate
+  id: discogs:229929
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Bianca
+  id: discogs:17078230
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Sajid
+  id: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Azael
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Angkor Wat
+  slug: angkor-wat
+  via:
+  - Sajid Ñopo
+  - Jorge Murguía
+- name: Eris I Disnomia
+  slug: eris-i-disnomia
+  via:
+  - Jorge Murguía
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8eecf1d3-defa-4c6e-8432-3995ed6f913c
+- label: Last.fm
+  url: https://www.last.fm/music/L%C3%B6ri+Berens%C3%B6n
+- label: Discogs
+  url: https://www.discogs.com/artist/4301899-LÖRI
+- label: Bandcamp
+  url: https://loritheband.bandcamp.com

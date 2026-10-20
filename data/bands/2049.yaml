@@ -1,0 +1,60 @@
+name: '2049'
+slug: '2049'
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Cleveland
+region: Ohio
+geo:
+  lat: 41.4995
+  lon: -81.6954
+formed: 2009
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2010
+description: 2049 was a screamo band from the Cleveland, Ohio metro area.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/2049/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b4bd38117146464aa78482f0be3ab18e.jpg
+  width: 500
+  height: 375
+  page: https://www.last.fm/music/2049
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://2049.bandcamp.com
+releases:
+- title: torches
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3709996533_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://2049.bandcamp.com/album/torches
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3565940116
+      track: 1683960188
+  source: https://2049.bandcamp.com/album/torches
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/2049
+- label: Bandcamp
+  url: https://2049.bandcamp.com

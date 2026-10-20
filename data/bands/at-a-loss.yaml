@@ -1,0 +1,67 @@
+name: At A Loss
+slug: at-a-loss
+aka:
+- At a Loss
+- at a loss
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Lawrence
+region: Kansas
+geo:
+  lat: 38.9717
+  lon: -95.2352
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Lawrence, Kansas screamo
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/f13186ea-e2b6-4d38-96ca-576817a4682b
+photo:
+  url: https://f4.bcbits.com/img/0045827594_10.jpg
+  width: 1024
+  height: 684
+  page: https://ataloss1.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ataloss1.bandcamp.com
+releases:
+- title: Tomorrow's my last day
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3417033865_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ataloss1.bandcamp.com/album/tomorrows-my-last-day
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2965400979
+      track: 3583544892
+  source: https://ataloss1.bandcamp.com/album/tomorrows-my-last-day
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f13186ea-e2b6-4d38-96ca-576817a4682b
+- label: Last.fm
+  url: https://www.last.fm/music/At+A+Loss
+- label: Discogs
+  url: https://www.discogs.com/artist/14904520-At-A-Loss-2
+- label: Bandcamp
+  url: https://ataloss1.bandcamp.com

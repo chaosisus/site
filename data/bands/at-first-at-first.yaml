@@ -1,0 +1,192 @@
+name: at first, at first
+slug: at-first-at-first
+aka:
+- At First, At First
+- At first, at first
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+- post-rock
+country: United States
+country_code: US
+city: San Antonio
+region: Texas
+geo:
+  lat: 29.4241
+  lon: -98.4936
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: post-hardcore/screamo 5-piece band from Texas.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/at+first,+at+first/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ad6a2b6b8751f19df0dfc766eb8c4c9d.jpg
+  width: 1080
+  height: 721
+  page: https://www.last.fm/music/at+first,+at+first
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://atfirstatfirst.bandcamp.com
+releases:
+- title: Texas, Hold Me
+  type: split
+  year: 2025
+  with:
+  - my point of you
+  cover:
+    url: https://coverartarchive.org/release/e589b351-0dc2-4695-86bf-50a417d0f22c/44760945262-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=WZLK1P15pgA
+    platform: youtube
+    embed:
+      type: youtube
+      video: WZLK1P15pgA
+  source: https://musicbrainz.org/release-group/4fab5fa6-4592-4269-a0fb-8d9bcdf17886
+  with_links:
+  - name: my point of you
+    slug: null
+- title: The Courage of Shutting Up
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2506959992_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://atfirstatfirst.bandcamp.com/album/the-courage-of-shutting-up
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3321776584
+      track: 56742202
+  source: https://atfirstatfirst.bandcamp.com/album/the-courage-of-shutting-up
+  with_links: []
+live:
+- title: at first, at first live @ the scissor house 3/13/25
+  url: https://www.youtube.com/watch?v=QSIwLW8OV_4
+  channel: hotstuff productions
+  kind: full_set
+  year: 2025
+  seconds: 1036
+  views: 5768
+  embed:
+    type: youtube
+    video: QSIwLW8OV_4
+- title: at first, at first LIVE AT WKDU
+  url: https://www.youtube.com/watch?v=Ks4fLhkAOxo
+  channel: WKDU PHILADELPHIA 91.7FM
+  kind: full_set
+  year: 2025
+  seconds: 1119
+  views: 9779
+  embed:
+    type: youtube
+    video: Ks4fLhkAOxo
+- title: at first, at first @ Tunnel Show | Austin, TX 10/09/2025
+  url: https://www.youtube.com/watch?v=BmZ7aXDaqq4
+  channel: On Air
+  kind: full_set
+  year: 2025
+  seconds: 1484
+  views: 678
+  embed:
+    type: youtube
+    video: BmZ7aXDaqq4
+- title: At First, At First - FULL VEGAS SET(1/1/26)
+  url: https://www.youtube.com/watch?v=sjFwSNd7yJ0
+  channel: Juanpablofig
+  kind: full_set
+  year: 2026
+  seconds: 1835
+  views: 511
+  embed:
+    type: youtube
+    video: sjFwSNd7yJ0
+- title: at first, at first live at the Vera Project Seattle 1/10/26
+  url: https://www.youtube.com/watch?v=wFNgAaTWO-A
+  channel: Kissing the War Goodbye
+  kind: full_set
+  year: 2026
+  seconds: 1779
+  views: 424
+  embed:
+    type: youtube
+    video: wFNgAaTWO-A
+- title: at first, at first - Live at Post-Everything Fest, Los Angeles, CA 1/4/2026
+  url: https://www.youtube.com/watch?v=bzKrmrPvzA0
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2026
+  seconds: 1440
+  views: 217
+  embed:
+    type: youtube
+    video: bzKrmrPvzA0
+members:
+- name: Gavin Drosehn
+  id: discogs:16158562
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: herlovebeheadsdaisies
+    slug: herlovebeheadsdaisies
+- name: Olivia Geissler
+  id: discogs:16158568
+  status: current
+  roles:
+  - vocals
+  - piano
+  years: null
+  also: []
+- name: James Murphy
+  id: discogs:16158565
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: herlovebeheadsdaisies
+    slug: herlovebeheadsdaisies
+- name: Michael Pannone
+  id: discogs:16409332
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nathan Smith‐Lorrain
+  id: discogs:13241922
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: herlovebeheadsdaisies
+  slug: herlovebeheadsdaisies
+  via:
+  - Gavin Drosehn
+  - James Murphy
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/addd90ca-8cee-4da1-8c4d-b6006af161ff
+- label: Last.fm
+  url: https://www.last.fm/music/at+first,+at+first
+- label: Discogs
+  url: https://www.discogs.com/artist/15992673-at-first-at-first
+- label: Bandcamp
+  url: https://atfirstatfirst.bandcamp.com

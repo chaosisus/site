@@ -1,0 +1,105 @@
+name: Dream Inertia
+slug: dream-inertia
+aka:
+- Dream, Inertia
+genres:
+- screamo
+tags: []
+country: Australia
+country_code: AU
+city: Brisbane
+region: null
+geo:
+  lat: -27.4679
+  lon: 153.0281
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Ephemeral (2023)'
+periods: null
+description: Blackened screamo dreamgaze from Meanjin (Brisbane), Australia.
+description_source:
+  label: Bandcamp
+  url: https://dreaminertia.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4d790873b1a4b94982a6fb0062563e3a.jpg
+  width: 1438
+  height: 1032
+  page: https://www.last.fm/music/Dream+Inertia
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://dreaminertia.bandcamp.com
+releases:
+- title: Ephemeral
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2757739308_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://teamglasses.bandcamp.com/album/ephemeral
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 943750953
+      track: 2355352897
+  source: https://teamglasses.bandcamp.com/album/ephemeral
+  with_links: []
+live:
+- title: '[pain.program] Dream, Inertia - Live at The Bearded Lady - 21.12.24'
+  url: https://www.youtube.com/watch?v=f7o8qU68GiQ
+  channel: pain.program
+  kind: full_set
+  year: 2024
+  seconds: 1265
+  views: 95
+  embed:
+    type: youtube
+    video: f7o8qU68GiQ
+- title: '[pain.program] Dream, Inertia - Live at Black Box Theatre - 17.11.24'
+  url: https://www.youtube.com/watch?v=o3sTwnY4AfA
+  channel: pain.program
+  kind: full_set
+  year: 2024
+  seconds: 1244
+  views: 75
+  embed:
+    type: youtube
+    video: o3sTwnY4AfA
+members:
+- name: Reuben Dance
+  id: discogs:12912908
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Alex Russell
+  id: discogs:12912905
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Tarkan Pasin
+  id: discogs:12912911
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Dream+Inertia
+- label: Discogs
+  url: https://www.discogs.com/artist/12912902-Dream-Inertia
+- label: Bandcamp
+  url: https://dreaminertia.bandcamp.com

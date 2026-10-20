@@ -1,0 +1,147 @@
+name: Kartografia
+slug: kartografia
+aka:
+- kartografia
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Poland
+country_code: PL
+city: null
+region: null
+geo: null
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: kratogarfia (2023)'
+periods: null
+description: polish screamo project started in may 2021.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kartografia/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4b88065775b4da0cac8642f60aebd0ab.jpg
+  width: 404
+  height: 404
+  page: https://www.last.fm/music/Kartografia
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kartografia.bandcamp.com
+releases:
+- title: dla wszystkich nieprzespanych nocy
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3720933141_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kartografia.bandcamp.com/album/dla-wszystkich-nieprzespanych-nocy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2254750324
+      track: 2356326282
+  source: https://kartografia.bandcamp.com/album/dla-wszystkich-nieprzespanych-nocy
+  with_links: []
+- title: 10000 liści
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2952033018_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kartografia.bandcamp.com/album/10000-li-ci
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3397674012
+      track: 808750952
+  source: https://kartografia.bandcamp.com/album/10000-li-ci
+  with_links: []
+- title: mgła
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1378526885_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kartografia.bandcamp.com/album/mg-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2009027429
+      track: 1239373714
+  source: https://kartografia.bandcamp.com/album/mg-a
+  with_links: []
+- title: pochłonąć wszystko
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2511576503_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kartografia.bandcamp.com/album/poch-on-wszystko
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3722788901
+      track: 749701021
+  source: https://kartografia.bandcamp.com/album/poch-on-wszystko
+  with_links: []
+- title: kratogarfia
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1064559725_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kartografia.bandcamp.com/album/kratogarfia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2674675803
+      track: 3502685928
+  source: https://kartografia.bandcamp.com/album/kratogarfia
+  with_links: []
+live:
+- title: Kartografia (live @ Chmury, Warszawa, 2023)
+  url: https://www.youtube.com/watch?v=S7EAMhZTn1w
+  channel: bloody bootlegs
+  kind: full_set
+  year: 2023
+  seconds: 1407
+  views: 327
+  embed:
+    type: youtube
+    video: S7EAMhZTn1w
+members:
+- name: adrian
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kartografia
+- label: Bandcamp
+  url: https://kartografia.bandcamp.com

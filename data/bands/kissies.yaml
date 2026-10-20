@@ -1,0 +1,212 @@
+name: Kissies
+slug: kissies
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Asbury Park
+region: New Jersey
+geo:
+  lat: 40.2204
+  lon: -74.0121
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Kiss From A Rose (2023)'
+periods: null
+description: Kissies is a queer Skramz band from NJ. Five friends that span a history of many years decided to get together when convenient to create.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kissies/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ee849fb6da87039ce715e6935172aeb6.jpg
+  width: 743
+  height: 925
+  page: https://www.last.fm/music/Kissies
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kissies.bandcamp.com
+releases:
+- title: Kissies
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3413777985_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kissies.bandcamp.com/album/kissies
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 117012351
+      track: 4093570554
+  source: https://kissies.bandcamp.com/album/kissies
+  with_links: []
+- title: S
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2084214475_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2801094280
+      track: 692318782
+  source: https://larry187.bandcamp.com/album/s
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - BUST DOWN
+  - Ultra Deluxe
+  - i love you, i love you
+  cover:
+    url: https://f4.bcbits.com/img/a2447936488_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kissies.bandcamp.com/album/split-with-bust-down-ultra-deluxe-i-love-you-i-love-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4216520630
+      track: 2220382505
+  source: https://kissies.bandcamp.com/album/split-with-bust-down-ultra-deluxe-i-love-you-i-love-you
+  with_links:
+  - name: BUST DOWN
+    slug: null
+  - name: Ultra Deluxe
+    slug: null
+  - name: i love you, i love you
+    slug: null
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Splundr
+  - KPG
+  cover:
+    url: https://f4.bcbits.com/img/a2209012794_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kissies.bandcamp.com/album/split-with-splundr-kpg
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3565637837
+      track: 2587840458
+  source: https://kissies.bandcamp.com/album/split-with-splundr-kpg
+  with_links:
+  - name: Splundr
+    slug: null
+  - name: KPG
+    slug: null
+- title: Kiss From A Rose
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1070667595_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kissies.bandcamp.com/album/kiss-from-a-rose
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4184691687
+      track: 828513288
+  source: https://kissies.bandcamp.com/album/kiss-from-a-rose
+  with_links: []
+live: []
+members:
+- name: Luke Henderiks
+  id: discogs:4814053
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Teenage Halloween
+    slug: null
+  - name: Inlet Terror
+    slug: null
+  - name: Ozymandias
+    slug: null
+  - name: Project MKUltra
+    slug: null
+  - name: Share The Wealth
+    slug: null
+  - name: Cheat Day
+    slug: null
+  - name: Agony
+    slug: null
+- name: Kevin Henson
+  id: discogs:8938885
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Stress Spells
+    slug: stress-spells
+  - name: Inlet Terror
+    slug: null
+  - name: NaOCl
+    slug: null
+  - name: Raptureisdead!
+    slug: null
+- name: Alex Angley
+  id: discogs:9538153
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Blemish
+    slug: null
+  - name: Evil Bong
+    slug: null
+  - name: Raptureisdead!
+    slug: null
+  - name: Wolf Hill
+    slug: null
+  - name: Share The Wealth
+    slug: null
+  - name: Botrytis
+    slug: null
+- name: kim rubin
+  id: discogs:12170818
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Stress Spells
+  slug: stress-spells
+  via:
+  - Kevin Henson
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kissies
+- label: Discogs
+  url: https://www.discogs.com/artist/7327393-Kissies
+- label: Bandcamp
+  url: https://kissies.bandcamp.com

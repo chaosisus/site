@@ -1,0 +1,207 @@
+name: Wounded Knee
+slug: wounded-knee
+aka:
+- WOUNDED KNEE
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Blacklights (2015)'
+periods: null
+description: Hardcore band from Indianapolis, USA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3548394-Wounded-Knee-9
+photo:
+  url: https://i.discogs.com/gFVms0cfSC5gKBl_sDbqhIEF0wSzf7Uw98A38elbyAk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1NDgz/OTQtMTQ0MzUzMzk1/Ny0xNTI2LmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/3548394-Wounded-Knee-9
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://woundedkneerock.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Locktender
+  - Coma Regalia
+  - Oaken
+  cover:
+    url: https://f4.bcbits.com/img/a1006935567_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundedkneerock.bandcamp.com/album/12-split-w-locktender-coma-regalia-oaken
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 886906592
+      track: 1031389830
+  source: https://woundedkneerock.bandcamp.com/album/12-split-w-locktender-coma-regalia-oaken
+  with_links:
+  - name: Locktender
+    slug: locktender
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Oaken
+    slug: null
+- title: Bay of Dead Pigs
+  type: split
+  year: 2013
+  with:
+  - AIRHOCKEY
+  cover:
+    url: https://f4.bcbits.com/img/a3798079850_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundedkneerock.bandcamp.com/album/bay-of-dead-pigs-ep-split-w-airhockey
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 977123314
+      track: 2799488327
+  source: https://woundedkneerock.bandcamp.com/album/bay-of-dead-pigs-ep-split-w-airhockey
+  with_links:
+  - name: AIRHOCKEY
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - MONOLITHS
+  cover:
+    url: https://f4.bcbits.com/img/a0320071523_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundedkneerock.bandcamp.com/album/wounded-knee-monoliths-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2162064729
+      track: 2093935616
+  source: https://woundedkneerock.bandcamp.com/album/wounded-knee-monoliths-split-7
+  with_links:
+  - name: MONOLITHS
+    slug: null
+- title: Blacklights
+  type: split
+  year: 2015
+  with:
+  - CANYONS
+  - ANODES
+  - SOHNS
+  - AMERICAN THUNDER BAND
+  - DUCK LITTLE BROTHER DUCK
+  cover:
+    url: https://f4.bcbits.com/img/a1059737479_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundedkneerock.bandcamp.com/album/blacklights-6-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3974030516
+      track: 3255850022
+  source: https://woundedkneerock.bandcamp.com/album/blacklights-6-way-split
+  with_links:
+  - name: CANYONS
+    slug: null
+  - name: ANODES
+    slug: anodes
+  - name: SOHNS
+    slug: null
+  - name: AMERICAN THUNDER BAND
+    slug: null
+  - name: DUCK LITTLE BROTHER DUCK
+    slug: null
+live:
+- title: Wounded Knee (FULL SET, SPLIT RELEASE) @ Two Devils Vape Shoppe
+  url: https://www.youtube.com/watch?v=WYGI2m1Qd9o
+  channel: Michael Conrad
+  kind: full_set
+  year: 2014
+  seconds: 807
+  views: 492
+  embed:
+    type: youtube
+    video: WYGI2m1Qd9o
+- title: Wounded Knee FULL SET @ The Doghouse (Tallahassee, FL)
+  url: https://www.youtube.com/watch?v=mcmKjyFufi4
+  channel: Michael Conrad
+  kind: full_set
+  year: 2014
+  seconds: 733
+  views: 383
+  embed:
+    type: youtube
+    video: mcmKjyFufi4
+- title: Wounded Knee - Live 2026 (Full Set, Rumpan Rockbar Norrköping)
+  url: https://www.youtube.com/watch?v=RinL_9dKX_c
+  channel: PumpFistPUNK
+  kind: full_set
+  year: 2026
+  seconds: 934
+  views: 111
+  embed:
+    type: youtube
+    video: RinL_9dKX_c
+- title: Wounded Knee - Full set
+  url: https://www.youtube.com/watch?v=6tARiwG0_y8
+  channel: PRIZEDpork
+  kind: full_set
+  year: 2016
+  seconds: 890
+  views: 79
+  embed:
+    type: youtube
+    video: 6tARiwG0_y8
+members:
+- name: Jake Amrhein
+  id: discogs:4749706
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Tim Sharkey
+  id: discogs:4749708
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Shawn Ayala
+  id: discogs:4749709
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Kai Warmoth
+  id: discogs:4749710
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3548394-Wounded-Knee-9
+- label: Bandcamp
+  url: https://woundedkneerock.bandcamp.com

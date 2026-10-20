@@ -1,0 +1,110 @@
+name: aldo raine
+slug: aldo-raine
+aka:
+- Aldo Raine
+genres:
+- screamo
+tags:
+- post-rock
+- emo
+- post-hardcore
+country: Germany
+country_code: DE
+city: Meppen
+region: null
+geo:
+  lat: 52.6906
+  lon: 7.291
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2012)'
+periods: null
+description: Aldo Raine are a 3 piece band from Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Aldo+Raine/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9e548c49bbb74f4abbcd04f8bc86c2ef.jpg
+  width: 942
+  height: 716
+  page: https://www.last.fm/music/Aldo+Raine
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://aldorainedoom.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Nous Étions
+  cover:
+    url: https://f4.bcbits.com/img/a3005910597_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aldorainedoom.bandcamp.com/album/split-w-nous-tions
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4065271348
+      track: 2190391192
+  source: https://aldorainedoom.bandcamp.com/album/split-w-nous-tions
+  with_links:
+  - name: Nous Étions
+    slug: nous-etions
+- title: Welthass
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3732811101_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aldorainedoom.bandcamp.com/album/welthass-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3523557310
+      track: 862949848
+  source: https://aldorainedoom.bandcamp.com/album/welthass-ep
+  with_links: []
+live: []
+members:
+- name: Yannic Pöpperling
+  id: discogs:2003833
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Arroyo
+    slug: null
+- name: Kim Wermes
+  id: discogs:3604384
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Max Kiepe
+  id: discogs:3604385
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Aldo+Raine
+- label: Discogs
+  url: https://www.discogs.com/artist/2872134-Aldo-Raine
+- label: Bandcamp
+  url: https://aldorainedoom.bandcamp.com

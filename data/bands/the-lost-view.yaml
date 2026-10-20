@@ -1,0 +1,90 @@
+name: The Lost View
+slug: the-lost-view
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Raleigh
+region: North Carolina
+geo:
+  lat: 35.7721
+  lon: -78.6386
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://thelostview.bandcamp.com
+releases:
+- title: Wirewood
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2424998515_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thelostview.bandcamp.com/album/wirewood-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1590183858
+      track: 1512371318
+  source: https://thelostview.bandcamp.com/album/wirewood-ep
+  with_links: []
+- title: Out Of Frame
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2365648102_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thelostview.bandcamp.com/album/out-of-frame
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1342115665
+      track: 1182053361
+  source: https://thelostview.bandcamp.com/album/out-of-frame
+  with_links: []
+live: []
+members:
+- name: Jace
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Ewan
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Noah
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Lost+View
+- label: Bandcamp
+  url: https://thelostview.bandcamp.com

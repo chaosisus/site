@@ -1,0 +1,50 @@
+name: Hakea
+slug: hakea
+aka: []
+genres:
+- screamo
+tags: []
+country: Australia
+country_code: AU
+city: Strathmore
+region: null
+geo:
+  lat: -37.7356
+  lon: 144.9206
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: epilogue (2017)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://hakea.bandcamp.com
+releases:
+- title: epilogue
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3457293392_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hakea.bandcamp.com/album/epilogue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3229983760
+      track: 70387095
+  source: https://hakea.bandcamp.com/album/epilogue
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://hakea.bandcamp.com

@@ -1,0 +1,125 @@
+name: Season
+slug: season
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+country: France
+country_code: FR
+city: Caen
+region: null
+geo:
+  lat: 49.1859
+  lon: -0.3591
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Season (1999)'
+periods: null
+description: Hardcore band from Caen, France.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1202346-Season-4
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1202346-Season-4
+releases:
+- title: Season
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/RFgRpNQ_nBuS-_g3ieB9bjUe4JeTBON9TFpsnt8CVlk/rs:fit/g:sm/q:90/h:300/w:207/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzY1/NTctMTIxOTU5NTU4/NC5qcGVn.jpeg
+    width: 207
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=WBCJG-J1WkQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: WBCJG-J1WkQ
+  source: https://www.discogs.com/release/1436557-Season-4-Season
+  with_links: []
+- title: Season
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/XXGOeVMwLfjWrPzfH8a7KNsbJa4JjcuH6dkZ_MxmSSY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzYw/MjItMTI1MTg3MTAy/OS5qcGVn.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=YG2ifgT2APo
+    platform: youtube
+    embed:
+      type: youtube
+      video: YG2ifgT2APo
+  source: https://www.discogs.com/release/1436022-Season-4-Season
+  with_links: []
+live: []
+members:
+- name: sandro cargnelli
+  id: discogs:1086548
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Soar
+    slug: soar
+  - name: Karras
+    slug: null
+  - name: Hippies Of Today
+    slug: null
+  - name: Cause & Effect
+    slug: null
+  - name: Lee Majors
+    slug: null
+- name: Pierre Goubard
+  id: discogs:1202019
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Aussitôt Mort
+    slug: aussitot-mort
+  - name: Amanda Woodward
+    slug: amanda-woodward
+  - name: '2138'
+    slug: null
+  - name: End It
+    slug: null
+  - name: Cemented Minds
+    slug: null
+- name: Alexis Dectot
+  id: discogs:1202343
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Cause & Effect
+    slug: null
+  - name: Lee Majors
+    slug: null
+connected:
+- name: Amanda Woodward
+  slug: amanda-woodward
+  via:
+  - Pierre Goubard
+- name: Aussitôt Mort
+  slug: aussitot-mort
+  via:
+  - Pierre Goubard
+- name: Soar
+  slug: soar
+  via:
+  - sandro cargnelli
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1202346-Season-4

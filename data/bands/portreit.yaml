@@ -1,0 +1,135 @@
+name: Portrëit
+slug: portreit
+aka:
+- PORTRËIT
+- portrëit
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Giessen
+region: null
+geo:
+  lat: 50.5873
+  lon: 8.6755
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo/emoviolence from Gießen, Hessen, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6829393-Portrëit
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b1a73fdd6a030bfacc8af62a107799c1.jpg
+  width: 2500
+  height: 1667
+  page: https://www.last.fm/music/Portr%C3%ABit
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://portreit.bandcamp.com
+releases:
+- title: Dëmo
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2798693518_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://portreit.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 810687110
+      track: 4074403297
+  source: https://www.discogs.com/release/12841171-Portrëit-Dëmo
+  with_links: []
+- title: S/T
+  type: ep
+  year: 2020
+  with:
+  - S/T emoviolence
+  - screamo 2020 full
+  cover:
+    url: https://i.discogs.com/tr6u835uzM4ev-bL44NXQ4uv_yAfhMZWATb31dYHM1Y/rs:fit/g:sm/q:90/h:600/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcz/MDg1LTE2MDI5NTIy/NDItOTc0OC5qcGVn.jpeg
+    width: 571
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=dd7SrtoE5OU
+    platform: youtube
+    embed:
+      type: youtube
+      video: dd7SrtoE5OU
+  source: https://www.discogs.com/release/16073085-Portrëit-ST
+  with_links:
+  - name: S/T emoviolence
+    slug: null
+  - name: screamo 2020 full
+    slug: null
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Letterbombs
+  cover:
+    url: https://f4.bcbits.com/img/a2028736424_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://portreit.bandcamp.com/album/letterbombs-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2022005082
+      track: 984265833
+  source: https://portreit.bandcamp.com/album/letterbombs-split
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+- title: STAGNATING
+  type: split
+  year: 2025
+  with:
+  - Ikigai
+  - Apousia
+  - Meiszel
+  - Azzacov
+  cover:
+    url: https://f4.bcbits.com/img/a1669621643_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://portreit.bandcamp.com/album/stagnating-5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3229681379
+      track: 3407660611
+  source: https://portreit.bandcamp.com/album/stagnating-5-way-split
+  with_links:
+  - name: Ikigai
+    slug: ikigai
+  - name: Apousia
+    slug: apousia
+  - name: Meiszel
+    slug: meissel
+  - name: Azzacov
+    slug: azzacov
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Portr%C3%ABit
+- label: Discogs
+  url: https://www.discogs.com/artist/6829393-Portrëit
+- label: Bandcamp
+  url: https://portreit.bandcamp.com

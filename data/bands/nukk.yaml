@@ -1,0 +1,79 @@
+name: Nukk
+slug: nukk
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: Poland
+country_code: PL
+city: Wroclaw
+region: null
+geo:
+  lat: 51.1029
+  lon: 17.0301
+formed: 2014
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Four of Us Are Dying (2020)'
+periods: null
+description: crustwave band from Wroclaw (Poland). formed in mid of 2014.
+description_source:
+  label: Bandcamp
+  url: https://nukkpunx.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0022754463_10.jpg
+  width: 1200
+  height: 800
+  page: https://nukkpunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nukkpunx.bandcamp.com
+releases:
+- title: Nukk
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3696365108_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://unquietrecords.bandcamp.com/album/nukk
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 717786744
+      track: 2242371505
+  source: https://unquietrecords.bandcamp.com/album/nukk
+  with_links: []
+- title: The Four of Us Are Dying
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1192902528_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nukkpunx.bandcamp.com/album/the-four-of-us-are-dying
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1519820684
+      track: 518636687
+  source: https://nukkpunx.bandcamp.com/album/the-four-of-us-are-dying
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nukk
+- label: Discogs
+  url: https://www.discogs.com/artist/5769319-NUKK
+- label: Bandcamp
+  url: https://nukkpunx.bandcamp.com

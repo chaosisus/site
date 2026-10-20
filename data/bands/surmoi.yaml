@@ -1,0 +1,99 @@
+name: Surmoi
+slug: surmoi
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Herne
+region: null
+geo:
+  lat: 51.5388
+  lon: 7.2257
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Bipolarität (2016)'
+periods: null
+description: Post rock/screamo band from Herne, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4198302-Surmoi
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9f5f9721b8dcfda75810ea85e35fdced.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Surmoi
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://surmoi.bandcamp.com
+releases:
+- title: Surmoi
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1031694358_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://surmoi.bandcamp.com/album/tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1857373900
+      track: 2508817288
+  source: https://www.discogs.com/release/6525298-Surmoi-Surmoi
+  with_links: []
+- title: Bipolarität
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2038393620_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://surmoi.bandcamp.com/album/bipolarit-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3933144851
+      track: 3160931150
+  source: https://surmoi.bandcamp.com/album/bipolarit-t
+  with_links: []
+live:
+- title: Surmoi -Full Set Strasbourg 16.09.17
+  url: https://www.youtube.com/watch?v=GLWHKJB-mr8
+  channel: Surmoi Punx
+  kind: full_set
+  year: 2017
+  seconds: 1775
+  views: 255
+  embed:
+    type: youtube
+    video: GLWHKJB-mr8
+- title: Surmoi Live Rastatt 14.11.2015
+  url: https://www.youtube.com/watch?v=8av29vglqhg
+  channel: Surmoi Punx
+  kind: full_set
+  year: 2015
+  seconds: 1693
+  views: 408
+  embed:
+    type: youtube
+    video: 8av29vglqhg
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Surmoi
+- label: Discogs
+  url: https://www.discogs.com/artist/4198302-Surmoi
+- label: Bandcamp
+  url: https://surmoi.bandcamp.com

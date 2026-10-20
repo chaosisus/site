@@ -1,0 +1,250 @@
+name: Potter's Field
+slug: potter-s-field
+aka:
+- Potters Field
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: New Jersey
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emotional hardcore from New Jersey
+description_source:
+  label: Bandcamp
+  url: https://pottersfieldnj.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0034737388_10.jpg
+  width: 720
+  height: 540
+  page: https://pottersfieldnj.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://pottersfieldnj.bandcamp.com
+releases:
+- title: Potter's Field
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0037709151_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pottersfieldnj.bandcamp.com/album/potters-field
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3933863551
+      track: 3173902960
+  source: https://pottersfieldnj.bandcamp.com/album/potters-field
+  with_links: []
+- title: 2x4 Split
+  type: split
+  year: 2022
+  with:
+  - Dearstreet
+  - Catalyst...
+  - Shortest Life
+  cover:
+    url: https://f4.bcbits.com/img/a2818273489_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pottersfieldnj.bandcamp.com/album/2x4-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2929004109
+      track: 4062342202
+  source: https://pottersfieldnj.bandcamp.com/album/2x4-split
+  with_links:
+  - name: Dearstreet
+    slug: null
+  - name: Catalyst...
+    slug: catalyst
+  - name: Shortest Life
+    slug: null
+- title: LINT
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4058685725_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pottersfieldnj.bandcamp.com/album/lint
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 248500866
+      track: 555653272
+  source: https://pottersfieldnj.bandcamp.com/album/lint
+  with_links: []
+- title: Tomorrow For Yesterday
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2623360987_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/tomorrow-for-yesterday
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2116959326
+      track: 1386205828
+  source: https://oliverglennrecords.bandcamp.com/album/tomorrow-for-yesterday
+  with_links: []
+- title: Drama
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0149069423_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pottersfieldnj.bandcamp.com/album/drama
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3868400323
+      track: 742643171
+  source: https://pottersfieldnj.bandcamp.com/album/drama
+  with_links: []
+live:
+- title: Potters Field LIVE @ Cinco de Mayo . 3/30/25
+  url: https://www.youtube.com/watch?v=qf5nil95cLI
+  channel: RANSACK PRODUCTIONS
+  kind: full_set
+  year: 2025
+  seconds: 1391
+  views: 182
+  embed:
+    type: youtube
+    video: qf5nil95cLI
+- title: Potters Field - Live at The Apohadion - 2/24/22
+  url: https://www.youtube.com/watch?v=Jg3pqy80jgE
+  channel: Potter's Field
+  kind: full_set
+  year: 2022
+  seconds: 1078
+  views: 396
+  embed:
+    type: youtube
+    video: Jg3pqy80jgE
+- title: Potter’s Field - Live - 2/19/22
+  url: https://www.youtube.com/watch?v=v_R5DiUgOQ0
+  channel: Potter's Field
+  kind: full_set
+  year: 2022
+  seconds: 1084
+  views: 218
+  embed:
+    type: youtube
+    video: v_R5DiUgOQ0
+- title: potter's field live at blursday fest day 1, nyc [5.1.25]
+  url: https://www.youtube.com/watch?v=9B1680ajDCU
+  channel: ktc.mp4
+  kind: full_set
+  year: 2025
+  seconds: 887
+  views: 69
+  embed:
+    type: youtube
+    video: 9B1680ajDCU
+- title: Potter's Field - Live - January 22nd 2023 - Full Set -
+  url: https://www.youtube.com/watch?v=vGubFzzz-Os
+  channel: Montana Media
+  kind: full_set
+  year: 2023
+  seconds: 1221
+  views: 112
+  embed:
+    type: youtube
+    video: vGubFzzz-Os
+- title: Potters Field- FULL SET @ The Broadway- 1/13/24
+  url: https://www.youtube.com/watch?v=qf1r4fxovWg
+  channel: RANSACK PRODUCTIONS
+  kind: full_set
+  year: 2024
+  seconds: 1246
+  views: 21
+  embed:
+    type: youtube
+    video: qf1r4fxovWg
+members:
+- name: Pat McCabe
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Alex Rollin
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jon Wilder
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jasper
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: George
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Andrew Wessel
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Danyil Walters
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f1566de4-f3c3-48ef-b841-0710c0f15aec
+- label: Last.fm
+  url: https://www.last.fm/music/Potter%27s+Field
+- label: Bandcamp
+  url: https://pottersfieldnj.bandcamp.com

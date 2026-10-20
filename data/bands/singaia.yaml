@@ -1,0 +1,142 @@
+name: Singaia
+slug: singaia
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2007
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Singaia Vs (2007)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2118175-Singaia
+releases:
+- title: Singaia Vs
+  type: split
+  year: 2007
+  with:
+  - Battle Of Wolf 359
+  cover:
+    url: https://i.discogs.com/n2Ltdu1G9r2-Wmb9D37U135jgkrcBUMO689GAI6XxHg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDA0/NjEtMTQ5OTI2NTgy/MS01Nzc3LmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=qbOxsFqK0Qg
+    platform: youtube
+    embed:
+      type: youtube
+      video: qbOxsFqK0Qg
+  source: https://www.discogs.com/master/681058-Singaia-Vs-BOW-359-Singaia-Vs-BOW-359
+  with_links:
+  - name: Battle Of Wolf 359
+    slug: battle-of-wolf-359
+live: []
+members:
+- name: Sabine Ulbrich
+  id: discogs:1531789
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: Houses In Texas
+    slug: null
+  - name: Borigor
+    slug: null
+  - name: Profanation
+    slug: null
+  - name: Avengers Of Blood
+    slug: null
+  - name: Aureole Of Ash
+    slug: null
+- name: Lars Ulbrich
+  id: discogs:1531793
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: Saligia
+    slug: saligia
+  - name: Republic of Dreams
+    slug: republic-of-dreams
+  - name: Houses In Texas
+    slug: null
+  - name: Cheerleaders Of The Apocalypse
+    slug: null
+  - name: Borigor
+    slug: null
+  - name: Extreme Disgorge
+    slug: null
+  - name: Profanation
+    slug: null
+  - name: Avengers Of Blood
+    slug: null
+  - name: Bambule
+    slug: null
+- name: Ryan Lewis
+  id: discogs:2118139
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Cease Upon The Capitol
+    slug: cease-upon-the-capitol
+  - name: Sanctions
+    slug: null
+  - name: The Baldwin Mass Suicide
+    slug: null
+connected:
+- name: Arsen aka König der Monster
+  slug: arsen-aka-konig-der-monster
+  via:
+  - Sabine Ulbrich
+  - Lars Ulbrich
+- name: Resurrectionists
+  slug: resurrectionists
+  via:
+  - Sabine Ulbrich
+  - Lars Ulbrich
+- name: Cease Upon The Capitol
+  slug: cease-upon-the-capitol
+  via:
+  - Ryan Lewis
+- name: Republic of Dreams
+  slug: republic-of-dreams
+  via:
+  - Lars Ulbrich
+- name: Saligia
+  slug: saligia
+  via:
+  - Lars Ulbrich
+- name: The Apoplexy Twist Orchestra
+  slug: the-apoplexy-twist-orchestra
+  via:
+  - Lars Ulbrich
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Singaia
+- label: Discogs
+  url: https://www.discogs.com/artist/2118175-Singaia

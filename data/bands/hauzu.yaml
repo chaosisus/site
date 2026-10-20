@@ -1,0 +1,147 @@
+name: Hauzu
+slug: hauzu
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-metal
+country: United States
+country_code: US
+city: null
+region: Massachusetts
+geo: null
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: S/T (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/499ce2cc2f4e9898b634d7099129a5f6.jpg
+  width: 1440
+  height: 1440
+  page: https://www.last.fm/music/Hauzu
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://hauzu.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0877271540_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/hauzu-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 712376649
+      track: 4126081112
+  source: https://bsdj.bandcamp.com/album/hauzu-s-t
+  with_links: []
+live:
+- title: Hauzu - Live at The Hoff, Holyoke [2024-02-22]
+  url: https://www.youtube.com/watch?v=oQEMd8ZEQq4
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2024
+  seconds: 1272
+  views: 179
+  embed:
+    type: youtube
+    video: oQEMd8ZEQq4
+- title: hauzu live @ godfuck homecoming show 9/15/23
+  url: https://www.youtube.com/watch?v=kQo13WtwQr4
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1090
+  views: 514
+  embed:
+    type: youtube
+    video: kQo13WtwQr4
+- title: Hauzu - 09/15/23 live @ Unitarian Amherst
+  url: https://www.youtube.com/watch?v=MDAIdJwqKAw
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2023
+  seconds: 1107
+  views: 248
+  embed:
+    type: youtube
+    video: MDAIdJwqKAw
+- title: Hauzu Live at Herter Hall 25MAR2023
+  url: https://www.youtube.com/watch?v=IXyTxW-16Cw
+  channel: Hauzu
+  kind: full_set
+  year: 2023
+  seconds: 1680
+  views: 415
+  embed:
+    type: youtube
+    video: IXyTxW-16Cw
+- title: Hauzu (Live in Manchester, NH) 7/25/26
+  url: https://www.youtube.com/watch?v=5TuWnjxFyCU
+  channel: Rick's Concert Vids
+  kind: full_set
+  year: 2026
+  seconds: 2495
+  views: 92
+  embed:
+    type: youtube
+    video: 5TuWnjxFyCU
+- title: Hauzu - Live - February 22nd 2024 - Full Set -
+  url: https://www.youtube.com/watch?v=yJkoGlIFrHI
+  channel: Montana Media
+  kind: full_set
+  year: 2024
+  seconds: 1243
+  views: 97
+  embed:
+    type: youtube
+    video: yJkoGlIFrHI
+members:
+- name: Dakota Gill
+  id: discogs:13635175
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Fetal Anomaly
+    slug: null
+- name: Miguel Gomba
+  id: discogs:13718320
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Bubble Scary
+    slug: null
+- name: Ben Goodbody
+  id: discogs:14276131
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3fd6769c-1f29-4ed5-8c99-d20242b20600
+- label: Last.fm
+  url: https://www.last.fm/music/Hauzu
+- label: Discogs
+  url: https://www.discogs.com/artist/14276128-Hauzu
+- label: Bandcamp
+  url: https://hauzu.bandcamp.com

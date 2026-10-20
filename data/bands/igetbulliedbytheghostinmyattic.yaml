@@ -1,0 +1,141 @@
+name: igetbulliedbytheghostinmyattic
+slug: igetbulliedbytheghostinmyattic
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Dundee
+region: null
+geo:
+  lat: 56.4691
+  lon: -2.9749
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2021)'
+periods: null
+description: Solo lo-fi emo/skramz from Dundee
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/193bb340-fff1-45c1-a656-2ce33f1a8f05
+photo:
+  url: https://f4.bcbits.com/img/0018467636_10.jpg
+  width: 900
+  height: 1200
+  page: https://igetbulliedbytheghostinmyattic.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://igetbulliedbytheghostinmyattic.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - mis sueños son de tu adiós
+  - mississippi hearts
+  cover:
+    url: https://f4.bcbits.com/img/a2412829934_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hikikomoridiscos.bandcamp.com/album/3-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1988097824
+      track: 174470384
+  source: https://hikikomoridiscos.bandcamp.com/album/3-way-split
+  with_links:
+  - name: mis sueños son de tu adiós
+    slug: mis-suenos-son-de-tu-adios
+  - name: mississippi hearts
+    slug: null
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Slow Burning Daydream
+  - Lights Strung Like Stars
+  - Face Turn
+  - Calendar Year
+  cover:
+    url: https://f4.bcbits.com/img/a0918468158_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://igetbulliedbytheghostinmyattic.bandcamp.com/album/5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1423765436
+      track: 3390454757
+  source: https://igetbulliedbytheghostinmyattic.bandcamp.com/album/5-way-split
+  with_links:
+  - name: Slow Burning Daydream
+    slug: null
+  - name: Lights Strung Like Stars
+    slug: lights-strung-like-stars
+  - name: Face Turn
+    slug: null
+  - name: Calendar Year
+    slug: null
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - mirin bide
+  - IGBBTGIMA
+  cover:
+    url: https://f4.bcbits.com/img/a1948560255_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://igetbulliedbytheghostinmyattic.bandcamp.com/album/mirin-bide-igbbtgima-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1212561071
+      track: 2058989491
+  source: https://igetbulliedbytheghostinmyattic.bandcamp.com/album/mirin-bide-igbbtgima-split-ep
+  with_links:
+  - name: mirin bide
+    slug: mirin-bide
+  - name: IGBBTGIMA
+    slug: null
+live: []
+members:
+- name: Thick Skin
+  id: mb:890bc776-af6d-4855-bb2f-c8bd1cf785ca
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kniveschau
+    slug: kniveschau
+  - name: Knome
+    slug: null
+  - name: YAWP!
+    slug: null
+connected:
+- name: Kniveschau
+  slug: kniveschau
+  via:
+  - Thick Skin
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/193bb340-fff1-45c1-a656-2ce33f1a8f05
+- label: Last.fm
+  url: https://www.last.fm/music/igetbulliedbytheghostinmyattic
+- label: Discogs
+  url: https://www.discogs.com/artist/7988925-igetbulliedbytheghostinmyattic
+- label: Bandcamp
+  url: https://igetbulliedbytheghostinmyattic.bandcamp.com

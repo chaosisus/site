@@ -1,0 +1,188 @@
+name: PRETENDING
+slug: pretending
+aka:
+- Pretending
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9bc257a74f8c432a189e2c4bb5a9ce82.jpg
+  width: 1000
+  height: 1000
+  page: https://www.last.fm/music/Pretending
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://pretendingpdx.bandcamp.com
+releases:
+- title: It's Fine.
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1862007537_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pretendingpdx.bandcamp.com/album/its-fine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4050902936
+      track: 2866657416
+  source: https://pretendingpdx.bandcamp.com/album/its-fine
+  with_links: []
+- title: HOARSE
+  type: split
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0257246157_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pretendingpdx.bandcamp.com/album/pretending-hoarse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4015767225
+      track: 2132529070
+  source: https://pretendingpdx.bandcamp.com/album/pretending-hoarse
+  with_links: []
+- title: Some Things Never Change
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0333395672_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pretendingpdx.bandcamp.com/album/some-things-never-change
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3611836785
+      track: 206535327
+  source: https://pretendingpdx.bandcamp.com/album/some-things-never-change
+  with_links: []
+- title: Profit From Pain
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2055542190_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/profit-from-pain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4078451172
+      track: 3742466247
+  source: https://oliverglennrecords.bandcamp.com/album/profit-from-pain
+  with_links: []
+live:
+- title: PRETENDING - live full set at Ghost Mountain PDX '22
+  url: https://www.youtube.com/watch?v=w2hsJcKtGlY
+  channel: Worm Town
+  kind: full_set
+  year: 2022
+  seconds: 944
+  views: 386
+  embed:
+    type: youtube
+    video: w2hsJcKtGlY
+members:
+- name: TOM WYKA
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: JESSE WALLIS
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: LIAM WELSH
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Murder Chef
+  id: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Paul
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Tammy
+  id: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Chams
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Travis
+  id: null
+  status: former
+  roles:
+  - bass
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Pretending
+- label: Discogs
+  url: https://www.discogs.com/artist/6032408-PRETENDING
+- label: Bandcamp
+  url: https://pretendingpdx.bandcamp.com

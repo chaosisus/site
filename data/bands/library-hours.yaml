@@ -1,0 +1,98 @@
+name: Library Hours
+slug: library-hours
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: One man midwest screamo sorta-band!
+description_source:
+  label: Bandcamp
+  url: https://libraryhours.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0039467472_10.jpg
+  width: 1199
+  height: 1200
+  page: https://libraryhours.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://libraryhours.bandcamp.com
+releases:
+- title: Every day feels the same
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2153457494_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://libraryhours.bandcamp.com/album/every-day-feels-the-same
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2063769723
+      track: 1872535700
+  source: https://libraryhours.bandcamp.com/album/every-day-feels-the-same
+  with_links: []
+- title: Library Hours
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4290467977_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://libraryhours.bandcamp.com/album/library-hours
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1297291637
+      track: 4063651839
+  source: https://libraryhours.bandcamp.com/album/library-hours
+  with_links: []
+- title: EP2
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0116734191_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://libraryhours.bandcamp.com/album/ep2-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1571535294
+      track: 2793374046
+  source: https://libraryhours.bandcamp.com/album/ep2-2
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Library+Hours
+- label: Discogs
+  url: https://www.discogs.com/artist/17513829-Library-Hours
+- label: Bandcamp
+  url: https://libraryhours.bandcamp.com

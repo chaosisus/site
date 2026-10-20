@@ -1,0 +1,126 @@
+name: Alessa
+slug: alessa
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: null
+region: New Hampshire
+geo: null
+formed: 2007
+formed_basis: source
+ended: 2011
+status: inactive
+status_basis: source
+periods:
+- - 2007
+  - 2011
+description: Alessa is a four-piece hardcore punk/screamo band from Southern New Hampshire. Alessa formed in early 2007 and has since released a demo in the Summer of 2007, a 7" EP titled "My Brother Was Eaten by Wolves on the Connecticut Turnpike" in the Summer or 2008, and more recently a split 7" with Chicago emo-violence band Parrhesia. The band currently has more recordings and intends to release them on a discography cassette as well as other formats.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Alessa/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0012913621_10.jpg
+  width: 600
+  height: 401
+  page: https://alessa.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://alessa.bandcamp.com
+releases:
+- title: My Brother Was Eaten by Wolves on the Connecticut Turnpike
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0860563339_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alessa.bandcamp.com/album/my-brother-was-eaten-by-wolves-on-the-connecticut-turnpike
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 946715088
+      track: 267552480
+  source: https://alessa.bandcamp.com/album/my-brother-was-eaten-by-wolves-on-the-connecticut-turnpike
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Parrhesia
+  cover:
+    url: https://f4.bcbits.com/img/a0310538545_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alessa.bandcamp.com/album/split-with-parrhesia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1871111082
+      track: 100191777
+  source: https://alessa.bandcamp.com/album/split-with-parrhesia
+  with_links:
+  - name: Parrhesia
+    slug: parrhesia
+live:
+- title: Alessa - 11/20/2010 - Wacky Kastle - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=AEo9GBN3hB0
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2010
+  seconds: 1881
+  views: 45
+  embed:
+    type: youtube
+    video: AEo9GBN3hB0
+- title: Alessa - 09/20/2010 - Wacky Kastle - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=GJ3OjteCWxQ
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2010
+  seconds: 1688
+  views: 12
+  embed:
+    type: youtube
+    video: GJ3OjteCWxQ
+members:
+- name: Justin Valliere
+  id: discogs:12226639
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Bob Pearsall
+  id: discogs:14496580
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Rob Skelly
+  id: discogs:1483767
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Bravo Fucking Bravo
+    slug: null
+  - name: Bedroom Eyes
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2590804-Alessa-3
+- label: Bandcamp
+  url: https://alessa.bandcamp.com

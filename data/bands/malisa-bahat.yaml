@@ -1,0 +1,168 @@
+name: Mališa Bahat
+slug: malisa-bahat
+aka:
+- MALISA BAHAT
+- MALIŠA BAHAT
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Croatia
+country_code: HR
+city: null
+region: null
+geo: null
+formed: 2015
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: lovers. loners. losers. (2024)'
+periods: null
+description: French screamo from Croatia. Formed in 2015.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mali%C5%A1a+Bahat/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0036238218_10.jpg
+  width: 1024
+  height: 768
+  page: https://malisabahat.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://malisabahat.bandcamp.com
+releases:
+- title: Moments We're Lost In
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0010771382_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malisabahat.bandcamp.com/album/moments-were-lost-in
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2448520243
+      track: 259280473
+  source: https://malisabahat.bandcamp.com/album/moments-were-lost-in
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Lack of Soul
+  cover:
+    url: https://f4.bcbits.com/img/a0644391007_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malisabahat.bandcamp.com/album/split-w-lack-of-soul
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3462565481
+      track: 342568247
+  source: https://malisabahat.bandcamp.com/album/split-w-lack-of-soul
+  with_links:
+  - name: Lack of Soul
+    slug: lack-of-soul
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - ZMAR
+  cover:
+    url: https://f4.bcbits.com/img/a2136024362_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malisabahat.bandcamp.com/album/split-w-zmar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3029710356
+      track: 2335157903
+  source: https://malisabahat.bandcamp.com/album/split-w-zmar
+  with_links:
+  - name: ZMAR
+    slug: zmar
+- title: lovers. loners. losers.
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3434997971_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/lovers-loners-losers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3329058920
+      track: 4093508575
+  source: https://shoverec.bandcamp.com/album/lovers-loners-losers
+  with_links: []
+live:
+- title: MALIŠA BAHAT - 1 - almost full set
+  url: https://www.youtube.com/watch?v=DDZNGFoI2EQ
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2017
+  seconds: 1004
+  views: 184
+  embed:
+    type: youtube
+    video: DDZNGFoI2EQ
+- title: Mališa Bahat live @ Miss The Stars Fest VI, Berlin (FULL SET - Part 1)
+  url: https://www.youtube.com/watch?v=jdFtfkwrFGU
+  channel: hrusht11
+  kind: full_set
+  year: 2019
+  seconds: 680
+  views: 606
+  embed:
+    type: youtube
+    video: jdFtfkwrFGU
+- title: Mališa Bahat live @ Miss The Stars Fest VI, Berlin (FULL SET - Part 2)
+  url: https://www.youtube.com/watch?v=3isPXkF95Eg
+  channel: hrusht11
+  kind: full_set
+  year: 2019
+  seconds: 563
+  views: 268
+  embed:
+    type: youtube
+    video: 3isPXkF95Eg
+- title: NOISE SESSION 29 - MALISA BAHAT
+  url: https://www.youtube.com/watch?v=8gfzVy2DHlI
+  channel: pedih mata
+  kind: session
+  year: 2019
+  seconds: 685
+  views: 234
+  embed:
+    type: youtube
+    video: 8gfzVy2DHlI
+- title: MALISA BAHAT 22 Dec 2019 @ House Of Jamsesh
+  url: https://www.youtube.com/watch?v=kwxVxexRodQ
+  channel: Ruas store
+  kind: full_set
+  year: 2019
+  seconds: 1148
+  views: 179
+  embed:
+    type: youtube
+    video: kwxVxexRodQ
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mali%C5%A1a+Bahat
+- label: Bandcamp
+  url: https://malisabahat.bandcamp.com

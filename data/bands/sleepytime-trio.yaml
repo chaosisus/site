@@ -1,0 +1,230 @@
+name: Sleepytime Trio
+slug: sleepytime-trio
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 1994
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1994
+  - null
+description: Sleepytime Trio started out in Harrisonburg, Virginia, as a side project of the band Maximillian Colby in the fall of 1994. As Maximillian Colby began dissipating, Sleepytime Trio became everybody's full time band and started playing more.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Sleepytime+Trio/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0040899508_10.jpg
+  width: 1200
+  height: 801
+  page: https://sleepytimetrio.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sleepytimetrio.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Four Hundred Years
+  cover:
+    url: https://i.discogs.com/dDf5DQYa3PITEEO8w2Mg9CUi61gQvlvQZWdc4AvZYtE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzAy/ODYtMTY5ODczNTEz/MS0xOTIxLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=xDVYNBSPpHg
+    platform: youtube
+    embed:
+      type: youtube
+      video: xDVYNBSPpHg
+  source: https://www.discogs.com/master/197682-Fourhundred-Years-Sleepytime-Trio-Four-Hundred-Years-Sleepytime-Trio
+  with_links:
+  - name: Four Hundred Years
+    slug: four-hundred-years
+- title: Plus 6000
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/RSFTmdudzW1JYSS87ITnJ_RsxPlinw0H536wh3UV06U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTgx/MzQtMTYxNjA0NTE4/OC0zMTY0LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=J3TuFicR_VI
+    platform: youtube
+    embed:
+      type: youtube
+      video: J3TuFicR_VI
+  source: https://www.discogs.com/master/3036668-Sleepytime-Trio-Plus-6000
+  with_links: []
+- title: Memory Minus
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3187335703_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleepytimetrio.bandcamp.com/album/memory-minus
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1566466734
+      track: 693063575
+  source: https://sleepytimetrio.bandcamp.com/album/memory-minus
+  with_links: []
+live:
+- title: SLEEPYTIME TRIO  9 27 2025 DARK DAYS BRIGHT NIGHTS STUDIO TWO THREE RICMOND,VA Live Full Set
+  url: https://www.youtube.com/watch?v=6Bqrns9ZmWY
+  channel: Distorted Sounds Video
+  kind: full_set
+  year: 2025
+  seconds: 2178
+  views: 249
+  embed:
+    type: youtube
+    video: 6Bqrns9ZmWY
+- title: 'Sleepytime Trio LIVE @ ABC No Rio 5/24/99 :: FULL SHOW'
+  url: https://www.youtube.com/watch?v=RRqwZ6HV2sw
+  channel: marino911
+  kind: full_set
+  year: 1999
+  seconds: 2260
+  views: 3732
+  embed:
+    type: youtube
+    video: RRqwZ6HV2sw
+- title: Sleepytime Trio 12/5/1999 Harrisonburg, VA @Little Grill
+  url: https://www.youtube.com/watch?v=gg8dSgmh9FA
+  channel: timhope
+  kind: full_set
+  year: 1999
+  seconds: 2334
+  views: 2284
+  embed:
+    type: youtube
+    video: gg8dSgmh9FA
+- title: SLEEPYTIME TRIO live - Al Confino, Cesena 1997
+  url: https://www.youtube.com/watch?v=Ekx1UzGUspo
+  channel: AL CONFINO
+  kind: full_set
+  year: 1997
+  seconds: 826
+  views: 1472
+  embed:
+    type: youtube
+    video: Ekx1UzGUspo
+- title: Sleepytime Trio Live at Stalag 13 in West Philly 1999
+  url: https://www.youtube.com/watch?v=s8c8fzgFzDQ
+  channel: Chris Haug
+  kind: full_set
+  year: 1999
+  seconds: 1848
+  views: 365
+  embed:
+    type: youtube
+    video: s8c8fzgFzDQ
+members:
+- name: Ben Davis
+  id: discogs:420332
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Milemarker
+    slug: null
+  - name: Bats & Mice
+    slug: null
+  - name: Ben Davis And The Jetts
+    slug: null
+  - name: Moreland Audio
+    slug: null
+  - name: Committee(s)
+    slug: null
+- name: Jonathan Fuller
+  id: discogs:915309
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Denali
+    slug: null
+  - name: Young Pioneers
+    slug: null
+  - name: Engine Down
+    slug: null
+  - name: Bats & Mice
+    slug: null
+  - name: Heks Orkest
+    slug: null
+  - name: Herschel
+    slug: null
+- name: David NeSmith
+  id: discogs:1265910
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Maximillian Colby
+    slug: maximillian-colby
+  - name: Rah Bras
+    slug: null
+  - name: Regents
+    slug: null
+  - name: Bats & Mice
+    slug: null
+- name: Drew Ringo
+  id: discogs:1265909
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Maximillian Colby
+    slug: maximillian-colby
+  - name: Regents
+    slug: null
+  - name: Supine To Sit
+    slug: null
+- name: Jason Wood
+  id: discogs:958042
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Engine Down
+    slug: null
+  - name: The Weak Link Breaks
+    slug: null
+connected:
+- name: Maximillian Colby
+  slug: maximillian-colby
+  via:
+  - David NeSmith
+  - Drew Ringo
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d9f25711-8e79-4567-89e4-4be1335d258e
+- label: Last.fm
+  url: https://www.last.fm/music/Sleepytime+Trio
+- label: Discogs
+  url: https://www.discogs.com/artist/885455-Sleepytime-Trio
+- label: Bandcamp
+  url: https://sleepytimetrio.bandcamp.com

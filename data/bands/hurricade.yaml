@@ -1,0 +1,198 @@
+name: Hurricäde
+slug: hurricade
+aka:
+- HURRICÄDE
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Spain
+country_code: ES
+city: Girona
+region: null
+geo:
+  lat: 41.9831
+  lon: 2.8249
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Hurricäde was a post-hardcore / screamo band formed in 2007 in Gerona and dissolved in 2015, playing their last show at the legendary Atzavara Club in San Felíu de Guixols after 8 years of activity, several tours across the Iberian Peninsula and Europe, and four studio releases recorded.
+description_source:
+  label: Wikipedia, translated
+  url: https://es.wikipedia.org/wiki/Hurric%C3%A4de
+photo:
+  url: https://f4.bcbits.com/img/0003346896_10.jpg
+  width: 800
+  height: 1200
+  page: https://hurricade.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hurricade.bandcamp.com
+releases:
+- title: Self Titled
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1860370831_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hurricade.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1943041154
+      track: 22459512
+  source: https://hurricade.bandcamp.com/album/self-titled
+  with_links: []
+- title: Pariah´s Pharos
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2102059234_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caleiah.bandcamp.com/album/pariah-s-pharos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4246851775
+      track: 3545784576
+  source: https://caleiah.bandcamp.com/album/pariah-s-pharos
+  with_links: []
+- title: Anachronisms
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1950819981_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://saltamarges.bandcamp.com/album/anachronisms
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 573849422
+      track: 751766361
+  source: https://saltamarges.bandcamp.com/album/anachronisms
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Descubriendo a Mr. Mime
+  cover:
+    url: https://f4.bcbits.com/img/a3828962834_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk065-hurric-de-descubriendo-a-mr-mime-split-7-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2782999790
+      track: 2396383406
+  source: https://dogknightsproductions.bandcamp.com/album/dk065-hurric-de-descubriendo-a-mr-mime-split-7-ep
+  with_links:
+  - name: Descubriendo a Mr. Mime
+    slug: descubriendo-a-mr-mime
+live:
+- title: Hurricäde en el 13 Monos (23-9-2011)
+  url: https://www.youtube.com/watch?v=YxHEVjZD7eU
+  channel: jodernoencuentronick
+  kind: full_set
+  year: 2011
+  seconds: 1317
+  views: 624
+  embed:
+    type: youtube
+    video: YxHEVjZD7eU
+- title: Hurricäde @ "Cabaret Elèctric" d'ICat.cat (live radio session)
+  url: https://www.youtube.com/watch?v=58xZG3IjInc
+  channel: segonorigen
+  kind: session
+  year: 2016
+  seconds: 567
+  views: 84
+  embed:
+    type: youtube
+    video: 58xZG3IjInc
+- title: Hurricäde - Last show // Últim concert 20/VI/2015 @ TZVR Club
+  url: https://www.youtube.com/watch?v=Qhw7i6T6H04
+  channel: HURRICÄDE
+  kind: live_song
+  year: 2015
+  seconds: 699
+  views: 591
+  embed:
+    type: youtube
+    video: Qhw7i6T6H04
+- title: Hurricäde - Merchants Of Mirages (Festival Hoteler 2014)
+  url: https://www.youtube.com/watch?v=YYu4rd9-d4w
+  channel: HURRICÄDE
+  kind: live_song
+  year: 2014
+  seconds: 233
+  views: 531
+  embed:
+    type: youtube
+    video: YYu4rd9-d4w
+members:
+- name: Oskar Garcia
+  id: discogs:2192465
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Tano!
+    slug: null
+- name: Gerard Serrano
+  id: discogs:2192467
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Llacuna
+    slug: null
+  - name: Sotabosc
+    slug: null
+- name: André Tauber
+  id: discogs:2192466
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Scumdogs
+    slug: null
+- name: TANO!
+  id: mb:575271fd-0dad-4d85-9abd-9aa5f603dffc
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Anchord
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4e018ef0-24b2-448e-a085-7106d75657bc
+- label: Wikipedia
+  url: https://es.wikipedia.org/wiki/Hurric%C3%A4de
+- label: Discogs
+  url: https://www.discogs.com/artist/1586014-Hurricäde
+- label: Bandcamp
+  url: https://hurricade.bandcamp.com

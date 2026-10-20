@@ -1,0 +1,179 @@
+name: Herba
+slug: herba
+aka:
+- herba
+genres:
+- screamo
+- emo-crust
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Pontevedra
+region: null
+geo:
+  lat: 42.431
+  lon: -8.6443
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo / Emoviolence band from Pontevedra, Spain.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17630379-Herba-3
+photo:
+  url: https://f4.bcbits.com/img/0044287938_10.jpg
+  width: 1200
+  height: 675
+  page: https://herbaemoviolence.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://herbaemoviolence.bandcamp.com
+releases:
+- title: Anacos dun mundo que se esvaece
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1412960070_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://herbaemoviolence.bandcamp.com/album/anacos-dun-mundo-que-se-esvaece
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1230698823
+      track: 1788052458
+  source: https://herbaemoviolence.bandcamp.com/album/anacos-dun-mundo-que-se-esvaece
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Tear Me Apart
+  cover:
+    url: https://f4.bcbits.com/img/a4103573517_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://herbaemoviolence.bandcamp.com/album/herba-tear-me-apart-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3438026866
+      track: 2647284967
+  source: https://herbaemoviolence.bandcamp.com/album/herba-tear-me-apart-split-2
+  with_links:
+  - name: Tear Me Apart
+    slug: null
+- title: Ideación Suicida
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3695210040_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hombremontana.bandcamp.com/album/hm-037-ideaci-n-suicida
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1944122531
+      track: 1691095386
+  source: https://hombremontana.bandcamp.com/album/hm-037-ideaci-n-suicida
+  with_links: []
+- title: Ruídos e danzas
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3148930849_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://herbaemoviolence.bandcamp.com/album/ru-dos-e-danzas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 854554959
+      track: 4169852391
+  source: https://herbaemoviolence.bandcamp.com/album/ru-dos-e-danzas
+  with_links: []
+- title: Tapete Roto
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1955488239_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hombremontana.bandcamp.com/album/hm-047-tapete-roto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 192306419
+      track: 3856237599
+  source: https://hombremontana.bandcamp.com/album/hm-047-tapete-roto
+  with_links: []
+live: []
+members:
+- name: Melo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Abel
+  id: discogs:13425870
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jose
+  id: discogs:17630382
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Alejandro Omil Carracelas
+  id: discogs:17630388
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mateo Pichel Paz
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mario
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/herba
+- label: Discogs
+  url: https://www.discogs.com/artist/17630379-Herba-3
+- label: Bandcamp
+  url: https://herbaemoviolence.bandcamp.com

@@ -1,0 +1,96 @@
+name: give.me.the.gun.
+slug: give-me-the-gun
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- noise
+country: Serbia
+country_code: RS
+city: null
+region: null
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Distant Relatives, Similar Genes (2023)'
+periods: null
+description: Harsh Noise/Emoviolence from Serbia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/give.me.the.gun./+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031520827_10.jpg
+  width: 600
+  height: 800
+  page: https://givemethegun.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://givemethegun.bandcamp.com
+releases:
+- title: selected.recordings.
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2047852872_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://givemethegun.bandcamp.com/album/selected-recordings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2966225998
+      track: 130362323
+  source: https://givemethegun.bandcamp.com/album/selected-recordings
+  with_links: []
+- title: Distant Relatives, Similar Genes
+  type: split
+  year: 2023
+  with:
+  - Eva Ras
+  cover:
+    url: https://f4.bcbits.com/img/a2590992948_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://khyarecords.bandcamp.com/album/distant-relatives-similar-genes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 967946389
+      track: 965647026
+  source: https://khyarecords.bandcamp.com/album/distant-relatives-similar-genes
+  with_links:
+  - name: Eva Ras
+    slug: eva-ras
+- title: Worm (oh, it's a dreadful life)
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2085652562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://givemethegun.bandcamp.com/album/worm-oh-its-a-dreadful-life
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 131295844
+      track: 2813237591
+  source: https://givemethegun.bandcamp.com/album/worm-oh-its-a-dreadful-life
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/give.me.the.gun.
+- label: Bandcamp
+  url: https://givemethegun.bandcamp.com

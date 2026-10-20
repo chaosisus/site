@@ -1,0 +1,99 @@
+name: GVILLOTINE
+slug: gvillotine
+aka:
+- Gvillotine
+genres:
+- emoviolence
+- screamo
+tags:
+- blackened
+country: Germany
+country_code: DE
+city: Bremen
+region: null
+geo:
+  lat: 53.0758
+  lon: 8.8072
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: HELL IS OTHER PEOPLE (2024)'
+periods: null
+description: Blackened Emo Grind from Bremen, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/11248379-Gvillotine
+photo:
+  url: https://f4.bcbits.com/img/0040987497_10.jpg
+  width: 1200
+  height: 1200
+  page: https://gvillotine.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gvillotine.bandcamp.com
+releases:
+- title: HELL IS OTHER PEOPLE
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2587780536_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theseatsofpiss.bandcamp.com/album/hell-is-other-people-tsopr-020
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2929519921
+      track: 2128824704
+  source: https://theseatsofpiss.bandcamp.com/album/hell-is-other-people-tsopr-020
+  with_links: []
+live:
+- title: GVILLOTINE @Sommerhaven, Bremen 14.08.21
+  url: https://www.youtube.com/watch?v=SlqF26No1dE
+  channel: GVILLOTINE GRIND
+  kind: full_set
+  year: 2021
+  seconds: 1014
+  views: 601
+  embed:
+    type: youtube
+    video: SlqF26No1dE
+- title: Gvillotine @KvU - Kirche von Unten / Berlin / 08.07.2023
+  url: https://www.youtube.com/watch?v=fO24xIrZvIs
+  channel: GVILLOTINE GRIND
+  kind: full_set
+  year: 2023
+  seconds: 1798
+  views: 146
+  embed:
+    type: youtube
+    video: fO24xIrZvIs
+members:
+- name: Ian Morton
+  id: discogs:14173978
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Arne Zimbalski
+  id: discogs:14173972
+  status: current
+  roles:
+  - drums
+  - noise
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/385fb8d0-aea7-4f21-8bba-560795c0a5d3
+- label: Discogs
+  url: https://www.discogs.com/artist/11248379-Gvillotine
+- label: Bandcamp
+  url: https://gvillotine.bandcamp.com

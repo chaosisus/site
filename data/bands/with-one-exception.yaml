@@ -1,0 +1,82 @@
+name: With One Exception
+slug: with-one-exception
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Australia
+country_code: AU
+city: null
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence on Kaurna Yerta
+description_source:
+  label: Bandcamp
+  url: https://withoneexception.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0045967131_10.jpg
+  width: 1200
+  height: 900
+  page: https://withoneexception.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://withoneexception.bandcamp.com
+releases:
+- title: 10 Songs
+  type: split
+  year: 2026
+  with:
+  - Chigaki Death Metro
+  cover:
+    url: https://f4.bcbits.com/img/a1169566101_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://withoneexception.bandcamp.com/album/10-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 489863994
+      track: 1714526876
+  source: https://withoneexception.bandcamp.com/album/10-songs
+  with_links:
+  - name: Chigaki Death Metro
+    slug: chigaki-death-metro
+live:
+- title: With One Exception live at Arthur Art Bar, Adelaide, 23/8/2026.
+  url: https://www.youtube.com/watch?v=jvYmtLdY5jw
+  channel: DOSSY618
+  kind: full_set
+  year: 2026
+  seconds: 1132
+  views: 175
+  embed:
+    type: youtube
+    video: jvYmtLdY5jw
+- title: With One Exception live at the Lowlife Bar, Adelaide, 2/10/2026.
+  url: https://www.youtube.com/watch?v=mCrEBhPXIhA
+  channel: DOSSY618
+  kind: full_set
+  year: 2026
+  seconds: 1236
+  views: 3
+  embed:
+    type: youtube
+    video: mCrEBhPXIhA
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/With+One+Exception
+- label: Bandcamp
+  url: https://withoneexception.bandcamp.com

@@ -1,0 +1,148 @@
+name: Body Of Wasps
+slug: body-of-wasps
+aka:
+- Body of Wasps
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Indiana
+geo: null
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: it ends and so it begins again (2009)'
+periods: null
+description: 3 piece screamo from Indiana.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Body+Of+Wasps/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/37009d385d854c89b635ca9ede5ec9c7.jpg
+  width: 600
+  height: 449
+  page: https://www.last.fm/music/Body+Of+Wasps
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/6930494-Body-Of-Wasps
+releases:
+- title: it ends and so it begins again
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3419456212_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/it-ends-and-so-it-begins-again-15th-anniversary-edition
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4257207782
+      track: 1653285424
+  source: https://middlemanrecords.bandcamp.com/album/it-ends-and-so-it-begins-again-15th-anniversary-edition
+  with_links: []
+live: []
+members:
+- name: Shawn Michael Decker
+  id: discogs:3073793
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: kaki.o.badi
+    slug: kaki-o-badi
+  - name: Plague Walker
+    slug: plague-walker
+  - name: Hex Lariat
+    slug: hex-lariat
+  - name: It Kills Me
+    slug: it-kills-me
+  - name: Grave of Errors
+    slug: grave-of-errors
+  - name: Déraciné
+    slug: deracine
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: The Longer We Stray From The Light
+    slug: the-longer-we-stray-from-the-light
+  - name: Dance And Destroy
+    slug: null
+  - name: Deracine
+    slug: null
+- name: Alex Eaton
+  id: discogs:6930492
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: (ache/emelie)
+    slug: null
+- name: Ryan Shepherd
+  id: discogs:6930493
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Coma Regalia
+  slug: coma-regalia
+  via:
+  - Shawn Michael Decker
+- name: Déraciné
+  slug: deracine
+  via:
+  - Shawn Michael Decker
+- name: Grave of Errors
+  slug: grave-of-errors
+  via:
+  - Shawn Michael Decker
+- name: Hex Lariat
+  slug: hex-lariat
+  via:
+  - Shawn Michael Decker
+- name: It Kills Me
+  slug: it-kills-me
+  via:
+  - Shawn Michael Decker
+- name: kaki.o.badi
+  slug: kaki-o-badi
+  via:
+  - Shawn Michael Decker
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Shawn Michael Decker
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Shawn Michael Decker
+- name: Plague Walker
+  slug: plague-walker
+  via:
+  - Shawn Michael Decker
+- name: The Longer We Stray From The Light
+  slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Michael Decker
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Body+Of+Wasps
+- label: Discogs
+  url: https://www.discogs.com/artist/6930494-Body-Of-Wasps

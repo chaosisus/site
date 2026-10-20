@@ -1,0 +1,269 @@
+name: L'Antietam
+slug: l-antietam
+aka:
+- L'ANTIETAM
+- L'antietam
+- L’Antietam
+- L’antietam
+- l'antietam
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: Chester
+region: New Hampshire
+geo:
+  lat: 42.9567
+  lon: -71.2573
+formed: 2004
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2012
+description: L'Antietam were a four-piece hardcore/screamo band from Boston, Massachusetts that formed in 2004 and ended in 2012.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2164902-LAntietam
+photo:
+  url: https://f4.bcbits.com/img/0007868044_10.jpg
+  width: 834
+  height: 606
+  page: https://lantietam.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lantietam.bandcamp.com
+releases:
+- title: S/T
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0338647958_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lantietam.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 639438355
+      track: 882318919
+  source: https://lantietam.bandcamp.com/album/s-t
+  with_links: []
+- title: We Like It When The Red Water Comes Out
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1034336809_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lantietam.bandcamp.com/album/we-like-it-when-the-red-water-comes-out
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2522482454
+      track: 1747772978
+  source: https://lantietam.bandcamp.com/album/we-like-it-when-the-red-water-comes-out
+  with_links: []
+- title: Family
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0426959055_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lantietam.bandcamp.com/album/family
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1406416113
+      track: 4238439996
+  source: https://lantietam.bandcamp.com/album/family
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Furnace
+  cover:
+    url: https://coverartarchive.org/release/1cfac830-be2d-44b4-9c8a-221aaec06569/42344414432-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=JxDwPn8F19o
+    platform: youtube
+    embed:
+      type: youtube
+      video: JxDwPn8F19o
+  source: https://musicbrainz.org/release-group/f64fc3fe-242f-44c4-89b0-75ac36af2a6c
+  with_links:
+  - name: Furnace
+    slug: null
+- title: Arthur Carr
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2255251431_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lantietam.bandcamp.com/album/arthur-carr
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 215232534
+      track: 2387004557
+  source: https://lantietam.bandcamp.com/album/arthur-carr
+  with_links: []
+- title: Heavy Nugs and Heady Chugs
+  type: split
+  year: 2008
+  with:
+  - Kidcrash
+  cover:
+    url: https://f4.bcbits.com/img/a3103851465_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lantietam.bandcamp.com/album/heavy-nugs-and-heady-chugs-split-w-kidcrash
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1122002611
+      track: 4038101285
+  source: https://lantietam.bandcamp.com/album/heavy-nugs-and-heady-chugs-split-w-kidcrash
+  with_links:
+  - name: Kidcrash
+    slug: kidcrash
+- title: Dark Brew / Rock Bottom
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1036881632_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lantietam.bandcamp.com/album/rock-bottom
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2288179135
+      track: 1834775476
+  source: https://lantietam.bandcamp.com/album/rock-bottom
+  with_links: []
+live:
+- title: L'antietam - 08/28/2009 - Wadzilla Mansion - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=bIVZ-8Vn478
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2009
+  seconds: 1287
+  views: 475
+  embed:
+    type: youtube
+    video: bIVZ-8Vn478
+- title: L'antietam - 04/11/2010 - O'Brien's - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=haSFLWikUsw
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2010
+  seconds: 2324
+  views: 161
+  embed:
+    type: youtube
+    video: haSFLWikUsw
+- title: L'antietam - Live in a Basement in NH, 10/28/2006
+  url: https://www.youtube.com/watch?v=nX-SV8G08ng
+  channel: katie's music archive
+  kind: full_set
+  year: 2006
+  seconds: 1260
+  views: 165
+  embed:
+    type: youtube
+    video: nX-SV8G08ng
+- title: L'Antietam - Live at the Fallout Shelter (2005)
+  url: https://www.youtube.com/watch?v=9la28vGkLh0
+  channel: Dullboye
+  kind: full_set
+  year: 2005
+  seconds: 2289
+  views: 147
+  embed:
+    type: youtube
+    video: 9la28vGkLh0
+- title: L'antietam - Fort Fuck Awesome, Allston, MA 5/12/2009
+  url: https://www.youtube.com/watch?v=n0djxLn1W4s
+  channel: katie's music archive
+  kind: full_set
+  year: 2009
+  seconds: 1473
+  views: 58
+  embed: null
+members:
+- name: Derek Desharnais
+  id: discogs:6728357
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Sneeze
+    slug: null
+  - name: Fucko
+    slug: null
+- name: Adam Meran
+  id: discogs:6728359
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Bedroom Eyes
+    slug: null
+- name: RJ Murphy
+  id: discogs:3799553
+  status: current
+  roles:
+  - percussion
+  years: null
+  also:
+  - name: Bedroom Eyes
+    slug: null
+- name: John McCarthy
+  id: discogs:1483769
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Bravo Fucking Bravo
+    slug: null
+  - name: Culture Abuse
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/0a09fdbb-f948-43a5-b28a-107f7610fb4d
+- label: Last.fm
+  url: https://www.last.fm/music/L%27antietam
+- label: Discogs
+  url: https://www.discogs.com/artist/2164902-LAntietam
+- label: Bandcamp
+  url: https://lantietam.bandcamp.com

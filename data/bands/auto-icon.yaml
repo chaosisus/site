@@ -1,0 +1,92 @@
+name: auto-icon
+slug: auto-icon
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/9gVLIx8VenU/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=9gVLIx8VenU
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://auto-icon.bandcamp.com
+releases:
+- title: get a fucking life
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1611279225_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://auto-icon.bandcamp.com/album/get-a-fucking-life
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3040497510
+      track: 594803763
+  source: https://auto-icon.bandcamp.com/album/get-a-fucking-life
+  with_links: []
+live:
+- title: AUTO ICON 9 27 2025 COBRA CABANA RICHMOND,VA Live Full Set
+  url: https://www.youtube.com/watch?v=9gVLIx8VenU
+  channel: Distorted Sounds Video
+  kind: full_set
+  year: 2025
+  seconds: 1192
+  views: 34
+  embed:
+    type: youtube
+    video: 9gVLIx8VenU
+members:
+- name: ollie
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: shua
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: hunter
+  id: null
+  status: current
+  roles:
+  - drums
+  - electronics
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/auto-icon
+- label: Bandcamp
+  url: https://auto-icon.bandcamp.com

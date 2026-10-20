@@ -1,0 +1,152 @@
+name: Kontrapunkt
+slug: kontrapunkt
+aka:
+- KONTRAPUNKT
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Essen
+region: null
+geo:
+  lat: 51.4566
+  lon: 7.0123
+formed: 2006
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2008
+description: 'Kontrapunkt was a four-piece screamo band from Essen, Germany. Their existence was fairly short-lived; the band formed in early 2006 and split up in 2008. Kontrapunkt embodies the characteristic sound of German screamo: chaotic, melancholic, intense, highly dynamic, and deeply rooted in the DIY hardcore punk tradition, with frequent use of dissonance and dramatic contrasts between quiet, restrained passages and explosive emotional outbursts.'
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kontrapunkt/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0e3d81223e634b8196cd7c3fe2b9beb2.jpg
+  width: 500
+  height: 750
+  page: https://www.last.fm/music/Kontrapunkt
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1305688-Kontrapunkt
+releases:
+- title: Kontrapunkt
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/8bGzfjjmoQSEyAPF6ocipKXNXsCUf0Yzk2pPYGkalX8/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTU0/OTQtMTc2OTAwMDIz/OS00MTY5LmpwZWc.jpeg
+    width: 595
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=8xsl5zWhL7I
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8xsl5zWhL7I
+  source: https://www.discogs.com/master/1766284-Kontrapunkt-Kontrapunkt
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Single State Of Man
+  cover:
+    url: https://i.discogs.com/fbLfMxGv4VoFwUDMvHt-qaDSeV86Zkovyc96B4BStbY/rs:fit/g:sm/q:90/h:596/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzM5/MjUtMTU5MzMxNzky/My0yMDkwLmpwZWc.jpeg
+    width: 596
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch?v=rpPCZj_ObPE
+    platform: youtube
+    embed:
+      type: youtube
+      video: rpPCZj_ObPE
+  source: https://www.discogs.com/release/7073925-Kontrapunkt-Single-State-Of-Man-Split-Cassette
+  with_links:
+  - name: Single State Of Man
+    slug: single-state-of-man
+- title: Du Denkst, Du Hoffst, Du Fühlst
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/WlIxZqmUdq3uYjQDm4DcgtRkgHQQCI4Ft-JjnzXzcz0/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njk3/NzctMTcxNDI5MjY5/Mi04NjQzLmpwZWc.jpeg
+    width: 600
+    height: 583
+  listen:
+    url: https://www.youtube.com/watch?v=0Bx1B2SqIc8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0Bx1B2SqIc8
+  source: https://www.discogs.com/master/1173882-Kontrapunkt-Du-Denkst-Du-Hoffst-Du-Fühlst
+  with_links: []
+- title: Goodbye
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/M7Xt_dQaHMdhEhPXVk3ajXfDhIIoZft1LkJHLNtH5vI/rs:fit/g:sm/q:90/h:286/w:175/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzQ2/ODAtMTc1Mjk2MTc0/Ni0zMDM4LmpwZWc.jpeg
+    width: 175
+    height: 286
+  listen:
+    url: https://www.youtube.com/watch?v=TiVMktaIwp8
+    platform: youtube
+    embed:
+      type: youtube
+      video: TiVMktaIwp8
+  source: https://www.discogs.com/release/7074680-Kontrapunkt-Goodbye-Tape
+  with_links: []
+live: []
+members:
+- name: Nils Bigge
+  id: discogs:2263821
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Mononoke
+    slug: null
+  - name: deCleyre
+    slug: null
+- name: Lukas Wenninger
+  id: discogs:16606307
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Thomas Sölle
+  id: discogs:16606310
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Endbringer
+    slug: null
+  - name: Wolf Down
+    slug: null
+- name: Pitt Wenninger
+  id: discogs:2282854
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: deCleyre
+    slug: null
+  - name: Castillano & Wenninger
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kontrapunkt
+- label: Discogs
+  url: https://www.discogs.com/artist/1305688-Kontrapunkt

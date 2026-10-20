@@ -1,0 +1,240 @@
+name: Ennui
+slug: ennui
+aka:
+- ENNUI
+- e n n u i
+- ennui
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: New York
+region: null
+geo:
+  lat: 40.7143
+  lon: -74.006
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0029579345_10.jpg
+  width: 800
+  height: 1200
+  page: https://ennui631.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ennui631.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - apostles of eris
+  cover:
+    url: https://f4.bcbits.com/img/a4102543930_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ennui631.bandcamp.com/album/ennui-apostles-of-eris
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2716534340
+      track: 3901046189
+  source: https://ennui631.bandcamp.com/album/ennui-apostles-of-eris
+  with_links:
+  - name: apostles of eris
+    slug: apostles-of-eris
+- title: Two Songs
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1779611511_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=mBpC5sAuO5Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: mBpC5sAuO5Q
+  source: https://www.discogs.com/release/23535671-Ennui-14-Two-Songs
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - somber
+  cover:
+    url: https://f4.bcbits.com/img/a0176180842_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ennui631.bandcamp.com/album/somber-ennui
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 319533227
+      track: 1664759222
+  source: https://ennui631.bandcamp.com/album/somber-ennui
+  with_links:
+  - name: somber
+    slug: null
+- title: eternal wax wings eternal sun
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3823461047_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ennui631.bandcamp.com/album/eternal-wax-wings-eternal-sun
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2477700757
+      track: 2880245871
+  source: https://ennui631.bandcamp.com/album/eternal-wax-wings-eternal-sun
+  with_links: []
+live:
+- title: '[hate5six] Ennui - December 01, 2023'
+  url: https://www.youtube.com/watch?v=kb70WFRHT78
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1418
+  views: 1982
+  embed:
+    type: youtube
+    video: kb70WFRHT78
+- title: '[hate5six] Ennui - May 01, 2023'
+  url: https://www.youtube.com/watch?v=vXNVbYhaAfY
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1083
+  views: 989
+  embed:
+    type: youtube
+    video: vXNVbYhaAfY
+- title: Ennui (LI Band) Live Show
+  url: https://www.youtube.com/watch?v=IJ9-eZsf6qQ
+  channel: canto1408
+  kind: full_set
+  year: 2023
+  seconds: 925
+  views: 167
+  embed:
+    type: youtube
+    video: IJ9-eZsf6qQ
+- title: 'Hood5six: Ennui 5/27/2022 Saint Vitus Bar Brooklyn, NY'
+  url: https://www.youtube.com/watch?v=xIkR20o1E3A
+  channel: Felon DeGeneres
+  kind: full_set
+  year: 2022
+  seconds: 935
+  views: 81
+  embed:
+    type: youtube
+    video: xIkR20o1E3A
+- title: Ennui - 5.29.2022 @ St. Vitus Bar, Brooklyn NY
+  url: https://www.youtube.com/watch?v=Cz0tGzcc8Ec
+  channel: Massless Creation Inc. Media
+  kind: full_set
+  year: 2022
+  seconds: 856
+  views: 80
+  embed:
+    type: youtube
+    video: Cz0tGzcc8Ec
+members:
+- name: mike varley
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: dan alivio
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: jason jenkins
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: chris lundquist
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: j.a. czerwinski
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alekos
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Alessandro
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Antonio
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Lorenzo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Marco
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Mirko
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/e+n+n+u+i
+- label: Discogs
+  url: https://www.discogs.com/artist/11355545-Ennui-14
+- label: Bandcamp
+  url: https://ennui631.bandcamp.com

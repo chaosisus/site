@@ -1,0 +1,173 @@
+name: Crows-An-Wra
+slug: crows-an-wra
+aka:
+- CROWS-AN-WRA
+- Crows An Wra
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United Kingdom
+country_code: GB
+city: Cornwall
+region: null
+geo: null
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Kakotopia (2016)'
+periods: null
+description: Progressive punk band from Cornwall, UK.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Crows-An-Wra/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6cd757210d2b441dc4c0aaaf9f7550a5.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Crows-An-Wra
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://crows-an-wra.bandcamp.com
+releases:
+- title: Crows-An-Wra
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1598457046_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alcovesrecords.bandcamp.com/album/crows-an-wra
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3218917144
+      track: 2199269824
+  source: https://alcovesrecords.bandcamp.com/album/crows-an-wra
+  with_links: []
+- title: Kalopsia
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2204760634_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://interceptoreditions.bandcamp.com/album/kalopsia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1142202632
+      track: 50935137
+  source: https://interceptoreditions.bandcamp.com/album/kalopsia
+  with_links: []
+- title: Kakotopia
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0777874013_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontcarerecords.bandcamp.com/album/kakotopia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4188282637
+      track: 3534472292
+  source: https://dontcarerecords.bandcamp.com/album/kakotopia
+  with_links: []
+live:
+- title: Crows an Wra - Swn Fest 8/11/15
+  url: https://www.youtube.com/watch?v=0mz4XsRDgJk
+  channel: yewboyPorter
+  kind: full_set
+  year: 2015
+  seconds: 1279
+  views: 251
+  embed:
+    type: youtube
+    video: 0mz4XsRDgJk
+members:
+- name: Jacob Porter
+  id: discogs:4010332
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Ravachol
+    slug: ravachol
+- name: Jason White
+  id: discogs:4010333
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Gregory Milne
+  id: discogs:4010334
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Ravachol
+    slug: ravachol
+- name: Mikee Parker
+  id: discogs:4010335
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Soma
+    slug: soma
+  - name: Ravachol
+    slug: ravachol
+  - name: Trueth
+    slug: trueth
+  - name: Wild Stallions
+    slug: null
+  - name: Mia Hope
+    slug: null
+  - name: Serena Joy
+    slug: null
+  - name: Missiles Of Uncertain Destinations
+    slug: null
+  - name: Boxkite
+    slug: null
+  - name: Grim Harvest
+    slug: null
+  - name: Peat Boggs
+    slug: null
+connected:
+- name: Ravachol
+  slug: ravachol
+  via:
+  - Jacob Porter
+  - Gregory Milne
+  - Mikee Parker
+- name: Soma
+  slug: soma
+  via:
+  - Mikee Parker
+- name: Trueth
+  slug: trueth
+  via:
+  - Mikee Parker
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Crows-An-Wra
+- label: Discogs
+  url: https://www.discogs.com/artist/3375914-Crows-An-Wra
+- label: Bandcamp
+  url: https://crows-an-wra.bandcamp.com

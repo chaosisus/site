@@ -1,0 +1,133 @@
+name: Janpalach
+slug: janpalach
+aka:
+- JANPALACH
+- janpalach
+genres:
+- screamo
+tags:
+- emo
+country: Ukraine
+country_code: UA
+city: Odesa
+region: null
+geo:
+  lat: 46.4857
+  lon: 30.7438
+formed: 2015
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Celestials (2022)'
+periods: null
+description: janpalach is an Ukrainian screamo/emo-hardcore band formed in 2015.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/janpalach/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0026305953_10.jpg
+  width: 1200
+  height: 900
+  page: https://janpalach.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://janpalach.bandcamp.com
+releases:
+- title: Sensation
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2748697257_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://surrogaterec.bandcamp.com/album/sensation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3498399715
+      track: 3224510895
+  source: https://surrogaterec.bandcamp.com/album/sensation
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - être?
+  cover:
+    url: https://f4.bcbits.com/img/a3834298151_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://janpalach.bandcamp.com/album/split-w-tre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1409184319
+      track: 2620041437
+  source: https://janpalach.bandcamp.com/album/split-w-tre
+  with_links:
+  - name: être?
+    slug: null
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Cyclamen
+  cover:
+    url: https://f4.bcbits.com/img/a0623762142_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://janpalach.bandcamp.com/album/split-w-cyclamen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 731628562
+      track: 3126197834
+  source: https://janpalach.bandcamp.com/album/split-w-cyclamen
+  with_links:
+  - name: Cyclamen
+    slug: cyclamen
+- title: Celestials
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3950752289_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desperateinfantrecords.bandcamp.com/album/celestials
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1952616763
+      track: 3327843184
+  source: https://desperateinfantrecords.bandcamp.com/album/celestials
+  with_links: []
+live:
+- title: Janpalach - ( Live 22.05.16)
+  url: https://www.youtube.com/watch?v=zTTRX19wiMQ
+  channel: дмитрий продан
+  kind: full_set
+  year: 2016
+  seconds: 1029
+  views: 331
+  embed:
+    type: youtube
+    video: zTTRX19wiMQ
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/2a79623d-ba66-42a1-987f-f0e870a18bcc
+- label: Last.fm
+  url: https://www.last.fm/music/janpalach
+- label: Discogs
+  url: https://www.discogs.com/artist/5255863-Janpalach
+- label: Bandcamp
+  url: https://janpalach.bandcamp.com

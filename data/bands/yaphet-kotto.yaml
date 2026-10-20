@@ -1,0 +1,421 @@
+name: Yaphet Kotto
+slug: yaphet-kotto
+aka:
+- Yaphet kotto
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Santa Cruz
+region: California
+geo:
+  lat: 36.9741
+  lon: -122.0308
+formed: 1996
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 1996
+  - 2005
+description: Yaphet Kotto was an American hardcore punk band from Santa Cruz, California active between 1996 and 2005. Named after the actor, Yaphet Kotto formed after the demise of another band called Staple, of which Casey Watson and Mag Delana were members. Lyrically, the group dealt with social and political issues. They were also known for their chaotic and cathartic compositions which blended dueling vocals, melody and extremity.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Yaphet_Kotto_%28band%29
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/81ebdce4fd00424ba75ba2986b5539b3.jpg
+  width: 800
+  height: 524
+  page: https://www.last.fm/music/Yaphet+Kotto
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/445131
+releases:
+- title: The Killer was in the Government Blankets
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/384615ec-0a9c-4404-9141-c363521fcfd3/43620906933-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=i3TDbB-9Vck
+    platform: youtube
+    embed:
+      type: youtube
+      video: i3TDbB-9Vck
+  source: https://musicbrainz.org/release-group/7f9a458e-289e-30f5-a1f5-a2c6c7b5d7fd
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - Suicide Nation
+  cover:
+    url: https://coverartarchive.org/release/86fb76aa-7085-41d8-ab4c-c65c302f3416/29478609361-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=m5QY2JRMBg4
+    platform: youtube
+    embed:
+      type: youtube
+      video: m5QY2JRMBg4
+  source: https://musicbrainz.org/release-group/7b7c598e-b5ed-4045-8b73-0c4db9120d88
+  with_links:
+  - name: Suicide Nation
+    slug: null
+- title: Syncopated Synthetic Laments for Love
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/80d27ded-ff54-41be-8cf8-21f5f5e3ed9a/38718670657-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=szQG1H28e1I
+    platform: youtube
+    embed:
+      type: youtube
+      video: szQG1H28e1I
+  source: https://musicbrainz.org/release-group/46399f56-40b3-376d-aa09-c06603caaf17
+  with_links: []
+- title: Usual Suspects
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/151079ce-d815-409b-9323-e069d00aa9a4/29478551612-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=pXvR4roOMTw,Vbr-jDc6Mho
+    platform: youtube
+    embed:
+      type: youtube
+      video: pXvR4roOMTw
+      videos:
+      - pXvR4roOMTw
+      - Vbr-jDc6Mho
+  source: https://musicbrainz.org/release-group/19978eda-c73e-4ea4-998e-2a09a61989a9
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Envy
+  - This Machine Kills
+  cover:
+    url: https://f4.bcbits.com/img/a0965829970_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://scenepolice.bandcamp.com/album/yaphet-kotto-european-tour-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2083508711
+      track: 3286510108
+  source: https://scenepolice.bandcamp.com/album/yaphet-kotto-european-tour-12
+  with_links:
+  - name: Envy
+    slug: envy
+  - name: This Machine Kills
+    slug: null
+- title: We Bury Our Dead Alive
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/cf5f170d-c30a-443b-a362-c67c690732b0/43276361382-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=kOeKmtIUg7Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: kOeKmtIUg7Y
+  source: https://musicbrainz.org/release-group/238ef72c-44b3-3581-8df2-5b166ae8cf9c
+  with_links: []
+live:
+- title: YAPHET KOTTO - 3/15/05 Oakland, CA - FULL SET
+  url: https://www.youtube.com/watch?v=rUA1XBTJvAU
+  channel: KILLTHATCATofficial
+  kind: full_set
+  year: 2005
+  seconds: 2192
+  views: 24284
+  embed:
+    type: youtube
+    video: rUA1XBTJvAU
+- title: Yaphet Kotto live (Full Set)
+  url: https://www.youtube.com/watch?v=Vm5kmRmlBGI
+  channel: Chris Haug
+  kind: full_set
+  year: 2020
+  seconds: 1584
+  views: 10313
+  embed:
+    type: youtube
+    video: Vm5kmRmlBGI
+- title: '[LIVE] Yaphet Kotto - Full (May,12,1999)'
+  url: https://www.youtube.com/watch?v=KI0l4lSiWwU
+  channel: LongLegsLongArms
+  kind: full_set
+  year: 1999
+  seconds: 1019
+  views: 2845
+  embed:
+    type: youtube
+    video: KI0l4lSiWwU
+- title: Yaphet Kotto @ The Mr. Roboto Project - 03/07/2003
+  url: https://www.youtube.com/watch?v=tDwQnW2fAqc
+  channel: Condiment King
+  kind: full_set
+  year: 2003
+  seconds: 1155
+  views: 1434
+  embed:
+    type: youtube
+    video: tDwQnW2fAqc
+- title: YAPHET KOTTO - 4/02/04 @ 924 Gilman St, Berkeley, CA - FULL SET
+  url: https://www.youtube.com/watch?v=NRgiMQuu6Gw
+  channel: KILLTHATCATofficial
+  kind: full_set
+  year: 2004
+  seconds: 2127
+  views: 1749
+  embed:
+    type: youtube
+    video: NRgiMQuu6Gw
+- title: Yaphet Kotto - Live 4/99
+  url: https://www.youtube.com/watch?v=cMCUdmkbaBY
+  channel: katie's music archive
+  kind: full_set
+  year: 2026
+  seconds: 1680
+  views: 224
+  embed:
+    type: youtube
+    video: cMCUdmkbaBY
+members:
+- name: Mag Delana
+  id: discogs:780438
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Saviours
+    slug: null
+  - name: Bread and Circuits
+    slug: null
+  - name: Seventeen Queen
+    slug: null
+  - name: Middle-Aged Queers
+    slug: null
+- name: Casey Watson
+  id: discogs:1579612
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: The Anasazi
+    slug: null
+  - name: Look Back And Laugh
+    slug: null
+  - name: Mindless Mutant
+    slug: null
+  - name: Violent Minds
+    slug: null
+  - name: Never Healed
+    slug: null
+  - name: No Tolerance
+    slug: null
+  - name: The Old Firm Casuals
+    slug: null
+  - name: War All The Time
+    slug: null
+  - name: Sunblind
+    slug: null
+- name: Austin Barber
+  id: discogs:780435
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Saviours
+    slug: null
+  - name: A Light In The Attic
+    slug: null
+  - name: Obliterations
+    slug: null
+- name: Scott Batiste
+  id: discogs:780436
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Pattern
+    slug: null
+  - name: Saviours
+    slug: null
+  - name: Heart Of Snow
+    slug: null
+  - name: Green & Wood
+    slug: null
+  - name: Reliance
+    slug: null
+  - name: Ides Of Gemini
+    slug: null
+  - name: Persekutor
+    slug: null
+- name: Steve Roche
+  id: discogs:417888
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Saetia
+    slug: saetia
+  - name: Off Minor
+    slug: off-minor
+  - name: Books Lie
+    slug: null
+  - name: Yo Man Go!
+    slug: null
+  - name: Amateur Party
+    slug: null
+  - name: Pink Coffins
+    slug: null
+  - name: Bore War
+    slug: null
+  - name: War Emblem
+    slug: null
+  - name: Ordinary Lives
+    slug: null
+  - name: Crossed Keys
+    slug: null
+  - name: None But Equals
+    slug: null
+  - name: Xanax
+    slug: null
+- name: Chris Story
+  id: discogs:1303823
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Makara
+    slug: makara
+  - name: Shahrazad
+    slug: shahrazad
+  - name: The Anasazi
+    slug: null
+  - name: Jenny Piccolo
+    slug: null
+  - name: Мятеж
+    slug: null
+- name: Paul Cameron
+  id: discogs:3571945
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Pat Crowley
+  id: discogs:3395207
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Keith Miller
+  id: discogs:2027068
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Encyclopedia of American Traitors
+    slug: encyclopedia-of-american-traitors
+- name: Jose Palafox
+  id: discogs:684388
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Swing Kids
+    slug: swing-kids
+  - name: Struggle
+    slug: null
+  - name: Manumission
+    slug: null
+  - name: Bread and Circuits
+    slug: null
+  - name: Baader Brains
+    slug: null
+  - name: ++++
+    slug: null
+  - name: Brain Tourniquet
+    slug: null
+- name: Luke Clements
+  id: discogs:2190481
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Sleeptalker
+    slug: null
+  - name: A Great Divide
+    slug: null
+  - name: Science Of Yabra
+    slug: null
+  - name: Old Growth
+    slug: null
+connected:
+- name: Encyclopedia of American Traitors
+  slug: encyclopedia-of-american-traitors
+  via:
+  - Keith Miller
+- name: Makara
+  slug: makara
+  via:
+  - Chris Story
+- name: Off Minor
+  slug: off-minor
+  via:
+  - Steve Roche
+- name: Saetia
+  slug: saetia
+  via:
+  - Steve Roche
+- name: Shahrazad
+  slug: shahrazad
+  via:
+  - Chris Story
+- name: Swing Kids
+  slug: swing-kids
+  via:
+  - Jose Palafox
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3e1051e0-140c-40b1-b77e-c058a9c6aa57
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Yaphet_Kotto_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Yaphet+Kotto
+- label: Discogs
+  url: https://www.discogs.com/artist/445131-Yaphet-Kotto

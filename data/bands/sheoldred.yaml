@@ -1,0 +1,70 @@
+name: Sheoldred
+slug: sheoldred
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: MTG-themed metalcore screamo from Tokyo, Japan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/SHEOLDRED/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/792fb4399d6977fb38385a45fd807f10.jpg
+  width: 1080
+  height: 717
+  page: https://www.last.fm/music/SHEOLDRED
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sheoldred.bandcamp.com
+releases:
+- title: EP 1
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1102411649_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sheoldred.bandcamp.com/album/ep-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3483671568
+      track: 557959209
+  source: https://sheoldred.bandcamp.com/album/ep-1
+  with_links: []
+live: []
+members:
+- name: Chikasen
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Moreru
+  slug: moreru
+  via:
+  - Dex
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/SHEOLDRED
+- label: Bandcamp
+  url: https://sheoldred.bandcamp.com

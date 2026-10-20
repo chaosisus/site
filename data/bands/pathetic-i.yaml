@@ -1,0 +1,90 @@
+name: Pathetic I
+slug: pathetic-i
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Pathetic I were a Russian emoviolence band from Moscow that existed from 2012 to 2013. They played only 3 shows.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Pathetic+I/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a6c1a6a6a70f7bef4cf7aaa47fcb6129.jpg
+  width: 604
+  height: 390
+  page: https://www.last.fm/music/Pathetic+I
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4150122
+releases:
+- title: '18052'
+  type: split
+  year: 2015
+  with:
+  - Tarkovsky
+  - Ревность
+  - Buran
+  - Lead Rivers Records
+  cover:
+    url: https://f4.bcbits.com/img/a0131390739_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://leadriversrecords.bandcamp.com/album/tarkovsky-buran-pathetic-i-18052
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 120156227
+      track: 4165751055
+  source: https://musicbrainz.org/release-group/ab781606-459a-421b-b38f-fe71c708c5d6
+  with_links:
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: Ревность
+    slug: null
+  - name: Buran
+    slug: null
+  - name: Lead Rivers Records
+    slug: null
+- title: Pathetic I
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/daa2d936-26a6-4713-96aa-e7f038935766/42478507046-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=C38zd3j2_Dw
+    platform: youtube
+    embed:
+      type: youtube
+      video: C38zd3j2_Dw
+  source: https://musicbrainz.org/release-group/0e4daa30-a6a2-4259-90e9-5ecec77a6fb6
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/db9fc8fb-c8bb-4f5d-a228-3001b62894d9
+- label: Last.fm
+  url: https://www.last.fm/music/Pathetic+I
+- label: Discogs
+  url: https://www.discogs.com/artist/4150122-Pathetic-I

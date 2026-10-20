@@ -1,0 +1,121 @@
+name: Escapism
+slug: escapism
+aka:
+- escapism
+genres:
+- screamo
+tags:
+- emo
+country: Poland
+country_code: PL
+city: Krakow
+region: null
+geo:
+  lat: 50.0614
+  lon: 19.9366
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: equivocation (2019)'
+periods: null
+description: A screamo band from Krakow, Poland.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Escapism/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0008499655_10.jpg
+  width: 1000
+  height: 667
+  page: https://escpsm.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://escpsm.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2438343563_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://escpsm.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3044908864
+      track: 4164236998
+  source: https://escpsm.bandcamp.com/album/s-t
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - We watch clouds
+  cover:
+    url: https://f4.bcbits.com/img/a0644645245_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://escpsm.bandcamp.com/album/we-watch-clouds-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2483104223
+      track: 2100941247
+  source: https://escpsm.bandcamp.com/album/we-watch-clouds-split
+  with_links:
+  - name: We watch clouds
+    slug: we-watch-clouds
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - marjory stewart-baxter
+  - kusto
+  cover:
+    url: https://f4.bcbits.com/img/a4023619185_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://escpsm.bandcamp.com/album/4way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3291156025
+      track: 1032134383
+  source: https://escpsm.bandcamp.com/album/4way-split
+  with_links:
+  - name: marjory stewart-baxter
+    slug: marjory-stewart-baxter
+  - name: kusto
+    slug: kusto
+- title: equivocation
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1664987835_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://escpsm.bandcamp.com/album/equivocation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3737597881
+      track: 3868707167
+  source: https://escpsm.bandcamp.com/album/equivocation
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/806689-Escapism
+- label: Bandcamp
+  url: https://escpsm.bandcamp.com

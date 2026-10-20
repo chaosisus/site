@@ -1,0 +1,118 @@
+name: I Have Feelings
+slug: i-have-feelings
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: I Have Feelings is an emoviolence band from Madrid, Spain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/I+Have+Feelings/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0030292413_10.jpg
+  width: 1080
+  height: 1076
+  page: https://ihavefeelingsband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ihavefeelingsband.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Sano Ex Machina
+  cover:
+    url: https://f4.bcbits.com/img/a2903721673_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihavefeelingsband.bandcamp.com/album/split-w-sano-ex-machina
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 572890320
+      track: 3874686612
+  source: https://ihavefeelingsband.bandcamp.com/album/split-w-sano-ex-machina
+  with_links:
+  - name: Sano Ex Machina
+    slug: sano-ex-machina
+- title: DEMO
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3204203868_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihavefeelingsband.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 196486088
+      track: 52850747
+  source: https://ihavefeelingsband.bandcamp.com/album/demo
+  with_links: []
+live: []
+members:
+- name: Manuela
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Luisan
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Carlos
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rubo
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Zumo
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/I+Have+Feelings
+- label: Discogs
+  url: https://www.discogs.com/artist/13971229-I-Have-Feelings
+- label: Bandcamp
+  url: https://ihavefeelingsband.bandcamp.com

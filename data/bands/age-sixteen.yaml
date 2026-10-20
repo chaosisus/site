@@ -1,0 +1,218 @@
+name: Age Sixteen
+slug: age-sixteen
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2008
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2008
+  - 2010
+description: Age Sixteen were an emotive hardcore band from Baltimore, Maryland with members of Sawhorse, Surf Nazis on Ecstasy, and ex-members of lilu dallas. Age sixteen plays a very distinctive style of emo with clean fast guitars, spacey reverb, and complex drumming, often compared to suis la lune, with vocals sounding somewhat similar to a more emotional/aggressive Bear vs. Shark.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Age+Sixteen/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b6d88898e90bfc5369ebb448d01069b6.jpg
+  width: 2334
+  height: 1554
+  page: https://www.last.fm/music/Age+Sixteen/+images/b6d88898e90bfc5369ebb448d01069b6
+  credit: Last.fm user kiraforever
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://agesixteen.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Wren Lloyd
+  cover:
+    url: https://i.discogs.com/XLs0HIRXE0uiv4OWMiPZfDcaMhoCjPHAmDoGqSWTUsI/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTQy/NjIwLTE3OTA0NTM1/ODYtMjA5OC5qcGVn.jpeg
+    width: 593
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/38542620-Age-Sixteen-Wren-Lloyd-Age-Sixteen-Wren-Lloyd
+  with_links:
+  - name: Wren Lloyd
+    slug: null
+- title: Open Up Finders, Please
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/f02c5a97-4aa7-46f2-915d-386937505095/8676045964-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=_8Jp50G2bWk
+    platform: youtube
+    embed:
+      type: youtube
+      video: _8Jp50G2bWk
+  source: https://musicbrainz.org/release-group/6e308a4a-ec2d-4972-8530-8285d4f9a440
+  with_links: []
+- title: Split
+  type: split
+  year: 2009
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=aj_VJ9OZyzQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: aj_VJ9OZyzQ
+  source: https://www.youtube.com/watch?v=aj_VJ9OZyzQ
+  with_links: []
+live: []
+members:
+- name: John Crogan
+  id: discogs:2788971
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Kaoru Nagisa
+    slug: kaoru-nagisa
+  - name: Ostraca
+    slug: ostraca
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Perfect Future
+    slug: null
+  - name: Studying
+    slug: null
+  - name: Solomon Solomon
+    slug: null
+- name: Kris Fulton
+  id: discogs:4095875
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Thomas Hallett
+  id: discogs:4095873
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jon Knobel
+  id: discogs:4093389
+  status: current
+  roles:
+  - backing vocals
+  - guitar
+  years: null
+  also:
+  - name: Voyage In Coma
+    slug: null
+  - name: Surf Nazis On Ecstasy
+    slug: null
+- name: Angel Marcloid
+  id: discogs:4575787
+  status: current
+  roles:
+  - backing vocals
+  - guitar
+  years: null
+  also:
+  - name: Batcomputer
+    slug: null
+  - name: Pansori
+    slug: null
+  - name: Widow's Bath
+    slug: null
+  - name: OK Putrid
+    slug: null
+  - name: Regospore
+    slug: null
+  - name: Peer Group
+    slug: null
+  - name: Noga Vespereen Tempistor
+    slug: null
+  - name: Water Bullet
+    slug: null
+  - name: Surf Nazis On Ecstasy
+    slug: null
+  - name: A Perfect Kiss
+    slug: null
+  - name: New Years
+    slug: null
+  - name: Pregnant Bed
+    slug: null
+- name: Jeremiah Prevatte
+  id: discogs:4095874
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: A Perfect Kiss
+    slug: null
+- name: Mike York
+  id: discogs:1996707
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Pianos Become The Teeth
+    slug: null
+- name: Colin Campbell
+  id: discogs:5657993
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Tigerscout
+    slug: tigerscout
+  - name: SWEETHEARTS
+    slug: sweethearts
+connected:
+- name: SWEETHEARTS
+  slug: sweethearts
+  via:
+  - Colin Campbell
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - John Crogan
+- name: Kaoru Nagisa
+  slug: kaoru-nagisa
+  via:
+  - John Crogan
+- name: Ostraca
+  slug: ostraca
+  via:
+  - John Crogan
+- name: Tigerscout
+  slug: tigerscout
+  via:
+  - Colin Campbell
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3aa97b3a-a5c7-42b2-84bb-fb88e1216142
+- label: Last.fm
+  url: https://www.last.fm/music/Age+Sixteen
+- label: Discogs
+  url: https://www.discogs.com/artist/2031116-Age-Sixteen
+- label: Bandcamp
+  url: https://agesixteen.bandcamp.com

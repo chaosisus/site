@@ -1,0 +1,79 @@
+name: iwan
+slug: iwan
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: instrument of surrender (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0047287822_10.jpg
+  width: 1200
+  height: 1200
+  page: https://iwan.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://iwan.bandcamp.com
+releases:
+- title: instrument of surrender
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0356386150_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/instrument-of-surrender
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4290666886
+      track: 1656762058
+  source: https://nofuneralsound.bandcamp.com/album/instrument-of-surrender
+  with_links: []
+live: []
+members:
+- name: Caleb
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Matty
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Justin
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://iwan.bandcamp.com

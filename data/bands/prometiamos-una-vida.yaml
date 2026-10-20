@@ -1,0 +1,103 @@
+name: Prometíamos Una Vida
+slug: prometiamos-una-vida
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Chile
+country_code: CL
+city: Chillán
+region: null
+geo:
+  lat: -36.6066
+  lon: -72.1034
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: ¿Por qué tuvimos que caer? (2016)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/jVhqh5DJZfA/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=jVhqh5DJZfA
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://prometiamosunavida.bandcamp.com
+releases:
+- title: ¿Por qué tuvimos que caer?
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3750020222_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://prometiamosunavida.bandcamp.com/album/por-qu-tuvimos-que-caer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3702390248
+      track: 1882670057
+  source: https://prometiamosunavida.bandcamp.com/album/por-qu-tuvimos-que-caer
+  with_links: []
+live:
+- title: Prometiamos Una Vida  - Presentación Final (RECONSTRUIR FESTIVAL)
+  url: https://www.youtube.com/watch?v=-ydH8rsYqBY
+  channel: VISUALMENTE
+  kind: full_set
+  year: 2016
+  seconds: 1741
+  views: 312
+  embed:
+    type: youtube
+    video: -ydH8rsYqBY
+- title: Prometíamos Una Vida - Uno de Ellos @Piensa Tú Mismx N°1
+  url: https://www.youtube.com/watch?v=jVhqh5DJZfA
+  channel: Prometíamos Una Vida
+  kind: live_song
+  year: 2016
+  seconds: 213
+  views: 317
+  embed:
+    type: youtube
+    video: jVhqh5DJZfA
+members:
+- name: Juan Carlos Ramos
+  id: discogs:16091163
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Fenomenología De Juan
+    slug: null
+  - name: Genuino
+    slug: null
+  - name: Nostalgia
+    slug: null
+- name: Eduardo Parra
+  id: discogs:16805365
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Genuino
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Promet%C3%ADamos+Una+Vida
+- label: Discogs
+  url: https://www.discogs.com/artist/16525982-Prometíamos-Una-Vida
+- label: Bandcamp
+  url: https://prometiamosunavida.bandcamp.com

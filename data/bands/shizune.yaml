@@ -1,0 +1,338 @@
+name: Shizune
+slug: shizune
+aka:
+- SHIZUNE
+- shizune
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Italy
+country_code: IT
+city: Lonigo
+region: Vicenza
+geo:
+  lat: 45.3858
+  lon: 11.384
+formed: 2011
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2011
+  - null
+description: 'Shizune is an Italian post-hardcore band from Lonigo, formed in 2011. They released their self-titled debut EP and their second EP Mono no Aware: eternity/burial in 2012, followed by their debut studio album Le Voyageur Imprudent which was released in 2015 through Dog Knights Productions. Shizune are noted for the variety of languages used for their lyrics (Italian, English, Japanese, French) and for mixing influences from Raein, La Quiete, Envy and Touché Amoré.'
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Shizune_%28band%29
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Shizune_gruppo_musicale.jpg
+  width: 1200
+  height: 798
+  page: https://commons.wikimedia.org/wiki/File:Shizune_gruppo_musicale.jpg
+  credit: Giorgiogalante
+  license: CC BY-SA 4.0
+links:
+- label: bandcamp
+  url: https://shizune.bandcamp.com
+releases:
+- title: 'mono no aware: between eternity and the burial'
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/c00405a6-2aa8-4d42-952b-b3eda18724c7/44364267342-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=GNwyLbmNPKw
+    platform: youtube
+    embed:
+      type: youtube
+      video: GNwyLbmNPKw
+  source: https://musicbrainz.org/release-group/61da4794-1e0a-4346-ab02-4aa15fa3b95d
+  with_links: []
+- title: 'mono no aware: eternity | burial'
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1113339822_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shizune.bandcamp.com/album/mono-no-aware-eternity-burial
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2983892618
+      track: 3568054870
+  source: https://shizune.bandcamp.com/album/mono-no-aware-eternity-burial
+  with_links: []
+- title: shizune.
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4049746291_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shizune.bandcamp.com/album/shizune
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4188844393
+      track: 3739642334
+  source: https://shizune.bandcamp.com/album/shizune
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - minus tree
+  cover:
+    url: https://f4.bcbits.com/img/a1808053212_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shizune.bandcamp.com/album/shizune-minus-tree-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2756833027
+      track: 1089164566
+  source: https://shizune.bandcamp.com/album/shizune-minus-tree-split
+  with_links:
+  - name: minus tree
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - infro
+  - Tall Ships Set Sail
+  - things fall apart
+  cover:
+    url: https://f4.bcbits.com/img/a4086033786_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shizune.bandcamp.com/album/shizune-infro-tall-ship-set-sails-things-fall-apart-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1614211383
+      track: 2164545309
+  source: https://shizune.bandcamp.com/album/shizune-infro-tall-ship-set-sails-things-fall-apart-split
+  with_links:
+  - name: infro
+    slug: null
+  - name: Tall Ships Set Sail
+    slug: tall-ships-set-sail
+  - name: things fall apart
+    slug: null
+- title: Le Voyageur Imprudent
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2079242751_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk072-shizune-le-voyageur-imprudent-12-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2343216652
+      track: 4016047868
+  source: https://dogknightsproductions.bandcamp.com/album/dk072-shizune-le-voyageur-imprudent-12-lp
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - LYTIC
+  cover:
+    url: https://f4.bcbits.com/img/a0510822971_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shizune.bandcamp.com/album/shizune-lytic-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 32324382
+      track: 1943290806
+  source: https://shizune.bandcamp.com/album/shizune-lytic-split
+  with_links:
+  - name: LYTIC
+    slug: lytic
+- title: Breviario d'oblio
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4158414208_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shizune.bandcamp.com/album/breviario-doblio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 409900061
+      track: 2408894244
+  source: https://shizune.bandcamp.com/album/breviario-doblio
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Noverte
+  cover:
+    url: https://f4.bcbits.com/img/a0496790246_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shizune.bandcamp.com/album/noverte-shizune-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2026995901
+      track: 720209779
+  source: https://shizune.bandcamp.com/album/noverte-shizune-split
+  with_links:
+  - name: Noverte
+    slug: noverte
+live:
+- title: Shizune live at Circolo Nadir, Padova
+  url: https://www.youtube.com/watch?v=orxJZtmYTYk
+  channel: FullHC
+  kind: full_set
+  year: 2024
+  seconds: 678
+  views: 868
+  embed:
+    type: youtube
+    video: orxJZtmYTYk
+- title: SHIZUNE live @ Secon Impact Fest, Carpi
+  url: https://www.youtube.com/watch?v=hPJsw09oCrU
+  channel: FullHC
+  kind: full_set
+  year: 2024
+  seconds: 543
+  views: 677
+  embed:
+    type: youtube
+    video: hPJsw09oCrU
+- title: SHIZUNE - Full performance  | Aproblema live
+  url: https://www.youtube.com/watch?v=M6kiC7mnKOo
+  channel: APROBLEMA
+  kind: full_set
+  year: 2026
+  seconds: 1459
+  views: 694
+  embed:
+    type: youtube
+    video: M6kiC7mnKOo
+- title: Shizune @Italian Party
+  url: https://www.youtube.com/watch?v=_XFYPpt3o3o
+  channel: Vittorio Marchetti
+  kind: full_set
+  year: 2024
+  seconds: 1857
+  views: 686
+  embed:
+    type: youtube
+    video: _XFYPpt3o3o
+- title: SHIZUNE - Live at CAS'AUPA Udine  28.2.2014  HD
+  url: https://www.youtube.com/watch?v=1Q7ZPmQxO1U
+  channel: Jolly Roger C
+  kind: full_set
+  year: 2014
+  seconds: 1373
+  views: 645
+  embed:
+    type: youtube
+    video: 1Q7ZPmQxO1U
+- title: SHIZUNE (full set) - 1080p60fps - Venster99, Vienna - 06.12.2025
+  url: https://www.youtube.com/watch?v=CnCgfxzIRTM
+  channel: xjo_ehx
+  kind: full_set
+  year: 2025
+  seconds: 2087
+  views: 102
+  embed:
+    type: youtube
+    video: CnCgfxzIRTM
+members:
+- name: Enrico Maule
+  id: discogs:4744777
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Francesco Santolin
+  id: discogs:4744774
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Riccardo Ballan
+  id: discogs:4744773
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: John Lume
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Tommaso Rey
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Alessandro Andriolo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Luca Danieli
+  id: discogs:4222327
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Filippo Ranghiero
+  id: discogs:4744776
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Stefano Santagiuliana
+  id: discogs:4744775
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/7694a384-27ae-45f1-863a-d223b3b73ac2
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Shizune_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Shizune
+- label: Discogs
+  url: https://www.discogs.com/artist/3093496-Shizune
+- label: Bandcamp
+  url: https://shizune.bandcamp.com

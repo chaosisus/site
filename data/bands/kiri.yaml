@@ -1,0 +1,86 @@
+name: Kiri
+slug: kiri
+aka:
+- KIRI
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Australia
+country_code: AU
+city: Brisbane
+region: null
+geo:
+  lat: -27.4679
+  lon: 153.0281
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Self Titled (2014)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0004964553_10.jpg
+  width: 1200
+  height: 800
+  page: https://kirikiri.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kirikiri.bandcamp.com
+releases:
+- title: Self Titled
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0514539578_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://quietstilldead.bandcamp.com/album/qsd020-kiri-self-titled-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3209752968
+      track: 4094663254
+  source: https://quietstilldead.bandcamp.com/album/qsd020-kiri-self-titled-tape
+  with_links: []
+live: []
+members:
+- name: Julian Saunders
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Uda Widanapathirana
+  id: null
+  status: current
+  roles:
+  - guitar
+  - synthesizer
+  years: null
+  also: []
+- name: Tessa Fox
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Cameron Goodwin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://kirikiri.bandcamp.com

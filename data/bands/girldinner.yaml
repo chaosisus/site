@@ -1,0 +1,96 @@
+name: Girldinner
+slug: girldinner
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Hamilton
+region: Ontario
+geo:
+  lat: 43.2501
+  lon: -79.8496
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: A three-lunged blood eagle, splayed across Hamilton and St Catherines, Ontario, leaking emoviolent sludge.
+description_source:
+  label: Bandcamp
+  url: https://girldinner.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0044997284_10.jpg
+  width: 900
+  height: 1200
+  page: https://girldinner.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://girldinner.bandcamp.com
+releases:
+- title: i saw my life flash before my eyes and i was dissapointed
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3339481749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://girldinner.bandcamp.com/album/i-saw-my-life-flash-before-my-eyes-and-i-was-dissapointed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3866655835
+      track: 2826570346
+  source: https://girldinner.bandcamp.com/album/i-saw-my-life-flash-before-my-eyes-and-i-was-dissapointed
+  with_links: []
+live: []
+members:
+- name: Gawain Arseneault
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: strafe
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: ava
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Callum Devaux
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Denzel Gordon
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Girldinner
+- label: Bandcamp
+  url: https://girldinner.bandcamp.com

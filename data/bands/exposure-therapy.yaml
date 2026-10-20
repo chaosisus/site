@@ -1,0 +1,112 @@
+name: Exposure Therapy
+slug: exposure-therapy
+aka:
+- EXPOSURE THERAPY
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Chico
+region: California
+geo:
+  lat: 39.7285
+  lon: -121.8375
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: screamo band from chico, california.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Exposure+Therapy/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d2001136a8915898c335469f5d23cc4e.jpg
+  width: 1080
+  height: 1350
+  page: https://www.last.fm/music/Exposure+Therapy
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://3xposuretherapy.bandcamp.com
+releases:
+- title: EXPOSURE THERAPY
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2679410578_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://3xposuretherapy.bandcamp.com/album/exposure-therapy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 812645417
+      track: 4125583561
+  source: https://3xposuretherapy.bandcamp.com/album/exposure-therapy
+  with_links: []
+- title: Last Breath Before Winter Split
+  type: split
+  year: 2024
+  with:
+  - theyhungusfrompowerlines
+  - geronimostilton
+  cover:
+    url: https://f4.bcbits.com/img/a3986892558_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://3xposuretherapy.bandcamp.com/album/last-breath-before-winter-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 957679779
+      track: 4075416176
+  source: https://3xposuretherapy.bandcamp.com/album/last-breath-before-winter-split
+  with_links:
+  - name: theyhungusfrompowerlines
+    slug: theyhungusfrompowerlines
+  - name: geronimostilton
+    slug: geronimostilton
+- title: I'm sorry for your suffering
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2640449968_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/exposure-therapy-im-sorry-for-your-suffering
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3022308807
+      track: 643634654
+  source: https://bsdj.bandcamp.com/album/exposure-therapy-im-sorry-for-your-suffering
+  with_links: []
+live:
+- title: EXPOSURE THERAPY LIVE @ KCSC 4/26/24
+  url: https://www.youtube.com/watch?v=j9q4Jq-sUog
+  channel: Natalie Ivey
+  kind: full_set
+  year: 2024
+  seconds: 1668
+  views: 300
+  embed:
+    type: youtube
+    video: j9q4Jq-sUog
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Exposure+Therapy
+- label: Discogs
+  url: https://www.discogs.com/artist/16370563-Exposure-Therapy-2
+- label: Bandcamp
+  url: https://3xposuretherapy.bandcamp.com

@@ -1,0 +1,122 @@
+name: Small Animal Hospital
+slug: small-animal-hospital
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Minneapolis post-hardcore
+description_source:
+  label: Bandcamp
+  url: https://smallanimalhospital.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ca27cc45685ddf1c88b9fe1fe462fd48.jpg
+  width: 300
+  height: 300
+  page: https://www.last.fm/music/Small+Animal+Hospital
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://smallanimalhospital.bandcamp.com
+releases:
+- title: sloth lung
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3525861102_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://smallanimalhospital.bandcamp.com/album/sloth-lung
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 895787676
+      track: 170808491
+  source: https://smallanimalhospital.bandcamp.com/album/sloth-lung
+  with_links: []
+- title: Emergency Vet Bill
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0268237555_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://smallanimalhospital.bandcamp.com/album/emergency-vet-bill
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3200448817
+      track: 3919902154
+  source: https://smallanimalhospital.bandcamp.com/album/emergency-vet-bill
+  with_links: []
+- title: Small Animal Hospital
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3432928823_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://smallanimalhospital.bandcamp.com/album/small-animal-hospital
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2568139847
+      track: 3068648888
+  source: https://smallanimalhospital.bandcamp.com/album/small-animal-hospital
+  with_links: []
+live:
+- title: Small Animal Hospital - Klash Drums - 5/1/2024
+  url: https://www.youtube.com/watch?v=Ev-K56lCLPA
+  channel: Noise Horse
+  kind: full_set
+  year: 2024
+  seconds: 1156
+  views: 298
+  embed:
+    type: youtube
+    video: Ev-K56lCLPA
+members:
+- name: Sean Lafferty
+  id: discogs:7649454
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Haggus
+    slug: null
+  - name: Devil Master
+    slug: null
+  - name: Yatra
+    slug: null
+  - name: Grave Bathers
+    slug: null
+  - name: fallingwithscissors
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Small+Animal+Hospital
+- label: Discogs
+  url: https://www.discogs.com/artist/17478412-Small-Animal-Hospital
+- label: Bandcamp
+  url: https://smallanimalhospital.bandcamp.com

@@ -1,0 +1,105 @@
+name: .leaves
+slug: leaves
+aka:
+- .Leaves
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Germany
+country_code: DE
+city: Jena
+region: null
+geo:
+  lat: 50.9288
+  lon: 11.5899
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: was erzählen wir jetzt unseren kindern? (2019)'
+periods: null
+description: Screamo from Jena, Germany
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/.leaves/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0015458550_10.jpg
+  width: 1200
+  height: 1200
+  page: https://leaveshc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://leaveshc.bandcamp.com
+releases:
+- title: Kontraste
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3111215329_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://leaveshc.bandcamp.com/album/kontraste-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4254216959
+      track: 345238775
+  source: https://leaveshc.bandcamp.com/album/kontraste-ep
+  with_links: []
+- title: '...bleibt das jetzt für immer?'
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0925570193_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dirtyguysrock.bandcamp.com/album/dgr-035-bleibt-das-jetzt-f-r-immer-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1036828293
+      track: 638373150
+  source: https://dirtyguysrock.bandcamp.com/album/dgr-035-bleibt-das-jetzt-f-r-immer-12
+  with_links: []
+- title: was erzählen wir jetzt unseren kindern?
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2988449417_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://leaveshc.bandcamp.com/album/was-erz-hlen-wir-jetzt-unseren-kindern
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1840182740
+      track: 1156838121
+  source: https://leaveshc.bandcamp.com/album/was-erz-hlen-wir-jetzt-unseren-kindern
+  with_links: []
+live:
+- title: .leaves FULL SET (28december2015_KassablancaJena)
+  url: https://www.youtube.com/watch?v=J5siTdWP44c
+  channel: leaves punx
+  kind: full_set
+  year: 2015
+  seconds: 1952
+  views: 520
+  embed:
+    type: youtube
+    video: J5siTdWP44c
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/.leaves
+- label: Bandcamp
+  url: https://leaveshc.bandcamp.com

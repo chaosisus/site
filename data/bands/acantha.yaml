@@ -1,0 +1,85 @@
+name: Acantha
+slug: acantha
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Stockton
+region: California
+geo:
+  lat: 37.9577
+  lon: -121.2908
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Acantha is a screamo band from Stockton, California.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Acantha/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/295bbfe36bb1e52ae351424e1a3b9bdb.jpg
+  width: 2500
+  height: 1875
+  page: https://www.last.fm/music/Acantha/+images/295bbfe36bb1e52ae351424e1a3b9bdb
+  credit: Last.fm user double-yikes
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://acanthamusic.bandcamp.com
+releases:
+- title: Nepenthe
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3771533539_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://acanthamusic.bandcamp.com/album/nepenthe
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3231257390
+      track: 480733083
+  source: https://acanthamusic.bandcamp.com/album/nepenthe
+  with_links: []
+- title: Not Yet Roadkill
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3083832342_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://acanthamusic.bandcamp.com/album/not-yet-roadkill
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1419697591
+      track: 2774991849
+  source: https://acanthamusic.bandcamp.com/album/not-yet-roadkill
+  with_links: []
+live:
+- title: ACANTHA Live @ DNL 8/10/24
+  url: https://www.youtube.com/watch?v=zVwJjhJyG5M
+  channel: mottington
+  kind: full_set
+  year: 2024
+  seconds: 1054
+  views: 220
+  embed:
+    type: youtube
+    video: zVwJjhJyG5M
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://acanthamusic.bandcamp.com

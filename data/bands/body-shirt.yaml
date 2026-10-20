@@ -1,0 +1,125 @@
+name: Body Shirt
+slug: body-shirt
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Canberra
+region: null
+geo:
+  lat: -35.2835
+  lon: 149.1281
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2026)'
+periods: null
+description: Emoviolence band from Canberra, Australia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16967770-Body-Shirt
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/eda7239ea0fedfce1026443ac2d88766.jpg
+  width: 926
+  height: 960
+  page: https://www.last.fm/music/Body+Shirt
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/16967770-Body-Shirt
+releases:
+- title: If All Else Fails
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://i.discogs.com/iHV1I9ulQgZfxIWqyLvnwldnLiHcdbL6EGdE7oJStWM/rs:fit/g:sm/q:90/h:600/w:547/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzY3/NzUwLTE3NjQxNTY3/NDgtNzI2Ny5qcGVn.jpeg
+    width: 547
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=JRMnhwB70nU,OVUepF88Bpw,h7Sjg9A7-ng,9Pdj8CkUnZM,t9fA6rB8XTw,XNWOmsYbFcM
+    platform: youtube
+    embed:
+      type: youtube
+      video: JRMnhwB70nU
+      videos:
+      - JRMnhwB70nU
+      - OVUepF88Bpw
+      - h7Sjg9A7-ng
+      - 9Pdj8CkUnZM
+      - t9fA6rB8XTw
+      - XNWOmsYbFcM
+  source: https://www.discogs.com/release/35767750-Body-Shirt-If-All-Else-Fails
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Life
+  cover:
+    url: https://i.discogs.com/IBK4hPZEujI04sZhNxbT-V3_pPEXhJmK4wQ0srlkUHU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTI3/MTg1LTE3ODQ1Mzc1/ODQtNTMwMi5qcGVn.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nWm_fFCCZ_HlEJIxQFq9Iz-442r9Q-Vgg
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nWm_fFCCZ_HlEJIxQFq9Iz-442r9Q-Vgg
+  source: https://www.discogs.com/release/37927185-Life-69-Body-Shirt-Life-Body-Shirt
+  with_links:
+  - name: Life
+    slug: life
+live:
+- title: body shirt @ the chippo 19/4/25
+  url: https://www.youtube.com/watch?v=zFx3MAzKLFo
+  channel: bski productions
+  kind: full_set
+  year: 2025
+  seconds: 1121
+  views: 1167
+  embed:
+    type: youtube
+    video: zFx3MAzKLFo
+- title: body shirt @ society city 9/11/24
+  url: https://www.youtube.com/watch?v=zs7-qmuZZ-0
+  channel: bski productions
+  kind: full_set
+  year: 2024
+  seconds: 1145
+  views: 584
+  embed:
+    type: youtube
+    video: zs7-qmuZZ-0
+- title: BODY SHIRT @ LAST CHANCE 31. 07. 26
+  url: https://www.youtube.com/watch?v=I_rQJLUyV9s
+  channel: sentence.substance
+  kind: full_set
+  year: 2026
+  seconds: 1485
+  views: 306
+  embed:
+    type: youtube
+    video: I_rQJLUyV9s
+- title: Bodyshirt @ Dissent 20/09/25
+  url: https://www.youtube.com/watch?v=eT355E9Va8A
+  channel: Gutwrench Records
+  kind: full_set
+  year: 2025
+  seconds: 948
+  views: 182
+  embed:
+    type: youtube
+    video: eT355E9Va8A
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Body+Shirt
+- label: Discogs
+  url: https://www.discogs.com/artist/16967770-Body-Shirt

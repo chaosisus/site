@@ -1,0 +1,96 @@
+name: sow the seed, reap the fear
+slug: sow-the-seed-reap-the-fear
+aka: []
+genres:
+- emo-crust
+- screamo
+tags: []
+country: Poland
+country_code: PL
+city: Warsaw
+region: null
+geo:
+  lat: 52.2298
+  lon: 21.0118
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2019
+  - null
+description: Neocrust/screamo band since 2019. An echo of crushed hopes resonating with a sense of emptiness spreads across a field sown with defeatism. All is set within a tapestry woven of melancholy and a longing for that which is safe.
+description_source:
+  label: Bandcamp
+  url: https://stsxrtf.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0043993876_10.jpg
+  width: 1200
+  height: 960
+  page: https://stsxrtf.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://stsxrtf.bandcamp.com
+releases:
+- title: misfortunes never come singly, they come in twos
+  type: split
+  year: 2026
+  with:
+  - Hauraus
+  cover:
+    url: https://f4.bcbits.com/img/a4174122256_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daubconductions.bandcamp.com/album/misfortunes-never-come-singly-they-come-in-twos-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1521007709
+      track: 2160352702
+  source: https://daubconductions.bandcamp.com/album/misfortunes-never-come-singly-they-come-in-twos-2
+  with_links:
+  - name: Hauraus
+    slug: hauraus
+live:
+- title: SOW THE SEED, REAP THE FEAR || live in Warsaw 09.06.2024
+  url: https://www.youtube.com/watch?v=baiqd8OlJtk
+  channel: nervkodama
+  kind: full_set
+  year: 2024
+  seconds: 900
+  views: 2343
+  embed:
+    type: youtube
+    video: baiqd8OlJtk
+- title: 'Sow the Seed, Reap the Fear - KorzeńFest VIII: Brutalna Terapia, Olszowa - 30.05.2026'
+  url: https://www.youtube.com/watch?v=Eq77QmI5adc
+  channel: KorzeńRecords
+  kind: full_set
+  year: 2026
+  seconds: 1680
+  views: 209
+  embed:
+    type: youtube
+    video: Eq77QmI5adc
+- title: Sow The Seed, Reap The Fear - Live Klub Gwarek, Kraków [Cracow, Poland] (24.09.2026)
+  url: https://www.youtube.com/watch?v=mGthW9ue5is
+  channel: Przemysław Skóra
+  kind: full_set
+  year: 2026
+  seconds: 1812
+  views: 9
+  embed:
+    type: youtube
+    video: mGthW9ue5is
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/SOW+THE+SEED,+REAP+THE+FEAR
+- label: Discogs
+  url: https://www.discogs.com/artist/18106395-sow-the-seed-reap-the-fear
+- label: Bandcamp
+  url: https://stsxrtf.bandcamp.com

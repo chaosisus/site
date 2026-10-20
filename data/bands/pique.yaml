@@ -1,0 +1,297 @@
+name: Pique
+slug: pique
+aka:
+- PIQUE
+- pique
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Brooklyn
+region: New York
+geo:
+  lat: 40.6501
+  lon: -73.9496
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: thanks a million (2022)'
+periods: null
+description: Post-hardcore band from New York.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/pique/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0022613998_10.jpg
+  width: 1200
+  height: 1037
+  page: https://pique420.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://pique420.bandcamp.com
+releases:
+- title: Pique
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2124966770_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jeanscenecreamers.bandcamp.com/album/pique-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3609710638
+      track: 2517716701
+  source: https://jeanscenecreamers.bandcamp.com/album/pique-lp
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Au bout de mes lèvres
+  - a paramount
+  - a love supreme
+  - wild heart
+  cover:
+    url: https://f4.bcbits.com/img/a1949119098_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/4-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 171198147
+      track: 2069688866
+  source: https://larry187.bandcamp.com/album/4-way-split-2
+  with_links:
+  - name: Au bout de mes lèvres
+    slug: au-bout-de-mes-levres
+  - name: a paramount
+    slug: null
+  - name: a love supreme
+    slug: null
+  - name: wild heart
+    slug: wild-heart
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Lytic
+  - Amitié
+  - Chivalà
+  cover:
+    url: https://f4.bcbits.com/img/a2345181088_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/lytic-amiti-chival-pique
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 537412892
+      track: 3905615150
+  source: https://larry187.bandcamp.com/album/lytic-amiti-chival-pique
+  with_links:
+  - name: Lytic
+    slug: lytic
+  - name: Amitié
+    slug: amitie
+  - name: Chivalà
+    slug: chivala
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Amitié
+  cover:
+    url: https://f4.bcbits.com/img/a3692056799_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/pique-amiti
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1613370248
+      track: 3090475485
+  source: https://larry187.bandcamp.com/album/pique-amiti
+  with_links:
+  - name: Amitié
+    slug: amitie
+- title: The Keeon Years
+  type: split
+  year: 2019
+  with:
+  - Lytic
+  - Amitie
+  - Chivala
+  cover:
+    url: https://f4.bcbits.com/img/a3235589713_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/the-keeon-years
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2164904952
+      track: 2679391481
+  source: https://larry187.bandcamp.com/album/the-keeon-years
+  with_links:
+  - name: Lytic
+    slug: lytic
+  - name: Amitie
+    slug: amitie
+  - name: Chivala
+    slug: chivala
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - ABDML
+  - APALS
+  - Wild Heart
+  cover:
+    url: https://f4.bcbits.com/img/a4215674501_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pique420.bandcamp.com/album/abdml-pique-apals-wild-heart
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2473514024
+  source: https://pique420.bandcamp.com/album/abdml-pique-apals-wild-heart
+  with_links:
+  - name: ABDML
+    slug: null
+  - name: APALS
+    slug: null
+  - name: Wild Heart
+    slug: wild-heart
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Apostles of Eris
+  cover:
+    url: https://f4.bcbits.com/img/a2646286582_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/pique-apostles-of-eris
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 176616863
+      track: 3094912904
+  source: https://larry187.bandcamp.com/album/pique-apostles-of-eris
+  with_links:
+  - name: Apostles of Eris
+    slug: apostles-of-eris
+- title: thanks a million
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2604790598_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/thanks-a-million
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3800597617
+      track: 2114350973
+  source: https://larry187.bandcamp.com/album/thanks-a-million
+  with_links: []
+live:
+- title: pique live @ trans pecos 3/24/23
+  url: https://www.youtube.com/watch?v=hOljknybJCY
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1386
+  views: 588
+  embed:
+    type: youtube
+    video: hOljknybJCY
+members:
+- name: Michael
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Joseph
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Nicole
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Cooper
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Larry
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Joe
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kee kee
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mikey
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/pique
+- label: Discogs
+  url: https://www.discogs.com/artist/6789452-Pique-2
+- label: Bandcamp
+  url: https://pique420.bandcamp.com

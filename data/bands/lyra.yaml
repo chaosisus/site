@@ -1,0 +1,69 @@
+name: Lyra
+slug: lyra
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Providence
+region: Rhode Island
+geo:
+  lat: 41.824
+  lon: -71.4128
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Past Imperfect (2014)'
+periods: null
+description: Providence, RI hardcore.
+description_source:
+  label: Bandcamp
+  url: https://lyrapvd.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://lyrapvd.bandcamp.com
+releases:
+- title: Family Ties
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0416089639_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lyrapvd.bandcamp.com/album/family-ties
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 606186927
+      track: 3140080036
+  source: https://lyrapvd.bandcamp.com/album/family-ties
+  with_links: []
+- title: Past Imperfect
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4082367619_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lyrapvd.bandcamp.com/album/past-imperfect
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 328976185
+      track: 3896731736
+  source: https://lyrapvd.bandcamp.com/album/past-imperfect
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://lyrapvd.bandcamp.com

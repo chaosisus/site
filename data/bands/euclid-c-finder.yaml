@@ -1,0 +1,153 @@
+name: Euclid C Finder
+slug: euclid-c-finder
+aka:
+- EUCLID C FINDER
+- EUCLID C FINDER!
+- Euclid C Finder!
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+- grind
+- emo
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: The Mirror, My Weapon, I Love You (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/676afe3002134b3e8b35eb06963479a7.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/Euclid+C+Finder
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://euclidcfinder.com
+releases:
+- title: A Standard Basis For The Set of All Discontent
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1677794021_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://euclidcfinder.com/album/a-standard-basis-for-the-set-of-all-discontent
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 227578544
+      track: 3559555211
+  source: https://euclidcfinder.com/album/a-standard-basis-for-the-set-of-all-discontent
+  with_links: []
+- title: EUCLID C FINDER!
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3354282213_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://euclidcfinder.com/album/euclid-c-finder
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 605608782
+      track: 990477249
+  source: https://euclidcfinder.com/album/euclid-c-finder
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - A Standard Basis
+  cover:
+    url: https://f4.bcbits.com/img/a1096709034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/euclid-c-finder-a-standard-basis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 919404934
+      track: 3458054739
+  source: https://zegemabeachrecords.bandcamp.com/album/euclid-c-finder-a-standard-basis
+  with_links:
+  - name: A Standard Basis
+    slug: null
+- title: The Mirror, My Weapon, I Love You
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2667757646_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/the-mirror-my-weapon-i-love-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3474404078
+      track: 2914511402
+  source: https://zegemabeachrecords.bandcamp.com/album/the-mirror-my-weapon-i-love-you
+  with_links: []
+live: []
+members:
+- name: Michael Mehl
+  id: discogs:6752385
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sean McFarland
+  id: discogs:7472961
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Neck First
+    slug: null
+  - name: June Pastel
+    slug: null
+- name: Adam Smith
+  id: discogs:13384542
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Life
+    slug: life
+  - name: Rabid City
+    slug: null
+connected:
+- name: Life
+  slug: life
+  via:
+  - Adam Smith
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Euclid+C+Finder
+- label: Discogs
+  url: https://www.discogs.com/artist/6752258-Euclid-C-Finder!
+- label: Bandcamp
+  url: https://euclidcfinder.com

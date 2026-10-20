@@ -1,0 +1,52 @@
+name: Legit Biz
+slug: legit-biz
+aka: []
+genres:
+- emoviolence
+tags: []
+country: France
+country_code: FR
+city: Paris
+region: null
+geo:
+  lat: 48.8534
+  lon: 2.3488
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Mediocore (2023)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://legitbiz.bandcamp.com
+releases:
+- title: Mediocore
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3569451493_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://legitbiz.bandcamp.com/album/mediocore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3289668181
+      track: 245034743
+  source: https://legitbiz.bandcamp.com/album/mediocore
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Legit+Biz
+- label: Bandcamp
+  url: https://legitbiz.bandcamp.com

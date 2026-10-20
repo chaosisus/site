@@ -1,0 +1,171 @@
+name: Loose Ends
+slug: loose-ends
+aka: []
+genres:
+- screamo
+tags: []
+country: Denmark
+country_code: DK
+city: Aarhus
+region: null
+geo:
+  lat: 56.1567
+  lon: 10.2108
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2017
+  - null
+description: Skramz band from Aarhus, Denmark since 2017.
+description_source:
+  label: Bandcamp
+  url: https://looseends8k.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0046529268_10.jpg
+  width: 1200
+  height: 800
+  page: https://looseends8k.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://looseends8k.bandcamp.com
+releases:
+- title: Yearning for Something Else
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2023049899_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://looseends8k.bandcamp.com/album/yearning-for-something-else
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1634262031
+      track: 3221942684
+  source: https://looseends8k.bandcamp.com/album/yearning-for-something-else
+  with_links: []
+- title: A Blatant Reaction
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1941410034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://looseends8k.bandcamp.com/album/a-blatant-reaction
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2217699004
+      track: 4028979929
+  source: https://looseends8k.bandcamp.com/album/a-blatant-reaction
+  with_links: []
+- title: I’m Dying to Tell You, I’m Dying
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1179517101_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://looseends8k.bandcamp.com/album/i-m-dying-to-tell-you-i-m-dying
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4185017714
+      track: 1560378675
+  source: https://looseends8k.bandcamp.com/album/i-m-dying-to-tell-you-i-m-dying
+  with_links: []
+live:
+- title: '- Loose Ends - live in Los Angeles    Black history celebration at Pershing Square'
+  url: https://www.youtube.com/watch?v=qPbH-pLR5WM
+  channel: Kapsoul
+  kind: full_set
+  year: 2023
+  seconds: 3352
+  views: 34317
+  embed:
+    type: youtube
+    video: qPbH-pLR5WM
+- title: Loose Ends live in Birmingham - Slow down / Tell me what you want / Gonna make you mine
+  url: https://www.youtube.com/watch?v=B4cf4J1Ryqk
+  channel: Bettina B (Miss Bee)
+  kind: full_set
+  year: 2017
+  seconds: 745
+  views: 26794
+  embed:
+    type: youtube
+    video: B4cf4J1Ryqk
+- title: Loose Ends live full set @ The Loud, Huntington WV 1/23/26
+  url: https://www.youtube.com/watch?v=hBu-gabuW14
+  channel: Loose Ends
+  kind: full_set
+  year: 2026
+  seconds: 1276
+  views: 302
+  embed:
+    type: youtube
+    video: hBu-gabuW14
+members:
+- name: Daniel Büttner
+  id: discogs:8630862
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Holger Møller Dybro
+  id: discogs:8630871
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Caspar Roberts
+  id: discogs:10758214
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Ivik Rosing-Johnsen
+  id: discogs:8253001
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Torch
+    slug: null
+- name: Lasse Frøsig Thude
+  id: discogs:8630865
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Lasse Kolding
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/8630859-Loose-Ends-8
+- label: Bandcamp
+  url: https://looseends8k.bandcamp.com

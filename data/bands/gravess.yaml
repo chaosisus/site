@@ -1,0 +1,152 @@
+name: Gravess
+slug: gravess
+aka:
+- GRAVESS
+- gravess
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Miami
+region: Florida
+geo:
+  lat: 25.7743
+  lon: -80.1937
+formed: 2021
+formed_basis: source
+ended: 2026
+status: inactive
+status_basis: source
+periods:
+- - 2021
+  - 2026
+description: Gravess is a screamo band from Miami, Florida.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Gravess/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0033522718_10.jpg
+  width: 1200
+  height: 795
+  page: https://gravess1.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gravess1.bandcamp.com
+releases:
+- title: i still feel it, crawling, under my skin
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3520660810_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/i-still-feel-it-crawling-under-my-skin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3236635250
+      track: 3057548966
+  source: https://oliverglennrecords.bandcamp.com/album/i-still-feel-it-crawling-under-my-skin
+  with_links: []
+- title: losing everything that makes life beautiful
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4271642784_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://severedrecords.bandcamp.com/album/losing-everything-that-makes-life-beautiful
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2100456476
+      track: 3260141337
+  source: https://severedrecords.bandcamp.com/album/losing-everything-that-makes-life-beautiful
+  with_links: []
+live:
+- title: Gravess (Live) - August 26, 2023 [Above Death]
+  url: https://www.youtube.com/watch?v=TmW_maCak9E
+  channel: Above Death
+  kind: full_set
+  year: 2023
+  seconds: 1414
+  views: 870
+  embed:
+    type: youtube
+    video: TmW_maCak9E
+- title: Gravess (Live) - December 01, 2023 [Above Death]
+  url: https://www.youtube.com/watch?v=sGEhJiXS2Xs
+  channel: Above Death
+  kind: full_set
+  year: 2023
+  seconds: 1054
+  views: 169
+  embed:
+    type: youtube
+    video: sGEhJiXS2Xs
+members:
+- name: Franky Reyes
+  id: discogs:12407953
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Bloom Dream
+    slug: bloom-dream
+- name: Emma Arevalo
+  id: discogs:13119495
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: birthdaydrugs
+    slug: birthdaydrugs
+  - name: Palomino Blond
+    slug: null
+  - name: Bonus
+    slug: null
+  - name: I Love You This Much
+    slug: null
+- name: Amy Anez
+  id: discogs:14271373
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: fingerswoventogether
+    slug: fingerswoventogether
+  - name: I Love You This Much
+    slug: null
+- name: Franklin Reyes
+  id: discogs:14326949
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: birthdaydrugs
+  slug: birthdaydrugs
+  via:
+  - Emma Arevalo
+- name: Bloom Dream
+  slug: bloom-dream
+  via:
+  - Franky Reyes
+- name: fingerswoventogether
+  slug: fingerswoventogether
+  via:
+  - Amy Anez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Gravess
+- label: Discogs
+  url: https://www.discogs.com/artist/13340631-Gravess
+- label: Bandcamp
+  url: https://gravess1.bandcamp.com

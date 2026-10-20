@@ -1,0 +1,180 @@
+name: Kulara
+slug: kulara
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Japan
+country_code: JP
+city: null
+region: null
+geo: null
+formed: 1996
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Kulara (2007)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/CS8bd5CNh1IKTc07JPncSgI8Bo988SeiLwSHj55qtMo/rs:fit/g:sm/q:90/h:455/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwMzMx/NTAtMTY2NTgzMDcw/Ni00MjE4LmpwZWc.jpeg
+  width: 600
+  height: 455
+  page: https://www.discogs.com/artist/2033150-Kulara
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2033150
+releases:
+- title: 97 Fallen Leaves
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/IvB5Y0k4Cz9fJilNOKu2d7EF5L86LLjYEE_lt0eQ3Bo/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTIy/NzIxLTE1MDY2MDcz/MzUtNDY3Ni5qcGVn.jpeg
+    width: 600
+    height: 540
+  listen:
+    url: https://www.youtube.com/watch?v=4QCWDiz-gAs
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4QCWDiz-gAs
+  source: https://musicbrainz.org/release-group/06a53d67-e34d-41fc-836d-1cad909d52c0
+  with_links: []
+- title: 98 In Summer
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/pYLb5yRy4j0IYaXfScZfoHNixZpj19Z4xHd6HEAPAwA/rs:fit/g:sm/q:90/h:600/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDA2/OTQzLTE2NjIyNTE2/NTYtODU0Ny5qcGVn.jpeg
+    width: 431
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=mRjjWl6Y2eo
+    platform: youtube
+    embed:
+      type: youtube
+      video: mRjjWl6Y2eo
+  source: https://musicbrainz.org/release-group/b1cdcdfa-bff5-477c-b936-aef1377dc2a2
+  with_links: []
+- title: 5 Pieces Songs
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/YV_Su0QotK1eHFBmQKtlJLTCjzhmrWWf9JRdTfZ45ag/rs:fit/g:sm/q:90/h:272/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTU1/NjEtMTM2NDI4Nzkw/MS05OTAwLmpwZWc.jpeg
+    width: 280
+    height: 272
+  listen:
+    url: https://www.youtube.com/watch?v=fbQFUCBQIOY
+    platform: youtube
+    embed:
+      type: youtube
+      video: fbQFUCBQIOY
+  source: https://musicbrainz.org/release-group/dab5f273-5203-479c-980e-51877914a986
+  with_links: []
+- title: A Naked Landscape
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/SnqFDILZLnHJ3CRMckTm3j_9imNVxwxIe_By3QQjcQk/rs:fit/g:sm/q:90/h:310/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzMy/NjQxLTE3NzY0OTYy/ODEtMzUxMy5qcGVn.jpeg
+    width: 600
+    height: 310
+  listen:
+    url: https://www.youtube.com/watch?v=b3SR11_6mg4
+    platform: youtube
+    embed:
+      type: youtube
+      video: b3SR11_6mg4
+  source: https://musicbrainz.org/release-group/e0af0b25-1050-47b3-a302-6d7f76e116e4
+  with_links: []
+- title: Kulara
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/VA5yW5VrZ9mED8Cj6B8Re17MRP_JNro2URtfwiWJVwc/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODI3/ODk3LTE1NjIwMTk5/MTctNTIyNC5qcGVn.jpeg
+    width: 593
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/13827897-Kulara-Kulara
+  with_links: []
+live:
+- title: KULARA
+  url: https://www.youtube.com/watch?v=90QR17hrA-8
+  channel: Naoki Ando
+  kind: live_song
+  year: 2006
+  seconds: 284
+  views: 12028
+  embed:
+    type: youtube
+    video: 90QR17hrA-8
+members:
+- name: Jun Tsukamoto
+  id: discogs:2207191
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Pogo
+    slug: null
+  - name: Leadsled
+    slug: null
+  - name: Barigade
+    slug: null
+  - name: Kead Dennedys
+    slug: null
+  - name: Hellish Life
+    slug: null
+  - name: Daiei Spray
+    slug: null
+  - name: As Meias
+    slug: null
+- name: Takaya
+  id: discogs:5161064
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Murase
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nakagawa
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kimura
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tanaka
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/146fe033-4f03-4ccf-8b83-02dcece4811e
+- label: Discogs
+  url: https://www.discogs.com/artist/2033150-Kulara

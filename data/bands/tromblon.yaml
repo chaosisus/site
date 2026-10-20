@@ -1,0 +1,139 @@
+name: Tromblon
+slug: tromblon
+aka:
+- TROMBLON
+genres:
+- screamo
+tags:
+- crust
+country: France
+country_code: FR
+city: Caen
+region: null
+geo:
+  lat: 49.1859
+  lon: -0.3591
+formed: 2014
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2024)'
+periods: null
+description: Emo hardcore band from Caen, France.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4096388-Tromblon
+photo:
+  url: https://f4.bcbits.com/img/0034317490_10.jpg
+  width: 1200
+  height: 800
+  page: https://tromblon.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://tromblon.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1843837566_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tromblon.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3685965784
+      track: 1604487685
+  source: https://tromblon.bandcamp.com/album/ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Like Pigs on Embers
+  cover:
+    url: https://f4.bcbits.com/img/a0069911426_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tromblon.bandcamp.com/album/split-w-like-pigs-on-embers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3667881756
+      track: 212617675
+  source: https://tromblon.bandcamp.com/album/split-w-like-pigs-on-embers
+  with_links:
+  - name: Like Pigs on Embers
+    slug: null
+- title: Je me fiche d'être français
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3202335065_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yoyodynerecords.bandcamp.com/album/tromblon-je-me-fiche-d-tre-fran-ais
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2158522582
+      track: 3989350199
+  source: https://yoyodynerecords.bandcamp.com/album/tromblon-je-me-fiche-d-tre-fran-ais
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Put Pùrana
+  cover:
+    url: https://f4.bcbits.com/img/a3017159863_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tromblon.bandcamp.com/album/put-p-rana-tromblon-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 239963419
+  source: https://tromblon.bandcamp.com/album/put-p-rana-tromblon-split
+  with_links:
+  - name: Put Pùrana
+    slug: put-purana
+live:
+- title: Tromblon - live @ Magazzino sul Po, Torino 26/04/24
+  url: https://www.youtube.com/watch?v=ynsBvyOB9wg
+  channel: Turin Moving Parts
+  kind: full_set
+  year: 2024
+  seconds: 1876
+  views: 270
+  embed:
+    type: youtube
+    video: ynsBvyOB9wg
+- title: TROMBLON (FRA) - Live at La Cantine de Belleville, Paris, France 26-04-2025
+  url: https://www.youtube.com/watch?v=VdofeLxvn8k
+  channel: FAYAFEL
+  kind: full_set
+  year: 2025
+  seconds: 1065
+  views: 73
+  embed:
+    type: youtube
+    video: VdofeLxvn8k
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Tromblon
+- label: Discogs
+  url: https://www.discogs.com/artist/4096388-Tromblon
+- label: Bandcamp
+  url: https://tromblon.bandcamp.com

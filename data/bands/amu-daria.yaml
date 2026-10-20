@@ -1,0 +1,132 @@
+name: Amu Daria
+slug: amu-daria
+aka:
+- AMU DARIA
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: Klang
+region: null
+geo:
+  lat: 3.0367
+  lon: 101.4433
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: A Little Bit Of Bitterness (2023)'
+periods: null
+description: Amu Daria, formed in 2019, is a five piece screamo band from Klang Royal Town, Malaysia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Amu+Daria/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a05035aaff525f11c421cabcb88270e0.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/Amu+Daria
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://amudaria.bandcamp.com
+releases:
+- title: Amu Daria
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1679458637_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/amu-daria
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 716365751
+      track: 3195873335
+  source: https://zegemabeachrecords.bandcamp.com/album/amu-daria
+  with_links: []
+- title: A Little Bit Of Bitterness
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0177606853_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amudaria.bandcamp.com/album/a-little-bit-of-bitterness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3605984359
+      track: 3016616463
+  source: https://amudaria.bandcamp.com/album/a-little-bit-of-bitterness
+  with_links: []
+live:
+- title: AMU DARIA @ Noise Cave Studio (Kuantan) , Oct 2022
+  url: https://www.youtube.com/watch?v=ruD67dnn3Bc
+  channel: Loq.Project
+  kind: full_set
+  year: 2022
+  seconds: 1097
+  views: 651
+  embed:
+    type: youtube
+    video: ruD67dnn3Bc
+- title: Amu Daria - Live at Petai Belalang, Kuala Lumpur / 16.11.2024
+  url: https://www.youtube.com/watch?v=VixrBRtfwn0
+  channel: Mohamad Norzahir
+  kind: full_set
+  year: 2024
+  seconds: 1827
+  views: 417
+  embed:
+    type: youtube
+    video: VixrBRtfwn0
+members:
+- name: Ejan
+  id: discogs:8043064
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Iman Khalis
+  id: discogs:14649054
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Detract
+    slug: null
+  - name: The World Ends With You.
+    slug: null
+- name: Adnin Halim
+  id: discogs:6683406
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Final Peace
+    slug: null
+  - name: Break Free
+    slug: null
+  - name: Invalid Format
+    slug: null
+  - name: Convicted
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Amu+Daria
+- label: Discogs
+  url: https://www.discogs.com/artist/7974392-Amu-Daria
+- label: Bandcamp
+  url: https://amudaria.bandcamp.com

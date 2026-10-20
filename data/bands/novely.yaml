@@ -1,0 +1,148 @@
+name: Novely
+slug: novely
+aka:
+- novely
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Tampa
+region: Florida
+geo:
+  lat: 27.9475
+  lon: -82.4584
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: Novely is a screamo band from tampa florida.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Novely/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d3c7d07328c9f2564fbdf39fe8cc1639.jpg
+  width: 828
+  height: 802
+  page: https://www.last.fm/music/Novely
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://novely.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2798360626_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3696257431
+      track: 3371174068
+  source: https://oliverglennrecords.bandcamp.com/album/ep
+  with_links: []
+- title: gaps in the fence...i can see through
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2656465332_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/gaps-in-the-fence-i-can-see-through
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 87237327
+      track: 3780585622
+  source: https://oliverglennrecords.bandcamp.com/album/gaps-in-the-fence-i-can-see-through
+  with_links: []
+- title: Moments Past Remain
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3705294240_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://novely.bandcamp.com/album/moments-past-remain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 841385745
+      track: 159027084
+  source: https://novely.bandcamp.com/album/moments-past-remain
+  with_links: []
+live:
+- title: Novely - Live at The Icehouse, Gulfport, FL [2025-02-09]
+  url: https://www.youtube.com/watch?v=KCIKO24Mjrs
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2025
+  seconds: 1605
+  views: 1304
+  embed:
+    type: youtube
+    video: KCIKO24Mjrs
+- title: NOVELY live at Crowbar | Ybor City, FL | 8.30.25 | ROM Reunion | [ 4K ]
+  url: https://www.youtube.com/watch?v=NruEqDDuWps
+  channel: Costello Films
+  kind: full_set
+  year: 2025
+  seconds: 1433
+  views: 128
+  embed:
+    type: youtube
+    video: NruEqDDuWps
+- title: Novely (Live) - September 29, 2023 [Above Death]
+  url: https://www.youtube.com/watch?v=hnLkuHmpQ-o
+  channel: Above Death
+  kind: full_set
+  year: 2023
+  seconds: 1451
+  views: 3749
+  embed:
+    type: youtube
+    video: hnLkuHmpQ-o
+- title: NOVELY @ the Skatepark of Tampa - 6/13/2025
+  url: https://www.youtube.com/watch?v=F6Wo3s-ToFM
+  channel: Florida Hardcore
+  kind: full_set
+  year: 2025
+  seconds: 1882
+  views: 1171
+  embed:
+    type: youtube
+    video: F6Wo3s-ToFM
+- title: Novely (Live) - December 01, 2023 [Above Death]
+  url: https://www.youtube.com/watch?v=qHjNSViiHTg
+  channel: Above Death
+  kind: full_set
+  year: 2023
+  seconds: 1793
+  views: 873
+  embed:
+    type: youtube
+    video: qHjNSViiHTg
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/0bf71270-5e2a-44d3-bf0c-67c84b066698
+- label: Last.fm
+  url: https://www.last.fm/music/Novely
+- label: Bandcamp
+  url: https://novely.bandcamp.com

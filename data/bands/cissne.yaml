@@ -1,0 +1,104 @@
+name: Cissné
+slug: cissne
+aka:
+- Cissne
+genres:
+- screamo
+tags:
+- post-rock
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2025
+  - null
+description: Cissné (シスネ) is a Japanese screamo band which was formed in October 2025 in Tokyo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cissn%C3%A9/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7d1aaba87b095c7b485c22cafcf627d3.jpg
+  width: 1365
+  height: 1365
+  page: https://www.last.fm/music/Cissn%C3%A9
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cissnejapan.bandcamp.com
+releases:
+- title: Awake children under the moon
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3641116907_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk194-cissn-awake-children-under-the-moon-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2350264206
+      track: 2731051879
+  source: https://dogknightsproductions.bandcamp.com/album/dk194-cissn-awake-children-under-the-moon-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Adiós Cometa
+  cover:
+    url: https://f4.bcbits.com/img/a3657273698_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gerpfastkolektif.bandcamp.com/album/cissn-adi-s-cometa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1625744648
+  source: https://gerpfastkolektif.bandcamp.com/album/cissn-adi-s-cometa
+  with_links:
+  - name: Adiós Cometa
+    slug: null
+live: []
+members:
+- name: Support
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: hikage
+  id: discogs:17415805
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: hiiro
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cissn%C3%A9
+- label: Discogs
+  url: https://www.discogs.com/artist/17618493-Cissné
+- label: Bandcamp
+  url: https://cissnejapan.bandcamp.com

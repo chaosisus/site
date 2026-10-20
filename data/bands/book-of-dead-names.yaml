@@ -1,0 +1,240 @@
+name: Book of Dead Names
+slug: book-of-dead-names
+aka:
+- The Book Of Dead Names
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 1999
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: 'Book of Dead Names were a band formed in Minneapolis in the Spring of 1999. Within months they had recorded a seven song demo which eventually became a split 7" w/ Remingtin: West Fucking Triad (Blood Of The Young Records) as well as a 5" split w/ Jerome''s Dream (Witching Hour Records). The releases were followed by a US tour which featured shows alongside the likes of The Locust, Reversal Of Man, Combatwoundedveteran and Bread and Circuits.'
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Book+of+Dead+Names/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5f88638da0f04387bdc92bd5272da652.jpg
+  width: 887
+  height: 575
+  page: https://www.last.fm/music/Book+of+Dead+Names
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/929296-The-Book-Of-Dead-Names
+releases:
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Jeromes Dream
+  cover:
+    url: https://i.discogs.com/ipwuUIeSImDOISmlvAFT4HxOPyRFzfZk0uyMe6NFURY/rs:fit/g:sm/q:90/h:600/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjQz/NjgtMTMwNjY5Mjk3/My5qcGVn.jpeg
+    width: 575
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Zza3a-yaxtY
+    platform: youtube
+    embed:
+      type: youtube
+      video: Zza3a-yaxtY
+  source: https://www.discogs.com/master/676000-Jeromes-Dream-The-Book-Of-Dead-Names-Jeromes-Dream-The-Book-Of-Dead-Names
+  with_links:
+  - name: Jeromes Dream
+    slug: jeromes-dream
+- title: West Fucking Triad
+  type: split
+  year: 1999
+  with:
+  - Remingtin
+  cover:
+    url: https://i.discogs.com/fy9SE7TwdaGfBwyUtY6r6CY7GJkcwLptXtkT3dIorY8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDY5/MDUtMTY1OTY2MDU3/NC0xNTMyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=swp-uvdXubw
+    platform: youtube
+    embed:
+      type: youtube
+      video: swp-uvdXubw
+  source: https://www.discogs.com/release/1946905-The-Book-Of-Dead-Names-Remingtin-West-Fucking-Triad-The-Book-Of-Dead-Names-Remingtin-West-Fucking-Tr
+  with_links:
+  - name: Remingtin
+    slug: remingtin
+- title: The Book Of Dead Names
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/j-Abu1uJxX49jRzbXR9prPVxKsfkgcdwrEbbehNYZGs/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDg1/ODAwLTE2ODQxNjEx/NjYtNzc5Mi5qcGVn.jpeg
+    width: 594
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/27085800-The-Book-Of-Dead-Names-The-Book-Of-Dead-Names
+  with_links: []
+- title: The Story Unfolds
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/beLVRGJcEVdhVujqtEjXf0OGsnrMet4gphodEVjADYY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjMw/MzQtMTU3MTkyMDgw/OC04NjU2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=dB2xKYTeXYo
+    platform: youtube
+    embed:
+      type: youtube
+      video: dB2xKYTeXYo
+  source: https://www.discogs.com/master/271312-The-Book-Of-Dead-Names-The-Story-Unfolds
+  with_links: []
+live:
+- title: Book of Dead Names - Last Show - 2-19-00
+  url: https://www.youtube.com/watch?v=uWsSQkpc8XY
+  channel: Badorties
+  kind: full_set
+  year: 2000
+  seconds: 1092
+  views: 308
+  embed:
+    type: youtube
+    video: uWsSQkpc8XY
+- title: The Book of Dead Names - July 3, 2002 - Full Set
+  url: https://www.youtube.com/watch?v=cJhIctra5OA
+  channel: Blood Of The Young Records & Press
+  kind: full_set
+  year: 2002
+  seconds: 1050
+  views: 1525
+  embed:
+    type: youtube
+    video: cJhIctra5OA
+members:
+- name: Travis Bos
+  id: discogs:1176355
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Song of Zarathustra
+    slug: song-of-zarathustra
+  - name: Chariots
+    slug: null
+  - name: Chibalo
+    slug: null
+  - name: Total Bullshit
+    slug: null
+  - name: Blackthorne
+    slug: null
+  - name: The Blight
+    slug: null
+  - name: Goreseeker
+    slug: null
+- name: Becky Hanten
+  id: discogs:1544783
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Cadillac Blindside
+    slug: null
+  - name: The Attica Underground
+    slug: null
+  - name: Zombies In Congress
+    slug: null
+  - name: The Cardinal Sin
+    slug: null
+  - name: The Evening Rig
+    slug: null
+  - name: Words Not Spoken
+    slug: null
+- name: Matt Rezac
+  id: discogs:1550100
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Monarques
+    slug: null
+  - name: Floodplain
+    slug: null
+  - name: Dead History
+    slug: null
+- name: Andy Richardson
+  id: discogs:1584145
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: The Infinity Dive
+    slug: null
+  - name: The Crush
+    slug: null
+  - name: Start.Destruct
+    slug: null
+- name: James Russell
+  id: discogs:1584147
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cadillac Blindside
+    slug: null
+  - name: The Cardinal Sin
+    slug: null
+  - name: End On End
+    slug: null
+  - name: Prairie Sons
+    slug: null
+  - name: Rosin
+    slug: null
+- name: Jon Ness
+  id: discogs:2060078
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: James Munsen
+  id: discogs:1176329
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Song of Zarathustra
+    slug: song-of-zarathustra
+- name: Eric Newberg
+  id: discogs:2616643
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Song of Zarathustra
+  slug: song-of-zarathustra
+  via:
+  - Travis Bos
+  - James Munsen
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Book+of+Dead+Names
+- label: Discogs
+  url: https://www.discogs.com/artist/929296-The-Book-Of-Dead-Names

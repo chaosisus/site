@@ -1,0 +1,132 @@
+name: Insire Nome
+slug: insire-nome
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+- post-hardcore
+- emo
+country: Spain
+country_code: ES
+city: Pontevedra
+region: null
+geo:
+  lat: 42.431
+  lon: -8.6443
+formed: 2021
+formed_basis: source
+ended: 2023
+status: inactive
+status_basis: source
+periods:
+- - 2021
+  - 2023
+description: Galician screamo/post-rock band that lasted from 2021 to 2023. They released three EPs.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Insire+Nome/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8eb8314753918d59493833213166aca0.jpg
+  width: 2858
+  height: 1429
+  page: https://www.last.fm/music/Insire+Nome
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://insirenome.bandcamp.com
+releases:
+- title: Non Volverá
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3760089336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://insirenome.bandcamp.com/album/non-volver
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1391532838
+      track: 3625020597
+  source: https://insirenome.bandcamp.com/album/non-volver
+  with_links: []
+- title: Nu e Só
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1541929204_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://insirenome.bandcamp.com/album/nu-e-s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1078215565
+      track: 787662296
+  source: https://insirenome.bandcamp.com/album/nu-e-s
+  with_links: []
+- title: Agarimo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0520673357_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://insirenome.bandcamp.com/album/agarimo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3168963689
+      track: 2111987237
+  source: https://insirenome.bandcamp.com/album/agarimo
+  with_links: []
+live:
+- title: Insire Nome Live @ Try Again Fest 2025, Skatepark de Navia, Vigo 27/07/25
+  url: https://www.youtube.com/watch?v=PvJK_vfjlY0
+  channel: pepeelgras
+  kind: full_set
+  year: 2025
+  seconds: 2312
+  views: 62
+  embed:
+    type: youtube
+    video: PvJK_vfjlY0
+members:
+- name: Melo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mateo
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Isma
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Insire+Nome
+- label: Discogs
+  url: https://www.discogs.com/artist/13363929-Insire-Nome
+- label: Bandcamp
+  url: https://insirenome.bandcamp.com

@@ -1,0 +1,96 @@
+name: Yuri (百合)
+slug: yuri
+aka:
+- YURI
+- Yuri
+genres:
+- screamo
+- emoviolence
+tags:
+- powerviolence
+- emo
+country: United Kingdom
+country_code: GB
+city: Derby
+region: null
+geo:
+  lat: 52.9228
+  lon: -1.4766
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 2 BLAST 2 FURIOUS (2018)'
+periods: null
+description: Yuri (百合) or Yuri is a Powerviolence/Emoviolence band from Derby/Leicester, UK.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Yuri+(%E7%99%BE%E5%90%88)/+wiki
+photo:
+  url: https://i.discogs.com/ne48LfhM7yJkUAcH9RC3dISc_kOvH8b6eXCWb3cGCiU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUyODQz/MzctMTY5MjM1NTM5/NS03MzQxLmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/5284337-Yuri-39
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/5284337-Yuri-39
+releases:
+- title: Breathe In Water For The Rest Of Your Life
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://i.discogs.com/OTlroLGiOlTUEZf_8WVaFMPlTVlRWzz7ZWSOHN45830/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MzAw/MjUtMTQ4NTQ1ODc5/Ni0zNzk1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=6nIENaGpZ7Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6nIENaGpZ7Y
+  source: https://www.discogs.com/master/1126280-Yuri-39-Breathe-In-Water-For-The-Rest-Of-Your-Life
+  with_links: []
+- title: 2 BLAST 2 FURIOUS
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3970731344_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adornorecords.bandcamp.com/album/2-blast-2-furious
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2816261875
+      track: 3799879147
+  source: https://adornorecords.bandcamp.com/album/2-blast-2-furious
+  with_links: []
+live: []
+members:
+- name: Shaun Hancock
+  id: discogs:5732918
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Apparently We Fly
+    slug: null
+- name: Remi Martin
+  id: discogs:5732933
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Apparently We Fly
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Yuri+(%E7%99%BE%E5%90%88)
+- label: Discogs
+  url: https://www.discogs.com/artist/5284337-Yuri-39

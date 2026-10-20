@@ -1,0 +1,188 @@
+name: Versera
+slug: versera
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Inland Empire
+geo: null
+formed: 2022
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Versera was a screamo band based in the Inland Empire of Southern California. Formed in 2022, they played their first show under the name "Walmart Boxers" before changing their name to Versera. From there, they would release their first ep "All the poems I wrote about you" in March 2023 including a split with onewaymirror later in May. They would be together for a little over a year before splitting up after playing their last show on December 10th at The Haven in Pomona.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Versera/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9570d84ba69dc080c492f3b7b24d7c62.jpg
+  width: 866
+  height: 1034
+  page: https://www.last.fm/music/Versera
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/13096662-Versera
+releases:
+- title: All the poems I wrote about you
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2282397389_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fzak.bandcamp.com/album/all-the-poems-i-wrote-about-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1953152266
+      track: 2626206244
+  source: https://fzak.bandcamp.com/album/all-the-poems-i-wrote-about-you
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - onewaymirror
+  cover:
+    url: https://i.discogs.com/E-HpWSUicUch3FJZEiTBfaaojU5EQuTvAue2f8VEsAA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTAz/OTY3LTE2ODc4Mzkx/ODItOTU0My5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=xjRXhfg2y-s,TmZ7014dfEg,eyl_DfmtK3M,uiUi-55tRqE,-WeknDBCzJw,SoskI5Xjx1w,5T0Q51q_rAg
+    platform: youtube
+    embed:
+      type: youtube
+      video: xjRXhfg2y-s
+      videos:
+      - xjRXhfg2y-s
+      - TmZ7014dfEg
+      - eyl_DfmtK3M
+      - uiUi-55tRqE
+      - -WeknDBCzJw
+      - SoskI5Xjx1w
+      - 5T0Q51q_rAg
+  source: https://www.discogs.com/master/3147657-onewaymirror-Versera-Split-with-Versera
+  with_links:
+  - name: onewaymirror
+    slug: onewaymirror
+- title: Calliope
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://i.discogs.com/_Dt2W4DBcVVBEj3npbCJzCH1XFRPPZ5BTzsvSHG2PgM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjk5/NjMxLTE3MTYxMTc2/MTUtNjY0Ni5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=vm1iUrzoXmY
+    platform: youtube
+    embed:
+      type: youtube
+      video: vm1iUrzoXmY
+  source: https://www.discogs.com/master/3576673-Versera-Calliope
+  with_links: []
+live:
+- title: versera *reunion* live @ 1720 12/22/24
+  url: https://www.youtube.com/watch?v=gLDIC-IBJIU
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1104
+  views: 4590
+  embed:
+    type: youtube
+    video: gLDIC-IBJIU
+- title: VERSERA - Live in Ontario CA Full Set
+  url: https://www.youtube.com/watch?v=1lp6-ChXcf8
+  channel: RightThumb Media
+  kind: full_set
+  year: 2023
+  seconds: 1687
+  views: 2930
+  embed:
+    type: youtube
+    video: 1lp6-ChXcf8
+- title: Versera Last show @ The Haven Pomona 12/11/23
+  url: https://www.youtube.com/watch?v=D-Aje8guP4I
+  channel: VirgoTrash
+  kind: full_set
+  year: 2023
+  seconds: 2998
+  views: 2565
+  embed:
+    type: youtube
+    video: D-Aje8guP4I
+- title: Versera Live @ Back to the Grind Cafe Basement 11/11/23
+  url: https://www.youtube.com/watch?v=m4ilvfvOCPA
+  channel: VirgoTrash
+  kind: full_set
+  year: 2023
+  seconds: 1432
+  views: 2214
+  embed:
+    type: youtube
+    video: m4ilvfvOCPA
+- title: Versera - live at The Haven (4/29)
+  url: https://www.youtube.com/watch?v=cZmLL3gDTvg
+  channel: jordan giordano
+  kind: full_set
+  year: 2023
+  seconds: 1142
+  views: 1969
+  embed:
+    type: youtube
+    video: cZmLL3gDTvg
+- title: versera live at the lot
+  url: https://www.youtube.com/watch?v=Nv1kYPYGAJo
+  channel: matthewgoblins
+  kind: full_set
+  year: 2023
+  seconds: 1300
+  views: 1649
+  embed:
+    type: youtube
+    video: Nv1kYPYGAJo
+members:
+- name: Sonny Foster
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Yavi Rios
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jace Esplin
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Cody Hill
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Versera
+- label: Discogs
+  url: https://www.discogs.com/artist/13096662-Versera

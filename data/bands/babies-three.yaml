@@ -1,0 +1,117 @@
+name: Babies Three
+slug: babies-three
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: null
+region: null
+geo: null
+formed: 2002
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Babies Three are an early UK emo/screamo band who toured the UK in 1999 with Rydell and Sunfactor. They recorded 3 full length albums and appeard on various compilations and 7" on the Scene Police, Year 3000 and Engineer record labels. After 2 European tours and a new harder direction change on the mini-album "The Luzhin Defence" in 2002 the band broke up to form Candy Sniper and The Boss.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Babies+Three/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4285b16b4b4c45c3b92fd6502eba8c11.jpg
+  width: 600
+  height: 411
+  page: https://www.last.fm/music/Babies+Three
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://babiesthree.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - HOUSTON
+  cover:
+    url: https://f4.bcbits.com/img/a1329452715_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://babiesthree.bandcamp.com/album/babies-three-houston-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 325641129
+      track: 3919522799
+  source: https://babiesthree.bandcamp.com/album/babies-three-houston-split-7
+  with_links:
+  - name: HOUSTON
+    slug: null
+- title: The Solipsist
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3390542754_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://babiesthree.bandcamp.com/album/the-solipsist
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3499857292
+      track: 1818947212
+  source: https://babiesthree.bandcamp.com/album/the-solipsist
+  with_links: []
+live: []
+members:
+- name: James Davies
+  id: null
+  status: current
+  roles:
+  - drums
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Marc Prentice
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Chainy Rabbit
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Daniel Sargent
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Paul Waller
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Babies+Three
+- label: Bandcamp
+  url: https://babiesthree.bandcamp.com

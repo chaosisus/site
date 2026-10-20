@@ -1,0 +1,152 @@
+name: Shibuya
+slug: shibuya
+aka:
+- SHIBUYA
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-rock
+country: Spain
+country_code: ES
+city: Valencia
+region: null
+geo:
+  lat: 39.4739
+  lon: -0.3797
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Valencia, Spain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Shibuya/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bb757c7969cf1af561924c447eb0eaff.jpg
+  width: 1440
+  height: 960
+  page: https://www.last.fm/music/Shibuya/+images/bb757c7969cf1af561924c447eb0eaff
+  credit: Last.fm user jaimet0me
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://shibuyamusic.bandcamp.com
+releases:
+- title: Inmensidad
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1611840688_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shibuyamusic.bandcamp.com/album/inmensidad
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 418976599
+      track: 3565362359
+  source: https://shibuyamusic.bandcamp.com/album/inmensidad
+  with_links: []
+- title: Eliade
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3978803003_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shibuyamusic.bandcamp.com/album/eliade
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2299837104
+      track: 1842787118
+  source: https://shibuyamusic.bandcamp.com/album/eliade
+  with_links: []
+- title: Apolo
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3034396169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gatoencerradorecords.bandcamp.com/album/apolo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 448349039
+      track: 3557725176
+  source: https://gatoencerradorecords.bandcamp.com/album/apolo
+  with_links: []
+- title: Bravura y Firmamento
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0666323960_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/bravura-y-firmamento
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 880809117
+      track: 3256491126
+  source: https://throughloverec.bandcamp.com/album/bravura-y-firmamento
+  with_links: []
+live: []
+members:
+- name: Alberto Ara
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Sergio
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Chus
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Aaron
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/11191859-Shibuya-13
+- label: Bandcamp
+  url: https://shibuyamusic.bandcamp.com

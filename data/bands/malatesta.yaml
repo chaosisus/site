@@ -1,0 +1,98 @@
+name: Malatesta
+slug: malatesta
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: Germany
+country_code: DE
+city: Munich
+region: null
+geo:
+  lat: 48.1374
+  lon: 11.5755
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Gewalt (2026)'
+periods: null
+description: Hardcore Punk Crust, Munich, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1820668-Malatesta-3
+photo:
+  url: https://i.discogs.com/qka8CZPP8BFlreMcnPz90KAn330-5raOP3vRVegZWuk/rs:fit/g:sm/q:90/h:449/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4MjA2/NjgtMTY1OTYzMTU0/MC0yMzM3LmpwZWc.jpeg
+  width: 599
+  height: 449
+  page: https://www.discogs.com/artist/1820668-Malatesta-3
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1820668-Malatesta-3
+releases:
+- title: Malatesta
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://i.discogs.com/vJb2cIHc_i7tGrUi0RRgttMxmMz9ZgLh3PXDUJOz-9I/rs:fit/g:sm/q:90/h:600/w:569/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njg0/Mzk5LTE1OTU4Njgy/NzYtNzI0Mi5qcGVn.jpeg
+    width: 569
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=2FJwJ7h7oMI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2FJwJ7h7oMI
+  source: https://www.discogs.com/release/15684399-Malatesta-3-Malatesta
+  with_links: []
+- title: Unter Tage
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://i.discogs.com/WmjILeMpPrc7rA2ZrUxVdxpXiJClkz43HANd-fMi97k/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDM3/MDQwLTE2NTkxNTky/NDAtMjk3My5qcGVn.jpeg
+    width: 600
+    height: 583
+  listen:
+    url: https://www.youtube.com/watch?v=spHd-yeCRHA
+    platform: youtube
+    embed:
+      type: youtube
+      video: spHd-yeCRHA
+  source: https://www.discogs.com/master/2786939-Malatesta-3-Unter-Tage
+  with_links: []
+- title: Gewalt
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1996646186_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://giveemhellmusic.bandcamp.com/album/cr-046-malatesta-gewalt-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4158852524
+      track: 3666673616
+  source: https://www.discogs.com/master/4241577-Malatesta-3-Gewalt
+  with_links: []
+live: []
+members:
+- name: Franzi
+  id: discogs:10994873
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1820668-Malatesta-3

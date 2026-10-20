@@ -1,0 +1,84 @@
+name: No Note
+slug: no-note
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: If this is the future then I’m in the dark (2020)'
+periods: null
+description: No Note played one show and released one record.
+description_source:
+  label: Bandcamp
+  url: https://nonotebaltimore.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/532e1d155d5a4b1c88836c683c7f67d6.jpg
+  width: 321
+  height: 393
+  page: https://www.last.fm/music/No+Note
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nonotebaltimore.bandcamp.com
+releases:
+- title: If this is the future then I’m in the dark
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3175541969_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nonotebaltimore.bandcamp.com/album/if-this-is-the-future-then-i-m-in-the-dark
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 296579761
+      track: 1459138400
+  source: https://nonotebaltimore.bandcamp.com/album/if-this-is-the-future-then-i-m-in-the-dark
+  with_links: []
+live: []
+members:
+- name: Nate White
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: David Gill
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Bobby Murray
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/No+Note
+- label: Bandcamp
+  url: https://nonotebaltimore.bandcamp.com

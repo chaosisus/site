@@ -1,0 +1,160 @@
+name: mt.ida
+slug: mt-ida
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: 3 piece screamo band from Philly. Active 2021-present.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/mt.ida/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/20a7f8d8c303cde03bccdd8f05a551a0.jpg
+  width: 1420
+  height: 920
+  page: https://www.last.fm/music/mt.ida
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mt-ida.bandcamp.com
+releases:
+- title: mt.ida
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0942534686_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mt-ida.bandcamp.com/album/mt-ida
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3091336501
+      track: 3599836151
+  source: https://mt-ida.bandcamp.com/album/mt-ida
+  with_links: []
+- title: In Silence
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2224597324_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/in-silence
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1263981960
+      track: 621947395
+  source: https://oliverglennrecords.bandcamp.com/album/in-silence
+  with_links: []
+live:
+- title: '[hate5six] mt.ida - December 02, 2023'
+  url: https://www.youtube.com/watch?v=oSO5lxAmaNM
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1128
+  views: 1386
+  embed:
+    type: youtube
+    video: oSO5lxAmaNM
+- title: '[hate5six] mt.ida - August 11, 2023'
+  url: https://www.youtube.com/watch?v=EX3DCSAMUEQ
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1248
+  views: 1530
+  embed:
+    type: youtube
+    video: EX3DCSAMUEQ
+- title: mt. ida live @ the crypt 3/16/24
+  url: https://www.youtube.com/watch?v=urYMGWm2FyU
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1111
+  views: 282
+  embed:
+    type: youtube
+    video: urYMGWm2FyU
+- title: mt. ida live @ the foto club 8/11/23
+  url: https://www.youtube.com/watch?v=UQjsruIOBsE
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1116
+  views: 135
+  embed:
+    type: youtube
+    video: UQjsruIOBsE
+- title: mt.ida (LIVE) -  Ukie Club
+  url: https://www.youtube.com/watch?v=CKCZXUnMDik
+  channel: Santo Donia
+  kind: full_set
+  year: 2023
+  seconds: 1147
+  views: 212
+  embed:
+    type: youtube
+    video: CKCZXUnMDik
+members:
+- name: Connor
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Nick
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dakota
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: toby
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/mt.ida
+- label: Discogs
+  url: https://www.discogs.com/artist/10660564-Mt-Ida
+- label: Bandcamp
+  url: https://mt-ida.bandcamp.com

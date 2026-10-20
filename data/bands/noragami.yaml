@@ -1,0 +1,137 @@
+name: Noragami
+slug: noragami
+aka:
+- noragami
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0045108072_10.jpg
+  width: 800
+  height: 1200
+  page: https://noragami.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://noragami.bandcamp.com
+releases:
+- title: Goodbyes Aren't Forever
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0876880013_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://noragami.bandcamp.com/album/goodbyes-arent-forever
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 87901462
+      track: 3583316659
+  source: https://noragami.bandcamp.com/album/goodbyes-arent-forever
+  with_links: []
+live:
+- title: noragami live at The Haven 11/9/25
+  url: https://www.youtube.com/watch?v=xhAHmhltgTQ
+  channel: erm derp
+  kind: full_set
+  year: 2025
+  seconds: 1197
+  views: 709
+  embed:
+    type: youtube
+    video: xhAHmhltgTQ
+- title: noragami - Live at The Smell, Downtown Los Angeles, CA 3/13/2026
+  url: https://www.youtube.com/watch?v=x4mtAep-kQc
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2026
+  seconds: 1606
+  views: 260
+  embed:
+    type: youtube
+    video: x4mtAep-kQc
+- title: noragami live @ subrosa [07/11/26]
+  url: https://www.youtube.com/watch?v=mCr1IvRCMS0
+  channel: blind spots
+  kind: full_set
+  year: 2026
+  seconds: 1721
+  views: 198
+  embed:
+    type: youtube
+    video: mCr1IvRCMS0
+- title: NORAGAMI - FULL VEGAS SET(7/19/26)
+  url: https://www.youtube.com/watch?v=987e4MGTBfg
+  channel: Juanpablofig
+  kind: full_set
+  year: 2026
+  seconds: 1857
+  views: 112
+  embed:
+    type: youtube
+    video: 987e4MGTBfg
+members:
+- name: Scarlett Ordaz
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Adam Pessin
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Isaiah Crawford
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Edgar Morales
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Anthony Gallegos
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/debf6706-45a9-458d-a19d-474114cc5b88
+- label: Last.fm
+  url: https://www.last.fm/music/Noragami
+- label: Discogs
+  url: https://www.discogs.com/artist/16543139-Noragami
+- label: Bandcamp
+  url: https://noragami.bandcamp.com

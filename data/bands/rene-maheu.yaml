@@ -1,0 +1,206 @@
+name: René Maheu
+slug: rene-maheu
+aka:
+- Rene Maheu
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Ukraine
+country_code: UA
+city: Khmelnytskyi
+region: null
+geo:
+  lat: 49.4183
+  lon: 26.9794
+formed: 2016
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Mor (2020)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0024914533_10.jpg
+  width: 1200
+  height: 800
+  page: https://renemaheu.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://renemaheu.bandcamp.com
+releases:
+- title: Hopelessness. Indifference. Death
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2386723500_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://renemaheu.bandcamp.com/album/hopelessness-indifference-death
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3736561464
+      track: 3546052586
+  source: https://renemaheu.bandcamp.com/album/hopelessness-indifference-death
+  with_links: []
+- title: Fetters
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2424112729_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://renemaheu.bandcamp.com/album/fetters
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3007106496
+      track: 68935986
+  source: https://renemaheu.bandcamp.com/album/fetters
+  with_links: []
+- title: Mor
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1956843988_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://surrogaterec.bandcamp.com/album/mor
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4267516083
+      track: 2653464904
+  source: https://surrogaterec.bandcamp.com/album/mor
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Pušča
+  cover:
+    url: https://f4.bcbits.com/img/a0042975647_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kgiNeHttXVHOzRxbYUpZFvjje-wSSMVDo
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kgiNeHttXVHOzRxbYUpZFvjje-wSSMVDo
+  source: https://renemaheu.bandcamp.com/album/split-w-pu-a
+  with_links:
+  - name: Pušča
+    slug: null
+live:
+- title: René Maheu live at Bar Sympatia, Khmelnytskyi 15/03/20
+  url: https://www.youtube.com/watch?v=csflU3IYJ94
+  channel: cwill cwill
+  kind: full_set
+  year: 2020
+  seconds: 765
+  views: 418
+  embed:
+    type: youtube
+    video: csflU3IYJ94
+- title: René Maheu - Live at This Is Now Vol 1, Lviv, 7.03.2020
+  url: https://www.youtube.com/watch?v=OmaWT6HzeD0
+  channel: René Maheu
+  kind: full_set
+  year: 2020
+  seconds: 1414
+  views: 56
+  embed:
+    type: youtube
+    video: OmaWT6HzeD0
+- title: René Maheu - Мёртвые Птицы (Live, Vinnitsya Underground Session, 15.06.2019)
+  url: https://www.youtube.com/watch?v=BFaFnG5aHIk
+  channel: René Maheu
+  kind: live_song
+  year: 2019
+  seconds: 218
+  views: 139
+  embed:
+    type: youtube
+    video: BFaFnG5aHIk
+members:
+- name: Valentine Fadieiev
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Artem Lobachevskyi
+  id: null
+  status: former
+  roles:
+  - keyboards
+  years: null
+  also: []
+- name: Alexander Shuripa
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jaroslav Misyurenko
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Oleh Tarasov
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Valentine Terebelko
+  id: null
+  status: former
+  roles:
+  - keyboards
+  years: null
+  also: []
+- name: Oleksandr Rozhkovskyi
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Vitaliy Zatorzhynskiy
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Vladislav Kryskov
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Rene+Maheu
+- label: Bandcamp
+  url: https://renemaheu.bandcamp.com

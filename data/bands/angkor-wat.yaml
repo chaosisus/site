@@ -1,0 +1,167 @@
+name: Angkor Wat
+slug: angkor-wat
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Peru
+country_code: PE
+city: null
+region: null
+geo: null
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: 'Peruvian Screamo Band. (2009-Still Active) The base sounds are: Emo Violence, Hardcore, Punk and Post-Hardcore.'
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3012621-Angkor-Wat-3
+photo:
+  url: https://i.discogs.com/hvkf4yW-0bX539quzNYZtogsGTk2ZdsRCDwV7BIjxjo/rs:fit/g:sm/q:90/h:423/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwMTI2/MjEtMTUxMjY0MjY0/NS02MTkxLmpwZWc.jpeg
+  width: 599
+  height: 423
+  page: https://www.discogs.com/artist/3012621-Angkor-Wat-3
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3012621-Angkor-Wat-3
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Procrastinación 1 Yo 0
+  - Juan Sáyago
+  - Sparx
+  cover:
+    url: https://coverartarchive.org/release/4fc7129a-2181-42a2-b83e-d1bad0d6d9e4/23710909824-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/b648b8be-2aee-4425-8a9c-eaa883553668
+  with_links:
+  - name: Procrastinación 1 Yo 0
+    slug: null
+  - name: Juan Sáyago
+    slug: null
+  - name: Sparx
+    slug: null
+- title: S/T
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/1b8e9b8d-9eb2-4778-8d6d-5a8717dd8a28/23898606207-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=-d_0Atd7TiM,WFlWcZ7cfNg,XVdDGxOziAM,NAxlwWNrhyQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: -d_0Atd7TiM
+      videos:
+      - -d_0Atd7TiM
+      - WFlWcZ7cfNg
+      - XVdDGxOziAM
+      - NAxlwWNrhyQ
+  source: https://musicbrainz.org/release-group/09d3d211-a759-4993-bfa3-196d98f9f3ff
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Día Gris
+  cover:
+    url: https://coverartarchive.org/release/e15e6707-ed2b-4155-9c28-8552f8953da2/23898707301-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=SMapEc1tkuA
+    platform: youtube
+    embed:
+      type: youtube
+      video: SMapEc1tkuA
+  source: https://musicbrainz.org/release-group/01552868-fdc1-4395-a1cb-3f45d862700d
+  with_links:
+  - name: Día Gris
+    slug: null
+live: []
+members:
+- name: José Casalino
+  id: discogs:6397170
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: tempdomain172
+    slug: tempdomain172
+- name: Sajid Ñopo
+  id: discogs:6397171
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: LÖRI
+    slug: lori
+  - name: tempdomain172
+    slug: tempdomain172
+  - name: Procrastinación 1 Yo 0
+    slug: null
+  - name: Pacífico Expresso
+    slug: null
+- name: Jorge Murguía
+  id: discogs:6397172
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: LÖRI
+    slug: lori
+  - name: Eris I Disnomia
+    slug: eris-i-disnomia
+  - name: tempdomain172
+    slug: tempdomain172
+- name: Daniel Trancon
+  id: discogs:6397173
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: tempdomain172
+    slug: tempdomain172
+connected:
+- name: tempdomain172
+  slug: tempdomain172
+  via:
+  - José Casalino
+  - Sajid Ñopo
+  - Jorge Murguía
+  - Daniel Trancon
+  - Jorge Murguia
+  - Jose Casalino
+- name: LÖRI
+  slug: lori
+  via:
+  - Sajid Ñopo
+  - Jorge Murguía
+- name: Eris I Disnomia
+  slug: eris-i-disnomia
+  via:
+  - Jorge Murguía
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/53547cc3-2c6f-4aff-a7dd-77231359deb2
+- label: Discogs
+  url: https://www.discogs.com/artist/3012621-Angkor-Wat-3

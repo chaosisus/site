@@ -1,0 +1,195 @@
+name: Ekkaia
+slug: ekkaia
+aka:
+- ekkaia
+genres:
+- screamo
+tags:
+- crust
+country: Spain
+country_code: ES
+city: A Coruña
+region: null
+geo:
+  lat: 43.3713
+  lon: -8.396
+formed: 1999
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2004
+description: Ekkaia was a neocrust band from A Coruña, Spain. Ekkaia started in 1999.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ekkaia/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6d981f55fdde207f6ad71fb6a8c66945.jpg
+  width: 1019
+  height: 685
+  page: https://www.last.fm/music/Ekkaia/+images/6d981f55fdde207f6ad71fb6a8c66945
+  credit: Last.fm user erazore_
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1012349
+releases:
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Unsane Crisis
+  cover:
+    url: https://coverartarchive.org/release/fa0b97c0-1c39-4b52-a42c-0f68b3ee74da/41263294727-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=_vsww8dIDIU
+    platform: youtube
+    embed:
+      type: youtube
+      video: _vsww8dIDIU
+  source: https://musicbrainz.org/release-group/1e393979-2721-3e49-bd37-533ef73ad0c5
+  with_links:
+  - name: Unsane Crisis
+    slug: null
+- title: Manos que estrechan planes de muerte y sometimiento
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/3f731b52-3465-4671-a131-a784680936e0/33610559203-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=h7uOg9Wz36M
+    platform: youtube
+    embed:
+      type: youtube
+      video: h7uOg9Wz36M
+  source: https://musicbrainz.org/release-group/70dec006-1b52-3de5-a82d-0407293bb7ea
+  with_links: []
+- title: ¿Cuántos Más Moriremos Hasta Que Estén Satisfechos?
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/17eb114b-c742-44ec-ae66-5db94fefa2f6/33609690946-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=t0yw0tyJTFM
+    platform: youtube
+    embed:
+      type: youtube
+      video: t0yw0tyJTFM
+  source: https://musicbrainz.org/release-group/9373b499-685f-37fd-8bbc-fa9164db798f
+  with_links: []
+- title: Demasiado tarde para pedir perdón
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/519ac7bb-4a5a-43ba-b7da-5b77cf9bb8e9/33610820020-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=w5bKB3PbYeM
+    platform: youtube
+    embed:
+      type: youtube
+      video: w5bKB3PbYeM
+  source: https://musicbrainz.org/release-group/685d7631-cc30-3902-b08f-5e15ed2d256c
+  with_links: []
+- title: Ya Hemos Aguantado El Sermón, Ahora Lo Destrozaremos
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/df1ffa0c-d4f5-47f3-af0c-b3184608eb49/33610063318-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=Ft0cLv98Dwc
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ft0cLv98Dwc
+  source: https://musicbrainz.org/release-group/9b66c6d1-378a-378e-830b-7b3569309310
+  with_links: []
+live: []
+members:
+- name: David
+  id: discogs:11094146
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Marcos
+  id: discogs:6899588
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Pablo C. Ursusson
+  id: discogs:6748019
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Machetazo
+    slug: null
+  - name: Cop On Fire
+    slug: null
+  - name: Leadershit
+    slug: null
+  - name: Ursus
+    slug: null
+  - name: Sangre De Muerdago
+    slug: null
+  - name: Antlers
+    slug: null
+- name: Antón Pena
+  id: discogs:11094143
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Javier Novelle
+  id: discogs:11094149
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nelson Avilez
+  id: discogs:11094152
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Javivi
+  id: mb:8a06e0ec-d41a-4ed2-9111-f14350400be3
+  status: former
+  roles:
+  - guitar
+  years: 1999–2003
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c177a0bc-02f8-412c-aeca-e3223487b2b4
+- label: Last.fm
+  url: https://www.last.fm/music/Ekkaia
+- label: Discogs
+  url: https://www.discogs.com/artist/1012349-Ekkaia

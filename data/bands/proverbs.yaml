@@ -1,0 +1,60 @@
+name: Proverbs
+slug: proverbs
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United Kingdom
+country_code: GB
+city: Perth
+region: null
+geo:
+  lat: 56.3952
+  lon: -3.4314
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 1.24 (2013)'
+periods: null
+description: Proverbs formed in late 2010, we play Screamo/punk.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Proverbs/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ffcfadb4f5da494085886afac8f8b46e.jpg
+  width: 3216
+  height: 4288
+  page: https://www.last.fm/music/Proverbs
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://proverbsmusic.bandcamp.com
+releases:
+- title: '1.24'
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4173644897_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://partywoundz.bandcamp.com/album/124
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1930188174
+      track: 1916801136
+  source: https://partywoundz.bandcamp.com/album/124
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Proverbs
+- label: Bandcamp
+  url: https://proverbsmusic.bandcamp.com

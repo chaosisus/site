@@ -1,0 +1,127 @@
+name: GHOLA
+slug: ghola
+aka:
+- G H O L A
+- Ghola
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0047619220_10.jpg
+  width: 861
+  height: 1200
+  page: https://gholaviolencechicago.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gholaviolencechicago.bandcamp.com
+releases:
+- title: Aeon
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4292456184_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/aeon
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1050962243
+      track: 2061666284
+  source: https://zegemabeachrecords.bandcamp.com/album/aeon
+  with_links: []
+live: []
+members:
+- name: Trilly James
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Crowning
+    slug: crowning
+- name: Erik Anderson
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Lord Snow
+    slug: lord-snow
+- name: Issey Suzuki
+  id: person:issey-suzuki
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Oaktails
+    slug: oaktails
+- name: Nic Kuczynski
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Frail Body
+    slug: frail-body
+- name: Zach Peterson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Justin Orr
+  id: null
+  status: current
+  roles:
+  - synthesizer
+  years: null
+  also:
+  - name: Crowning
+    slug: crowning
+connected:
+- name: Crowning
+  slug: crowning
+  via:
+  - Justin Orr
+  - Trilly James
+- name: Frail Body
+  slug: frail-body
+  via:
+  - Nic Kuczynski
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Erik Anderson
+- name: Oaktails
+  slug: oaktails
+  via:
+  - Issey Suzuki
+sources:
+- label: Bandcamp
+  url: https://gholaviolencechicago.bandcamp.com

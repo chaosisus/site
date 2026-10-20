@@ -1,0 +1,142 @@
+name: Typeface
+slug: typeface
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Grindcore / False-grind / Screamo band from Montreal.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15419535-Typeface-4
+photo:
+  url: https://f4.bcbits.com/img/0032712602_10.jpg
+  width: 800
+  height: 1200
+  page: https://typefacegrindmtl.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://typefacegrindmtl.bandcamp.com
+releases:
+- title: Metaphysical Acupuncture
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2961949397_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://typefacegrindmtl.bandcamp.com/album/metaphysical-acupuncture
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2820287240
+      track: 2468309864
+  source: https://typefacegrindmtl.bandcamp.com/album/metaphysical-acupuncture
+  with_links: []
+- title: it takes a forest to flourish
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0039387711_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://typefacegrindmtl.bandcamp.com/album/it-takes-a-forest-to-flourish
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1984652538
+      track: 1079827880
+  source: https://typefacegrindmtl.bandcamp.com/album/it-takes-a-forest-to-flourish
+  with_links: []
+live:
+- title: TYPEFACE live at La Sotterenea (September 24th 2024)
+  url: https://www.youtube.com/watch?v=4YdInWdSPd8
+  channel: Robot CarnivalXYZ
+  kind: full_set
+  year: 2024
+  seconds: 1034
+  views: 194
+  embed:
+    type: youtube
+    video: 4YdInWdSPd8
+- title: Typeface - Live Set @ Traxide - February 16th, 2023
+  url: https://www.youtube.com/watch?v=P5C45jaAVJ8
+  channel: DistortionMTL
+  kind: full_set
+  year: 2023
+  seconds: 1429
+  views: 484
+  embed:
+    type: youtube
+    video: P5C45jaAVJ8
+- title: Typeface - Live Set @ New Sodom - July 28th, 2023
+  url: https://www.youtube.com/watch?v=mGY8wWNndKo
+  channel: DistortionMTL
+  kind: full_set
+  year: 2023
+  seconds: 1499
+  views: 347
+  embed:
+    type: youtube
+    video: mGY8wWNndKo
+members:
+- name: will
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: tyler
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: tristan
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - noise
+  years: null
+  also: []
+- name: riley
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Grace
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15419535-Typeface-4
+- label: Bandcamp
+  url: https://typefacegrindmtl.bandcamp.com

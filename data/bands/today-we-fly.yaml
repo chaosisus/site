@@ -1,0 +1,89 @@
+name: Today We Fly!
+slug: today-we-fly
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: California
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0038965452_10.jpg
+  width: 1200
+  height: 900
+  page: https://ttodayweflyy.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ttodayweflyy.bandcamp.com
+releases:
+- title: Oblivion
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1089329769_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ttodayweflyy.bandcamp.com/album/oblivion
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 96949503
+      track: 3625979017
+  source: https://ttodayweflyy.bandcamp.com/album/oblivion
+  with_links: []
+live: []
+members:
+- name: Aron Farkas
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Clay Birds
+    slug: clay-birds
+- name: Maile Ettinger
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Emiliano Macias
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Wyatt Dunkel
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Clay Birds
+  slug: clay-birds
+  via:
+  - Aron Farkas
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Today+We+Fly%21
+- label: Bandcamp
+  url: https://ttodayweflyy.bandcamp.com

@@ -1,0 +1,163 @@
+name: The Ultimate Screamo Band
+slug: the-ultimate-screamo-band
+aka:
+- THE ULTIMATE SCREAMO BAND
+- ULTIMATE SCREAMO BAND
+- Ultimate Screamo Band
+- the ultimate screamo band
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Tout est fini (2018)'
+periods: null
+description: Screamo / emoviolence from Montreal, Québec. The so-called Ultimate Screamo Band is actually not a band. It is fundamentally a one-person recording project. The idea behind this name is not the claim this project is « the best » or « the ultimate one » but rather that this project is a sort of exercise in style.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/the+ultimate+screamo+band/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/17d4a63bd62b3116b1d4830634d34bae.jpg
+  width: 638
+  height: 638
+  page: https://www.last.fm/music/the+ultimate+screamo+band
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://theultimatescreamoband.bandcamp.com
+releases:
+- title: La Saison Du Champignon
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2975926082_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://leadriversrecords.bandcamp.com/album/la-saison-du-champignon
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2938218698
+      track: 606682049
+  source: https://leadriversrecords.bandcamp.com/album/la-saison-du-champignon
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Lora
+  cover:
+    url: https://f4.bcbits.com/img/a1382381173_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theultimatescreamoband.bandcamp.com/album/lora-the-ultimate-screamo-band-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1769983399
+  source: https://theultimatescreamoband.bandcamp.com/album/lora-the-ultimate-screamo-band-split
+  with_links:
+  - name: Lora
+    slug: lora
+- title: Tout est fini
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2547791893_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadreact.bandcamp.com/album/tout-est-fini
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3559311938
+      track: 3733032041
+  source: https://sadreact.bandcamp.com/album/tout-est-fini
+  with_links: []
+live:
+- title: the Ultimate Screamo Band live in Montréal - August 2016
+  url: https://www.youtube.com/watch?v=mwyJcxR5VI0
+  channel: dieariot
+  kind: full_set
+  year: 2016
+  seconds: 908
+  views: 788
+  embed:
+    type: youtube
+    video: mwyJcxR5VI0
+- title: The Ultimate Screamo Band @ Cold Spring Hollow Belchertown MA 6/5/17
+  url: https://www.youtube.com/watch?v=cXSmgdjdkW4
+  channel: Samual Hadge
+  kind: full_set
+  year: 2017
+  seconds: 1152
+  views: 294
+  embed:
+    type: youtube
+    video: cXSmgdjdkW4
+- title: The Ultimate Screamo Band @ ODTHQ. 2017
+  url: https://www.youtube.com/watch?v=Mf57ze84si4
+  channel: Raw Ken Roll
+  kind: full_set
+  year: 2017
+  seconds: 1012
+  views: 264
+  embed:
+    type: youtube
+    video: Mf57ze84si4
+- title: 'ZBR Fest Show #1 - 13 - THE ULTIMATE SCREAMO BAND - 5'
+  url: https://www.youtube.com/watch?v=_Icw2vKihss
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2017
+  seconds: 130
+  views: 72
+  embed:
+    type: youtube
+    video: _Icw2vKihss
+- title: 'ZBR Fest Show #1 - 16 - THE ULTIMATE SCREAMO BAND - 8'
+  url: https://www.youtube.com/watch?v=70YWqAU2MEI
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2017
+  seconds: 118
+  views: 52
+  embed:
+    type: youtube
+    video: 70YWqAU2MEI
+members:
+- name: Guillaume Archambault
+  id: discogs:3910221
+  status: current
+  roles:
+  - drums
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/the+ultimate+screamo+band
+- label: Discogs
+  url: https://www.discogs.com/artist/4803122-The-Ultimate-Screamo-Band
+- label: Bandcamp
+  url: https://theultimatescreamoband.bandcamp.com

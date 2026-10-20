@@ -1,0 +1,184 @@
+name: Lizarel
+slug: lizarel
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Indiana
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: New Human Standard (2021)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/11253509-Lizarel
+releases:
+- title: New Human Standard
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0140585296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/new-human-standard
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3562299228
+      track: 2126197948
+  source: https://middlemanrecords.bandcamp.com/album/new-human-standard
+  with_links: []
+live: []
+members:
+- name: Lucca Cassandra Carver
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tom Schlatter
+  id: discogs:294017
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: null
+  also:
+  - name: Capacities
+    slug: capacities
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Saetia
+    slug: saetia
+  - name: The Assistant
+    slug: the-assistant
+  - name: This Ship Will Sink
+    slug: this-ship-will-sink
+  - name: What of Us
+    slug: what-of-us
+  - name: You and I
+    slug: you-and-i
+- name: Shawn Decker
+  id: discogs:3073793
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Body Of Wasps
+    slug: body-of-wasps
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Déraciné
+    slug: deracine
+  - name: Grave of Errors
+    slug: grave-of-errors
+  - name: Hex Lariat
+    slug: hex-lariat
+  - name: It Kills Me
+    slug: it-kills-me
+  - name: kaki.o.badi
+    slug: kaki-o-badi
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Plague Walker
+    slug: plague-walker
+  - name: The Longer We Stray From The Light
+    slug: the-longer-we-stray-from-the-light
+connected:
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Tom Schlatter
+  - Shawn Decker
+- name: Body Of Wasps
+  slug: body-of-wasps
+  via:
+  - Shawn Decker
+- name: Capacities
+  slug: capacities
+  via:
+  - Tom Schlatter
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Tom Schlatter
+- name: Coma Regalia
+  slug: coma-regalia
+  via:
+  - Shawn Decker
+- name: Déraciné
+  slug: deracine
+  via:
+  - Shawn Decker
+- name: Grave of Errors
+  slug: grave-of-errors
+  via:
+  - Shawn Decker
+- name: Hex Lariat
+  slug: hex-lariat
+  via:
+  - Shawn Decker
+- name: Hundreds of AU
+  slug: hundreds-of-au
+  via:
+  - Tom Schlatter
+- name: It Kills Me
+  slug: it-kills-me
+  via:
+  - Shawn Decker
+- name: kaki.o.badi
+  slug: kaki-o-badi
+  via:
+  - Shawn Decker
+- name: Plague Walker
+  slug: plague-walker
+  via:
+  - Shawn Decker
+- name: Saetia
+  slug: saetia
+  via:
+  - Tom Schlatter
+- name: The Assistant
+  slug: the-assistant
+  via:
+  - Tom Schlatter
+- name: The Longer We Stray From The Light
+  slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Decker
+- name: This Ship Will Sink
+  slug: this-ship-will-sink
+  via:
+  - Tom Schlatter
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Tom Schlatter
+- name: You and I
+  slug: you-and-i
+  via:
+  - Tom Schlatter
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lizarel
+- label: Discogs
+  url: https://www.discogs.com/artist/11253509-Lizarel

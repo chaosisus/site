@@ -1,0 +1,307 @@
+name: Daïtro
+slug: daitro
+aka:
+- Daitro
+- Daïtro ‎
+genres:
+- screamo
+- emo
+tags: []
+country: France
+country_code: FR
+city: Lyon
+region: null
+geo:
+  lat: 45.7491
+  lon: 4.8479
+formed: 2000
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2012
+description: Daïtro was a French screamo band from Lyon. They formed in 2000 as a four-piece band, but following the departure of their original bass player, Gwen and Aurelien joined, and they played as a five-piece from then on.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Da%C3%AFtro
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a8f75e57f923252379e3be7713538310.jpg
+  width: 960
+  height: 720
+  page: https://www.last.fm/music/Da%C3%AFtro/+images/a8f75e57f923252379e3be7713538310
+  credit: Last.fm user macambuzismo
+  license: null
+  reviewed: true
+links:
+- label: official site
+  url: http://www.daitro.com/
+- label: bandcamp
+  url: https://daitro.bandcamp.com
+releases:
+- title: Daïtro
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/f69387db-f149-429d-94bc-2d5777142898/43618487288-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=uL7onddq0_M
+    platform: youtube
+    embed:
+      type: youtube
+      video: uL7onddq0_M
+  source: https://musicbrainz.org/release-group/a0fc3628-a80b-3db4-bee9-3b82a7bdb440
+  with_links: []
+- title: Des cendres, je me consumme
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4245823465_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daitro.bandcamp.com/album/des-cendres-je-me-consume
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1917854210
+      track: 4081025661
+  source: https://daitro.bandcamp.com/album/des-cendres-je-me-consume
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Raein
+  cover:
+    url: https://f4.bcbits.com/img/a1480042715_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daitro.bandcamp.com/album/split-w-raein
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3052968000
+      track: 1760760689
+  source: https://daitro.bandcamp.com/album/split-w-raein
+  with_links:
+  - name: Raein
+    slug: raein
+- title: The Harsh Words as the Sun
+  type: split
+  year: 2004
+  with:
+  - Raein
+  - Lhasa
+  cover:
+    url: https://coverartarchive.org/release/f1f3a928-f1bd-48d4-aec0-abbc7c0fe4e8/3274082432-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=eRd_XZiYaIQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: eRd_XZiYaIQ
+  source: https://musicbrainz.org/release-group/63d2442b-8287-3198-af3c-038f25dc0e3f
+  with_links:
+  - name: Raein
+    slug: raein
+  - name: Lhasa
+    slug: null
+- title: Laisser Vivre Les Squelettes
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0114296447_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daitro.bandcamp.com/album/laisser-vivre-les-squelettes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 717699499
+      track: 2957591231
+  source: https://daitro.bandcamp.com/album/laisser-vivre-les-squelettes
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Ampere
+  cover:
+    url: https://f4.bcbits.com/img/a0212713387_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daitro.bandcamp.com/album/split-w-ampere
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2919546222
+  source: https://daitro.bandcamp.com/album/split-w-ampere
+  with_links:
+  - name: Ampere
+    slug: ampere
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Sed Non Satiata
+  cover:
+    url: https://f4.bcbits.com/img/a1336473629_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daitro.bandcamp.com/album/split-w-sed-non-satiata
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2750606668
+      track: 1737559060
+  source: https://daitro.bandcamp.com/album/split-w-sed-non-satiata
+  with_links:
+  - name: Sed Non Satiata
+    slug: sed-non-satiata
+- title: Y
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2006340888_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daitro.bandcamp.com/album/y
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2135317898
+      track: 1352780616
+  source: https://daitro.bandcamp.com/album/y
+  with_links: []
+live:
+- title: Daïtro - Live au Chantier Public - LYON - 12/07/2007
+  url: https://www.youtube.com/watch?v=O9dVCFWTro8
+  channel: Sam Sam
+  kind: full_set
+  year: 2007
+  seconds: 1974
+  views: 9179
+  embed:
+    type: youtube
+    video: O9dVCFWTro8
+members:
+- name: Julien Paget
+  id: discogs:1466163
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: 12XU
+    slug: null
+  - name: Baton Rouge
+    slug: null
+  - name: Contractions
+    slug: null
+- name: Samuel Moncharmont
+  id: discogs:1466165
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Baton Rouge
+    slug: null
+  - name: La Sixième Faute
+    slug: null
+- name: Gwenaël Grosclaude
+  id: discogs:1466164
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: 12XU
+    slug: null
+  - name: Simfela
+    slug: null
+  - name: Baton Rouge
+    slug: null
+  - name: Torino
+    slug: null
+- name: Benoît Desvignes
+  id: discogs:1466167
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Mihai Edrisch
+    slug: mihai-edrisch
+  - name: Baton Rouge
+    slug: null
+  - name: Ancre
+    slug: null
+- name: Aurelien Verdant
+  id: discogs:1481282
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Gantz
+    slug: gantz
+  - name: Potence
+    slug: potence
+- name: Thomas
+  id: discogs:962357
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Marc Navel
+  id: discogs:8072476
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Simfela
+    slug: null
+connected:
+- name: Gantz
+  slug: gantz
+  via:
+  - Aurelien Verdant
+- name: Mihai Edrisch
+  slug: mihai-edrisch
+  via:
+  - Benoît Desvignes
+- name: Potence
+  slug: potence
+  via:
+  - Aurelien Verdant
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/40533b6c-083e-430e-9468-e3c81016305d
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Da%C3%AFtro
+- label: Last.fm
+  url: https://www.last.fm/music/Da%C3%AFtro
+- label: Discogs
+  url: https://www.discogs.com/artist/869602-Daïtro
+- label: Bandcamp
+  url: https://daitro.bandcamp.com

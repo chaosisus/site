@@ -1,0 +1,101 @@
+name: '1849'
+slug: '1849'
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2011
+formed_basis: source
+ended: 2013
+status: inactive
+status_basis: source
+periods:
+- - 2011
+  - 2013
+description: 1849 is a three-piece screamo band from Saint Petersburg, Russia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/1849/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ca388ca41d9948dc9ecc785c099a055e.jpg
+  width: 643
+  height: 1000
+  page: https://www.last.fm/music/1849
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3449387-1849
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Aspergers
+  cover:
+    url: https://i.discogs.com/5d5rTl5QxJGjFyHTRC_G-s1lyQ_ZA6gr5a-WbU8mZWE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjQ0/OTYtMTM3OTU4OTcy/My0xOTMzLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=mtVKIZiI3hg
+    platform: youtube
+    embed:
+      type: youtube
+      video: mtVKIZiI3hg
+  source: https://www.discogs.com/master/598912-Aspergers-1849-Aspergers-1849
+  with_links:
+  - name: Aspergers
+    slug: aspergers
+- title: No Titled
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3591371872_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://1849.bandcamp.com/album/no-titled-2012
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1732822697
+      track: 3842382982
+  source: https://www.discogs.com/release/27074655-1849-No-Titled
+  with_links: []
+live: []
+members:
+- name: Rodion
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Igor
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Emil
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/1849
+- label: Discogs
+  url: https://www.discogs.com/artist/3449387-1849

@@ -1,0 +1,117 @@
+name: badtz-maru
+slug: badtz-maru
+aka:
+- badtzmaru
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: null
+region: Wisconsin
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0038842768_10.jpg
+  width: 496
+  height: 480
+  page: https://badtzmaru.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://badtzmaru.bandcamp.com
+releases:
+- title: you can never capture it all
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1136771926_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://badtzmaru.bandcamp.com/album/you-can-never-capture-it-all
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1485409420
+      track: 2813523840
+  source: https://badtzmaru.bandcamp.com/album/you-can-never-capture-it-all
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - composition booklet
+  cover:
+    url: https://f4.bcbits.com/img/a1469832047_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://badtzmaru.bandcamp.com/album/split-with-composition-booklet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1766789881
+  source: https://badtzmaru.bandcamp.com/album/split-with-composition-booklet
+  with_links:
+  - name: composition booklet
+    slug: null
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - flowersfightforsunshine
+  cover:
+    url: https://f4.bcbits.com/img/a1421043456_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://badtzmaru.bandcamp.com/album/split-with-flowersfightforsunshine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3953832594
+      track: 3860169030
+  source: https://badtzmaru.bandcamp.com/album/split-with-flowersfightforsunshine
+  with_links:
+  - name: flowersfightforsunshine
+    slug: flowersfightforsunshine
+live:
+- title: BADTZ-MARU - Full Set (Live) - 4/11/2025 - Zao MKE Church - Milwaukee, WI
+  url: https://www.youtube.com/watch?v=bJ3t08ZlnN8
+  channel: Aaron Miller (WI)
+  kind: full_set
+  year: 2025
+  seconds: 898
+  views: 102
+  embed:
+    type: youtube
+    video: bJ3t08ZlnN8
+- title: BADTZ-MARU - Full Set (Live) - 1/4/2025 - Zao - Milwaukee, WI
+  url: https://www.youtube.com/watch?v=OYppMaWcm6c
+  channel: Aaron Miller (WI)
+  kind: full_set
+  year: 2025
+  seconds: 743
+  views: 100
+  embed:
+    type: youtube
+    video: OYppMaWcm6c
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/badtz-maru
+- label: Bandcamp
+  url: https://badtzmaru.bandcamp.com

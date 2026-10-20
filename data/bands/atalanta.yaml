@@ -1,0 +1,81 @@
+name: Atalanta
+slug: atalanta
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Tainted (2013)'
+periods: null
+description: Atalanta is a screamo band from Chicago.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Atalanta/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0001036837_10.jpg
+  width: 896
+  height: 1200
+  page: https://atalanta.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://atalanta.bandcamp.com
+releases:
+- title: Tainted
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0349597837_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://atalanta.bandcamp.com/album/tainted
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1819809611
+      track: 683473782
+  source: https://atalanta.bandcamp.com/album/tainted
+  with_links: []
+live: []
+members:
+- name: Brian Weza
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brennan Zwieg
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Christian Mundloch
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Atalanta
+- label: Bandcamp
+  url: https://atalanta.bandcamp.com

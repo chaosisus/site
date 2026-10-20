@@ -1,0 +1,110 @@
+name: Dead Birds Everywhere
+slug: dead-birds-everywhere
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Denton
+region: Texas
+geo:
+  lat: 33.2148
+  lon: -97.1331
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/d2aESoo6rCU/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=d2aESoo6rCU
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://deadbirdseverywhere.bandcamp.com
+releases:
+- title: Okay, So
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1479687742_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deadbirdseverywhere.bandcamp.com/album/okay-so
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1544795678
+      track: 508890514
+  source: https://deadbirdseverywhere.bandcamp.com/album/okay-so
+  with_links: []
+- title: Martyrs
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3279470275_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deadbirdseverywhere.bandcamp.com/album/martyrs-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3335847279
+      track: 1278077008
+  source: https://deadbirdseverywhere.bandcamp.com/album/martyrs-2
+  with_links: []
+live:
+- title: DEAD BIRDS EVERYWHERE (9/25/26) Rubber Gloves- Denton Tx
+  url: https://www.youtube.com/watch?v=d2aESoo6rCU
+  channel: Shows
+  kind: full_set
+  year: 2026
+  seconds: 1193
+  views: 25
+  embed:
+    type: youtube
+    video: d2aESoo6rCU
+members:
+- name: Marshall Lundsberg
+  id: null
+  status: current
+  roles:
+  - vocals
+  - percussion
+  years: null
+  also: []
+- name: Henri Dugas
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Lawson Brandt
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/11215fc1-4901-4941-9464-bc50bf6f913f
+- label: Last.fm
+  url: https://www.last.fm/music/Dead+Birds+Everywhere
+- label: Bandcamp
+  url: https://deadbirdseverywhere.bandcamp.com

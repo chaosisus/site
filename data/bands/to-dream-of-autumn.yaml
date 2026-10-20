@@ -1,0 +1,167 @@
+name: To Dream of Autumn
+slug: to-dream-of-autumn
+aka:
+- To Dream Of Autumn
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Pickerington
+region: Ohio
+geo:
+  lat: 39.8842
+  lon: -82.7535
+formed: 1998
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 1998
+  - 2003
+description: To Dream of Autumn is a 5-piece emo violence/screamo band from Ohio, USA.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/To+Dream+of+Autumn/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d0147a4e3369234c5a460db717a438fd.jpg
+  width: 760
+  height: 419
+  page: https://www.last.fm/music/To+Dream+of+Autumn
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1259809-To-Dream-Of-Autumn
+releases:
+- title: To Dream Of Autumn.
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/wD_7KWHvDWIHR0o-U3d9U5M1emds6M6oG__PTFxiyWw/rs:fit/g:sm/q:90/h:387/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDg1/NjU5LTE2ODQxNjA0/MTQtOTcxMC5qcGVn.jpeg
+    width: 600
+    height: 387
+  listen: null
+  source: https://www.discogs.com/release/27085659-To-Dream-Of-Autumn-To-Dream-Of-Autumn
+  with_links: []
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Racebannon
+  cover:
+    url: https://i.discogs.com/Xa_CtPpsB6gq1Pk8c8Dj96tZ6QMESzxCDZV2U0kZTC0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDI5/ODctMTQxMTM5OTAy/NC03MjY3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=rmFDuRdzUmw
+    platform: youtube
+    embed:
+      type: youtube
+      video: rmFDuRdzUmw
+  source: https://www.discogs.com/master/795320-To-Dream-Of-Autumn-Racebannon-To-Dream-Of-Autumn-Racebannon
+  with_links:
+  - name: Racebannon
+    slug: racebannon
+- title: Kill Your Cul-de-Sac
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/b0ejsUSKDX6fbP0VLf9h_y-ce2rTmGSk5JfvgKPipyI/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDM4/NzIyLTE2MzE3Mzk4/OTktMjc0NC5qcGVn.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=S8zA68jG5sg
+    platform: youtube
+    embed:
+      type: youtube
+      video: S8zA68jG5sg
+  source: https://www.discogs.com/release/10038722-To-Dream-Of-Autumn-Kill-Your-Cul-de-Sac
+  with_links: []
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Bright Calm Blue
+  cover:
+    url: https://i.discogs.com/MCxwCORW-90lCh7FDJ3LaRxlUiVv5m8WAoaaBSIgwSA/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTA2/NjMtMTU5OTc5NjU2/MS0zNDg5LmpwZWc.jpeg
+    width: 592
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=K9mCw-R6uvU
+    platform: youtube
+    embed:
+      type: youtube
+      video: K9mCw-R6uvU
+  source: https://www.discogs.com/master/1047413-Bright-Calm-Blue-To-Dream-Of-Autumn-Split-Seven-Inch
+  with_links:
+  - name: Bright Calm Blue
+    slug: bright-calm-blue
+live:
+- title: To Dream of Autumn - Live on WNYU (2000)
+  url: https://www.youtube.com/watch?v=vCjw1jkBjlE
+  channel: strickenofficeworker
+  kind: full_set
+  year: 2000
+  seconds: 1773
+  views: 145
+  embed:
+    type: youtube
+    video: vCjw1jkBjlE
+members:
+- name: Adam Heathcott
+  id: discogs:531146
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sara Padgett
+  id: discogs:1023703
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ryan Whalen
+  id: discogs:2173907
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Rats Into Robots
+    slug: null
+- name: Adam Ritchey
+  id: discogs:2173908
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Rats Into Robots
+    slug: null
+- name: Adam Lowe
+  id: discogs:2173909
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Feci Dal Signore
+    slug: null
+  - name: Rats Into Robots
+    slug: null
+  - name: The Last Plan
+    slug: null
+  - name: The Black Antler
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/To+Dream+of+Autumn
+- label: Discogs
+  url: https://www.discogs.com/artist/1259809-To-Dream-Of-Autumn

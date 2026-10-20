@@ -1,0 +1,120 @@
+name: Blue Eyed Boy Mister Death
+slug: blue-eyed-boy-mister-death
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Birmingham
+region: Alabama
+geo:
+  lat: 33.5207
+  lon: -86.8025
+formed: 2001
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2003
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0007438296_10.jpg
+  width: 1200
+  height: 831
+  page: https://bebmd.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bebmd.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - 900 Dix
+  cover:
+    url: https://i.discogs.com/seg5VnoF7HrOGQ0CJ2YIRlyFOsN0toVp32iKekq2hwE/rs:fit/g:sm/q:90/h:353/w:354/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMjM2/MTAtMTQwOTA3NjA2/Ny0yODc5LmpwZWc.jpeg
+    width: 354
+    height: 353
+  listen: null
+  source: https://www.discogs.com/release/6023610-900-Dix-Blue-Eyed-Boy-Mister-Death-Split
+  with_links:
+  - name: 900 Dix
+    slug: null
+- title: Self Titled
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0824500344_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bebmd.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 136429530
+      track: 1207163509
+  source: https://bebmd.bandcamp.com/album/self-titled
+  with_links: []
+live:
+- title: Blue Eyed Boy Mister Death @ Cave 9
+  url: https://www.youtube.com/watch?v=DUzWdc55oVY
+  channel: Adam Corso
+  kind: full_set
+  year: 2018
+  seconds: 1530
+  views: 388
+  embed:
+    type: youtube
+    video: DUzWdc55oVY
+members:
+- name: NIck
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Niles
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jake
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jeremy
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Trent
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Blue+Eyed+Boy+Mister+Death
+- label: Discogs
+  url: https://www.discogs.com/artist/1158758-Blue-Eyed-Boy-Mister-Death
+- label: Bandcamp
+  url: https://bebmd.bandcamp.com

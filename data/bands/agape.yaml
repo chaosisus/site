@@ -1,0 +1,80 @@
+name: Agapé
+slug: agape
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Providence
+region: Rhode Island
+geo:
+  lat: 41.824
+  lon: -71.4128
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2011)'
+periods: null
+description: Agapé is a screamo band from Woonsocket, RI.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Agap%C3%A9/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0008779324_10.jpg
+  width: 600
+  height: 401
+  page: https://agaperi.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://agaperi.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Featherweight
+  cover:
+    url: https://f4.bcbits.com/img/a2554514000_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://agaperi.bandcamp.com/album/split-w-featherweight
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3773699162
+      track: 2363229775
+  source: https://agaperi.bandcamp.com/album/split-w-featherweight
+  with_links:
+  - name: Featherweight
+    slug: null
+live: []
+members: []
+connected:
+- name: A Mola Mola
+  slug: a-mola-mola
+  via:
+  - Matthew Morales
+- name: Amitié
+  slug: amitie
+  via:
+  - Matthew Morales
+- name: Tall Ships Set Sail
+  slug: tall-ships-set-sail
+  via:
+  - Matthew Morales
+- name: Terror Eyes
+  slug: terror-eyes
+  via:
+  - Matthew Morales
+- name: Worst Days
+  slug: worst-days
+  via:
+  - Matthew Morales
+sources:
+- label: Bandcamp
+  url: https://agaperi.bandcamp.com

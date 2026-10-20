@@ -1,0 +1,130 @@
+name: Malibu Stacy
+slug: malibu-stacy
+aka: []
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Halifax
+region: Nova Scotia
+geo:
+  lat: 44.6427
+  lon: -63.5769
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Trying (2014)'
+periods: null
+description: A 3-piece emo/screamo band from Halifax, Nova Scotia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Malibu+Stacy/+wiki
+photo:
+  url: https://i.ytimg.com/vi/gBORbzf3Kwo/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=gBORbzf3Kwo
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://malibustacy902.bandcamp.com
+releases:
+- title: Closure
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3979252235_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malibustacy902.bandcamp.com/album/closure
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 795989392
+      track: 3033017839
+  source: https://malibustacy902.bandcamp.com/album/closure
+  with_links: []
+- title: Trying
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2088908207_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malibustacy902.bandcamp.com/album/trying
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3373620664
+      track: 185221217
+  source: https://malibustacy902.bandcamp.com/album/trying
+  with_links: []
+live:
+- title: Malibu Stacy, live aux Francofolies
+  url: https://www.youtube.com/watch?v=DiqNSg585AA
+  channel: zero4 Production
+  kind: full_set
+  year: 2022
+  seconds: 969
+  views: 432
+  embed:
+    type: youtube
+    video: DiqNSg585AA
+- title: Malibu Stacy - Live in Toowoomba 2013
+  url: https://www.youtube.com/watch?v=Yuad25T-0sY
+  channel: kris
+  kind: full_set
+  year: 2013
+  seconds: 1391
+  views: 16
+  embed:
+    type: youtube
+    video: Yuad25T-0sY
+- title: Malibu Stacy - Don't Stop Believin'(Live)
+  url: https://www.youtube.com/watch?v=gBORbzf3Kwo
+  channel: Malibu Stacy
+  kind: live_song
+  year: 2014
+  seconds: 177
+  views: 896
+  embed:
+    type: youtube
+    video: gBORbzf3Kwo
+members:
+- name: kirk
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: stefan
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: chris
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://malibustacy902.bandcamp.com

@@ -1,0 +1,66 @@
+name: Daelenda
+slug: daelenda
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Mexico
+country_code: MX
+city: Mexico City
+region: null
+geo:
+  lat: 19.4285
+  lon: -99.1277
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0037125260_10.jpg
+  width: 1200
+  height: 800
+  page: https://daelenda.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://daelenda.bandcamp.com
+releases:
+- title: el eventual surgimiento de algo
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2920487641_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daelenda.bandcamp.com/album/el-eventual-surgimiento-de-algo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1363259869
+      track: 1205585031
+  source: https://daelenda.bandcamp.com/album/el-eventual-surgimiento-de-algo
+  with_links: []
+live:
+- title: Daelenda - Live In México City - 24-10-2025 ( Pre-Fiesta WMOF II)
+  url: https://www.youtube.com/watch?v=BYSim_5wIz8
+  channel: Victor Manuel Raptor LP
+  kind: full_set
+  year: 2025
+  seconds: 1151
+  views: 148
+  embed:
+    type: youtube
+    video: BYSim_5wIz8
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Daelenda
+- label: Bandcamp
+  url: https://daelenda.bandcamp.com

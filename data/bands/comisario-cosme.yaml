@@ -1,0 +1,140 @@
+name: Comisario Cosme
+slug: comisario-cosme
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/Bt3LdjbmBuE/hqdefault.jpg
+  width: 480
+  height: 360
+  page: https://www.youtube.com/watch?v=Bt3LdjbmBuE
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://comisariocosme.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Hummm
+  - Anas Zizaoui
+  cover:
+    url: https://f4.bcbits.com/img/a2237407742_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://comisariocosme.bandcamp.com/album/split-w-hummm-anas-zizaoui
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3569155683
+  source: https://comisariocosme.bandcamp.com/album/split-w-hummm-anas-zizaoui
+  with_links:
+  - name: Hummm
+    slug: null
+  - name: Anas Zizaoui
+    slug: anas-zizaoui
+- title: Cósmico Comisario Cosme
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3628475756_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://comisariocosme.bandcamp.com/album/c-smico-comisario-cosme-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4199446912
+      track: 244957870
+  source: https://comisariocosme.bandcamp.com/album/c-smico-comisario-cosme-2
+  with_links: []
+live:
+- title: Comisario Cosme - Live 11 * 7 * 26
+  url: https://www.youtube.com/watch?v=V11zWpbb190
+  channel: abby domi
+  kind: full_set
+  year: 2026
+  seconds: 2580
+  views: 279
+  embed:
+    type: youtube
+    video: V11zWpbb190
+- title: Comisario Cosme - Live at Emostiu 2025
+  url: https://www.youtube.com/watch?v=Bt3LdjbmBuE
+  channel: Comisario Cosme
+  kind: live_song
+  year: 2025
+  seconds: 160
+  views: 384
+  embed:
+    type: youtube
+    video: Bt3LdjbmBuE
+members:
+- name: Fósil Viviente
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Juan
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Tello
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lucas
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Comisario+Cosme
+- label: Discogs
+  url: https://www.discogs.com/artist/16379164-Comisario-Cosme
+- label: Bandcamp
+  url: https://comisariocosme.bandcamp.com

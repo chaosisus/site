@@ -1,0 +1,6 @@
+{{- $status := .status -}}
+{{- if in (slice "active" "inactive") $status -}}
+<span class="status {{ $status }}{{ if .likely }} likely{{ end }}"{{ with .quote }} title="{{ . }}"{{ end }}>{{ $status }}</span>
+{{- else -}}
+<span class="status">unknown</span>
+{{- end -}}

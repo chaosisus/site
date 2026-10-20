@@ -1,0 +1,137 @@
+name: Basuraastillada
+slug: basuraastillada
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Colombia
+country_code: CO
+city: Bogota
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Muchas Formas De Decir Casa (2023)'
+periods: null
+description: Queer screamo from Bogota, Colombia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/12090670-Basuraastillada
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/871323c2ab2a021f2cc32f005b0872e8.jpg
+  width: 1080
+  height: 810
+  page: https://www.last.fm/music/Basuraastillada
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/12090670-Basuraastillada
+releases:
+- title: Our Little Trains
+  type: split
+  year: 2022
+  with:
+  - That Same Street
+  - Your Arms Are My Cocoon
+  cover:
+    url: https://i.discogs.com/PVKetGxje6UpDTvUFmDNh3-Qcm_lqdCA4D4HLQNubVY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTUy/Mjc5LTE2NzgyNDg0/MTQtNzYyNy5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=d6-ufo8Kvm8
+    platform: youtube
+    embed:
+      type: youtube
+      video: d6-ufo8Kvm8
+  source: https://www.discogs.com/release/24152279-Basuraastillada-That-Same-Street-Your-Arms-Are-My-Cocoon-Our-Little-Trains
+  with_links:
+  - name: That Same Street
+    slug: null
+  - name: Your Arms Are My Cocoon
+    slug: your-arms-are-my-cocoon
+- title: Muchas Formas De Decir Casa
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://i.discogs.com/bSgSB1rjHmEuAu6eL5t5PZ0RKsbTnvA9oQPEisu1ht4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTQ2/NTE2LTE3MDIwNTc1/NTgtODIxMC5qcGVn.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=AgQqVnJSw4w
+    platform: youtube
+    embed:
+      type: youtube
+      video: AgQqVnJSw4w
+  source: https://www.discogs.com/release/29146516-Basuraastillada-Muchas-Formas-De-Decir-Casa
+  with_links: []
+live:
+- title: basuraastillada    live @ casa fuego 7 5 2022 480p 30fps H264 128kbit AAC
+  url: https://www.youtube.com/watch?v=Z0pYw3vNzXE
+  channel: JamesEvansVEVO
+  kind: full_set
+  year: 2022
+  seconds: 2618
+  views: 151
+  embed:
+    type: youtube
+    video: Z0pYw3vNzXE
+- title: basuraastillada   live @ casa incendio   11 6 2022 480p 30fps H264 128kbit AAC
+  url: https://www.youtube.com/watch?v=2cdgX0oVZJU
+  channel: JamesEvansVEVO
+  kind: full_set
+  year: 2022
+  seconds: 3122
+  views: 113
+  embed:
+    type: youtube
+    video: 2cdgX0oVZJU
+members:
+- name: sol
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: miru
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: grisa
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: morales
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: kevin
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Basuraastillada
+- label: Discogs
+  url: https://www.discogs.com/artist/12090670-Basuraastillada

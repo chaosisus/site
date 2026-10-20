@@ -1,0 +1,77 @@
+name: biliardo
+slug: biliardo
+aka: []
+genres:
+- emoviolence
+tags:
+- chaotic
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Post Marked Stamps #4 (2023)'
+periods: null
+description: An emotional shit from Tokyo. Since 2021.
+description_source:
+  label: Bandcamp
+  url: https://biliardo.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0029809879_10.jpg
+  width: 1200
+  height: 1148
+  page: https://biliardo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://biliardo.bandcamp.com
+releases:
+- title: 'Post Marked Stamps #4'
+  type: split
+  year: 2023
+  with:
+  - Pyre
+  cover:
+    url: https://f4.bcbits.com/img/a2633244598_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://biliardo.bandcamp.com/album/post-marked-stamps-4-split-with-pyre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1265420550
+      track: 3490993945
+  source: https://biliardo.bandcamp.com/album/post-marked-stamps-4-split-with-pyre
+  with_links:
+  - name: Pyre
+    slug: pyre
+live: []
+members:
+- name: Danny
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Haoto
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Biliardo
+- label: Bandcamp
+  url: https://biliardo.bandcamp.com

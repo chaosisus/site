@@ -1,0 +1,61 @@
+name: im dead
+slug: im-dead
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: New Brunswick
+region: New Jersey
+geo:
+  lat: 40.4862
+  lon: -74.4518
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 8 songs (2010)'
+periods: null
+description: Emo band from New Brunswick, New Jersey.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/12429514-Im-Dead
+photo:
+  url: https://f4.bcbits.com/img/0014882540_10.jpg
+  width: 600
+  height: 449
+  page: https://imdeadnj.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://imdeadnj.bandcamp.com
+releases:
+- title: 8 songs
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2971428020_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://imdeadnj.bandcamp.com/album/8-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1137782272
+      track: 4129588055
+  source: https://imdeadnj.bandcamp.com/album/8-songs
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/I'm+Dead
+- label: Discogs
+  url: https://www.discogs.com/artist/12429514-Im-Dead
+- label: Bandcamp
+  url: https://imdeadnj.bandcamp.com

@@ -1,0 +1,58 @@
+name: rue
+slug: rue
+aka:
+- Rue
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Vancouver
+region: British Columbia
+geo:
+  lat: 49.2497
+  lon: -123.1193
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: A grindviolence band from Vancouver, British Columbia, Canada. Featuring members of drive your plow over the bones of the dead.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Rue/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0041600842_10.jpg
+  width: 968
+  height: 648
+  page: https://ruegrind.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ruegrind.bandcamp.com
+releases:
+- title: sprig of rue
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1980933155_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/sprig-of-rue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1775247037
+      track: 2988876548
+  source: https://nofuneralsound.bandcamp.com/album/sprig-of-rue
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ruegrind.bandcamp.com

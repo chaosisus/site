@@ -1,0 +1,97 @@
+name: Joh Lutheria
+slug: joh-lutheria
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Chile
+country_code: CL
+city: Santiago
+region: null
+geo:
+  lat: -33.4569
+  lon: -70.6483
+formed: 2006
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2008
+description: Joh Lutheria was a post-hardcore/metalcore band from Santiago, Chile, active from 2006 to 2008. They released one album, 2007's Actuamos por Inercia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Joh+Lutheria/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042073015_10.jpg
+  width: 800
+  height: 1200
+  page: https://johlutheria.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://johlutheria.bandcamp.com
+releases:
+- title: Actuamos por inercia
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2314901053_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://johlutheria.bandcamp.com/album/actuamos-por-inercia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3828680635
+      track: 377777633
+  source: https://johlutheria.bandcamp.com/album/actuamos-por-inercia
+  with_links: []
+live: []
+members:
+- name: María
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Lucho
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Pochi
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Paulo
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Amaro
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Joh+Lutheria
+- label: Bandcamp
+  url: https://johlutheria.bandcamp.com

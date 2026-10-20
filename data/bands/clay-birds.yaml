@@ -1,0 +1,234 @@
+name: Clay Birds
+slug: clay-birds
+aka:
+- CLAY BIRDS
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Mission Viejo
+region: California
+geo:
+  lat: 33.6
+  lon: -117.672
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: screamo band from Mission Viejo, California, USA. formed in 2022.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Clay+Birds/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0039093762_10.jpg
+  width: 922
+  height: 522
+  page: https://claybirds.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://claybirds.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Knumears
+  cover:
+    url: https://f4.bcbits.com/img/a1043879306_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://claybirds.bandcamp.com/album/split-with-knumears
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1073144067
+  source: https://claybirds.bandcamp.com/album/split-with-knumears
+  with_links:
+  - name: Knumears
+    slug: knumears
+- title: Bled Out and Painted Blue
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3507715592_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://claybirds.bandcamp.com/album/bled-out-and-painted-blue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2486451249
+      track: 62827855
+  source: https://claybirds.bandcamp.com/album/bled-out-and-painted-blue
+  with_links: []
+- title: A Seperation From Vanity
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0155931878_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://claybirds.bandcamp.com/album/a-separation-from-vanity
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1084157403
+      track: 2091065980
+  source: https://claybirds.bandcamp.com/album/a-separation-from-vanity
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - My Friend, My Urn
+  cover:
+    url: https://f4.bcbits.com/img/a4187775141_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://claybirds.bandcamp.com/album/split-lp-with-my-friend-my-urn
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2997412509
+      track: 1562989296
+  source: https://claybirds.bandcamp.com/album/split-lp-with-my-friend-my-urn
+  with_links:
+  - name: My Friend, My Urn
+    slug: my-friend-my-urn
+live:
+- title: claybirds live @ programme skate & sound 12/15/23
+  url: https://www.youtube.com/watch?v=xM2b_rpS7bU
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1244
+  views: 16604
+  embed:
+    type: youtube
+    video: xM2b_rpS7bU
+- title: claybirds live @ 33rd hill music hall 3/23/25
+  url: https://www.youtube.com/watch?v=CNqSU11PIrc
+  channel: hotstuff productions
+  kind: full_set
+  year: 2025
+  seconds: 1471
+  views: 3484
+  embed:
+    type: youtube
+    video: CNqSU11PIrc
+- title: 'Clay Birds: The First Show -- 06/17/23 @ Encinitas'
+  url: https://www.youtube.com/watch?v=u4idsiZQmKU
+  channel: Syzygy Records
+  kind: full_set
+  year: 2023
+  seconds: 1036
+  views: 2465
+  embed:
+    type: youtube
+    video: u4idsiZQmKU
+- title: CLAY BIRDS - Live in Ontario Full Set
+  url: https://www.youtube.com/watch?v=D_2FMa7f-tU
+  channel: RightThumb Media
+  kind: full_set
+  year: 2023
+  seconds: 1699
+  views: 1903
+  embed:
+    type: youtube
+    video: D_2FMa7f-tU
+- title: CLAY BIRDS - Live at the Haven Pomona Full Set
+  url: https://www.youtube.com/watch?v=oWQ2cOjTgdk
+  channel: RightThumb Media
+  kind: full_set
+  year: 2025
+  seconds: 2080
+  views: 847
+  embed:
+    type: youtube
+    video: oWQ2cOjTgdk
+- title: claybirds live @ the b-lot, oceanside ca 09/22/25
+  url: https://www.youtube.com/watch?v=3ZCqWwIzMA4
+  channel: todaywescream
+  kind: full_set
+  year: 2025
+  seconds: 1294
+  views: 689
+  embed:
+    type: youtube
+    video: 3ZCqWwIzMA4
+members:
+- name: Aron Farkas
+  id: discogs:13062609
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Today We Fly!
+    slug: today-we-fly
+- name: Italy Jones
+  id: discogs:13062714
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Febuary
+    slug: febuary
+- name: Jack Von Bloeker
+  id: discogs:13062717
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Alyvia
+    slug: alyvia
+  - name: Kiowa
+    slug: null
+- name: Sam Slater
+  id: discogs:13062720
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Today We Fly!
+  slug: today-we-fly
+  via:
+  - Aron Farkas
+- name: Alyvia
+  slug: alyvia
+  via:
+  - Jack Von Bloeker
+- name: Febuary
+  slug: febuary
+  via:
+  - Italy Jones
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/927a741c-5bc5-401e-adf8-aa8926d33d4a
+- label: Last.fm
+  url: https://www.last.fm/music/Clay+Birds
+- label: Discogs
+  url: https://www.discogs.com/artist/13062603-Clay-Birds
+- label: Bandcamp
+  url: https://claybirds.bandcamp.com

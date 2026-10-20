@@ -1,0 +1,230 @@
+name: Kite Flying Society
+slug: kite-flying-society
+aka:
+- KITE FLYING SOCIETY
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: San Diego
+region: null
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 1999
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Aviary (2010)'
+periods: null
+description: The newer Kite Flying Society is a band from San Diego, CA, USA. They made melodic music with an upbeat yet earthy edge. Their lyrics are heartfelt and often based around a penchant for the sea. Their debut album, 'Where is the Glow?' was released on July 28th 2006. In October 2006 they won 'Best New Artist' at the San Diego Music Awards. In February 2008 they announced their split for good, leaving an unfinished album "The Aviary" which might be published on their myspace some time during 2008.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kite+Flying+Society/+wiki
+photo:
+  url: https://i.discogs.com/UfqN4MThL_ogVcei0anOQEUlvcuTGl4S0UajxCzHZus/rs:fit/g:sm/q:90/h:447/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI4NDY4/MzAtMTc1ODQ1NDc0/My0yODY0LnBuZw.jpeg
+  width: 600
+  height: 447
+  page: https://www.discogs.com/artist/2846830-Kite-Flying-Society-2
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://kiteflyingsociety.bandcamp.com
+releases:
+- title: Kite Flying Society
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/oB4ErIZoeUydN5Fe73sSAHf3DJgjaskpgETtAh5JjjA/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MTgz/NjctMTQ3MDU3MjEx/Ny01NzYwLnBuZw.jpeg
+    width: 600
+    height: 585
+  listen:
+    url: https://www.youtube.com/watch?v=HCT5vH9J3XE
+    platform: youtube
+    embed:
+      type: youtube
+      video: HCT5vH9J3XE
+  source: https://www.discogs.com/release/6518367-Kite-Flying-Society-2-Kite-Flying-Society
+  with_links: []
+- title: Jochem
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/lQ9PO7OSi40A8UplSgxF_fY9wp1hZvRufsHeX6yaRuU/rs:fit/g:sm/q:90/h:500/w:496/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDgz/NzMtMTQ2MzAyNTQ4/NS02NTM3LmpwZWc.jpeg
+    width: 496
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=1Y7JiEbW4d8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1Y7JiEbW4d8
+  source: https://www.discogs.com/release/8508373-Kite-Flying-Society-2-Jochem
+  with_links: []
+- title: The Aviary
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0701090304_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kiteflyingsociety.bandcamp.com/album/the-aviary
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2188777192
+      track: 2445889086
+  source: https://kiteflyingsociety.bandcamp.com/album/the-aviary
+  with_links: []
+- title: Where Is The Glow?
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1829331666_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kiteflyingsociety.bandcamp.com/album/where-is-the-glow-remastered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1368811935
+      track: 3266793258
+  source: https://kiteflyingsociety.bandcamp.com/album/where-is-the-glow-remastered
+  with_links: []
+live: []
+members:
+- name: Alex Suarez
+  id: discogs:810612
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - bass
+  - drums
+  years: null
+  also:
+  - name: Cobra Starship
+    slug: null
+  - name: Saving Twilight
+    slug: null
+  - name: This Is Ivy League
+    slug: null
+- name: Jasen Weitekamp
+  id: discogs:1498994
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Reversal of Man
+    slug: reversal-of-man
+  - name: Greening
+    slug: null
+  - name: Chapter 13
+    slug: null
+  - name: Disquietude
+    slug: null
+  - name: Petofiles
+    slug: null
+  - name: Dristan
+    slug: null
+  - name: Robots Make Mistakes
+    slug: null
+- name: Mike Yardley
+  id: discogs:1882479
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tyler Petito
+  id: discogs:2223231
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Monikers
+    slug: null
+  - name: Skycraft
+    slug: null
+- name: Rick Barnocky
+  id: discogs:4195132
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jon Kraft
+  id: discogs:1031362
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Metatone
+    slug: null
+  - name: Lorna Kay's One Night Stand
+    slug: null
+- name: Jason Shuster
+  id: discogs:1271733
+  status: former
+  roles:
+  - drums
+  - synthesizer
+  years: null
+  also:
+  - name: Averkiou
+    slug: null
+  - name: Post Teens
+    slug: null
+  - name: Perfect Strangers
+    slug: null
+- name: Geannie Friedman
+  id: discogs:4195133
+  status: former
+  roles:
+  - bass
+  - keyboards
+  - vocals
+  years: null
+  also:
+  - name: Saving Twilight
+    slug: null
+  - name: Semihelix
+    slug: null
+- name: James Callaghan
+  id: discogs:10955318
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: J.B. Guericague
+  id: discogs:10955330
+  status: former
+  roles:
+  - guitar
+  - violin
+  years: null
+  also: []
+connected:
+- name: Reversal of Man
+  slug: reversal-of-man
+  via:
+  - Jasen Weitekamp
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2846830-Kite-Flying-Society-2
+- label: Bandcamp
+  url: https://kiteflyingsociety.bandcamp.com

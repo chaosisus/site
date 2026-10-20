@@ -1,0 +1,275 @@
+name: Swing Kids
+slug: swing-kids
+aka: []
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 1994
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1994
+  - 1997
+- - 1998
+  - 1998
+- - 2009
+  - 2009
+- - 2011
+  - 2011
+- - 2025
+  - null
+description: Swing Kids is a screamo band from San Diego, California, during the mid-1990s. They were foundational to the San Diego hardcore punk scene of the 1990s. The two EPs they released during their initial run were some of the very first records to be put out by Three One G.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Swing_Kids_%28band%29
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/186b483b82d148aa8a5321bf1aa296df.jpg
+  width: 1024
+  height: 767
+  page: https://www.last.fm/music/Swing+Kids
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://swingkids.bandcamp.com
+releases:
+- title: Swing Kids
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/92ceb210-9ec7-40e9-8548-bc4f9a59f9e3/13318242630-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=76gcXv5IZiI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 76gcXv5IZiI
+  source: https://musicbrainz.org/release-group/5db35e7e-7bb9-4b41-8ad5-039059ffcde4
+  with_links: []
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Spanakorzo
+  - Fly By Wire
+  cover:
+    url: https://f4.bcbits.com/img/a0068728910_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swingkids.bandcamp.com/album/split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4176399929
+      track: 3451957490
+  source: https://swingkids.bandcamp.com/album/split-ep
+  with_links:
+  - name: Spanakorzo
+    slug: null
+  - name: Fly By Wire
+    slug: null
+live:
+- title: Swing kids live at Ieper festival 1996 full show
+  url: https://www.youtube.com/watch?v=ty35ewk-JbI
+  channel: Roel Brals
+  kind: full_set
+  year: 1996
+  seconds: 1736
+  views: 16561
+  embed:
+    type: youtube
+    video: ty35ewk-JbI
+- title: Swing Kids Live at All Rise Fest, Berkeley, CA 5/3/2025
+  url: https://www.youtube.com/watch?v=xrgvEVMIvXg
+  channel: BayAreaPunkShows
+  kind: full_set
+  year: 2025
+  seconds: 1713
+  views: 3691
+  embed:
+    type: youtube
+    video: xrgvEVMIvXg
+- title: Swing Kids - Bremen 1996 [full show]
+  url: https://www.youtube.com/watch?v=QeXhqYtdTsw
+  channel: unARTigNYC
+  kind: full_set
+  year: 1996
+  seconds: 1476
+  views: 4838
+  embed:
+    type: youtube
+    video: QeXhqYtdTsw
+- title: Swing Kids live in Berkeley at All Rise Fest 5/3/25
+  url: https://www.youtube.com/watch?v=_kec_TVW1g8
+  channel: Jam the controls!
+  kind: full_set
+  year: 2025
+  seconds: 1709
+  views: 683
+  embed:
+    type: youtube
+    video: _kec_TVW1g8
+- title: SWING KIDS  (Hardcore Band)  [Live]
+  url: https://www.youtube.com/watch?v=IsYaTV6ztWI
+  channel: TKC PUNX
+  kind: full_set
+  year: 2018
+  seconds: 843
+  views: 1283
+  embed:
+    type: youtube
+    video: IsYaTV6ztWI
+- title: Swing Kids live at the Lodge Room - Los Angeles, CA 5/5/25
+  url: https://www.youtube.com/watch?v=da1xyUiadt0
+  channel: threeonegrecords
+  kind: full_set
+  year: 2025
+  seconds: 2079
+  views: 304
+  embed:
+    type: youtube
+    video: da1xyUiadt0
+members:
+- name: Justin Pearson
+  id: discogs:696365
+  status: current
+  roles:
+  - vocals
+  years: 1994–1997, 1998, 2009, 2011, 2025–present
+  also:
+  - name: The Locust
+    slug: null
+  - name: Struggle
+    slug: null
+  - name: Holy Molar
+    slug: null
+  - name: Some Girls
+    slug: null
+  - name: Head Wound City
+    slug: null
+  - name: Ground Unicorn Horn
+    slug: null
+  - name: All Leather
+    slug: null
+  - name: The Crimson Curse
+    slug: null
+  - name: Leg Lifters
+    slug: null
+  - name: Retox
+    slug: null
+  - name: Anal Trump
+    slug: null
+  - name: Dead Cross
+    slug: null
+- name: John Brady
+  id: discogs:1093245
+  status: current
+  roles:
+  - bass
+  years: 1994–1997, 1998, 2009, 2011, 2025–present
+  also:
+  - name: Sweep The Leg Johnny
+    slug: null
+  - name: Spanakorzo
+    slug: null
+  - name: ZZZZ
+    slug: null
+- name: Jose Palafox
+  id: discogs:684388
+  status: current
+  roles:
+  - drums
+  years: 1994–1997, 1998, 2009, 2011, 2025–present
+  also:
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: Struggle
+    slug: null
+  - name: Manumission
+    slug: null
+  - name: Bread and Circuits
+    slug: null
+  - name: Baader Brains
+    slug: null
+  - name: ++++
+    slug: null
+  - name: Brain Tourniquet
+    slug: null
+- name: Jimmy LaValle
+  id: discogs:360159
+  status: current
+  roles:
+  - guitar
+  years: 1997, 1998, 2009, 2011, 2025–present
+  also:
+  - name: Guyver-One
+    slug: guyver-one
+  - name: Tristeza
+    slug: null
+  - name: The Locust
+    slug: null
+  - name: GoGoGo Airheart
+    slug: null
+  - name: The Crimson Curse
+    slug: null
+- name: Nathan Joyner
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: 2011, 2025–present
+  also: []
+- name: Michelle Maskovich
+  id: null
+  status: former
+  roles:
+  - bass
+  years: '1994'
+  also: []
+- name: Eric Allen
+  id: discogs:793737
+  status: former
+  roles:
+  - guitar
+  years: 1994–1997
+  also:
+  - name: Unbroken
+    slug: null
+  - name: Struggle
+    slug: null
+  - name: Smooth Man Automatic
+    slug: null
+connected:
+- name: Guyver-One
+  slug: guyver-one
+  via:
+  - Jimmy LaValle
+- name: Yaphet Kotto
+  slug: yaphet-kotto
+  via:
+  - Jose Palafox
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/604aba0b-6986-4a7a-9049-ea256886a702
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Swing_Kids_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Swing+Kids
+- label: Discogs
+  url: https://www.discogs.com/artist/313198-Swing-Kids-2
+- label: Bandcamp
+  url: https://swingkids.bandcamp.com

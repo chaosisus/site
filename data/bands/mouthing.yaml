@@ -1,0 +1,110 @@
+name: Mouthing
+slug: mouthing
+aka:
+- MOUTHING
+genres:
+- emoviolence
+- screamo
+tags:
+- noise
+country: United States
+country_code: US
+city: Houston
+region: Texas
+geo:
+  lat: 29.7633
+  lon: -95.3633
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Mouthing (2020)'
+periods: null
+description: Loud noisy experimental mess from Houston
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mouthing/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0030681540_10.jpg
+  width: 750
+  height: 954
+  page: https://mouthing.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mouthing.bandcamp.com
+releases:
+- title: Mouthing
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0023486190_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/mouthing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 679359465
+      track: 169031364
+  source: https://zegemabeachrecords.bandcamp.com/album/mouthing
+  with_links: []
+live:
+- title: Mouthing LIVE @ ZBR Fest ‘23 (5/6/2023) [ALMOST FULL SET]
+  url: https://www.youtube.com/watch?v=bqRD1MpWnS4
+  channel: InTheEyes
+  kind: full_set
+  year: 2023
+  seconds: 620
+  views: 799
+  embed:
+    type: youtube
+    video: bqRD1MpWnS4
+- title: MOUTHING - ZBR Fest 2023
+  url: https://www.youtube.com/watch?v=WATgiaGzrWM
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2023
+  seconds: 158
+  views: 171
+  embed:
+    type: youtube
+    video: WATgiaGzrWM
+members:
+- name: Mai
+  id: null
+  status: current
+  roles:
+  - vocals
+  - noise
+  years: null
+  also: []
+- name: Ryan
+  id: null
+  status: current
+  roles:
+  - guitar
+  - drums
+  - bass
+  years: null
+  also: []
+- name: Bradley
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/88332c40-345b-4e08-bc5a-9be16f093fe1
+- label: Last.fm
+  url: https://www.last.fm/music/Mouthing
+- label: Discogs
+  url: https://www.discogs.com/artist/8257918-Mouthing
+- label: Bandcamp
+  url: https://mouthing.bandcamp.com

@@ -1,0 +1,50 @@
+name: Caverns
+slug: caverns
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: the masses march through the flood (2019)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://cavernsatl.bandcamp.com
+releases:
+- title: the masses march through the flood
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2178761064_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cavernsatl.bandcamp.com/album/the-masses-march-through-the-flood
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1747117509
+      track: 1246467948
+  source: https://cavernsatl.bandcamp.com/album/the-masses-march-through-the-flood
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://cavernsatl.bandcamp.com

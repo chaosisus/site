@@ -1,0 +1,142 @@
+name: dagerman.
+slug: dagerman
+aka:
+- DAGERMAN
+- DAGERMAN.
+- Dagerman
+- Dagerman.
+- dagerman
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Italy
+country_code: IT
+city: Milan
+region: null
+geo:
+  lat: 45.4643
+  lon: 9.1895
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: "Screamo Post-HC // est. 2024 // North Italy // Ⓐ. \U0001D62D\U0001D62A\U0001D627\U0001D626 \U0001D62A\U0001D62F \U0001D624\U0001D622\U0001D631\U0001D62A\U0001D635\U0001D622\U0001D62D\U0001D62A\U0001D634\U0001D62E \U0001D62A\U0001D634 \U0001D622\U0001D62F \U0001D626\U0001D637\U0001D626\U0001D633\U0001D62D\U0001D622\U0001D634\U0001D635\U0001D62A\U0001D62F\U0001D628 \U0001D634\U0001D636\U0001D62E \U0001D630\U0001D627 \U0001D635\U0001D633\U0001D622\U0001D628\U0001D626\U0001D625\U0001D62A\U0001D626\U0001D634''"
+description_source:
+  label: Bandcamp
+  url: https://dagerman.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6579b41fc721a57e3c58ca5340752d58.jpg
+  width: 1600
+  height: 1200
+  page: https://www.last.fm/music/dagerman.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://dagerman.bandcamp.com
+releases:
+- title: tragedie | VIVERE
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1221718118_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/tragedie-vivere
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1357784209
+      track: 1481904401
+  source: https://zzdiy.bandcamp.com/album/tragedie-vivere
+  with_links: []
+- title: Di fronte a noi il nulla
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1110829642_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr027-di-fronte-a-noi-il-nulla
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4153252671
+      track: 1734066602
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr027-di-fronte-a-noi-il-nulla
+  with_links: []
+live:
+- title: DAGERMAN. - full set live @ SOS Fornace - Milan (IT), 01/24/2025 [4K]
+  url: https://www.youtube.com/watch?v=177-NHo0JB8
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2025
+  seconds: 1797
+  views: 691
+  embed:
+    type: youtube
+    video: 177-NHo0JB8
+- title: DAGERMAN. - full set @ COX18 - Milan (IT), 03/22/2026 [4K]
+  url: https://www.youtube.com/watch?v=Q1-ZyQ2XTtM
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2026
+  seconds: 1745
+  views: 162
+  embed:
+    type: youtube
+    video: Q1-ZyQ2XTtM
+members:
+- name: Pelle
+  id: discogs:3294134
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Zona D'Ombra
+    slug: null
+- name: Matteo Grisi
+  id: discogs:15930612
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Bruna
+  id: discogs:18129915
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Piotr
+  id: discogs:18129918
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ricky
+  id: discogs:18129921
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/dagerman.
+- label: Discogs
+  url: https://www.discogs.com/artist/15930609-Dagerman
+- label: Bandcamp
+  url: https://dagerman.bandcamp.com

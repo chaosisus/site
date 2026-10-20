@@ -1,0 +1,95 @@
+name: Cueva Ventana
+slug: cueva-ventana
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Houston
+region: Texas
+geo:
+  lat: 29.7633
+  lon: -95.3633
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo/post-hardcore from HTX
+description_source:
+  label: Bandcamp
+  url: https://cuevaventana.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0046033374_10.jpg
+  width: 910
+  height: 1200
+  page: https://cuevaventana.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://cuevaventana.bandcamp.com
+releases:
+- title: Tenderness Falls on Deaf Ears
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1748269783_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cuevaventana.bandcamp.com/album/tenderness-falls-on-deaf-ears
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 471955458
+      track: 24544614
+  source: https://cuevaventana.bandcamp.com/album/tenderness-falls-on-deaf-ears
+  with_links: []
+live:
+- title: Cueva ventana at the white swan 2/1/25
+  url: https://www.youtube.com/watch?v=BzeojFbexHw
+  channel: videosintheattic
+  kind: full_set
+  year: 2025
+  seconds: 987
+  views: 119
+  embed:
+    type: youtube
+    video: BzeojFbexHw
+members:
+- name: Emmanuel Duran-Alvarez
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Joshua Ratzlaff
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Andre Hernandez
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e90db34f-ad7b-4db7-9740-292fc93e9820
+- label: Last.fm
+  url: https://www.last.fm/music/Cueva+Ventana
+- label: Bandcamp
+  url: https://cuevaventana.bandcamp.com

@@ -1,0 +1,132 @@
+name: Altair
+slug: altair
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Siempre Habrá Luces en Otro Lugar (2022)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bcf75ba7496763332b9be38c20b0b964.jpg
+  width: 1000
+  height: 1000
+  page: https://www.last.fm/music/Altair/+images/bcf75ba7496763332b9be38c20b0b964
+  credit: Last.fm user jaimet0me
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://somosaltair.bandcamp.com
+releases:
+- title: I
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1147469097_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://somosaltair.bandcamp.com/album/i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3686947318
+      track: 1537249716
+  source: https://somosaltair.bandcamp.com/album/i
+  with_links: []
+- title: La herida renace en tus manos
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3809507820_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://somosaltair.bandcamp.com/album/la-herida-renace-en-tus-manos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2625013465
+      track: 3591659217
+  source: https://somosaltair.bandcamp.com/album/la-herida-renace-en-tus-manos
+  with_links: []
+- title: Nuestro enemigo
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3554299544_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/nuestro-enemigo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2138277512
+      track: 1354490866
+  source: https://zzdiy.bandcamp.com/album/nuestro-enemigo
+  with_links: []
+- title: Siempre Habrá Luces en Otro Lugar
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0683372610_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pundonorrecords.bandcamp.com/album/pun50-altair-siempre-habr-luces-en-otro-lugar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2523287551
+      track: 133053865
+  source: https://pundonorrecords.bandcamp.com/album/pun50-altair-siempre-habr-luces-en-otro-lugar
+  with_links: []
+live:
+- title: ALTAIR - HAND 2 PAW FEST
+  url: https://www.youtube.com/watch?v=wOxRY92umM0
+  channel: Altair
+  kind: full_set
+  year: 2021
+  seconds: 1387
+  views: 1067
+  embed:
+    type: youtube
+    video: wOxRY92umM0
+members:
+- name: Jaime Acosta
+  id: discogs:7928815
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Viva Belgrado
+    slug: null
+  - name: Aiko El Grupo
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/8015506-Altair-20
+- label: Bandcamp
+  url: https://somosaltair.bandcamp.com

@@ -1,0 +1,92 @@
+name: Free Medical Fantasy
+slug: free-medical-fantasy
+aka: []
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Beaune
+region: null
+geo:
+  lat: 47.0241
+  lon: 4.8389
+formed: 2005
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2010
+description: FMF was a french screamo band from Burgundy and active between 2005 and 2010.
+description_source:
+  label: Bandcamp
+  url: https://freemedicalfantasy.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c949980a4e274dcab50998e667525375.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/free+medical+fantasy
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://freemedicalfantasy.bandcamp.com
+releases:
+- title: Noir
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0913836039_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freemedicalfantasy.bandcamp.com/album/noir
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4056696551
+      track: 2791763981
+  source: https://freemedicalfantasy.bandcamp.com/album/noir
+  with_links: []
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Blackdays Architecture
+  cover:
+    url: https://f4.bcbits.com/img/a4252464062_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freemedicalfantasy.bandcamp.com/album/split-with-blackdays-architecture
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1534226565
+      track: 2698177558
+  source: https://freemedicalfantasy.bandcamp.com/album/split-with-blackdays-architecture
+  with_links:
+  - name: Blackdays Architecture
+    slug: null
+live: []
+members:
+- name: Alban Vieille
+  id: discogs:5410692
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Pelle
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/free+medical+fantasy
+- label: Discogs
+  url: https://www.discogs.com/artist/5712087-Free-Medical-Fantasy
+- label: Bandcamp
+  url: https://freemedicalfantasy.bandcamp.com

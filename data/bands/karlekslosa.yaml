@@ -1,0 +1,87 @@
+name: kärlekslösa
+slug: karlekslosa
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- blackened
+country: Finland
+country_code: FI
+city: Helsinki
+region: null
+geo:
+  lat: 60.1695
+  lon: 24.9354
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2024)'
+periods: null
+description: screamo quartet from helsinki, finland.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/k%C3%A4rleksl%C3%B6sa/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/193801a7e634399d976ccdedf6c0cf1e.jpg
+  width: 1440
+  height: 960
+  page: https://www.last.fm/music/k%C3%A4rleksl%C3%B6sa
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://karlekslosa.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Hauraus
+  cover:
+    url: https://f4.bcbits.com/img/a2696333989_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://karlekslosa.bandcamp.com/album/split-with-hauraus-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1343390243
+      track: 3863523701
+  source: https://karlekslosa.bandcamp.com/album/split-with-hauraus-2
+  with_links:
+  - name: Hauraus
+    slug: hauraus
+live: []
+members:
+- name: maria
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: riku
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: konsta
+  id: null
+  status: current
+  roles:
+  - bass
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/k%C3%A4rleksl%C3%B6sa
+- label: Bandcamp
+  url: https://karlekslosa.bandcamp.com

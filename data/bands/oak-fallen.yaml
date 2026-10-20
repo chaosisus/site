@@ -1,0 +1,159 @@
+name: oak, fallen
+slug: oak-fallen
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Boston
+region: Massachusetts
+geo:
+  lat: 42.3584
+  lon: -71.0598
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: screamo from boston, ma
+description_source:
+  label: Bandcamp
+  url: https://oak-fallen.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2845b9e9741ad8bf84b7bf72a928883e.jpg
+  width: 769
+  height: 577
+  page: https://www.last.fm/music/oak%2C+fallen
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://oak-fallen.bandcamp.com
+releases:
+- title: oak, fallen
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1928829835_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oak-fallen.bandcamp.com/album/oak-fallen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 402157308
+      track: 3432414549
+  source: https://oak-fallen.bandcamp.com/album/oak-fallen
+  with_links: []
+- title: cyclic
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1637307289_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oak-fallen.bandcamp.com/album/cyclic
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2802522887
+      track: 1459628715
+  source: https://oak-fallen.bandcamp.com/album/cyclic
+  with_links: []
+- title: breath
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0516432527_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oak-fallen.bandcamp.com/album/breath
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3044527916
+      track: 3338309088
+  source: https://oak-fallen.bandcamp.com/album/breath
+  with_links: []
+- title: daphne
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0970433223_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oak-fallen.bandcamp.com/album/daphne
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 258955458
+      track: 4173881733
+  source: https://oak-fallen.bandcamp.com/album/daphne
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Fracture Type
+  cover:
+    url: https://f4.bcbits.com/img/a0620583818_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oak-fallen.bandcamp.com/album/split-with-fracture-type
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 561761376
+      track: 1771315611
+  source: https://oak-fallen.bandcamp.com/album/split-with-fracture-type
+  with_links:
+  - name: Fracture Type
+    slug: null
+live: []
+members:
+- name: anthony piraino
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: mike lipari
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: manny roman
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: tristan garwood
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/oak%2C+fallen
+- label: Bandcamp
+  url: https://oak-fallen.bandcamp.com

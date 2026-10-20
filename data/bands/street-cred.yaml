@@ -1,0 +1,65 @@
+name: Street Cred.
+slug: street-cred
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Oregon
+geo: null
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: You were never as accepted as you though you were (2016)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://streetcred.bandcamp.com
+releases:
+- title: You were never as accepted as you though you were
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1490980809_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://streetcred.bandcamp.com/album/you-were-never-as-accepted-as-you-though-you-were
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 414836423
+      track: 1057488332
+  source: https://streetcred.bandcamp.com/album/you-were-never-as-accepted-as-you-though-you-were
+  with_links: []
+live: []
+members:
+- name: Jacob
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Eric
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Street+Cred.
+- label: Bandcamp
+  url: https://streetcred.bandcamp.com

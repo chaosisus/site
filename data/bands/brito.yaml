@@ -1,0 +1,109 @@
+name: BRITO
+slug: brito
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Netherlands
+country_code: NL
+city: Groningen
+region: null
+geo:
+  lat: 53.2192
+  lon: 6.5667
+formed: 2006
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: 'Brito (pronounce: Breetow) is a noise/hardcore trio from Groningen, The Netherlands. The band was formed in 2006 by Pascal and Ariën.'
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Brito/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/db01a751205f40898d795b765f3bc54c.jpg
+  width: 592
+  height: 390
+  page: https://www.last.fm/music/Brito
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1585924-Brito-2
+releases:
+- title: This Wave Is Only For The Good-Hearted
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/XdhiVBjG0HukijSGNVIeVn6QvOBfGC3jMFVbdgvnZes/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDky/NjktMTY2MDIwNjE1/MC01MTAyLmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=p7hR5y-OZN8
+    platform: youtube
+    embed:
+      type: youtube
+      video: p7hR5y-OZN8
+  source: https://www.discogs.com/release/1949269-Brito-2-This-Wave-Is-Only-For-The-Good-Hearted
+  with_links: []
+- title: Drama
+  type: split
+  year: 2012
+  with:
+  - Grinding Halt
+  cover:
+    url: https://i.discogs.com/FWjpV8WlhRgzd0Hf7l4AkszjsxCw6IPtHI-UtwSO25s/rs:fit/g:sm/q:90/h:300/w:296/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NjEw/MjQtMTM3Nzc2Mjcx/NS0yNDM5LmpwZWc.jpeg
+    width: 296
+    height: 300
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_k8wCG1geaViLZjHc5oDic2NgJLlWadHnA
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_k8wCG1geaViLZjHc5oDic2NgJLlWadHnA
+  source: https://www.discogs.com/master/911837-Brito-2-Grinding-Halt-2-Drama
+  with_links:
+  - name: Grinding Halt
+    slug: grinding-halt
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Mouse Ear
+  cover:
+    url: https://i.discogs.com/1K0diFrQ34zGv5Hjm6dRx6LNU33NUxN2-gd6yIf9vss/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MDQ2/MTktMTQwMzEyODc2/NC02MzUzLmpwZWc.jpeg
+    width: 500
+    height: 493
+  listen: null
+  source: https://www.discogs.com/release/5804619-Brito-2-Mouse-Ear-Brito-Mouse-Ear
+  with_links:
+  - name: Mouse Ear
+    slug: null
+live: []
+members:
+- name: Ariën Siertsema
+  id: discogs:12522340
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: AttackRobotAttack
+    slug: attackrobotattack
+  - name: We Are The Harvest
+    slug: null
+connected:
+- name: AttackRobotAttack
+  slug: attackrobotattack
+  via:
+  - Ariën Siertsema
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Brito
+- label: Discogs
+  url: https://www.discogs.com/artist/1585924-Brito-2

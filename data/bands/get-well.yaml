@@ -1,0 +1,50 @@
+name: Get well
+slug: get-well
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Palmdale
+region: California
+geo:
+  lat: 34.5794
+  lon: -118.1165
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://getwellca.bandcamp.com
+releases:
+- title: Somewhere in Between
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2506009236_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://getwellca.bandcamp.com/album/somewhere-in-between
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 322133718
+      track: 2704179540
+  source: https://getwellca.bandcamp.com/album/somewhere-in-between
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://getwellca.bandcamp.com

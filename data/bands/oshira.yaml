@@ -1,0 +1,58 @@
+name: Oshira
+slug: oshira
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- sludge
+country: Mexico
+country_code: MX
+city: Mexico City
+region: null
+geo:
+  lat: 19.4285
+  lon: -99.1277
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0039891486_10.jpg
+  width: 796
+  height: 1200
+  page: https://oshira.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://oshira.bandcamp.com
+releases:
+- title: Vorágine
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2691918270_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oshira.bandcamp.com/album/vor-gine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 749502210
+      track: 1636186828
+  source: https://oshira.bandcamp.com/album/vor-gine
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Oshira
+- label: Bandcamp
+  url: https://oshira.bandcamp.com

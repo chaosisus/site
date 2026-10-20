@@ -1,0 +1,101 @@
+name: Deshielo
+slug: deshielo
+aka:
+- deshielo
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Post-hardcore / Emo / Screamo band from Berlin, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17648382-Deshielo-2
+photo:
+  url: https://f4.bcbits.com/img/0033151380_10.jpg
+  width: 1200
+  height: 804
+  page: https://deshielobln.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://deshielobln.bandcamp.com
+releases:
+- title: misericordia
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3320854373_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deshielobln.bandcamp.com/album/misericordia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2843670984
+      track: 3481846424
+  source: https://deshielobln.bandcamp.com/album/misericordia
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Older Friends
+  cover:
+    url: https://f4.bcbits.com/img/a4167987230_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deshielobln.bandcamp.com/album/deshielo-older-friends-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 785375265
+      track: 3064505679
+  source: https://deshielobln.bandcamp.com/album/deshielo-older-friends-split-ep
+  with_links:
+  - name: Older Friends
+    slug: older-friends
+- title: spontaneity vs. conscious action
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0131918630_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erichfriedrecords.bandcamp.com/album/spontaneity-vs-conscious-action
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2416245345
+      track: 413668179
+  source: https://erichfriedrecords.bandcamp.com/album/spontaneity-vs-conscious-action
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Deshielo
+- label: Discogs
+  url: https://www.discogs.com/artist/17648382-Deshielo-2
+- label: Bandcamp
+  url: https://deshielobln.bandcamp.com

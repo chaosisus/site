@@ -1,0 +1,173 @@
+name: Enta
+slug: enta
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Champaign
+region: Illinois
+geo:
+  lat: 40.1164
+  lon: -88.2434
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2014)'
+periods: null
+description: Enta are a Midwestern atmospheric screamo band that formed in the winter of 2011/12 and are made up of sounds similar to a mixture of Raein, City of Caterpillar, Envy, and PBTT.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/enta/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ed785cf8170e4792b013aa85b4581593.jpg
+  width: 960
+  height: 633
+  page: https://www.last.fm/music/enta/+images/ed785cf8170e4792b013aa85b4581593
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://enta.bandcamp.com
+releases:
+- title: Hello World
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1562497573_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://enta.bandcamp.com/album/hello-world-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3715652091
+      track: 3455599776
+  source: https://enta.bandcamp.com/album/hello-world-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Strangers Now
+  cover:
+    url: https://f4.bcbits.com/img/a1942709920_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://enta.bandcamp.com/album/strangers-now-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4093984000
+      track: 61027902
+  source: https://enta.bandcamp.com/album/strangers-now-split
+  with_links:
+  - name: Strangers Now
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Anodes
+  cover:
+    url: https://f4.bcbits.com/img/a3905178182_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://enta.bandcamp.com/album/anodes-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 278612528
+      track: 4184268071
+  source: https://enta.bandcamp.com/album/anodes-split-2
+  with_links:
+  - name: Anodes
+    slug: anodes
+live:
+- title: Enta - Full set @ Thee Death Tower - 5/18
+  url: https://www.youtube.com/watch?v=05SOfmNiC18
+  channel: Skeletal Lightning
+  kind: full_set
+  year: 2014
+  seconds: 2005
+  views: 252
+  embed:
+    type: youtube
+    video: 05SOfmNiC18
+- title: Enta (Full Set)
+  url: https://www.youtube.com/watch?v=ZvZARev3lJg
+  channel: Error Records
+  kind: full_set
+  year: 2014
+  seconds: 1805
+  views: 182
+  embed:
+    type: youtube
+    video: ZvZARev3lJg
+members:
+- name: Nick Brannock
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: The Diamond Stretch
+    slug: the-diamond-stretch
+- name: Daniel Lee
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Sean Hermann
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Andrew Pritchard
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Diamond Stretch
+    slug: the-diamond-stretch
+- name: Andy Manaster
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Nelson Cowan
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: The Diamond Stretch
+  slug: the-diamond-stretch
+  via:
+  - Nick Brannock
+  - Andrew Pritchard
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/enta
+- label: Bandcamp
+  url: https://enta.bandcamp.com

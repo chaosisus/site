@@ -1,0 +1,144 @@
+name: Uwaga
+slug: uwaga
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: France
+country_code: FR
+city: Strasbourg
+region: null
+geo:
+  lat: 48.5839
+  lon: 7.7455
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Fin de siècle (2017)'
+periods: null
+description: Emo violence outfit from Strasbourg, France.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5289886-Uwaga
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5cb57d455a84ab63c134d7bf9cf8c90b.jpg
+  width: 640
+  height: 640
+  page: https://www.last.fm/music/Uwaga
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://uwagastrsbrg.bandcamp.com
+releases:
+- title: A peine
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0202126847_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uwagastrsbrg.bandcamp.com/album/a-peine-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1828432551
+      track: 3075149875
+  source: https://uwagastrsbrg.bandcamp.com/album/a-peine-ep
+  with_links: []
+- title: Fin de siècle
+  type: split
+  year: 2017
+  with:
+  - WuZeTian
+  cover:
+    url: https://f4.bcbits.com/img/a2292265480_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uwagastrsbrg.bandcamp.com/album/fin-de-si-cle-split-w-wuzetian
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1208689865
+      track: 1501419085
+  source: https://uwagastrsbrg.bandcamp.com/album/fin-de-si-cle-split-w-wuzetian
+  with_links:
+  - name: WuZeTian
+    slug: null
+live: []
+members:
+- name: President Bongo
+  id: discogs:353489
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Gluteus Maximus
+    slug: null
+  - name: Local Product
+    slug: null
+  - name: Rangifer Tarandus
+    slug: null
+- name: Þorsteinn Einarsson
+  id: discogs:1414237
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Hjálmar
+    slug: null
+  - name: Pikknikk
+    slug: null
+  - name: Uniimog
+    slug: null
+  - name: Skuggasveinar
+    slug: null
+- name: Thibaut
+  id: discogs:6369230
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Vincent
+  id: discogs:6369231
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nicolas
+  id: discogs:6369233
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Marc
+  id: discogs:6369238
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Gaël
+  id: discogs:6369239
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Uwaga
+- label: Discogs
+  url: https://www.discogs.com/artist/5289886-Uwaga
+- label: Bandcamp
+  url: https://uwagastrsbrg.bandcamp.com

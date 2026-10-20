@@ -1,0 +1,153 @@
+name: Mondrary
+slug: mondrary
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2023
+formed_basis: source
+ended: 2026
+status: inactive
+status_basis: source
+periods:
+- - 2023
+  - 2026
+description: Mondrary was a screamo/mathcore band from Harford County, MD, active from 2023 to 2026.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16805383-Mondrary
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/36609158694f3709f0b68a2da7ec9d3a.jpg
+  width: 1487
+  height: 991
+  page: https://www.last.fm/music/Mondrary
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mondrary.bandcamp.com
+releases:
+- title: '...and the trees fell quiet'
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2883149532_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mondrary.bandcamp.com/album/and-the-trees-fell-quiet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1181273921
+      track: 2026348288
+  source: https://mondrary.bandcamp.com/album/and-the-trees-fell-quiet
+  with_links: []
+- title: No Better Than Man
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3435218282_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vamonosrecords.bandcamp.com/album/no-better-than-man
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 447271328
+      track: 680499591
+  source: https://vamonosrecords.bandcamp.com/album/no-better-than-man
+  with_links: []
+live:
+- title: Mondrary - Live at Washington D.C [FULL SET | 7/29/25]
+  url: https://www.youtube.com/watch?v=F4pGGcd5k64
+  channel: gloss
+  kind: full_set
+  year: 2025
+  seconds: 1589
+  views: 1045
+  embed:
+    type: youtube
+    video: F4pGGcd5k64
+- title: Mondrary - Live at 618, 7/29/25
+  url: https://www.youtube.com/watch?v=3gP1kxD5nRY
+  channel: bhf camcorder
+  kind: full_set
+  year: 2025
+  seconds: 1603
+  views: 115
+  embed:
+    type: youtube
+    video: 3gP1kxD5nRY
+- title: Mondrary - Live at Field Fatality [Eastern Shore, MD] (09/20/2025)
+  url: https://www.youtube.com/watch?v=I7WeLJlS53Q
+  channel: brokenheartsbleedbrokendreams
+  kind: full_set
+  year: 2025
+  seconds: 1799
+  views: 102
+  embed:
+    type: youtube
+    video: I7WeLJlS53Q
+members:
+- name: Rehman Wada
+  id: discogs:16956106
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Abraham Ragan
+  id: discogs:16956103
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Noah Mills
+  id: discogs:16956100
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Connor Hargis
+  id: discogs:16958380
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Amaya Nino
+  id: discogs:16956109
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: J Huber
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mondrary
+- label: Discogs
+  url: https://www.discogs.com/artist/16805383-Mondrary
+- label: Bandcamp
+  url: https://mondrary.bandcamp.com

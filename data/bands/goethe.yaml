@@ -1,0 +1,121 @@
+name: Goethe
+slug: goethe
+aka: []
+genres:
+- screamo
+tags: []
+country: Mexico
+country_code: MX
+city: Mexico City
+region: null
+geo:
+  lat: 19.4285
+  lon: -99.1277
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2018
+  - null
+description: Goethe is a band formed in early 2018, combining elements of hardcore, screamo and shoegaze and taking the sound in a direction of catharsis, melancholy and violence in an emotional way. They have shared the stage with bands such as Joliette (MEX), Respire (CAN), Viva Belgrado (ESP), Vientre (COL), Tengil (SWE), Fiesta Bizarra (PER), Cursi No Muere (ARG) and Satón (MEX).
+description_source:
+  label: Bandcamp, translated
+  url: https://goethebandofficial.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0044184777_10.jpg
+  width: 1200
+  height: 675
+  page: https://goethebandofficial.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://goethebandofficial.bandcamp.com
+releases:
+- title: L'hypocrisie des sentiments
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3243209364_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://goethebandofficial.bandcamp.com/album/lhypocrisie-des-sentiments-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2401459992
+      track: 3200824963
+  source: https://goethebandofficial.bandcamp.com/album/lhypocrisie-des-sentiments-ep
+  with_links: []
+- title: GOETHE
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1835700411_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://goethebandofficial.bandcamp.com/album/goethe
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4153018764
+      track: 4123645950
+  source: https://goethebandofficial.bandcamp.com/album/goethe
+  with_links: []
+live:
+- title: Goethe Full Set (live) @Hand2PawFest
+  url: https://www.youtube.com/watch?v=r_dn1j2_yW4
+  channel: Goethe Band
+  kind: full_set
+  year: 2021
+  seconds: 1373
+  views: 881
+  embed:
+    type: youtube
+    video: r_dn1j2_yW4
+members:
+- name: Paul Garcia
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Israel Juarez
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Sebastián Serrato
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Santiago Morett
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jorge Esquivias
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Aldo Zepeda
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://goethebandofficial.bandcamp.com

@@ -1,0 +1,184 @@
+name: Calling Gina Clark
+slug: calling-gina-clark
+aka:
+- CALLING GINA CLARK
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+country: Germany
+country_code: DE
+city: Lubeck
+region: Schleswig-Holstein
+geo:
+  lat: 53.8689
+  lon: 10.6873
+formed: 1999
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2004
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/45930c545a1e44f687c46696be6b1bd5.png
+  width: 468
+  height: 352
+  page: https://www.last.fm/music/Calling+Gina+Clark/+images/45930c545a1e44f687c46696be6b1bd5
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1985468-Calling-Gina-Clark
+releases:
+- title: CallingGinaClark
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/Q9DBagRpElx5kxtSGZF7gR8PTM7ydCD1M_HvUg-ewq0/rs:fit/g:sm/q:90/h:392/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODIz/MjAtMTQ3Nzc2MzI5/Ni0xNzk5LmpwZWc.jpeg
+    width: 600
+    height: 392
+  listen:
+    url: https://www.youtube.com/watch?v=d9wsum_waCo
+    platform: youtube
+    embed:
+      type: youtube
+      video: d9wsum_waCo
+  source: https://www.discogs.com/release/3082320-CallingGinaClark-CallingGinaClark
+  with_links: []
+- title: Bildung Der Erziehung
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/Yvrh4qfA_xSihOwmflWqc02hs4tJAt_lAMurqCMvHW4/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDQ3/MDgtMTQ4NDMzMTMw/My04Mjc5LmpwZWc.jpeg
+    width: 600
+    height: 575
+  listen:
+    url: https://www.youtube.com/watch?v=Z8lNKkGEtMk
+    platform: youtube
+    embed:
+      type: youtube
+      video: Z8lNKkGEtMk
+  source: https://www.discogs.com/master/1171664-Calling-Gina-Clark-Bildung-Der-Erziehung
+  with_links: []
+- title: Break Glass in Case of Emergency
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/xrcldBqry61-vZ-4j9UQTNHLtIZr6xLSxqUexI1NWSw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDQ2/OTgtMTU5OTQwMzQy/Ni05NDI1LmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=A8G16QuoYrY
+    platform: youtube
+    embed:
+      type: youtube
+      video: A8G16QuoYrY
+  source: https://www.discogs.com/master/1218828-Calling-Gina-Clark-Break-Glass-in-Case-of-Emergency
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - DISPENSING OF FALSE HALOS
+  cover:
+    url: https://f4.bcbits.com/img/a2451261309_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/dispensing-of-false-halos-calling-gina-clark-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3610746746
+      track: 768864904
+  source: https://initrecords.bandcamp.com/album/dispensing-of-false-halos-calling-gina-clark-split
+  with_links:
+  - name: DISPENSING OF FALSE HALOS
+    slug: dispensing-of-false-halos
+live:
+- title: Calling Gina Clark - Live in Newcastle
+  url: https://www.youtube.com/watch?v=NXV-V90kPsI
+  channel: Midnight Sun
+  kind: full_set
+  year: 2014
+  seconds: 980
+  views: 413
+  embed:
+    type: youtube
+    video: NXV-V90kPsI
+members:
+- name: Hannes Marks
+  id: discogs:1690576
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: A Fine Boat, That Coffin!
+    slug: a-fine-boat-that-coffin
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+- name: Hendrik Nieter
+  id: discogs:1791002
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: A Fine Boat, That Coffin!
+    slug: a-fine-boat-that-coffin
+  - name: Einermusstot
+    slug: null
+- name: Mirco Rosenbaum
+  id: discogs:2612086
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: A Fine Boat, That Coffin!
+    slug: a-fine-boat-that-coffin
+  - name: Einermusstot
+    slug: null
+  - name: Infested
+    slug: null
+  - name: Solace Beats My Starvation
+    slug: null
+- name: Mike Rösler
+  id: discogs:2612088
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Einermusstot
+    slug: null
+connected:
+- name: A Fine Boat, That Coffin!
+  slug: a-fine-boat-that-coffin
+  via:
+  - Hannes Marks
+  - Hendrik Nieter
+  - Mirco Rosenbaum
+- name: Resurrectionists
+  slug: resurrectionists
+  via:
+  - Hannes Marks
+- name: The Apoplexy Twist Orchestra
+  slug: the-apoplexy-twist-orchestra
+  via:
+  - Hannes Marks
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Calling+Gina+Clark
+- label: Discogs
+  url: https://www.discogs.com/artist/1985468-Calling-Gina-Clark

@@ -1,0 +1,172 @@
+name: A Days Refrain
+slug: a-days-refrain
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: New Brunswick
+region: New Jersey
+geo:
+  lat: 40.4862
+  lon: -74.4518
+formed: 1999
+formed_basis: source
+ended: 2002
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2002
+description: A Days Refrain was a hardcore band from New Brunswick, New Jersey. They were active from 1999 - 2002.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/A+Days+Refrain/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/aa51ad18c3a351ba77d744d427d4235d.jpg
+  width: 770
+  height: 500
+  page: https://www.last.fm/music/A+Days+Refrain
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1015267-A-Days-Refrain
+releases:
+- title: Holding Onto Silence
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/okU7aZx6Y7qrncEKDupO9CiYZYqUp1raqk1Sb5CagX8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjgy/ODMxLTE0OTQ2NDYx/NTItOTg4OS5qcGVn.jpeg
+    width: 600
+    height: 598
+  listen:
+    url: https://www.youtube.com/watch?v=jVBGNXR8qzw
+    platform: youtube
+    embed:
+      type: youtube
+      video: jVBGNXR8qzw
+  source: https://www.discogs.com/release/10282831-A-Days-Refrain-Holding-Onto-Silence
+  with_links: []
+- title: A Days Refrain
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/deSLhBfuBX2aGUj7cEed9rFwxoVGNSl9TLMjj6O5uAA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTY2/MzEtMTU2OTc4MTE3/OS03MjAwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=y4guVWM3xKU
+    platform: youtube
+    embed:
+      type: youtube
+      video: y4guVWM3xKU
+  source: https://www.discogs.com/release/1196631-A-Days-Refrain-A-Days-Refrain
+  with_links: []
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Barstow
+  cover:
+    url: https://i.discogs.com/3a38NuutZmwCOe_sgPr1e4Rd_dkJ03kRz84UkynQXik/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODQ3/NTYtMTY2MjU4NTQz/MS01ODI4LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=V8qIo8bhMLk
+    platform: youtube
+    embed:
+      type: youtube
+      video: V8qIo8bhMLk
+  source: https://www.discogs.com/master/506733-A-Days-Refrain-Barstow-A-Days-Refrain-Barstow
+  with_links:
+  - name: Barstow
+    slug: null
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Neil Perry
+  cover:
+    url: https://i.discogs.com/DpULrBOLpiU7IKNFv9ATOspYiSFQe7ODgBynsxA0pYw/rs:fit/g:sm/q:90/h:510/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTEz/MTItMTQ5MTMyMjU4/My04NDI4LmpwZWc.jpeg
+    width: 600
+    height: 510
+  listen:
+    url: https://www.youtube.com/watch?v=qdJN8aQR9xs
+    platform: youtube
+    embed:
+      type: youtube
+      video: qdJN8aQR9xs
+  source: https://www.discogs.com/master/1719608-A-Days-Refrain-Neil-Perry-2-Split
+  with_links:
+  - name: Neil Perry
+    slug: neil-perry
+live:
+- title: A Days Refrain live in Todd's basement [May 31, 2002]
+  url: https://www.youtube.com/watch?v=u39G1ZifUf8
+  channel: Dave Hofer
+  kind: full_set
+  year: 2002
+  seconds: 1560
+  views: 905
+  embed: null
+members:
+- name: Sean Andrews
+  id: discogs:205986
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Takaru
+    slug: takaru
+  - name: Vacant Position
+    slug: vacant-position
+  - name: lorrrel
+    slug: lorrrel
+  - name: No Dice
+    slug: null
+  - name: Burial Year
+    slug: null
+  - name: Tasharah
+    slug: null
+- name: Salvatore DellAquila
+  id: discogs:3237770
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: LaGrecia
+    slug: null
+- name: Matt Roche
+  id: discogs:4748996
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected:
+- name: lorrrel
+  slug: lorrrel
+  via:
+  - Sean Andrews
+- name: Takaru
+  slug: takaru
+  via:
+  - Sean Andrews
+- name: Vacant Position
+  slug: vacant-position
+  via:
+  - Sean Andrews
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/A+Days+Refrain
+- label: Discogs
+  url: https://www.discogs.com/artist/1015267-A-Days-Refrain

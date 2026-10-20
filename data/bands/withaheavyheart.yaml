@@ -1,0 +1,84 @@
+name: withaheavyheart
+slug: withaheavyheart
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Las Vegas
+region: Nevada
+geo:
+  lat: 36.175
+  lon: -115.1372
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/GDqtd_X4rxo/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=GDqtd_X4rxo
+  credit: 'live: withaheavyheart (Full Set) 7-25-26, Las'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://withaheavyheartband.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Headgore
+  cover:
+    url: https://f4.bcbits.com/img/a4111763533_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://withaheavyheartband.bandcamp.com/album/split-w-headgore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2554323140
+      track: 4145179854
+  source: https://withaheavyheartband.bandcamp.com/album/split-w-headgore
+  with_links:
+  - name: Headgore
+    slug: null
+live:
+- title: withaheavyheart (Full Set) 7-25-26, Las Vegas
+  url: https://www.youtube.com/watch?v=GDqtd_X4rxo
+  channel: sh00kones
+  kind: full_set
+  year: 2026
+  seconds: 1336
+  views: 90
+  embed:
+    type: youtube
+    video: GDqtd_X4rxo
+- title: withaheavyheart (Full Set) 7-15-26, Las Vegas
+  url: https://www.youtube.com/watch?v=4UKfLj8Vlo4
+  channel: sh00kones
+  kind: full_set
+  year: 2026
+  seconds: 1919
+  views: 75
+  embed:
+    type: youtube
+    video: 4UKfLj8Vlo4
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ae397d02-97b1-4dbb-9d9f-4ce3cd5d200b
+- label: Last.fm
+  url: https://www.last.fm/music/withaheavyheart
+- label: Bandcamp
+  url: https://withaheavyheartband.bandcamp.com

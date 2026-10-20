@@ -1,0 +1,101 @@
+name: Anne Hero
+slug: anne-hero
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+- grind
+country: United States
+country_code: US
+city: Hartford
+region: Michigan
+geo:
+  lat: 42.2067
+  lon: -86.1667
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Answer Us If It''s Cancerous (2013)'
+periods: null
+description: Emoviolence band from Hartford, Michigan, USA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4378232-Anne-Hero
+photo: null
+links:
+- label: bandcamp
+  url: https://annehero.bandcamp.com
+releases:
+- title: Answer Us If It's Cancerous
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2613001626_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://annehero.bandcamp.com/album/answer-us-if-its-cancerous
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 866684619
+      track: 2871466903
+  source: https://annehero.bandcamp.com/album/answer-us-if-its-cancerous
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - The Truth About Dreaming
+  cover:
+    url: https://f4.bcbits.com/img/a2003492135_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://annehero.bandcamp.com/album/split-7-w-the-truth-about-dreaming
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3885814334
+      track: 1516239272
+  source: https://annehero.bandcamp.com/album/split-7-w-the-truth-about-dreaming
+  with_links:
+  - name: The Truth About Dreaming
+    slug: the-truth-about-dreaming
+live: []
+members:
+- name: Dylan Houpt
+  id: discogs:6252815
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+  - name: Déraciné
+    slug: deracine
+  - name: The Cambodian Heat
+    slug: null
+  - name: Shrivel Up
+    slug: null
+connected:
+- name: Déraciné
+  slug: deracine
+  via:
+  - Dylan Houpt
+- name: Gas Up Yr Hearse!
+  slug: gas-up-yr-hearse
+  via:
+  - Dylan Houpt
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Anne+Hero
+- label: Discogs
+  url: https://www.discogs.com/artist/4378232-Anne-Hero
+- label: Bandcamp
+  url: https://annehero.bandcamp.com

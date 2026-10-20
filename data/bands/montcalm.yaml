@@ -1,0 +1,129 @@
+name: Montcalm
+slug: montcalm
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New England
+geo: null
+formed: 2002
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2003
+description: Montcalm was a screamo/emo-hardcore band from New England, existing for only two years (2002-2003).
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2016446-Montcalm
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2016446-Montcalm
+releases:
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Deadseraphim
+  cover:
+    url: https://i.discogs.com/cg-yLlF_DTMjrJsFeH7sRv0ZfZOI0Qs-ytDK6U8OffA/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzMy/ODU1LTE2NDY3NzY2/NzktNTQzOC5qcGVn.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=u6YT1JDLuk0
+    platform: youtube
+    embed:
+      type: youtube
+      video: u6YT1JDLuk0
+  source: https://www.discogs.com/master/895216-Deadseraphim-Montcalm-Deadseraphim-Montcalm
+  with_links:
+  - name: Deadseraphim
+    slug: deadseraphim
+- title: Montcalm.
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/iYP1mr1xo4ZjSX3edlsM1j_f1pHp8Fs3-tS1RRkfCA4/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODMz/NDAwLTE2NTM2ODUx/MzktNDkxMy5qcGVn.jpeg
+    width: 600
+    height: 538
+  listen:
+    url: https://www.youtube.com/watch?v=R3JtdojQUsc
+    platform: youtube
+    embed:
+      type: youtube
+      video: R3JtdojQUsc
+  source: https://www.discogs.com/master/3493785-Montcalm-Montcalm
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Kodan Armada
+  cover:
+    url: https://i.discogs.com/6CrMbTlQbLDttgGrA6YSb7czoelguFzIUD-z-lcmrio/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDkx/OTQtMTU0MTEzNDY3/My00MzI1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=SxG0Szue-GU
+    platform: youtube
+    embed:
+      type: youtube
+      video: SxG0Szue-GU
+  source: https://www.discogs.com/master/911573-Kodan-Armada-Montcalm-A-Split-7
+  with_links:
+  - name: Kodan Armada
+    slug: kodan-armada
+live: []
+members:
+- name: Nicholas M
+  id: discogs:108589
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Stephen Pierce
+  id: discogs:1332029
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: The Last Forty Seconds
+    slug: the-last-forty-seconds
+  - name: Aerosols
+    slug: null
+  - name: Kindling
+    slug: null
+  - name: Gold Dust
+    slug: null
+- name: Robbie Rose
+  id: discogs:6839369
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: How To Beat A Dead Horse
+    slug: null
+connected:
+- name: Ampere
+  slug: ampere
+  via:
+  - Stephen Pierce
+- name: The Last Forty Seconds
+  slug: the-last-forty-seconds
+  via:
+  - Stephen Pierce
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Montcalm
+- label: Discogs
+  url: https://www.discogs.com/artist/2016446-Montcalm

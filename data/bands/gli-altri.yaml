@@ -1,0 +1,178 @@
+name: Gli Altri
+slug: gli-altri
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+country: Italy
+country_code: IT
+city: Savona
+region: null
+geo:
+  lat: 44.309
+  lon: 8.4771
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Prati, Ombre, Monoliti (2016)'
+periods: null
+description: Post-Rock/Screamo from Savona, Italy
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Gli+Altri/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0000100242_10.jpg
+  width: 960
+  height: 720
+  page: https://glialtri.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://glialtri.bandcamp.com
+releases:
+- title: INCIPIT
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1171327245_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glialtri.bandcamp.com/album/incipit-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3622958042
+      track: 3734272246
+  source: https://glialtri.bandcamp.com/album/incipit-ep
+  with_links: []
+- title: Fondamenta, Strutture, Argini
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0185407384_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glialtri.bandcamp.com/album/fondamenta-strutture-argini
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3015887342
+      track: 997820744
+  source: https://glialtri.bandcamp.com/album/fondamenta-strutture-argini
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Uragano
+  cover:
+    url: https://f4.bcbits.com/img/a1584839289_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://glialtri.bandcamp.com/album/split-gli-altri-uragano
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2494835236
+      track: 428903851
+  source: https://glialtri.bandcamp.com/album/split-gli-altri-uragano
+  with_links:
+  - name: Uragano
+    slug: uragano
+- title: Prati, Ombre, Monoliti
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3106864054_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vollmer-industries.bandcamp.com/album/prati-ombre-monoliti
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2042660086
+      track: 1181619101
+  source: https://vollmer-industries.bandcamp.com/album/prati-ombre-monoliti
+  with_links: []
+live:
+- title: GLI ALTRI live at Rude Club Savona 7 06 14 - 1/2
+  url: https://www.youtube.com/watch?v=sOrXx31Y3u4
+  channel: Uredda
+  kind: full_set
+  year: 2014
+  seconds: 1130
+  views: 148
+  embed:
+    type: youtube
+    video: sOrXx31Y3u4
+members:
+- name: Andrea Nocco
+  id: discogs:5699650
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: 5Mdr
+    slug: null
+  - name: Beingmoved
+    slug: null
+  - name: Mangiatutto
+    slug: null
+  - name: Nêuvegramme
+    slug: null
+- name: Gabriele Lugaro
+  id: discogs:5731588
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: 5Mdr
+    slug: null
+  - name: Mangiatutto
+    slug: null
+  - name: Nêuvegramme
+    slug: null
+- name: Andrea Avalli
+  id: discogs:5731589
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Lorenzo Colonna
+  id: discogs:5731590
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Manuel Rosso
+  id: discogs:5731591
+  status: current
+  roles:
+  - violin
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Gli+Altri
+- label: Discogs
+  url: https://www.discogs.com/artist/3735651-Gli-Altri
+- label: Bandcamp
+  url: https://glialtri.bandcamp.com

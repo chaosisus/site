@@ -1,0 +1,136 @@
+name: Blue Friend
+slug: blue-friend
+aka: []
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: null
+region: null
+geo: null
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: japanese emo/screamo band.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Blue+Friend/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a78f5147fbc14ca0ccdca205ec5137d5.jpg
+  width: 960
+  height: 639
+  page: https://www.last.fm/music/Blue+Friend
+  credit: Last.fm
+links: []
+releases:
+- title: I Will Be Your Blue Friend
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0907975943_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk066-blue-friend-i-will-be-your-blue-friend-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2297793435
+      track: 367910228
+  source: https://dogknightsproductions.bandcamp.com/album/dk066-blue-friend-i-will-be-your-blue-friend-lp
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - KMKMS
+  cover:
+    url: https://f4.bcbits.com/img/a1626604143_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk079-blue-friend-kmkms-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3122884520
+      track: 338213885
+  source: https://dogknightsproductions.bandcamp.com/album/dk079-blue-friend-kmkms-split-ep
+  with_links:
+  - name: KMKMS
+    slug: kmkms
+- title: Home | Violence
+  type: split
+  year: 2015
+  with:
+  - Home
+  - Violence
+  cover:
+    url: https://f4.bcbits.com/img/a1324643010_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk073-blue-friend-home-violence-7-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1625706924
+      track: 2632407921
+  source: https://dogknightsproductions.bandcamp.com/album/dk073-blue-friend-home-violence-7-ep
+  with_links:
+  - name: Home
+    slug: null
+  - name: Violence
+    slug: null
+live:
+- title: blue friend FULL SET (LAST EVER SHOW 01.02.2016)
+  url: https://www.youtube.com/watch?v=w221rjXRYks
+  channel: getdisowned
+  kind: full_set
+  year: 2016
+  seconds: 2096
+  views: 2646
+  embed:
+    type: youtube
+    video: w221rjXRYks
+- title: blue friend - early demos and live recordings
+  url: https://www.youtube.com/watch?v=jIzlLEvigPc
+  channel: Lil Intro Vert
+  kind: full_set
+  year: 2022
+  seconds: 1154
+  views: 254
+  embed:
+    type: youtube
+    video: jIzlLEvigPc
+- title: blue friend FULL SET @ Warp (05.03.2015)
+  url: https://www.youtube.com/watch?v=64R70gaRaiA
+  channel: getdisowned
+  kind: full_set
+  year: 2015
+  seconds: 1608
+  views: 556
+  embed:
+    type: youtube
+    video: 64R70gaRaiA
+- title: blue friend - nur für dich (LIVE at Alte VHS Bonn)
+  url: https://www.youtube.com/watch?v=FKWfSSPPq14
+  channel: blue friend
+  kind: live_song
+  year: 2025
+  seconds: 192
+  views: 2200
+  embed:
+    type: youtube
+    video: FKWfSSPPq14
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Blue+Friend

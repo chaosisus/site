@@ -1,0 +1,88 @@
+name: morla
+slug: morla
+aka:
+- Morla
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2012
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2015
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/42e792124baa4524c54e6831ae587598.jpg
+  width: 500
+  height: 745
+  page: https://www.last.fm/music/morla
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://morlaparty.bandcamp.com
+releases:
+- title: nur einmal
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3919515430_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morlaparty.bandcamp.com/album/nur-einmal
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2295528447
+      track: 3047773599
+  source: https://morlaparty.bandcamp.com/album/nur-einmal
+  with_links: []
+- title: nach nur einmal
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1834972234_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morlaparty.bandcamp.com/album/nach-nur-einmal
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 838418646
+      track: 2363453780
+  source: https://morlaparty.bandcamp.com/album/nach-nur-einmal
+  with_links: []
+live:
+- title: Morla playing a living room show in Berlin
+  url: https://www.youtube.com/watch?v=WGkncgm352s
+  channel: tooth decay
+  kind: full_set
+  year: 2014
+  seconds: 913
+  views: 245
+  embed:
+    type: youtube
+    video: WGkncgm352s
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f883cc92-d5f4-4b14-9ff1-bd326fd6e0d4
+- label: Last.fm
+  url: https://www.last.fm/music/morla
+- label: Bandcamp
+  url: https://morlaparty.bandcamp.com

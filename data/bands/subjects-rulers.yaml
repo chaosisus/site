@@ -1,0 +1,108 @@
+name: SUBJECTS/RULERS
+slug: subjects-rulers
+aka:
+- Subjects // Rulers
+- Subjects Rulers
+- Subjects/Rulers
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+country: United States
+country_code: US
+city: Nashville
+region: Tennessee
+geo:
+  lat: 36.1659
+  lon: -86.7844
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Subjects Rulers (2015)'
+periods: null
+description: American screamo-hardcore band from Nashville, Tennessee.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5462571-Subjects-Rulers
+photo: null
+links:
+- label: bandcamp
+  url: https://subjectsrulers.bandcamp.com
+releases:
+- title: Subjects Rulers
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1713411101_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/subjects-rulers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2744937071
+      track: 3236512886
+  source: https://ifbrecords.bandcamp.com/album/subjects-rulers
+  with_links: []
+live: []
+members:
+- name: Matt Strickland
+  id: discogs:1735832
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Cease Upon The Capitol
+    slug: cease-upon-the-capitol
+  - name: Dolcim
+    slug: dolcim
+- name: Roy Batts
+  id: discogs:2177038
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Cease Upon The Capitol
+    slug: cease-upon-the-capitol
+  - name: Dolcim
+    slug: dolcim
+  - name: Altar Of Complaints
+    slug: null
+  - name: Sightblinder
+    slug: null
+- name: Justin Frazier
+  id: discogs:2613618
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Dolcim
+    slug: dolcim
+connected:
+- name: Dolcim
+  slug: dolcim
+  via:
+  - Matt Strickland
+  - Justin Frazier
+  - Roy Batts
+- name: Cease Upon The Capitol
+  slug: cease-upon-the-capitol
+  via:
+  - Matt Strickland
+  - Roy Batts
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Subjects%2FRulers
+- label: Discogs
+  url: https://www.discogs.com/artist/5462571-Subjects-Rulers
+- label: Bandcamp
+  url: https://subjectsrulers.bandcamp.com

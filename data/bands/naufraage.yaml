@@ -1,0 +1,103 @@
+name: Naufraage
+slug: naufraage
+aka:
+- NAUFRAAGE
+genres:
+- screamo
+tags:
+- post-metal
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Naufraage’s sound combines the emotional intensity of screamo with the heaviness and atmosphere of post-metal. Their lyrics, in French, convey themes of inner collapse, impermanence and existential weight. They formed in 2024 and in October 2025 they released their debut album Les déferlantes.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/NAUFRAAGE/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042765812_10.jpg
+  width: 960
+  height: 1200
+  page: https://naufraage.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://naufraage.bandcamp.com
+releases:
+- title: Les Déferlantes
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3762277551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://toutdouxrecords.bandcamp.com/album/les-d-ferlantes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3595881223
+      track: 721915431
+  source: https://toutdouxrecords.bandcamp.com/album/les-d-ferlantes
+  with_links: []
+live:
+- title: NAUFRAAGE (FRA) - Live at Le Cirque Électrique, Paris, France 16-07-2025
+  url: https://www.youtube.com/watch?v=nvew2fQqRNw
+  channel: FAYAFEL
+  kind: full_set
+  year: 2025
+  seconds: 1593
+  views: 140
+  embed:
+    type: youtube
+    video: nvew2fQqRNw
+- title: NAUFRAAGE (FRA) - Live at Le Glazart, Paris, France 04-11-2025
+  url: https://www.youtube.com/watch?v=hfwMIEff-mE
+  channel: FAYAFEL
+  kind: full_set
+  year: 2025
+  seconds: 816
+  views: 78
+  embed:
+    type: youtube
+    video: hfwMIEff-mE
+members:
+- name: Sébastien Collet
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Madame de Montespan
+    slug: madame-de-montespan
+- name: Matthieu Pelletier
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Madame de Montespan
+    slug: madame-de-montespan
+connected:
+- name: Madame de Montespan
+  slug: madame-de-montespan
+  via:
+  - Matthieu Pelletier
+  - Sébastien Collet
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/NAUFRAAGE
+- label: Discogs
+  url: https://www.discogs.com/artist/16845397-Naufraage
+- label: Bandcamp
+  url: https://naufraage.bandcamp.com

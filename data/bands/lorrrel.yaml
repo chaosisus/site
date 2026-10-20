@@ -1,0 +1,164 @@
+name: lorrrel
+slug: lorrrel
+aka:
+- Lorrrel
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: San Fransisco
+region: California
+geo:
+  lat: 37.7749
+  lon: -122.4194
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo/hardcore band from San Fransisco/Oakland, CA. Including members of A Days Refrain, Burial Year, Takaru, Matsuri, Hawak, Drowning With Our Anchors, etc.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16515395-lorrrel
+photo:
+  url: https://i.discogs.com/3RJfnbdWt7o7IwOpphY4gdCxJtmVu97N41ijsVmQJKI/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2NTE1/Mzk1LTE3NTUwMzQx/ODMtODM3OS5qcGVn.jpeg
+  width: 400
+  height: 600
+  page: https://www.discogs.com/artist/16515395-lorrrel
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://lorrrel.bandcamp.com
+releases:
+- title: 4 songs
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1982482855_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lorrrel.bandcamp.com/album/4-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1096996355
+      track: 1694051127
+  source: https://lorrrel.bandcamp.com/album/4-songs
+  with_links: []
+- title: 3 songs
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2164129078_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lorrrel.bandcamp.com/album/3-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3760758585
+      track: 306684064
+  source: https://lorrrel.bandcamp.com/album/3-songs
+  with_links: []
+live:
+- title: lorrrel - live at dnl studios 11/2/25
+  url: https://www.youtube.com/watch?v=WyPtFC21nLQ
+  channel: mottington
+  kind: full_set
+  year: 2025
+  seconds: 985
+  views: 171
+  embed:
+    type: youtube
+    video: WyPtFC21nLQ
+members:
+- name: Sean Andrews
+  id: discogs:205986
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: A Days Refrain
+    slug: a-days-refrain
+  - name: Takaru
+    slug: takaru
+  - name: Vacant Position
+    slug: vacant-position
+  - name: No Dice
+    slug: null
+  - name: Burial Year
+    slug: null
+  - name: Tasharah
+    slug: null
+- name: Steve Middlekauff
+  id: discogs:1478533
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Vacant Position
+    slug: vacant-position
+  - name: Saturday Looks Good To Me
+    slug: null
+  - name: Pills
+    slug: null
+  - name: Drowning With Our Anchors
+    slug: null
+  - name: Threatener
+    slug: null
+  - name: -tion
+    slug: null
+  - name: Dreadeye
+    slug: null
+- name: Tomm Nguyen
+  id: discogs:6573796
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Matsuri
+    slug: matsuri
+  - name: Hawak
+    slug: hawak
+connected:
+- name: Vacant Position
+  slug: vacant-position
+  via:
+  - Sean Andrews
+  - Steve Middlekauff
+- name: A Days Refrain
+  slug: a-days-refrain
+  via:
+  - Sean Andrews
+- name: Hawak
+  slug: hawak
+  via:
+  - Tomm Nguyen
+- name: Matsuri
+  slug: matsuri
+  via:
+  - Tomm Nguyen
+- name: Takaru
+  slug: takaru
+  via:
+  - Sean Andrews
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/eb438225-1f2a-404d-bc99-61f18f44b5af
+- label: Last.fm
+  url: https://www.last.fm/music/lorrrel
+- label: Discogs
+  url: https://www.discogs.com/artist/16515395-lorrrel
+- label: Bandcamp
+  url: https://lorrrel.bandcamp.com

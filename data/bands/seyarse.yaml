@@ -1,0 +1,103 @@
+name: Seyarse
+slug: seyarse
+aka:
+- SEYARSE
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- grind
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2002
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2004)'
+periods: null
+description: Seyarse was an emocore band from Chicago. Two of their members played also in a math rock band Piglet.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Seyarse/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4c74b28bef0c4686c61bbc335002cdea.jpg
+  width: 585
+  height: 396
+  page: https://www.last.fm/music/Seyarse
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1964713-Seyarse
+releases:
+- title: Seyarse
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/YlgYHYpm7OEp5Gqatxl8HuBSVR0G0EYipfRh8XH0Iac/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDcx/MzAtMTQyMjk3ODY3/Ni0xNjg1LmpwZWc.jpeg
+    width: 595
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=0NNscY2DMpo
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0NNscY2DMpo
+  source: https://www.discogs.com/master/653022-Seyarse-Seyarse
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - La Mantra De Fhiqria
+  cover:
+    url: https://i.discogs.com/8mtKdjI9PkhwN9YzOPHmUNoX7ejteJxAqtFUuIKNBJc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzA0/MDAtMTcxMDQ0MTg0/Ni00MDU1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=JArDQ-zuhW0
+    platform: youtube
+    embed:
+      type: youtube
+      video: JArDQ-zuhW0
+  source: https://www.discogs.com/master/3455807-La-Mantra-De-Fhiqria-Seyarse-La-Mantra-De-Fhiqria-Seyarse
+  with_links:
+  - name: La Mantra De Fhiqria
+    slug: null
+live: []
+members:
+- name: Asher Weisberg
+  id: discogs:7556805
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Piglet
+    slug: null
+- name: Matt Parrish
+  id: discogs:14399912
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Fuiguirnet
+    slug: null
+  - name: Piglet
+    slug: null
+  - name: Fresh Hell
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Seyarse
+- label: Discogs
+  url: https://www.discogs.com/artist/1964713-Seyarse

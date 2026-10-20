@@ -1,0 +1,158 @@
+name: Midvale Park
+slug: midvale-park
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Phoenix
+region: Arizona
+geo:
+  lat: 33.4484
+  lon: -112.074
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Arizona
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Midvale+Park/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0045699539_10.jpg
+  width: 1200
+  height: 800
+  page: https://midvalepark.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://midvalepark.bandcamp.com
+releases:
+- title: Im sweeter than the scars on my arm make me appear
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3250933883_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://midvalepark.bandcamp.com/album/im-sweeter-than-the-scars-on-my-arm-make-me-appear-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3399816652
+      track: 2173060419
+  source: https://midvalepark.bandcamp.com/album/im-sweeter-than-the-scars-on-my-arm-make-me-appear-2
+  with_links: []
+- title: Pursuing Ones True Identity
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3686534524_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://midvalepark.bandcamp.com/album/pursuing-ones-true-identity
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2489095789
+      track: 1272228019
+  source: https://midvalepark.bandcamp.com/album/pursuing-ones-true-identity
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Death Ode
+  cover:
+    url: https://i.discogs.com/X49jERvPuIkkMzoF4K05uJ_DEep_kw2wvow74Zjhknk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDQx/NTYzLTE3Nzk3MzUx/MzYtMjA1Mi5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_n83cQi5nVSwLjJ8R7kAg9O47h7_1Ji7AI
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_n83cQi5nVSwLjJ8R7kAg9O47h7_1Ji7AI
+  source: https://www.discogs.com/release/37441563-Midvale-Park-Death-Ode-Split
+  with_links:
+  - name: Death Ode
+    slug: null
+live:
+- title: midvale park live 6/21/26
+  url: https://www.youtube.com/watch?v=l93CfLYcWV8
+  channel: Isiah Morris
+  kind: full_set
+  year: 2026
+  seconds: 1201
+  views: 236
+  embed:
+    type: youtube
+    video: l93CfLYcWV8
+- title: Midvale Park — Live at Cowtown Skate (Tempe, AZ) | 12.13.2025
+  url: https://www.youtube.com/watch?v=8cB4uJjqMGU
+  channel: OTL TAPES
+  kind: full_set
+  year: 2025
+  seconds: 1346
+  views: 362
+  embed:
+    type: youtube
+    video: 8cB4uJjqMGU
+- title: Midvale Park 10.4.2025 at Naomi's Birthday Bash
+  url: https://www.youtube.com/watch?v=7BH7Q5ZX_v4
+  channel: DHREC
+  kind: full_set
+  year: 2025
+  seconds: 1179
+  views: 221
+  embed:
+    type: youtube
+    video: 7BH7Q5ZX_v4
+- title: Midvale Park live 9/5/26
+  url: https://www.youtube.com/watch?v=eDC-z-L6_7A
+  channel: Isiah Morris
+  kind: full_set
+  year: 2026
+  seconds: 1061
+  views: 163
+  embed:
+    type: youtube
+    video: eDC-z-L6_7A
+- title: MIDVALE PARK @ KINGDOM BOXING (PHX, AZ) 12.20.25 FULL SET
+  url: https://www.youtube.com/watch?v=g-sn8GnRQMU
+  channel: Cakmann
+  kind: full_set
+  year: 2025
+  seconds: 1560
+  views: 71
+  embed:
+    type: youtube
+    video: g-sn8GnRQMU
+- title: midvale.park - Walter Studios - 8/31/25 - full live
+  url: https://www.youtube.com/watch?v=K4KunkDK0z0
+  channel: bandsmymomfilmed
+  kind: full_set
+  year: 2025
+  seconds: 1457
+  views: 161
+  embed:
+    type: youtube
+    video: K4KunkDK0z0
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c7a06e0a-9c1a-4ab6-8a04-d8177af03ab0
+- label: Last.fm
+  url: https://www.last.fm/music/Midvale+Park
+- label: Discogs
+  url: https://www.discogs.com/artist/17770830-Midvale-Park
+- label: Bandcamp
+  url: https://midvalepark.bandcamp.com

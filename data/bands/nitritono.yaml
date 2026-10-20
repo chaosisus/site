@@ -1,0 +1,70 @@
+name: Nitritono
+slug: nitritono
+aka: []
+genres:
+- emoviolence
+tags:
+- crust
+country: Italy
+country_code: IT
+city: null
+region: null
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Eremo (2020)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0022228048_10.jpg
+  width: 1200
+  height: 798
+  page: https://nitritono.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nitritono.bandcamp.com
+releases:
+- title: Eremo
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0126532519_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/eremo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1742020728
+      track: 2559883517
+  source: https://shoverec.bandcamp.com/album/eremo
+  with_links: []
+live: []
+members:
+- name: Luca Lavernicocca
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Siro Giri
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nitritono
+- label: Bandcamp
+  url: https://nitritono.bandcamp.com

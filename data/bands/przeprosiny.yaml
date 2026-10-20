@@ -1,0 +1,118 @@
+name: przeprosiny
+slug: przeprosiny
+aka:
+- Przeprosiny
+genres:
+- screamo
+tags:
+- shoegaze
+country: Poland
+country_code: PL
+city: Katowice
+region: null
+geo:
+  lat: 50.2597
+  lon: 19.0217
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Mildwest screamo shoegaze band from Katowice, Poland.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Przeprosiny/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/36d0caac928143212d6d258d17e288fa.jpg
+  width: 720
+  height: 706
+  page: https://www.last.fm/music/Przeprosiny
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://przeprosiny.bandcamp.com
+releases:
+- title: przeprosiny
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2912874619_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://przeprosiny.bandcamp.com/album/przeprosiny
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1038818532
+      track: 126816584
+  source: https://przeprosiny.bandcamp.com/album/przeprosiny
+  with_links: []
+- title: przeprosinowe kwiaty
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1662648446_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://przeprosiny.bandcamp.com/album/przeprosinowe-kwiaty
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 658432667
+      track: 1182386412
+  source: https://przeprosiny.bandcamp.com/album/przeprosinowe-kwiaty
+  with_links: []
+- title: femme
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3362806882_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://przeprosiny.bandcamp.com/album/femme
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3213429990
+      track: 4133694839
+  source: https://przeprosiny.bandcamp.com/album/femme
+  with_links: []
+live: []
+members:
+- name: Piotr Kalita
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Jasiek Szczepańczyk
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Wiktor Skora
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Przeprosiny
+- label: Discogs
+  url: https://www.discogs.com/artist/14566438-Przeprosiny
+- label: Bandcamp
+  url: https://przeprosiny.bandcamp.com

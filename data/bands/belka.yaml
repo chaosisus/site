@@ -1,0 +1,74 @@
+name: Belka
+slug: belka
+aka:
+- BELKA
+- belka
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Hamburg
+region: null
+geo:
+  lat: 53.5507
+  lon: 9.993
+formed: 2016
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: ermitage (2017)'
+periods: null
+description: Screamo/Post-Hardcore band from Hamburg, Germany.
+description_source:
+  label: Bandcamp
+  url: https://belkapunx.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0009384537_10.jpg
+  width: 1200
+  height: 801
+  page: https://belkapunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://belkapunx.bandcamp.com
+releases:
+- title: ermitage
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1287349859_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/ermitage
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2815496122
+      track: 2988336303
+  source: https://zzdiy.bandcamp.com/album/ermitage
+  with_links: []
+live: []
+members:
+- name: Simon
+  id: discogs:5786486
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Reasonist
+    slug: null
+  - name: Boston Curtis
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Belka
+- label: Discogs
+  url: https://www.discogs.com/artist/5514217-Belka-7
+- label: Bandcamp
+  url: https://belkapunx.bandcamp.com

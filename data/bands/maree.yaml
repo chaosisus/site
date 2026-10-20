@@ -1,0 +1,77 @@
+name: Marée
+slug: maree
+aka:
+- marée
+genres:
+- screamo
+tags:
+- post-rock
+- post-hardcore
+country: Germany
+country_code: DE
+city: Siegen
+region: null
+geo:
+  lat: 50.8748
+  lon: 8.0243
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ce22c3fd03ea8c9c31619152b7f707a8.jpg
+  width: 1200
+  height: 1200
+  page: https://www.last.fm/music/Mar%C3%A9e
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mareeband.bandcamp.com
+releases:
+- title: gezeiten
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2594587737_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mareeband.bandcamp.com/album/gezeiten
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3754757955
+      track: 805607647
+  source: https://mareeband.bandcamp.com/album/gezeiten
+  with_links: []
+live: []
+members:
+- name: Benjamin Leicher
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Philipp Sturm
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: André Bläßer
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mar%C3%A9e
+- label: Bandcamp
+  url: https://mareeband.bandcamp.com

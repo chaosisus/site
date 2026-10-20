@@ -1,0 +1,223 @@
+name: Louise Cyphre
+slug: louise-cyphre
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 1999
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2007
+description: Louise Cyphre is an emo violence band from Germany. They combine raw, chaotic screamo with noisy hardcore to make a sound reminiscent of Orchid and Jeromes Dream. The band has released splits with bands such as La Quiete, Shikari and The Apoplexy Twist Orchestra.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Louise+Cyphre/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f01a95d82b324640ad23fc9800c6fa11.jpg
+  width: 1200
+  height: 1600
+  page: https://www.last.fm/music/Louise+Cyphre/+images/f01a95d82b324640ad23fc9800c6fa11
+  credit: Last.fm user Gatts
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1124344
+releases:
+- title: Waiting For Inspiration.
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/ayUa9FCSqiVXHgzI-eljlF-dNIKJzYKrRd56D5yDd8w/rs:fit/g:sm/q:90/h:600/w:414/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODIz/MDEtMTU0NDc3NzUy/MC02NjU3LnBuZw.jpeg
+    width: 414
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=MgVVHSnXdEE
+    platform: youtube
+    embed:
+      type: youtube
+      video: MgVVHSnXdEE
+  source: https://www.discogs.com/release/3082301-Louise-Cyphre-Waiting-For-Inspiration
+  with_links: []
+- title: Wenn wir Menschen
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/0ec0ed0f-d06e-4eff-a516-96efc5c8607d/42350356400-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=m1Dz8wPJl5o
+    platform: youtube
+    embed:
+      type: youtube
+      video: m1Dz8wPJl5o
+  source: https://musicbrainz.org/release-group/f7078893-588b-3a26-81df-06d1c126b23a
+  with_links: []
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - The Apoplexy Twist Orchestra
+  cover:
+    url: https://coverartarchive.org/release/c412f50c-035d-48a1-ac45-5d54679dbc74/42533028916-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=_Tsy-Buk5Z0
+    platform: youtube
+    embed:
+      type: youtube
+      video: _Tsy-Buk5Z0
+  source: https://www.discogs.com/release/2093470-Louise-Cyphre-The-Apoplexy-Twist-Orchestra-Louise-Cyphre-The-Apoplexy-Twist-Orchestra
+  with_links:
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - La Quiete
+  cover:
+    url: https://coverartarchive.org/release/7d977d6b-3a97-48f8-8f34-43119b9de82d/42344304465-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=iyGiqKuFlLk
+    platform: youtube
+    embed:
+      type: youtube
+      video: iyGiqKuFlLk
+  source: https://musicbrainz.org/release-group/9a6cc545-f8bf-3b72-8f30-cbcf3ecbe243
+  with_links:
+  - name: La Quiete
+    slug: la-quiete
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Shikari
+  cover:
+    url: https://coverartarchive.org/release/807a6789-fe10-4d3e-b24f-cef92447cac7/13176014245-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=Xk6OkyKpO5I
+    platform: youtube
+    embed:
+      type: youtube
+      video: Xk6OkyKpO5I
+  source: https://musicbrainz.org/release-group/bf34235f-7ee3-4903-80cb-a1aa1630f42c
+  with_links:
+  - name: Shikari
+    slug: shikari
+live:
+- title: Louise Cyphre - Cry Me a River 2007 Full Set
+  url: https://www.youtube.com/watch?v=fu0KQ935Wp0
+  channel: ryanmurakami
+  kind: full_set
+  year: 2007
+  seconds: 1021
+  views: 2725
+  embed:
+    type: youtube
+    video: fu0KQ935Wp0
+members:
+- name: Benjamin Riedl
+  id: discogs:1060118
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Disco Inferno
+    slug: null
+  - name: Killed By Malaise
+    slug: null
+  - name: Amygdal
+    slug: null
+  - name: Refuse The Statement
+    slug: null
+  - name: PTTRNS
+    slug: null
+  - name: Sarin
+    slug: null
+  - name: Urban Homes
+    slug: null
+- name: Marcel
+  id: discogs:1650906
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Delos
+    slug: delos
+  - name: Extreme Disgorge
+    slug: null
+- name: Jan Schmalenbach
+  id: discogs:1688971
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Republic of Dreams
+    slug: republic-of-dreams
+- name: Sven Haertig
+  id: discogs:2089655
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Tristan Tzara
+    slug: tristan-tzara
+  - name: Republic of Dreams
+    slug: republic-of-dreams
+- name: Dennis Dahlmann
+  id: discogs:2089666
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Björn
+  id: discogs:1684668
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Republic of Dreams
+  slug: republic-of-dreams
+  via:
+  - Jan Schmalenbach
+  - Sven Haertig
+- name: Delos
+  slug: delos
+  via:
+  - Marcel
+- name: Tristan Tzara
+  slug: tristan-tzara
+  via:
+  - Sven Haertig
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/424f741f-c939-4cd7-b29b-9628a57681dd
+- label: Last.fm
+  url: https://www.last.fm/music/Louise+Cyphre
+- label: Discogs
+  url: https://www.discogs.com/artist/1124344-Louise-Cyphre

@@ -1,0 +1,251 @@
+name: NØ MAN
+slug: n-man
+aka:
+- NO MAN
+- No Man
+- Nø Man
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Washington
+region: District of Columbia
+geo:
+  lat: 38.8951
+  lon: -77.0364
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Between the Sword and the Neck (2026)'
+periods: null
+description: American emo-hardcore band from Virginia, made of ex members of Majority Rule.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6776203-Nø-Man
+photo:
+  url: https://f4.bcbits.com/img/0046170856_10.jpg
+  width: 1200
+  height: 1042
+  page: https://nomanband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nomanband.bandcamp.com
+releases:
+- title: DEVILS CAST LONG SHADOWS
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1781968825_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nomanband.bandcamp.com/album/devils-cast-long-shadows
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3117006855
+      track: 1844542619
+  source: https://nomanband.bandcamp.com/album/devils-cast-long-shadows
+  with_links: []
+- title: ERASE
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2882531553_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nomanband.bandcamp.com/album/erase
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 817970143
+      track: 21905211
+  source: https://nomanband.bandcamp.com/album/erase
+  with_links: []
+- title: Glitter and Spit
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0259917831_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nomanband.bandcamp.com/album/glitter-and-spit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 671509979
+      track: 3649387159
+  source: https://nomanband.bandcamp.com/album/glitter-and-spit
+  with_links: []
+- title: Between the Sword and the Neck
+  type: lp
+  year: 2026
+  with:
+  - FAIM
+  - The HIRS Collective
+  cover:
+    url: https://f4.bcbits.com/img/a0252895909_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nomanband.bandcamp.com/album/between-the-sword-and-the-neck-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4171318486
+      track: 3511003612
+  source: https://musicbrainz.org/release-group/cb27a66a-7fef-48b9-8246-5de73afac992
+  with_links:
+  - name: FAIM
+    slug: null
+  - name: The HIRS Collective
+    slug: null
+live:
+- title: '[hate5six] NØ MAN - October 03, 2025 (Punks For Palestine 2025)'
+  url: https://www.youtube.com/watch?v=-zLf9zsInzA
+  channel: hate5six
+  kind: full_set
+  year: 2025
+  seconds: 1874
+  views: 2363
+  embed:
+    type: youtube
+    video: -zLf9zsInzA
+- title: '[hate5six] NØ MAN - March 29, 2024'
+  url: https://www.youtube.com/watch?v=8Ys_Z5FYp0E
+  channel: hate5six
+  kind: full_set
+  year: 2024
+  seconds: 1926
+  views: 5551
+  embed:
+    type: youtube
+    video: 8Ys_Z5FYp0E
+- title: NO MAN live at Saint Vitus Bar, Aug. 5th, 20223 (FULL SET)
+  url: https://www.youtube.com/watch?v=oNJ-Tk030TA
+  channel: Max Volume Silence
+  kind: full_set
+  year: 2023
+  seconds: 1666
+  views: 424
+  embed:
+    type: youtube
+    video: oNJ-Tk030TA
+- title: NØ MAN - NEW FRIENDS FEST '24
+  url: https://www.youtube.com/watch?v=mNSojHNx_Pk
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 2137
+  views: 153
+  embed:
+    type: youtube
+    video: mNSojHNx_Pk
+- title: Nø Man Live @ Dark Days Bright Nights 9/13/2024 Full Set
+  url: https://www.youtube.com/watch?v=yNMUDB2Rthw
+  channel: nowproducing
+  kind: full_set
+  year: 2024
+  seconds: 1991
+  views: 575
+  embed:
+    type: youtube
+    video: yNMUDB2Rthw
+- title: NØ MAN - Live 2/8/2019 @ The Bunker, Raleigh NC [FULL SET]
+  url: https://www.youtube.com/watch?v=k2ACNze5Q0A
+  channel: To Live A Lie Records
+  kind: full_set
+  year: 2019
+  seconds: 1443
+  views: 690
+  embed:
+    type: youtube
+    video: k2ACNze5Q0A
+members:
+- name: Pat Broderick
+  id: discogs:1270279
+  status: current
+  roles:
+  - drums
+  years: 2017–present
+  also:
+  - name: City of Caterpillar
+    slug: city-of-caterpillar
+  - name: Majority Rule
+    slug: majority-rule
+  - name: Fairweather
+    slug: null
+  - name: Ghastly City Sleep
+    slug: null
+  - name: Ancient Sky
+    slug: null
+- name: Kevin Lamiell
+  id: discogs:1133375
+  status: current
+  roles:
+  - bass
+  years: 2017–present
+  also:
+  - name: Majority Rule
+    slug: majority-rule
+  - name: Battery
+    slug: null
+  - name: Haram
+    slug: null
+  - name: Trial By Fire
+    slug: null
+  - name: Beasts Of No Nation
+    slug: null
+- name: Matt Michel
+  id: discogs:1133377
+  status: current
+  roles:
+  - backing vocals
+  - guitar
+  years: 2017–present
+  also:
+  - name: Majority Rule
+    slug: majority-rule
+  - name: Haram
+    slug: null
+  - name: Cloak/Dagger
+    slug: null
+  - name: Highway Cross
+    slug: null
+- name: Maha Shami
+  id: discogs:1133374
+  status: current
+  roles:
+  - vocals
+  years: 2017–present
+  also: []
+connected:
+- name: Majority Rule
+  slug: majority-rule
+  via:
+  - Matt Michel
+  - Kevin Lamiell
+  - Pat Broderick
+- name: City of Caterpillar
+  slug: city-of-caterpillar
+  via:
+  - Pat Broderick
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a4db423b-1535-4060-b0ef-653c99ef29f6
+- label: Last.fm
+  url: https://www.last.fm/music/N%C3%98+MAN
+- label: Discogs
+  url: https://www.discogs.com/artist/6776203-Nø-Man
+- label: Bandcamp
+  url: https://nomanband.bandcamp.com

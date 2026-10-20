@@ -1,0 +1,77 @@
+name: Sunrise.Sunset
+slug: sunrise-sunset
+aka:
+- sunrise.sunset
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- noise
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2002
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2005
+description: Sunrise.Sunset was an experimental screamo band formed in December of 2002 by brothers Paul and Keith Orzech and disbanded in 2005 following Keith's death. They rarely played live, but when they did, they were accompanied by two additional members who played drums and keyboards. The band was sometimes referred to as "terror-core." Although they were relatively obscure, they gained a loyal cult following from various and random locations around the world.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4579382-sunrisesunset
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b64168839dd94a48aac3df7c33e8cd79.jpg
+  width: 600
+  height: 452
+  page: https://www.last.fm/music/Sunrise.Sunset
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4579382
+releases:
+- title: i am the ghost that haunts you
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/f46507e6-8038-4a43-9591-5718c744a544/37133421540-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=zusmL6cios8
+    platform: youtube
+    embed:
+      type: youtube
+      video: zusmL6cios8
+  source: https://musicbrainz.org/release-group/5aac7b39-3e46-425b-9f3d-483843c90d6a
+  with_links: []
+live: []
+members:
+- name: Keith Martin Orzech
+  id: discogs:929281
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kage Bunshin
+    slug: null
+- name: Paul Orzech
+  id: discogs:12203488
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/bc7df50c-c43c-4fae-884a-3b46addc2720
+- label: Last.fm
+  url: https://www.last.fm/music/Sunrise.Sunset
+- label: Discogs
+  url: https://www.discogs.com/artist/4579382-sunrisesunset

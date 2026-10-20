@@ -1,0 +1,93 @@
+name: Yaw
+slug: yaw
+aka: []
+genres:
+- screamo
+tags: []
+country: Spain
+country_code: ES
+city: Donostia
+region: null
+geo:
+  lat: 43.3128
+  lon: -1.975
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Malda (2013)'
+periods: null
+description: Four friends trying to make music since 2007.
+description_source:
+  label: Bandcamp
+  url: https://yawdonosti.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0000046367_10.jpg
+  width: 1200
+  height: 497
+  page: https://yawdonosti.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://yawdonosti.bandcamp.com
+releases:
+- title: Truman Burbank
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2132913830_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yawdonosti.bandcamp.com/album/truman-burbank-2009
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3517388508
+      track: 2053468391
+  source: https://yawdonosti.bandcamp.com/album/truman-burbank-2009
+  with_links: []
+- title: Australia
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1677123748_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yawdonosti.bandcamp.com/album/australia-2011
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 824158353
+      track: 3337944218
+  source: https://yawdonosti.bandcamp.com/album/australia-2011
+  with_links: []
+- title: Malda
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1476680032_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://radixrecords.bandcamp.com/album/malda-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3374481471
+      track: 2843612368
+  source: https://radixrecords.bandcamp.com/album/malda-2
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Yaw
+- label: Bandcamp
+  url: https://yawdonosti.bandcamp.com

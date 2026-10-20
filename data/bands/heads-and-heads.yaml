@@ -1,0 +1,132 @@
+name: Heads And Heads
+slug: heads-and-heads
+aka:
+- Heads and heads
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Barcelona
+region: null
+geo:
+  lat: 41.3888
+  lon: 2.159
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2010)'
+periods: null
+description: Heads and heads is a screamo band from Barcelona, Spain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Heads+and+heads/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bf2d71a56d854d29a64f7b5961b1bd73.jpg
+  width: 500
+  height: 468
+  page: https://www.last.fm/music/Heads+and+heads/+images/bf2d71a56d854d29a64f7b5961b1bd73
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1829205-Heads-And-Heads
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - El Eje Del Mäl
+  cover:
+    url: https://i.discogs.com/C8WYh0Wo4zC0bbvWKL2KpTVSDD-Ef3N9_0jSMKgXA70/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjcy/NjQtMTU5MDkzMjQ2/MC0xODQyLmpwZWc.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=-7kcHd_TD0c
+    platform: youtube
+    embed:
+      type: youtube
+      video: -7kcHd_TD0c
+  source: https://www.discogs.com/release/3327264-El-Eje-Del-Mäl-Heads-And-Heads-El-Eje-Del-Mäl-Heads-And-Heads
+  with_links:
+  - name: El Eje Del Mäl
+    slug: el-eje-del-mal
+- title: Heads And Heads
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/DTlsCOzhc2mieRaiauNBy5OK8LlcvAV1Iomgaak3e8s/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTM2/MDctMTI3NDk2Nzg1/Mi5naWY.jpeg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=cwRn3O9inNs
+    platform: youtube
+    embed:
+      type: youtube
+      video: cwRn3O9inNs
+  source: https://www.discogs.com/master/443994-Heads-And-Heads-Heads-And-Heads
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Dying In Motion
+  - Plague Sermon
+  - Virginia On Duty
+  cover:
+    url: https://i.discogs.com/C_OTacVXQNwHeX_SEmcGjjJxWe7FgDhXL1psLwVMB_Q/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjUz/ODMtMTQ0MTczMDIy/NS04NjA1LmpwZWc.jpeg
+    width: 592
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Ki0R8HwLl08
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ki0R8HwLl08
+  source: https://www.discogs.com/release/3325383-Dying-In-Motion-Heads-And-Heads-The-Plague-Sermon-Virginia-On-Duty-4-Way-Split
+  with_links:
+  - name: Dying In Motion
+    slug: dying-in-motion
+  - name: Plague Sermon
+    slug: null
+  - name: Virginia On Duty
+    slug: virginia-on-duty
+live: []
+members:
+- name: Pol Rodellar
+  id: discogs:2398793
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Reaction-Reaction!
+    slug: reaction-reaction
+  - name: Mujeres
+    slug: null
+- name: Arnau Sanz
+  id: discogs:3405262
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Reaction-Reaction!
+    slug: reaction-reaction
+  - name: Mujeres
+    slug: null
+  - name: Naturalesa Salvatge
+    slug: null
+connected:
+- name: Reaction-Reaction!
+  slug: reaction-reaction
+  via:
+  - Pol Rodellar
+  - Arnau Sanz
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Heads+and+heads
+- label: Discogs
+  url: https://www.discogs.com/artist/1829205-Heads-And-Heads

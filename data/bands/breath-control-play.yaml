@@ -1,0 +1,97 @@
+name: Breath Control Play
+slug: breath-control-play
+aka:
+- Альфатер, Breath Control Play
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-metal
+country: Ukraine
+country_code: UA
+city: Lviv
+region: null
+geo:
+  lat: 49.8383
+  lon: 24.0232
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Breath Control Play is a hardcore/punk band based in Lviv, Ukraine. They are associated with the skramz and screamo subgenres, known for raw, emotional, and aggressive vocal delivery.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Breath+Control+Play/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9c9e6c653cc6cd30a6b253ca3947670b.jpg
+  width: 847
+  height: 561
+  page: https://www.last.fm/music/Breath+Control+Play
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://breathcontrolplay.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4049062716_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erythroleukoplakia.bandcamp.com/album/s-t-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2801808030
+      track: 3978575149
+  source: https://erythroleukoplakia.bandcamp.com/album/s-t-3
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1746615963_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erythroleukoplakia.bandcamp.com/album/split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 288152020
+      track: 1769430791
+  source: https://erythroleukoplakia.bandcamp.com/album/split-2
+  with_links: []
+live: []
+members:
+- name: "\U0001F42F Кількість примірників обмежена"
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Marejada
+    slug: marejada
+  - name: Yotsuya Kaidan
+    slug: yotsuya-kaidan
+connected:
+- name: Yotsuya Kaidan
+  slug: yotsuya-kaidan
+  via:
+  - Валик Лапшин
+  - "\U0001F42F Кількість примірників обмежена"
+- name: Marejada
+  slug: marejada
+  via:
+  - "\U0001F42F Кількість примірників обмежена"
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Breath+Control+Play
+- label: Bandcamp
+  url: https://breathcontrolplay.bandcamp.com

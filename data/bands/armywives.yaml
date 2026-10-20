@@ -1,0 +1,140 @@
+name: armywives
+slug: armywives
+aka:
+- ARMYWIVES
+- Armywives
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: New York City
+region: New York
+geo:
+  lat: 40.7143
+  lon: -74.006
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2021)'
+periods: null
+description: armywives are a five-piece screamo band from Brooklyn and Philadelphia that seemed to have begun 2010. After a discography of early material, they released a handful of singles throughout 2019, which leads us to their self-titled debut EP. This is 4 blistering tracks of post-hardcore leaning screamo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/armywives/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/389da042b3b4397fc2305cd38426c786.jpg
+  width: 1600
+  height: 1066
+  page: https://www.last.fm/music/armywives
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/7685409-Armywives
+releases:
+- title: armywives
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3203242752_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/armywives
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 988466189
+      track: 325757847
+  source: https://larry187.bandcamp.com/album/armywives
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Alas
+  - To Be Gentle
+  - Mirin Bide
+  cover:
+    url: https://i.discogs.com/uLqR3vn2F0CKeAY4QM1QAP-esJrReukSaXvHagFitbE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTUx/MjIyLTE2MzgwOTMy/MDItNzg5MS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=T5_gkiekHTI
+    platform: youtube
+    embed:
+      type: youtube
+      video: T5_gkiekHTI
+  source: https://www.discogs.com/master/2397958-Alas-6-To-Be-Gentle-Armywives-Mirin-Bide-4-Way-Split
+  with_links:
+  - name: Alas
+    slug: alas
+  - name: To Be Gentle
+    slug: to-be-gentle
+  - name: Mirin Bide
+    slug: mirin-bide
+live:
+- title: ARMYWIVES - live at Zegema Beach Records Fest Mid-West (Chicago 2022)
+  url: https://www.youtube.com/watch?v=LPjjv3ALg98
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2022
+  seconds: 148
+  views: 246
+  embed:
+    type: youtube
+    video: LPjjv3ALg98
+members:
+- name: Kevin Kumetz
+  id: discogs:2982939
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matthew Pidgeon
+  id: discogs:3699378
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Young English
+    slug: null
+- name: Barry Brisacone
+  id: discogs:3699379
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Young English
+    slug: null
+- name: Matt Figliolino
+  id: discogs:7827587
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: SLOE
+    slug: null
+- name: Michael Wuchter
+  id: discogs:7827588
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/armywives
+- label: Discogs
+  url: https://www.discogs.com/artist/7685409-Armywives

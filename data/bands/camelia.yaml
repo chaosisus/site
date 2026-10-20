@@ -1,0 +1,107 @@
+name: Camelia
+slug: camelia
+aka: []
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: null
+region: Lombardy
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Camelia is a skramz band from the Italian Province of Monza and Brianza. They released their debut album Insieme.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Camelia/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1f9ebe25ba72a110ff502b1429ff89fa.jpg
+  width: 1066
+  height: 736
+  page: https://www.last.fm/music/Camelia/+images/1f9ebe25ba72a110ff502b1429ff89fa
+  credit: Last.fm user jaimet0me
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://camelialoco.bandcamp.com
+releases:
+- title: insieme.
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3540389770_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://camelialoco.bandcamp.com/album/insieme
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1959535588
+      track: 2142392214
+  source: https://camelialoco.bandcamp.com/album/insieme
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Letterbombs
+  cover:
+    url: https://f4.bcbits.com/img/a3022613540_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://camelialoco.bandcamp.com/album/camelia-letterbombs-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1175032430
+      track: 3194205546
+  source: https://camelialoco.bandcamp.com/album/camelia-letterbombs-split
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+live: []
+members:
+- name: nico
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: emi
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: jonny
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: pea
+  id: null
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://camelialoco.bandcamp.com

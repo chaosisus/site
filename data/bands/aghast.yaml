@@ -1,0 +1,287 @@
+name: Aghast
+slug: aghast
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Tarbes
+region: Occitanie
+geo:
+  lat: 43.2341
+  lon: 0.0714
+formed: 2000
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: rot (2022)'
+periods: null
+description: French screamo punk band from Tarbes.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1469808-Aghast-4
+photo: null
+links:
+- label: bandcamp
+  url: https://aghast1.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - TEKKEN
+  cover:
+    url: https://f4.bcbits.com/img/a3645269813_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aghast1.bandcamp.com/album/split-mcd-w-tekken
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2724188071
+      track: 21672117
+  source: https://aghast1.bandcamp.com/album/split-mcd-w-tekken
+  with_links:
+  - name: TEKKEN
+    slug: null
+- title: Polaroid
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1231807923_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aghast1.bandcamp.com/album/mcd-cd-polaroid
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2743874042
+      track: 1287652799
+  source: https://aghast1.bandcamp.com/album/mcd-cd-polaroid
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - 1000 TRAVELS OF JAWAHARLAL
+  cover:
+    url: https://f4.bcbits.com/img/a3816867727_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aghast1.bandcamp.com/album/split-mcd-10-w-1000-travels-of-jawaharlal
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3668261870
+      track: 2311235812
+  source: https://aghast1.bandcamp.com/album/split-mcd-10-w-1000-travels-of-jawaharlal
+  with_links:
+  - name: 1000 TRAVELS OF JAWAHARLAL
+    slug: null
+- title: Spain Tour 2004 - The Cheap Split CDr On Plastik Sleeve
+  type: split
+  year: 2004
+  with:
+  - Tekken
+  cover:
+    url: https://i.discogs.com/vWnC7PAD3sTT_wRFfBh9PrMH3upLZfdJwQ_otJQVsn4/rs:fit/g:sm/q:90/h:449/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzA4/MjktMTQzNzY4MjY1/Mi0xMjkxLmpwZWc.jpeg
+    width: 466
+    height: 449
+  listen: null
+  source: https://www.discogs.com/release/7270829-Aghast-4-Tekken-3-Spain-Tour-2004-The-Cheap-Split-CDr-On-Plastik-Sleeve
+  with_links:
+  - name: Tekken
+    slug: null
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - SED NON SATIATA
+  cover:
+    url: https://f4.bcbits.com/img/a0532291341_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aghast1.bandcamp.com/album/split-7-w-sed-non-satiata
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2135605098
+      track: 843842914
+  source: https://aghast1.bandcamp.com/album/split-7-w-sed-non-satiata
+  with_links:
+  - name: SED NON SATIATA
+    slug: sed-non-satiata
+- title: Consumer
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0705278145_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aghast1.bandcamp.com/album/cd-lp-consumer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2897528453
+      track: 3414435145
+  source: https://aghast1.bandcamp.com/album/cd-lp-consumer
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - ABJECT OBJECT
+  cover:
+    url: https://f4.bcbits.com/img/a4137928858_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aghast1.bandcamp.com/album/split-10-w-abject-object
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 264023473
+      track: 2364720117
+  source: https://aghast1.bandcamp.com/album/split-10-w-abject-object
+  with_links:
+  - name: ABJECT OBJECT
+    slug: null
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - TEKKEN
+  cover:
+    url: https://f4.bcbits.com/img/a2183940501_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aghast1.bandcamp.com/album/split-10-w-tekken
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3510225362
+      track: 1630870959
+  source: https://aghast1.bandcamp.com/album/split-10-w-tekken
+  with_links:
+  - name: TEKKEN
+    slug: null
+- title: rot
+  type: split
+  year: 2022
+  with:
+  - akoge
+  cover:
+    url: https://coverartarchive.org/release/a29fa486-fe74-4633-8353-65534b430848/41267328115-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=ezM1pQvZgW8
+    platform: youtube
+    embed:
+      type: youtube
+      video: ezM1pQvZgW8
+  source: https://musicbrainz.org/release-group/c669a392-c58e-41e7-b9ca-1f149d4300b8
+  with_links:
+  - name: akoge
+    slug: null
+live:
+- title: Aghast - 2012-05-19 - Toulouse, La Dynamo [FULL SET]
+  url: https://www.youtube.com/watch?v=yXpQTVZVStY
+  channel: Utkonos Crew
+  kind: full_set
+  year: 2012
+  seconds: 2270
+  views: 1637
+  embed:
+    type: youtube
+    video: yXpQTVZVStY
+- title: AGHAST LIVE FANGATOFA (ruine du bikini post azf) Toulouse 03/12/2005
+  url: https://www.youtube.com/watch?v=hzDGlDwnRoY
+  channel: o g
+  kind: full_set
+  year: 2005
+  seconds: 1580
+  views: 265
+  embed:
+    type: youtube
+    video: hzDGlDwnRoY
+- title: Aghast - Consumer Tour - Live Grenoble 30/09/2006
+  url: https://www.youtube.com/watch?v=EZmtJxNCNDE
+  channel: Sam Sam
+  kind: full_set
+  year: 2006
+  seconds: 2179
+  views: 256
+  embed:
+    type: youtube
+    video: EZmtJxNCNDE
+- title: Aghast @ Pavillons Sauvages 2010
+  url: https://www.youtube.com/watch?v=Z8baeTt3R-g
+  channel: kastelnaudary
+  kind: full_set
+  year: 2010
+  seconds: 1790
+  views: 207
+  embed:
+    type: youtube
+    video: Z8baeTt3R-g
+members:
+- name: Damien
+  id: discogs:930891
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jérôme
+  id: discogs:1736789
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: A La Dérive
+    slug: null
+- name: Philippe
+  id: discogs:2223396
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Thibaut Lacaze
+  id: discogs:4729243
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: A La Dérive
+    slug: null
+- name: Yann Bertrand
+  id: discogs:13242699
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a31a46b1-e0e8-435a-858a-9db76d782bbe
+- label: Discogs
+  url: https://www.discogs.com/artist/1469808-Aghast-4
+- label: Bandcamp
+  url: https://aghast1.bandcamp.com

@@ -1,0 +1,189 @@
+name: Autarkeia
+slug: autarkeia
+aka:
+- AUTARKEIA
+- autarkeia
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- noise
+country: United States
+country_code: US
+city: Fort Myers
+region: Florida
+geo:
+  lat: 26.6217
+  lon: -81.8406
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: Hailing from sunny Fort Myers FL, Autarkeia crushes through dark, moody, and epic emo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Autarkeia/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/26fe2ae8e52f41d489a2df3de90b0626.jpg
+  width: 423
+  height: 640
+  page: https://www.last.fm/music/Autarkeia
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2676998-Autarkeia
+releases:
+- title: Autarkeia
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/Wn1rdgoOSc4lDpexcw7ZH9InKfxSXYS7sgYJVVuUtG4/rs:fit/g:sm/q:90/h:336/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODAz/MTAtMTMzNjA4MDQ0/Mi5qcGVn.jpeg
+    width: 336
+    height: 336
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kVnDBoXGNU-55hwtdA86rK8mSJVGj6l5k
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kVnDBoXGNU-55hwtdA86rK8mSJVGj6l5k
+  source: https://www.discogs.com/master/696382-Autarkeia-Autarkeia
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Cloud Rat
+  cover:
+    url: https://i.discogs.com/NdasTcZ9tK-ZWm-EnkmJ7yqjZru2NZgmCBptMOS2AQo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTky/NjYtMTQ3MzAxNjQ2/OC0yOTAyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/master/1053143-Cloud-Rat-Autarkeia-Cloud-RatAutarkeia
+  with_links:
+  - name: Cloud Rat
+    slug: null
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - cloud rat
+  cover:
+    url: https://f4.bcbits.com/img/a1322876373_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://autarkeia.bandcamp.com/album/autarkeia-cloud-rat-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 986454065
+  source: https://www.youtube.com/watch?v=v8vnO5wa04w
+  with_links:
+  - name: cloud rat
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Me And Goliath
+  cover:
+    url: https://i.discogs.com/WEbQKLv_IMdZvzv2JzPm0aA2Pa7JFgOGxYOgB0RofO8/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTc3/MjktMTQxMDA0MTMz/NS02NTg0LmpwZWc.jpeg
+    width: 350
+    height: 350
+  listen:
+    url: https://www.youtube.com/watch?v=mkR2xv-STQk
+    platform: youtube
+    embed:
+      type: youtube
+      video: mkR2xv-STQk
+  source: https://www.discogs.com/release/6057729-Autarkeia-Me-And-Goliath-Autarkeia-Me-And-Goliath
+  with_links:
+  - name: Me And Goliath
+    slug: me-and-goliath
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Republic of Dreams
+  cover:
+    url: https://f4.bcbits.com/img/a2893635609_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3938925791
+      track: 1274474752
+  source: https://ifbrecords.bandcamp.com/album/split-7
+  with_links:
+  - name: Republic of Dreams
+    slug: republic-of-dreams
+live:
+- title: Autarkeia's (second to) last show!
+  url: https://www.youtube.com/watch?v=RmESHcYPb-U
+  channel: marc davis
+  kind: full_set
+  year: 2015
+  seconds: 1849
+  views: 77
+  embed:
+    type: youtube
+    video: RmESHcYPb-U
+members:
+- name: Nevin Marshall
+  id: discogs:2197442
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Merkit
+    slug: merkit
+  - name: Jiyuna
+    slug: jiyuna
+  - name: Plural Being
+    slug: null
+  - name: When All Else Fails
+    slug: null
+- name: John Fahy
+  id: discogs:2197443
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Merkit
+    slug: merkit
+  - name: Panzram
+    slug: null
+  - name: Plural Being
+    slug: null
+- name: Aysia Scheerer
+  id: discogs:2815470
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Merkit
+  slug: merkit
+  via:
+  - Nevin Marshall
+  - John Fahy
+- name: Jiyuna
+  slug: jiyuna
+  via:
+  - Nevin Marshall
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Autarkeia
+- label: Discogs
+  url: https://www.discogs.com/artist/2676998-Autarkeia

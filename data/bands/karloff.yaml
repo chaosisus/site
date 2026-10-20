@@ -1,0 +1,104 @@
+name: Karloff
+slug: karloff
+aka:
+- KARLOFF
+- karloff
+- karloff.
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Cambridge
+region: Ontario
+geo:
+  lat: 43.3601
+  lon: -80.3127
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Karloff (2021)'
+periods: null
+description: screamo from Cambridge - Kitchener - Waterloo, Ontario.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6748666-karloff
+photo:
+  url: https://f4.bcbits.com/img/0023591521_10.jpg
+  width: 600
+  height: 800
+  page: https://karloffnoise.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://karloffnoise.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - AMITIÉ
+  cover:
+    url: https://f4.bcbits.com/img/a3859847551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/split-5-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1485406426
+      track: 1355529250
+  source: https://zegemabeachrecords.bandcamp.com/album/split-5-2
+  with_links:
+  - name: AMITIÉ
+    slug: amitie
+- title: Karloff
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3000184026_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icorruptrecords.bandcamp.com/album/karloff
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 52872726
+      track: 2539590020
+  source: https://icorruptrecords.bandcamp.com/album/karloff
+  with_links: []
+live:
+- title: KARLOFF - New Friends Fest 2019
+  url: https://www.youtube.com/watch?v=ZwgIeuiqaYw
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2019
+  seconds: 1056
+  views: 1146
+  embed:
+    type: youtube
+    video: ZwgIeuiqaYw
+- title: KARLOFF - 2024-05-04 - Freiburg, Germany - [SkullCrusher Fest / ArTik] - 4 Song Live Set
+  url: https://www.youtube.com/watch?v=iixuimfitkE
+  channel: ad acta
+  kind: full_set
+  year: 2024
+  seconds: 1222
+  views: 409
+  embed:
+    type: youtube
+    video: iixuimfitkE
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/6748666-karloff
+- label: Bandcamp
+  url: https://karloffnoise.bandcamp.com

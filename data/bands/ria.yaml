@@ -1,0 +1,111 @@
+name: Ria
+slug: ria
+aka:
+- RIA
+- ria
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Turkey
+country_code: TR
+city: Istanbul
+region: null
+geo:
+  lat: 41.0138
+  lon: 28.9497
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Crevez, Chiens, Si Vous N'' êtes Pas Contents! (2020)'
+periods: null
+description: ria is a post-hardcore/screamo band from Istanbul, Turkey.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/RIA/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b12419f6a12b601bbb3c29c352a9c94d.jpg
+  width: 1440
+  height: 1080
+  page: https://www.last.fm/music/RIA/+images/b12419f6a12b601bbb3c29c352a9c94d
+  credit: Last.fm user sattsattsatt
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://rriaaband.bandcamp.com
+releases:
+- title: Mono No Aware
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3299006538_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mevzurecords.bandcamp.com/album/mono-no-aware-mr034
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2943745703
+      track: 1158846605
+  source: https://mevzurecords.bandcamp.com/album/mono-no-aware-mr034
+  with_links: []
+- title: Crevez, Chiens, Si Vous N' êtes Pas Contents!
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1403203233_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mevzurecords.bandcamp.com/album/crevez-chiens-si-vous-n-tes-pas-contents-mr078
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2927831411
+      track: 1626225156
+  source: https://mevzurecords.bandcamp.com/album/crevez-chiens-si-vous-n-tes-pas-contents-mr078
+  with_links: []
+- title: The Breaks
+  type: split
+  year: 2020
+  with:
+  - Piet Onthel
+  - Scenes We Have Missed
+  - Bastos
+  - Children of Boredom
+  cover:
+    url: https://f4.bcbits.com/img/a0879116003_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lesdisquesrabat-joie.bandcamp.com/album/rj033-the-breaks-5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1199942531
+      track: 500695108
+  source: https://lesdisquesrabat-joie.bandcamp.com/album/rj033-the-breaks-5-way-split
+  with_links:
+  - name: Piet Onthel
+    slug: piet-onthel
+  - name: Scenes We Have Missed
+    slug: null
+  - name: Bastos
+    slug: null
+  - name: Children of Boredom
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/7405416-Ria-23
+- label: Bandcamp
+  url: https://rriaaband.bandcamp.com

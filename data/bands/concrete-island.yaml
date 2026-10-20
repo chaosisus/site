@@ -1,0 +1,106 @@
+name: Concrete Island
+slug: concrete-island
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Seattle
+region: Washington
+geo:
+  lat: 47.6062
+  lon: -122.3321
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/W8fjyOPXGGo/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=W8fjyOPXGGo
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://concreteislandband.bandcamp.com
+releases:
+- title: forty eight our layover
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3191339237_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://concreteislandband.bandcamp.com/album/forty-eight-our-layover
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1795300195
+      track: 1131749470
+  source: https://concreteislandband.bandcamp.com/album/forty-eight-our-layover
+  with_links: []
+live:
+- title: Concrete Island (Full Set) 9-1-26, Las Vegas
+  url: https://www.youtube.com/watch?v=W8fjyOPXGGo
+  channel: sh00kones
+  kind: full_set
+  year: 2026
+  seconds: 1022
+  views: 84
+  embed:
+    type: youtube
+    video: W8fjyOPXGGo
+- title: Concrete Island - Full Set, Live @ Cal Anderson Skatepark (6/27/25) - Seattle, WA
+  url: https://www.youtube.com/watch?v=Xowuc6fcpIQ
+  channel: Klaydawg Barks
+  kind: full_set
+  year: 2025
+  seconds: 1024
+  views: 117
+  embed:
+    type: youtube
+    video: Xowuc6fcpIQ
+members:
+- name: coltin
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: jimmi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: nathan
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: max
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://concreteislandband.bandcamp.com

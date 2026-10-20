@@ -1,0 +1,126 @@
+name: rainmaking
+slug: rainmaking
+aka:
+- RAINMAKING
+- Rainmaking
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2026)'
+periods: null
+description: Experimental hardcore from Portland, OR interrogating transness, addiction, and mental illness.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/9268333-rainmaking
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5422cf8c1af6792061974782890494a1.jpg
+  width: 800
+  height: 800
+  page: https://www.last.fm/music/Rainmaking
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://rainmaking.bandcamp.com
+releases:
+- title: rainmaking
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0528600885_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/rainmaking
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 383852674
+      track: 3538331286
+  source: https://larry187.bandcamp.com/album/rainmaking
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Senza
+  cover:
+    url: https://i.discogs.com/tiM2ti8JoBzpoyyPBPNldw6xrUFqJ9HNND56P1PY82c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzg5/OTIwLTE3ODkwMzA5/MTUtMTYxNy5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=sL3FcFPeUhk
+    platform: youtube
+    embed:
+      type: youtube
+      video: sL3FcFPeUhk
+  source: https://www.discogs.com/release/38389920-rainmaking-Senza-3-Split
+  with_links:
+  - name: Senza
+    slug: senza
+live:
+- title: RAINMAKING - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=Q6rebIZm6CA
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1302
+  views: 138
+  embed:
+    type: youtube
+    video: Q6rebIZm6CA
+- title: RAINMAKING - 2/4/23 - AT HONEY LATTE CAFE
+  url: https://www.youtube.com/watch?v=W2LHVePZsn0
+  channel: Joaquin Trujillo
+  kind: full_set
+  year: 2023
+  seconds: 1343
+  views: 175
+  embed:
+    type: youtube
+    video: W2LHVePZsn0
+members:
+- name: millie
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: sam
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: caitlin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Rainmaking
+- label: Discogs
+  url: https://www.discogs.com/artist/9268333-rainmaking
+- label: Bandcamp
+  url: https://rainmaking.bandcamp.com

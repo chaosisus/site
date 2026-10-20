@@ -1,0 +1,93 @@
+name: Guernica
+slug: guernica
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Salt Lake City
+region: Utah
+geo:
+  lat: 40.7608
+  lon: -111.8911
+formed: 2005
+formed_basis: source
+ended: 2009
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2009
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://guernicaslc.bandcamp.com
+releases:
+- title: Guernica
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4225516010_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://guernicaslc.bandcamp.com/album/guernica
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 458899991
+      track: 496771971
+  source: https://guernicaslc.bandcamp.com/album/guernica
+  with_links: []
+live: []
+members:
+- name: Emma Anderson
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Aristotle Burdick
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Landon Tran
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Johnny Alanise Morecetti
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Val Brown
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: I buried the Box with your Name
+    slug: i-buried-the-box-with-your-name
+connected:
+- name: I buried the Box with your Name
+  slug: i-buried-the-box-with-your-name
+  via:
+  - Val Brown
+sources:
+- label: Bandcamp
+  url: https://guernicaslc.bandcamp.com

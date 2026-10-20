@@ -1,0 +1,120 @@
+name: Neev
+slug: neev
+aka: []
+genres:
+- screamo
+tags:
+- mathy
+- emo
+country: United States
+country_code: US
+city: Memphis
+region: Tennessee
+geo:
+  lat: 35.1495
+  lon: -90.049
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: No One Wants to Sing (2016)'
+periods: null
+description: Neev is an American post-hardcore band from Memphis, TN.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Neev/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0007586860_10.jpg
+  width: 960
+  height: 960
+  page: https://neevtn.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://neevtn.bandcamp.com
+releases:
+- title: Those Things We Tomorrowed
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0155035747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://littlelrecords.bandcamp.com/album/those-things-we-tomorrowed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1087789869
+      track: 1807405521
+  source: https://littlelrecords.bandcamp.com/album/those-things-we-tomorrowed
+  with_links: []
+- title: No One Wants to Sing
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1192334734_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://neevtn.bandcamp.com/album/no-one-wants-to-sing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2666348648
+      track: 2544558730
+  source: https://neevtn.bandcamp.com/album/no-one-wants-to-sing
+  with_links: []
+live: []
+members:
+- name: Joe Barthol
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Taylor Bryant
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Siddhartha
+    slug: siddhartha
+- name: Weston Hall
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Garrett Galtelli
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Blair Davis
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Siddhartha
+    slug: siddhartha
+connected:
+- name: Siddhartha
+  slug: siddhartha
+  via:
+  - Taylor Bryant
+  - Blair Davis
+sources:
+- label: Bandcamp
+  url: https://neevtn.bandcamp.com

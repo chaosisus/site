@@ -1,0 +1,161 @@
+name: The End of the Century Party
+slug: the-end-of-the-century-party
+aka:
+- END OF THE CENTURY PARTY
+- End of the Century Party
+- The End Of The Century Party
+genres:
+- emoviolence
+- screamo
+tags:
+- powerviolence
+country: United States
+country_code: US
+city: Tampa
+region: Florida
+geo:
+  lat: 27.9475
+  lon: -82.4584
+formed: 1993
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1993
+  - 1999
+description: now defunct band from the Tampa area of Florida. they put out almost a dozen releases including an LP and many splits and comps with bands like Palatka, Spazz, No Comply, Eurich and Asshole Parade.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+End+of+the+Century+Party/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d2ef1a38985da4234ed9ef7738d428d5.jpg
+  width: 600
+  height: 400
+  page: https://www.last.fm/music/The+End+of+the+Century+Party
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://theendofthecenturyparty.bandcamp.com
+releases:
+- title: ST
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2525824450_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theendofthecenturyparty.bandcamp.com/album/the-end-of-the-century-party-st-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3878132174
+      track: 3007971166
+  source: https://theendofthecenturyparty.bandcamp.com/album/the-end-of-the-century-party-st-7
+  with_links: []
+- title: Songs-Dances-Drums
+  type: lp
+  year: 1996
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0730071163_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theendofthecenturyparty.bandcamp.com/album/songs-dances-drums-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3914870974
+      track: 3612858502
+  source: https://theendofthecenturyparty.bandcamp.com/album/songs-dances-drums-7
+  with_links: []
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Palatka
+  cover:
+    url: https://f4.bcbits.com/img/a0417783191_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theendofthecenturyparty.bandcamp.com/album/split-7-w-palatka
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1103243151
+      track: 3785133380
+  source: https://theendofthecenturyparty.bandcamp.com/album/split-7-w-palatka
+  with_links:
+  - name: Palatka
+    slug: palatka
+- title: Isn't It Perfectly Fucking Delightful To Be So Goddamn Certain
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2343721583_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theendofthecenturyparty.bandcamp.com/album/isnt-it-perfectly-fucking-delightful-to-be-so-goddamn-certain-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2947849524
+      track: 999042373
+  source: https://theendofthecenturyparty.bandcamp.com/album/isnt-it-perfectly-fucking-delightful-to-be-so-goddamn-certain-lp
+  with_links: []
+live:
+- title: End of the century Party (US) Live @ K13 squat, Ledeberg (Gent) BE. June 2nd 1999
+  url: https://www.youtube.com/watch?v=K44i80YirIw
+  channel: The Uncouth Youth
+  kind: full_set
+  year: 1999
+  seconds: 856
+  views: 259
+  embed:
+    type: youtube
+    video: K44i80YirIw
+members:
+- name: Edwin Velez
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gavin St. Denis
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Eric Owens
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: B. Rousse
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: In/Humanity
+  slug: in-humanity
+  via:
+  - B. Rousse
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+End+of+the+Century+Party
+- label: Bandcamp
+  url: https://theendofthecenturyparty.bandcamp.com

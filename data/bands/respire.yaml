@@ -1,0 +1,327 @@
+name: Respire
+slug: respire
+aka:
+- RESPIRE
+- respire
+genres:
+- screamo
+tags:
+- blackened
+- post-rock
+- post-metal
+country: Canada
+country_code: CA
+city: Toronto
+region: Ontario
+geo:
+  lat: 43.7064
+  lon: -79.3986
+formed: 2014
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Hiraeth (2024)'
+periods: null
+description: Canadian DIY collective Respire have been crafting cinematic, genre-defying soundscapes since forming in the bitter winter of 2013, when they spent evenings and weekends honing their craft in a frigid west-end Toronto basement. Blending lush, emotive orchestration with the fervor and aggression of blackened hardcore, Respire aim to create hopeful music for troubling times.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Respire/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fe021e3d73be96ba9c27188e756ce655.jpg
+  width: 1080
+  height: 721
+  page: https://www.last.fm/music/Respire
+  credit: Last.fm
+links:
+- label: official site
+  url: https://respirefamily.com/
+- label: bandcamp
+  url: https://respirefamily.bandcamp.com
+releases:
+- title: Demonstration
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3390931409_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://respirefamily.bandcamp.com/album/demonstration
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3427496477
+      track: 2363643018
+  source: https://respirefamily.bandcamp.com/album/demonstration
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Goth Girl
+  cover:
+    url: https://f4.bcbits.com/img/a0957821353_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://respirefamily.bandcamp.com/album/goth-girl-x-respire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 657661718
+  source: https://respirefamily.bandcamp.com/album/goth-girl-x-respire
+  with_links:
+  - name: Goth Girl
+    slug: null
+- title: gravity and grace
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2005968238_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parkinglotrecords.bandcamp.com/album/gravity-and-grace
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2893620157
+      track: 1426557117
+  source: https://parkinglotrecords.bandcamp.com/album/gravity-and-grace
+  with_links: []
+- title: Dénouement
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3591363642_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lefthandlabel.bandcamp.com/album/lhl004-respire-d-nouement
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2586876914
+      track: 2680644512
+  source: https://lefthandlabel.bandcamp.com/album/lhl004-respire-d-nouement
+  with_links: []
+- title: Black Line
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2346008945_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://respirefamily.bandcamp.com/album/black-line
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2998421881
+      track: 1476738145
+  source: https://respirefamily.bandcamp.com/album/black-line
+  with_links: []
+- title: réexposition
+  type: split
+  year: 2023
+  with:
+  - Bas Relief
+  - Planning for Burial
+  - Jordaan Mason
+  cover:
+    url: https://f4.bcbits.com/img/a3639118916_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://respirefamily.bandcamp.com/album/r-exposition
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3001965586
+      track: 3490626952
+  source: https://respirefamily.bandcamp.com/album/r-exposition
+  with_links:
+  - name: Bas Relief
+    slug: null
+  - name: Planning for Burial
+    slug: null
+  - name: Jordaan Mason
+    slug: null
+- title: Hiraeth
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2697068097_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://respirefamily.bandcamp.com/album/hiraeth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2834380189
+      track: 3827055562
+  source: https://respirefamily.bandcamp.com/album/hiraeth
+  with_links: []
+live:
+- title: Respire | Audiotree Worldwide
+  url: https://www.youtube.com/watch?v=uwrQegEcEOw
+  channel: Audiotree
+  kind: session
+  year: 2022
+  seconds: 1574
+  views: 15665
+  embed:
+    type: youtube
+    video: uwrQegEcEOw
+- title: RESPIRE - New Friends Fest 2019
+  url: https://www.youtube.com/watch?v=AcM4wkhftGg
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2019
+  seconds: 2510
+  views: 3280
+  embed:
+    type: youtube
+    video: AcM4wkhftGg
+- title: RESPIRE - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=N0PRCYtlpMI
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 2252
+  views: 500
+  embed:
+    type: youtube
+    video: N0PRCYtlpMI
+- title: Respire - Virtue / Shiver (Live at Lee's Palace, Toronto)
+  url: https://www.youtube.com/watch?v=TTIa1wfk9kM
+  channel: Respire
+  kind: live_song
+  year: 2019
+  seconds: 653
+  views: 569
+  embed:
+    type: youtube
+    video: TTIa1wfk9kM
+members:
+- name: Travis Dupuis
+  id: discogs:5497480
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Foxmoulder
+    slug: foxmoulder
+  - name: Homage
+    slug: null
+- name: Egin Kongoli
+  id: discogs:5497483
+  status: current
+  roles:
+  - synthesizer
+  - glockenspiel
+  - guitar
+  years: null
+  also:
+  - name: And Always
+    slug: and-always
+  - name: AGGRO FACTS
+    slug: null
+- name: Rohan Lilauwala
+  id: discogs:5497486
+  status: current
+  roles:
+  - glockenspiel
+  - guitar
+  years: null
+  also:
+  - name: Foxmoulder
+    slug: foxmoulder
+  - name: Votive
+    slug: votive
+  - name: Tower of Silence
+    slug: tower-of-silence
+  - name: Quone
+    slug: null
+- name: Eslin McKay
+  id: discogs:6491777
+  status: current
+  roles:
+  - violin
+  - viola
+  years: null
+  also: []
+- name: Emmett O’Reilly
+  id: discogs:5497488
+  status: current
+  roles:
+  - trumpet
+  years: null
+  also:
+  - name: Single Mothers
+    slug: null
+  - name: Stuck Out Here
+    slug: null
+  - name: Pkew Pkew Pkew (Gunshots)
+    slug: null
+  - name: Owen Wilson
+    slug: null
+  - name: Liver
+    slug: null
+- name: Ben Oliver
+  id: discogs:5497481
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Quone
+    slug: null
+- name: Darren Scarfo
+  id: discogs:5497484
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Foxmoulder
+    slug: foxmoulder
+  - name: Quone
+    slug: null
+connected:
+- name: Foxmoulder
+  slug: foxmoulder
+  via:
+  - Travis Dupuis
+  - Rohan Lilauwala
+  - Darren Scarfo
+- name: And Always
+  slug: and-always
+  via:
+  - Egin Kongoli
+  - egin kongoli
+- name: Tower of Silence
+  slug: tower-of-silence
+  via:
+  - Rohan Lilauwala
+- name: Votive
+  slug: votive
+  via:
+  - Rohan Lilauwala
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/48df7d36-b5b1-4509-8f28-13a5397091b3
+- label: Last.fm
+  url: https://www.last.fm/music/Respire
+- label: Discogs
+  url: https://www.discogs.com/artist/4769851-Respire-2
+- label: Bandcamp
+  url: https://respirefamily.bandcamp.com

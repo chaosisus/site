@@ -1,0 +1,175 @@
+name: Gensenkan
+slug: gensenkan
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: 7 Songs (2024)'
+periods: null
+description: A hardcore band from Tokyo, Japan.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10539598-Gensenkan
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d54efe063ef4c6a55c02fdfa27977c89.jpg
+  width: 740
+  height: 740
+  page: https://www.last.fm/music/Gensenkan
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://gensenkan.bandcamp.com
+releases:
+- title: Gensenkan
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0063803165_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gensenkan.bandcamp.com/album/gensenkan
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2632003301
+      track: 4109127255
+  source: https://gensenkan.bandcamp.com/album/gensenkan
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Zeami
+  cover:
+    url: https://f4.bcbits.com/img/a2932193068_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gensenkan.bandcamp.com/album/split-gensenkan-zeami
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2740753138
+      track: 4289756962
+  source: https://gensenkan.bandcamp.com/album/split-gensenkan-zeami
+  with_links:
+  - name: Zeami
+    slug: zeami
+- title: skramz
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1492337166_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gensenkan.bandcamp.com/album/skramz-2022
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4151203199
+      track: 709416941
+  source: https://gensenkan.bandcamp.com/album/skramz-2022
+  with_links: []
+- title: 7 Songs
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1513696695_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://northernsadnessproductions.bandcamp.com/album/7-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3091271319
+      track: 1475083877
+  source: https://northernsadnessproductions.bandcamp.com/album/7-songs
+  with_links: []
+live:
+- title: Gensenkan 20191108@PitBar
+  url: https://www.youtube.com/watch?v=e96c6SPwY24
+  channel: Gensenkan “Gensenkan”
+  kind: full_set
+  year: 2019
+  seconds: 862
+  views: 1128
+  embed:
+    type: youtube
+    video: e96c6SPwY24
+members:
+- name: Attila Taro
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Yohei Kamiyama
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Sans Visage
+    slug: sans-visage
+- name: Kuroha
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tamang
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ihara
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Sekiguchi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Sans Visage
+  slug: sans-visage
+  via:
+  - Yohei Kamiyama
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/7acdc9d0-1df6-4343-a991-b8d00cb8c4d8
+- label: Last.fm
+  url: https://www.last.fm/music/Gensenkan
+- label: Discogs
+  url: https://www.discogs.com/artist/10539598-Gensenkan
+- label: Bandcamp
+  url: https://gensenkan.bandcamp.com

@@ -1,0 +1,54 @@
+name: Ennui (IT)
+slug: ennui-it
+aka: []
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Sanremo
+region: null
+geo:
+  lat: 43.8173
+  lon: 7.7772
+formed: 2015
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0005030175_10.jpg
+  width: 1152
+  height: 768
+  page: https://ennuiscreamo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ennuiscreamo.bandcamp.com
+releases:
+- title: Al fin di mostrare di non sapere cosa alcuna
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2305066266_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ennuiscreamo.bandcamp.com/album/al-fin-di-mostrare-di-non-sapere-cosa-alcuna
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4048585539
+      track: 3329375726
+  source: https://ennuiscreamo.bandcamp.com/album/al-fin-di-mostrare-di-non-sapere-cosa-alcuna
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ennuiscreamo.bandcamp.com

@@ -1,0 +1,92 @@
+name: Prado
+slug: prado
+aka: []
+genres:
+- screamo
+tags: []
+country: Portugal
+country_code: PT
+city: Lisbon
+region: null
+geo:
+  lat: 38.7251
+  lon: -9.1498
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0046746084_10.jpg
+  width: 1200
+  height: 800
+  page: https://pradopradoprado.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://pradopradoprado.bandcamp.com
+releases:
+- title: Quantas Vezes Ao Sol Até Eu Morrer
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2606728822_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pradopradoprado.bandcamp.com/album/quantas-vezes-ao-sol-at-eu-morrer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3029464479
+      track: 220907762
+  source: https://pradopradoprado.bandcamp.com/album/quantas-vezes-ao-sol-at-eu-morrer
+  with_links: []
+live: []
+members:
+- name: Didi Faria
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matilde Furtado
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: João Patrício
+  id: null
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+- name: João Vouga
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Zé Carvalho
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://pradopradoprado.bandcamp.com

@@ -1,0 +1,124 @@
+name: Ultra Love
+slug: ultra-love
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Canada
+country_code: CA
+city: Ottawa
+region: Ontario
+geo:
+  lat: 45.4112
+  lon: -75.6981
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Post-hardcore three-piece from Ottawa, Ontario, Canada.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/11195954-Ultra-Love-2
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c8178b07c4f7cfca6e5b125de265efa7.jpg
+  width: 1199
+  height: 697
+  page: https://www.last.fm/music/ultra+love
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://ultra-love.bandcamp.com
+releases:
+- title: Ultra Love
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0748281059_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/ultra-love
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1849535962
+      track: 1733532847
+  source: https://zzdiy.bandcamp.com/album/ultra-love
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - City Of Industry
+  cover:
+    url: https://f4.bcbits.com/img/a0353070589_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cityofindustry.bandcamp.com/album/city-of-industry-ultra-love-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2657023178
+  source: https://www.discogs.com/release/29530096-City-Of-Industry-3-Ultra-Love-2-City-Of-IndustryUltra-Love-Split
+  with_links:
+  - name: City Of Industry
+    slug: null
+- title: Slow Spark
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3748522175_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/slow-spark
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2901586116
+      track: 1138900165
+  source: https://nofuneralsound.bandcamp.com/album/slow-spark
+  with_links: []
+live: []
+members:
+- name: Eric Elgar
+  id: discogs:11195963
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Pascale Arpin
+  id: discogs:2319384
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ted Hall
+  id: discogs:11195960
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/45aa8ff7-a234-47ad-bdd3-13d93b7ff255
+- label: Last.fm
+  url: https://www.last.fm/music/ultra+love
+- label: Discogs
+  url: https://www.discogs.com/artist/11195954-Ultra-Love-2
+- label: Bandcamp
+  url: https://ultra-love.bandcamp.com

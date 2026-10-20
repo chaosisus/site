@@ -1,0 +1,160 @@
+name: Violent Breakfast
+slug: violent-breakfast
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Pisa
+region: Tuscany
+geo:
+  lat: 43.7085
+  lon: 10.4036
+formed: 2005
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2008)'
+periods: null
+description: VIOLENTBREAKFAST is the name of a 5-piece post-hardcore\screamo band from Pisa\Italy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Violent+Breakfast/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8b3157f3fe0548f082f9a142d7f9cbc5.jpg
+  width: 589
+  height: 442
+  page: https://www.last.fm/music/Violent+Breakfast/+images/8b3157f3fe0548f082f9a142d7f9cbc5
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1811975-Violent-Breakfast
+releases:
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - El Eje Del Mäl
+  - Shooting Victor Francis
+  - Socrates
+  cover:
+    url: https://i.discogs.com/DV-puDuA88vCwdv1SJDTRHZrNQ_MWfjJZCX4x5hTxnc/rs:fit/g:sm/q:90/h:522/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzQ3/MTEtMTc3NDU0MTYz/OC05NDIxLmpwZWc.jpeg
+    width: 600
+    height: 522
+  listen:
+    url: https://www.youtube.com/watch?v=8NR9Kckf7vQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8NR9Kckf7vQ
+  source: https://www.discogs.com/release/3974711-El-Eje-Del-Mäl-Shooting-Victor-Francis-Socrates-3-Violent-Breakfast-4-Way-Split
+  with_links:
+  - name: El Eje Del Mäl
+    slug: el-eje-del-mal
+  - name: Shooting Victor Francis
+    slug: null
+  - name: Socrates
+    slug: null
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Laghetto
+  cover:
+    url: https://i.discogs.com/U4ebPRb2AzMEPS3cap-AfIlw6D4mKSsyEP-Y6ZLZHmo/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjg5/MDgtMTc0NjAzMTIz/NS05MzU2LmpwZWc.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=HCz-szz5v_4
+    platform: youtube
+    embed:
+      type: youtube
+      video: HCz-szz5v_4
+  source: https://www.discogs.com/release/2268908-Violentbreakfast-Laghetto-Split-7
+  with_links:
+  - name: Laghetto
+    slug: null
+- title: Nient'Altro Che Tempo
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/_GER1D6hCjPCxM4VNFY0Z4hKNihtIlgkWjryRQCYSvA/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjU2/ODMtMTU1MTU0Mzk4/MS0yMzA4LmpwZWc.jpeg
+    width: 600
+    height: 537
+  listen:
+    url: https://www.youtube.com/watch?v=6Nm0xIIzdmY
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6Nm0xIIzdmY
+  source: https://www.discogs.com/master/435536-Violent-Breakfast-NientAltro-Che-Tempo
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Pyramids
+  cover:
+    url: https://i.discogs.com/ZXbcSEdRhV65EF107K5Wdx-HwHdZbngxl8xpti7W7ik/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDgy/NDItMTI4OTkxMTgx/Ni5qcGVn.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=v902A2GUnpQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: v902A2GUnpQ
+  source: https://www.discogs.com/release/2548242-Pyramids-3-Violent-Breakfast-Pyramids-Violent-Breakfast
+  with_links:
+  - name: Pyramids
+    slug: null
+live: []
+members:
+- name: Nicola Granchi
+  id: discogs:2427340
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Gottesmorder
+    slug: null
+  - name: Chambers
+    slug: null
+- name: Theo Ricoveri
+  id: discogs:4345234
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Chambers
+    slug: null
+- name: Luca
+  id: discogs:5478612
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Andrea Celandroni
+  id: discogs:5542068
+  status: current
+  roles:
+  - keyboards
+  - vocals
+  years: null
+  also:
+  - name: Chambers
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Violent+Breakfast
+- label: Discogs
+  url: https://www.discogs.com/artist/1811975-Violent-Breakfast

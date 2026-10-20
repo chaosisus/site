@@ -1,0 +1,115 @@
+name: Nine Necks
+slug: nine-necks
+aka: []
+genres:
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/YEPrciVLOQk/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=YEPrciVLOQk
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ninenecks.bandcamp.com
+releases:
+- title: Nine Necks
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2398476798_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ninenecks.bandcamp.com/album/nine-necks
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 35457392
+      track: 2493240002
+  source: https://ninenecks.bandcamp.com/album/nine-necks
+  with_links: []
+- title: Ritual & Demise
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3647848079_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ninenecks.bandcamp.com/album/ritual-demise
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1207738573
+      track: 2964215224
+  source: https://ninenecks.bandcamp.com/album/ritual-demise
+  with_links: []
+live:
+- title: Nine Necks - "Laid to Rest" (Live in LA)
+  url: https://www.youtube.com/watch?v=YEPrciVLOQk
+  channel: Nine Necks
+  kind: live_song
+  year: 2025
+  seconds: 162
+  views: 11
+  embed:
+    type: youtube
+    video: YEPrciVLOQk
+members:
+- name: Joel
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Joe
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matt
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Patrick
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nine+Necks
+- label: Bandcamp
+  url: https://ninenecks.bandcamp.com

@@ -1,0 +1,123 @@
+name: MY HOUSE WALKTHROUGH
+slug: my-house-walkthrough
+aka:
+- My House Walkthrough
+genres:
+- emoviolence
+tags:
+- mathy
+- noise
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0045884735_10.jpg
+  width: 640
+  height: 480
+  page: https://myhousewalkthrough.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://myhousewalkthrough.bandcamp.com
+releases:
+- title: T.P.E.
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0619312548_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myhousewalkthrough.bandcamp.com/album/t-p-e
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 760874426
+      track: 1758431907
+  source: https://myhousewalkthrough.bandcamp.com/album/t-p-e
+  with_links: []
+live:
+- title: My House Walkthrough - Live in Carrboro, North Carolina
+  url: https://www.youtube.com/watch?v=hnH-emFhL-E
+  channel: video dumps for my friends
+  kind: full_set
+  year: 2026
+  seconds: 2395
+  views: 85
+  embed:
+    type: youtube
+    video: hnH-emFhL-E
+- title: My House Walkthrough (Full Set) – Live at Rosetta Chapel | Louisville, KY | August 14, 2026
+  url: https://www.youtube.com/watch?v=UA6q3XjNdJk
+  channel: Señor Diablo
+  kind: full_set
+  year: 2026
+  seconds: 2288
+  views: 35
+  embed:
+    type: youtube
+    video: UA6q3XjNdJk
+members:
+- name: Dylan
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - clarinet
+  - bass
+  years: null
+  also: []
+- name: Aidan
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  - noise
+  years: null
+  also: []
+- name: Will
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  - trumpet
+  - flute
+  years: null
+  also: []
+- name: Yeon
+  id: null
+  status: current
+  roles:
+  - saxophone
+  - noise
+  years: null
+  also: []
+- name: Kai
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/MY+HOUSE+WALKTHROUGH
+- label: Bandcamp
+  url: https://myhousewalkthrough.bandcamp.com

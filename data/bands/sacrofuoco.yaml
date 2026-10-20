@@ -1,0 +1,66 @@
+name: Sacrofuoco
+slug: sacrofuoco
+aka:
+- SACROFUOCO
+- sacrofuoco
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+- post-rock
+country: Italy
+country_code: IT
+city: Turin
+region: null
+geo:
+  lat: 45.0705
+  lon: 7.6868
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: anni luce (2024)'
+periods: null
+description: A band from Turin, Italy
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/14330621-sacrofuoco
+photo:
+  url: https://f4.bcbits.com/img/0035370911_10.jpg
+  width: 1200
+  height: 722
+  page: https://sacrofuoco.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sacrofuoco.bandcamp.com
+releases:
+- title: anni luce
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4004891568_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/anni-luce
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 780501313
+      track: 686155284
+  source: https://shoverec.bandcamp.com/album/anni-luce
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sacrofuoco
+- label: Discogs
+  url: https://www.discogs.com/artist/14330621-sacrofuoco
+- label: Bandcamp
+  url: https://sacrofuoco.bandcamp.com

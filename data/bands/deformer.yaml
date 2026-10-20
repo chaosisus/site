@@ -1,0 +1,82 @@
+name: Déformer
+slug: deformer
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Spokane
+region: Washington
+geo:
+  lat: 47.6597
+  lon: -117.4291
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://deformer509.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - East Sherman
+  cover:
+    url: https://f4.bcbits.com/img/a3423419479_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deformer509.bandcamp.com/album/split-with-east-sherman
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3682563229
+      track: 3335828307
+  source: https://deformer509.bandcamp.com/album/split-with-east-sherman
+  with_links:
+  - name: East Sherman
+    slug: null
+live: []
+members:
+- name: Jake Shaw
+  id: discogs:4778189
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jason Wolpert
+  id: discogs:3303376
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Coma Regalia
+    slug: coma-regalia
+connected:
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Jason Wolpert
+- name: Coma Regalia
+  slug: coma-regalia
+  via:
+  - Jason Wolpert
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/D%C3%A9former
+- label: Bandcamp
+  url: https://deformer509.bandcamp.com

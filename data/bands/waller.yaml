@@ -1,0 +1,164 @@
+name: Waller
+slug: waller
+aka:
+- Waller.
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Berlin
+region: Maryland
+geo:
+  lat: 38.3226
+  lon: -75.2177
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2014)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ddbf5a0012775f93f192d2b841e0e742.jpg
+  width: 640
+  height: 960
+  page: https://www.last.fm/music/Waller
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://waller410.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Destroyers Of
+  cover:
+    url: https://f4.bcbits.com/img/a2335607665_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://waller410.bandcamp.com/album/destroyers-of-waller-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2560424290
+      track: 2194434990
+  source: https://waller410.bandcamp.com/album/destroyers-of-waller-split
+  with_links:
+  - name: Destroyers Of
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - the truth about dreaming
+  cover:
+    url: https://f4.bcbits.com/img/a1059642869_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://waller410.bandcamp.com/album/split-w-the-truth-about-dreaming
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2918979944
+      track: 2638981155
+  source: https://waller410.bandcamp.com/album/split-w-the-truth-about-dreaming
+  with_links:
+  - name: the truth about dreaming
+    slug: the-truth-about-dreaming
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - MPHIAT
+  cover:
+    url: https://f4.bcbits.com/img/a3038979728_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://waller410.bandcamp.com/album/split-w-mphiat
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1967921718
+      track: 1355145658
+  source: https://waller410.bandcamp.com/album/split-w-mphiat
+  with_links:
+  - name: MPHIAT
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - story of floating weeds
+  cover:
+    url: https://f4.bcbits.com/img/a3341670494_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://waller410.bandcamp.com/album/split-w-story-of-floating-weeds
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 495169361
+      track: 858016497
+  source: https://waller410.bandcamp.com/album/split-w-story-of-floating-weeds
+  with_links:
+  - name: story of floating weeds
+    slug: null
+live: []
+members:
+- name: Ian Gillin
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: '[This is not for you.]'
+    slug: this-is-not-for-you
+- name: Gabe Solomon
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mike Kelly
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Avery Mallon
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: '[This is not for you.]'
+  slug: this-is-not-for-you
+  via:
+  - Ian Gillin
+- name: Summons To Yomi
+  slug: summons-to-yomi
+  via:
+  - Avery Mallon
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Waller
+- label: Bandcamp
+  url: https://waller410.bandcamp.com

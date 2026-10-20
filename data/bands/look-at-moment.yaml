@@ -1,0 +1,58 @@
+name: Look At Moment
+slug: look-at-moment
+aka:
+- Look at moment
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bad195874124128d413f568e6391a5bd.jpg
+  width: 730
+  height: 335
+  page: https://www.last.fm/music/Look+at+moment
+  credit: Last.fm
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Sans Visage
+  cover:
+    url: https://f4.bcbits.com/img/a2267160258_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lefthandlabel.bandcamp.com/album/lhl020-sans-visage-look-at-moment-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 936543848
+      track: 3598854981
+  source: https://lefthandlabel.bandcamp.com/album/lhl020-sans-visage-look-at-moment-split
+  with_links:
+  - name: Sans Visage
+    slug: sans-visage
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Look+at+moment

@@ -1,0 +1,111 @@
+name: Marital Roles
+slug: marital-roles
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Sick Nutsman (2013)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/383c3697290146d8955b1e98e3ca15d4.jpg
+  width: 500
+  height: 331
+  page: https://www.last.fm/music/Marital+Roles
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://maritalroles.bandcamp.com
+releases:
+- title: The Sick Nutsman
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2650509787_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maritalroles.bandcamp.com/album/the-sick-nutsman-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2599689502
+      track: 4029434273
+  source: https://maritalroles.bandcamp.com/album/the-sick-nutsman-ep
+  with_links: []
+live:
+- title: Marital Roles [Full Set]
+  url: https://www.youtube.com/watch?v=Ic0J0nFuL6w
+  channel: bojo15
+  kind: full_set
+  year: 2012
+  seconds: 595
+  views: 502
+  embed:
+    type: youtube
+    video: Ic0J0nFuL6w
+- title: Marital Roles Set
+  url: https://www.youtube.com/watch?v=DOhYp9dXuXo
+  channel: FRevlBox
+  kind: full_set
+  year: 2012
+  seconds: 987
+  views: 483
+  embed:
+    type: youtube
+    video: DOhYp9dXuXo
+- title: Marital Roles 8.31.12 @ IHOP
+  url: https://www.youtube.com/watch?v=CKrDeeTIHNA
+  channel: Bones2292
+  kind: full_set
+  year: 2012
+  seconds: 787
+  views: 175
+  embed:
+    type: youtube
+    video: CKrDeeTIHNA
+members:
+- name: Spencer Hannowsky
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Grady Farris
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: James Reuter
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Marital+Roles
+- label: Bandcamp
+  url: https://maritalroles.bandcamp.com

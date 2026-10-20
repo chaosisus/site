@@ -1,0 +1,149 @@
+name: Soar
+slug: soar
+aka: []
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Caen
+region: null
+geo:
+  lat: 49.1859
+  lon: -0.3591
+formed: 1998
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2000)'
+periods: null
+description: Now defunct hardcore punk band from Caen, France.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1083859-Soar
+photo:
+  url: https://i.discogs.com/W48gdQLymvxbKPrq1Ieq926vd6EgXRg3DMV0dCkA9ho/rs:fit/g:sm/q:90/h:600/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwODM4/NTktMTY2ODUxNjAy/OC00NDA5LnBuZw.jpeg
+  width: 582
+  height: 599
+  page: https://www.discogs.com/artist/1083859-Soar
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1083859-Soar
+releases:
+- title: Soar
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/aRbV04Jt-4Y31xME4ck12ykkmg05FhyeXmWQGDgwIx4/rs:fit/g:sm/q:90/h:600/w:396/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzY1/NzItMTQxODY1MzE1/MS02NzkwLmpwZWc.jpeg
+    width: 396
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=opkyRwrumlU
+    platform: youtube
+    embed:
+      type: youtube
+      video: opkyRwrumlU
+  source: https://www.discogs.com/release/1436572-Soar-Soar
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - Grievance
+  cover:
+    url: https://i.discogs.com/kB0ywKDFFCJJ4-w555-mT9WQ-QbxSZiFS4lr9ksEXlY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODA2/NjgtMTQxNzMyODk4/My0yNjIxLmpwZWc.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=PK4luHFuj3E
+    platform: youtube
+    embed:
+      type: youtube
+      video: PK4luHFuj3E
+  source: https://www.discogs.com/master/170765-Soar-Grievance-Split-EP
+  with_links:
+  - name: Grievance
+    slug: null
+live: []
+members:
+- name: fabrice tanguy
+  id: discogs:1086545
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cause & Effect
+    slug: null
+  - name: Lee Majors
+    slug: null
+  - name: Mogadiscio
+    slug: null
+- name: adrien philippe
+  id: discogs:1086546
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Karras
+    slug: null
+  - name: Fuaim Catha
+    slug: null
+  - name: Sur La Route Du Docteur Paradi
+    slug: null
+  - name: Exhaustion
+    slug: null
+- name: pierre battais
+  id: discogs:1086547
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Mogadiscio
+    slug: null
+- name: sandro cargnelli
+  id: discogs:1086548
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Season
+    slug: season
+  - name: Karras
+    slug: null
+  - name: Hippies Of Today
+    slug: null
+  - name: Cause & Effect
+    slug: null
+  - name: Lee Majors
+    slug: null
+- name: bastien jouvin
+  id: discogs:1086549
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Amanda Woodward
+    slug: amanda-woodward
+  - name: Mogadiscio
+    slug: null
+connected:
+- name: Amanda Woodward
+  slug: amanda-woodward
+  via:
+  - bastien jouvin
+- name: Season
+  slug: season
+  via:
+  - sandro cargnelli
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1083859-Soar

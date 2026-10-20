@@ -1,0 +1,210 @@
+name: This Ship Will Sink
+slug: this-ship-will-sink
+aka:
+- this ship will sink
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New Jersey
+geo: null
+formed: 2003
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2003
+  - 2005
+description: This Ship Will Sink was a short-lived three-piece screamo/metalcore band from New Jersey. They formed in 2003, but were only active from 2004 to 2005. This was Tom Schlatter's project after You And I and The Assistant.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1872516-This-Ship-Will-Sink
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1872516
+releases:
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - The Assistant
+  - Takaru
+  cover:
+    url: https://i.discogs.com/12O5uRwN0-gejtznH97OwdrMw7pxq07Q_ymAppY9bb8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDU5/MTUtMTI3ODUwMDE0/OS5qcGVn.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=iX44pymO918
+    platform: youtube
+    embed:
+      type: youtube
+      video: iX44pymO918
+  source: https://musicbrainz.org/release-group/f3d823b0-8c94-3bad-b929-0a35ddb783cc
+  with_links:
+  - name: The Assistant
+    slug: the-assistant
+  - name: Takaru
+    slug: takaru
+- title: This Ship Will Sink
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1491426069_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thearchivistlabel.bandcamp.com/album/this-ship-will-sink
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2842095573
+      track: 97803407
+  source: https://thearchivistlabel.bandcamp.com/album/this-ship-will-sink
+  with_links: []
+- title: You Are Precisely My Cup of Tea
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0380403543_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://paxaeternum.bandcamp.com/album/you-are-precisely-my-cup-of-tea
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 869193028
+      track: 998780818
+  source: https://musicbrainz.org/release-group/eb0f1cf1-a383-3db2-94db-63a6f6cb18f8
+  with_links: []
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Is This Real
+  cover:
+    url: https://i.discogs.com/COXEjqfoE8QH0UBUR341hhlu375plefiaZgtbCJK-Qo/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzU2/ODktMTcyOTgwNTQ0/My03MDI1LmpwZWc.jpeg
+    width: 595
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=ywB-tgk6gOM
+    platform: youtube
+    embed:
+      type: youtube
+      video: ywB-tgk6gOM
+  source: https://www.discogs.com/release/2875689-Is-This-Real-This-Ship-Will-Sink-Split-Seven-Inch-Record
+  with_links:
+  - name: Is This Real
+    slug: null
+live:
+- title: This Ship Will Sink 02/21/04 @ the Bruce House in Oaklyn, NJ (full set)
+  url: https://www.youtube.com/watch?v=dHAv2zj2iTs
+  channel: waxeater
+  kind: full_set
+  year: 2004
+  seconds: 1267
+  views: 730
+  embed:
+    type: youtube
+    video: dHAv2zj2iTs
+members:
+- name: Thomas Schlatter
+  id: discogs:294017
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: The Assistant
+    slug: the-assistant
+  - name: Saetia
+    slug: saetia
+  - name: Metastatic
+    slug: metastatic
+  - name: You and I
+    slug: you-and-i
+  - name: Capacities
+    slug: capacities
+  - name: What of Us
+    slug: what-of-us
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Sevin
+    slug: null
+  - name: Instil
+    slug: null
+- name: Steve Casola
+  id: discogs:1872514
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Jason Whitman
+  id: discogs:1872515
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Capacities
+  slug: capacities
+  via:
+  - Thomas Schlatter
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Thomas Schlatter
+- name: Hundreds of AU
+  slug: hundreds-of-au
+  via:
+  - Thomas Schlatter
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Thomas Schlatter
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Thomas Schlatter
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Thomas Schlatter
+- name: Saetia
+  slug: saetia
+  via:
+  - Thomas Schlatter
+- name: The Assistant
+  slug: the-assistant
+  via:
+  - Thomas Schlatter
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Thomas Schlatter
+- name: You and I
+  slug: you-and-i
+  via:
+  - Thomas Schlatter
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a8c9649c-5778-4fe1-9c96-2e5e1da948e7
+- label: Discogs
+  url: https://www.discogs.com/artist/1872516-This-Ship-Will-Sink

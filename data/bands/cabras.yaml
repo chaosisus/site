@@ -1,0 +1,135 @@
+name: Cabras
+slug: cabras
+aka:
+- CBRS
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Ecuador
+country_code: EC
+city: Guayaquil
+region: null
+geo:
+  lat: -2.1962
+  lon: -79.8862
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2014
+  - null
+description: '"We make abrasive music for introspective punx." CBRS is an Emo / Post-Hardcore band from Guayaquil, Ecuador.'
+description_source:
+  label: Last.fm, translated
+  url: https://www.last.fm/music/Cbrs/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0047073543_10.jpg
+  width: 1200
+  height: 801
+  page: https://loscabrasgye.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://loscabrasgye.bandcamp.com
+releases:
+- title: CBRS
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4244957974_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loscabrasgye.bandcamp.com/album/cbrs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2770495012
+      track: 3335880095
+  source: https://loscabrasgye.bandcamp.com/album/cbrs
+  with_links: []
+- title: Ensayo sobre los afectos
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1062155173_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loscabrasgye.bandcamp.com/album/ensayo-sobre-los-afectos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1642923297
+      track: 4027063386
+  source: https://loscabrasgye.bandcamp.com/album/ensayo-sobre-los-afectos
+  with_links: []
+- title: Cabras
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2124594921_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loscabrasgye.bandcamp.com/album/cabras
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1372382521
+      track: 2000721906
+  source: https://loscabrasgye.bandcamp.com/album/cabras
+  with_links: []
+live: []
+members:
+- name: Carlos Proaño
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Adrián Vélez
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Juan José Araujo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Xavier Rendón
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Paul Espinoza
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Jorge Bonilla
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3a3fb4a9-a7fe-4212-bbd7-ab44081a1401
+- label: Last.fm
+  url: https://www.last.fm/music/Cbrs
+- label: Bandcamp
+  url: https://loscabrasgye.bandcamp.com

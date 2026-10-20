@@ -1,0 +1,88 @@
+name: Foilsick
+slug: foilsick
+aka:
+- foilsick
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Reno
+region: Nevada
+geo:
+  lat: 39.5296
+  lon: -119.8138
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0039076043_10.jpg
+  width: 1200
+  height: 800
+  page: https://foilsick.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://foilsick.bandcamp.com
+releases:
+- title: Oh, Dear
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2471269131_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foilsick.bandcamp.com/album/oh-dear-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2051363596
+      track: 1218909042
+  source: https://foilsick.bandcamp.com/album/oh-dear-ep
+  with_links: []
+live:
+- title: FOILSICK LIVE IN BLOOMINGTON 4/12/25
+  url: https://www.youtube.com/watch?v=H0r3OX2NRCQ
+  channel: Moazit Altamirano
+  kind: full_set
+  year: 2025
+  seconds: 1025
+  views: 324
+  embed:
+    type: youtube
+    video: H0r3OX2NRCQ
+- title: foilsick live @ the che cafe (2/23/24)
+  url: https://www.youtube.com/watch?v=BED19QamENU
+  channel: what's real?
+  kind: full_set
+  year: 2024
+  seconds: 729
+  views: 279
+  embed:
+    type: youtube
+    video: BED19QamENU
+- title: Foilsick live in Reno, NV 11/7/23 @ The Holland Project
+  url: https://www.youtube.com/watch?v=ZWOS6RjwoC4
+  channel: Jon C
+  kind: full_set
+  year: 2023
+  seconds: 762
+  views: 145
+  embed:
+    type: youtube
+    video: ZWOS6RjwoC4
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Foilsick
+- label: Bandcamp
+  url: https://foilsick.bandcamp.com

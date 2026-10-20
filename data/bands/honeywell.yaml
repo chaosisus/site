@@ -1,0 +1,211 @@
+name: Honeywell
+slug: honeywell
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Corona
+region: California
+geo:
+  lat: 33.8753
+  lon: -117.5664
+formed: 1989
+formed_basis: source
+ended: 1996
+status: inactive
+status_basis: source
+periods:
+- - 1989
+  - 1996
+description: American chaotic noise hardcore band from Corona, California, active from late 1991 to 1996. One of the first "screamo" (or "chaos emo") bands - this is after the fact. Honeywell was a hardcore band with influences of industrial and experimental music as well as metal and rock.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/884219-Honeywell
+photo:
+  url: https://i.discogs.com/qEDsc-gbtjsW9Og9QjWITbZ0HQ5sqvCeuhN-VaGXLbI/rs:fit/g:sm/q:90/h:600/w:487/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg4NDIx/OS0xNzc1ODk1NjU3/LTM3NzguanBlZw.jpeg
+  width: 487
+  height: 600
+  page: https://www.discogs.com/artist/884219-Honeywell
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/884219
+releases:
+- title: Honeywell
+  type: ep
+  year: 1993
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/2913d857-6f4b-49b0-9391-cfe166c9afcd/44514691626-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=clUblGM3tp0
+    platform: youtube
+    embed:
+      type: youtube
+      video: clUblGM3tp0
+  source: https://musicbrainz.org/release-group/3d9808dc-6bd3-48db-bf72-c624e4a69e1c
+  with_links: []
+- title: Industry
+  type: lp
+  year: 1993
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/aaea440a-aafc-4081-a4d4-9fe5a161fa19/41995308260-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=kQYUnYZXPGY
+    platform: youtube
+    embed:
+      type: youtube
+      video: kQYUnYZXPGY
+  source: https://musicbrainz.org/release-group/8ecad03b-b675-44fd-8357-bf2361e4e7b4
+  with_links: []
+- title: Electric Kool Aid
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/_Y5CdUvSqq34dIPHW6132ydQv-OLALY0A-5cTej4ghI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTgy/ODQtMTM2OTYxNjQx/Ni04NzcxLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=RQaIbcdPeKs
+    platform: youtube
+    embed:
+      type: youtube
+      video: RQaIbcdPeKs
+  source: https://www.discogs.com/release/1258284-Honeywell-Electric-Kool-Aid
+  with_links: []
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Reach Out
+  cover:
+    url: https://coverartarchive.org/release/65058672-56a8-46f3-a5ed-926d80755946/45467326915-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=y9CHzpuSMAs
+    platform: youtube
+    embed:
+      type: youtube
+      video: y9CHzpuSMAs
+  source: https://musicbrainz.org/release-group/b6659899-39fd-4995-a277-dbd26828307b
+  with_links:
+  - name: Reach Out
+    slug: null
+live:
+- title: Honeywell live - Motley Underground @ Scripps College in Clairemont, CA...1992 emo,hardcore
+  url: https://www.youtube.com/watch?v=4I9Glq75_OA
+  channel: Badorties
+  kind: full_set
+  year: 1992
+  seconds: 1360
+  views: 755
+  embed:
+    type: youtube
+    video: 4I9Glq75_OA
+- title: Honeywell - Live On KSPC (proto-emoviolence/screamo/hardcore punk 1992 full live set)
+  url: https://www.youtube.com/watch?v=bdnukldDSJQ
+  channel: Xskramz_archivistX
+  kind: full_set
+  year: 1992
+  seconds: 2063
+  views: 931
+  embed:
+    type: youtube
+    video: bdnukldDSJQ
+- title: Honeywell - live on kspc radio
+  url: https://www.youtube.com/watch?v=wIKyPKQVDrw
+  channel: bink9al4
+  kind: session
+  year: 2019
+  seconds: 1728
+  views: 1029
+  embed:
+    type: youtube
+    video: wIKyPKQVDrw
+members:
+- name: Josh Lewis
+  id: discogs:1063404
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Volume Eleven
+    slug: volume-eleven
+- name: Ryan Hildebrand
+  id: discogs:378088
+  status: current
+  roles:
+  - drums
+  - guitar
+  years: null
+  also:
+  - name: Volume Eleven
+    slug: volume-eleven
+  - name: Los Cincos
+    slug: null
+  - name: One Eyed Richard And The Goddamn Liars
+    slug: null
+  - name: The Cruise Control Hearts
+    slug: null
+  - name: Joy's Little Boy
+    slug: null
+- name: Bobby Adams
+  id: discogs:1963966
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Volume Eleven
+    slug: volume-eleven
+  - name: Los Cincos
+    slug: null
+  - name: Gromskull
+    slug: null
+  - name: Manumission
+    slug: null
+  - name: Loomis Slovak
+    slug: null
+  - name: Pigs In The Ground
+    slug: null
+  - name: Diatric Puds and the Blobettes
+    slug: null
+  - name: Mummers (Eype)
+    slug: null
+  - name: Man Slaughter
+    slug: null
+  - name: Syncopation
+    slug: null
+  - name: One Eyed Richard And The Goddamn Liars
+    slug: null
+  - name: Aye Aye Captain
+    slug: null
+- name: Ryan Elliot
+  id: discogs:3209019
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Volume Eleven
+  slug: volume-eleven
+  via:
+  - Josh Lewis
+  - Ryan Hildebrand
+  - Bobby Adams
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/38c9e76e-cbc7-4045-9070-057f3c3d94ba
+- label: Discogs
+  url: https://www.discogs.com/artist/884219-Honeywell

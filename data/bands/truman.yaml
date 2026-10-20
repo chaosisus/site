@@ -1,0 +1,173 @@
+name: Truman
+slug: truman
+aka:
+- TRUMAN
+- truman
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: ma doi (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0009995901_10.jpg
+  width: 750
+  height: 739
+  page: https://trumanrva.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://trumanrva.bandcamp.com
+releases:
+- title: Truman
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4134537472_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trumanrva.bandcamp.com/album/truman-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3924662185
+      track: 2461521786
+  source: https://trumanrva.bandcamp.com/album/truman-ep
+  with_links: []
+- title: Ikebana
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1305870903_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trumanrva.bandcamp.com/album/ikebana
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4184905572
+      track: 1274132402
+  source: https://trumanrva.bandcamp.com/album/ikebana
+  with_links: []
+- title: exponential decay
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://i.discogs.com/U-q7OXsdxxaJ-Zr08lzG4HkPtbtWDRAh2SAUu-l1Oro/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzMy/MDA2LTE2OTg1Mjc2/MzEtNjAyOS5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/watch?v=JQgTNGRxFSU
+    platform: youtube
+    embed:
+      type: youtube
+      video: JQgTNGRxFSU
+  source: https://www.discogs.com/release/28732006-Truman-5-exponential-decay
+  with_links: []
+- title: ma doi
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1959001062_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/ma-doi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2705573779
+      track: 2441230802
+  source: https://middlemanrecords.bandcamp.com/album/ma-doi
+  with_links: []
+live: []
+members:
+- name: Mitchie Shue
+  id: discogs:5065729
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: page of concrete
+    slug: page-of-concrete
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Samarra
+    slug: samarra
+  - name: Listless
+    slug: null
+- name: Charlie Perris
+  id: discogs:3453332
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Tawny Peaks
+    slug: null
+- name: Dylan Anderson
+  id: discogs:5065730
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Benson Truong
+  id: discogs:5065731
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Hawak
+    slug: hawak
+  - name: Awakebutstillinbed
+    slug: null
+connected:
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - Mitchie Shue
+- name: Hawak
+  slug: hawak
+  via:
+  - Benson Truong
+- name: page of concrete
+  slug: page-of-concrete
+  via:
+  - Mitchie Shue
+- name: Samarra
+  slug: samarra
+  via:
+  - Mitchie Shue
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/2c5b708e-a0f3-4a2a-b6ec-ef7db690c344
+- label: Discogs
+  url: https://www.discogs.com/artist/4461966-Truman-5
+- label: Bandcamp
+  url: https://trumanrva.bandcamp.com

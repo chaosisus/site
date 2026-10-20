@@ -1,0 +1,179 @@
+name: herlovebeheadsdaisies
+slug: herlovebeheadsdaisies
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: San Antonio
+region: Texas
+geo:
+  lat: 29.4241
+  lon: -98.4936
+formed: 2022
+formed_basis: source
+ended: 2024
+status: inactive
+status_basis: source
+periods:
+- - 2022
+  - 2024
+description: herlovebeheadsdaisies were a 3 piece screamo band from San Antonio, Texas that formed in 2022. Their debut show was at Harlan Highschool Library on April 13th, 2022 and have since released a two-track demo. They released an Album on June 28th, 2023 titled "carving initials". Herlovebeheadsdaisies music is described as noisy and chaotic.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/herlovebeheadsdaisies/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/94befafd40434def2b2038e9fe73f00f.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/herlovebeheadsdaisies
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://herlovebeheadsdaisies.bandcamp.com
+releases:
+- title: carving initials
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4277004853_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://herlovebeheadsdaisies.bandcamp.com/album/carving-initials
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1564642009
+      track: 28340279
+  source: https://herlovebeheadsdaisies.bandcamp.com/album/carving-initials
+  with_links: []
+- title: Sisters of the Blessed Sacrament
+  type: split
+  year: 2024
+  with:
+  - Edith Pike
+  cover:
+    url: https://coverartarchive.org/release/a93375f7-3929-4ae4-8b97-ae02b3e465e6/38989130606-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_mBa8AOrE3AZa1ZB3Rtmed-jvAHvOCgkIE
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_mBa8AOrE3AZa1ZB3Rtmed-jvAHvOCgkIE
+  source: https://musicbrainz.org/release-group/b845ff6e-deea-46e4-bd25-50e1310cbbd9
+  with_links:
+  - name: Edith Pike
+    slug: edith-pike
+live:
+- title: herlovebeheadsdaisies live @ silent & grey in the kingsland 11/18/23
+  url: https://www.youtube.com/watch?v=KwEmug9ZmcY
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1762
+  views: 2887
+  embed:
+    type: youtube
+    video: KwEmug9ZmcY
+- title: herlovebeheadsdaisies 4th of July 2023
+  url: https://www.youtube.com/watch?v=cYQcLh2f74U
+  channel: deadluvrs
+  kind: full_set
+  year: 2023
+  seconds: 1072
+  views: 6979
+  embed:
+    type: youtube
+    video: cYQcLh2f74U
+- title: Herlovebeheadsdaisies at The White Swan
+  url: https://www.youtube.com/watch?v=vEydzzEluME
+  channel: deadluvrs
+  kind: full_set
+  year: 2023
+  seconds: 1858
+  views: 6339
+  embed:
+    type: youtube
+    video: vEydzzEluME
+- title: herlovebeheadsdaisies - full set 4/13/22
+  url: https://www.youtube.com/watch?v=hCl5O75YVmY
+  channel: smerrg
+  kind: full_set
+  year: 2022
+  seconds: 599
+  views: 11997
+  embed:
+    type: youtube
+    video: hCl5O75YVmY
+- title: Herlovebeheadsdaisies *last show* - GweebFest2 1/6/24
+  url: https://www.youtube.com/watch?v=p_c0AIjcC5k
+  channel: gauge recordings
+  kind: full_set
+  year: 2024
+  seconds: 2025
+  views: 3343
+  embed:
+    type: youtube
+    video: p_c0AIjcC5k
+- title: herlovebeheadsdaisies - live at rubber gloves
+  url: https://www.youtube.com/watch?v=kcCtM5t1oxU
+  channel: Lil Intro Vert
+  kind: full_set
+  year: 2023
+  seconds: 2310
+  views: 2199
+  embed:
+    type: youtube
+    video: kcCtM5t1oxU
+members:
+- name: Gavin Drosehn
+  id: discogs:13242030
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: at first, at first
+    slug: at-first-at-first
+- name: Kai Caples
+  id: discogs:13242036
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Larval Therapy
+    slug: null
+  - name: Lies Of Gommorah
+    slug: null
+- name: James Murphy
+  id: discogs:16158565
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: at first, at first
+    slug: at-first-at-first
+connected:
+- name: at first, at first
+  slug: at-first-at-first
+  via:
+  - Gavin Drosehn
+  - James Murphy
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/68ca12ff-2cfb-48b3-a123-92bc620af948
+- label: Last.fm
+  url: https://www.last.fm/music/herlovebeheadsdaisies
+- label: Discogs
+  url: https://www.discogs.com/artist/13241919-herlovebeheadsdaisies
+- label: Bandcamp
+  url: https://herlovebeheadsdaisies.bandcamp.com

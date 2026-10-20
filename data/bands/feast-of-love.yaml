@@ -1,0 +1,88 @@
+name: Feast of Love
+slug: feast-of-love
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Syracuse
+region: New York
+geo:
+  lat: 43.0481
+  lon: -76.1474
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Feast of Love (2024)'
+periods: null
+description: Screamo from Syracuse, New York.
+description_source:
+  label: Bandcamp
+  url: https://feastoflove.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a08c782349992ed64532d8970ffb0082.png
+  width: 426
+  height: 466
+  page: https://www.last.fm/music/Feast+of+Love
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://feastoflove.bandcamp.com
+releases:
+- title: Feast of Love
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2501097232_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://feastoflove.bandcamp.com/album/feast-of-love-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1657691714
+      track: 2897978619
+  source: https://feastoflove.bandcamp.com/album/feast-of-love-2
+  with_links: []
+live: []
+members:
+- name: Trent
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Solly
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Anthony
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Sam
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Feast+of+Love
+- label: Bandcamp
+  url: https://feastoflove.bandcamp.com

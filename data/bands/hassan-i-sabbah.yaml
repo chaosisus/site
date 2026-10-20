@@ -1,0 +1,211 @@
+name: Hassan I Sabbah
+slug: hassan-i-sabbah
+aka:
+- HASSAN I SABBAH
+- Hassan i Sabbah
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Watertown
+region: Massachusetts
+geo:
+  lat: 42.3709
+  lon: -71.1828
+formed: 2000
+formed_basis: source
+ended: 2001
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2001
+description: Hassan I Sabbah was an emo / hardcore band that existed from around 2000-2001, featuring members of FORCE FED GLASs, Puritan, Prevail, and Rinse. The band released two demo tapes, a 7" on Robodog Records, a split 7" with Usurp Synapse on Electric Human Project and were featured on the Antipodes compilation 7" on Level Plane and on the Ghost In the Gears compilation CD on Iodine Recordings.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Hassan+I+Sabbah/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/52761cef1f5408a70546323b07554bd7.jpg
+  width: 1050
+  height: 895
+  page: https://www.last.fm/music/Hassan+I+Sabbah/+images/52761cef1f5408a70546323b07554bd7
+  credit: Last.fm user CzukayPaffgen
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://hassanisabbah.bandcamp.com
+releases:
+- title: Just Do It!
+  type: split
+  year: 2000
+  with:
+  - Usurp Synapse
+  cover:
+    url: https://coverartarchive.org/release/0422b009-61e9-4b59-8570-90e9957d2c34/23585137173-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=o6GzFoBYFLQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: o6GzFoBYFLQ
+  source: https://musicbrainz.org/release-group/5b74fb8b-c523-34f0-895b-bf2de941ee8c
+  with_links:
+  - name: Usurp Synapse
+    slug: usurp-synapse
+- title: Self-Titled
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3985639472_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://roboticempire.bandcamp.com/album/hassan-i-sabbah-self-titled-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2739500315
+      track: 3939528975
+  source: https://roboticempire.bandcamp.com/album/hassan-i-sabbah-self-titled-7
+  with_links: []
+- title: Unity Is Dead, Eat Shit.
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1901001482_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hassanisabbah.bandcamp.com/album/unity-is-dead-eat-shit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 523315
+  source: https://hassanisabbah.bandcamp.com/album/unity-is-dead-eat-shit
+  with_links: []
+live:
+- title: Hassan I Sabbah - Reading, PA - 7/15/2000
+  url: https://www.youtube.com/watch?v=wmIaZHsoxyA
+  channel: Badorties
+  kind: full_set
+  year: 2000
+  seconds: 747
+  views: 3505
+  embed:
+    type: youtube
+    video: wmIaZHsoxyA
+members:
+- name: Inland Years
+  id: discogs:4153383
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Red Chord
+    slug: null
+  - name: The Fall Of Leningrad
+    slug: null
+- name: Mike Justian
+  id: discogs:587299
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Unearth
+    slug: null
+  - name: Madball
+    slug: null
+  - name: '108'
+    slug: null
+  - name: The Red Chord
+    slug: null
+  - name: Backstabbers Incorporated
+    slug: null
+  - name: Trap Them
+    slug: null
+  - name: Candy Striper Death Orgy
+    slug: null
+  - name: The Fall Of Leningrad
+    slug: null
+  - name: Still Weird
+    slug: null
+- name: Zac Davis
+  id: discogs:777386
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Forcefedglass
+    slug: forcefedglass
+  - name: Lambsbread
+    slug: null
+  - name: Sky Juice
+    slug: null
+  - name: Clams
+    slug: null
+  - name: Traum
+    slug: null
+  - name: Nambla
+    slug: null
+  - name: Edward Flex
+    slug: null
+  - name: Blows
+    slug: null
+  - name: Jim Ferraro
+    slug: null
+  - name: Shapeshift
+    slug: null
+  - name: Repeat Offender
+    slug: null
+  - name: Party Girls
+    slug: null
+- name: Tommy Davis
+  id: discogs:2601432
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Prevail
+    slug: prevail
+  - name: Rinse
+    slug: null
+- name: Chad Pfeiffer
+  id: discogs:2601433
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Otesanek
+    slug: null
+  - name: Puritan
+    slug: null
+connected:
+- name: Forcefedglass
+  slug: forcefedglass
+  via:
+  - Zac Davis
+- name: Prevail
+  slug: prevail
+  via:
+  - Tommy Davis
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/5077307f-78ee-4c04-963c-1d81814c2698
+- label: Last.fm
+  url: https://www.last.fm/music/Hassan+I+Sabbah
+- label: Discogs
+  url: https://www.discogs.com/artist/929298-Hassan-I-Sabbah
+- label: Bandcamp
+  url: https://hassanisabbah.bandcamp.com

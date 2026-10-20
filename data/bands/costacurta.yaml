@@ -1,0 +1,63 @@
+name: Costacurta
+slug: costacurta
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+- emo
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2004
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2008
+description: screamo band from Madrid, Spain, Europe.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Costacurta/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0012488798_10.jpg
+  width: 600
+  height: 399
+  page: https://costacurta.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://costacurta.bandcamp.com
+releases:
+- title: Los hijos de los jeques
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0508435743_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://costacurta.bandcamp.com/album/los-hijos-de-los-jeques
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1796768717
+      track: 493353841
+  source: https://costacurta.bandcamp.com/album/los-hijos-de-los-jeques
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Costacurta
+- label: Bandcamp
+  url: https://costacurta.bandcamp.com

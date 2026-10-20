@@ -1,0 +1,113 @@
+name: Sleep Dirt
+slug: sleep-dirt
+aka:
+- sleep dirt
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: black stain (2020)'
+periods: null
+description: real screamo/ emoviolence hardcore. tokyo,JPN
+description_source:
+  label: Bandcamp
+  url: https://sleepdirt.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/64dac0b2f5f82e95e48fc0cce7ee64dd.jpg
+  width: 1478
+  height: 1108
+  page: https://www.last.fm/music/sleep+dirt
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sleepdirt.bandcamp.com
+releases:
+- title: DOSAKEN VAKCHI ZIGOK
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3020596570_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleepdirt.bandcamp.com/album/dosaken-vakchi-zigok
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3031038244
+      track: 3143000309
+  source: https://sleepdirt.bandcamp.com/album/dosaken-vakchi-zigok
+  with_links: []
+- title: black stain
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0537942055_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleepdirt.bandcamp.com/album/black-stain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3550430593
+      track: 4030489704
+  source: https://sleepdirt.bandcamp.com/album/black-stain
+  with_links: []
+live: []
+members:
+- name: akiko
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: dex
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: nene
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: nissy
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: keigo
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sleep+dirt
+- label: Bandcamp
+  url: https://sleepdirt.bandcamp.com

@@ -1,0 +1,143 @@
+name: Malenia
+slug: malenia
+aka:
+- malenia
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Colombia
+country_code: CO
+city: Bogotá
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emotional hardcore from Bogotá, Colombia.
+description_source:
+  label: Bandcamp
+  url: https://malenia1.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8335796d5e9ad13a82087b85d4fc8a29.jpg
+  width: 1065
+  height: 709
+  page: https://www.last.fm/music/Malenia
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://malenia1.bandcamp.com
+releases:
+- title: ronda 8 cantos
+  type: split
+  year: 2025
+  with:
+  - Cielöscuro
+  - Emily!Brontë
+  - Escara
+  - Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+  - Impulso Feral
+  - Kattleya
+  - Nunca pasa nada
+  cover:
+    url: https://f4.bcbits.com/img/a4157596749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1057128619
+      track: 309791179
+  source: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+  with_links:
+  - name: Cielöscuro
+    slug: cieloscuro
+  - name: Emily!Brontë
+    slug: emily-bronte
+  - name: Escara
+    slug: escara
+  - name: Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: Impulso Feral
+    slug: impulso-feral
+  - name: Kattleya
+    slug: kattleya
+  - name: Nunca pasa nada
+    slug: nunca-pasa-nada
+- title: podredumbre
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0904701606_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nidofisicos.bandcamp.com/album/podredumbre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4129108963
+      track: 3406024916
+  source: https://nidofisicos.bandcamp.com/album/podredumbre
+  with_links: []
+live: []
+members:
+- name: Miru
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Pipe
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Pablo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gero
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jaco
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Miguel
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Malenia
+- label: Discogs
+  url: https://www.discogs.com/artist/17143009-Malenia
+- label: Bandcamp
+  url: https://malenia1.bandcamp.com

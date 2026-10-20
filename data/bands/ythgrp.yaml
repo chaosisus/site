@@ -1,0 +1,114 @@
+name: ythgrp
+slug: ythgrp
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Greensboro
+region: North Carolina
+geo:
+  lat: 36.0726
+  lon: -79.792
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ffde79db4e139852f58677aa95469c1b.jpg
+  width: 1079
+  height: 721
+  page: https://www.last.fm/music/ythgrp
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://ythgrp.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - neverhaveiever
+  - flora in silence
+  cover:
+    url: https://f4.bcbits.com/img/a2071457116_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ythgrp.bandcamp.com/album/split-w-flora-in-silence-neverhaveiever-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 274621906
+      track: 2942256837
+  source: https://ythgrp.bandcamp.com/album/split-w-flora-in-silence-neverhaveiever-2
+  with_links:
+  - name: neverhaveiever
+    slug: null
+  - name: flora in silence
+    slug: flora-in-silence
+- title: if i don't leave, i'll never leave
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1757655169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ythgrp.bandcamp.com/album/if-i-dont-leave-ill-never-leave
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1852821891
+      track: 1977495569
+  source: https://ythgrp.bandcamp.com/album/if-i-dont-leave-ill-never-leave
+  with_links: []
+- title: I.L.Y
+  type: split
+  year: 2026
+  with:
+  - i waved back
+  - life
+  cover:
+    url: https://f4.bcbits.com/img/a0149196336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/i-l-y
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1029811989
+      track: 1273024701
+  source: https://life9.bandcamp.com/album/i-l-y
+  with_links:
+  - name: i waved back
+    slug: i-waved-back
+  - name: life
+    slug: life
+live:
+- title: YTHGRP Live at The Pie Shop (Washington DC)
+  url: https://www.youtube.com/watch?v=1x3Jrdeh67Q
+  channel: DISCLOSE.MAGAZINE
+  kind: full_set
+  year: 2024
+  seconds: 1135
+  views: 129
+  embed:
+    type: youtube
+    video: 1x3Jrdeh67Q
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ythgrp
+- label: Bandcamp
+  url: https://ythgrp.bandcamp.com

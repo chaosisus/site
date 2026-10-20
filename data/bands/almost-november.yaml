@@ -1,0 +1,90 @@
+name: almost november
+slug: almost-november
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Las Vegas
+region: Nevada
+geo:
+  lat: 36.175
+  lon: -115.1372
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Las Vegas
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Almost+November/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2d78b7a7b72a8aaf0fced7fb33356ec7.jpg
+  width: 1179
+  height: 781
+  page: https://www.last.fm/music/Almost+November
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://almostnovember.bandcamp.com
+releases:
+- title: Letters I never sent
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3605212313_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://almostnovember.bandcamp.com/album/letters-i-never-sent
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1871993184
+      track: 662995923
+  source: https://almostnovember.bandcamp.com/album/letters-i-never-sent
+  with_links: []
+live:
+- title: Almost November (Full Set) 6-21-26, Las Vegas
+  url: https://www.youtube.com/watch?v=iUqkbHLnrY4
+  channel: sh00kones
+  kind: full_set
+  year: 2026
+  seconds: 1676
+  views: 97
+  embed:
+    type: youtube
+    video: iUqkbHLnrY4
+- title: Almost November (Full Set) 2-13-26, Las Vegas
+  url: https://www.youtube.com/watch?v=0RxDmNYZrkI
+  channel: sh00kones
+  kind: full_set
+  year: 2026
+  seconds: 1235
+  views: 79
+  embed:
+    type: youtube
+    video: 0RxDmNYZrkI
+- title: Almost November FULL SET
+  url: https://www.youtube.com/watch?v=jSBGnry0ZOQ
+  channel: ISO Yako
+  kind: full_set
+  year: 2026
+  seconds: 1530
+  views: 31
+  embed:
+    type: youtube
+    video: jSBGnry0ZOQ
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Almost+November
+- label: Discogs
+  url: https://www.discogs.com/artist/17972868-almost-november
+- label: Bandcamp
+  url: https://almostnovember.bandcamp.com

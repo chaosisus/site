@@ -1,0 +1,403 @@
+name: Orchid
+slug: orchid
+aka:
+- orchid
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Amherst
+region: Massachusetts
+geo:
+  lat: 42.3672
+  lon: -72.5185
+formed: 1997
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1997
+  - 2002
+- - 2024
+  - null
+description: Orchid is an American screamo band from Amherst, Massachusetts. Originally active from 1997 until 2002, they released several EPs and splits as well as three studio albums. Orchid released three full-length albums during their initial run and played their final show on the same day as the release of their final album. The band reunited for a tour in 2024, their first shows in 22 years.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Orchid_%28screamo_band%29
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Orchid_-_Stierch.jpg
+  width: 895
+  height: 928
+  page: https://commons.wikimedia.org/wiki/File:Orchid_-_Stierch.jpg
+  credit: Sarah Stierch
+  license: CC BY 4.0
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/686010
+releases:
+- title: We Hate You
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/IokbbWbViPUqRuqC2Gofz9U6okJGt_JQ0d_Yb6bp4Rc/rs:fit/g:sm/q:90/h:374/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjky/NjUtMTQxMDMyNTA4/OS0xNjQ4LmpwZWc.jpeg
+    width: 600
+    height: 374
+  listen:
+    url: https://www.youtube.com/watch?v=WmyIXUgdrfE
+    platform: youtube
+    embed:
+      type: youtube
+      video: WmyIXUgdrfE
+  source: https://www.discogs.com/release/2729265-Orchid-We-Hate-You
+  with_links: []
+- title: Orchid
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/2fc123de-f5b1-403d-8be9-6ac50ebbf656/33120032611-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=5lzw-kb_GHs
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5lzw-kb_GHs
+  source: https://musicbrainz.org/release-group/eb4fc36a-9809-30a1-9911-37c263079dfd
+  with_links: []
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Encyclopedia of American Traitors
+  cover:
+    url: https://coverartarchive.org/release/73082309-ab02-4a5f-8260-b0b9d50b32d1/13263108415-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=JLN_mx-Gy5A
+    platform: youtube
+    embed:
+      type: youtube
+      video: JLN_mx-Gy5A
+  source: https://musicbrainz.org/release-group/3f0123b3-4745-340a-a2de-170eb9591290
+  with_links:
+  - name: Encyclopedia of American Traitors
+    slug: encyclopedia-of-american-traitors
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Pig Destroyer
+  cover:
+    url: https://coverartarchive.org/release/7174bf7b-5c55-48b3-b081-480378446e31/4540811537-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=QndMVqxJ6OQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: QndMVqxJ6OQ
+  source: https://musicbrainz.org/release-group/9cf9dc1d-907e-3064-9a56-b715bf49f445
+  with_links:
+  - name: Pig Destroyer
+    slug: null
+- title: Chaos Is Me
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/6c8278ba-5629-44d8-a4d0-cedd9cd73572/3504212117-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nN-CQbEGQowwepEB6Vr12Br-hXFOAxbfk
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nN-CQbEGQowwepEB6Vr12Br-hXFOAxbfk
+  source: https://musicbrainz.org/release-group/206828c3-0026-31db-8412-655a831f4af2
+  with_links: []
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Combatwoundedveteran
+  cover:
+    url: https://coverartarchive.org/release/c0310ebf-7ee3-4317-b3ce-03a67cde6f81/13183196625-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=p9vugSbbFkU
+    platform: youtube
+    embed:
+      type: youtube
+      video: p9vugSbbFkU
+  source: https://musicbrainz.org/release-group/3a6854fe-8c62-49e2-bb6a-4435ffce5a6a
+  with_links:
+  - name: Combatwoundedveteran
+    slug: combatwoundedveteran
+- title: Dance Tonight! Revolution Tomorrow!
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/a8710c62-7ce1-4118-a89a-6880c59e2265/27986694428-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_lbocRUHB-xHRqTlROHEVpQnBsU1Z8OIUU
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_lbocRUHB-xHRqTlROHEVpQnBsU1Z8OIUU
+  source: https://musicbrainz.org/release-group/69a9530b-f662-3c77-bb74-1118f972cff3
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - Jeromes Dream
+  cover:
+    url: https://coverartarchive.org/release/ef4484e3-0038-4bf8-967b-647f32126f9e/23603905863-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=-ISBNTCecR4
+    platform: youtube
+    embed:
+      type: youtube
+      video: -ISBNTCecR4
+  source: https://musicbrainz.org/release-group/405e6fca-03fd-39e6-8379-7696d03e22f3
+  with_links:
+  - name: Jeromes Dream
+    slug: jeromes-dream
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - The Red Scare
+  cover:
+    url: https://coverartarchive.org/release/588dd814-65fa-41b6-9d19-468182220c9a/38607778573-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=cHQHAW5by4Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: cHQHAW5by4Q
+  source: https://musicbrainz.org/release-group/de7cd125-c15a-3c53-924e-9242f91ba296
+  with_links:
+  - name: The Red Scare
+    slug: null
+- title: Orchid
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/C7lwWqkOjijQyTTFWwGVT4al28-N6VhrdzmK080oKk4/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTQw/NTUtMTQ5NjExMTIy/MS0zNTc5LmpwZWc.jpeg
+    width: 600
+    height: 592
+  listen:
+    url: https://www.youtube.com/watch?v=w9nMr9HmXHM
+    platform: youtube
+    embed:
+      type: youtube
+      video: w9nMr9HmXHM
+  source: https://www.discogs.com/master/92961-Orchid-3-Orchid
+  with_links: []
+live:
+- title: Orchid - Live at The Drake, Amherst [2024-05-05]
+  url: https://www.youtube.com/watch?v=OZOZzzxOxGo
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2024
+  seconds: 3686
+  views: 61082
+  embed:
+    type: youtube
+    video: OZOZzzxOxGo
+- title: Orchid - live - 1/16/00 Killtime - Philadelphia, PA
+  url: https://www.youtube.com/watch?v=slt02W4J6bg
+  channel: Badorties
+  kind: full_set
+  year: 2000
+  seconds: 1193
+  views: 82273
+  embed:
+    type: youtube
+    video: slt02W4J6bg
+- title: 'Orchid - Last Show Ever (Full Set) 7/9/02: Cambridge, MA'
+  url: https://www.youtube.com/watch?v=OTdt-PbcYZY
+  channel: lanvids
+  kind: full_set
+  year: 2002
+  seconds: 2172
+  views: 155354
+  embed:
+    type: youtube
+    video: OTdt-PbcYZY
+- title: Orchid Live at Louis st house in New Brunswick NJ 8/3/1998
+  url: https://www.youtube.com/watch?v=aW_BGdaD1PU
+  channel: timmorrisvideos
+  kind: full_set
+  year: 1998
+  seconds: 896
+  views: 82378
+  embed:
+    type: youtube
+    video: aW_BGdaD1PU
+- title: orchid live at ungdomshuset, copenhagen, DK (2001) full set
+  url: https://www.youtube.com/watch?v=fzpDxFojVbo
+  channel: Holy Molar
+  kind: full_set
+  year: 2001
+  seconds: 2128
+  views: 47320
+  embed:
+    type: youtube
+    video: fzpDxFojVbo
+- title: Orchid (Full Set) Part 1
+  url: https://www.youtube.com/watch?v=uHDPxLHtZuw
+  channel: markwicks
+  kind: full_set
+  year: 2006
+  seconds: 600
+  views: 21492
+  embed:
+    type: youtube
+    video: uHDPxLHtZuw
+members:
+- name: Jayson Green
+  id: discogs:751217
+  status: current
+  roles:
+  - vocals
+  - keyboards
+  - percussion
+  years: 1997–2002, 2024–present
+  also:
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Violent Bullshit
+    slug: violent-bullshit
+  - name: Panthers
+    slug: null
+  - name: Cheeseburger
+    slug: null
+  - name: All I Ask
+    slug: null
+- name: Will Killingsworth
+  id: discogs:495765
+  status: current
+  roles:
+  - guitar
+  - keyboards
+  years: 1997–2002, 2024–present
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Laceration
+    slug: null
+  - name: Vaccine
+    slug: null
+  - name: Bucket Full Of Teeth
+    slug: null
+  - name: Failures
+    slug: null
+  - name: The Toll
+    slug: null
+  - name: Complaints
+    slug: null
+  - name: No Faith
+    slug: null
+  - name: Won't Belong
+    slug: null
+  - name: Longings
+    slug: null
+  - name: Demonbrother
+    slug: null
+- name: Jeffrey Salane
+  id: discogs:751215
+  status: current
+  roles:
+  - drums
+  - percussion
+  years: 1997–2002, 2024–present
+  also:
+  - name: Panthers
+    slug: null
+- name: Brad Wallace
+  id: discogs:1444925
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: 1997–1999, 2024–present
+  also:
+  - name: Transistor Transistor
+    slug: transistor-transistor
+  - name: Wolves
+    slug: wolves
+  - name: Versoma
+    slug: null
+  - name: Bucket Full Of Teeth
+    slug: null
+  - name: Hells
+    slug: null
+- name: Geoff Garlock
+  id: discogs:751214
+  status: current
+  roles:
+  - bass
+  years: 1999–2002, 2024–present
+  also:
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Panthers
+    slug: null
+  - name: All I Ask
+    slug: null
+  - name: Low Estate
+    slug: null
+connected:
+- name: Ritual Mess
+  slug: ritual-mess
+  via:
+  - Jayson Green
+  - Will Killingsworth
+  - Geoff Garlock
+- name: Ampere
+  slug: ampere
+  via:
+  - Will Killingsworth
+- name: Transistor Transistor
+  slug: transistor-transistor
+  via:
+  - Brad Wallace
+- name: Violent Bullshit
+  slug: violent-bullshit
+  via:
+  - Jayson Green
+- name: Wolves
+  slug: wolves
+  via:
+  - Brad Wallace
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/6cba59a1-6fa4-4d6c-acaf-451c46281d15
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Orchid_%28screamo_band%29
+- label: Discogs
+  url: https://www.discogs.com/artist/686010-Orchid-3

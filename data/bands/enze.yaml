@@ -1,0 +1,102 @@
+name: Enze
+slug: enze
+aka:
+- ENZE
+genres:
+- screamo
+tags: []
+country: Spain
+country_code: ES
+city: Torelló
+region: null
+geo:
+  lat: 42.0463
+  lon: 2.2668
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Romança a les bèsties (2020)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0018330833_10.jpg
+  width: 963
+  height: 641
+  page: https://enze.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://enze.bandcamp.com
+releases:
+- title: Incendis
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0598364487_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://enze.bandcamp.com/album/incendis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4092975658
+      track: 3267817779
+  source: https://enze.bandcamp.com/album/incendis
+  with_links: []
+- title: Us estimo rebels, lliures i salvatges
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2666797137_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://enze.bandcamp.com/album/us-estimo-rebels-lliures-i-salvatges
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 661439501
+      track: 1840431306
+  source: https://enze.bandcamp.com/album/us-estimo-rebels-lliures-i-salvatges
+  with_links: []
+- title: Romança a les bèsties
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0780310195_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seitanshellbikepunks.bandcamp.com/album/bp-13-enze-roman-a-a-les-b-sties
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1432363035
+      track: 131750364
+  source: https://seitanshellbikepunks.bandcamp.com/album/bp-13-enze-roman-a-a-les-b-sties
+  with_links: []
+live: []
+members:
+- name: Raimon Costa
+  id: discogs:7132449
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: WOOD
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Enze
+- label: Discogs
+  url: https://www.discogs.com/artist/6256920-Enze
+- label: Bandcamp
+  url: https://enze.bandcamp.com

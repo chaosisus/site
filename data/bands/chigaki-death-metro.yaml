@@ -1,0 +1,82 @@
+name: Chigaki Death Metro
+slug: chigaki-death-metro
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Australia
+country_code: AU
+city: Adelaide
+region: null
+geo:
+  lat: -34.9287
+  lon: 138.5986
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Chigaki Death Metro is a screamo band from Adelaide, Australia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Chigaki+Death+Metro/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/58313b55a86572b60d337b30c1ec0709.jpg
+  width: 2962
+  height: 2227
+  page: https://www.last.fm/music/Chigaki+Death+Metro
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://chigakideathmetro.bandcamp.com
+releases:
+- title: 10 Songs
+  type: split
+  year: 2025
+  with:
+  - With One Exception
+  cover:
+    url: https://f4.bcbits.com/img/a1169566101_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://withoneexception.bandcamp.com/album/10-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 489863994
+      track: 1714526876
+  source: https://withoneexception.bandcamp.com/album/10-songs
+  with_links:
+  - name: With One Exception
+    slug: with-one-exception
+live:
+- title: Chigaki Death Metro live at Kilkenny Community Hall, Adelaide, 12/10/2025.
+  url: https://www.youtube.com/watch?v=FQ8OHPyNs84
+  channel: DOSSY618
+  kind: full_set
+  year: 2025
+  seconds: 1106
+  views: 510
+  embed:
+    type: youtube
+    video: FQ8OHPyNs84
+- title: Chigaki Death Metro live at the Ed Castle, Adelaide, 22/1/2026.
+  url: https://www.youtube.com/watch?v=jyzqDU0qQIk
+  channel: DOSSY618
+  kind: full_set
+  year: 2026
+  seconds: 1362
+  views: 126
+  embed:
+    type: youtube
+    video: jyzqDU0qQIk
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Chigaki+Death+Metro
+- label: Bandcamp
+  url: https://chigakideathmetro.bandcamp.com

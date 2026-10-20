@@ -1,0 +1,87 @@
+name: page of concrete
+slug: page-of-concrete
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: remembrances (2014)'
+periods: null
+description: four piece richmond, va screamo band featuring members of dial-up and truman formed in june 2013.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/page+of+concrete/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003869648_10.jpg
+  width: 960
+  height: 640
+  page: https://pageofconcrete.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://pageofconcrete.bandcamp.com
+releases:
+- title: remembrances
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0541545518_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pageofconcrete.bandcamp.com/album/remembrances
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 718164465
+      track: 4153504749
+  source: https://pageofconcrete.bandcamp.com/album/remembrances
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Skullkid
+  cover:
+    url: https://f4.bcbits.com/img/a3115945121_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pageofconcrete.bandcamp.com/album/skullkid-page-of-concrete-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4179373466
+      track: 726378083
+  source: https://pageofconcrete.bandcamp.com/album/skullkid-page-of-concrete-split
+  with_links:
+  - name: Skullkid
+    slug: null
+live: []
+members: []
+connected:
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - Mitchie Shue
+- name: Truman
+  slug: truman
+  via:
+  - Mitchie Shue
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/page+of+concrete
+- label: Bandcamp
+  url: https://pageofconcrete.bandcamp.com

@@ -1,0 +1,82 @@
+name: Desphogve
+slug: desphogve
+aka: []
+genres:
+- screamo
+tags: []
+country: Argentina
+country_code: AR
+city: Buenos Aires
+region: null
+geo:
+  lat: -34.6131
+  lon: -58.3772
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: EP (2018)'
+periods: null
+description: Screamo del oeste since 2017
+description_source:
+  label: Bandcamp
+  url: https://desphogve.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://desphogve.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0905954832_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desphogve.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2785534815
+      track: 3902545310
+  source: https://desphogve.bandcamp.com/album/ep
+  with_links: []
+live: []
+members:
+- name: Yura
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rolo
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Paisa
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Luca
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Desphogve
+- label: Bandcamp
+  url: https://desphogve.bandcamp.com

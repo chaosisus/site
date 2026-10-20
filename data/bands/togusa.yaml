@@ -1,0 +1,86 @@
+name: トグサ - TOGUSA -
+slug: togusa
+aka:
+- Togusa
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Northern Kansai
+region: null
+geo: null
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Japanese hardcore punk band formed in late 2024 by members from Northern Kansai.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17037172-トグサ-Togusa-
+photo: null
+links:
+- label: bandcamp
+  url: https://togusa-music.bandcamp.com
+releases:
+- title: 土になるまで - Until it becomes soil
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0271614267_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://togusa-music.bandcamp.com/album/until-it-becomes-soil-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3802309942
+      track: 3588138214
+  source: https://togusa-music.bandcamp.com/album/until-it-becomes-soil-ep
+  with_links: []
+live: []
+members:
+- name: Bundo
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Ouchi
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Yosuke
+  id: null
+  status: current
+  roles:
+  - noise
+  years: null
+  also: []
+- name: Yoshida
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%E3%83%88%E3%82%B0%E3%82%B5+-+TOGUSA+-
+- label: Discogs
+  url: https://www.discogs.com/artist/17037172-トグサ-Togusa-
+- label: Bandcamp
+  url: https://togusa-music.bandcamp.com

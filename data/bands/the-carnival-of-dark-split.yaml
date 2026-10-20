@@ -1,0 +1,112 @@
+name: The Carnival Of Dark-Split
+slug: the-carnival-of-dark-split
+aka:
+- The Carnival of Dark-Split
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Sapporo
+region: null
+geo:
+  lat: 43.0667
+  lon: 141.35
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2002)'
+periods: null
+description: The Carnival Of Dark-Split was a great experimental punk band from Sapporo, Japan
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Carnival+Of+Dark-Split/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b93b8e812bc44baca4415e6ccbb03c5c.jpg
+  width: 512
+  height: 384
+  page: https://www.last.fm/music/The+Carnival+Of+Dark-Split
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2258986-The-Carnival-Of-Dark-Split
+releases:
+- title: Focus
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/Akm8eJ4Fz5YGpXiBb0_nVYS8OA7nut4X9xgOlU-bX4I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDE0/NzMtMTY4ODkzMjM0/Ni0zMTg1LnBuZw.jpeg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=wA0bBuNmp5g
+    platform: youtube
+    embed:
+      type: youtube
+      video: wA0bBuNmp5g
+  source: https://www.discogs.com/release/2901473-The-Carnival-Of-Dark-Split-Focus
+  with_links: []
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Black Film Dance
+  cover:
+    url: https://i.discogs.com/fXMOWASeJSQaz99SPbFT4eFxy-FPjPgU__3GR0dmlkM/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjI2/MTUyLTE3NjMyMjc0/MDEtMzg0MS5qcGVn.jpeg
+    width: 583
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=PR2zaocCgow
+    platform: youtube
+    embed:
+      type: youtube
+      video: PR2zaocCgow
+  source: https://www.discogs.com/release/27226152-The-Carnival-Of-Dark-Split-Black-Film-Dance-Split
+  with_links:
+  - name: Black Film Dance
+    slug: null
+live: []
+members:
+- name: 5a
+  id: discogs:2750365
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: 3ch
+  id: discogs:2750368
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Hiromichi Kanno
+  id: discogs:3270024
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Bonescratch
+    slug: null
+  - name: Next Style
+    slug: null
+  - name: F.I.X
+    slug: null
+- name: Takahiro Gotoh
+  id: discogs:3461239
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Sun
+    slug: null
+  - name: Cut Back
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Carnival+Of+Dark-Split
+- label: Discogs
+  url: https://www.discogs.com/artist/2258986-The-Carnival-Of-Dark-Split

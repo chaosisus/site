@@ -1,0 +1,60 @@
+name: Inertials
+slug: inertials
+aka:
+- INERTIALS
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Denmark
+country_code: DK
+city: Copenhagen
+region: null
+geo:
+  lat: 55.6759
+  lon: 12.5655
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/db3df77026d91d3298d2a58df902572e.jpg
+  width: 936
+  height: 761
+  page: https://www.last.fm/music/INERTIALS
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://inertials-knr.bandcamp.com
+releases:
+- title: listen between states
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3681606856_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/listen-between-states
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2489225354
+      track: 3921809898
+  source: https://shoverec.bandcamp.com/album/listen-between-states
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/INERTIALS
+- label: Discogs
+  url: https://www.discogs.com/artist/17035342-Inertials
+- label: Bandcamp
+  url: https://inertials-knr.bandcamp.com

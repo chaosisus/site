@@ -1,0 +1,109 @@
+name: Malvä
+slug: malva
+aka: []
+genres:
+- emoviolence
+tags: []
+country: France
+country_code: FR
+city: Poitiers
+region: null
+geo:
+  lat: 46.5826
+  lon: 0.3435
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Tours and Poitiers, made up of women and non-binary people.
+description_source:
+  label: Bandcamp
+  url: https://malvamalva.bandcamp.com
+photo:
+  url: https://i.ytimg.com/vi/L_Q-7wRgEPg/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=L_Q-7wRgEPg
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://malvamalva.bandcamp.com
+releases:
+- title: Éclore dans les cendres
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3346445303_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malvamalva.bandcamp.com/album/clore-dans-les-cendres
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3639953406
+      track: 3003305570
+  source: https://malvamalva.bandcamp.com/album/clore-dans-les-cendres
+  with_links: []
+live:
+- title: 'Malvä  : titres en description [Live au Grabuge (Brest-29) - jeudi 19 février 2026]'
+  url: https://www.youtube.com/watch?v=_iuIuarqj7w
+  channel: Bruno Guézennec
+  kind: full_set
+  year: 2026
+  seconds: 1258
+  views: 154
+  embed:
+    type: youtube
+    video: _iuIuarqj7w
+- title: MALVÄ (FRA) - Live at Le Klub, Paris, France 29-07-2025
+  url: https://www.youtube.com/watch?v=L_Q-7wRgEPg
+  channel: FAYAFEL
+  kind: full_set
+  year: 2025
+  seconds: 1049
+  views: 127
+  embed:
+    type: youtube
+    video: L_Q-7wRgEPg
+members:
+- name: Kim
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Mélanie
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: meufs
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: non-binaire
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Malv%C3%A4
+- label: Bandcamp
+  url: https://malvamalva.bandcamp.com

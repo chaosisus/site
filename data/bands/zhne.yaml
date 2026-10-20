@@ -1,0 +1,74 @@
+name: zhne
+slug: zhne
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Germany
+country_code: DE
+city: Bochum
+region: null
+geo:
+  lat: 51.4817
+  lon: 7.2165
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://zhne.bandcamp.com
+releases:
+- title: zhne
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2078070837_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zhne.bandcamp.com/album/zhne
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1514067162
+      track: 1953682167
+  source: https://zhne.bandcamp.com/album/zhne
+  with_links: []
+live: []
+members:
+- name: max gulbinowicz
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: nico hasler
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: felix martens
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/zhne
+- label: Bandcamp
+  url: https://zhne.bandcamp.com

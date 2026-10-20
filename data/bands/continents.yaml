@@ -1,0 +1,131 @@
+name: Continents.
+slug: continents
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Germany
+country_code: DE
+city: Dresden
+region: null
+geo:
+  lat: 51.0509
+  lon: 13.7383
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: In streams of light doth linger (2013)'
+periods: null
+description: emotional hardcore/ screamo band from Dresden, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2815076-continents
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b5c3e4726e6548e49e073b0bbdb91eb7.jpg
+  width: 2898
+  height: 1930
+  page: https://www.last.fm/music/Continents.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://continentsblows.bandcamp.com
+releases:
+- title: rivers we walk
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3347492313_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://continentsblows.bandcamp.com/album/rivers-we-walk
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3720778978
+      track: 2296046221
+  source: https://continentsblows.bandcamp.com/album/rivers-we-walk
+  with_links: []
+- title: '...And Silence Anchored Our Feet In Granite'
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3918111565_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://floodrecords.bandcamp.com/album/and-silence-anchored-our-feet-in-granite
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2457814737
+      track: 3903300405
+  source: https://floodrecords.bandcamp.com/album/and-silence-anchored-our-feet-in-granite
+  with_links: []
+- title: In streams of light doth linger
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1816277755_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://floodrecords.bandcamp.com/album/in-streams-of-light-doth-linger
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 266220369
+      track: 1283543960
+  source: https://floodrecords.bandcamp.com/album/in-streams-of-light-doth-linger
+  with_links: []
+live: []
+members:
+- name: Simon
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dominic
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Flo
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tobi
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kris
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Continents.
+- label: Discogs
+  url: https://www.discogs.com/artist/2815076-continents
+- label: Bandcamp
+  url: https://continentsblows.bandcamp.com

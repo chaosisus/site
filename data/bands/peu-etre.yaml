@@ -1,0 +1,181 @@
+name: Peu Être
+slug: peu-etre
+aka:
+- Peu Etre
+- Peu être
+genres:
+- emo
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Niort
+region: null
+geo:
+  lat: 46.3231
+  lon: -0.4588
+formed: 1994
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Peu Être (2011)'
+periods: null
+description: Emotional hardcore band from Niort, France from early 90's.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1144860-Peu-Être
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/181e7d6704754db79815c79e36bf8105.jpg
+  width: 1316
+  height: 805
+  page: https://www.last.fm/music/Peu+%C3%8Atre
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1144860-Peu-Être
+releases:
+- title: Split
+  type: split
+  year: 1994
+  with:
+  - Robot-Monster
+  cover:
+    url: https://i.discogs.com/Ygg0bA2p51rzk5kei8fqGWknEY5mu9USMeHenbndB0Q/rs:fit/g:sm/q:90/h:600/w:424/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NjM5/NjctMTQ3ODAzMDQx/My03NTcxLmpwZWc.jpeg
+    width: 424
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=OZpuLfu-u90
+    platform: youtube
+    embed:
+      type: youtube
+      video: OZpuLfu-u90
+  source: https://www.discogs.com/release/6563967-Peu-Être-RobotMonster-Peu-Être-RobotMonster
+  with_links:
+  - name: Robot-Monster
+    slug: null
+- title: Peu Être
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/npGnJ2SSmbcjT8yBr76udStNWYbVQg4P4f2GUPYZbB8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjM0/ODUtMTMxMjk4MDEw/MC5qcGVn.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=k7_W9boreeQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: k7_W9boreeQ
+  source: https://www.discogs.com/release/2823485-Peu-Être-Peu-Être
+  with_links: []
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Carther Matha
+  - Rachel
+  cover:
+    url: https://i.discogs.com/DRZ_vl83HX3UpiDD9ByVZ3100ACl-r5R1TxVdP3OQxY/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTc3/MzQtMTI0MTQyMDU2/Mi5qcGVn.jpeg
+    width: 500
+    height: 498
+  listen:
+    url: https://www.youtube.com/watch?v=yn0z6EFIE4A
+    platform: youtube
+    embed:
+      type: youtube
+      video: yn0z6EFIE4A
+  source: https://www.discogs.com/master/1127046-Peu-Être-Carther-Matha-Rachel-32-Peu-Être-Carther-Matha-Rachel
+  with_links:
+  - name: Carther Matha
+    slug: carther-matha
+  - name: Rachel
+    slug: null
+- title: Peu Être
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/bItJHe96GhVZpZmCBG2PFGgbZPS_hKbkp4lD1_MRdXk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzE3/NTEtMTY1ODE3NzY2/NC0yNTgzLmpwZWc.jpeg
+    width: 600
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch?v=mlYsG-Ek2rQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: mlYsG-Ek2rQ
+  source: https://www.discogs.com/release/3231751-Peu-Être-Peu-Être
+  with_links: []
+live: []
+members:
+- name: Gérome Desmaison
+  id: discogs:1202018
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Amanda Woodward
+    slug: amanda-woodward
+  - name: Carther Matha
+    slug: carther-matha
+  - name: '2138'
+    slug: null
+  - name: Aguirre
+    slug: null
+  - name: Alcatraz
+    slug: null
+  - name: Kiss The Bottle
+    slug: null
+  - name: Rouille
+    slug: null
+- name: Mike Ramounet
+  id: discogs:1280264
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Alcatraz
+    slug: null
+- name: Laurent Daudin
+  id: discogs:1280265
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Alcatraz
+    slug: null
+  - name: Rachel
+    slug: null
+- name: Sébastien Janouin
+  id: discogs:1699768
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Carther Matha
+    slug: carther-matha
+  - name: Öpstand
+    slug: null
+  - name: The Pneumonias
+    slug: null
+  - name: 21 Enemy
+    slug: null
+  - name: Teenage Hearts
+    slug: null
+connected:
+- name: Carther Matha
+  slug: carther-matha
+  via:
+  - Gérome Desmaison
+  - Sébastien Janouin
+- name: Amanda Woodward
+  slug: amanda-woodward
+  via:
+  - Gérome Desmaison
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Peu+%C3%8Atre
+- label: Discogs
+  url: https://www.discogs.com/artist/1144860-Peu-Être

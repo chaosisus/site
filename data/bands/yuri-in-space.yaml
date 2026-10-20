@@ -1,0 +1,93 @@
+name: Yuri In Space
+slug: yuri-in-space
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Greenville
+region: South Carolina
+geo:
+  lat: 34.8526
+  lon: -82.394
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0047615496_10.jpg
+  width: 1021
+  height: 988
+  page: https://yuriinspace.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://yuriinspace.bandcamp.com
+releases:
+- title: Laika in Space
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1068806803_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yuriinspace.bandcamp.com/album/laika-in-space
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3154124914
+      track: 882609914
+  source: https://yuriinspace.bandcamp.com/album/laika-in-space
+  with_links: []
+live: []
+members:
+- name: Bruce
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dahlia
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Eli
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Paisley
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Zy
+  id: null
+  status: current
+  roles:
+  - synthesizer
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Yuri+in+Space
+- label: Bandcamp
+  url: https://yuriinspace.bandcamp.com

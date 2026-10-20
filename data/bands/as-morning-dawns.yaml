@@ -1,0 +1,98 @@
+name: As Morning Dawns
+slug: as-morning-dawns
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Hagerstown
+region: Maryland
+geo:
+  lat: 39.6418
+  lon: -77.72
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: As Morning Dawns (2024)'
+periods: null
+description: As Morning Dawns is a Maryland based Screamo band.
+description_source:
+  label: Bandcamp
+  url: https://asmorningdawns.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0045201015_10.jpg
+  width: 640
+  height: 480
+  page: https://asmorningdawns.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://asmorningdawns.bandcamp.com
+releases:
+- title: As Morning Dawns
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1023784473_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://asmorningdawns.bandcamp.com/album/as-morning-dawns-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3487213033
+      track: 1195949524
+  source: https://asmorningdawns.bandcamp.com/album/as-morning-dawns-2
+  with_links: []
+live:
+- title: AS MORNING DAWNS @ HAMDEN SKATE PARK 4-18-26
+  url: https://www.youtube.com/watch?v=RdXoQptQLRQ
+  channel: ANKUY
+  kind: full_set
+  year: 2026
+  seconds: 1198
+  views: 223
+  embed:
+    type: youtube
+    video: RdXoQptQLRQ
+members:
+- name: Luna
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jenny
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ace
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Redd
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/As+Morning+Dawns
+- label: Bandcamp
+  url: https://asmorningdawns.bandcamp.com

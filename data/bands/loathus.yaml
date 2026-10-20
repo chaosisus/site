@@ -1,0 +1,104 @@
+name: Loathus
+slug: loathus
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+country: Belgium
+country_code: BE
+city: Walem
+region: null
+geo:
+  lat: 51.0671
+  lon: 4.4584
+formed: 2005
+formed_basis: source
+ended: 2009
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2009
+description: Loathus was a post-rock/screamo trio from Walem, Belgium. They formed in 2005 and had just two self-released demo CDrs; a three-song demo in 2006 and a five-song EP in 2007 (which was reissued on Tokyo Jupiter Records in 2009 – around which time the band broke up).
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2263345-Loathus
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4b7e8fc572d742bdb78a089861d1b360.jpg
+  width: 402
+  height: 620
+  page: https://www.last.fm/music/Loathus
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2263345-Loathus
+releases:
+- title: Loathus
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/eCvZurk9oWdju-WfVOtXSo2HMQp7BMnDNyxyw35X2ok/rs:fit/g:sm/q:90/h:550/w:546/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjMx/MjQtMTM0NTgxNTk4/MC0xNzYwLmpwZWc.jpeg
+    width: 546
+    height: 550
+  listen:
+    url: https://www.youtube.com/watch?v=v8zxdyQBxnA
+    platform: youtube
+    embed:
+      type: youtube
+      video: v8zxdyQBxnA
+  source: https://www.discogs.com/master/465236-Loathus-Loathus
+  with_links: []
+live:
+- title: Loathus - Dream Of The Fisherman's Wife HOF fest
+  url: https://www.youtube.com/watch?v=xazSTIqIHmk
+  channel: loathus
+  kind: live_song
+  year: 2008
+  seconds: 285
+  views: 679
+  embed:
+    type: youtube
+    video: xazSTIqIHmk
+- title: Loathus - The Eye Is Pointing At My Chest HOF fest
+  url: https://www.youtube.com/watch?v=4ZLa6eWUQKE
+  channel: loathus
+  kind: live_song
+  year: 2008
+  seconds: 295
+  views: 676
+  embed:
+    type: youtube
+    video: 4ZLa6eWUQKE
+members:
+- name: Eli Vergult
+  id: discogs:2892534
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Benjamin Bertens
+  id: discogs:2892535
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Musth
+    slug: null
+- name: Ignace Cami
+  id: discogs:2892536
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Loathus
+- label: Discogs
+  url: https://www.discogs.com/artist/2263345-Loathus

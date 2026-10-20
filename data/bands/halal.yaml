@@ -1,0 +1,128 @@
+name: Halal
+slug: halal
+aka:
+- HALAL
+genres:
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: Johore
+region: null
+geo:
+  lat: 1.4655
+  lon: 103.7578
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: REPENT AND CLEAN OUR HEART (2019)'
+periods: null
+description: Formerly known as halal/hadhari, Halal was a screamo band originated from Johor Baru, Malaysia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Halal/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d16df696324baa8946598659a9004ba9.jpg
+  width: 969
+  height: 969
+  page: https://www.last.fm/music/Halal
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://halal.bandcamp.com
+releases:
+- title: REPENT AND CLEAN OUR HEART
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3756124559_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://halal.bandcamp.com/album/repent-and-clean-our-heart
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3130553585
+      track: 1562523007
+  source: https://halal.bandcamp.com/album/repent-and-clean-our-heart
+  with_links: []
+live: []
+members:
+- name: Bujal
+  id: discogs:1049604
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Colours Octave
+    slug: colours-octave
+  - name: Banzai 606
+    slug: null
+- name: Suffi
+  id: discogs:10947497
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+  - name: Colours Octave
+    slug: colours-octave
+  - name: The Monaco Heartattack
+    slug: null
+- name: Taufiq Hussein
+  id: discogs:10947500
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+  - name: Colours Octave
+    slug: colours-octave
+  - name: Halal/Hadhari
+    slug: null
+- name: Afnan
+  id: discogs:14946647
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Halal/Hadhari
+    slug: null
+- name: Izwan
+  id: discogs:14946650
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Halal/Hadhari
+    slug: null
+connected:
+- name: Colours Octave
+  slug: colours-octave
+  via:
+  - Bujal
+  - Suffi
+  - Taufiq Hussein
+- name: Impression Year
+  slug: impression-year
+  via:
+  - Suffi
+  - Taufiq Hussein
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Halal
+- label: Discogs
+  url: https://www.discogs.com/artist/6955272-Halal-3
+- label: Bandcamp
+  url: https://halal.bandcamp.com

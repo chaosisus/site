@@ -1,0 +1,82 @@
+name: nonpareil
+slug: nonpareil
+aka:
+- Nonpareil
+genres:
+- screamo
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Kuala Lumpur.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/12062647-Nonpareil
+photo:
+  url: https://i.discogs.com/QIvrQRq2XEu1wvXasYItpfA5MJ2BamKJlbjaIbLcpDw/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMDYy/NjQ3LTE2ODc4NzA2/NzktMzYwNC5qcGVn.jpeg
+  width: 600
+  height: 400
+  page: https://www.discogs.com/artist/12062647-Nonpareil
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://nonpareil.bandcamp.com
+releases:
+- title: Seakan Laut Tenggelam
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2426281547_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nonpareil.bandcamp.com/album/seakan-laut-tenggelam
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 683982347
+      track: 3608846494
+  source: https://nonpareil.bandcamp.com/album/seakan-laut-tenggelam
+  with_links: []
+live:
+- title: Nonpareil live @ Rumah Api - February 15, 2025 [Multicam / Fullset]
+  url: https://www.youtube.com/watch?v=wMVoJqluTqY
+  channel: Locust Parade
+  kind: full_set
+  year: 2025
+  seconds: 1720
+  views: 963
+  embed:
+    type: youtube
+    video: wMVoJqluTqY
+- title: Nonpareil | REAL SHIT IN GEORGETOWN II @ Soundmaker Studio Penang
+  url: https://www.youtube.com/watch?v=fZXFMp_DqkU
+  channel: nonpareil.
+  kind: full_set
+  year: 2023
+  seconds: 947
+  views: 927
+  embed:
+    type: youtube
+    video: fZXFMp_DqkU
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nonpareil
+- label: Discogs
+  url: https://www.discogs.com/artist/12062647-Nonpareil
+- label: Bandcamp
+  url: https://nonpareil.bandcamp.com

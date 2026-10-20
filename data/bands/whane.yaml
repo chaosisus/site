@@ -1,0 +1,116 @@
+name: Whane
+slug: whane
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-rock
+country: Italy
+country_code: IT
+city: Udine
+region: null
+geo:
+  lat: 46.0693
+  lon: 13.2371
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2014
+  - null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0038651164_10.jpg
+  width: 960
+  height: 1200
+  page: https://whane.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://whane.bandcamp.com
+releases:
+- title: Prima di iniziare a vivere
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1359881187_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stayrecords.bandcamp.com/album/prima-di-iniziare-a-vivere
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1760553801
+      track: 2656648012
+  source: https://stayrecords.bandcamp.com/album/prima-di-iniziare-a-vivere
+  with_links: []
+- title: Per tutti sempre e, poi, amore
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2828452296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://whane.bandcamp.com/album/per-tutti-sempre-e-poi-amore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2750119012
+      track: 119872138
+  source: https://whane.bandcamp.com/album/per-tutti-sempre-e-poi-amore
+  with_links: []
+live: []
+members:
+- name: Alex Ortiga
+  id: discogs:4760122
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Arc Rien
+    slug: null
+- name: Francesco Chiarandini
+  id: discogs:4772382
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also:
+  - name: Are We Real?
+    slug: null
+- name: Marco Zuccolo
+  id: discogs:4773584
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Rest
+    slug: null
+- name: Lorenzo Lugli
+  id: discogs:5352250
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Whane
+- label: Discogs
+  url: https://www.discogs.com/artist/1048199-Whane
+- label: Bandcamp
+  url: https://whane.bandcamp.com

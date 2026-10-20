@@ -1,0 +1,170 @@
+name: Lessener
+slug: lessener
+aka:
+- LESSENER
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Boston
+region: Massachusetts
+geo:
+  lat: 42.3584
+  lon: -71.0598
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 6 songs (2020)'
+periods: null
+description: Lessener is screamo band originally from Lowell/Boston, MA. In 2010 they released an EP entitled Revolt Freedom Passion and a split 12" with Regret the Informer released in 2012 under their previous name Districts.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/LESSENER/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4c6e226260460fc05a90cef77d3f8c8e.jpg
+  width: 959
+  height: 960
+  page: https://www.last.fm/music/LESSENER
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lessenerma.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1657094779_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ancientinjuryrecords.bandcamp.com/album/lessener-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1676393664
+      track: 619466509
+  source: https://ancientinjuryrecords.bandcamp.com/album/lessener-s-t
+  with_links: []
+- title: 6 songs
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0734706844_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/6-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4037320531
+      track: 2620092226
+  source: https://larry187.bandcamp.com/album/6-songs
+  with_links: []
+live: []
+members:
+- name: Mike Van Buren
+  id: discogs:1646527
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Callow
+    slug: callow
+  - name: Ken Burns
+    slug: ken-burns
+  - name: Nya Städer
+    slug: nya-stader
+  - name: The Saddest Landscape
+    slug: null
+  - name: Districts
+    slug: null
+  - name: Caffeine Patch
+    slug: null
+- name: Gregory Ragnio
+  id: discogs:5838900
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Districts
+    slug: null
+- name: Jake Letizia
+  id: discogs:5838901
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also:
+  - name: Reveries
+    slug: reveries
+  - name: New Forms
+    slug: new-forms
+  - name: Districts
+    slug: null
+  - name: Twin Cyclist
+    slug: null
+  - name: Cape Crush
+    slug: null
+- name: Craig Robertson
+  id: discogs:5839826
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Districts
+    slug: null
+  - name: Kind Crew
+    slug: null
+  - name: Kind!
+    slug: null
+- name: Peter Mendola
+  id: discogs:5838899
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Reveries
+    slug: reveries
+  - name: Districts
+    slug: null
+connected:
+- name: Reveries
+  slug: reveries
+  via:
+  - Jake Letizia
+  - Peter Mendola
+- name: Callow
+  slug: callow
+  via:
+  - Mike Van Buren
+- name: Ken Burns
+  slug: ken-burns
+  via:
+  - Mike Van Buren
+- name: New Forms
+  slug: new-forms
+  via:
+  - Jake Letizia
+- name: Nya Städer
+  slug: nya-stader
+  via:
+  - Mike Van Buren
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/LESSENER
+- label: Discogs
+  url: https://www.discogs.com/artist/5739800-Lessener
+- label: Bandcamp
+  url: https://lessenerma.bandcamp.com

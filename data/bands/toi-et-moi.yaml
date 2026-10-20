@@ -1,0 +1,102 @@
+name: Toi Et Moi
+slug: toi-et-moi
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Toi Et Moi is a 5-piece Emo Violence/Screamo unit hailing from Kuala Lumpur.
+description_source:
+  label: Bandcamp
+  url: https://toietmoi1.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0037341226_10.jpg
+  width: 1200
+  height: 1199
+  page: https://toietmoi1.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://toietmoi1.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2771012566_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://toietmoi1.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1438085178
+      track: 3076336069
+  source: https://toietmoi1.bandcamp.com/album/s-t
+  with_links: []
+live:
+- title: Toi Et Moi live @ Rumah Api - January 3, 2026 [Multicam / Fullset]
+  url: https://www.youtube.com/watch?v=_jQYcc9ZIrU
+  channel: Locust Parade
+  kind: full_set
+  year: 2026
+  seconds: 1272
+  views: 475
+  embed:
+    type: youtube
+    video: _jQYcc9ZIrU
+members:
+- name: Sal
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Adib
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nin
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Danny
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Saffi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://toietmoi1.bandcamp.com

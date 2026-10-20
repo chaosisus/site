@@ -1,0 +1,173 @@
+name: Iselia
+slug: iselia
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Lumberton
+region: North Carolina
+geo:
+  lat: 34.6183
+  lon: -79.0105
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: II: Dawn (2014)'
+periods: null
+description: US screamo/post-rock band from Lumberton, NC.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2263405-Iselia
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/285cbaa82b6e46ad9fa6f73b9f0b2e25.jpg
+  width: 600
+  height: 399
+  page: https://www.last.fm/music/Iselia
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://iselia.bandcamp.com
+releases:
+- title: Life From Dead Limbs
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1069467227_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk023-life-from-dead-limbs-12-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3955990203
+      track: 3397518586
+  source: https://dogknightsproductions.bandcamp.com/album/dk023-life-from-dead-limbs-12-lp
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Foxes
+  cover:
+    url: https://f4.bcbits.com/img/a0389832285_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iselia.bandcamp.com/album/foxes-iselia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1405962407
+      track: 2195745297
+  source: https://iselia.bandcamp.com/album/foxes-iselia-split
+  with_links:
+  - name: Foxes
+    slug: null
+- title: 'II: Dawn'
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4132153570_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cardiganrecords.bandcamp.com/album/ii-dawn
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3431824267
+      track: 1765546554
+  source: https://cardiganrecords.bandcamp.com/album/ii-dawn
+  with_links: []
+live:
+- title: Iselia Full Set  - Friday January 13th, 2012
+  url: https://www.youtube.com/watch?v=2X2-0ieeT1w
+  channel: iseliaband
+  kind: full_set
+  year: 2012
+  seconds: 1201
+  views: 928
+  embed:
+    type: youtube
+    video: 2X2-0ieeT1w
+- title: Iselia - Full Set 3/10/12
+  url: https://www.youtube.com/watch?v=EHa1teGSaCw
+  channel: iseliaband
+  kind: full_set
+  year: 2012
+  seconds: 2099
+  views: 671
+  embed:
+    type: youtube
+    video: EHa1teGSaCw
+- title: Iselia FULL SET at Localfest 2014
+  url: https://www.youtube.com/watch?v=yU2xQayg4PU
+  channel: Composure Media
+  kind: full_set
+  year: 2014
+  seconds: 1864
+  views: 319
+  embed:
+    type: youtube
+    video: yU2xQayg4PU
+- title: Iselia - Full Set
+  url: https://www.youtube.com/watch?v=2Rsu2_LnBk4
+  channel: Jake Morse
+  kind: full_set
+  year: 2015
+  seconds: 1301
+  views: 45
+  embed:
+    type: youtube
+    video: 2Rsu2_LnBk4
+members:
+- name: Corey King
+  id: discogs:5122932
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Molefi Ramos
+  id: discogs:5122933
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Brian Lutz
+  id: discogs:5122934
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Christian Powers
+  id: discogs:5122935
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Harry Godwin
+  id: discogs:5122936
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/da1c1c21-f658-46e9-b491-2ee1e1acbdb9
+- label: Last.fm
+  url: https://www.last.fm/music/Iselia
+- label: Discogs
+  url: https://www.discogs.com/artist/2263405-Iselia
+- label: Bandcamp
+  url: https://iselia.bandcamp.com

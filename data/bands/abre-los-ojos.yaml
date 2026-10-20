@@ -1,0 +1,89 @@
+name: Abre Los Ojos
+slug: abre-los-ojos
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: France
+country_code: FR
+city: Bourg En Bresse
+region: null
+geo:
+  lat: 46.2057
+  lon: 5.2258
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Les morts sont invisibles mais ils ne sont pas absents (2019)'
+periods: null
+description: Emo/screamo band from Bourg En Bresse, France.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6094141-Abre-Los-Ojos
+photo:
+  url: https://i.ytimg.com/vi/gBA2Fg9laDg/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=gBA2Fg9laDg
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://abrelosojos.bandcamp.com
+releases:
+- title: Démo
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3852340314_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://abrelosojos.bandcamp.com/album/d-mo-2016
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3128364837
+      track: 679581728
+  source: https://abrelosojos.bandcamp.com/album/d-mo-2016
+  with_links: []
+- title: Les morts sont invisibles mais ils ne sont pas absents
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2677870788_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://abrelosojos.bandcamp.com/album/les-morts-sont-invisibles-mais-ils-ne-sont-pas-absents
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3370412360
+      track: 217174984
+  source: https://abrelosojos.bandcamp.com/album/les-morts-sont-invisibles-mais-ils-ne-sont-pas-absents
+  with_links: []
+live:
+- title: Abre Los Ojos - Full Set Multicam - Last Day Of Death - 27/10/18
+  url: https://www.youtube.com/watch?v=gBA2Fg9laDg
+  channel: xQuasimofox
+  kind: full_set
+  year: 2018
+  seconds: 2014
+  views: 141
+  embed:
+    type: youtube
+    video: gBA2Fg9laDg
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/6094141-Abre-Los-Ojos
+- label: Bandcamp
+  url: https://abrelosojos.bandcamp.com

@@ -1,0 +1,78 @@
+name: Garden Walls
+slug: garden-walls
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Southern California
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Post-skramz from Southern California.
+description_source:
+  label: Bandcamp
+  url: https://gardenwallskramz.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0041947862_10.jpg
+  width: 1024
+  height: 497
+  page: https://gardenwallskramz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gardenwallskramz.bandcamp.com
+releases:
+- title: Garden Walls
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4049860498_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gardenwallskramz.bandcamp.com/album/garden-walls-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2146893014
+      track: 735998763
+  source: https://gardenwallskramz.bandcamp.com/album/garden-walls-ep
+  with_links: []
+live: []
+members:
+- name: Nick
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Scarlett
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Nicholas
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Garden+Walls
+- label: Bandcamp
+  url: https://gardenwallskramz.bandcamp.com

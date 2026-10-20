@@ -1,0 +1,90 @@
+name: MÁU
+slug: mau
+aka:
+- MAU
+- Máu
+- máu
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Oakland
+region: California
+geo:
+  lat: 37.8044
+  lon: -122.2708
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0040123505_10.jpg
+  width: 1170
+  height: 878
+  page: https://mau-ca.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mau-ca.bandcamp.com
+releases:
+- title: Anthesis
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3763294312_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/anthesis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 25178775
+      track: 704427508
+  source: https://zegemabeachrecords.bandcamp.com/album/anthesis
+  with_links: []
+live: []
+members:
+- name: Ben Truong
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Joseph Choe
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Leon Owusu
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Joe Knight
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/M%C3%81U
+- label: Bandcamp
+  url: https://mau-ca.bandcamp.com

@@ -1,0 +1,86 @@
+name: Optimal Crime
+slug: optimal-crime
+aka: []
+genres:
+- screamo
+tags:
+- grind
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: A Lifelong Fight (2020)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/11d134702087a25eb470b755c0b340e0.jpg
+  width: 906
+  height: 908
+  page: https://www.last.fm/music/Optimal+Crime
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://optimalcrime.bandcamp.com
+releases:
+- title: A Lifelong Fight
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4258497760_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontpanicitsadistro.bandcamp.com/album/a-lifelong-fight
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1384283709
+      track: 2737486149
+  source: https://dontpanicitsadistro.bandcamp.com/album/a-lifelong-fight
+  with_links: []
+live: []
+members:
+- name: Ace R
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Alissa D
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mike Giralico
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Siobáhn Fideler
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Optimal+Crime
+- label: Bandcamp
+  url: https://optimalcrime.bandcamp.com

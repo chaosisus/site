@@ -1,0 +1,108 @@
+name: Falsa Propaganda Satanista
+slug: falsa-propaganda-satanista
+aka:
+- falsapropagandasatanista
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Brazil
+country_code: BR
+city: Caucaia
+region: null
+geo:
+  lat: -3.7361
+  lon: -38.6531
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence duo from Ceará, Brasil.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Falsa+Propaganda+Satanista/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0036059847_10.jpg
+  width: 902
+  height: 1200
+  page: https://falsapropagandasatanista.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://falsapropagandasatanista.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Desvio
+  - Oscvro
+  cover:
+    url: https://f4.bcbits.com/img/a4121157392_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://falsapropagandasatanista.bandcamp.com/album/3xway-split-rea-o-violenta-c-desvio-oscvro
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3057285070
+      track: 1425717043
+  source: https://falsapropagandasatanista.bandcamp.com/album/3xway-split-rea-o-violenta-c-desvio-oscvro
+  with_links:
+  - name: Desvio
+    slug: desvio
+  - name: Oscvro
+    slug: null
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Problemáticosatânicoharsh
+  cover:
+    url: https://f4.bcbits.com/img/a1015545953_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://falsapropagandasatanista.bandcamp.com/album/split-c-problem-ticosat-nicoharsh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3935941171
+      track: 1159522657
+  source: https://falsapropagandasatanista.bandcamp.com/album/split-c-problem-ticosat-nicoharsh
+  with_links:
+  - name: Problemáticosatânicoharsh
+    slug: null
+live:
+- title: FALSAPROPAGANDASATANISTA @ Covil Rock N Bar - 17/05/24 (Full Set)
+  url: https://www.youtube.com/watch?v=18Bw7AHLwgQ
+  channel: xJUNINHOx
+  kind: full_set
+  year: 2024
+  seconds: 656
+  views: 212
+  embed:
+    type: youtube
+    video: 18Bw7AHLwgQ
+members:
+- name: Elton
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Charlles
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Falsa+Propaganda+Satanista
+- label: Bandcamp
+  url: https://falsapropagandasatanista.bandcamp.com

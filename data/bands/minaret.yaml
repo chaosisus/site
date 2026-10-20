@@ -1,0 +1,121 @@
+name: Minaret
+slug: minaret
+aka:
+- MINARET
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2013
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Minaret (2021)'
+periods: null
+description: Screamo\emoviolence band from Moscow (Russia)
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3613310-Minaret-2
+photo:
+  url: https://i.discogs.com/qIZVYwQxe29SjamC8pTH4ZvXKo1kEvpJD3b9AotzsqA/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM2MTMz/MTAtMTM5NTUwMzc4/NC05MzYyLmpwZWc.jpeg
+  width: 600
+  height: 400
+  page: https://www.discogs.com/artist/3613310-Minaret-2
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3613310-Minaret-2
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Laeirs
+  cover:
+    url: https://i.discogs.com/NDYqRgqLP13h6lDDV4HaXHdtjsHXQkoEq-WAMcJ3n5A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMzI0/NjctMTM4ODI2MDQ5/OC0zMjYyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/master/876227-Minaret-2-Laeirs-Minaret-Laeirs
+  with_links:
+  - name: Laeirs
+    slug: laeirs
+- title: XX
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0957280156_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://polarxsummer.bandcamp.com/album/xx
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1271734338
+      track: 2278686241
+  source: https://polarxsummer.bandcamp.com/album/xx
+  with_links: []
+- title: Minaret
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2969859801_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://polarxsummer.bandcamp.com/album/minaret
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2561734608
+      track: 480717355
+  source: https://polarxsummer.bandcamp.com/album/minaret
+  with_links: []
+live:
+- title: Minaret - Live @ Разгрузка | Moscow | 17.01.2021
+  url: https://www.youtube.com/watch?v=nGIW9MEvW30
+  channel: Денис Сорокин
+  kind: full_set
+  year: 2021
+  seconds: 2294
+  views: 1859
+  embed:
+    type: youtube
+    video: nGIW9MEvW30
+- title: Minaret RIOT SESSION 2017
+  url: https://www.youtube.com/watch?v=EQX1rDDJsbk
+  channel: Kosovo Pole
+  kind: session
+  year: 2017
+  seconds: 538
+  views: 2716
+  embed:
+    type: youtube
+    video: EQX1rDDJsbk
+- title: Minaret - Birthday party @Zdes' | 24.12.2016
+  url: https://www.youtube.com/watch?v=R2WNiX9RD3w
+  channel: Minaret
+  kind: full_set
+  year: 2016
+  seconds: 2176
+  views: 802
+  embed:
+    type: youtube
+    video: R2WNiX9RD3w
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3613310-Minaret-2

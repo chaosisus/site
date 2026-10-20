@@ -1,0 +1,85 @@
+name: Behind Closed Doors
+slug: behind-closed-doors
+aka: []
+genres:
+- emo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 1996
+formed_basis: source
+ended: 1998
+status: inactive
+status_basis: source
+periods:
+- - 1996
+  - 1998
+description: Behind Closed Doors were a young hardcore band from Baltimore, MD. Formed in 1996 and disbanded by 1998, they quickly became renowned in the Baltimore/DC region for their unusually long, dynamic songs and alarmingly unhinged live shows.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1789673-Behind-Closed-Doors
+photo: null
+links:
+- label: bandcamp
+  url: https://behindcloseddoors.bandcamp.com
+releases:
+- title: 'Exit Lines: The Brief History of Behind Closed Doors'
+  type: comp
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0425748252_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://behindcloseddoors.bandcamp.com/album/exit-lines-the-brief-history-of-behind-closed-doors
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3769005846
+      track: 1730939113
+  source: https://behindcloseddoors.bandcamp.com/album/exit-lines-the-brief-history-of-behind-closed-doors
+  with_links: []
+live: []
+members:
+- name: Guy Blakeslee
+  id: discogs:550555
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Convocation Of
+    slug: null
+  - name: The Day Of Man As Man
+    slug: null
+  - name: The Entrance Band
+    slug: null
+- name: Jeffrey Duncan
+  id: discogs:1789672
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aaron Friedman
+  id: discogs:1789674
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Torn Apart
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1789673-Behind-Closed-Doors
+- label: Bandcamp
+  url: https://behindcloseddoors.bandcamp.com

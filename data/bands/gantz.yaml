@@ -1,0 +1,244 @@
+name: Gantz
+slug: gantz
+aka:
+- GANTZ
+genres:
+- screamo
+- emo
+tags: []
+country: France
+country_code: FR
+city: Besançon
+region: null
+geo:
+  lat: 47.2488
+  lon: 6.0182
+formed: 1998
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods:
+- - 1998
+  - 2006
+description: Gantz was a Screamo Hardcore band from Besançon (France), formed in 1998. The crystalline arpeggios that succeed the chaotic moments give rise to similarities with bands such as Isis and Envy. The lyrics are very personal, drawn from everyday life and questioning the nature of humanity.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/500408-Gantz
+photo:
+  url: https://i.discogs.com/dvV2ap1PDyp0WapXwbb4XXS0Pdgr6mFTYx9ievItjOo/rs:fit/g:sm/q:90/h:328/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUwMDQw/OC0xMzQ4OTE3NzI5/LTQ4ODYuanBlZw.jpeg
+  width: 494
+  height: 328
+  page: https://www.discogs.com/artist/500408-Gantz
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/500408-Gantz
+releases:
+- title: Our Vision
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/bf5IOJZrUOQSwypUgG0Blq8pz9CuYOUCdniM3l3HNp8/rs:fit/g:sm/q:90/h:336/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Mjc3/NzQtMTM5ODM2ODE0/NS0xNTExLmpwZWc.jpeg
+    width: 336
+    height: 336
+  listen:
+    url: https://www.youtube.com/watch?v=Gg7rrfM4Pjs
+    platform: youtube
+    embed:
+      type: youtube
+      video: Gg7rrfM4Pjs
+  source: https://www.discogs.com/release/5627774-Gantz-Our-Vision
+  with_links: []
+- title: 318 366 .2.
+  type: ep
+  year: 2001
+  with:
+  - 318 366 .2. [Album]
+  cover:
+    url: https://f4.bcbits.com/img/a0916411365_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://www.discogs.com/release/2981957-Gantz-318-366-2
+  with_links:
+  - name: 318 366 .2. [Album]
+    slug: null
+- title: Les Jours Se Suivent Et Ne Se Ressemblent Plus
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/2fEXjDW9j8XOEg_s7MAq0mFHGsX0hwr2bKH0inVlCaU/rs:fit/g:sm/q:90/h:230/w:214/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODE5/NzAtMTMxMDMwNDQ1/Ni5qcGVn.jpeg
+    width: 214
+    height: 230
+  listen:
+    url: https://www.youtube.com/watch?v=AeoF9or-Bmw
+    platform: youtube
+    embed:
+      type: youtube
+      video: AeoF9or-Bmw
+  source: https://www.discogs.com/master/1786737-Gantz-Les-Jours-Se-Suivent-Et-Ne-Se-Ressemblent-Plus
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Gameness
+  - Amenra
+  - Vuur
+  cover:
+    url: https://i.discogs.com/zJTb0hzZ7LGwXFiCgoIV_r6kkHYwUvb1LQCNgEO6S8E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Nzgx/OC0xMzAyNDU2NzU1/LmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=YQ4oGXaVzu8
+    platform: youtube
+    embed:
+      type: youtube
+      video: YQ4oGXaVzu8
+  source: https://www.discogs.com/release/797818-Gameness-Amen-Ra-Gantz-Vuur-Gameness-Amen-Ra-Gantz-Vuur
+  with_links:
+  - name: Gameness
+    slug: gameness
+  - name: Amenra
+    slug: null
+  - name: Vuur
+    slug: null
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Cleaner
+  cover:
+    url: https://i.discogs.com/vnAOoGvSbtdCi3xh2TWK9I0e1uAmuRv0SOOz_c02bf0/rs:fit/g:sm/q:90/h:364/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDU3/NTYtMTMyNjcxMzkx/OS5qcGVn.jpeg
+    width: 364
+    height: 364
+  listen:
+    url: https://www.youtube.com/watch?v=e8fQhBXF9E8
+    platform: youtube
+    embed:
+      type: youtube
+      video: e8fQhBXF9E8
+  source: https://www.discogs.com/master/401356-Gantz-Cleaner-2-Gantz-Cleaner
+  with_links:
+  - name: Cleaner
+    slug: null
+- title: La Chambre Des Morts
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/CWIMX4IGG-C2uV15FD_zX7GriprCy0tmbe4pplvsesE/rs:fit/g:sm/q:90/h:307/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjYz/Ni0xMTQ2NTAwNTUx/LmpwZWc.jpeg
+    width: 350
+    height: 307
+  listen:
+    url: https://www.youtube.com/watch?v=vQ-l1qjgFPY
+    platform: youtube
+    embed:
+      type: youtube
+      video: vQ-l1qjgFPY
+  source: https://www.discogs.com/master/231331-Gantz-La-Chambre-Des-Morts
+  with_links: []
+live:
+- title: Gantz - Last Show 2006
+  url: https://www.youtube.com/watch?v=i0-W8s92r84
+  channel: ryanmurakami
+  kind: full_set
+  year: 2006
+  seconds: 756
+  views: 759
+  embed:
+    type: youtube
+    video: i0-W8s92r84
+- title: Gantz - Live Free Edge Fest - 22/04/2006
+  url: https://www.youtube.com/watch?v=XtcVyPhmSIs
+  channel: Sam Sam
+  kind: full_set
+  year: 2006
+  seconds: 1843
+  views: 232
+  embed:
+    type: youtube
+    video: XtcVyPhmSIs
+members:
+- name: Mike
+  id: discogs:834265
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Hiro
+    slug: null
+  - name: Slipstream
+    slug: null
+- name: Florian Lejeune
+  id: discogs:1225252
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Stellardrive
+    slug: null
+  - name: Bâtiment
+    slug: null
+- name: Stéphane Jeanningros
+  id: discogs:1225253
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Stellardrive
+    slug: null
+- name: Jérôme Josselin
+  id: discogs:5273013
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Hiro
+    slug: null
+  - name: Féroces
+    slug: null
+- name: Aurelien Verdant
+  id: discogs:1481282
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Daïtro
+    slug: daitro
+  - name: Potence
+    slug: potence
+- name: Xav
+  id: discogs:1881182
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Hiro
+    slug: null
+- name: Max
+  id: discogs:2575193
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Daïtro
+  slug: daitro
+  via:
+  - Aurelien Verdant
+- name: Potence
+  slug: potence
+  via:
+  - Aurelien Verdant
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/500408-Gantz

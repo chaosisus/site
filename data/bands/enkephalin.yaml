@@ -1,0 +1,156 @@
+name: Enkephalin
+slug: enkephalin
+aka:
+- ENKEPHALIN
+genres:
+- screamo
+- emo
+tags:
+- grind
+- blackened
+country: United States
+country_code: US
+city: Livonia
+region: Michigan
+geo:
+  lat: 42.3684
+  lon: -83.3527
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2003)'
+periods: null
+description: Enkephalin is a now broken up screamo / grindcore band from Livonia, Michigan. Discography includes a split CD with Phoenix Bodies (2003), a few demos and a song on Robotic Empire's "Mutation Compilation" CD, entitled "Real Deal Holyfield".
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Enkephalin/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/92a835ee0a4d4f559b29ed6ae39f981e.jpg
+  width: 576
+  height: 432
+  page: https://www.last.fm/music/Enkephalin
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1494513-Enkephalin
+releases:
+- title: demo
+  type: lp
+  year: 2001
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=ofKvBTDOidI
+    platform: youtube
+    embed:
+      type: youtube
+      video: ofKvBTDOidI
+  source: https://www.youtube.com/watch?v=ofKvBTDOidI
+  with_links: []
+- title: Enkephalin
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/oxsbhMe-Al_ZQcQbaJF7NDZQbgQF1o2SXEGGoMoYRcM/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDA4/NDQxLTE2NzA1MzQz/MzItNTY2NC5qcGVn.jpeg
+    width: 600
+    height: 590
+  listen:
+    url: https://www.youtube.com/watch?v=gWT8uBrdXYY
+    platform: youtube
+    embed:
+      type: youtube
+      video: gWT8uBrdXYY
+  source: https://www.discogs.com/release/25408441-Enkephalin-Enkephalin
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - PHOENIX BODIES
+  cover:
+    url: https://f4.bcbits.com/img/a2184099433_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/phoenix-bodies-enkephalin-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1839084470
+      track: 2570176376
+  source: https://initrecords.bandcamp.com/album/phoenix-bodies-enkephalin-split
+  with_links:
+  - name: PHOENIX BODIES
+    slug: phoenix-bodies
+live:
+- title: Enkephalin - Dude Fest 2004
+  url: https://www.youtube.com/watch?v=3bx-FtaKeN4
+  channel: Dan Mason
+  kind: full_set
+  year: 2004
+  seconds: 889
+  views: 2212
+  embed:
+    type: youtube
+    video: 3bx-FtaKeN4
+members:
+- name: Scott Monaghan
+  id: discogs:1318139
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Letters In Binary
+    slug: null
+  - name: Best Friends!
+    slug: null
+  - name: Slam Wedgehouse
+    slug: null
+  - name: +HIRS+
+    slug: null
+  - name: Dying
+    slug: null
+  - name: Disappearances
+    slug: null
+  - name: Rocket! Go! Now!
+    slug: null
+- name: Dan Mason
+  id: discogs:5690275
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dan Farabaugh
+  id: discogs:5690276
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Danny Snigier
+  id: discogs:5690277
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jeff Thomas
+  id: discogs:5690278
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Rocket! Go! Now!
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Enkephalin
+- label: Discogs
+  url: https://www.discogs.com/artist/1494513-Enkephalin

@@ -1,0 +1,106 @@
+name: Trepanation Wound
+slug: trepanation-wound
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: in heaven, everything is fine (2024)'
+periods: null
+description: Post-Hardcore/Screamo band from Chicago featuring members of SPEAK and P4nther.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Trepanation+Wound/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042966389_10.jpg
+  width: 1200
+  height: 896
+  page: https://trepanationwound.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://trepanationwound.bandcamp.com
+releases:
+- title: in heaven, everything is fine
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1491605439_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trepanationwound.bandcamp.com/album/in-heaven-everything-is-fine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1749912630
+      track: 3110393597
+  source: https://trepanationwound.bandcamp.com/album/in-heaven-everything-is-fine
+  with_links: []
+live:
+- title: trepanation wound live @ VFW Post 2978 (9/13/25)
+  url: https://www.youtube.com/watch?v=PViHXGXZAPo
+  channel: trepanation wound
+  kind: full_set
+  year: 2025
+  seconds: 1173
+  views: 110
+  embed:
+    type: youtube
+    video: PViHXGXZAPo
+- title: Trepanation Wound Live on WZRD
+  url: https://www.youtube.com/watch?v=mGeDjaYeRAs
+  channel: trepanation wound
+  kind: full_set
+  year: 2025
+  seconds: 1164
+  views: 74
+  embed:
+    type: youtube
+    video: mGeDjaYeRAs
+members:
+- name: phil
+  id: null
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: null
+  also: []
+- name: quinn
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: anth
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e3a1fbd8-759c-4a81-80e7-a68c1ab2e22e
+- label: Last.fm
+  url: https://www.last.fm/music/Trepanation+Wound
+- label: Bandcamp
+  url: https://trepanationwound.bandcamp.com

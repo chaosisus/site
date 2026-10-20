@@ -1,0 +1,109 @@
+name: CRANN
+slug: crann
+aka:
+- Crann
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: melodic & abrasive band based in Tokyo / Kanagawa, Japan.
+description_source:
+  label: Bandcamp
+  url: https://crannmusic.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8e0e645be54dd916b892e054b673fc31.jpg
+  width: 1280
+  height: 720
+  page: https://www.last.fm/music/Crann
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://crannmusic.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - PORTIA FADING
+  cover:
+    url: https://f4.bcbits.com/img/a2120079883_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crannmusic.bandcamp.com/album/crann-portia-fading-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4011540169
+      track: 3396446978
+  source: https://crannmusic.bandcamp.com/album/crann-portia-fading-split
+  with_links:
+  - name: PORTIA FADING
+    slug: null
+live: []
+members:
+- name: RYO
+  id: discogs:18105645
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: SUGINOB
+  id: discogs:18105636
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: WADAP
+  id: discogs:18105642
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: YUSUKE
+  id: discogs:18105639
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: RYUJI
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: FUKU
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Crann
+- label: Discogs
+  url: https://www.discogs.com/artist/5731003-Crann
+- label: Bandcamp
+  url: https://crannmusic.bandcamp.com

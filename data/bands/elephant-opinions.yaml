@@ -1,0 +1,212 @@
+name: Elephant Opinions
+slug: elephant-opinions
+aka:
+- ELEPHANT OPINIONS
+genres:
+- screamo
+tags:
+- emo
+country: Ukraine
+country_code: UA
+city: Ternopil
+region: null
+geo:
+  lat: 49.554
+  lon: 25.5907
+formed: 2008
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Another Side of Youth (2021)'
+periods: null
+description: Created in September 2008. The first performance - Kiev @ Ledoviy / November 29, 2008. In December 2009, released Elephant Opinions / oh, deer! Split (Something Borrowed Something New Records). Song of the split came into screamo / punk compilation 21 Songs Compilation, which was published first in Australia in February 2011 and is now distributed in the Internet and small diy-circulation in the participating teams compiled.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Elephant+Opinions/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0013948353_10.jpg
+  width: 800
+  height: 1200
+  page: https://elephantopinions.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://elephantopinions.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - oh, deer!
+  cover:
+    url: https://f4.bcbits.com/img/a1798160967_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elephantopinions.bandcamp.com/album/elephant-opinions-oh-deer-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3283159808
+      track: 1589652723
+  source: https://elephantopinions.bandcamp.com/album/elephant-opinions-oh-deer-split
+  with_links:
+  - name: oh, deer!
+    slug: oh-deer
+- title: Dancing on Corpses' Ashes
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2721937632_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elephantopinions.bandcamp.com/album/dancing-on-corpses-ashes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3027411228
+      track: 3415783161
+  source: https://elephantopinions.bandcamp.com/album/dancing-on-corpses-ashes
+  with_links: []
+- title: Awakening Will Be A Journey
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2174349626_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aorterecords.bandcamp.com/album/awakening-will-be-a-journey
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4203604442
+      track: 3484325722
+  source: https://aorterecords.bandcamp.com/album/awakening-will-be-a-journey
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Eora
+  - hyaena
+  - Ravin
+  cover:
+    url: https://f4.bcbits.com/img/a1058555192_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elephantopinions.bandcamp.com/album/eora-elephant-opinions-hyaena-ravin-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 48152567
+  source: https://elephantopinions.bandcamp.com/album/eora-elephant-opinions-hyaena-ravin-4-way-split
+  with_links:
+  - name: Eora
+    slug: null
+  - name: hyaena
+    slug: null
+  - name: Ravin
+    slug: ravin
+- title: Another Side of Youth
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1305627906_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://surrogaterec.bandcamp.com/album/another-side-of-youth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3779546417
+      track: 1778189676
+  source: https://surrogaterec.bandcamp.com/album/another-side-of-youth
+  with_links: []
+live:
+- title: Elephant Opinions - Live at .aorte Fest (17.03.2012)
+  url: https://www.youtube.com/watch?v=i9cNY0cblVI
+  channel: puredelusion
+  kind: full_set
+  year: 2012
+  seconds: 1690
+  views: 572
+  embed:
+    type: youtube
+    video: i9cNY0cblVI
+- title: Elephant Opinions - 2013-05-08 - Москва, клуб Шоколадная фабрика
+  url: https://www.youtube.com/watch?v=3mf_FZ_EkNM
+  channel: Utkonos Crew
+  kind: full_set
+  year: 2013
+  seconds: 767
+  views: 282
+  embed:
+    type: youtube
+    video: 3mf_FZ_EkNM
+members:
+- name: Alex
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Peter
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Max
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bodean
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Vova
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Oleg
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dima
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f142a9c6-bdd5-4096-b5c5-e760f763e6de
+- label: Last.fm
+  url: https://www.last.fm/music/Elephant+Opinions
+- label: Discogs
+  url: https://www.discogs.com/artist/3850619-Elephant-Opinions
+- label: Bandcamp
+  url: https://elephantopinions.bandcamp.com

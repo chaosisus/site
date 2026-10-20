@@ -1,0 +1,208 @@
+name: GXLLIUM
+slug: gxllium
+aka:
+- GXLLIUM!
+- Gxllium
+- Gxllium!
+genres:
+- screamo
+- emoviolence
+tags:
+- grind
+- emo
+country: United States
+country_code: US
+city: null
+region: California
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: rizz screamo from the Imperial Valley.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/GXLLIUM/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042879052_10.jpg
+  width: 1200
+  height: 900
+  page: https://gxllium.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gxllium.bandcamp.com
+releases:
+- title: Gxllium 1
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0220627155_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/gxllium-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2882231084
+      track: 653591554
+  source: https://zegemabeachrecords.bandcamp.com/album/gxllium-1
+  with_links: []
+- title: Breakup Songs
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2568261517_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vamonosrecords.bandcamp.com/album/breakup-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 826379540
+      track: 2548158394
+  source: https://vamonosrecords.bandcamp.com/album/breakup-songs
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Onewaymirror
+  cover:
+    url: https://f4.bcbits.com/img/a1586661753_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gxllium.bandcamp.com/album/split-with-onewaymirror
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2420602644
+      track: 2109566754
+  source: https://gxllium.bandcamp.com/album/split-with-onewaymirror
+  with_links:
+  - name: Onewaymirror
+    slug: onewaymirror
+- title: Ten Thousand Reasons Why
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1810410952_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gxllium.bandcamp.com/album/ten-thousand-reasons-why
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2656129977
+      track: 442425940
+  source: https://gxllium.bandcamp.com/album/ten-thousand-reasons-why
+  with_links: []
+live:
+- title: gxllium live @ print renegades 5/25/24
+  url: https://www.youtube.com/watch?v=yN6jtoqE-JI
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1643
+  views: 4782
+  embed:
+    type: youtube
+    video: yN6jtoqE-JI
+- title: gxllium live @ el cid 8/29/24
+  url: https://www.youtube.com/watch?v=KNafn6j5dkg
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1476
+  views: 3344
+  embed:
+    type: youtube
+    video: KNafn6j5dkg
+- title: Gxllium Live @ The Che Cafe 5/24/24
+  url: https://www.youtube.com/watch?v=vncMyF-hlYY
+  channel: Ian Negrin
+  kind: full_set
+  year: 2024
+  seconds: 1975
+  views: 2092
+  embed:
+    type: youtube
+    video: vncMyF-hlYY
+- title: Gxllium Live at Rubber Gloves 12/6/24
+  url: https://www.youtube.com/watch?v=buLnCsuUziQ
+  channel: Conor
+  kind: full_set
+  year: 2024
+  seconds: 1390
+  views: 656
+  embed:
+    type: youtube
+    video: buLnCsuUziQ
+- title: Gxllium (Full Set) (Live @ Flash Enterprises Boxing Academy, 5/11/2024)
+  url: https://www.youtube.com/watch?v=ix1NMthwlE0
+  channel: Justin
+  kind: full_set
+  year: 2024
+  seconds: 1624
+  views: 573
+  embed:
+    type: youtube
+    video: ix1NMthwlE0
+members:
+- name: Damian
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Frankie
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Tanner
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: greg
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Riley
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/31665dda-a1c1-4b12-a378-effee498d431
+- label: Last.fm
+  url: https://www.last.fm/music/GXLLIUM
+- label: Discogs
+  url: https://www.discogs.com/artist/14042965-Gxllium
+- label: Bandcamp
+  url: https://gxllium.bandcamp.com

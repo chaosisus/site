@@ -1,0 +1,72 @@
+name: unum corpus
+slug: unum-corpus
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Pittsburgh
+region: Pennsylvania
+geo:
+  lat: 40.4406
+  lon: -79.9959
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Remember Me When You Give Up (2022)'
+periods: null
+description: one man screamo project
+description_source:
+  label: Bandcamp
+  url: https://unumcorpus.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://unumcorpus.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1855496593_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://unumcorpus.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1552952359
+      track: 883916334
+  source: https://unumcorpus.bandcamp.com/album/s-t
+  with_links: []
+- title: Remember Me When You Give Up
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0672352234_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://unumcorpus.bandcamp.com/album/remember-me-when-you-give-up
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2620919692
+      track: 3032391824
+  source: https://unumcorpus.bandcamp.com/album/remember-me-when-you-give-up
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Unum+Corpus
+- label: Bandcamp
+  url: https://unumcorpus.bandcamp.com

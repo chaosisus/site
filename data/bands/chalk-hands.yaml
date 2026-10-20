@@ -1,0 +1,190 @@
+name: Chalk Hands
+slug: chalk-hands
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+- post-rock
+country: United Kingdom
+country_code: GB
+city: Brighton
+region: null
+geo:
+  lat: 50.8284
+  lon: -0.1395
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Chalk Hands is a four member screamo band from Brighton, UK. Known as a "post-everything" band with loud, sad songs, Chalk Hands blends genres like post-rock, post-hardcore, and mathrock. Through the influence of screamo bands Envy and Suis La Lune, Chalk Hands creates a heavy and almost transcendental experience with their elaborate melodic riffs, intense drumming, and gritty vocals—their lyrics resembling the anguished thoughts of someone who's on their final breath.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Chalk+Hands/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042002484_10.jpg
+  width: 1200
+  height: 800
+  page: https://chalkhands.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://chalkhands.bandcamp.com
+releases:
+- title: Burrows & Other Hideouts
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/c1e5cfaa-5b8a-44eb-8031-4ff2d511017f/32066601950-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=k--bZacYsGA
+    platform: youtube
+    embed:
+      type: youtube
+      video: k--bZacYsGA
+  source: https://musicbrainz.org/release-group/9fa5a42c-7737-4b42-b0f8-2fba503e2e6c
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - reveries
+  - Okänt
+  cover:
+    url: https://f4.bcbits.com/img/a3970358964_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chalkhands.bandcamp.com/album/split-w-reveries-ok-nt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3885908444
+      track: 256973846
+  source: https://chalkhands.bandcamp.com/album/split-w-reveries-ok-nt
+  with_links:
+  - name: reveries
+    slug: reveries
+  - name: Okänt
+    slug: okant
+- title: Don't Think About Death
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3977229281_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk157-chalk-hands-dont-think-about-death-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3710588478
+      track: 3524535745
+  source: https://dogknightsproductions.bandcamp.com/album/dk157-chalk-hands-dont-think-about-death-lp
+  with_links: []
+- title: The Line That Shapes the Coast of Us
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0117738470_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk191-chalk-hands-the-line-that-shapes-the-coast-of-us-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4274675811
+      track: 718141002
+  source: https://dogknightsproductions.bandcamp.com/album/dk191-chalk-hands-the-line-that-shapes-the-coast-of-us-lp
+  with_links: []
+live:
+- title: Chalk Hands live @ LIFE IS STRAGE 2023
+  url: https://www.youtube.com/watch?v=isA9D4OXBuE
+  channel: FullHC
+  kind: full_set
+  year: 2023
+  seconds: 1438
+  views: 914
+  embed:
+    type: youtube
+    video: isA9D4OXBuE
+- title: Chalk Hands - Live @ K19, Berlin, DE (19.04.2026)
+  url: https://www.youtube.com/watch?v=N8QK99hpXg0
+  channel: Boring Emo
+  kind: full_set
+  year: 2026
+  seconds: 1635
+  views: 198
+  embed:
+    type: youtube
+    video: N8QK99hpXg0
+- title: Chalk Hands - Live At The Bookhouse  - Session 88
+  url: https://www.youtube.com/watch?v=qK1XqmveM3Y
+  channel: The Bookhouse - Recording Studio
+  kind: session
+  year: 2026
+  seconds: 987
+  views: 2005
+  embed:
+    type: youtube
+    video: qK1XqmveM3Y
+- title: CHALK HANDS - 4K - MULTICAM FULL SET - ST LUKES, GLASGOW - 27.02.25
+  url: https://www.youtube.com/watch?v=_86jWVhYc64
+  channel: Dai Tan Films
+  kind: full_set
+  year: 2025
+  seconds: 1557
+  views: 669
+  embed:
+    type: youtube
+    video: _86jWVhYc64
+- title: Chalk Hands - Hope & Ruin, Brighton 14/04/24 Full Set
+  url: https://www.youtube.com/watch?v=y02HTz-nw2k
+  channel: Alteran Gig Cam Collective
+  kind: full_set
+  year: 2024
+  seconds: 1435
+  views: 173
+  embed:
+    type: youtube
+    video: y02HTz-nw2k
+- title: CHALK HANDS - Full Set @ ArcTanGent 2026 10/10 4k
+  url: https://www.youtube.com/watch?v=aHsJpK5mkY0
+  channel: Himpel Pimpf
+  kind: full_set
+  year: 2026
+  seconds: 1979
+  views: 40
+  embed:
+    type: youtube
+    video: aHsJpK5mkY0
+members:
+- name: Sam Barnes
+  id: discogs:5708189
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Howls
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/80b04c47-921e-4699-b8bf-c2332c8540e2
+- label: Last.fm
+  url: https://www.last.fm/music/Chalk+Hands
+- label: Discogs
+  url: https://www.discogs.com/artist/5992569-Chalk-Hands
+- label: Bandcamp
+  url: https://chalkhands.bandcamp.com

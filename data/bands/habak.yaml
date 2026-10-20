@@ -1,0 +1,250 @@
+name: Habak
+slug: habak
+aka:
+- HABAK
+genres:
+- screamo
+tags:
+- crust
+- post-metal
+- post-rock
+country: Mexico
+country_code: MX
+city: Tijuana
+region: null
+geo:
+  lat: 32.5027
+  lon: -117.0037
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2014
+  - null
+description: HABAK is a Mexican melodic crust punk/neocrust band from Tijuana, known for their emotionally charged music that blends crust, screamo, and post-metal elements. They stand out with their Spanish-language lyrics, evocative artwork, and folk-inspired guitar work. The band's music often explores themes of antifascism, anticapitalism, and anti-imperialism.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/HABAK/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0032540264_10.jpg
+  width: 1200
+  height: 800
+  page: https://habak.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://habak.bandcamp.com
+releases:
+- title: Insania
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4055437265_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://habak.bandcamp.com/album/insania
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 546969620
+      track: 2892844704
+  source: https://habak.bandcamp.com/album/insania
+  with_links: []
+- title: Un minuto de obscuridad no nos volverá ciegos
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1029840613_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://habak.bandcamp.com/album/un-minuto-de-obscuridad-no-nos-volver-ciegos-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 254234840
+      track: 259639375
+  source: https://habak.bandcamp.com/album/un-minuto-de-obscuridad-no-nos-volver-ciegos-2
+  with_links: []
+- title: Ningún Muro Consiguió Jamas Contener la Primavera
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0069608511_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theplagueofman.bandcamp.com/album/ning-n-muro-consigui-jamas-contener-la-primavera
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3929786712
+      track: 322286087
+  source: https://theplagueofman.bandcamp.com/album/ning-n-muro-consigui-jamas-contener-la-primavera
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Fractal
+  cover:
+    url: https://f4.bcbits.com/img/a1513196368_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fractaltj.bandcamp.com/album/habak-fractal-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3575080191
+      track: 1101171350
+  source: https://fractaltj.bandcamp.com/album/habak-fractal-split
+  with_links:
+  - name: Fractal
+    slug: null
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Lágrimas
+  cover:
+    url: https://f4.bcbits.com/img/a0584255199_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://habak.bandcamp.com/album/habak-l-grimas-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2662956926
+      track: 3620096748
+  source: https://habak.bandcamp.com/album/habak-l-grimas-split
+  with_links:
+  - name: Lágrimas
+    slug: lagrimas
+- title: mil orquideas enmedio del desierto
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0269850273_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/mil-orquideas-enmedio-del-desierto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 861622374
+      track: 1474744254
+  source: https://shoverec.bandcamp.com/album/mil-orquideas-enmedio-del-desierto
+  with_links: []
+live:
+- title: '[hate5six] Habak - August 09, 2023'
+  url: https://www.youtube.com/watch?v=shvDOg4fiI4
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1575
+  views: 63773
+  embed:
+    type: youtube
+    video: shvDOg4fiI4
+- title: HABAK - New Friends Fest 2023
+  url: https://www.youtube.com/watch?v=Iw7H7EHvKKs
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2023
+  seconds: 1795
+  views: 50162
+  embed:
+    type: youtube
+    video: Iw7H7EHvKKs
+- title: HABAK  9 27 2025 DARK DAYS BRIGHT NIGHTS STUDIO TWO THREE RICMOND,VA Live Full Set
+  url: https://www.youtube.com/watch?v=jsOa5dA4jOQ
+  channel: Distorted Sounds Video
+  kind: full_set
+  year: 2025
+  seconds: 1990
+  views: 765
+  embed:
+    type: youtube
+    video: jsOa5dA4jOQ
+- title: Habak - Distopía (Live Sessions)
+  url: https://www.youtube.com/watch?v=9nkg00WkzvA
+  channel: HabakPunx
+  kind: session
+  year: 2018
+  seconds: 430
+  views: 89401
+  embed:
+    type: youtube
+    video: 9nkg00WkzvA
+- title: HABAK - 4/5/25 - Coachella, CA - FULL SET
+  url: https://www.youtube.com/watch?v=RBTvw13XjN8
+  channel: TPZ Media
+  kind: full_set
+  year: 2025
+  seconds: 2459
+  views: 41042
+  embed:
+    type: youtube
+    video: RBTvw13XjN8
+- title: Habak Live at El Rey theatre in Los Angeles california 07/19/2024
+  url: https://www.youtube.com/watch?v=he7tt1T15Es
+  channel: Hola Soy Keto
+  kind: full_set
+  year: 2024
+  seconds: 2502
+  views: 12433
+  embed:
+    type: youtube
+    video: he7tt1T15Es
+members:
+- name: Juan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Eduardo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alejandro
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Patrick
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/HABAK
+- label: Bandcamp
+  url: https://habak.bandcamp.com

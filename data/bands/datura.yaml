@@ -1,0 +1,135 @@
+name: Dàtura
+slug: datura
+aka:
+- Datura
+- datura
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Rimini
+region: null
+geo:
+  lat: 44.0575
+  lon: 12.5653
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Domani Questo Non Sarà Mai Successo (2019)'
+periods: null
+description: Dàtura is a Post • Hardcore band based in Italy.
+description_source:
+  label: Bandcamp
+  url: https://datura-screamo.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0015805966_10.jpg
+  width: 773
+  height: 767
+  page: https://datura-screamo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://datura-screamo.bandcamp.com
+releases:
+- title: ANEDONIA
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2435687296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://datura-screamo.bandcamp.com/album/anedonia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 474164903
+      track: 1207826227
+  source: https://datura-screamo.bandcamp.com/album/anedonia
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - backyard camping
+  - fei lung
+  - yubari gogo
+  - cult of pythagoras
+  cover:
+    url: https://f4.bcbits.com/img/a2014301926_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yubarigogo.bandcamp.com/album/5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 169792575
+      track: 639274218
+  source: https://yubarigogo.bandcamp.com/album/5-way-split
+  with_links:
+  - name: backyard camping
+    slug: backyard-camping
+  - name: fei lung
+    slug: fei-lung
+  - name: yubari gogo
+    slug: yubari-gogo
+  - name: cult of pythagoras
+    slug: null
+- title: Domani Questo Non Sarà Mai Successo
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1065681758_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://datura-screamo.bandcamp.com/album/domani-questo-non-sar-mai-successo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1765378405
+      track: 1722157717
+  source: https://datura-screamo.bandcamp.com/album/domani-questo-non-sar-mai-successo
+  with_links: []
+live: []
+members:
+- name: Michele
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alessandro
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dario
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Niccolò
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/D%C3%A0tura
+- label: Bandcamp
+  url: https://datura-screamo.bandcamp.com

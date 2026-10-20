@@ -1,0 +1,153 @@
+name: We Watch Clouds
+slug: we-watch-clouds
+aka:
+- WE WATCH CLOUDS
+- we watch clouds
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: Poland
+country_code: PL
+city: Warsaw
+region: null
+geo:
+  lat: 52.2298
+  lon: 21.0118
+formed: 2015
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: It’s All So Vibrant Now It’s Sickening (2022)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7b1d4aa576219e28040a7cec7e927258.jpg
+  width: 1800
+  height: 1200
+  page: https://www.last.fm/music/We+Watch+Clouds
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://wewatchclouds.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - escapism
+  cover:
+    url: https://f4.bcbits.com/img/a2968110292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wewatchclouds.bandcamp.com/album/split-with-escapism
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1965332242
+      track: 1990882724
+  source: https://wewatchclouds.bandcamp.com/album/split-with-escapism
+  with_links:
+  - name: escapism
+    slug: escapism
+- title: unclassified
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1294786824_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wewatchclouds.bandcamp.com/album/unclassified
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3185235581
+      track: 2881877706
+  source: https://wewatchclouds.bandcamp.com/album/unclassified
+  with_links: []
+- title: resume
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2347037814_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/resume
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3156659611
+      track: 3954931156
+  source: https://zegemabeachrecords.bandcamp.com/album/resume
+  with_links: []
+live:
+- title: WE WATCH CLOUDS || live in Warsaw 25.07.2022
+  url: https://www.youtube.com/watch?v=J7FpkkBB22Q
+  channel: nervkodama
+  kind: full_set
+  year: 2022
+  seconds: 1047
+  views: 669
+  embed:
+    type: youtube
+    video: J7FpkkBB22Q
+- title: WE WATCH CLOUDS   2026.03.22  live in Katowice  (klub Drzwi Zwane Koiem) [FULL SHOW]
+  url: https://www.youtube.com/watch?v=NWab4AQQtUc
+  channel: John Doe
+  kind: full_set
+  year: 2026
+  seconds: 1799
+  views: 161
+  embed:
+    type: youtube
+    video: NWab4AQQtUc
+- title: 'Sad Sessions #3 - we watch clouds'
+  url: https://www.youtube.com/watch?v=BGTZ1gWy5S4
+  channel: SAD SESSIONS
+  kind: session
+  year: 2018
+  seconds: 520
+  views: 5041
+  embed: null
+members:
+- name: kacper
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: oles
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: maciek
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: artur
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/We+Watch+Clouds
+- label: Discogs
+  url: https://www.discogs.com/artist/5711577-We-Watch-Clouds
+- label: Bandcamp
+  url: https://wewatchclouds.bandcamp.com

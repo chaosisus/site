@@ -1,0 +1,137 @@
+name: Morir De Lamentos
+slug: morir-de-lamentos
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Chile
+country_code: CL
+city: Antofagasta
+region: null
+geo:
+  lat: -23.6509
+  lon: -70.3975
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: 5 guys who do screamo
+description_source:
+  label: Bandcamp
+  url: https://morirdelamentos.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/060de2ced3fc7ebff12815b7b5e8bbcf.jpg
+  width: 1200
+  height: 1600
+  page: https://www.last.fm/music/Morir+De+Lamentos/+images/060de2ced3fc7ebff12815b7b5e8bbcf
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://morirdelamentos.bandcamp.com
+releases:
+- title: Grandes espacios Que Se Crean Dentro De Un Lugar Bonito
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1644007223_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morirdelamentos.bandcamp.com/album/grandes-espacios-que-se-crean-dentro-de-un-lugar-bonito
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1730725142
+      track: 3306810349
+  source: https://morirdelamentos.bandcamp.com/album/grandes-espacios-que-se-crean-dentro-de-un-lugar-bonito
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - La Vieja Jaula
+  cover:
+    url: https://f4.bcbits.com/img/a2931473181_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morirdelamentos.bandcamp.com/album/morir-de-lamentos-la-vieja-jaula-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2318331172
+      track: 554988824
+  source: https://morirdelamentos.bandcamp.com/album/morir-de-lamentos-la-vieja-jaula-split
+  with_links:
+  - name: La Vieja Jaula
+    slug: null
+- title: Fragmentos de Locura
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3358635047_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morirdelamentos.bandcamp.com/album/fragmentos-de-locura
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1678598990
+      track: 1050226909
+  source: https://morirdelamentos.bandcamp.com/album/fragmentos-de-locura
+  with_links: []
+live:
+- title: Morir de Lamentos - Live at Skatepark Pablo Neruda | La noche mas triste vol.3 | Diciembre 26, 2025
+  url: https://www.youtube.com/watch?v=jKg_Rl2TEMg
+  channel: Mala Junta
+  kind: full_set
+  year: 2025
+  seconds: 1458
+  views: 383
+  embed:
+    type: youtube
+    video: jKg_Rl2TEMg
+members:
+- name: Toru
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Roxelior
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jaime
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Nico
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Morir+De+Lamentos
+- label: Bandcamp
+  url: https://morirdelamentos.bandcamp.com

@@ -1,0 +1,99 @@
+name: 9amygdalae
+slug: 9amygdalae
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2026
+  - null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b6490a84cd3c61c5fa5523ccc07ca48e.jpg
+  width: 1179
+  height: 771
+  page: https://www.last.fm/music/9AMYGDALAE
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://9amygdalae.bandcamp.com
+releases:
+- title: A Demonstration, A Metamorphosis
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1163802126_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://9amygdalae.bandcamp.com/album/a-demonstration-a-metamorphosis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1470064691
+      track: 2416940780
+  source: https://9amygdalae.bandcamp.com/album/a-demonstration-a-metamorphosis
+  with_links: []
+live: []
+members:
+- name: Seven
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bobby
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jetra
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Evan
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Brandon
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fb27cf1a-5224-4fe8-ae49-0490e4a9e32b
+- label: Last.fm
+  url: https://www.last.fm/music/9AMYGDALAE
+- label: Bandcamp
+  url: https://9amygdalae.bandcamp.com

@@ -1,0 +1,210 @@
+name: Death Goals
+slug: death-goals
+aka: []
+genres:
+- screamo
+tags:
+- mathy
+- post-hardcore
+- grind
+country: United Kingdom
+country_code: GB
+city: London
+region: null
+geo:
+  lat: 51.5085
+  lon: -0.1257
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Death Goals are a queercore/chaotic hardcore duo from London, England made up of Harry Bailey and George Milner. Hailed for their high-energy live performances and music exploring the queer experience, the band have two studio albums (The Horrible and The Miserable, self-released 2021 / A Garden Of Dead Flowers, Prosthetic Records, 2023) under their belts, with a run of singles to be released across 2024.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7022807-Death-Goals
+photo:
+  url: https://f4.bcbits.com/img/0047138338_10.jpg
+  width: 900
+  height: 1200
+  page: https://deathgoals.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://deathgoals.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Pupil Slicer
+  cover:
+    url: https://f4.bcbits.com/img/a0223596229_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deathgoals.bandcamp.com/album/death-goals-pupil-slicer-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1036369528
+      track: 194068289
+  source: https://deathgoals.bandcamp.com/album/death-goals-pupil-slicer-split
+  with_links:
+  - name: Pupil Slicer
+    slug: null
+- title: Death Goals
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1372303002_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deathgoals.bandcamp.com/album/death-goals
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1526512703
+      track: 1307404740
+  source: https://deathgoals.bandcamp.com/album/death-goals
+  with_links: []
+- title: The Horrible and The Miserable
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2985451156_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deathgoals.bandcamp.com/album/the-horrible-and-the-miserable
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1197444484
+      track: 1134132474
+  source: https://deathgoals.bandcamp.com/album/the-horrible-and-the-miserable
+  with_links: []
+- title: A Garden Of Dead Flowers
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3195706489_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deathgoals.bandcamp.com/album/a-garden-of-dead-flowers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3867107792
+      track: 2119861536
+  source: https://deathgoals.bandcamp.com/album/a-garden-of-dead-flowers
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Dreamwell
+  cover:
+    url: https://f4.bcbits.com/img/a2586560618_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deathgoals.bandcamp.com/album/death-goals-dreamwell-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1491836749
+      track: 178152637
+  source: https://deathgoals.bandcamp.com/album/death-goals-dreamwell-split
+  with_links:
+  - name: Dreamwell
+    slug: null
+- title: Survival Is An Act Of Defiance
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2100368953_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deathgoals.bandcamp.com/album/survival-is-an-act-of-defiance
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2018067729
+      track: 2687111669
+  source: https://deathgoals.bandcamp.com/album/survival-is-an-act-of-defiance
+  with_links: []
+- title: We Are The Flowers
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2742922915_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deathgoals.bandcamp.com/album/we-are-the-flowers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4084982428
+      track: 3920473530
+  source: https://deathgoals.bandcamp.com/album/we-are-the-flowers
+  with_links: []
+live:
+- title: DEATH GOALS - 4K - MULTICAM FULL SET - NEW CROSS INN, LONDON - 20.06.22
+  url: https://www.youtube.com/watch?v=DB3QOO93Qk8
+  channel: Dai Tan Films
+  kind: full_set
+  year: 2022
+  seconds: 1419
+  views: 1927
+  embed:
+    type: youtube
+    video: DB3QOO93Qk8
+members:
+- name: George Milner
+  id: discogs:7890650
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Pet Library
+    slug: null
+  - name: Chinned
+    slug: null
+- name: Harry Bailey
+  id: discogs:7890771
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Chinned
+    slug: null
+- name: William Taylor
+  id: discogs:9353482
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4e40d2f0-c594-4f25-9063-66aef97c4c99
+- label: Last.fm
+  url: https://www.last.fm/music/Death+Goals
+- label: Discogs
+  url: https://www.discogs.com/artist/7022807-Death-Goals
+- label: Bandcamp
+  url: https://deathgoals.bandcamp.com

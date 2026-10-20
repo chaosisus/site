@@ -1,0 +1,178 @@
+name: Adobe Homes
+slug: adobe-homes
+aka:
+- ADOBE HOMES
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Albuquerque
+region: New Mexico
+geo:
+  lat: 35.0845
+  lon: -106.6511
+formed: 2007
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 4 piece from Albuquerque, New Mexico.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Adobe+Homes/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0037358187_10.jpg
+  width: 1200
+  height: 801
+  page: https://adobehomies.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://adobehomies.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Growing Pains
+  cover:
+    url: https://f4.bcbits.com/img/a3574437188_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adobehomies.bandcamp.com/album/split-tape-w-growing-pains
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 749538242
+      track: 72067985
+  source: https://adobehomies.bandcamp.com/album/split-tape-w-growing-pains
+  with_links:
+  - name: Growing Pains
+    slug: null
+- title: Ristra
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0759075709_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk065-adobe-homes-ristra-10-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3953713472
+      track: 447997039
+  source: https://dogknightsproductions.bandcamp.com/album/dk065-adobe-homes-ristra-10-lp
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Beau Navire
+  cover:
+    url: https://f4.bcbits.com/img/a1778714181_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adobehomies.bandcamp.com/album/split-7-w-beau-navire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 5598880
+  source: https://adobehomies.bandcamp.com/album/split-7-w-beau-navire
+  with_links:
+  - name: Beau Navire
+    slug: beau-navire
+- title: Piñata
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2762874977_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adobehomies.bandcamp.com/album/pi-ata
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2845927681
+      track: 2672460461
+  source: https://adobehomies.bandcamp.com/album/pi-ata
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Innards
+  cover:
+    url: https://f4.bcbits.com/img/a2479645503_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adobehomies.bandcamp.com/album/split-7-w-innards
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2806249554
+  source: https://adobehomies.bandcamp.com/album/split-7-w-innards
+  with_links:
+  - name: Innards
+    slug: innards
+- title: Años
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2578185715_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/a-os
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1704008736
+      track: 43656215
+  source: https://zegemabeachrecords.bandcamp.com/album/a-os
+  with_links: []
+live: []
+members:
+- name: Anthony Joseph Martinez
+  id: discogs:5684224
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Myles Patches Bailey
+  id: discogs:5684225
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Christopher Joaquin Romero
+  id: discogs:5684226
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: David Johnny Maron
+  id: discogs:5684227
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Adobe+Homes
+- label: Discogs
+  url: https://www.discogs.com/artist/2388879-Adobe-Homes
+- label: Bandcamp
+  url: https://adobehomies.bandcamp.com

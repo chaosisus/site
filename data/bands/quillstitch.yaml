@@ -1,0 +1,82 @@
+name: Quillstitch
+slug: quillstitch
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Hattiesburg
+region: Mississippi
+geo:
+  lat: 31.3271
+  lon: -89.2903
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Emo band originally from Mississippi, formed in 2024. Project relocated to Texas.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16399921-Quillstitch
+photo:
+  url: https://f4.bcbits.com/img/0038616130_10.jpg
+  width: 1200
+  height: 900
+  page: https://quillstitchms.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://quillstitchms.bandcamp.com
+releases:
+- title: Five Songs
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1142118416_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://quillstitchms.bandcamp.com/album/five-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3312470125
+      track: 2095991275
+  source: https://quillstitchms.bandcamp.com/album/five-songs
+  with_links: []
+live: []
+members:
+- name: Landon Rush
+  id: discogs:4839184
+  status: current
+  roles:
+  - drums
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Suitcase Bomber
+    slug: null
+  - name: Clean Needle
+    slug: null
+  - name: Draft Dodger
+    slug: null
+  - name: Anal Conviction
+    slug: null
+  - name: Bug
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Quillstitch
+- label: Discogs
+  url: https://www.discogs.com/artist/16399921-Quillstitch
+- label: Bandcamp
+  url: https://quillstitchms.bandcamp.com

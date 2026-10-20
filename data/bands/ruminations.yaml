@@ -1,0 +1,90 @@
+name: ruminations
+slug: ruminations
+aka:
+- Ruminations
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Charlotte
+region: North Carolina
+geo:
+  lat: 35.2271
+  lon: -80.8431
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: emoviolence/hardcore punk band from charlotte, north carolina.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ruminations/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0039859441_10.jpg
+  width: 741
+  height: 465
+  page: https://ruminationsnc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ruminationsnc.bandcamp.com
+releases:
+- title: ruminations
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3715388307_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ruminationsnc.bandcamp.com/album/ruminations
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3195413417
+      track: 2617869312
+  source: https://ruminationsnc.bandcamp.com/album/ruminations
+  with_links: []
+live: []
+members:
+- name: blaire
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: atticus
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: alex
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: carolyn
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: todd
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ruminationsnc.bandcamp.com

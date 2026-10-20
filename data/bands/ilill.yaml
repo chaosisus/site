@@ -1,0 +1,130 @@
+name: ilill
+slug: ilill
+aka:
+- Ilill
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: Tokyo
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: illil is a screamo band from Tokyo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ilill/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/733a874104febd6addadbd6d741e446c.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Ilill
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4982886-Ilill-2
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - rûth
+  - istilah
+  cover:
+    url: https://f4.bcbits.com/img/a3822774638_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 105755659
+      track: 1424321673
+  source: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
+  with_links:
+  - name: rûth
+    slug: ruth
+  - name: istilah
+    slug: istilah
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Machina Rex
+  cover:
+    url: https://f4.bcbits.com/img/a0677366392_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://machinarex.bandcamp.com/album/ilill-machina-rex-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1781548
+      track: 1090411690
+  source: https://www.discogs.com/release/8354127-Ilill-2-Machina-Rex-Ilill-Machina-Rex
+  with_links:
+  - name: Machina Rex
+    slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - letters to catalonia
+  cover:
+    url: https://f4.bcbits.com/img/a3220335683_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skeletallightning.bandcamp.com/album/letters-to-catalonia-ilill-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1803372164
+      track: 389938185
+  source: https://skeletallightning.bandcamp.com/album/letters-to-catalonia-ilill-split
+  with_links:
+  - name: letters to catalonia
+    slug: letters-to-catalonia
+live: []
+members:
+- name: Johannes
+  id: discogs:5642310
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Mira
+    slug: null
+  - name: Shalashaska
+    slug: null
+- name: Keisuke Baba
+  id: discogs:6162792
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: xOne Wordx
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ilill
+- label: Discogs
+  url: https://www.discogs.com/artist/4982886-Ilill-2

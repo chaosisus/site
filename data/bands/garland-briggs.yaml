@@ -1,0 +1,120 @@
+name: Garland Briggs
+slug: garland-briggs
+aka: []
+genres:
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Calgary
+region: Alberta
+geo:
+  lat: 51.0501
+  lon: -114.0853
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo Hardcore band from Calgary, Alberta.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15475431-Garland-Briggs
+photo:
+  url: https://f4.bcbits.com/img/0038876498_10.jpg
+  width: 828
+  height: 1015
+  page: https://garlandbriggs.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://garlandbriggs.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - real friend
+  cover:
+    url: https://f4.bcbits.com/img/a2807898586_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://garlandbriggs.bandcamp.com/album/garland-briggs-real-friend-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3263291461
+      track: 2338519944
+  source: https://garlandbriggs.bandcamp.com/album/garland-briggs-real-friend-split
+  with_links:
+  - name: real friend
+    slug: null
+live:
+- title: Garland Briggs First Show
+  url: https://www.youtube.com/watch?v=u4m8pZKtIZs
+  channel: Niklas-Jack
+  kind: full_set
+  year: 2024
+  seconds: 1308
+  views: 89
+  embed:
+    type: youtube
+    video: u4m8pZKtIZs
+- title: Garland Briggs - Live in Edmonton (December 13, 2024)
+  url: https://www.youtube.com/watch?v=rOa5K_AxwLw
+  channel: Christo Cerv
+  kind: full_set
+  year: 2024
+  seconds: 1122
+  views: 78
+  embed:
+    type: youtube
+    video: rOa5K_AxwLw
+- title: Garland Briggs live at Rabid House - 02/15 2025
+  url: https://www.youtube.com/watch?v=pHbgsBBzAYM
+  channel: A Known Place
+  kind: full_set
+  year: 2025
+  seconds: 934
+  views: 12
+  embed: null
+members:
+- name: Miyaki Manaloto
+  id: discogs:15475914
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Nick Alford
+  id: discogs:15475917
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Maya Calvez
+  id: discogs:15475920
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jake Petersen
+  id: discogs:15476730
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Garland+Briggs
+- label: Discogs
+  url: https://www.discogs.com/artist/15475431-Garland-Briggs
+- label: Bandcamp
+  url: https://garlandbriggs.bandcamp.com

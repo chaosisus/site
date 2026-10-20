@@ -1,0 +1,100 @@
+name: Raw Grip
+slug: raw-grip
+aka: []
+genres:
+- screamo
+tags: []
+country: Ukraine
+country_code: UA
+city: Ternopil
+region: Ternopil
+geo:
+  lat: 49.554
+  lon: 25.5907
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Kaleidoscope (2021)'
+periods: null
+description: Hardcore/punk act with emotive and math vibes, based in Ternopil, UA
+description_source:
+  label: Bandcamp
+  url: https://rawgrip.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3e241e7f7941cc41619f31fd7fdc3372.jpg
+  width: 516
+  height: 800
+  page: https://www.last.fm/music/Raw+Grip
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://rawgrip.bandcamp.com
+releases:
+- title: Imitation
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0792590478_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://drowningxpolarxbears.bandcamp.com/album/imitation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 170616404
+      track: 3078238496
+  source: https://drowningxpolarxbears.bandcamp.com/album/imitation
+  with_links: []
+- title: Kaleidoscope
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0294685943_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freshoutbreak.bandcamp.com/album/kaleidoscope
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3963368032
+      track: 3054080686
+  source: https://freshoutbreak.bandcamp.com/album/kaleidoscope
+  with_links: []
+live:
+- title: Raw Grip - Live Session
+  url: https://www.youtube.com/watch?v=5DwhazLKQXI
+  channel: Raw Grip
+  kind: session
+  year: 2022
+  seconds: 774
+  views: 599
+  embed:
+    type: youtube
+    video: 5DwhazLKQXI
+- title: Raw Grip - Live at Coschey, Kyiv [17.03.2018] (duocam)
+  url: https://www.youtube.com/watch?v=wdHl759VYxw
+  channel: Neformat Media
+  kind: full_set
+  year: 2018
+  seconds: 794
+  views: 1157
+  embed:
+    type: youtube
+    video: wdHl759VYxw
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/85f3dc8f-9003-46ab-b0cf-a432a442a3b0
+- label: Last.fm
+  url: https://www.last.fm/music/Raw+Grip
+- label: Discogs
+  url: https://www.discogs.com/artist/6365408-Raw-Grip
+- label: Bandcamp
+  url: https://rawgrip.bandcamp.com

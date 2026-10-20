@@ -1,0 +1,199 @@
+name: Hawak
+slug: hawak
+aka:
+- HAWAK
+- hawak
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+- grind
+country: United States
+country_code: US
+city: Oakland
+region: California
+geo:
+  lat: 37.8044
+  lon: -122.2708
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Cube - Feat. Hawak / Joliette / Elle / OFIAAS / Eyelet / Elle / Burial Etiquette (2022)'
+periods: null
+description: Hawak is a screamo band from Oakland, California.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Hawak/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031009903_10.jpg
+  width: 876
+  height: 1200
+  page: https://hawakca.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hawakca.bandcamp.com
+releases:
+- title: Nuoc
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0936409881_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lefthandlabel.bandcamp.com/album/lhl017-hawak-nuoc
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 740660855
+      track: 217103899
+  source: https://lefthandlabel.bandcamp.com/album/lhl017-hawak-nuoc
+  with_links: []
+- title: Cube - Feat. Hawak / Joliette / Elle / OFIAAS / Eyelet / Elle / Burial Etiquette
+  type: split
+  year: 2022
+  with:
+  - Joliette
+  - Our Future Is An Absolute Shadow
+  - Eyelet
+  - Elle
+  - Burial Etiquette
+  cover:
+    url: https://f4.bcbits.com/img/a3922568539_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lefthandlabel.bandcamp.com/album/lhl025-cube-feat-hawak-joliette-elle-ofiaas-eyelet-elle-burial-etiquette
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2793728215
+      track: 3355801039
+  source: https://lefthandlabel.bandcamp.com/album/lhl025-cube-feat-hawak-joliette-elle-ofiaas-eyelet-elle-burial-etiquette
+  with_links:
+  - name: Joliette
+    slug: joliette
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+  - name: Eyelet
+    slug: eyelet
+  - name: Elle
+    slug: elle
+  - name: Burial Etiquette
+    slug: burial-etiquette
+live:
+- title: HAWAK - New Friends Fest 2022
+  url: https://www.youtube.com/watch?v=OFYNEKKtNGc
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2022
+  seconds: 1546
+  views: 1461
+  embed:
+    type: youtube
+    video: OFYNEKKtNGc
+- title: Hawak (Live) @ Honey Hive Gallery 01.17.2019 (FULL SET BOOTLEG)
+  url: https://www.youtube.com/watch?v=r2sRHOmfD9Q
+  channel: fungipower
+  kind: full_set
+  year: 2019
+  seconds: 1260
+  views: 399
+  embed:
+    type: youtube
+    video: r2sRHOmfD9Q
+- title: HAWAK - live at Zegema Beach Records Fest Mid-West (Chicago 2022)
+  url: https://www.youtube.com/watch?v=90KtzKcEGrI
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2022
+  seconds: 147
+  views: 208
+  embed:
+    type: youtube
+    video: 90KtzKcEGrI
+members:
+- name: Josh Mendoza
+  id: discogs:6573798
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Spy
+    slug: null
+- name: Thomas Nyugen
+  id: mb:7a0ae213-1788-4035-acd7-4c08e66656d4
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Matsuri
+    slug: matsuri
+- name: Jonathan Ruiz
+  id: discogs:6573797
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Matsuri
+    slug: matsuri
+  - name: Leer
+    slug: null
+- name: Benson Truong
+  id: discogs:5065731
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Truman
+    slug: truman
+  - name: Awakebutstillinbed
+    slug: null
+- name: Tomm Nguyen
+  id: discogs:6573796
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Matsuri
+    slug: matsuri
+  - name: lorrrel
+    slug: lorrrel
+connected:
+- name: Matsuri
+  slug: matsuri
+  via:
+  - Tomm Nguyen
+  - Jonathan Ruiz
+  - Thomas Nyugen
+- name: lorrrel
+  slug: lorrrel
+  via:
+  - Tomm Nguyen
+- name: Truman
+  slug: truman
+  via:
+  - Benson Truong
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d477a6f6-cafc-4e97-9e0b-b786bc23ade0
+- label: Last.fm
+  url: https://www.last.fm/music/Hawak
+- label: Discogs
+  url: https://www.discogs.com/artist/6573795-Hawak-2
+- label: Bandcamp
+  url: https://hawakca.bandcamp.com

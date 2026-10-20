@@ -1,0 +1,197 @@
+name: Balboa
+slug: balboa
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+- post-hardcore
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2004
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2010)'
+periods: null
+description: American hardcore band from Philadelphia, Pennsylvania, United States.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/382341-Balboa-5
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/382341-Balboa-5
+releases:
+- title: Balboa
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1183919669_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://forgeagainrecords.bandcamp.com/album/balboa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4181931984
+      track: 523292031
+  source: https://forgeagainrecords.bandcamp.com/album/balboa
+  with_links: []
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Nitro Mega Prayer
+  cover:
+    url: https://i.discogs.com/KItqfPAfbMelaQkdALsyuFrDVx6ehOTiQZdxiHFT2Dc/rs:fit/g:sm/q:90/h:544/w:544/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjM5/MzAxLTE1MDE0NDkx/MzctNjY4MC5qcGVn.jpeg
+    width: 544
+    height: 544
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kgkU8aPhKN55g2kmfXjpFmHbs2c5MT5IQ
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kgkU8aPhKN55g2kmfXjpFmHbs2c5MT5IQ
+  source: https://www.discogs.com/master/1216733-Balboa-5-Nitro-Mega-Prayer-Balboa-Nitro-Mega-Prayer
+  with_links:
+  - name: Nitro Mega Prayer
+    slug: nitro-mega-prayer
+- title: Manifeste Cannibale
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4183068282_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://forgeagainrecords.bandcamp.com/album/manifeste-cannibale
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3428958703
+      track: 2657766543
+  source: https://forgeagainrecords.bandcamp.com/album/manifeste-cannibale
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Aussitôt Mort
+  cover:
+    url: https://i.discogs.com/-DIpVNgE4kCD7TnxyANJxQhrdjzWvHfKlb04Db7B9mM/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTc5/MTgtMTMzMjkxMTM4/OC5qcGVn.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=onh9RIBfB-Q,SixLSH_SIr0
+    platform: youtube
+    embed:
+      type: youtube
+      video: onh9RIBfB-Q
+      videos:
+      - onh9RIBfB-Q
+      - SixLSH_SIr0
+  source: https://www.discogs.com/master/769741-Balboa-5-Aussitôt-Mort-Balboa-Aussitôt-Mort
+  with_links:
+  - name: Aussitôt Mort
+    slug: aussitot-mort
+- title: Project Mercury
+  type: split
+  year: 2007
+  with:
+  - Rosetta
+  cover:
+    url: https://i.discogs.com/2qZIgSLCAdCJ1VphoCcFUYKxohWiWhtsCRhhrdfMjf4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTMw/ODUtMTQzOTE0MDg5/MC04MTQxLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=4EIkQiYlzBc
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4EIkQiYlzBc
+  source: https://www.discogs.com/master/260723-Rosetta-2-Balboa-5-Project-Mercury
+  with_links:
+  - name: Rosetta
+    slug: null
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Plague Sermon
+  cover:
+    url: https://i.discogs.com/tK24gmus0pC2Foy3o3IoibYdxu7esJ4Ih220CCx77Ns/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NzU4/NzQtMTM3NTE0Mzg1/MS05OTgwLmpwZWc.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=da41JAyG2m0
+    platform: youtube
+    embed:
+      type: youtube
+      video: da41JAyG2m0
+  source: https://www.discogs.com/master/835759-Balboa-5-Plague-Sermon-Split
+  with_links:
+  - name: Plague Sermon
+    slug: null
+live: []
+members:
+- name: Drew Juergens
+  id: discogs:617139
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Zodiak
+    slug: null
+  - name: Elder
+    slug: null
+- name: Dave Pacifico
+  id: discogs:1878314
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Pink Eyes
+    slug: null
+- name: Armando Morales
+  id: discogs:1878316
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Elder
+    slug: null
+  - name: Final Boss
+    slug: null
+  - name: Opening Bell
+    slug: null
+- name: Mike Sarestsky
+  id: discogs:4256877
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Peter Bloom
+  id: discogs:4256878
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/382341-Balboa-5

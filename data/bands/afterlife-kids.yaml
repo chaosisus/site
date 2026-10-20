@@ -1,0 +1,264 @@
+name: AfterLife Kids
+slug: afterlife-kids
+aka:
+- AFTERLIFE KIDS
+- Afterlife Kids
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2014)'
+periods: null
+description: German emo violence/hardcore band from Berlin. They played their last concerts in 2015.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2811910-Afterlife-Kids
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/da09bdc22e060ff0271bc38de164287c.jpg
+  width: 638
+  height: 960
+  page: https://www.last.fm/music/AfterLife+Kids
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://afterlifekidsmosh.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Fuck, Wolves!
+  cover:
+    url: https://f4.bcbits.com/img/a2750509937_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afterlifekidsmosh.bandcamp.com/album/afterlife-kids-fuck-wolves-live-split-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2052360127
+  source: https://www.discogs.com/release/4144472-Afterlife-Kids-Fuck-Wolves-Afterlife-Kids-Vs-Fuck-Wolves
+  with_links:
+  - name: Fuck, Wolves!
+    slug: fuck-wolves
+- title: Elementar.
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3044716207_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afterlifekidsmosh.bandcamp.com/album/elementar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1244119749
+      track: 2671262259
+  source: https://afterlifekidsmosh.bandcamp.com/album/elementar
+  with_links: []
+- title: Geisterhand
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3637437191_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afterlifekidsmosh.bandcamp.com/album/geisterhand
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3874168949
+      track: 1106856838
+  source: https://afterlifekidsmosh.bandcamp.com/album/geisterhand
+  with_links: []
+- title: morgengrauen
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0834742323_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vendetta-records.bandcamp.com/album/morgengrauen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1426425943
+      track: 3809340735
+  source: https://vendetta-records.bandcamp.com/album/morgengrauen
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Lord Snow
+  cover:
+    url: https://f4.bcbits.com/img/a1915208106_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afterlifekidsmosh.bandcamp.com/album/split-w-lord-snow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2467143711
+      track: 289740275
+  source: https://afterlifekidsmosh.bandcamp.com/album/split-w-lord-snow
+  with_links:
+  - name: Lord Snow
+    slug: lord-snow
+live:
+- title: VHS Nerd Hausshowterror pt. 1.3 | Afterlife Kids secret living room show / Feb 2013
+  url: https://www.youtube.com/watch?v=e1HoO4gmkFM
+  channel: VHSNerdVHSNerd
+  kind: full_set
+  year: 2013
+  seconds: 1448
+  views: 4492
+  embed:
+    type: youtube
+    video: e1HoO4gmkFM
+- title: Afterlife Kids live at the Henry Fonda Farewell Show 23.02.2019
+  url: https://www.youtube.com/watch?v=uALuUJYVWyg
+  channel: VHSNerdVHSNerd
+  kind: full_set
+  year: 2019
+  seconds: 900
+  views: 1327
+  embed:
+    type: youtube
+    video: uALuUJYVWyg
+- title: afterlife kids @ miss the stars fest (FULL SET)
+  url: https://www.youtube.com/watch?v=ThgdV_GDVdk
+  channel: afterlifekidsmosh
+  kind: full_set
+  year: 2014
+  seconds: 1305
+  views: 1171
+  embed:
+    type: youtube
+    video: ThgdV_GDVdk
+- title: Afterlife Kids (live in Gera 2014)
+  url: https://www.youtube.com/watch?v=xUNVVv0TuQI
+  channel: Aclys
+  kind: full_set
+  year: 2014
+  seconds: 1521
+  views: 49
+  embed:
+    type: youtube
+    video: xUNVVv0TuQI
+- title: Afterlife Kids (live in Gera 2012)
+  url: https://www.youtube.com/watch?v=RF04mLYyA6Y
+  channel: Aclys
+  kind: full_set
+  year: 2012
+  seconds: 1720
+  views: 40
+  embed:
+    type: youtube
+    video: RF04mLYyA6Y
+members:
+- name: Ben-John
+  id: discogs:3482248
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Henry Fonda
+    slug: null
+- name: Andreas Sommer
+  id: discogs:3958468
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Henry Fonda
+    slug: null
+  - name: Ancst
+    slug: null
+  - name: Yacht Communism
+    slug: null
+  - name: Totalitarian Principle
+    slug: null
+  - name: Kara Delik
+    slug: null
+- name: Nicolai Schiele
+  id: discogs:4927825
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Henry Fonda
+    slug: null
+  - name: Ancst
+    slug: null
+  - name: Ast
+    slug: null
+  - name: Nidare
+    slug: null
+- name: Paul Bliss
+  id: discogs:10755364
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Henry Fonda
+    slug: null
+  - name: Fabrik Fabrik
+    slug: null
+- name: Tom Schmidt
+  id: discogs:8151500
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Picnick in the Center of a Glasstornado
+    slug: picnick-in-the-center-of-a-glasstornado
+  - name: Call Me Betty
+    slug: null
+  - name: Henry Fonda
+    slug: null
+  - name: With The Eyes Of Conrad Veidt
+    slug: null
+  - name: Kids On Crack
+    slug: null
+  - name: Ancst
+    slug: null
+  - name: XWeedshredderX
+    slug: null
+connected:
+- name: Picnick in the Center of a Glasstornado
+  slug: picnick-in-the-center-of-a-glasstornado
+  via:
+  - Tom Schmidt
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/AfterLife+Kids
+- label: Discogs
+  url: https://www.discogs.com/artist/2811910-Afterlife-Kids
+- label: Bandcamp
+  url: https://afterlifekidsmosh.bandcamp.com

@@ -1,0 +1,144 @@
+name: Every Time She Lied
+slug: every-time-she-lied
+aka:
+- every time she lied
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2016
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Путем бесконечных распрей (2020)'
+periods: null
+description: Band from Moscow, formed in August 2016.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Every+Time+She+Lied/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/30f86cbe3b5594d8cd39ad6d8bcad66e.jpg
+  width: 1962
+  height: 1472
+  page: https://www.last.fm/music/Every+Time+She+Lied
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://etsl.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0867944539_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://etsl.bandcamp.com/album/ep-2019
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3211695747
+      track: 1564045471
+  source: https://etsl.bandcamp.com/album/ep-2019
+  with_links: []
+- title: Путем бесконечных распрей
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2246946884_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://etsl.bandcamp.com/album/--2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 956021555
+      track: 261273550
+  source: https://etsl.bandcamp.com/album/--2
+  with_links: []
+live: []
+members:
+- name: Имам Шахбанов
+  id: mb:c7fd58a4-6ad9-4bc8-8bbb-43bba14bd961
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Marschak
+    slug: marschak
+  - name: Olše
+    slug: olse
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+  - name: Маяк
+    slug: null
+connected:
+- name: Olše
+  slug: olse
+  via:
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+  - Имам Шахбанов
+- name: Marschak
+  slug: marschak
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Имам Шахбанов
+- name: Pro'Spect
+  slug: pro-spect
+  via:
+  - Дмитрий Тащилин
+  - Александр Вершинин
+  - Имам Шахбанов
+- name: Diving Into The Wall
+  slug: diving-into-the-wall
+  via:
+  - Имам Шахбанов
+  - Михаил Сердюков
+- name: SHOT TWICE
+  slug: shot-twice
+  via:
+  - Имам Шахбанов
+  - Роман Саенко
+- name: Tarkovsky
+  slug: tarkovsky
+  via:
+  - Прощальный релиз группы
+  - Имам Шахбанов
+- name: The Bride of Changes
+  slug: the-bride-of-changes
+  via:
+  - Вадим Брайдов
+  - Имам Шахбанов
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/66de89c7-10f5-490a-aec0-3e2bdfbadac4
+- label: Last.fm
+  url: https://www.last.fm/music/Every+Time+She+Lied
+- label: Bandcamp
+  url: https://etsl.bandcamp.com

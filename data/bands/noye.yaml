@@ -1,0 +1,143 @@
+name: Noyé
+slug: noye
+aka:
+- NOYE'
+- noyé
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Italy
+country_code: IT
+city: Cesena
+region: null
+geo:
+  lat: 44.1391
+  lon: 12.2431
+formed: 2013
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2013
+  - null
+description: Italian screamo hardcore band from Cesena, Emilia-Romagna. Formed in 2013.
+description_source:
+  label: Discogs, translated
+  url: https://www.discogs.com/artist/5928157-Noyé
+photo:
+  url: https://f4.bcbits.com/img/0035979523_10.jpg
+  width: 1200
+  height: 798
+  page: https://wearenoye.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wearenoye.bandcamp.com
+releases:
+- title: Self-Titled
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2674863326_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearenoye.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 99420792
+      track: 3399160393
+  source: https://wearenoye.bandcamp.com/album/self-titled
+  with_links: []
+- title: Tra l'istante e l'assoluto
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3272378329_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearenoye.bandcamp.com/album/tra-listante-e-lassoluto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4222084210
+      track: 1080022459
+  source: https://wearenoye.bandcamp.com/album/tra-listante-e-lassoluto
+  with_links: []
+- title: Questo cielo è un soffitto più sporco di quello che ho
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2487921708_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rrc-09-noy-questo-cielo-e-un-soffitto-piu-sporco-di-quello-che-ho
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3981511388
+      track: 2725670293
+  source: https://remorserecords.bandcamp.com/album/rrc-09-noy-questo-cielo-e-un-soffitto-piu-sporco-di-quello-che-ho
+  with_links: []
+live: []
+members:
+- name: Luca Battistini
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Matteo Lisanti
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ivan Nicolini
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Marco Poletti
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Manuel Zanotti
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alessandro Peca
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Noy%C3%A9
+- label: Discogs
+  url: https://www.discogs.com/artist/5928157-Noyé
+- label: Bandcamp
+  url: https://wearenoye.bandcamp.com

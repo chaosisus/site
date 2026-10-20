@@ -1,0 +1,114 @@
+name: kishote
+slug: kishote
+aka:
+- Kishote
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Bielefeld
+region: null
+geo:
+  lat: 52.0333
+  lon: 8.5333
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: takotsubo (2019)'
+periods: null
+description: Four piece emoviolence terror from Bielefeld, Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/kishote/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0010022501_10.jpg
+  width: 1200
+  height: 796
+  page: https://kishote.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kishote.bandcamp.com
+releases:
+- title: alternativlos perspektivlos
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2151273526_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kishote.bandcamp.com/album/alternativlos-perspektivlos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2940480448
+      track: 2373727754
+  source: https://kishote.bandcamp.com/album/alternativlos-perspektivlos
+  with_links: []
+- title: Bis Deine Hülle Bricht
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2122708105_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lifeisafunnything.bandcamp.com/album/bis-deine-h-lle-bricht
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 712657349
+      track: 3847437842
+  source: https://lifeisafunnything.bandcamp.com/album/bis-deine-h-lle-bricht
+  with_links: []
+- title: Kaleidoskop
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1330149163_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lifeisafunnything.bandcamp.com/album/kaleidoskop
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3931902546
+      track: 1983088658
+  source: https://lifeisafunnything.bandcamp.com/album/kaleidoskop
+  with_links: []
+- title: takotsubo
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3022105109_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kishote.bandcamp.com/album/takotsubo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3078972014
+      track: 1720056118
+  source: https://kishote.bandcamp.com/album/takotsubo
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/kishote
+- label: Discogs
+  url: https://www.discogs.com/artist/3201144-Kishote
+- label: Bandcamp
+  url: https://kishote.bandcamp.com

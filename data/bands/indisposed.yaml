@@ -1,0 +1,161 @@
+name: Indisposed
+slug: indisposed
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+- mathy
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Steadfast (2024)'
+periods: null
+description: Indisposed is an abrasive four-piece from Chicago. Most Inspired by bands of the same vein as Raein, Suis La Lune and Sed Non Satiata, their song structures shift pace between anxious dissonance to melodically haunting arpeggiation with spoken word.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Indisposed/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/30190151ff5177cf7d55b55086a27124.jpg
+  width: 1200
+  height: 801
+  page: https://www.last.fm/music/Indisposed
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://indisposed.bandcamp.com
+releases:
+- title: Attestments
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2649073787_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://indisposed.bandcamp.com/album/attestments
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4006665383
+      track: 2569650430
+  source: https://indisposed.bandcamp.com/album/attestments
+  with_links: []
+- title: Letters To
+  type: split
+  year: 2020
+  with:
+  - To Be Gentle
+  cover:
+    url: https://f4.bcbits.com/img/a0533511092_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/letters-to
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 23111135
+      track: 413803909
+  source: https://larry187.bandcamp.com/album/letters-to
+  with_links:
+  - name: To Be Gentle
+    slug: to-be-gentle
+- title: The Cold Promise of Uncertainty
+  type: split
+  year: 2020
+  with:
+  - 소나기
+  - Obroa-skai
+  - Coma Regalia
+  cover:
+    url: https://coverartarchive.org/release/501994b6-45e8-45a3-a673-83f3c3ae032c/37545670682-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=PNQWaW05CR0
+    platform: youtube
+    embed:
+      type: youtube
+      video: PNQWaW05CR0
+  source: https://musicbrainz.org/release-group/e732d947-6888-452b-af59-f04cc203d78e
+  with_links:
+  - name: 소나기
+    slug: null
+  - name: Obroa-skai
+    slug: obroa-skai
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Steadfast
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1836932686_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://indisposed.bandcamp.com/album/steadfast
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 759536767
+      track: 2429107894
+  source: https://indisposed.bandcamp.com/album/steadfast
+  with_links: []
+live:
+- title: INDISPOSED - New Friends Fest 2022
+  url: https://www.youtube.com/watch?v=1iWcT1vtzng
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2022
+  seconds: 1760
+  views: 415
+  embed:
+    type: youtube
+    video: 1iWcT1vtzng
+members:
+- name: Nina Palumbo
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: George Bach
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Goo Diegans
+  id: discogs:14993857
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8d87a8dc-d11c-4038-b347-eb267148acd8
+- label: Last.fm
+  url: https://www.last.fm/music/Indisposed
+- label: Discogs
+  url: https://www.discogs.com/artist/7497400-Indisposed-2
+- label: Bandcamp
+  url: https://indisposed.bandcamp.com

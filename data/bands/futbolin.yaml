@@ -1,0 +1,158 @@
+name: Futbolín
+slug: futbolin
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Verona
+region: null
+geo:
+  lat: 45.4385
+  lon: 10.9938
+formed: 2015
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Futbolín is a three-piece emo band from Verona, Italy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Futbol%C3%ADn/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bd023f76a439a42e255939e43ff08667.jpg
+  width: 1000
+  height: 600
+  page: https://www.last.fm/music/Futbol%C3%ADn
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://wearefutbolin.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2712553284_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearefutbolin.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 355435494
+      track: 2668874482
+  source: https://wearefutbolin.bandcamp.com/album/s-t
+  with_links: []
+- title: Shy Guys, Malmo Days
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2866824718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearefutbolin.bandcamp.com/album/shy-guys-malmo-days
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 226095012
+      track: 1404269433
+  source: https://wearefutbolin.bandcamp.com/album/shy-guys-malmo-days
+  with_links: []
+- title: Moped Xperience
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2963333603_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://konglomeratkollektiv.bandcamp.com/album/moped-xperience
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2491565505
+      track: 2709529735
+  source: https://konglomeratkollektiv.bandcamp.com/album/moped-xperience
+  with_links: []
+- title: CHEATER'S DELIGHT
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1527474951_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://konglomeratkollektiv.bandcamp.com/album/cheaters-delight
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2801490123
+      track: 2849612774
+  source: https://konglomeratkollektiv.bandcamp.com/album/cheaters-delight
+  with_links: []
+live:
+- title: Futbolín | Konglomerat Session
+  url: https://www.youtube.com/watch?v=OAWFq4U01w4
+  channel: Konglomerat Kollektiv
+  kind: session
+  year: 2023
+  seconds: 456
+  views: 1335
+  embed:
+    type: youtube
+    video: OAWFq4U01w4
+- title: Futbolín live / Italian Party
+  url: https://www.youtube.com/watch?v=Ix5n7d98RYg
+  channel: Futbolín
+  kind: live_song
+  year: 2018
+  seconds: 164
+  views: 1296
+  embed:
+    type: youtube
+    video: Ix5n7d98RYg
+members:
+- name: Giordano Facchini
+  id: discogs:5476487
+  status: current
+  roles:
+  - vocals
+  - keyboards
+  years: null
+  also: []
+- name: Giacomo Bressan
+  id: discogs:5476488
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Farglow
+    slug: null
+- name: Nicola Poiana
+  id: discogs:5476489
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Futbol%C3%ADn
+- label: Discogs
+  url: https://www.discogs.com/artist/4742821-Futbolìn
+- label: Bandcamp
+  url: https://wearefutbolin.bandcamp.com

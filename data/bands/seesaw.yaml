@@ -1,0 +1,70 @@
+name: Seesaw
+slug: seesaw
+aka: []
+genres:
+- screamo
+tags:
+- chaotic
+country: Italy
+country_code: IT
+city: Milano
+region: null
+geo:
+  lat: 45.4643
+  lon: 9.1895
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Cadere (2013)'
+periods: null
+description: Seesaw is a hardcore/screamo band from Milan, Italy. They released the album Things Are Bad in 2011.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Seesaw/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://seesaw.bandcamp.com
+releases:
+- title: Things Are Bad
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3420656415_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seesaw.bandcamp.com/album/things-are-bad
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3084312575
+      track: 4241268002
+  source: https://seesaw.bandcamp.com/album/things-are-bad
+  with_links: []
+- title: Cadere
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0766244218_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seesaw.bandcamp.com/album/cadere
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3293510789
+      track: 3899424456
+  source: https://seesaw.bandcamp.com/album/cadere
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://seesaw.bandcamp.com

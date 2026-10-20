@@ -1,0 +1,99 @@
+name: A Company of Heroes
+slug: a-company-of-heroes
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Lodi
+region: California
+geo:
+  lat: 38.1302
+  lon: -121.2725
+formed: 2006
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: - (2006)'
+periods: null
+description: epic screamo/hardcore from northern california, started early in 2006 have only one release on Guevara Ent.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/A+Company+of+Heroes/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0015987109_10.jpg
+  width: 1125
+  height: 802
+  page: https://acompanyofheroes.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://acompanyofheroes.bandcamp.com
+releases:
+- title: '-'
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1167944777_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://acompanyofheroes.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3790795336
+      track: 2028686220
+  source: https://acompanyofheroes.bandcamp.com/album/-
+  with_links: []
+live: []
+members:
+- name: Bryan Goss
+  id: discogs:7071323
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Chris Spivey
+  id: discogs:7071327
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jeremy Stout
+  id: discogs:7071326
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Raymond Lerma
+  id: discogs:7071324
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ricardo Gallegos
+  id: discogs:7071322
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Necrodemon
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/A+Company+of+Heroes
+- label: Discogs
+  url: https://www.discogs.com/artist/7071325-A-Company-Of-Heroes
+- label: Bandcamp
+  url: https://acompanyofheroes.bandcamp.com

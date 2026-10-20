@@ -1,0 +1,131 @@
+name: Fei Lung
+slug: fei-lung
+aka:
+- fei lung
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2016
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: god is dead but my dog still lives (2017)'
+periods: null
+description: Fei Lung is an emo band from south florida
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Fei+Lung/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0010868056_10.jpg
+  width: 480
+  height: 720
+  page: https://feilung.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://feilung.bandcamp.com
+releases:
+- title: enjoy life to this
+  type: split
+  year: 2016
+  with:
+  - Commuovere
+  - Te Lloraría un Puto Río
+  - Unable To Fully Embrace This Happiness
+  cover:
+    url: https://f4.bcbits.com/img/a3410990629_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://feilung.bandcamp.com/album/enjoy-life-to-this-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1184268474
+      track: 1359391546
+  source: https://feilung.bandcamp.com/album/enjoy-life-to-this-4-way-split
+  with_links:
+  - name: Commuovere
+    slug: commuovere
+  - name: Te Lloraría un Puto Río
+    slug: te-lloraria-un-puto-rio
+  - name: Unable To Fully Embrace This Happiness
+    slug: the-echelons
+- title: wonderful, wonderful times
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1128535903_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parkinglotrecords.bandcamp.com/album/wonderful-wonderful-times
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 59542375
+      track: 1259165203
+  source: https://parkinglotrecords.bandcamp.com/album/wonderful-wonderful-times
+  with_links: []
+- title: god is dead but my dog still lives
+  type: split
+  year: 2017
+  with:
+  - backyard camping
+  - yubari gogo
+  - datura
+  - cult of pythagoras
+  cover:
+    url: https://f4.bcbits.com/img/a1719206420_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://feilung.bandcamp.com/album/god-is-dead-but-my-dog-still-lives-5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1944715571
+      track: 402119468
+  source: https://feilung.bandcamp.com/album/god-is-dead-but-my-dog-still-lives-5-way-split
+  with_links:
+  - name: backyard camping
+    slug: backyard-camping
+  - name: yubari gogo
+    slug: yubari-gogo
+  - name: datura
+    slug: datura
+  - name: cult of pythagoras
+    slug: null
+live: []
+members:
+- name: Jordan Shteif
+  id: discogs:6574742
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Binary
+    slug: null
+  - name: ASkySoBlack
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fei+Lung
+- label: Discogs
+  url: https://www.discogs.com/artist/5108204-Fei-Lung
+- label: Bandcamp
+  url: https://feilung.bandcamp.com

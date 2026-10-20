@@ -1,0 +1,159 @@
+name: Combat Evolved
+slug: combat-evolved
+aka:
+- combat evolved
+genres:
+- screamo
+- emoviolence
+tags:
+- grind
+country: United States
+country_code: US
+city: Smyrna
+region: Georgia
+geo:
+  lat: 33.884
+  lon: -84.5144
+formed: 2024
+formed_basis: source
+ended: 2026
+status: inactive
+status_basis: source
+periods:
+- - 2024
+  - 2026
+description: Combat Evolved was an emoviolence band from Smyrna, GA.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Combat+Evolved/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0040568678_10.jpg
+  width: 1200
+  height: 800
+  page: https://combatevolved.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://combatevolved.bandcamp.com
+releases:
+- title: A Wink and a Grin…
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2739822112_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://combatevolved.bandcamp.com/album/a-wink-and-a-grin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4203268515
+      track: 1740508559
+  source: https://combatevolved.bandcamp.com/album/a-wink-and-a-grin
+  with_links: []
+live:
+- title: Combat Evolved - Live at South Bend Commons (Full Set) 03-07-2025
+  url: https://www.youtube.com/watch?v=gqGGxhxJSpg
+  channel: Toxic Stoke Collective
+  kind: full_set
+  year: 2025
+  seconds: 1344
+  views: 1324
+  embed:
+    type: youtube
+    video: gqGGxhxJSpg
+- title: Combat Evolved - Live at Across the Moon Tattoos (Full Set) 03-14-2025
+  url: https://www.youtube.com/watch?v=zGabqSq1_Zs
+  channel: Toxic Stoke Collective
+  kind: full_set
+  year: 2025
+  seconds: 962
+  views: 614
+  embed:
+    type: youtube
+    video: zGabqSq1_Zs
+- title: combat evolved @ houseshow oct 2025
+  url: https://www.youtube.com/watch?v=3iNBdKZNNTI
+  channel: punk house
+  kind: full_set
+  year: 2025
+  seconds: 768
+  views: 464
+  embed:
+    type: youtube
+    video: 3iNBdKZNNTI
+- title: Combat evolved’s last show @ eyedrum
+  url: https://www.youtube.com/watch?v=FGx3ialh_bU
+  channel: Asa
+  kind: full_set
+  year: 2025
+  seconds: 1692
+  views: 362
+  embed:
+    type: youtube
+    video: FGx3ialh_bU
+- title: Combat Evolved- Live at the Masquerade ISMFOF Compilation (5/19/25)
+  url: https://www.youtube.com/watch?v=U7AA8iCvVh0
+  channel: Smyrna Alien
+  kind: full_set
+  year: 2025
+  seconds: 1013
+  views: 132
+  embed:
+    type: youtube
+    video: U7AA8iCvVh0
+members:
+- name: Luke Weathers
+  id: discogs:16257124
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Quinn Nosek
+  id: discogs:16257127
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Grant Bajenski
+  id: discogs:16257130
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Luke Green
+  id: discogs:16257133
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Open Carry State
+    slug: open-carry-state
+  - name: Postcard Nowhere
+    slug: null
+  - name: Tunnels
+    slug: null
+  - name: TAXPAYER
+    slug: null
+  - name: The Flavor
+    slug: null
+- name: Jerlen Calderon
+  id: discogs:16257136
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Open Carry State
+  slug: open-carry-state
+  via:
+  - Luke Green
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Combat+Evolved
+- label: Discogs
+  url: https://www.discogs.com/artist/16257118-Combat-Evolved
+- label: Bandcamp
+  url: https://combatevolved.bandcamp.com

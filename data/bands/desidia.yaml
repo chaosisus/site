@@ -1,0 +1,131 @@
+name: Desidia
+slug: desidia
+aka:
+- desidia
+genres:
+- screamo
+tags:
+- post-rock
+- emo
+- post-hardcore
+country: Spain
+country_code: ES
+city: A Coruña
+region: null
+geo:
+  lat: 43.3713
+  lon: -8.396
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: Formed in 2007, Desidia is screamo / progressive band from A Coruña, Spain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Desidia/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0000248032_10.jpg
+  width: 500
+  height: 400
+  page: https://desidia.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://desidia.bandcamp.com
+releases:
+- title: Desidia
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3234144191_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desidia.bandcamp.com/album/desidia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3774888198
+      track: 2388638075
+  source: https://desidia.bandcamp.com/album/desidia
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - la ciencia
+  cover:
+    url: https://f4.bcbits.com/img/a1039500896_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desidia.bandcamp.com/album/desidia-la-ciencia-ic-1396
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 112996939
+      track: 1725468889
+  source: https://desidia.bandcamp.com/album/desidia-la-ciencia-ic-1396
+  with_links:
+  - name: la ciencia
+    slug: null
+live: []
+members:
+- name: Rayo Rodrígues
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Santiago Reino
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brais Martínez
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lois Anta
+  id: null
+  status: current
+  roles:
+  - backing vocals
+  years: null
+  also:
+  - name: Eros + Massacre
+    slug: eros-massacre
+- name: Panda
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Roca
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Eros + Massacre
+  slug: eros-massacre
+  via:
+  - Lois Anta
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5696363-Desidia-2
+- label: Bandcamp
+  url: https://desidia.bandcamp.com

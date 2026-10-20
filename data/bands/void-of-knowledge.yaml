@@ -1,0 +1,88 @@
+name: Void of Knowledge
+slug: void-of-knowledge
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- chaotic
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Tryptanol (2016)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0005125703_10.jpg
+  width: 1200
+  height: 800
+  page: https://voidofknowledge2012.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://voidofknowledge2012.bandcamp.com
+releases:
+- title: miles
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0836237816_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voidofknowledge2012.bandcamp.com/album/miles
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2612213865
+      track: 1889494821
+  source: https://voidofknowledge2012.bandcamp.com/album/miles
+  with_links: []
+- title: Tryptanol
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0590653536_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voidofknowledge2012.bandcamp.com/album/tryptanol
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3259989015
+      track: 3514370091
+  source: https://voidofknowledge2012.bandcamp.com/album/tryptanol
+  with_links: []
+live: []
+members:
+- name: Masaki Ikuta
+  id: discogs:14658003
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Abiuro
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Void+of+Knowledge
+- label: Discogs
+  url: https://www.discogs.com/artist/5427990-Void-of-Knowledge
+- label: Bandcamp
+  url: https://voidofknowledge2012.bandcamp.com

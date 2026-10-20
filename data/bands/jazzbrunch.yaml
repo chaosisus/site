@@ -1,0 +1,125 @@
+name: Jazzbrunch
+slug: jazzbrunch
+aka:
+- JAZZBRUNCH
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+- post-metal
+country: Sweden
+country_code: SE
+city: null
+region: null
+geo: null
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Jazzbrunch (2019)'
+periods: null
+description: Jazzbrunch are a screamo/post-hardcore/post-metal band from Sweden. Features members of Vi Som Alskade Varandra Sa Mycket and Totem Skin.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Jazzbrunch/+wiki
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/7342272-Jazzbrunch
+releases:
+- title: Jazzbrunch
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0595490841_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/jazzbrunch
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2904678316
+      track: 3803753332
+  source: https://zzdiy.bandcamp.com/album/jazzbrunch
+  with_links: []
+live: []
+members:
+- name: Scott Ritcher
+  id: discogs:1046255
+  status: current
+  roles:
+  - bass
+  - piano
+  years: null
+  also:
+  - name: Metroschifter
+    slug: null
+  - name: Sunspring
+    slug: null
+  - name: Telephone Man
+    slug: null
+  - name: Slambang Vanilla
+    slug: null
+  - name: Pink Aftershock
+    slug: null
+  - name: 7 More Seconds
+    slug: null
+  - name: BEST ACTRESS
+    slug: null
+- name: Johan Angantyr
+  id: discogs:1104782
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Vi som älskade varandra så mycket
+    slug: vi-som-alskade-varandra-sa-mycket
+  - name: Speedmarket Avenue
+    slug: null
+  - name: Youngteam
+    slug: null
+- name: Sebastian Engström
+  id: discogs:3963521
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ephemera
+    slug: ephemera
+  - name: Vardagshat
+    slug: null
+- name: Arvid Ringborg
+  id: discogs:4085501
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Vi som älskade varandra så mycket
+    slug: vi-som-alskade-varandra-sa-mycket
+  - name: Ephemera
+    slug: ephemera
+  - name: Comedy Of Hate
+    slug: null
+connected:
+- name: Ephemera
+  slug: ephemera
+  via:
+  - Sebastian Engström
+  - Arvid Ringborg
+- name: Vi som älskade varandra så mycket
+  slug: vi-som-alskade-varandra-sa-mycket
+  via:
+  - Johan Angantyr
+  - Arvid Ringborg
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Jazzbrunch
+- label: Discogs
+  url: https://www.discogs.com/artist/7342272-Jazzbrunch

@@ -1,0 +1,99 @@
+name: Siddhartha
+slug: siddhartha
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Memphis
+region: Tennessee
+geo:
+  lat: 35.1495
+  lon: -90.049
+formed: 2011
+formed_basis: source
+ended: 2013
+status: inactive
+status_basis: source
+periods:
+- - 2011
+  - 2013
+description: A screamo band from Memphis, TN.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Siddhartha/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0041905582_10.jpg
+  width: 640
+  height: 640
+  page: https://siddharthatn.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://siddharthatn.bandcamp.com
+releases:
+- title: Subject to Change
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1305163316_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://siddharthatn.bandcamp.com/album/subject-to-change-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3497368432
+      track: 2549231162
+  source: https://siddharthatn.bandcamp.com/album/subject-to-change-ep
+  with_links: []
+live: []
+members:
+- name: Taylor Bryant
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Neev
+    slug: neev
+- name: Barrett Kutas
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Blair Davis
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Neev
+    slug: neev
+- name: Colby Ward
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Neev
+  slug: neev
+  via:
+  - Taylor Bryant
+  - Blair Davis
+sources:
+- label: Bandcamp
+  url: https://siddharthatn.bandcamp.com

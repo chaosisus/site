@@ -1,0 +1,193 @@
+name: ED WARNER
+slug: ed-warner
+aka:
+- Ed Warner
+genres:
+- screamo
+tags:
+- post-rock
+country: France
+country_code: FR
+city: Charleville Mézières
+region: null
+geo:
+  lat: 49.7685
+  lon: 4.7249
+formed: 2004
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Ed Warner is fucking dead (2016)'
+periods: null
+description: Screamo-indie band from France.
+description_source:
+  label: Bandcamp
+  url: https://edwarner.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/15a36b6bdba94303ae9832630ca02304.jpg
+  width: 1200
+  height: 1600
+  page: https://www.last.fm/music/ED+WARNER'S+CAGE
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://edwarner.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Rookie Rock Radio
+  cover:
+    url: https://f4.bcbits.com/img/a1874712925_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edwarner.bandcamp.com/album/split-with-rookie-rock-radio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2432620367
+      track: 2426129060
+  source: https://edwarner.bandcamp.com/album/split-with-rookie-rock-radio
+  with_links:
+  - name: Rookie Rock Radio
+    slug: null
+- title: Split serie 2
+  type: split
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2705942007_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edwarner.bandcamp.com/album/split-serie-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2241476204
+      track: 1525828366
+  source: https://edwarner.bandcamp.com/album/split-serie-2
+  with_links: []
+- title: Split story 3
+  type: split
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4217819039_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edwarner.bandcamp.com/album/split-story-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 757040753
+      track: 287671786
+  source: https://edwarner.bandcamp.com/album/split-story-3
+  with_links: []
+- title: Iera Anagrafh
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0308525399_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edwarner.bandcamp.com/album/iera-anagrafh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1547095748
+      track: 3686694103
+  source: https://edwarner.bandcamp.com/album/iera-anagrafh
+  with_links: []
+- title: L'avènement de la femme-insecte
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2880419755_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edwarner.bandcamp.com/album/lav-nement-de-la-femme-insecte
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 121572206
+      track: 1976247442
+  source: https://edwarner.bandcamp.com/album/lav-nement-de-la-femme-insecte
+  with_links: []
+- title: Ed Warner is fucking dead
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3959313551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edwarner.bandcamp.com/album/ed-warner-is-fucking-dead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2224347358
+      track: 2795494622
+  source: https://edwarner.bandcamp.com/album/ed-warner-is-fucking-dead
+  with_links: []
+live:
+- title: ED WARNER - LIVE @ TOURS 03/05/2013
+  url: https://www.youtube.com/watch?v=jJkH37qP9b0
+  channel: Goat Cheese
+  kind: full_set
+  year: 2013
+  seconds: 1292
+  views: 659
+  embed:
+    type: youtube
+    video: jJkH37qP9b0
+- title: Ed Warner - Live Madrid 26.10.2016
+  url: https://www.youtube.com/watch?v=66rpKK8jFuA
+  channel: Goat Cheese
+  kind: full_set
+  year: 2016
+  seconds: 1780
+  views: 83
+  embed:
+    type: youtube
+    video: 66rpKK8jFuA
+members:
+- name: Jérôme
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Thomas
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Guillaume
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Charles
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ED+WARNER'S+CAGE
+- label: Bandcamp
+  url: https://edwarner.bandcamp.com

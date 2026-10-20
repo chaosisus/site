@@ -1,0 +1,60 @@
+name: Myriada
+slug: myriada
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Gävle
+region: null
+geo:
+  lat: 60.6745
+  lon: 17.1417
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo / Post Hardcore från Gävle.
+description_source:
+  label: Bandcamp
+  url: https://myriadagefle.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0046390099_10.jpg
+  width: 1200
+  height: 1200
+  page: https://myriadagefle.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://myriadagefle.bandcamp.com
+releases:
+- title: Myriada
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2011120635_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myriadagefle.bandcamp.com/album/myriada
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1299937230
+      track: 3412414307
+  source: https://myriadagefle.bandcamp.com/album/myriada
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Myriada
+- label: Bandcamp
+  url: https://myriadagefle.bandcamp.com

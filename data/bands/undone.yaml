@@ -1,0 +1,186 @@
+name: Undone
+slug: undone
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: France
+country_code: FR
+city: Mantes-La-Jolie
+region: null
+geo:
+  lat: 48.9905
+  lon: 1.7167
+formed: 1991
+formed_basis: source
+ended: 1997
+status: inactive
+status_basis: source
+periods:
+- - 1991
+  - 1997
+description: Undone was an emo-hardcore/screamo band from Mantes-La-Jolie, France. They formed in 1991 and disbanded in 1997, after releasing a demo, a handful of EPs (including a split with Shatter The Myth, one full-length, and a live recording split tape with Peu Être.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1143660-Undone
+photo:
+  url: https://i.discogs.com/sZ6X0E08lgpnkxZ5Ta4-te0IyRd1ypHVYxf2WhP6T94/rs:fit/g:sm/q:90/h:385/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExNDM2/NjAtMTY2NzM5NTI0/NC03MzU3LnBuZw.jpeg
+  width: 600
+  height: 385
+  page: https://www.discogs.com/artist/1143660-Undone
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1143660-Undone
+releases:
+- title: Escape From Hell
+  type: split
+  year: 1993
+  with:
+  - Oxyure
+  cover:
+    url: https://i.discogs.com/rCNZrgYOcceM0F7Ia5w_aqNJqFYk2xw782VO3lrKvkc/rs:fit/g:sm/q:90/h:600/w:394/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTE4/MTk5LTE1MjQ3NzA1/NTQtMTEzMy5qcGVn.jpeg
+    width: 394
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/11918199-Oxyure-Undone-Escape-From-Hell
+  with_links:
+  - name: Oxyure
+    slug: null
+- title: Split
+  type: split
+  year: 1994
+  with:
+  - Shatter The Myth
+  cover:
+    url: https://i.discogs.com/0sc9K053agSE0xN7ZE4qyRGnuvQ2zsSFi_DASsSz-48/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjM4/MDktMTQxODcwNzM2/OC02MzM5LmpwZWc.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=J291-VwNN2o
+    platform: youtube
+    embed:
+      type: youtube
+      video: J291-VwNN2o
+  source: https://www.discogs.com/release/1363809-Shatter-The-Myth-Undone-Shatter-The-Myth-Undone
+  with_links:
+  - name: Shatter The Myth
+    slug: null
+- title: Undøne.
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/g_V2LtAqr0O4xm-vmuW36tdAVDP1uUV3g7HVWws3xqY/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjM4/MTUtMTI4NjU3NTc0/Mi5qcGVn.jpeg
+    width: 567
+    height: 567
+  listen:
+    url: https://www.youtube.com/watch?v=-cyysPprooM
+    platform: youtube
+    embed:
+      type: youtube
+      video: -cyysPprooM
+  source: https://www.discogs.com/master/770629-Undøne-Undøne
+  with_links: []
+- title: Dark Future
+  type: lp
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/0kaIa-5dJCiYmy4nQW16QQMQEOwiWinXF5O07UNjb7M/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODMz/NDktMTY1NzE1Mjky/MS02MjQ1LmpwZWc.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Y6ItKjqERWg
+    platform: youtube
+    embed:
+      type: youtube
+      video: Y6ItKjqERWg
+  source: https://www.discogs.com/master/719204-Undone-Dark-Future
+  with_links: []
+- title: The Other Side
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/z-fNDCf9BGRq3NgVNN9JdD48Yun4IB5U3V0IVkw6uUA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzI4/OTUtMTYxNjAyNjAw/MC02MTU1LmpwZWc.jpeg
+    width: 596
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=emzDx2NEOus
+    platform: youtube
+    embed:
+      type: youtube
+      video: emzDx2NEOus
+  source: https://www.discogs.com/release/1532895-Undone-The-Other-Side
+  with_links: []
+live: []
+members:
+- name: Christophe Mora
+  id: discogs:1086558
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Jasemine
+    slug: jasemine
+  - name: Finger Print
+    slug: null
+  - name: Year Of No Light
+    slug: null
+  - name: Inertie
+    slug: null
+  - name: Daymare
+    slug: null
+  - name: Kiss The Bottle
+    slug: null
+  - name: G-77
+    slug: null
+  - name: Ire
+    slug: null
+  - name: Demain Les Chiens
+    slug: null
+  - name: Naciste Con Voz
+    slug: null
+- name: Stu Joly
+  id: discogs:1277308
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Ananda
+    slug: null
+  - name: Carmina
+    slug: null
+- name: Sullivan Chédanne
+  id: discogs:1277310
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Stéphane Brochier
+  id: discogs:1973970
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Renaud Mary
+  id: discogs:2073668
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Jasemine
+  slug: jasemine
+  via:
+  - Christophe Mora
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1143660-Undone

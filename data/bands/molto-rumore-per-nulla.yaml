@@ -1,0 +1,90 @@
+name: Molto Rumore Per Nulla
+slug: molto-rumore-per-nulla
+aka:
+- MOLTO RUMORE PER NULLA
+- Molto rumore per nulla
+genres:
+- screamo
+- emo
+tags:
+- crust
+country: Italy
+country_code: IT
+city: Aosta
+region: Aosta Valley
+geo:
+  lat: 45.7376
+  lon: 7.3172
+formed: 1998
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: s/t (1998)'
+periods: null
+description: '"Molto Rumore Per Nulla", a band from Aosta, active around 1997. During their short existence they unfortunately released only a 7" and a demo; Discogs also lists a track on a 2003 compilation. Like many others, no photos or videos of them can be found around the internet either.'
+description_source:
+  label: Last.fm, translated
+  url: https://www.last.fm/music/Molto+Rumore+Per+Nulla/+wiki
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1817871-Molto-Rumore-Per-Nulla
+releases:
+- title: s/t
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1224901235_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/s-t-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3180765222
+      track: 3184496263
+  source: https://shoverec.bandcamp.com/album/s-t-4
+  with_links: []
+live: []
+members:
+- name: Roberto Dini
+  id: discogs:2446796
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Frontiera
+    slug: null
+  - name: Rudimenti
+    slug: null
+- name: Giampaolo Ducly
+  id: discogs:2767914
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: ENCORE FOU
+    slug: encore-fou
+  - name: Cornucopia
+    slug: null
+- name: Pietro
+  id: discogs:4205643
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rudimenti
+    slug: null
+connected:
+- name: ENCORE FOU
+  slug: encore-fou
+  via:
+  - Giampaolo Ducly
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Molto+Rumore+Per+Nulla
+- label: Discogs
+  url: https://www.discogs.com/artist/1817871-Molto-Rumore-Per-Nulla

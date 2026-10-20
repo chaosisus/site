@@ -1,0 +1,201 @@
+name: Matsuri
+slug: matsuri
+aka:
+- MATSURI
+- matsuri
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Jose
+region: California
+geo:
+  lat: 37.3394
+  lon: -121.895
+formed: 2007
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: endship (2010)'
+periods: null
+description: Punk band from sunburn city - San Jose, California. They started as a four piece, and became an incredible five piece. Their style is rooted in 90's screamo but the playing style is informed by blues and jazz. Flailing leads over intricate chords and meditative arpeggios, intricate, loose drumming, and extremely harsh vocals.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Matsuri/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e07ecab636e8422f8f31580583b4460f.jpg
+  width: 400
+  height: 598
+  page: https://www.last.fm/music/Matsuri
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/132131-Matsuri
+releases:
+- title: Whales
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/KL5BFVKSI_ZNWD2IZpF9sXWf-denoTOdTXT34wQxHLI/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mzk0/MTM0LTE2MjU2ODg3/NjQtOTg1OS5qcGVn.jpeg
+    width: 594
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=9BUNaYzX350
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9BUNaYzX350
+  source: https://www.discogs.com/master/2219833-Matsuri-Whales
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Deers!
+  cover:
+    url: https://i.discogs.com/gRbubpZ6gbqFnAHbRdnHqewfj3p3-CD5OyviQxpjfio/rs:fit/g:sm/q:90/h:600/w:551/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzYz/OTQ3LTE2ODE1MjEx/NTktMjMwMC5qcGVn.jpeg
+    width: 551
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=9D31Yr5aWJw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9D31Yr5aWJw
+  source: https://www.discogs.com/master/3057551-Matsuri-Deers-Matsuri-Deers
+  with_links:
+  - name: Deers!
+    slug: deers
+- title: Sell My Pipe If You Have To
+  type: split
+  year: 2009
+  with:
+  - Moldar
+  cover:
+    url: https://i.discogs.com/jeLu3gw_fVbLOzgqGWQeS1mIM3aU5iRLLWgjCY3Ck-c/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MjU3/NTAtMTY3NTM4MTUz/MS0xNzAyLmpwZWc.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=eHWI-ghOxWk
+    platform: youtube
+    embed:
+      type: youtube
+      video: eHWI-ghOxWk
+  source: https://www.discogs.com/release/4625750-Moldar-Matsuri-Sell-My-Pipe-If-You-Have-To
+  with_links:
+  - name: Moldar
+    slug: moldar
+- title: endship
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3032083443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://texastoastdiy.bandcamp.com/album/matsuri-endship
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2010523654
+      track: 2692619896
+  source: https://texastoastdiy.bandcamp.com/album/matsuri-endship
+  with_links: []
+live: []
+members:
+- name: Andrew Yeung
+  id: discogs:4623642
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Moldar
+    slug: moldar
+  - name: no tongue
+    slug: no-tongue
+  - name: Ten Thousand Leagues
+    slug: null
+- name: Tomm Nguyen
+  id: discogs:6573796
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Hawak
+    slug: hawak
+  - name: lorrrel
+    slug: lorrrel
+- name: Jonathan Ruiz
+  id: discogs:6573797
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Hawak
+    slug: hawak
+  - name: Leer
+    slug: null
+- name: Chris Gough
+  id: discogs:7682036
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jared Mills
+  id: discogs:7682037
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Pat Heintz
+  id: discogs:9620344
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ryan Fleisher
+  id: discogs:9684511
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Hawak
+  slug: hawak
+  via:
+  - Tomm Nguyen
+  - Jonathan Ruiz
+  - Thomas Nyugen
+- name: lorrrel
+  slug: lorrrel
+  via:
+  - Tomm Nguyen
+- name: Moldar
+  slug: moldar
+  via:
+  - Andrew Yeung
+- name: no tongue
+  slug: no-tongue
+  via:
+  - Andrew Yeung
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Matsuri
+- label: Discogs
+  url: https://www.discogs.com/artist/132131-Matsuri

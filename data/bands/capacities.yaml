@@ -1,0 +1,300 @@
+name: Capacities
+slug: capacities
+aka:
+- CAPACITIES
+- capacities
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: New Brunswick
+region: New Jersey
+geo:
+  lat: 40.4862
+  lon: -74.4518
+formed: 2012
+formed_basis: source
+ended: 2014
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2014
+description: Capacities is an aggressive screamo quartet from New Jersey formed in February 2012.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Capacities/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/65f2f69958b041c0c1694437077e2f9f.jpg
+  width: 960
+  height: 600
+  page: https://www.last.fm/music/Capacities/+images/65f2f69958b041c0c1694437077e2f9f
+  credit: Last.fm user amnesiacphlgm
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://capacitiesnj.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a4195391426_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://capacitiesnj.bandcamp.com/album/capacities-coma-regalia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3969323749
+      track: 528467623
+  source: https://capacitiesnj.bandcamp.com/album/capacities-coma-regalia-split
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: The Unexamined Life
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0211570363_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://capacitiesnj.bandcamp.com/album/the-unexamined-life
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1367408232
+      track: 1263394933
+  source: https://capacitiesnj.bandcamp.com/album/the-unexamined-life
+  with_links: []
+- title: There is No Neutral
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3767844581_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://melotovrecords.bandcamp.com/album/there-is-no-neutral-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3569304743
+      track: 2998025030
+  source: https://melotovrecords.bandcamp.com/album/there-is-no-neutral-10
+  with_links: []
+- title: Self Titled
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1836113571_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hydrogenman.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2832773191
+      track: 1672679011
+  source: https://hydrogenman.bandcamp.com/album/self-titled
+  with_links: []
+- title: The Sound Of Young America
+  type: split
+  year: 2014
+  with:
+  - Calculator
+  - Innards
+  - Itto
+  cover:
+    url: https://f4.bcbits.com/img/a1262648680_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=hxCSu3gxfuA,GNNx9GS6uaU
+    platform: youtube
+    embed:
+      type: youtube
+      video: hxCSu3gxfuA
+      videos:
+      - hxCSu3gxfuA
+      - GNNx9GS6uaU
+  source: https://www.discogs.com/master/701501-Calculator-Innards-Capacities-Itto-2-The-Sound-Of-Young-America
+  with_links:
+  - name: Calculator
+    slug: null
+  - name: Innards
+    slug: innards
+  - name: Itto
+    slug: null
+live:
+- title: '[hate5six] Capacities - April 13, 2013'
+  url: https://www.youtube.com/watch?v=bAFUUPTuem8
+  channel: hate5six
+  kind: full_set
+  year: 2013
+  seconds: 1105
+  views: 100
+  embed:
+    type: youtube
+    video: bAFUUPTuem8
+members:
+- name: Tom Schlatter
+  id: discogs:294017
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: The Assistant
+    slug: the-assistant
+  - name: Saetia
+    slug: saetia
+  - name: Metastatic
+    slug: metastatic
+  - name: You and I
+    slug: you-and-i
+  - name: This Ship Will Sink
+    slug: this-ship-will-sink
+  - name: What of Us
+    slug: what-of-us
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Sevin
+    slug: null
+  - name: Instil
+    slug: null
+- name: Chris Flynn
+  id: discogs:487038
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Four Fingers
+    slug: null
+  - name: Johnny-Cab Suicide
+    slug: null
+  - name: Diddies For The Kiddies
+    slug: null
+  - name: Uncle Mark
+    slug: null
+  - name: Permanent Tension
+    slug: null
+  - name: Broken Home
+    slug: null
+  - name: PARKS.
+    slug: null
+  - name: Fish Tank
+    slug: null
+  - name: Spanish Dracula
+    slug: null
+- name: Rob Ross
+  id: discogs:2554019
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Smile
+    slug: null
+  - name: Less Life
+    slug: null
+  - name: The Punch Line
+    slug: null
+- name: Eric Mauro
+  id: discogs:2860393
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: What of Us
+    slug: what-of-us
+  - name: Burial Dance
+    slug: burial-dance
+  - name: The Saddest Landscape
+    slug: null
+  - name: mute.
+    slug: null
+  - name: Birth Screams
+    slug: null
+  - name: Bury Yourself
+    slug: null
+  - name: 소나기
+    slug: null
+  - name: Lástima
+    slug: null
+connected:
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Tom Schlatter
+  - Eric Mauro
+- name: Burial Dance
+  slug: burial-dance
+  via:
+  - Eric Mauro
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Tom Schlatter
+- name: Hundreds of AU
+  slug: hundreds-of-au
+  via:
+  - Tom Schlatter
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Tom Schlatter
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Tom Schlatter
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Tom Schlatter
+- name: Saetia
+  slug: saetia
+  via:
+  - Tom Schlatter
+- name: The Assistant
+  slug: the-assistant
+  via:
+  - Tom Schlatter
+- name: This Ship Will Sink
+  slug: this-ship-will-sink
+  via:
+  - Tom Schlatter
+- name: You and I
+  slug: you-and-i
+  via:
+  - Tom Schlatter
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Capacities
+- label: Discogs
+  url: https://www.discogs.com/artist/2860392-Capacities
+- label: Bandcamp
+  url: https://capacitiesnj.bandcamp.com

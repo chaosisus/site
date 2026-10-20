@@ -1,0 +1,123 @@
+name: ENCORE FOU
+slug: encore-fou
+aka:
+- Encore Fou
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: Italy
+country_code: IT
+city: Turin
+region: Piedmont
+geo:
+  lat: 45.0705
+  lon: 7.6868
+formed: 2000
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Il numero undici (2000)'
+periods: null
+description: Italian emo-screaming band from Turin/Aosta, Piedmont/Valle D'Aosta.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2494499-Encore-Fou
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4195f159bd164f10cf00bec08c61b92d.jpg
+  width: 301
+  height: 400
+  page: https://www.last.fm/music/Encore+Fou/+images/4195f159bd164f10cf00bec08c61b92d
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2494499-Encore-Fou
+releases:
+- title: Il numero undici
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2941841731_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://love-boat.bandcamp.com/album/il-numero-undici-remaster-2022
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3740439481
+      track: 1233099130
+  source: https://love-boat.bandcamp.com/album/il-numero-undici-remaster-2022
+  with_links: []
+live: []
+members:
+- name: Paolo Carlotto
+  id: discogs:1440040
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: I Treni All'Alba
+    slug: null
+- name: Jacopo Borazzo
+  id: discogs:1548486
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Disco Drive
+    slug: null
+  - name: His Clancyness
+    slug: null
+- name: Daniele Pierini
+  id: discogs:1755150
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: I Treni All'Alba
+    slug: null
+  - name: Rudimenti
+    slug: null
+- name: Andrea Pomini
+  id: discogs:2048328
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Disco Drive
+    slug: null
+  - name: I Fichissimi
+    slug: null
+  - name: Cracsi Acidi
+    slug: null
+- name: Giampaolo Ducly
+  id: discogs:2767914
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Molto Rumore Per Nulla
+    slug: molto-rumore-per-nulla
+  - name: Cornucopia
+    slug: null
+connected:
+- name: Molto Rumore Per Nulla
+  slug: molto-rumore-per-nulla
+  via:
+  - Giampaolo Ducly
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Encore+Fou
+- label: Discogs
+  url: https://www.discogs.com/artist/2494499-Encore-Fou

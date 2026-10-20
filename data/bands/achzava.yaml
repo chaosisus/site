@@ -1,0 +1,52 @@
+name: achzava
+slug: achzava
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: viel besser als gestern (2016)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://achzava.bandcamp.com
+releases:
+- title: viel besser als gestern
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4076780342_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://achzava.bandcamp.com/album/viel-besser-als-gestern
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 394888503
+      track: 746432580
+  source: https://achzava.bandcamp.com/album/viel-besser-als-gestern
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Achzava
+- label: Bandcamp
+  url: https://achzava.bandcamp.com

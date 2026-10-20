@@ -1,0 +1,241 @@
+name: Antioch Arrow
+slug: antioch-arrow
+aka: []
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 1992
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1992
+  - 1994
+- - 2026
+  - null
+description: Antioch Arrow is an American punk rock band from San Diego, California, that formed in 1992. Most of their discography was released through the San Diego independent label Gravity Records. The label was responsible for raising San Diego's profile in the underground music scene of the mid-1990s.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Antioch_Arrow
+photo:
+  url: https://f4.bcbits.com/img/0009822756_10.jpg
+  width: 600
+  height: 350
+  page: https://antiocharrow.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://antiocharrow.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 1993
+  with:
+  - Candle
+  cover:
+    url: https://coverartarchive.org/release/3cf8881f-1150-41f6-9d5b-2957f45ca4e2/6108579216-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=SnVA-ijtC4Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: SnVA-ijtC4Y
+  source: https://musicbrainz.org/release-group/a205f5c7-93eb-3dc0-b420-15dee71bb6f4
+  with_links:
+  - name: Candle
+    slug: null
+- title: The Lady Is a Cat
+  type: ep
+  year: 1993
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/34d30c1f-b0c5-4f96-82d6-c2c26439a11a/13176152920-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nxN-5cgkMA32uimWQQXaYaThCDufVdyY0
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nxN-5cgkMA32uimWQQXaYaThCDufVdyY0
+  source: https://musicbrainz.org/release-group/5f2eda6b-6bc3-40bd-9c6e-7ae6657fd2f2
+  with_links: []
+- title: In Love With Jetts
+  type: lp
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/niqdjGKLxhxqF-pQYKDWd3yjidrAnROp36JHBbmWyvQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDA5/ODgtMTc0MDg4ODQw/Ni0xNzgzLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=DNYxS1o4DAw
+    platform: youtube
+    embed:
+      type: youtube
+      video: DNYxS1o4DAw
+  source: https://musicbrainz.org/release-group/bed69f12-37a6-4161-a4b2-f77cb59063b1
+  with_links: []
+- title: Gems Of Masochism
+  type: lp
+  year: 1995
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0127187842_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://antiocharrow.bandcamp.com/album/gems-of-masochism
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 46313052
+      track: 3853326369
+  source: https://antiocharrow.bandcamp.com/album/gems-of-masochism
+  with_links: []
+live:
+- title: Antioch Arrow at the American Legion., full show
+  url: https://www.youtube.com/watch?v=4bzvWpY7sQk
+  channel: Brian W.
+  kind: full_set
+  year: 2014
+  seconds: 1310
+  views: 3185
+  embed:
+    type: youtube
+    video: 4bzvWpY7sQk
+- title: Antioch Arrow - San Diego California - Live Music Set - 1992
+  url: https://www.youtube.com/watch?v=LDDHHB8goGw
+  channel: Cross My Hearth With A Knife — CMHWAK
+  kind: full_set
+  year: 1992
+  seconds: 897
+  views: 977
+  embed: null
+members:
+- name: Aaron Montaigne
+  id: discogs:544693
+  status: current
+  roles:
+  - vocals
+  years: 1992–1994, 2026–present
+  also:
+  - name: Heroin
+    slug: heroin
+  - name: End Of The Line
+    slug: null
+  - name: Dangerous Boys Club
+    slug: null
+  - name: Tarot Bolero
+    slug: null
+  - name: VR Sex
+    slug: null
+  - name: Decapitated Lovers
+    slug: null
+- name: Aaron Richards
+  id: discogs:544696
+  status: current
+  roles:
+  - guitar
+  years: 1992–1993, 2026–present
+  also:
+  - name: Candle
+    slug: null
+- name: Mac Mann
+  id: discogs:406734
+  status: current
+  roles:
+  - bass
+  years: 1992–1994, 2026–present
+  also:
+  - name: Get Hustle
+    slug: null
+- name: Ron Avila
+  id: discogs:2807042
+  status: current
+  roles:
+  - drums
+  years: 1992–1994, 2026–present
+  also: []
+- name: Jeff Winterberg
+  id: discogs:555433
+  status: former
+  roles:
+  - guitar
+  years: 1992–1994
+  also:
+  - name: Coptic Light
+    slug: null
+- name: Andy Ward
+  id: discogs:544624
+  status: former
+  roles:
+  - guitar
+  years: '1994'
+  also:
+  - name: Winfred E. Eye
+    slug: null
+  - name: A Day Called Zero
+    slug: null
+  - name: Evergreen
+    slug: null
+  - name: Jackbarber
+    slug: null
+  - name: Sludgepot
+    slug: null
+- name: Ron Anarchy
+  id: discogs:544695
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Maxamillion Avila
+  id: discogs:4375169
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Get Hustle
+    slug: null
+  - name: Holy Molar
+    slug: null
+  - name: Final Conflict
+    slug: null
+  - name: Chromatics
+    slug: null
+  - name: Atriarch
+    slug: null
+  - name: Magick Daggers
+    slug: null
+  - name: Soft Kill
+    slug: null
+connected:
+- name: Heroin
+  slug: heroin
+  via:
+  - Aaron Montaigne
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ce71c979-a6bf-4977-a597-df6ed0c4fdf4
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Antioch_Arrow
+- label: Last.fm
+  url: https://www.last.fm/music/Antioch+Arrow
+- label: Discogs
+  url: https://www.discogs.com/artist/544694-Antioch-Arrow
+- label: Bandcamp
+  url: https://antiocharrow.bandcamp.com

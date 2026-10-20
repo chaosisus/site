@@ -1,0 +1,148 @@
+name: …and then I feel nothing
+slug: and-then-i-feel-nothing
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo-hardcore band from Berlin, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7699332-And-Then-I-Feel-Nothing
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/edf6aa62eb6c483ce8a775b62ac71233.jpg
+  width: 1200
+  height: 786
+  page: https://www.last.fm/music/%E2%80%A6and+then+I+feel+nothing
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://andthenifeelnothing.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1356871301_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://andthenifeelnothing.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2618595676
+      track: 2337766350
+  source: https://andthenifeelnothing.bandcamp.com/album/s-t
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - erai
+  cover:
+    url: https://f4.bcbits.com/img/a0241503360_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://andthenifeelnothing.bandcamp.com/album/and-then-i-feel-nothing-erai-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3303931192
+      track: 200476097
+  source: https://andthenifeelnothing.bandcamp.com/album/and-then-i-feel-nothing-erai-split
+  with_links:
+  - name: erai
+    slug: erai
+- title: 5 songs
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0377165010_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://andthenifeelnothing.bandcamp.com/album/5-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 83115501
+      track: 2775270207
+  source: https://andthenifeelnothing.bandcamp.com/album/5-songs
+  with_links: []
+- title: Utopia’s Dust
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1337315270_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://andthenifeelnothing.bandcamp.com/album/utopia-s-dust
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3576910730
+      track: 4243025966
+  source: https://andthenifeelnothing.bandcamp.com/album/utopia-s-dust
+  with_links: []
+live:
+- title: and then I feel nothing... - live in jena 12.01.24
+  url: https://www.youtube.com/watch?v=8LGb1dZSBjY
+  channel: WinXPPro
+  kind: full_set
+  year: 2024
+  seconds: 1140
+  views: 164
+  embed:
+    type: youtube
+    video: 8LGb1dZSBjY
+members:
+- name: André
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ben
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Rouven
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%E2%80%A6and+then+I+feel+nothing
+- label: Discogs
+  url: https://www.discogs.com/artist/7699332-And-Then-I-Feel-Nothing
+- label: Bandcamp
+  url: https://andthenifeelnothing.bandcamp.com

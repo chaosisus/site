@@ -1,0 +1,107 @@
+name: Ephemera
+slug: ephemera
+aka: []
+genres:
+- screamo
+tags: []
+country: Sweden
+country_code: SE
+city: null
+region: null
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0035700729_10.jpg
+  width: 1194
+  height: 1200
+  page: https://ephemeraproject.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ephemeraproject.bandcamp.com
+releases:
+- title: Ephemera
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3749278663_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/ephemera
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 253573946
+      track: 2721320570
+  source: https://throughloverec.bandcamp.com/album/ephemera
+  with_links: []
+- title: Lost in Translation
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2157106875_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/lost-in-translation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 177964259
+  source: https://throughloverec.bandcamp.com/album/lost-in-translation
+  with_links: []
+- title: Part II
+  type: split
+  year: 2024
+  with:
+  - Voice Of The Unheard
+  cover:
+    url: https://f4.bcbits.com/img/a0680119771_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boslevanrecords.bandcamp.com/album/br49-part-ii-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2652845722
+      track: 2747436089
+  source: https://boslevanrecords.bandcamp.com/album/br49-part-ii-12
+  with_links:
+  - name: Voice Of The Unheard
+    slug: null
+live: []
+members: []
+connected:
+- name: Jazzbrunch
+  slug: jazzbrunch
+  via:
+  - Sebastian Engström
+  - Arvid Ringborg
+- name: Followed By 37 Seconds of Happiness
+  slug: followed-by-37-seconds-of-happiness
+  via:
+  - Gabriel Bergman Lahovary
+- name: Trembling Hands
+  slug: trembling-hands
+  via:
+  - Johan Dyrssen
+- name: Vi som älskade varandra så mycket
+  slug: vi-som-alskade-varandra-sa-mycket
+  via:
+  - Arvid Ringborg
+sources:
+- label: Bandcamp
+  url: https://ephemeraproject.bandcamp.com

@@ -1,0 +1,206 @@
+name: Notion of Distance
+slug: notion-of-distance
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Indiana
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Soliloquies (2020)'
+periods: null
+description: null
+description_source: null
+photo: null
+links: []
+releases:
+- title: Soliloquies
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1404210848_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/soliloquies
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2848199474
+      track: 3375219644
+  source: https://middlemanrecords.bandcamp.com/album/soliloquies
+  with_links: []
+live: []
+members:
+- name: Em Cuthbert
+  id: mb:86d91372-b73a-42aa-9fdf-4afa08c9b77e
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Shawn Michael Decker
+  id: discogs:3073793
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: All These Fucking Eyes
+    slug: all-these-fucking-eyes
+  - name: Déraciné
+    slug: deracine
+  - name: Hex Lariat
+    slug: hex-lariat
+  - name: Plague Walker
+    slug: plague-walker
+  - name: Static Intervals
+    slug: static-intervals
+  - name: Body Of Wasps
+    slug: body-of-wasps
+  - name: Grave of Errors
+    slug: grave-of-errors
+  - name: It Kills Me
+    slug: it-kills-me
+  - name: kaki.o.badi
+    slug: kaki-o-badi
+  - name: Lizarel
+    slug: lizarel
+  - name: The Longer We Stray From The Light
+    slug: the-longer-we-stray-from-the-light
+- name: Thomas Schlatter
+  id: discogs:294017
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: You and I
+    slug: you-and-i
+  - name: This Ship Will Sink
+    slug: this-ship-will-sink
+  - name: The Assistant
+    slug: the-assistant
+  - name: Capacities
+    slug: capacities
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Lizarel
+    slug: lizarel
+  - name: Saetia
+    slug: saetia
+  - name: What of Us
+    slug: what-of-us
+  - name: Black Kites
+    slug: null
+  - name: In First Person
+    slug: null
+  - name: NY in 64
+    slug: null
+- name: Chris Woodford
+  id: mb:6e51fea0-28c4-426c-9a1f-3c59302f657e
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Thomas Schlatter
+  - Shawn Michael Decker
+- name: All These Fucking Eyes
+  slug: all-these-fucking-eyes
+  via:
+  - Shawn Michael Decker
+- name: Body Of Wasps
+  slug: body-of-wasps
+  via:
+  - Shawn Michael Decker
+- name: Capacities
+  slug: capacities
+  via:
+  - Thomas Schlatter
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Thomas Schlatter
+- name: Coma Regalia
+  slug: coma-regalia
+  via:
+  - Shawn Michael Decker
+- name: Déraciné
+  slug: deracine
+  via:
+  - Shawn Michael Decker
+- name: Grave of Errors
+  slug: grave-of-errors
+  via:
+  - Shawn Michael Decker
+- name: Hex Lariat
+  slug: hex-lariat
+  via:
+  - Shawn Michael Decker
+- name: Hundreds of AU
+  slug: hundreds-of-au
+  via:
+  - Thomas Schlatter
+- name: It Kills Me
+  slug: it-kills-me
+  via:
+  - Shawn Michael Decker
+- name: kaki.o.badi
+  slug: kaki-o-badi
+  via:
+  - Shawn Michael Decker
+- name: Plague Walker
+  slug: plague-walker
+  via:
+  - Shawn Michael Decker
+- name: Saetia
+  slug: saetia
+  via:
+  - Thomas Schlatter
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Shawn Michael Decker
+- name: The Assistant
+  slug: the-assistant
+  via:
+  - Thomas Schlatter
+- name: The Longer We Stray From The Light
+  slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Michael Decker
+- name: This Ship Will Sink
+  slug: this-ship-will-sink
+  via:
+  - Thomas Schlatter
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Thomas Schlatter
+- name: You and I
+  slug: you-and-i
+  via:
+  - Thomas Schlatter
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/702e6e6a-2523-4721-99f9-77b3fefad0c1
+- label: Last.fm
+  url: https://www.last.fm/music/Notion+Of+Distance

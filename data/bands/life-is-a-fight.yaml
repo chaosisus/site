@@ -1,0 +1,111 @@
+name: Life Is A Fight
+slug: life-is-a-fight
+aka:
+- Life Is a Fight
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Athens
+region: Georgia
+geo:
+  lat: 33.9609
+  lon: -83.3779
+formed: 2003
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods:
+- - 2003
+  - 2006
+description: Emo / screamo band from Athens, GA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7804059-Life-Is-A-Fight
+photo: null
+links:
+- label: bandcamp
+  url: https://liaf.bandcamp.com
+releases:
+- title: Self-Titled
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0151156028_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://liaf.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 918617907
+      track: 4250990241
+  source: https://liaf.bandcamp.com/album/self-titled
+  with_links: []
+live: []
+members:
+- name: Drew Smith
+  id: discogs:1302076
+  status: current
+  roles:
+  - drums
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Chrissakes
+    slug: null
+- name: Navid Amlani
+  id: discogs:2715561
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: 2005–2006
+  also:
+  - name: Coulier
+    slug: null
+  - name: Camaro Crotch
+    slug: null
+  - name: Creekwood Adjacent
+    slug: null
+- name: Jake Duvall
+  id: discogs:4831472
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: NATIONALE
+    slug: nationale
+- name: Josh Wintje
+  id: discogs:6263173
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Winston Parker
+  id: discogs:2765000
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: 2004–2005
+  also: []
+connected:
+- name: NATIONALE
+  slug: nationale
+  via:
+  - Jake Duvall
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/7804059-Life-Is-A-Fight
+- label: Bandcamp
+  url: https://liaf.bandcamp.com

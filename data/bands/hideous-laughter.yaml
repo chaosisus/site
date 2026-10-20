@@ -1,0 +1,105 @@
+name: Hideous Laughter
+slug: hideous-laughter
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: null
+region: null
+geo: null
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: AGAINST ALL SPIRITS THAT REBEL (2020)'
+periods: null
+description: Hideous Laughter is an online screamo band, with members from Sweden and the United States.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Hideous+Laughter/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fe1161943d3e701e9d2bbb4ac15f0a0b.jpg
+  width: 2048
+  height: 1536
+  page: https://www.last.fm/music/Hideous+Laughter/+images/fe1161943d3e701e9d2bbb4ac15f0a0b
+  credit: Last.fm user ComaBoyTwelve
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://hideouslaughter.bandcamp.com
+releases:
+- title: Hideous Laughter
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2398434298_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hideouslaughter.bandcamp.com/album/hideous-laughter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 713453107
+      track: 369425146
+  source: https://hideouslaughter.bandcamp.com/album/hideous-laughter
+  with_links: []
+- title: AGAINST ALL SPIRITS THAT REBEL
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2833905191_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hideouslaughter.bandcamp.com/album/against-all-spirits-that-rebel
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1995022968
+      track: 4017295328
+  source: https://hideouslaughter.bandcamp.com/album/against-all-spirits-that-rebel
+  with_links: []
+live: []
+members:
+- name: Kami Kalantari
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Young Mountain
+    slug: young-mountain
+- name: Oscar Salman Prim
+  id: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Niklas Börjesson
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Young Mountain
+  slug: young-mountain
+  via:
+  - Kami Kalantari
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Hideous+Laughter
+- label: Bandcamp
+  url: https://hideouslaughter.bandcamp.com

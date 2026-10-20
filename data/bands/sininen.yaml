@@ -1,0 +1,85 @@
+name: Sininen
+slug: sininen
+aka:
+- SININEN
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Uppsala
+region: null
+geo:
+  lat: 59.8588
+  lon: 17.6389
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 3-piece screamo band with former members of Via Fondo from Uppsala, Sweden.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16887091-Sininen
+photo:
+  url: https://f4.bcbits.com/img/0041151705_10.jpg
+  width: 1200
+  height: 600
+  page: https://sininen.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sininen.bandcamp.com
+releases:
+- title: I was recently upset
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3865893687_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/i-was-recently-upset
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1032975908
+      track: 3348006174
+  source: https://tombtreetapes.bandcamp.com/album/i-was-recently-upset
+  with_links: []
+live: []
+members:
+- name: Elina
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Gustav
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jonas
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sininen
+- label: Discogs
+  url: https://www.discogs.com/artist/16887091-Sininen
+- label: Bandcamp
+  url: https://sininen.bandcamp.com

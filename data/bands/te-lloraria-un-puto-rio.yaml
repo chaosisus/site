@@ -1,0 +1,134 @@
+name: Te Lloraría Un Puto Río
+slug: te-lloraria-un-puto-rio
+aka:
+- Te Lloraria Un Puto Rio
+- Te Lloraria un Puto Rio
+- Telloraríaunputorío
+genres:
+- screamo
+tags:
+- emo
+country: Mexico
+country_code: MX
+city: Distrito Federal
+region: null
+geo:
+  lat: 16.59
+  lon: -93.0269
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2012)'
+periods: null
+description: Punk/post-hardcore from Distrito Federal, Mexico
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2243234-Te-Lloraría-Un-Puto-Río
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/82a1408a498f4df39fad02ed92ed0963.jpg
+  width: 1920
+  height: 1280
+  page: https://www.last.fm/music/Te+Llorar%C3%ADa+Un+Puto+R%C3%ADo
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2243234-Te-Lloraría-Un-Puto-Río
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Beau Navire
+  - Carrion Spring
+  - The Discord Of A Forgotten Sketch
+  cover:
+    url: https://i.discogs.com/KCN7szqw9qbRBS4U1SaEuuS2wMps3lNo10M7HdAcxgk/rs:fit/g:sm/q:90/h:442/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0OTg1/NzItMTM5NDkzMTMw/OC0xMjY0LmpwZWc.jpeg
+    width: 600
+    height: 442
+  listen:
+    url: https://www.youtube.com/watch?v=005hy3FXTAY
+    platform: youtube
+    embed:
+      type: youtube
+      video: 005hy3FXTAY
+  source: https://www.discogs.com/master/665347-Beau-Navire-Carrion-Spring-Te-Lloraria-Un-Puto-Rio-The-Discord-Of-A-Forgotten-Sketch-Beau-Navire-Car
+  with_links:
+  - name: Beau Navire
+    slug: beau-navire
+  - name: Carrion Spring
+    slug: carrion-spring
+  - name: The Discord Of A Forgotten Sketch
+    slug: the-discord-of-a-forgotten-sketch
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - мища
+  cover:
+    url: https://i.discogs.com/qXZkp9Tgj_JZSWfeBjZgKRo0niUfQgLQdOztkjsBCKs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MTQ2/MjgtMTQwNjE5ODk0/Ny03NDA2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=JcligCJQfZA
+    platform: youtube
+    embed:
+      type: youtube
+      video: JcligCJQfZA
+  source: https://www.discogs.com/master/1656268-мища-Te-Lloraría-Un-Puto-Río-мища-Te-Lloraría-Un-Puto-Río
+  with_links:
+  - name: мища
+    slug: null
+live: []
+members:
+- name: Manuel Armida
+  id: discogs:2307918
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Carlos Juarez
+  id: discogs:2307920
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: arse moreira
+    slug: arse-moreira
+- name: Jorge De La O
+  id: discogs:2307922
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Azael Gonzalez
+  id: discogs:2307926
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Joliette
+    slug: joliette
+  - name: Hong Kong Blood Opera
+    slug: null
+  - name: Annapura
+    slug: null
+  - name: Muuk
+    slug: null
+  - name: Oblique Quartet
+    slug: null
+connected:
+- name: arse moreira
+  slug: arse-moreira
+  via:
+  - Carlos Juarez
+- name: Joliette
+  slug: joliette
+  via:
+  - Azael Gonzalez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Te+Llorar%C3%ADa+Un+Puto+R%C3%ADo
+- label: Discogs
+  url: https://www.discogs.com/artist/2243234-Te-Lloraría-Un-Puto-Río

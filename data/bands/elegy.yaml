@@ -1,0 +1,51 @@
+name: Elegy
+slug: elegy
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Des Moines
+region: Iowa
+geo:
+  lat: 41.6005
+  lon: -93.6091
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Elegy is a screamo band from Des Moines, Iowa.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Elegy/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://elegy2ruthavalley.bandcamp.com
+releases:
+- title: Elegy of an Unsung Voice
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2994357340_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elegy2ruthavalley.bandcamp.com/album/elegy-of-an-unsung-voice
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2146751157
+      track: 1454063682
+  source: https://elegy2ruthavalley.bandcamp.com/album/elegy-of-an-unsung-voice
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://elegy2ruthavalley.bandcamp.com

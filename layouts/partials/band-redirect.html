@@ -1,0 +1,2 @@
+
+{{- return printf `if(!/bot|crawl|spider|slurp/i.test(navigator.userAgent)&&!/[?&]sheet\b/.test(location.search))location.replace(%s+"?open="+encodeURIComponent(location.pathname))` (site.Home.RelPermalink | jsonify) -}}

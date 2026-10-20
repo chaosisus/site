@@ -1,0 +1,123 @@
+name: Lora
+slug: lora
+aka:
+- L O R A
+- LORA
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3486acdd983c15338515e315db93253a.jpg
+  width: 960
+  height: 540
+  page: https://www.last.fm/music/Lora/+images/3486acdd983c15338515e315db93253a
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lora-band.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1178509220_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://confusionspecialistrecords.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 786310484
+      track: 1896792048
+  source: https://confusionspecialistrecords.bandcamp.com/album/ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Pepi Rössler
+  - Unable To Fully Embrace This Happiness
+  cover:
+    url: https://i.discogs.com/jwYctQfpjm0-twtNVshuqH5KwDPBT7PWaT8nU8lI7ws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTEx/MjktMTQ1OTExMjk2/Mi05MzY2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=_c65E6oz3vk
+    platform: youtube
+    embed:
+      type: youtube
+      video: _c65E6oz3vk
+  source: https://www.discogs.com/release/8311129-Pepi-Rössler-Lora-Unable-To-Fully-Embrace-This-Happiness-3-way-Split
+  with_links:
+  - name: Pepi Rössler
+    slug: pepi-rossler
+  - name: Unable To Fully Embrace This Happiness
+    slug: the-echelons
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - the ultimate screamo band
+  cover:
+    url: https://f4.bcbits.com/img/a3902590824_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lora-band.bandcamp.com/album/lora-the-ultimate-screamo-band-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1751812473
+      track: 2662905244
+  source: https://lora-band.bandcamp.com/album/lora-the-ultimate-screamo-band-split
+  with_links:
+  - name: the ultimate screamo band
+    slug: the-ultimate-screamo-band
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - THE ULTIMATE SCREAMO BAND
+  cover:
+    url: https://f4.bcbits.com/img/a0729808353_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/split-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 763125552
+      track: 1675141842
+  source: https://zegemabeachrecords.bandcamp.com/album/split-3
+  with_links:
+  - name: THE ULTIMATE SCREAMO BAND
+    slug: the-ultimate-screamo-band
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/342223-Lora
+- label: Bandcamp
+  url: https://lora-band.bandcamp.com

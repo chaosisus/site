@@ -1,0 +1,96 @@
+name: Daerke
+slug: daerke
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- mathy
+country: Italy
+country_code: IT
+city: null
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/994e775ae4251e270e60167be86d1007.jpg
+  width: 1200
+  height: 901
+  page: https://www.last.fm/music/Daerke
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://daerke.bandcamp.com
+releases:
+- title: NOT YOUR HOMETOWN ANYMORE
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1255890005_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daerke.bandcamp.com/album/not-your-hometown-anymore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2320202748
+      track: 1484596006
+  source: https://daerke.bandcamp.com/album/not-your-hometown-anymore
+  with_links: []
+live:
+- title: DAERKE LIVE FULL SET @ Abetone Music Bar (Sassari) - 28/02/2026
+  url: https://www.youtube.com/watch?v=OsBT0UBpjk0
+  channel: Daerke
+  kind: full_set
+  year: 2026
+  seconds: 1788
+  views: 363
+  embed:
+    type: youtube
+    video: OsBT0UBpjk0
+members:
+- name: Manu
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Kira
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Luca
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Leti
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Daerke
+- label: Bandcamp
+  url: https://daerke.bandcamp.com

@@ -1,0 +1,70 @@
+name: Senketsu
+slug: senketsu
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Florida
+geo: null
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Titan Steam (2019)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/225594878b6be82723ff88a97e3c6529.jpg
+  width: 1620
+  height: 1072
+  page: https://www.last.fm/music/Senketsu
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://senketsu.bandcamp.com
+releases:
+- title: Titan Steam
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1266337317_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://senketsu.bandcamp.com/album/titan-steam-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2278702510
+      track: 2405972370
+  source: https://senketsu.bandcamp.com/album/titan-steam-ep
+  with_links: []
+live: []
+members:
+- name: Melody Cronin
+  id: null
+  status: current
+  roles:
+  - vocals
+  - keyboards
+  years: null
+  also: []
+- name: Mark Simpson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Senketsu
+- label: Bandcamp
+  url: https://senketsu.bandcamp.com

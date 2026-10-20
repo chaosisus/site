@@ -1,0 +1,75 @@
+name: Brigitte sans Bardot
+slug: brigitte-sans-bardot
+aka: []
+genres:
+- screamo
+tags: []
+country: Russia
+country_code: RU
+city: Saratov
+region: Saratovskaya oblast'
+geo:
+  lat: 51.5405
+  lon: 45.9901
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: La Mort de Bardot (2013)'
+periods: null
+description: Russian screamo band from Saratov.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Brigitte+sans+Bardot/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b67efbf77a834508acaef527a8567c0f.jpg
+  width: 604
+  height: 402
+  page: https://www.last.fm/music/Brigitte+sans+Bardot
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://brigitte-sans-bardot.bandcamp.com
+releases:
+- title: Topograf! Zemlemer split
+  type: split
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1907155556_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brigitte-sans-bardot.bandcamp.com/album/brigitte-sans-bardot-topograf-zemlemer-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 393097947
+  source: https://brigitte-sans-bardot.bandcamp.com/album/brigitte-sans-bardot-topograf-zemlemer-split
+  with_links: []
+- title: La Mort de Bardot
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3715226366_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brigitte-sans-bardot.bandcamp.com/album/la-mort-de-bardot
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 317843403
+      track: 1751667213
+  source: https://brigitte-sans-bardot.bandcamp.com/album/la-mort-de-bardot
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Brigitte+sans+Bardot
+- label: Bandcamp
+  url: https://brigitte-sans-bardot.bandcamp.com

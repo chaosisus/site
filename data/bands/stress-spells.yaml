@@ -1,0 +1,215 @@
+name: Stress Spells
+slug: stress-spells
+aka:
+- stress spells
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: null
+region: New Jersey
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from New Jersey.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Stress+Spells/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0041983951_10.jpg
+  width: 1200
+  height: 800
+  page: https://stressspells.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://stressspells.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Who Put Bella In The Witch Elm
+  - Final Resting Pose
+  - Pyre
+  cover:
+    url: https://f4.bcbits.com/img/a1691842210_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stressspells.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3967144816
+      track: 2366397131
+  source: https://stressspells.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Who Put Bella In The Witch Elm
+    slug: who-put-bella-in-the-witch-elm
+  - name: Final Resting Pose
+    slug: null
+  - name: Pyre
+    slug: pyre
+- title: Hearts Never Tire
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0034618227_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stressspells.bandcamp.com/album/hearts-never-tire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 540395415
+      track: 2675323887
+  source: https://stressspells.bandcamp.com/album/hearts-never-tire
+  with_links: []
+live:
+- title: '[hate5six] Stress Spells - March 22, 2026'
+  url: https://www.youtube.com/watch?v=V3s3uCff-Xw
+  channel: hate5six
+  kind: full_set
+  year: 2026
+  seconds: 1302
+  views: 1573
+  embed:
+    type: youtube
+    video: V3s3uCff-Xw
+- title: STRESS SPELLS - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=_iwMMjHpPs0
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 1283
+  views: 135
+  embed:
+    type: youtube
+    video: _iwMMjHpPs0
+- title: STRESS SPELLS - Live From Dirty Dungarees (Columbus, OH) (10/08/2023)
+  url: https://www.youtube.com/watch?v=aiMwfq6q2Os
+  channel: Jaxx Traxx Productions
+  kind: full_set
+  year: 2023
+  seconds: 1213
+  views: 278
+  embed:
+    type: youtube
+    video: aiMwfq6q2Os
+- title: stress spells @ nj vs valhalla
+  url: https://www.youtube.com/watch?v=4JLM-KClDCw
+  channel: quartz morrigan
+  kind: full_set
+  year: 2023
+  seconds: 1260
+  views: 139
+  embed:
+    type: youtube
+    video: 4JLM-KClDCw
+- title: STRESS SPELLS (ASK A PUNK BROOKLYN 07/26/22)
+  url: https://www.youtube.com/watch?v=QiSSVTyZvJI
+  channel: W.R. Mainuddin
+  kind: full_set
+  year: 2022
+  seconds: 995
+  views: 74
+  embed:
+    type: youtube
+    video: QiSSVTyZvJI
+- title: Stress Spells - Live at Eyedrum Art & Music Gallery (Full Set) 03-25-2026
+  url: https://www.youtube.com/watch?v=mw6CBrez1bo
+  channel: Toxic Stoke Collective
+  kind: full_set
+  year: 2026
+  seconds: 1296
+  views: 11
+  embed:
+    type: youtube
+    video: mw6CBrez1bo
+members:
+- name: Adam Kaniper
+  id: discogs:4888533
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: DIM INTO DROSS
+    slug: dim-into-dross
+  - name: Disseriph
+    slug: null
+  - name: Insouciant
+    slug: null
+  - name: Hell Mary
+    slug: null
+  - name: Permanent Tension
+    slug: null
+  - name: Off Camber
+    slug: null
+  - name: Russell
+    slug: null
+  - name: Scary Stories
+    slug: null
+  - name: Bury Yourself
+    slug: null
+  - name: Entia
+    slug: null
+  - name: a break in the fence
+    slug: null
+  - name: Reynolds 853
+    slug: null
+- name: Jill Keats
+  id: discogs:6416465
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Inertia.
+    slug: null
+  - name: Ides
+    slug: null
+- name: Jack Carino
+  id: discogs:8271168
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Kevin Henson
+  id: discogs:8938885
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kissies
+    slug: kissies
+  - name: Inlet Terror
+    slug: null
+  - name: NaOCl
+    slug: null
+  - name: Raptureisdead!
+    slug: null
+connected:
+- name: DIM INTO DROSS
+  slug: dim-into-dross
+  via:
+  - Adam Kaniper
+- name: Kissies
+  slug: kissies
+  via:
+  - Kevin Henson
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Stress+Spells
+- label: Discogs
+  url: https://www.discogs.com/artist/15392124-Stress-Spells
+- label: Bandcamp
+  url: https://stressspells.bandcamp.com

@@ -1,0 +1,122 @@
+name: .HORSE FUNERAL.
+slug: horse-funeral
+aka:
+- .Horse Funeral.
+- Horse Funeral
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+- noise
+country: United States
+country_code: US
+city: Little Rock
+region: Arkansas
+geo:
+  lat: 34.7465
+  lon: -92.2896
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Trans sass-screamo band from Little Rock, AR.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/.HORSE+FUNERAL./+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d7a0a7b54150840079e3b17458230b35.jpg
+  width: 676
+  height: 903
+  page: https://www.last.fm/music/.HORSE+FUNERAL.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://horsefuneralplz.bandcamp.com
+releases:
+- title: Horse Funeral
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2801026506_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vamonosrecords.bandcamp.com/album/horse-funeral
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1724127647
+      track: 4178485002
+  source: https://vamonosrecords.bandcamp.com/album/horse-funeral
+  with_links: []
+live:
+- title: .HORSE FUNERAL. live at Riff HQ, Little Rock AR, 07/31/2026
+  url: https://www.youtube.com/watch?v=qnV0HmLXZbg
+  channel: Deathwarp
+  kind: full_set
+  year: 2026
+  seconds: 1500
+  views: 123
+  embed:
+    type: youtube
+    video: qnV0HmLXZbg
+- title: Horse Funeral LIVE @ Vino's Brewpub in Little Rock, Arkansas 09.17.2026
+  url: https://www.youtube.com/watch?v=FzBD0kQzzFQ
+  channel: Kurt Lunsford
+  kind: full_set
+  year: 2026
+  seconds: 893
+  views: 102
+  embed:
+    type: youtube
+    video: FzBD0kQzzFQ
+- title: .Horse Funeral. @ Riff HQ 7/31/26
+  url: https://www.youtube.com/watch?v=D6h253bR5K0
+  channel: The Hollow Project- An Arkansas Music Archive
+  kind: full_set
+  year: 2026
+  seconds: 1540
+  views: 79
+  embed:
+    type: youtube
+    video: D6h253bR5K0
+members:
+- name: Rachel Naomi Stoll
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Andy Burns
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Nelly Henry
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Natalie Wright
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/.HORSE+FUNERAL.
+- label: Bandcamp
+  url: https://horsefuneralplz.bandcamp.com

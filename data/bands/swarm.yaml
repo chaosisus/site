@@ -1,0 +1,116 @@
+name: SWARM
+slug: swarm
+aka:
+- Swarm
+- swarm
+genres:
+- screamo
+tags: []
+country: Indonesia
+country_code: ID
+city: Bandung
+region: null
+geo:
+  lat: -6.9222
+  lon: 107.6069
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Menyerbak Asap (2022)'
+periods: null
+description: Skramz/Powerviolence band from Bandung, Indonesia. Swarm's early release is EP titled "Menyerbak Asap" in May 2022 by Husted Records. SWARM is the most recent project from Gauth / GLARE, Aillis & Grief members. Delivering angst with a unique language (in Bahasa and in Sundanese sometimes…) and modern skramz sound. Promising one, when there are no similar band like they do in Indonesia, especially in Bandung hardcore punk scene.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Swarm/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0026966657_10.jpg
+  width: 1152
+  height: 1200
+  page: https://swarmscreamo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://swarmscreamo.bandcamp.com
+releases:
+- title: Menyerbak Asap
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3904025195_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hustedrecords.bandcamp.com/album/menyerbak-asap-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 191269484
+      track: 1971615533
+  source: https://hustedrecords.bandcamp.com/album/menyerbak-asap-ep
+  with_links: []
+live:
+- title: Swarm - "Pagi Ini Sewarna Dengan Api" (FULL CONCERT)
+  url: https://www.youtube.com/watch?v=TZxV5_cp7tU
+  channel: SWARM
+  kind: full_set
+  year: 2025
+  seconds: 2490
+  views: 3040
+  embed:
+    type: youtube
+    video: TZxV5_cp7tU
+members:
+- name: Moch Latif Prabowo
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Bimantara Septianto
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Muhammad Fikri Suryatama
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rafi Rahman
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Gauth
+    slug: gauth
+  - name: glare
+    slug: glare
+- name: Rifqy Adhitama
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Gauth
+  slug: gauth
+  via:
+  - Rafi Rahman
+- name: glare
+  slug: glare
+  via:
+  - Rafi Rahman
+sources:
+- label: Bandcamp
+  url: https://swarmscreamo.bandcamp.com

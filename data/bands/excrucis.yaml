@@ -1,0 +1,144 @@
+name: Excrucis
+slug: excrucis
+aka:
+- EXCRUCIS
+- excrucis
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: There are Collectivities that Devour Souls (2024)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0035578722_10.jpg
+  width: 1200
+  height: 674
+  page: https://excrucis.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://excrucis.bandcamp.com
+releases:
+- title: Excrucis
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0764929946_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/excrucis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3713134527
+      track: 3874467815
+  source: https://tombtreetapes.bandcamp.com/album/excrucis
+  with_links: []
+- title: There are Collectivities that Devour Souls
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2741607482_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/there-are-collectivities-that-devour-souls
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3201754459
+      track: 4201036119
+  source: https://zegemabeachrecords.bandcamp.com/album/there-are-collectivities-that-devour-souls
+  with_links: []
+live:
+- title: Excrucis (Ohmstead Session)
+  url: https://www.youtube.com/watch?v=MY9YQX0OFW8
+  channel: Puddle Splashers
+  kind: session
+  year: 2024
+  seconds: 542
+  views: 1195
+  embed:
+    type: youtube
+    video: MY9YQX0OFW8
+- title: excrucis @ Halfway House 7/15/23
+  url: https://www.youtube.com/watch?v=9TAGxzrtJFM
+  channel: Unity2000
+  kind: full_set
+  year: 2023
+  seconds: 1272
+  views: 486
+  embed:
+    type: youtube
+    video: 9TAGxzrtJFM
+- title: excrucis @ The Fallen Log 11/12/23
+  url: https://www.youtube.com/watch?v=K2xAK_l2xZg
+  channel: Unity2000
+  kind: full_set
+  year: 2023
+  seconds: 1290
+  views: 212
+  embed:
+    type: youtube
+    video: K2xAK_l2xZg
+members:
+- name: Michael Dunne
+  id: discogs:6114449
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Not For You
+    slug: null
+- name: Jackson Watkins
+  id: discogs:12271732
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dylan Jockel
+  id: discogs:13049703
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Mira Corpora
+    slug: mira-corpora
+- name: Linda Sherman
+  id: discogs:13049706
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Mira Corpora
+  slug: mira-corpora
+  via:
+  - Dylan Jockel
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Excrucis
+- label: Discogs
+  url: https://www.discogs.com/artist/13301892-Excrucis
+- label: Bandcamp
+  url: https://excrucis.bandcamp.com

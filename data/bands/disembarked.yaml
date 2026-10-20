@@ -1,0 +1,153 @@
+name: Disembarked
+slug: disembarked
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-rock
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Nothing''s Wrong Here (2014)'
+periods: null
+description: Screamo/post-rock band from Sweden.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Disembarked/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/835c33d820a749efae7e2ba6dd032da5.jpg
+  width: 800
+  height: 532
+  page: https://www.last.fm/music/Disembarked
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://disembarked.bandcamp.com
+releases:
+- title: Disembarked
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1278489501_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://disembarked.bandcamp.com/album/disembarked-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2175658465
+      track: 1760491755
+  source: https://disembarked.bandcamp.com/album/disembarked-ep
+  with_links: []
+- title: I Do Nothing But Regret The Fact That I Left
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0783238666_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk037-disembarked-i-do-nothing-but-regret-the-fact-that-i-left-7-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3315595865
+      track: 1331249814
+  source: https://dogknightsproductions.bandcamp.com/album/dk037-disembarked-i-do-nothing-but-regret-the-fact-that-i-left-7-ep
+  with_links: []
+- title: Nothing's Wrong Here
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3380338970_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk068-disembarked-nothings-wrong-here-12-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3432610365
+      track: 4292356950
+  source: https://dogknightsproductions.bandcamp.com/album/dk068-disembarked-nothings-wrong-here-12-lp
+  with_links: []
+live:
+- title: DISEMBARKED - fluff fest 2015
+  url: https://www.youtube.com/watch?v=5mGWsAnKJqc
+  channel: filil
+  kind: full_set
+  year: 2015
+  seconds: 1520
+  views: 1822
+  embed:
+    type: youtube
+    video: 5mGWsAnKJqc
+- title: Disembarked Live @ Aktivitetshuset Majorna Gothenburg 2012-12-08
+  url: https://www.youtube.com/watch?v=iO0NPBy-KKE
+  channel: Emil Svensson
+  kind: full_set
+  year: 2012
+  seconds: 1379
+  views: 1918
+  embed:
+    type: youtube
+    video: iO0NPBy-KKE
+members:
+- name: Pontus Goldberg
+  id: discogs:5202862
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Olle Molander
+  id: discogs:5202863
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Gustav Lundqvist Törne
+  id: discogs:5202864
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Johan Sundberg
+  id: discogs:5202865
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+- name: Pontus Figgé Carlsson
+  id: discogs:5202866
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Det är därför vi bygger städer
+  slug: det-ar-darfor-vi-bygger-stader
+  via:
+  - Johan Sundberg
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Disembarked
+- label: Discogs
+  url: https://www.discogs.com/artist/2982216-Disembarked
+- label: Bandcamp
+  url: https://disembarked.bandcamp.com

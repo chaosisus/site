@@ -1,0 +1,83 @@
+name: Brandy Melville
+slug: brandy-melville
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Rochester
+region: New York
+geo:
+  lat: 43.1548
+  lon: -77.6156
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://brandymelville.bandcamp.com
+releases:
+- title: Top Ten Hybrid Animals That Actually Exist
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3421992449_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brandymelville.bandcamp.com/album/top-ten-hybrid-animals-that-actually-exist
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 886128673
+      track: 250889859
+  source: https://brandymelville.bandcamp.com/album/top-ten-hybrid-animals-that-actually-exist
+  with_links: []
+live:
+- title: brandy melville live studio sessions - BTS, storytime, and haul
+  url: https://www.youtube.com/watch?v=Ih05PNkV4YQ
+  channel: Phia Moore
+  kind: session
+  year: 2025
+  seconds: 525
+  views: 125
+  embed:
+    type: youtube
+    video: Ih05PNkV4YQ
+members:
+- name: Harry Maddison
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sammy Willie
+  id: null
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: null
+  also: []
+- name: Ethan Finocchario
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Brandy+Melville
+- label: Bandcamp
+  url: https://brandymelville.bandcamp.com

@@ -1,0 +1,106 @@
+name: Nanachi
+slug: nanachi
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: EP (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/07a81d8624699de5b4d2dac3642e2e1c.jpg
+  width: 2692
+  height: 1807
+  page: https://www.last.fm/music/nanachi
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nanachiband.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1940135514_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nanachiband.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4039909236
+      track: 1227751646
+  source: https://nanachiband.bandcamp.com/album/ep
+  with_links: []
+live:
+- title: Nanachi. Live @Peak Sound 20.08.23
+  url: https://www.youtube.com/watch?v=R1cto4C7_ik
+  channel: Simple Thursday (Records)
+  kind: full_set
+  year: 2023
+  seconds: 1285
+  views: 429
+  embed:
+    type: youtube
+    video: R1cto4C7_ik
+- title: Nanachi. Live@Мотыга Йети. 30.09.23
+  url: https://www.youtube.com/watch?v=vwx8fUDJ07A
+  channel: Simple Thursday (Records)
+  kind: full_set
+  year: 2023
+  seconds: 1201
+  views: 300
+  embed:
+    type: youtube
+    video: vwx8fUDJ07A
+members:
+- name: Andrey P
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Andrey S
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Daria K
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Roman
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/nanachi
+- label: Bandcamp
+  url: https://nanachiband.bandcamp.com

@@ -1,0 +1,86 @@
+name: all that's left of you
+slug: all-that-s-left-of-you
+aka:
+- ALL THAT'S LEFT OF YOU
+- All That's Left Of You
+genres:
+- screamo
+tags:
+- noise
+- post-hardcore
+country: Australia
+country_code: AU
+city: Melbourne
+region: null
+geo:
+  lat: -37.814
+  lon: 144.9633
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo/post-hardcore band from Melbourne, Australia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/all+that%27s+left+of+you/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c598833bcf0a26acfcc6990e1e181852.jpg
+  width: 1000
+  height: 1336
+  page: https://www.last.fm/music/all+that%27s+left+of+you
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://allthatsleftofyou.bandcamp.com
+releases:
+- title: all that's left of you
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3550875479_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://descensionrecords.bandcamp.com/album/all-thats-left-of-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 440639975
+      track: 3394957647
+  source: https://descensionrecords.bandcamp.com/album/all-thats-left-of-you
+  with_links: []
+live: []
+members:
+- name: val
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: ben
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: caleb
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/all+that%27s+left+of+you
+- label: Discogs
+  url: https://www.discogs.com/artist/17934189-all-thats-left-of-you
+- label: Bandcamp
+  url: https://allthatsleftofyou.bandcamp.com

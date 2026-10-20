@@ -1,0 +1,166 @@
+name: My Lai
+slug: my-lai
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 1996
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1996
+  - 1999
+description: Erratic, violent and spastic post-hardcore band formed in 1996 in Chicago, IL. Named after a civilian massacre committed by the US Army during the Vietnam War. A 3 headed alternative rock band formed in 2010 from Ghent, Belgium. They combine a dominant rhythm section with schizofrenic guitars. Their music is a mixture of hard verses with poppy chorus spieced with a little bit of noise. Latest release is their EP "Vigilante"
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/My+Lai/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3bed42e266af4b162a54b44aabc03744.jpg
+  width: 600
+  height: 409
+  page: https://www.last.fm/music/My+Lai
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1562008-My-Lai-2
+releases:
+- title: demo
+  type: ep
+  year: 1996
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=mnv0sxkp-GU
+    platform: youtube
+    embed:
+      type: youtube
+      video: mnv0sxkp-GU
+  source: https://www.youtube.com/watch?v=mnv0sxkp-GU
+  with_links: []
+- title: Pony Soldier
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/MeHwW3FWzbM9ZBVjmvpg3OBgnlLKmWBMm4KiRAjN7YY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODY3/ODAtMTM1OTQzMDY3/MS03NTI5LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=ZO9QBwtU5RA
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZO9QBwtU5RA
+  source: https://www.discogs.com/master/3256969-My-Lai-2-Pony-Soldier
+  with_links: []
+- title: Learn... Forget... Re-Learn
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/EW8121wMWd2dY5wU0-cVVSRGr-gDZeu1S5wn8CElFK8/rs:fit/g:sm/q:90/h:245/w:245/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MDM2/NTYtMTM2NjczNTg1/NC05ODc1LmpwZWc.jpeg
+    width: 245
+    height: 245
+  listen:
+    url: https://www.youtube.com/watch?v=Un2QTQ_AG1U
+    platform: youtube
+    embed:
+      type: youtube
+      video: Un2QTQ_AG1U
+  source: https://www.discogs.com/master/548243-My-Lai-2-Learn-Forget-Re-Learn
+  with_links: []
+- title: My Lai
+  type: split
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/2HkiCDy1CNZM-clyLUsy4cyeUxMlQCeMVEOJuyWwGbY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjkw/MDEtMTY1NjUyNjM3/Mi0xNTcyLmpwZWc.jpeg
+    width: 594
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=FkI2plIQsCE
+    platform: youtube
+    embed:
+      type: youtube
+      video: FkI2plIQsCE
+  source: https://www.discogs.com/master/3255400-My-Lai-2-My-Lai
+  with_links: []
+live: []
+members:
+- name: Patrick Scott
+  id: discogs:448191
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: V.Reverse
+    slug: null
+  - name: Killsadie
+    slug: null
+  - name: 97-Shiki
+    slug: null
+  - name: Locks
+    slug: null
+  - name: Weather
+    slug: null
+- name: Pat Kenneally
+  id: discogs:517056
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Quatro
+    slug: null
+- name: Josh Elmore
+  id: discogs:590761
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: 7000 Dying Rats
+    slug: null
+  - name: Cattle Decapitation
+    slug: null
+- name: Zach Fiocca
+  id: discogs:1557909
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: 7000 Dying Rats
+    slug: null
+  - name: All Leather
+    slug: null
+- name: Brian Peterson
+  id: discogs:1557913
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: 7000 Dying Rats
+    slug: null
+  - name: Punjab
+    slug: null
+  - name: International Hoodwink
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/My+Lai
+- label: Discogs
+  url: https://www.discogs.com/artist/1562008-My-Lai-2

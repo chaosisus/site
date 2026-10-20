@@ -1,0 +1,215 @@
+name: Cabin Fire
+slug: cabin-fire
+aka: []
+genres:
+- screamo
+tags:
+- grind
+country: United States
+country_code: US
+city: Fresno
+region: California
+geo:
+  lat: 36.7477
+  lon: -119.7724
+formed: 2009
+formed_basis: source
+ended: 2017
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2017
+description: Cabin Fire was a two-piece screamo/grind band from Fresno, CA, that started in October 2009 and disbanded in January 2018.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cabin+Fire/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0006167839_10.jpg
+  width: 1200
+  height: 720
+  page: https://cabinfire.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://cabinfire.bandcamp.com
+releases:
+- title: Friday Night Patriarch
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0921657234_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cabinfire.bandcamp.com/album/friday-night-patriarch
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3361267195
+      track: 1520105723
+  source: https://cabinfire.bandcamp.com/album/friday-night-patriarch
+  with_links: []
+- title: Cathedrals of Information
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0159199663_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://driftwoodrecords.bandcamp.com/album/dwr41-cathedrals-of-information-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 446359266
+      track: 4109541999
+  source: https://driftwoodrecords.bandcamp.com/album/dwr41-cathedrals-of-information-2
+  with_links: []
+- title: Humid City
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2845412672_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://driftwoodrecords.bandcamp.com/album/dwr22-humid-city-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 267017151
+      track: 1677232410
+  source: https://driftwoodrecords.bandcamp.com/album/dwr22-humid-city-2
+  with_links: []
+- title: Things Are Worse Than Ever
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2380768356_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=kb2gH2x3iEM
+    platform: youtube
+    embed:
+      type: youtube
+      video: kb2gH2x3iEM
+  source: https://www.discogs.com/release/19177582-Cabin-Fire-Things-Are-Worse-Than-Ever
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Love Is A Black Widow
+  cover:
+    url: https://f4.bcbits.com/img/a0024052612_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cabinfire.bandcamp.com/album/split-w-love-is-a-black-widow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3649027766
+      track: 1866673553
+  source: https://cabinfire.bandcamp.com/album/split-w-love-is-a-black-widow
+  with_links:
+  - name: Love Is A Black Widow
+    slug: love-is-a-black-widow
+- title: Salt River
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1873492445_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cabinfire.bandcamp.com/album/salt-river
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1297260417
+      track: 462321787
+  source: https://cabinfire.bandcamp.com/album/salt-river
+  with_links: []
+- title: Make America Grind Again
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4064166686_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cabinfire.bandcamp.com/album/make-america-grind-again
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3222211787
+      track: 4146515527
+  source: https://cabinfire.bandcamp.com/album/make-america-grind-again
+  with_links: []
+live:
+- title: Cabin Fire live @ Fuck It Fest II (Fresno, CA)
+  url: https://www.youtube.com/watch?v=3rRq9RscEpQ
+  channel: theeferick
+  kind: full_set
+  year: 2013
+  seconds: 783
+  views: 736
+  embed:
+    type: youtube
+    video: 3rRq9RscEpQ
+- title: Cabin Fire LIVE - Full Set 11/15/12
+  url: https://www.youtube.com/watch?v=WHj2_VZB8sg
+  channel: Jacob Lee
+  kind: full_set
+  year: 2012
+  seconds: 1163
+  views: 130
+  embed:
+    type: youtube
+    video: WHj2_VZB8sg
+members:
+- name: Stephen Muir
+  id: discogs:7093515
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Elder Devil
+    slug: null
+- name: Ryan Urquidez
+  id: discogs:7801312
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: dontcryformeimalreadydead
+    slug: dontcryformeimalreadydead
+  - name: Midwest Moms
+    slug: null
+  - name: Sleeve
+    slug: null
+connected:
+- name: dontcryformeimalreadydead
+  slug: dontcryformeimalreadydead
+  via:
+  - Ryan Urquidez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cabin+Fire
+- label: Discogs
+  url: https://www.discogs.com/artist/4532825-Cabin-Fire
+- label: Bandcamp
+  url: https://cabinfire.bandcamp.com

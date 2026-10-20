@@ -1,0 +1,97 @@
+name: QATSI
+slug: qatsi
+aka:
+- Qatsi
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Засыпай (2021)'
+periods: null
+description: Screamo / Post Black Metal band from Saint Petersburg, Russia.
+description_source:
+  label: Last.fm, translated
+  url: https://www.last.fm/music/Qatsi/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0035305027_10.jpg
+  width: 1200
+  height: 902
+  page: https://qatsiband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://qatsiband.bandcamp.com
+releases:
+- title: Засыпай
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3092133340_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/--7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 504974587
+      track: 458583114
+  source: https://zegemabeachrecords.bandcamp.com/album/--7
+  with_links: []
+live:
+- title: QATSI @ Fish Fabrique Nouvelle [VR 3D, VR180, 08.09.2024]
+  url: https://www.youtube.com/watch?v=EaL_ntw07Qs
+  channel: VR 3D Russian Underground
+  kind: full_set
+  year: 2024
+  seconds: 1763
+  views: 205
+  embed:
+    type: youtube
+    video: EaL_ntw07Qs
+members:
+- name: Seva
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Egor
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ben
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Roma
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Qatsi
+- label: Discogs
+  url: https://www.discogs.com/artist/11580287-Qatsi
+- label: Bandcamp
+  url: https://qatsiband.bandcamp.com

@@ -1,0 +1,90 @@
+name: Same Old Pattern
+slug: same-old-pattern
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: S/T (2014)'
+periods: null
+description: An emotional rock five-piece from Stockholm. Started in the summer of 2013.
+description_source:
+  label: Bandcamp
+  url: https://sameoldpatternarelame.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e1da3a8aa47b4b2fcb42f6982722046a.jpg
+  width: 720
+  height: 480
+  page: https://www.last.fm/music/Same+Old+Pattern/+images/e1da3a8aa47b4b2fcb42f6982722046a
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sameoldpatternarelame.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0842428612_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sameoldpatternarelame.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2981215608
+      track: 981109904
+  source: https://sameoldpatternarelame.bandcamp.com/album/s-t
+  with_links: []
+live: []
+members:
+- name: Adrian
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Kevin
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Rasmus
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Oliver
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jonathan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Same+Old+Pattern
+- label: Bandcamp
+  url: https://sameoldpatternarelame.bandcamp.com

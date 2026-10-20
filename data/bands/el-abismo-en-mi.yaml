@@ -1,0 +1,73 @@
+name: El abismo en mí
+slug: el-abismo-en-mi
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Chile
+country_code: CL
+city: Linares
+region: null
+geo:
+  lat: -35.8467
+  lon: -71.5931
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo/Emo. Linares.
+description_source:
+  label: Bandcamp
+  url: https://elabismoenmi.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0038761260_10.jpg
+  width: 1200
+  height: 803
+  page: https://elabismoenmi.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://elabismoenmi.bandcamp.com
+releases:
+- title: Palabra-Esquirla
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0159422269_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elabismoenmi.bandcamp.com/album/palabra-esquirla
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1053779239
+      track: 2374827513
+  source: https://elabismoenmi.bandcamp.com/album/palabra-esquirla
+  with_links: []
+live: []
+members:
+- name: Felipe P
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Reinaldo C
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/El+Abismo+En+M%C3%AD
+- label: Bandcamp
+  url: https://elabismoenmi.bandcamp.com

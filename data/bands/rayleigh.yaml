@@ -1,0 +1,171 @@
+name: Rayleigh
+slug: rayleigh
+aka:
+- RAYLEIGH
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Edmonton
+region: Alberta
+geo:
+  lat: 53.5501
+  lon: -113.4687
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Last Word (2019)'
+periods: null
+description: Emotive hardcore band from Edmonton, Alberta.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Rayleigh/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0012603616_10.jpg
+  width: 540
+  height: 359
+  page: https://rayleigh.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://rayleigh.bandcamp.com
+releases:
+- title: Rayleigh
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1543330555_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/rayleigh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 492337968
+      track: 3278169865
+  source: https://zegemabeachrecords.bandcamp.com/album/rayleigh
+  with_links: []
+- title: If History
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2475382665_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/if-history
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3569567960
+      track: 4234103279
+  source: https://middlemanrecords.bandcamp.com/album/if-history
+  with_links: []
+- title: Last Word
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0530456357_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/last-word
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3333380696
+      track: 775291533
+  source: https://zegemabeachrecords.bandcamp.com/album/last-word
+  with_links: []
+live: []
+members:
+- name: Paul Maas
+  id: discogs:4342955
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Mahria
+    slug: mahria
+  - name: Watcher
+    slug: null
+- name: Cory Lewis
+  id: discogs:4618237
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Obroa-Skai
+    slug: obroa-skai
+- name: Isaac Horne
+  id: discogs:4618238
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Hemdale
+    slug: null
+  - name: Hyperemesis
+    slug: null
+  - name: Detroit
+    slug: null
+  - name: Horrendous Miscreation
+    slug: null
+  - name: Zakłócić
+    slug: null
+  - name: Sulfuric Cautery
+    slug: null
+  - name: Big Scary Guys
+    slug: null
+  - name: Orchiopexy
+    slug: null
+  - name: Raw Addict
+    slug: null
+  - name: Mankind's Devastation
+    slug: null
+  - name: Ethereal
+    slug: null
+  - name: Lurid Panacea
+    slug: null
+- name: Michael Wagner
+  id: discogs:8064692
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Mahria
+    slug: mahria
+  - name: Larch Park
+    slug: null
+connected:
+- name: Mahria
+  slug: mahria
+  via:
+  - MICHAEL WAGNER
+  - Paul Maas
+  - Michael Wagner
+- name: Obroa-Skai
+  slug: obroa-skai
+  via:
+  - Cory Lewis
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Rayleigh
+- label: Discogs
+  url: https://www.discogs.com/artist/2900714-Rayleigh
+- label: Bandcamp
+  url: https://rayleigh.bandcamp.com

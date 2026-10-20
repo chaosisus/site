@@ -1,0 +1,94 @@
+name: Boy Problems
+slug: boy-problems
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- mathy
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2007
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2007
+  - 2008
+description: boy problems was a band from philadelphia, pa.
+description_source:
+  label: Bandcamp
+  url: https://boyproblemsphilly.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/dd36372e8df54e02a0efe26c0b8c18b6.jpg
+  width: 500
+  height: 333
+  page: https://www.last.fm/music/Boy+Problems
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://boyproblemsphilly.bandcamp.com
+releases:
+- title: Ananujin
+  type: split
+  year: 2008
+  with:
+  - Lautrec
+  - The Reptilian
+  - Osceola
+  cover:
+    url: https://coverartarchive.org/release/ea44a014-aa26-4f69-9d15-259982c1a23a/35984234875-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=bKj08iGExPM
+    platform: youtube
+    embed:
+      type: youtube
+      video: bKj08iGExPM
+  source: https://musicbrainz.org/release-group/00ef8b3a-6633-4e9a-8549-12b80ea2b443
+  with_links:
+  - name: Lautrec
+    slug: null
+  - name: The Reptilian
+    slug: null
+  - name: Osceola
+    slug: null
+live: []
+members:
+- name: Hate Vacation
+  id: mb:b6daf640-3924-441d-a1b4-90ccacbbd410
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Boys & Sex
+    slug: null
+  - name: Snowing
+    slug: null
+  - name: Storm the Bastille
+    slug: null
+- name: Matthew Christopher Wirick
+  id: discogs:2349957
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Storm The Bastille
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/79db1552-9f1b-42fe-94a0-4b1c131e0fbb
+- label: Last.fm
+  url: https://www.last.fm/music/Boy+Problems
+- label: Discogs
+  url: https://www.discogs.com/artist/4062972-Boy-Problems-2
+- label: Bandcamp
+  url: https://boyproblemsphilly.bandcamp.com

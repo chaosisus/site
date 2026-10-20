@@ -1,0 +1,75 @@
+name: amuletodovazio
+slug: amuletodovazio
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Brazil
+country_code: BR
+city: Rio De Janeiro
+region: null
+geo:
+  lat: -22.9064
+  lon: -43.1822
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Última Liturgia (2024)'
+periods: null
+description: Emoviolence from Rio de Janeiro
+description_source:
+  label: Bandcamp
+  url: https://amuletodovazio.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0034897983_10.jpg
+  width: 959
+  height: 959
+  page: https://amuletodovazio.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://amuletodovazio.bandcamp.com
+releases:
+- title: Última Liturgia
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0398330495_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amuletodovazio.bandcamp.com/album/ltima-liturgia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 459646836
+      track: 3817557376
+  source: https://amuletodovazio.bandcamp.com/album/ltima-liturgia
+  with_links: []
+live: []
+members:
+- name: Larva Serrote
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Fanu
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/amuletodovazio
+- label: Bandcamp
+  url: https://amuletodovazio.bandcamp.com

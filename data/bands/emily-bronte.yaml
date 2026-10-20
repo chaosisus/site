@@ -1,0 +1,137 @@
+name: Emily!Brontë
+slug: emily-bronte
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Colombia
+country_code: CO
+city: Bogotá
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: sassy screamo post-hardcore 4-piece from Bogotá, Distrito Capital, Colombia
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Emily!Bront%C3%AB/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d843121758747749c0150e53cbad011e.jpg
+  width: 1980
+  height: 1824
+  page: https://www.last.fm/music/Emily!Bront%C3%AB
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://emilybronte.bandcamp.com
+releases:
+- title: ronda 8 cantos
+  type: split
+  year: 2025
+  with:
+  - Cielöscuro
+  - Escara
+  - Malenia
+  - Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+  - Impulso Feral
+  - Kattleya
+  - Nunca pasa nada
+  cover:
+    url: https://f4.bcbits.com/img/a4157596749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1057128619
+      track: 309791179
+  source: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+  with_links:
+  - name: Cielöscuro
+    slug: cieloscuro
+  - name: Escara
+    slug: escara
+  - name: Malenia
+    slug: malenia
+  - name: Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: Impulso Feral
+    slug: impulso-feral
+  - name: Kattleya
+    slug: kattleya
+  - name: Nunca pasa nada
+    slug: nunca-pasa-nada
+- title: Todo lo cómodo es una trampa.
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0579908878_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emilybronte.bandcamp.com/album/todo-lo-c-modo-es-una-trampa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3326410722
+      track: 2907091470
+  source: https://emilybronte.bandcamp.com/album/todo-lo-c-modo-es-una-trampa
+  with_links: []
+live:
+- title: Emily Bronte  - 08 feb 2025
+  url: https://www.youtube.com/watch?v=IaRAP36mISk
+  channel: Zorro89hc
+  kind: full_set
+  year: 2025
+  seconds: 1274
+  views: 327
+  embed:
+    type: youtube
+    video: IaRAP36mISk
+members:
+- name: Jean Valera
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Juan Quiñones
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Andres Diaz
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alejandro Rodriguez
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Emily!Bront%C3%AB
+- label: Discogs
+  url: https://www.discogs.com/artist/17143006-Emily!Brontë
+- label: Bandcamp
+  url: https://emilybronte.bandcamp.com

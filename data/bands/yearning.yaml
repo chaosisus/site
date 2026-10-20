@@ -1,0 +1,102 @@
+name: Yearning
+slug: yearning
+aka:
+- YEARNING
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: MMXXII (2022)'
+periods: null
+description: Yearning is an emoviolence band from Montréal, Quebec, Canada. Their album MMXXII was released on 30 January 2022 by the Canadian label No Funeral Records.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Yearning/+wiki
+photo:
+  url: https://i.discogs.com/ydZg7WsSEAmi_BXDg2z5KJOuUHxg-1yGD9w_Wuq35jw/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMDg5/OTQzLTE2NDk5NTk3/NDQtMjYxOC5qcGVn.jpeg
+  width: 600
+  height: 450
+  page: https://www.discogs.com/artist/11089943-Yearning-2
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://yearning.bandcamp.com
+releases:
+- title: MMXXII
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0745917094_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/lhl033-yearning-mmxxii-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2298460160
+      track: 786453448
+  source: https://dogknightsproductions.bandcamp.com/album/lhl033-yearning-mmxxii-ep
+  with_links: []
+live:
+- title: YEARNING Full Set (live at Button Factory, Kitchener 07/28/2022)
+  url: https://www.youtube.com/watch?v=nIYs_qLIepg
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2022
+  seconds: 759
+  views: 368
+  embed:
+    type: youtube
+    video: nIYs_qLIepg
+members:
+- name: Alexandre
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jérémie
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Nicolas
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Samuel
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d1a4fad3-30d0-48af-90e7-7550326cfa49
+- label: Discogs
+  url: https://www.discogs.com/artist/11089943-Yearning-2
+- label: Bandcamp
+  url: https://yearning.bandcamp.com

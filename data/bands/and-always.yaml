@@ -1,0 +1,102 @@
+name: And Always
+slug: and-always
+aka:
+- and always
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Canada
+country_code: CA
+city: Toronto
+region: Ontario
+geo:
+  lat: 43.7064
+  lon: -79.3986
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://andalways.bandcamp.com
+releases:
+- title: '...and always'
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0718615820_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://andalways.bandcamp.com/album/and-always
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2225537831
+      track: 3632269049
+  source: https://andalways.bandcamp.com/album/and-always
+  with_links: []
+- title: Feel Fine
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1200858303_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/feel-fine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3903111841
+      track: 983871531
+  source: https://nofuneralsound.bandcamp.com/album/feel-fine
+  with_links: []
+live: []
+members:
+- name: mark wilson
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: alex kolanko
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: egin kongoli
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Respire
+    slug: respire
+connected:
+- name: Respire
+  slug: respire
+  via:
+  - Egin Kongoli
+  - egin kongoli
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/and+always
+- label: Bandcamp
+  url: https://andalways.bandcamp.com

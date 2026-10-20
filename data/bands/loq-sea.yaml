@@ -1,0 +1,153 @@
+name: LOQ'SEA
+slug: loq-sea
+aka: []
+genres:
+- emoviolence
+tags:
+- emo
+country: Peru
+country_code: PE
+city: Lima
+region: null
+geo:
+  lat: -12.0432
+  lon: -77.0282
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: Peruvian band formed in the year 2022.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/LOQ%27SEA/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042344827_10.jpg
+  width: 1200
+  height: 801
+  page: https://loqsea.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://loqsea.bandcamp.com
+releases:
+- title: Solo para Poseros!
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2625300742_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loqsea.bandcamp.com/album/solo-para-poseros
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 941225618
+      track: 3473970599
+  source: https://loqsea.bandcamp.com/album/solo-para-poseros
+  with_links: []
+- title: LOQ'SEA
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2659092461_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loqsea.bandcamp.com/album/loqsea
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2861489044
+      track: 3524731627
+  source: https://loqsea.bandcamp.com/album/loqsea
+  with_links: []
+live:
+- title: Loq'sea @ Oveja Negra Bar (Lima, 25-03-23) ~Adiós Maldito Antisocial~
+  url: https://www.youtube.com/watch?v=R0sFeCr6L6c
+  channel: Renato Calderon
+  kind: full_set
+  year: 2023
+  seconds: 1171
+  views: 818
+  embed:
+    type: youtube
+    video: R0sFeCr6L6c
+- title: LOQ'SEA - 10 Años de "En el Hoyo" (Unión Central) 09/05/26
+  url: https://www.youtube.com/watch?v=f17rLF6Kcus
+  channel: Bitácora Sonora
+  kind: full_set
+  year: 2026
+  seconds: 1431
+  views: 304
+  embed:
+    type: youtube
+    video: f17rLF6Kcus
+- title: LOQ’SEA - Concierto completo en la jato de Braulio/ Masacre en la terraza
+  url: https://www.youtube.com/watch?v=fWN0disAMCg
+  channel: hecatombe
+  kind: full_set
+  year: 2023
+  seconds: 1651
+  views: 447
+  embed:
+    type: youtube
+    video: fWN0disAMCg
+members:
+- name: Kai Rosati
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Nicolás Castro
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Gerardo Castillo
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Italomar Heredia
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Edu Incio
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: rata
+  id: null
+  status: former
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/LOQ%27SEA
+- label: Bandcamp
+  url: https://loqsea.bandcamp.com

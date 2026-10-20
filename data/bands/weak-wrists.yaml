@@ -1,0 +1,105 @@
+name: Weak Wrists
+slug: weak-wrists
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Asheville
+region: North Carolina
+geo:
+  lat: 35.6009
+  lon: -82.554
+formed: 2014
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Weak Wrists (2016)'
+periods: null
+description: Weak Wrists is a five piece band from Asheville, North Carolina who formed in early 2014. Weak Wrists play a volatile and chaotic style of music that incorporates elements of hardcore, punk, crust, screamo, and emoviolence within their sound. Muisically, Weak Wrists can be loosely compared to bands such as Ampere, Orchid, Resurrectionists, Republic Of Dreams and other like-minded bands.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Weak+Wrists/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d65676ea1af3bd7c112f085b330ff572.jpg
+  width: 960
+  height: 638
+  page: https://www.last.fm/music/Weak+Wrists
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://weakwrists.bandcamp.com
+releases:
+- title: Weak Wrists
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0239923618_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/weak-wrists
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 871125942
+      track: 2528027615
+  source: https://ifbrecords.bandcamp.com/album/weak-wrists
+  with_links: []
+live:
+- title: Weak Wrists - 12/2/2016 - Live @ The Bunker, Raleigh NC [FULL SET]
+  url: https://www.youtube.com/watch?v=LTkBcMsnKx0
+  channel: To Live A Lie Records
+  kind: full_set
+  year: 2016
+  seconds: 1459
+  views: 343
+  embed:
+    type: youtube
+    video: LTkBcMsnKx0
+members:
+- name: Thomas Mims
+  id: discogs:1058715
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Serrate
+    slug: serrate
+  - name: Empty Ritual
+    slug: null
+  - name: Harsh Realm
+    slug: null
+- name: Adam Gross
+  id: discogs:3061956
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Forget Me.
+    slug: forget-me
+  - name: Muscle & Bone
+    slug: null
+connected:
+- name: Forget Me.
+  slug: forget-me
+  via:
+  - Adam Gross
+- name: Serrate
+  slug: serrate
+  via:
+  - Thomas Mims
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ac1754aa-a6b0-4b77-8a89-010ff4d07fcb
+- label: Last.fm
+  url: https://www.last.fm/music/Weak+Wrists
+- label: Discogs
+  url: https://www.discogs.com/artist/4905687-Weak-Wrists
+- label: Bandcamp
+  url: https://weakwrists.bandcamp.com

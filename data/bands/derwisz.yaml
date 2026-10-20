@@ -1,0 +1,101 @@
+name: Derwisz
+slug: derwisz
+aka:
+- derwisz
+genres:
+- screamo
+tags:
+- emo
+- crust
+country: Ukraine
+country_code: UA
+city: Khmelnytskyi
+region: null
+geo:
+  lat: 49.4183
+  lon: 26.9794
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Горизонт подій які не згадати (2024)'
+periods: null
+description: screamo\dark hardcore band, located in Khmelnytskyi city, midwest Ukraine.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Derwisz/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0036953244_10.jpg
+  width: 1200
+  height: 900
+  page: https://derwisz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://derwisz.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0734763686_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erythroleukoplakia.bandcamp.com/album/ep-2022
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 742770230
+      track: 2626374508
+  source: https://erythroleukoplakia.bandcamp.com/album/ep-2022
+  with_links: []
+- title: Горизонт подій які не згадати
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1138661883_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erythroleukoplakia.bandcamp.com/album/--139
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3399505061
+      track: 2476540754
+  source: https://erythroleukoplakia.bandcamp.com/album/--139
+  with_links: []
+live:
+- title: Derwisz - past stream from gig in More Music Club, Odesa, 09 04 23
+  url: https://www.youtube.com/watch?v=-rhBaGhjeGY
+  channel: Derwisz
+  kind: full_set
+  year: 2023
+  seconds: 2075
+  views: 173
+  embed:
+    type: youtube
+    video: -rhBaGhjeGY
+- title: Derwisz - нескінченний хаос/endless chaos (live Eskadron gigs 2023 vol. 2 Lviv)
+  url: https://www.youtube.com/watch?v=Aw4LJELyH30
+  channel: Derwisz
+  kind: live_song
+  year: 2023
+  seconds: 215
+  views: 380
+  embed:
+    type: youtube
+    video: Aw4LJELyH30
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Derwisz
+- label: Discogs
+  url: https://www.discogs.com/artist/15219372-Derwisz
+- label: Bandcamp
+  url: https://derwisz.bandcamp.com

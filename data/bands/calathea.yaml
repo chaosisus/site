@@ -1,0 +1,60 @@
+name: Calathea
+slug: calathea
+aka: []
+genres:
+- screamo
+tags: []
+country: Spain
+country_code: ES
+city: Galdakao
+region: null
+geo:
+  lat: 43.2307
+  lon: -2.8429
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Calathea is a post-hardcore band from Galdakao, Basque Country.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Calathea/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6e86d79c38092594598a3fe487759e0e.jpg
+  width: 1440
+  height: 1440
+  page: https://www.last.fm/music/Calathea/+images/6e86d79c38092594598a3fe487759e0e
+  credit: Last.fm user sebas_lp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://knr-calathea.bandcamp.com
+releases:
+- title: Flowers & Knives
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2272351212_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hombremontana.bandcamp.com/album/hm-049-flowers-knives
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2384674941
+      track: 4153031719
+  source: https://hombremontana.bandcamp.com/album/hm-049-flowers-knives
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15937584-Calathea-2
+- label: Bandcamp
+  url: https://knr-calathea.bandcamp.com

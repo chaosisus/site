@@ -1,0 +1,316 @@
+name: Gas Up Yr Hearse!
+slug: gas-up-yr-hearse
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- grind
+- emo
+country: United States
+country_code: US
+city: Bloomington
+region: Illinois
+geo:
+  lat: 40.4842
+  lon: -88.9937
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: Bloomington/Normal and Chicago, Illinois chaotic hardcore founded in November 2011.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Gas+Up+Yr+Hearse!/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0001722980_10.jpg
+  width: 960
+  height: 540
+  page: https://gasupyrhearse.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gasupyrhearse.bandcamp.com
+releases:
+- title: A Banner Year For the Sum of Our Losses
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4238534088_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gasupyrhearse.bandcamp.com/album/a-banner-year-for-the-sum-of-our-losses-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2229929106
+      track: 665556573
+  source: https://gasupyrhearse.bandcamp.com/album/a-banner-year-for-the-sum-of-our-losses-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a3288009855_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gasupyrhearse.bandcamp.com/album/coma-regalia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1002718454
+      track: 3865487154
+  source: https://gasupyrhearse.bandcamp.com/album/coma-regalia-split
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Fire Academy
+  cover:
+    url: https://f4.bcbits.com/img/a0980302561_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gasupyrhearse.bandcamp.com/album/fire-academy-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 617826643
+  source: https://gasupyrhearse.bandcamp.com/album/fire-academy-split
+  with_links:
+  - name: Fire Academy
+    slug: fire-academy
+- title: Sordid States Volume One
+  type: split
+  year: 2013
+  with:
+  - Coma Regalia
+  - Anodes
+  - Dessa Sons
+  - Acidic Tree
+  - The Story Changes
+  cover:
+    url: https://f4.bcbits.com/img/a0344310032_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gasupyrhearse.bandcamp.com/album/sordid-states-volume-one
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 453153485
+  source: https://gasupyrhearse.bandcamp.com/album/sordid-states-volume-one
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Anodes
+    slug: anodes
+  - name: Dessa Sons
+    slug: null
+  - name: Acidic Tree
+    slug: null
+  - name: The Story Changes
+    slug: null
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Iwakura
+  cover:
+    url: https://f4.bcbits.com/img/a1594058826_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gasupyrhearse.bandcamp.com/album/iwakura-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3424348931
+      track: 3251908771
+  source: https://gasupyrhearse.bandcamp.com/album/iwakura-split
+  with_links:
+  - name: Iwakura
+    slug: null
+live:
+- title: Gas Up Yr Hearse @ Wayne Manor, KZOO, MI 7/13/13
+  url: https://www.youtube.com/watch?v=vFQOq63vlsI
+  channel: Roddy Myagi
+  kind: full_set
+  year: 2013
+  seconds: 736
+  views: 305
+  embed:
+    type: youtube
+    video: vFQOq63vlsI
+members:
+- name: Pat Bright
+  id: discogs:2892654
+  status: current
+  roles:
+  - guitar
+  years: 2011–present
+  also:
+  - name: Short Stories About Their Distance
+    slug: null
+- name: Benjamin Kraco
+  id: discogs:3570446
+  status: current
+  roles:
+  - synthesizer
+  years: 2015–present
+  also:
+  - name: I'm Dead To Me
+    slug: null
+  - name: Deviated Septum
+    slug: null
+- name: Dylan Houpt
+  id: discogs:6252815
+  status: current
+  roles:
+  - drums
+  years: 2015–present
+  also:
+  - name: Anne Hero
+    slug: anne-hero
+  - name: Déraciné
+    slug: deracine
+  - name: The Cambodian Heat
+    slug: null
+  - name: Shrivel Up
+    slug: null
+- name: Kyle Rotta
+  id: discogs:7741194
+  status: current
+  roles:
+  - vocals
+  years: 2011–present
+  also:
+  - name: Votive
+    slug: votive
+- name: Lucero Aguirre
+  id: discogs:7741208
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Short Stories About Their Distance
+    slug: null
+- name: Thomas Carney
+  id: discogs:5503506
+  status: former
+  roles:
+  - bass
+  years: '2015'
+  also:
+  - name: Yusuke
+    slug: yusuke
+  - name: GOTHLIGHT
+    slug: gothlight
+  - name: Majorel
+    slug: majorel
+  - name: 60659-c
+    slug: 60659-c
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: I'm Dead To Me
+    slug: null
+- name: Johnny Darge
+  id: discogs:6698050
+  status: former
+  roles:
+  - drums
+  years: '2011'
+  also: []
+- name: Trent Weber
+  id: discogs:7741195
+  status: former
+  roles:
+  - bass
+  years: '2011'
+  also: []
+- name: Ryan Hill
+  id: discogs:7746125
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Yusuke
+    slug: yusuke
+  - name: Kelut
+    slug: kelut
+  - name: Short Stories About Their Distance
+    slug: null
+- name: Matt Smith
+  id: discogs:7746164
+  status: former
+  roles:
+  - bass
+  years: '2013'
+  also:
+  - name: Yusuke
+    slug: yusuke
+- name: Zachary Simmons
+  id: discogs:7746198
+  status: former
+  roles:
+  - drums
+  years: '2015'
+  also: []
+connected:
+- name: Yusuke
+  slug: yusuke
+  via:
+  - Ryan Hill
+  - Matt Smith
+  - Thomas Carney
+- name: 60659-c
+  slug: 60659-c
+  via:
+  - Thomas Carney
+- name: Anne Hero
+  slug: anne-hero
+  via:
+  - Dylan Houpt
+- name: Déraciné
+  slug: deracine
+  via:
+  - Dylan Houpt
+- name: GOTHLIGHT
+  slug: gothlight
+  via:
+  - Thomas Carney
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Thomas Carney
+- name: Kelut
+  slug: kelut
+  via:
+  - Ryan Hill
+- name: Majorel
+  slug: majorel
+  via:
+  - Thomas Carney
+- name: Votive
+  slug: votive
+  via:
+  - Kyle Rotta
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Gas+Up+Yr+Hearse!
+- label: Discogs
+  url: https://www.discogs.com/artist/3065960-Gas-Up-Yr-Hearse!
+- label: Bandcamp
+  url: https://gasupyrhearse.bandcamp.com

@@ -1,0 +1,163 @@
+name: The 244GL
+slug: the-244gl
+aka:
+- the 244GL
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Göttingen
+region: Niedersachsen
+geo:
+  lat: 51.5344
+  lon: 9.9323
+formed: 1999
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2015
+description: Hardcore band from Göttingen, Germany, Europe.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/the+244GL/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ba312d9d22ca48c8ad8f1b5270fce8be.jpg
+  width: 500
+  height: 335
+  page: https://www.last.fm/music/the+244GL
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1651416-The-244GL
+releases:
+- title: Donations Welcome
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/Bh-Fppu4V9wlsLPx1hgO9VqHsxmiVABeHaDNdfDEyYU/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDU4/MTYtMTc1Nzk3Njk3/NS03NTI4LmpwZWc.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=WI90QIVL1rc
+    platform: youtube
+    embed:
+      type: youtube
+      video: WI90QIVL1rc
+  source: https://www.discogs.com/master/317140-The-244GL-Donations-Welcome
+  with_links: []
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Zann
+  cover:
+    url: https://i.discogs.com/aXC8WYCQ-UmKJvNOIBBCPn4H3nGeUaoiIZ5DhYFDdkg/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTQ0/MzUtMTc2NDA4NzY4/OC0zMjI2LmpwZWc.jpeg
+    width: 600
+    height: 584
+  listen:
+    url: https://www.youtube.com/watch?v=3r9DZ8gatR8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3r9DZ8gatR8
+  source: https://www.discogs.com/release/2414435-Zann-The-244GL-Zann-The-244GL
+  with_links:
+  - name: Zann
+    slug: zann
+- title: Today We Become The Enemy
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/10Y-n5tgW4VDEbZwezTu66nMD80sMO10Tch-Ug1faRA/rs:fit/g:sm/q:90/h:318/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTA1/NTctMTI2MDkxNTY3/Ni5qcGVn.jpeg
+    width: 320
+    height: 318
+  listen:
+    url: https://www.youtube.com/watch?v=1Ika5gVgzmQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1Ika5gVgzmQ
+  source: https://www.discogs.com/master/1252539-The-244GL-Today-We-Become-The-Enemy
+  with_links: []
+live: []
+members:
+- name: Henner Henzler
+  id: discogs:855464
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Interstellar Nightmare
+    slug: null
+  - name: The Gothiefs
+    slug: null
+  - name: Lésions Graves
+    slug: null
+- name: Hanna Bruchmüller
+  id: discogs:1651418
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mark Schröder
+  id: discogs:1651419
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Asmodinas Leichenhaus
+    slug: null
+  - name: Mehr Wut
+    slug: null
+  - name: Lésions Graves
+    slug: null
+- name: Benjamin Krasemann
+  id: discogs:1651420
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Trainwreck
+    slug: trainwreck
+  - name: I Not Dance
+    slug: null
+  - name: Glasses
+    slug: null
+  - name: Six Year Plan
+    slug: null
+  - name: Wire Love
+    slug: null
+- name: Sebastian Weist
+  id: discogs:3111846
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Fabian Finke
+  id: discogs:3112337
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Trainwreck
+  slug: trainwreck
+  via:
+  - Benjamin Krasemann
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/the+244GL
+- label: Discogs
+  url: https://www.discogs.com/artist/1651416-The-244GL

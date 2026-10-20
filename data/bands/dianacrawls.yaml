@@ -1,0 +1,190 @@
+name: dianacrawls
+slug: dianacrawls
+aka:
+- DIANACRAWLS
+- Diana Crawls
+- Dianacrawls
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: dianacrawls is a Montréal based funk-violence band
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6688441-dianacrawls
+photo:
+  url: https://f4.bcbits.com/img/0031740385_10.jpg
+  width: 1170
+  height: 877
+  page: https://dianacrawls.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dianacrawls.bandcamp.com
+releases:
+- title: Sporadic Defenestration
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0022358168_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/sporadic-defenestration
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1169338729
+      track: 1705391281
+  source: https://nofuneralsound.bandcamp.com/album/sporadic-defenestration
+  with_links: []
+- title: Hymnes Aux Désarrois De La Peau
+  type: split
+  year: 2019
+  with:
+  - Frail Body
+  - Infant Island
+  - Massa Nera
+  cover:
+    url: https://f4.bcbits.com/img/a0194916260_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afond-dcale.bandcamp.com/album/afc-17-hymnes-aux-d-sarrois-de-la-peau
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1386893171
+      track: 662475966
+  source: https://afond-dcale.bandcamp.com/album/afc-17-hymnes-aux-d-sarrois-de-la-peau
+  with_links:
+  - name: Frail Body
+    slug: frail-body
+  - name: Infant Island
+    slug: infant-island
+  - name: Massa Nera
+    slug: massa-nera
+- title: A Glitter Manifesto
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3471256550_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/a-glitter-manifesto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3270273689
+      track: 58742407
+  source: https://nofuneralsound.bandcamp.com/album/a-glitter-manifesto
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Botfly
+  cover:
+    url: https://f4.bcbits.com/img/a4034437241_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dianacrawls.bandcamp.com/album/split-w-botfly
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 677980651
+      track: 896013650
+  source: https://dianacrawls.bandcamp.com/album/split-w-botfly
+  with_links:
+  - name: Botfly
+    slug: null
+- title: Both Indistinct
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1303579068_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dianacrawls.bandcamp.com/album/both-indistinct
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1357429934
+      track: 566775862
+  source: https://dianacrawls.bandcamp.com/album/both-indistinct
+  with_links: []
+live:
+- title: DIANACRAWLS - New Friends Fest 2019
+  url: https://www.youtube.com/watch?v=ZqVPletC7S0
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2019
+  seconds: 1188
+  views: 1807
+  embed:
+    type: youtube
+    video: ZqVPletC7S0
+- title: DIANACRAWLS - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=zrUDyMzxXXU
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1400
+  views: 317
+  embed:
+    type: youtube
+    video: zrUDyMzxXXU
+- title: Dianacrawls - live at l'achoppe 22 april 2023
+  url: https://www.youtube.com/watch?v=DB7wIOcF0EU
+  channel: Clc))) Noise
+  kind: full_set
+  year: 2023
+  seconds: 1493
+  views: 92
+  embed:
+    type: youtube
+    video: DB7wIOcF0EU
+members:
+- name: Doro Samson-Valdez
+  id: discogs:16442011
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Marée Noire
+    slug: maree-noire
+  - name: Glint
+    slug: null
+  - name: One Track Mind
+    slug: null
+connected:
+- name: Marée Noire
+  slug: maree-noire
+  via:
+  - Doro Samson-Valdez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/DIANACRAWLS
+- label: Discogs
+  url: https://www.discogs.com/artist/6688441-dianacrawls
+- label: Bandcamp
+  url: https://dianacrawls.bandcamp.com

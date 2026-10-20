@@ -1,0 +1,202 @@
+name: Takaru
+slug: takaru
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: San Francisco
+region: California
+geo:
+  lat: 37.7749
+  lon: -122.4194
+formed: 2002
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2005
+description: Takaru was a political hardcore band from the San Francisco area of California. The band was know for heavy and ferocious hardcore coupled with a sharp intellect.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Takaru/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8b2c98107539488aa704b6a6bd780f4e.jpg
+  width: 750
+  height: 500
+  page: https://www.last.fm/music/Takaru
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1272236
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - A Light in the Attic
+  cover:
+    url: https://coverartarchive.org/release/522ae89e-ffbb-48de-b5f7-05f894a8d93d/42591384490-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=k3doctUzjRM
+    platform: youtube
+    embed:
+      type: youtube
+      video: k3doctUzjRM
+  source: https://musicbrainz.org/release-group/60d5532b-5b04-3892-bd0d-805ff2eb958a
+  with_links:
+  - name: A Light in the Attic
+    slug: null
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - The Assistant
+  - This Ship Will Sink
+  cover:
+    url: https://i.discogs.com/12O5uRwN0-gejtznH97OwdrMw7pxq07Q_ymAppY9bb8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDU5/MTUtMTI3ODUwMDE0/OS5qcGVn.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=iX44pymO918
+    platform: youtube
+    embed:
+      type: youtube
+      video: iX44pymO918
+  source: https://musicbrainz.org/release-group/f3d823b0-8c94-3bad-b929-0a35ddb783cc
+  with_links:
+  - name: The Assistant
+    slug: the-assistant
+  - name: This Ship Will Sink
+    slug: this-ship-will-sink
+- title: There Can Be Only None
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/322cdad6-be22-441b-8a75-94a8fca1efb2/44532215414-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=8DyMT35ep9M
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8DyMT35ep9M
+  source: https://musicbrainz.org/release-group/37cf9b85-2007-3bbb-939b-8f7b8f72cd02
+  with_links: []
+- title: Takaru
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/7NEMBNruF4SS0QL4etTw1fD_sovfB9Knmw6ttj5HrQg/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjU4/MjAtMTI0NjQyOTg0/My5qcGVn.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kzoAkBocc5ijDDBWeqTJOoE49trBDDWyk
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kzoAkBocc5ijDDBWeqTJOoE49trBDDWyk
+  source: https://musicbrainz.org/release-group/3b7e3bfa-c670-42bf-8ae7-4075070b7af6
+  with_links: []
+live: []
+members:
+- name: Seth Baab
+  id: discogs:1599561
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Funeral Diner
+    slug: funeral-diner
+  - name: Pills
+    slug: null
+  - name: Stirling Says
+    slug: null
+  - name: Lacrima
+    slug: null
+- name: Sean Andrews
+  id: discogs:205986
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: A Days Refrain
+    slug: a-days-refrain
+  - name: Vacant Position
+    slug: vacant-position
+  - name: lorrrel
+    slug: lorrrel
+  - name: No Dice
+    slug: null
+  - name: Burial Year
+    slug: null
+  - name: Tasharah
+    slug: null
+- name: Duwayne Andersen
+  id: discogs:1310077
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Ruhaeda
+    slug: ruhaeda
+  - name: No Dice
+    slug: null
+  - name: Burial Year
+    slug: null
+- name: Josh Stein
+  id: discogs:2201912
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Brandon Fonst
+  id: discogs:2201913
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: A Days Refrain
+  slug: a-days-refrain
+  via:
+  - Sean Andrews
+- name: Funeral Diner
+  slug: funeral-diner
+  via:
+  - Seth Baab
+- name: lorrrel
+  slug: lorrrel
+  via:
+  - Sean Andrews
+- name: Ruhaeda
+  slug: ruhaeda
+  via:
+  - Duwayne Andersen
+- name: Vacant Position
+  slug: vacant-position
+  via:
+  - Sean Andrews
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ddb9462f-c93a-4ebf-a0ef-adefff7b74d7
+- label: Last.fm
+  url: https://www.last.fm/music/Takaru
+- label: Discogs
+  url: https://www.discogs.com/artist/1272236-Takaru

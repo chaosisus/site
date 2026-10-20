@@ -1,0 +1,72 @@
+name: Litha
+slug: litha
+aka: []
+genres:
+- screamo
+tags:
+- blackened
+country: Czechia
+country_code: CZ
+city: Děčín
+region: null
+geo:
+  lat: 50.7822
+  lon: 14.2148
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Jizvy v srdci (2024)'
+periods: null
+description: Czech emocore band
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/0d80d2d6-101e-4f67-8481-c5911661506e
+photo: null
+links:
+- label: bandcamp
+  url: https://litha1.bandcamp.com
+releases:
+- title: Litha
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1749548970_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://litha1.bandcamp.com/album/litha
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2622457135
+      track: 795393551
+  source: https://litha1.bandcamp.com/album/litha
+  with_links: []
+- title: Jizvy v srdci
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0229778273_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://litha1.bandcamp.com/album/jizvy-v-srdci
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 596770354
+      track: 3128149388
+  source: https://litha1.bandcamp.com/album/jizvy-v-srdci
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/0d80d2d6-101e-4f67-8481-c5911661506e
+- label: Bandcamp
+  url: https://litha1.bandcamp.com

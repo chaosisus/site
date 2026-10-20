@@ -1,0 +1,436 @@
+name: Ampere
+slug: ampere
+aka:
+- AMPERE
+- ampere
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Amherst
+region: Massachusetts
+geo:
+  lat: 42.3672
+  lon: -72.5185
+formed: 2002
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2002
+  - null
+description: Ampere is an American hardcore punk band from Amherst, Massachusetts known for their short but extremely loud and intense live shows. The band has put the importance of DIY punk ethics at the forefront of their lyrics and are known for the particular attention they bring to their vegan principles.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Ampere_%28band%29
+photo:
+  url: https://i.discogs.com/RDw0grYHm2nUG25jWo7TKwjb091XiuGgVgHfs7v7-Z4/rs:fit/g:sm/q:90/h:300/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY4MjU2/Ni0xMzc4MjU4NTEw/LTc1NTMuanBlZw.jpeg
+  width: 449
+  height: 300
+  page: https://www.discogs.com/artist/682566-Ampere-3
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://ampere.bandcamp.com
+releases:
+- title: Ampere
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/4evJTL2V3v_yc4mlakAl1RlefdSMusKrtI55lJ5qS6s/rs:fit/g:sm/q:90/h:600/w:377/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODE2/MjYtMTY3NDU2MzM1/Mi0xMDc0LmpwZWc.jpeg
+    width: 377
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=AgR9XhWPKj4
+    platform: youtube
+    embed:
+      type: youtube
+      video: AgR9XhWPKj4
+  source: https://www.discogs.com/master/611505-Ampere-3-Ampere
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Wolves
+  cover:
+    url: https://coverartarchive.org/release/9bbd917e-4229-4c59-a8bc-23c3be3a417d/41018751231-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=RBKhFDQcae8
+    platform: youtube
+    embed:
+      type: youtube
+      video: RBKhFDQcae8
+  source: https://musicbrainz.org/release-group/1d41ac81-5594-4350-bce5-574b33b80989
+  with_links:
+  - name: Wolves
+    slug: wolves
+- title: All Our Tomorrows End Today
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1062940594_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ampere.bandcamp.com/album/all-our-tomorrows-end-today
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1650664424
+      track: 787230635
+  source: https://ampere.bandcamp.com/album/all-our-tomorrows-end-today
+  with_links: []
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Welcome the Plague Year
+  cover:
+    url: https://coverartarchive.org/release/e8b9b156-e359-4874-b09f-24d3eb316a84/42591387366-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=8bQxjmTpTg4,Lz0kdIok5c4,UHTqyWXfaZ4
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8bQxjmTpTg4
+      videos:
+      - 8bQxjmTpTg4
+      - Lz0kdIok5c4
+      - UHTqyWXfaZ4
+  source: https://musicbrainz.org/release-group/5ef7c7b6-059b-364f-a259-7eb0923bbaa3
+  with_links:
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Sinaloa
+  cover:
+    url: https://f4.bcbits.com/img/a0185733631_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ampere.bandcamp.com/album/split-lp-with-sinaloa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1160426509
+      track: 1394090230
+  source: https://ampere.bandcamp.com/album/split-lp-with-sinaloa
+  with_links:
+  - name: Sinaloa
+    slug: null
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Das Oath
+  cover:
+    url: https://coverartarchive.org/release/9fa47e6c-e8d8-46cc-b4e8-ca69952f1e7e/13174564122-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=8KnRNAJCfSk
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8KnRNAJCfSk
+  source: https://musicbrainz.org/release-group/3ff675af-0231-3371-a0ef-00a58c152524
+  with_links:
+  - name: Das Oath
+    slug: null
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Daïtro
+  cover:
+    url: https://coverartarchive.org/release/570e5a1e-f96f-4f33-ba10-43880e5191d2/3159890412-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=-o1NAC_e_rc
+    platform: youtube
+    embed:
+      type: youtube
+      video: -o1NAC_e_rc
+  source: https://musicbrainz.org/release-group/a8faf373-4b44-4143-afb4-e4b20b2d4467
+  with_links:
+  - name: Daïtro
+    slug: daitro
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Funeral Diner
+  cover:
+    url: https://coverartarchive.org/release/69364699-c738-4d5e-8fcf-aecbb2cdb3b0/43255853121-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=Yf5WBw5LBAc
+    platform: youtube
+    embed:
+      type: youtube
+      video: Yf5WBw5LBAc
+  source: https://musicbrainz.org/release-group/b31a007f-0786-40d6-80bd-0f6251f9b7db
+  with_links:
+  - name: Funeral Diner
+    slug: funeral-diner
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Ringers
+  cover:
+    url: https://coverartarchive.org/release/5f94f3fd-3195-42b1-a150-c5eeacd30464/43535626243-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=gMLKy0QizCE
+    platform: youtube
+    embed:
+      type: youtube
+      video: gMLKy0QizCE
+  source: https://musicbrainz.org/release-group/cfb4c85f-6989-3cb6-81f5-705064fb02f7
+  with_links:
+  - name: Ringers
+    slug: null
+- title: Like Shadows
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1512177999_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://noidearecords.bandcamp.com/album/like-shadows
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3816504039
+      track: 3433106235
+  source: https://noidearecords.bandcamp.com/album/like-shadows
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Raein
+  cover:
+    url: https://coverartarchive.org/release/ad3e77d9-1228-4d56-bbea-8c445ff74401/33343184032-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=SEunWZsGND4
+    platform: youtube
+    embed:
+      type: youtube
+      video: SEunWZsGND4
+  source: https://musicbrainz.org/release-group/23b6fa50-7317-40ae-a3de-032c057b4474
+  with_links:
+  - name: Raein
+    slug: raein
+live:
+- title: '[hate5six] Ampere - October 22, 2006'
+  url: https://www.youtube.com/watch?v=xJEgLybpmdo
+  channel: hate5six
+  kind: full_set
+  year: 2006
+  seconds: 871
+  views: 1825
+  embed:
+    type: youtube
+    video: xJEgLybpmdo
+- title: Ampere - 11/04/2011 - Democracy Center - Cambridge, MA (live, full set)
+  url: https://www.youtube.com/watch?v=fZiCIajDkv8
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2011
+  seconds: 962
+  views: 843
+  embed:
+    type: youtube
+    video: fZiCIajDkv8
+- title: Ampere - 07/16/2011 - Wacky Kastle - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=S__O0-qulNg
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2011
+  seconds: 883
+  views: 202
+  embed:
+    type: youtube
+    video: S__O0-qulNg
+- title: Ampere live at Fest 10 Full Set
+  url: https://www.youtube.com/watch?v=orC5o2OJ69I
+  channel: SFLHC
+  kind: full_set
+  year: 2011
+  seconds: 1028
+  views: 11261
+  embed:
+    type: youtube
+    video: orC5o2OJ69I
+- title: Ampere live at 538 Johnson on November 4, 2006
+  url: https://www.youtube.com/watch?v=qvhlZPEBTLA
+  channel: unARTigNYC
+  kind: full_set
+  year: 2006
+  seconds: 1012
+  views: 4795
+  embed:
+    type: youtube
+    video: qvhlZPEBTLA
+- title: Ampere - Amherst, MA - Full Set
+  url: https://www.youtube.com/watch?v=cazaAhhl3Dw
+  channel: Eagle MW
+  kind: full_set
+  year: 2006
+  seconds: 835
+  views: 1338
+  embed:
+    type: youtube
+    video: cazaAhhl3Dw
+members:
+- name: Will Killingsworth
+  id: discogs:495765
+  status: current
+  roles:
+  - guitar
+  years: 2002–present
+  also:
+  - name: Orchid
+    slug: orchid
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Laceration
+    slug: null
+  - name: Vaccine
+    slug: null
+  - name: Bucket Full Of Teeth
+    slug: null
+  - name: Failures
+    slug: null
+  - name: The Toll
+    slug: null
+  - name: Complaints
+    slug: null
+  - name: No Faith
+    slug: null
+  - name: Won't Belong
+    slug: null
+  - name: Longings
+    slug: null
+  - name: Demonbrother
+    slug: null
+- name: Meghan Minior
+  id: discogs:1332033
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Relics
+    slug: relics
+  - name: Foreign Objects
+    slug: null
+  - name: Death Evocation
+    slug: null
+  - name: Won't Belong
+    slug: null
+  - name: Siamese Twins
+    slug: null
+  - name: Longings
+    slug: null
+  - name: Succumb
+    slug: null
+  - name: Corrode
+    slug: null
+  - name: Intellectual Properties
+    slug: null
+- name: Stephen Pierce
+  id: discogs:1332029
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Montcalm
+    slug: montcalm
+  - name: The Last Forty Seconds
+    slug: the-last-forty-seconds
+  - name: Aerosols
+    slug: null
+  - name: Kindling
+    slug: null
+  - name: Gold Dust
+    slug: null
+- name: Andy Skelly
+  id: discogs:1332032
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Wolves
+    slug: wolves
+  - name: The Last Forty Seconds
+    slug: the-last-forty-seconds
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Landing
+    slug: null
+  - name: Dweller On The Threshold
+    slug: null
+  - name: Kindling
+    slug: null
+connected:
+- name: Ritual Mess
+  slug: ritual-mess
+  via:
+  - Will Killingsworth
+  - Andy Skelly
+- name: The Last Forty Seconds
+  slug: the-last-forty-seconds
+  via:
+  - Stephen Pierce
+  - Andy Skelly
+- name: Montcalm
+  slug: montcalm
+  via:
+  - Stephen Pierce
+- name: Orchid
+  slug: orchid
+  via:
+  - Will Killingsworth
+- name: Relics
+  slug: relics
+  via:
+  - Meghan Minior
+- name: Wolves
+  slug: wolves
+  via:
+  - Andy Skelly
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ed515f45-843f-48c4-8dc4-f351863ca38e
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Ampere_%28band%29
+- label: Discogs
+  url: https://www.discogs.com/artist/682566-Ampere-3
+- label: Bandcamp
+  url: https://ampere.bandcamp.com

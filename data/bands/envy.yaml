@@ -1,0 +1,644 @@
+name: Envy
+slug: envy
+aka:
+- EnVy
+- envy
+genres:
+- screamo
+- emo
+tags:
+- post-rock
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 1992
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1992
+  - null
+description: Envy is a Japanese rock band formed in Tokyo, in 1992. They are signed to Rock Action Records in Europe and Temporary Residence Limited in North America, though originally they worked with Level Plane Records. Initially influential in the post-hardcore and screamo scenes, Envy soon began to employ elements of post-rock in their work as well.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Envy_%28band%29
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Envy_hk_2011.jpg
+  width: 1200
+  height: 1800
+  page: https://commons.wikimedia.org/wiki/File:Envy_hk_2011.jpg
+  credit: Tommy Au
+  license: CC BY 3.0
+links:
+- label: official site
+  url: http://www.sonzairecords.com/envy.html
+- label: bandcamp
+  url: https://envy.bandcamp.com
+releases:
+- title: Breathing and dying in this place…
+  type: lp
+  year: 1996
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2866829221_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/breathing-and-dying-in-this-place
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3168264434
+      track: 144205048
+  source: https://envy.bandcamp.com/album/breathing-and-dying-in-this-place
+  with_links: []
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Endeavor
+  cover:
+    url: https://coverartarchive.org/release/17d1da8f-b648-4184-94aa-32de8300c604/11794232672-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=Y-AuVjf6_Vs
+    platform: youtube
+    embed:
+      type: youtube
+      video: Y-AuVjf6_Vs
+  source: https://musicbrainz.org/release-group/3cf325ee-0f78-4b63-a28c-29867f71e923
+  with_links:
+  - name: Endeavor
+    slug: null
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Sixpence
+  cover:
+    url: https://i.discogs.com/GtP9tiLOdWRjgkGWQu9N2Hree4jy5muxU2O4g4Nx0r8/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTg3/OTQtMTYwNTQ0NDk2/OC0yNDU4LmpwZWc.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=3x9TFDfeIcc
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3x9TFDfeIcc
+  source: https://musicbrainz.org/release-group/3a2dd8b3-ac50-4633-83e4-82cfcede9b2f
+  with_links:
+  - name: Sixpence
+    slug: sixpence
+- title: From here to eternity
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3112340498_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/from-here-to-eternity
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1496975774
+      track: 2535923783
+  source: https://envy.bandcamp.com/album/from-here-to-eternity
+  with_links: []
+- title: Angel’s curse whispered in the edge of despair
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0051240345_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/angel-s-curse-whispered-in-the-edge-of-despair
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3091964726
+      track: 252683452
+  source: https://envy.bandcamp.com/album/angel-s-curse-whispered-in-the-edge-of-despair
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - This Machine Kills
+  cover:
+    url: https://i.discogs.com/99LhVd6n3Tt2eFciAJdK5teZ7jSbCGnXFhqxruT3ics/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODQz/MTAtMTI1MDA1OTU3/MS5qcGVn.jpeg
+    width: 592
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=ihSP7AkJYGk,cjQDZtBleUY
+    platform: youtube
+    embed:
+      type: youtube
+      video: ihSP7AkJYGk
+      videos:
+      - ihSP7AkJYGk
+      - cjQDZtBleUY
+  source: https://musicbrainz.org/release-group/b7f4b131-03f3-4c2d-89f9-4b5d27110227
+  with_links:
+  - name: This Machine Kills
+    slug: null
+- title: Burning Out the Memories
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/47ecf278-4a52-4c5b-bf12-39eea3ff3b28/8443861496-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=E9mIplIk1F8
+    platform: youtube
+    embed:
+      type: youtube
+      video: E9mIplIk1F8
+  source: https://musicbrainz.org/release-group/c6c9e0db-983a-3dc5-b65e-a19303474e81
+  with_links: []
+- title: The Eyes of Final Proof
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/3c5e4a71-e709-4b4a-8605-d3d15144e589/20632481879-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=2kQjS2SN9cE
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2kQjS2SN9cE
+  source: https://musicbrainz.org/release-group/de039914-d794-32e8-a4a1-ab80241dec22
+  with_links: []
+- title: The Eyes of Single Eared Prophet
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3628842113_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/the-eyes-of-a-single-eared-prophet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1277965722
+      track: 2722215462
+  source: https://envy.bandcamp.com/album/the-eyes-of-a-single-eared-prophet
+  with_links: []
+- title: All The Footprints You've Ever Left And The Fear Expecting Ahead
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1667198213_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/all-the-footprints-youve-ever-left-and-the-fear-expecting-ahead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2367270105
+      track: 1606041565
+  source: https://envy.bandcamp.com/album/all-the-footprints-youve-ever-left-and-the-fear-expecting-ahead
+  with_links: []
+- title: Our Dreams Walking Their Way
+  type: split
+  year: 2002
+  with:
+  - Iscariote
+  cover:
+    url: https://coverartarchive.org/release/044ecd3b-03b8-4458-9371-27557de1fe22/13228006027-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=7a8aNTuix80
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7a8aNTuix80
+  source: https://musicbrainz.org/release-group/17f852ed-80c8-37fe-b612-4d0c091916a7
+  with_links:
+  - name: Iscariote
+    slug: null
+- title: A Dead Sinking Story
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2653959174_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/a-dead-sinking-story
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2644120291
+      track: 1254082468
+  source: https://envy.bandcamp.com/album/a-dead-sinking-story
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Yaphet Kotto
+  - This Machine Kills
+  cover:
+    url: https://coverartarchive.org/release/25e80d79-3d83-449c-9b04-9fc31c037184/43276357306-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=xjKv9X3tMRY
+    platform: youtube
+    embed:
+      type: youtube
+      video: xjKv9X3tMRY
+  source: https://musicbrainz.org/release-group/80849210-8af9-36cb-8729-3855ccb06f35
+  with_links:
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: This Machine Kills
+    slug: null
+- title: Insomniac Doze
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1333587907_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/insomniac-doze-anniversary-edition
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3926338518
+      track: 907707304
+  source: https://envy.bandcamp.com/album/insomniac-doze-anniversary-edition
+  with_links: []
+- title: Abyssal
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0842112152_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/abyssal
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 862729377
+      track: 4076648152
+  source: https://envy.bandcamp.com/album/abyssal
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Jesu
+  cover:
+    url: https://coverartarchive.org/release/894cae69-39ca-4c1b-b76f-87a47cfc2458/27783179912-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=1nMTduEjtjU
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1nMTduEjtjU
+  source: https://musicbrainz.org/release-group/285cb8d4-2939-4aa0-8466-12ca9c9e5746
+  with_links:
+  - name: Jesu
+    slug: null
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Thursday
+  cover:
+    url: https://f4.bcbits.com/img/a0201307973_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/split-thursday-envy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3427178845
+      track: 4265739819
+  source: https://envy.bandcamp.com/album/split-thursday-envy
+  with_links:
+  - name: Thursday
+    slug: null
+- title: Transfovista
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/-riswaYdKC1r-JoZdfaUr1-abLAeYjY5D3EcvqN5fi8/rs:fit/g:sm/q:90/h:317/w:230/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzIx/NzMtMTI3NzUwNjk4/Mi5qcGVn.jpeg
+    width: 230
+    height: 317
+  listen:
+    url: https://www.youtube.com/watch?v=XisrSssK-sY
+    platform: youtube
+    embed:
+      type: youtube
+      video: XisrSssK-sY
+  source: https://www.discogs.com/master/929634-Envy-2-Transfovista
+  with_links: []
+- title: Recitation
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0951218807_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/recitation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1533079220
+      track: 1411115898
+  source: https://envy.bandcamp.com/album/recitation
+  with_links: []
+- title: Atheistʼs Cornea
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0926535160_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/atheist-s-cornea
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1731317708
+      track: 1907613089
+  source: https://envy.bandcamp.com/album/atheist-s-cornea
+  with_links: []
+- title: Definition of Impossibility
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://i.discogs.com/_zV8j-vU634UCSzy0dX07enVjcDyyIjItDRSbu984Fo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTIy/NTU2LTE1NzY5MjE4/MDEtMTM4Mi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=aahn28pkLwk,p6uY5xG9nng
+    platform: youtube
+    embed:
+      type: youtube
+      video: aahn28pkLwk
+      videos:
+      - aahn28pkLwk
+      - p6uY5xG9nng
+  source: https://musicbrainz.org/release-group/aec5abf1-ab31-4798-a0d1-fd79431e5590
+  with_links: []
+- title: The Fallen Crimson
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3033651578_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/the-fallen-crimson
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4256625452
+      track: 3040487796
+  source: https://envy.bandcamp.com/album/the-fallen-crimson
+  with_links: []
+- title: Seimei
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3558777910_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/seimei
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3354539104
+      track: 2711792468
+  source: https://envy.bandcamp.com/album/seimei
+  with_links: []
+- title: Eunoia
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0055939355_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://envy.bandcamp.com/album/eunoia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3334856959
+      track: 2949379841
+  source: https://envy.bandcamp.com/album/eunoia
+  with_links: []
+live:
+- title: ENVY EarthQuaker Sessions- "Seimei" & "Zanshin"
+  url: https://www.youtube.com/watch?v=xUX2KCSjvrI
+  channel: EarthQuaker Sessions
+  kind: session
+  year: 2022
+  seconds: 594
+  views: 29910
+  embed:
+    type: youtube
+    video: xUX2KCSjvrI
+- title: Envy - Live in Hong Kong @ Hidden Agenda 20151215 (full set)
+  url: https://www.youtube.com/watch?v=bUZXySZ-tPc
+  channel: Live Life No Rules production
+  kind: full_set
+  year: 2015
+  seconds: 4864
+  views: 138610
+  embed:
+    type: youtube
+    video: bUZXySZ-tPc
+- title: Envy, FULL CONCERT, LIVE@,Hellfest,2015, FULL HD, 1080
+  url: https://www.youtube.com/watch?v=MkJxWXlRHGw
+  channel: cesarin321
+  kind: full_set
+  year: 2015
+  seconds: 3664
+  views: 54594
+  embed:
+    type: youtube
+    video: MkJxWXlRHGw
+- title: Envy - Crystallize (Live at Fury Fest 2005) - Full Performance
+  url: https://www.youtube.com/watch?v=zitlvuZxSpY
+  channel: KRANG FILMS
+  kind: full_set
+  year: 2005
+  seconds: 803
+  views: 50927
+  embed:
+    type: youtube
+    video: zitlvuZxSpY
+- title: envy | Full Set Live Performance at CAN Festival PT.2  2025.10.18
+  url: https://www.youtube.com/watch?v=VbDCybfmsdw
+  channel: envy Official
+  kind: full_set
+  year: 2025
+  seconds: 5349
+  views: 16432
+  embed:
+    type: youtube
+    video: VbDCybfmsdw
+- title: envy (엔비) Full live Live in Seoul @무신사 개러지 (Musinsa Garage) 260823
+  url: https://www.youtube.com/watch?v=bNwKa6WxZ3M
+  channel: 골짜기단
+  kind: full_set
+  year: 2026
+  seconds: 5832
+  views: 1339
+  embed:
+    type: youtube
+    video: bNwKa6WxZ3M
+members:
+- name: Nobukata Kawai
+  id: discogs:706415
+  status: current
+  roles:
+  - guitar
+  years: 1992–present
+  also:
+  - name: Blind Justice
+    slug: null
+- name: Manabu Nakagawa
+  id: discogs:706416
+  status: current
+  roles:
+  - bass
+  years: 1992–present
+  also:
+  - name: Blind Justice
+    slug: null
+- name: Tetsuya Fukagawa
+  id: discogs:464348
+  status: current
+  roles:
+  - vocals
+  - programming
+  years: 1992–2016, 2018–present
+  also:
+  - name: Blind Justice
+    slug: null
+- name: Tsuyoshi Yoshitake
+  id: discogs:2579894
+  status: current
+  roles:
+  - guitar
+  years: 2018–present
+  also:
+  - name: Killie
+    slug: killie
+  - name: This Time We Will Not Promise And Forgive
+    slug: this-time-we-will-not-promise-and-forgive
+  - name: Cleaner
+    slug: null
+- name: Yoshimitsu Taki
+  id: discogs:3828839
+  status: current
+  roles:
+  - guitar
+  years: 2018–present
+  also:
+  - name: 9mm Parabellum Bullet
+    slug: null
+  - name: キツネツキ
+    slug: null
+- name: Hiroki Watanabe
+  id: discogs:3382038
+  status: current
+  roles:
+  - drums
+  years: 2018–present
+  also:
+  - name: Heaven in Her Arms
+    slug: heaven-in-her-arms
+  - name: 静カニ潜ム日々
+    slug: null
+  - name: Hellec
+    slug: null
+- name: Masahiro Tobita
+  id: discogs:706418
+  status: former
+  roles:
+  - guitar
+  years: 1992–2018
+  also:
+  - name: Org.
+    slug: null
+- name: Dairoku Seki
+  id: discogs:706417
+  status: former
+  roles:
+  - drums
+  years: 1992–2018
+  also:
+  - name: Smelling Cunts
+    slug: null
+  - name: Dove
+    slug: null
+  - name: Speak For Myself
+    slug: null
+  - name: Storm Of Void
+    slug: null
+connected:
+- name: Heaven in Her Arms
+  slug: heaven-in-her-arms
+  via:
+  - Hiroki Watanabe
+- name: Killie
+  slug: killie
+  via:
+  - Tsuyoshi Yoshitake
+- name: This Time We Will Not Promise And Forgive
+  slug: this-time-we-will-not-promise-and-forgive
+  via:
+  - Tsuyoshi Yoshitake
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8c4519da-59e7-44b5-868d-350dffb30b51
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Envy_%28band%29
+- label: Discogs
+  url: https://www.discogs.com/artist/155390-Envy-2
+- label: Bandcamp
+  url: https://envy.bandcamp.com

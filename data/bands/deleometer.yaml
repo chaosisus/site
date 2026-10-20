@@ -1,0 +1,131 @@
+name: Deleometer
+slug: deleometer
+aka:
+- deleometer
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2004
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2010
+description: Deleometer was a five-piece screamo band from Berlin, Germany. They were active from 2004 till 2006 releasing their only album posthumously in 2007.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1384103-Deleometer
+photo:
+  url: https://f4.bcbits.com/img/0012122659_10.jpg
+  width: 1200
+  height: 799
+  page: https://deleometer.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://deleometer.bandcamp.com
+releases:
+- title: Rotation um die Ich-Achse
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1746251769_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deleometer.bandcamp.com/album/rotation-um-die-ich-achse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3712251255
+  source: https://deleometer.bandcamp.com/album/rotation-um-die-ich-achse
+  with_links: []
+live: []
+members:
+- name: Bastian Hagedorn
+  id: discogs:2300883
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Sun Worship
+    slug: null
+  - name: Schrein
+    slug: null
+- name: Jan Gasser
+  id: discogs:2300884
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Isolationsgemeinschaft
+    slug: null
+- name: Jonathan Kassner
+  id: discogs:2300885
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tobias Willms
+  id: discogs:2300886
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Martin Wilhelmi
+  id: discogs:684810
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Eaves
+    slug: eaves
+  - name: Seven Bowls Of Wrath
+    slug: null
+  - name: Katyn
+    slug: null
+- name: Sabine Schnitzler
+  id: discogs:2300881
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Francis Brady
+    slug: francis-brady
+- name: Forster
+  id: discogs:11445479
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Eaves
+  slug: eaves
+  via:
+  - Martin Wilhelmi
+- name: Francis Brady
+  slug: francis-brady
+  via:
+  - Sabine Schnitzler
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/deleometer
+- label: Discogs
+  url: https://www.discogs.com/artist/1384103-Deleometer
+- label: Bandcamp
+  url: https://deleometer.bandcamp.com

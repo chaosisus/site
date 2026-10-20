@@ -1,0 +1,150 @@
+name: Baudelaire
+slug: baudelaire
+aka:
+- BAUDELAIRE
+- baudelaire
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Chile
+country_code: CL
+city: Santiago
+region: null
+geo:
+  lat: -33.4569
+  lon: -70.6483
+formed: 2016
+formed_basis: source
+ended: 2024
+status: inactive
+status_basis: source
+periods:
+- - 2016
+  - 2024
+description: baudelaire is a emoviolence band from Chile.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Baudelaire/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0030203286_10.jpg
+  width: 999
+  height: 515
+  page: https://baudelaire1.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://baudelaire1.bandcamp.com
+releases:
+- title: Baudelaire
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://i.discogs.com/-pCF0BP6kDWeTrYLJBBzSvJ8x1SFeE2xmJds1Cajy8k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjEy/MDk1LTE2Nzk3MTU2/MjktNjEyOS5wbmc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/13212095-Baudelaire-3-Baudelaire
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - mirin bide
+  cover:
+    url: https://f4.bcbits.com/img/a1152458404_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://baudelaire1.bandcamp.com/album/split-mirin-bide-baudelaire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 871837551
+      track: 2024816154
+  source: https://baudelaire1.bandcamp.com/album/split-mirin-bide-baudelaire
+  with_links:
+  - name: mirin bide
+    slug: mirin-bide
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - farah rud
+  cover:
+    url: https://f4.bcbits.com/img/a2727200073_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://baudelaire1.bandcamp.com/album/split-baudelaire-farah-rud
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2590574902
+      track: 704758307
+  source: https://baudelaire1.bandcamp.com/album/split-baudelaire-farah-rud
+  with_links:
+  - name: farah rud
+    slug: farah-rud
+live: []
+members:
+- name: Felipe Castillo
+  id: discogs:6512130
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Incompetentes
+    slug: null
+  - name: Deceso Por Causa Desconocida
+    slug: null
+  - name: Lio
+    slug: null
+  - name: Cienfuegos
+    slug: null
+- name: Cristian G
+  id: discogs:6512131
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Lio
+    slug: null
+  - name: Fractura
+    slug: null
+  - name: Los Krapulitos
+    slug: null
+- name: Francisco Ogrodnik
+  id: discogs:7672680
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Merhan Karimi
+    slug: merhan-karimi
+  - name: Cienfuegos
+    slug: null
+- name: Alexander Rivas
+  id: discogs:7672683
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Cienfuegos
+    slug: null
+connected:
+- name: Merhan Karimi
+  slug: merhan-karimi
+  via:
+  - Francisco Ogrodnik
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/6985187-Baudelaire-3
+- label: Bandcamp
+  url: https://baudelaire1.bandcamp.com

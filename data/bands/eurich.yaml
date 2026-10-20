@@ -1,0 +1,106 @@
+name: Eurich
+slug: eurich
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Charleston
+region: South Carolina
+geo:
+  lat: 32.7763
+  lon: -79.9327
+formed: 1994
+formed_basis: source
+ended: 1997
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 1997
+description: Eurich was an Emo / hardcore band from South Carolina circa 1994 - 1996.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Eurich/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0025949628_10.jpg
+  width: 707
+  height: 498
+  page: https://eurich.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://eurich.bandcamp.com
+releases:
+- title: Eurich
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/RnJC2f4wmCBHbQ1xX-RIgend-uhwW40P_dRMC2tL8r4/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjE3/MTQtMTU5OTQyMjU3/Ni0xNTQzLmpwZWc.jpeg
+    width: 600
+    height: 575
+  listen:
+    url: https://www.youtube.com/watch?v=Y6jrEgjfd3w
+    platform: youtube
+    embed:
+      type: youtube
+      video: Y6jrEgjfd3w
+  source: https://www.discogs.com/master/1155903-Eurich-Eurich
+  with_links: []
+- title: The Unified Field Theory
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/cE_zraAKCDqmg_A5m2pmAXsiwke-dQpSdoIK6uHhX_Q/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjAw/NDYtMTQxMTc5Njcy/Ny04NjQ1LmpwZWc.jpeg
+    width: 600
+    height: 588
+  listen:
+    url: https://www.youtube.com/watch?v=1wjA1pfaUd0
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1wjA1pfaUd0
+  source: https://www.discogs.com/master/1747849-Eurich-The-Unified-Field-Theory-EP
+  with_links: []
+live: []
+members:
+- name: Cris Piss
+  id: discogs:1462883
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: John Kale
+  id: discogs:1462885
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Brad Martins
+  id: discogs:1462886
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chris L
+  id: discogs:11902715
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Eurich
+- label: Discogs
+  url: https://www.discogs.com/artist/683423-Eurich
+- label: Bandcamp
+  url: https://eurich.bandcamp.com

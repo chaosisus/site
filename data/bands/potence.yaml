@@ -1,0 +1,176 @@
+name: Potence
+slug: potence
+aka:
+- POTENCE
+genres:
+- screamo
+tags:
+- crust
+- emo
+country: France
+country_code: FR
+city: Besançon
+region: null
+geo:
+  lat: 47.2488
+  lon: 6.0182
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Cinq années de nuit (2024)'
+periods: null
+description: POTENCE (Besançon-Strashbourg) is a hard-hitting band leaning toward crust/screamo, with people from Géraniüm, Human. Compost, Black Code, I Was A Cosmonaut Hero and Daïtro.
+description_source:
+  label: Bandcamp, translated
+  url: https://potence.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0016148685_10.jpg
+  width: 1200
+  height: 977
+  page: https://potence.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://potence.bandcamp.com
+releases:
+- title: L'Amour Au Temps De La Peste
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3080947660_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://potence.bandcamp.com/album/lamour-au-temps-de-la-peste
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1717367322
+      track: 14922193
+  source: https://potence.bandcamp.com/album/lamour-au-temps-de-la-peste
+  with_links: []
+- title: Le culte des borreaux
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0041464572_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/le-culte-des-borreaux
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1048065560
+      track: 1088806998
+  source: https://shoverec.bandcamp.com/album/le-culte-des-borreaux
+  with_links: []
+- title: Cinq années de nuit
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0526555428_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yoyodynerecords.bandcamp.com/album/potence-cinq-ann-es-de-nuit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 588062121
+      track: 906463053
+  source: https://yoyodynerecords.bandcamp.com/album/potence-cinq-ann-es-de-nuit
+  with_links: []
+live:
+- title: Potence (live in Leipzig 2017)
+  url: https://www.youtube.com/watch?v=eICKemfVljw
+  channel: Aclys
+  kind: full_set
+  year: 2017
+  seconds: 2196
+  views: 770
+  embed:
+    type: youtube
+    video: eICKemfVljw
+members:
+- name: Aurelien Verdant
+  id: discogs:1481282
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Gantz
+    slug: gantz
+  - name: Daïtro
+    slug: daitro
+- name: Antonin Zajicek
+  id: discogs:3830832
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Xaros
+    slug: null
+  - name: Smeti Duchu
+    slug: null
+  - name: Diluvian
+    slug: null
+  - name: Black Code
+    slug: null
+  - name: Grossel
+    slug: null
+  - name: Diskøse
+    slug: null
+  - name: Barrage
+    slug: null
+- name: Sylv1
+  id: discogs:4588310
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Human Compost
+    slug: null
+  - name: Diskøse
+    slug: null
+  - name: Vlaar
+    slug: null
+  - name: Barrage
+    slug: null
+- name: Nico
+  id: discogs:11942384
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Farewell
+    slug: null
+  - name: Geraniüm
+    slug: null
+  - name: Barrage
+    slug: null
+connected:
+- name: Daïtro
+  slug: daitro
+  via:
+  - Aurelien Verdant
+- name: Gantz
+  slug: gantz
+  via:
+  - Aurelien Verdant
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Potence
+- label: Discogs
+  url: https://www.discogs.com/artist/4588311-Potence
+- label: Bandcamp
+  url: https://potence.bandcamp.com

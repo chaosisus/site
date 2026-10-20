@@ -1,0 +1,152 @@
+name: Satón
+slug: saton
+aka:
+- SATON
+- SATÓN
+- Satòn
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Mexico
+country_code: MX
+city: null
+region: null
+geo: null
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2019
+  - null
+description: Screamo Melodic Hardcore Metal from mexico
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10186960-Satón
+photo:
+  url: https://f4.bcbits.com/img/0045604768_10.jpg
+  width: 831
+  height: 978
+  page: https://satonmx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://satonmx.bandcamp.com
+releases:
+- title: Lleno de hienas
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1941539410_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://satonmx.bandcamp.com/album/lleno-de-hienas-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3515120617
+      track: 1518176474
+  source: https://satonmx.bandcamp.com/album/lleno-de-hienas-2
+  with_links: []
+- title: Ni'in
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2831871261_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yoyodynerecords.bandcamp.com/album/sat-n-niin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 177155092
+      track: 1323029757
+  source: https://yoyodynerecords.bandcamp.com/album/sat-n-niin
+  with_links: []
+- title: A la espera del momento
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0775981250_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yoyodynerecords.bandcamp.com/album/sat-n-a-la-espera-del-momento
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4234961366
+      track: 2089322622
+  source: https://yoyodynerecords.bandcamp.com/album/sat-n-a-la-espera-del-momento
+  with_links: []
+- title: GIST
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3904706667_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://satonmx.bandcamp.com/album/gist
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1379044285
+      track: 1161078158
+  source: https://satonmx.bandcamp.com/album/gist
+  with_links: []
+live:
+- title: Satón - Abril 29, 2022 (Partial set)
+  url: https://www.youtube.com/watch?v=vdyB65IxoeI
+  channel: nortecircular
+  kind: full_set
+  year: 2022
+  seconds: 961
+  views: 277
+  embed:
+    type: youtube
+    video: vdyB65IxoeI
+- title: Satón @ H.U.M. studios
+  url: https://www.youtube.com/watch?v=PPiEK6p-XnY
+  channel: SATÓN BAND
+  kind: live_song
+  year: 2021
+  seconds: 545
+  views: 4101
+  embed:
+    type: youtube
+    video: PPiEK6p-XnY
+members:
+- name: Gabriel Mendoza ¨Blini¨
+  id: discogs:7995092
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Joliette
+    slug: joliette
+  - name: El Shirota
+    slug: null
+connected:
+- name: Joliette
+  slug: joliette
+  via:
+  - Gabriel Mendoza ¨Blini¨
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/baa29b4d-897a-47ac-8524-c4ac683dbc62
+- label: Last.fm
+  url: https://www.last.fm/music/Sat%C3%B3n
+- label: Discogs
+  url: https://www.discogs.com/artist/10186960-Satón
+- label: Bandcamp
+  url: https://satonmx.bandcamp.com

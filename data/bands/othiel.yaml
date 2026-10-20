@@ -1,0 +1,179 @@
+name: Othiel
+slug: othiel
+aka:
+- OTHIEL
+- othiel
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Pomona
+region: California
+geo:
+  lat: 34.0553
+  lon: -117.7523
+formed: 2018
+formed_basis: source
+ended: 2026
+status: inactive
+status_basis: source
+periods:
+- - 2018
+  - 2026
+description: Screamo band based in Pomona, California.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Othiel/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0032630218_10.jpg
+  width: 1200
+  height: 793
+  page: https://othiel.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://othiel.bandcamp.com
+releases:
+- title: Mai
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1305282601_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://othiel.bandcamp.com/album/mai
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1584570040
+      track: 2867328757
+  source: https://othiel.bandcamp.com/album/mai
+  with_links: []
+- title: We Will Be Our Home
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2581458695_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/we-will-be-our-home
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1752232042
+      track: 1360620751
+  source: https://zegemabeachrecords.bandcamp.com/album/we-will-be-our-home
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - palefade.
+  cover:
+    url: https://f4.bcbits.com/img/a1264835130_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://othiel.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 364190437
+      track: 373333142
+  source: https://othiel.bandcamp.com/album/split
+  with_links:
+  - name: palefade.
+    slug: null
+- title: World's Fastest Car
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3174188152_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/worlds-fastest-car
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3895591953
+      track: 3978733480
+  source: https://zegemabeachrecords.bandcamp.com/album/worlds-fastest-car
+  with_links: []
+live:
+- title: Othiel LIVE @ The Chocolate House (3/13/2024) [FULL SET]
+  url: https://www.youtube.com/watch?v=ngErfNZvTz4
+  channel: InTheEyes
+  kind: full_set
+  year: 2024
+  seconds: 1443
+  views: 826
+  embed:
+    type: youtube
+    video: ngErfNZvTz4
+- title: OTHIEL - Live at the Haven Pomona Full Set
+  url: https://www.youtube.com/watch?v=YQxilYZ42kI
+  channel: RightThumb Media
+  kind: full_set
+  year: 2023
+  seconds: 1428
+  views: 942
+  embed:
+    type: youtube
+    video: YQxilYZ42kI
+- title: OTHIEL LIVE AT DBA
+  url: https://www.youtube.com/watch?v=AfSlInLm8mE
+  channel: othiel
+  kind: full_set
+  year: 2022
+  seconds: 1335
+  views: 1587
+  embed:
+    type: youtube
+    video: AfSlInLm8mE
+- title: Othiel Live @ Coyote Studios 4/20 show
+  url: https://www.youtube.com/watch?v=Y1b3mv9SqQg
+  channel: Ian Negrin
+  kind: full_set
+  year: 2024
+  seconds: 1195
+  views: 378
+  embed:
+    type: youtube
+    video: Y1b3mv9SqQg
+- title: Othiel Live @ Kingdom Boxing Gym (9/25/24)
+  url: https://www.youtube.com/watch?v=stI4oV-O3tY
+  channel: ShoeLaced Media
+  kind: full_set
+  year: 2024
+  seconds: 860
+  views: 350
+  embed:
+    type: youtube
+    video: stI4oV-O3tY
+- title: OTHIEL Live @ Back To The Grind Cafe In A Basement
+  url: https://www.youtube.com/watch?v=ydQ1ho-wfrA
+  channel: A Harsh Tale
+  kind: full_set
+  year: 2023
+  seconds: 1180
+  views: 317
+  embed:
+    type: youtube
+    video: ydQ1ho-wfrA
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/aaa46248-b3c6-4fa4-847a-77b2c1c2b56e
+- label: Last.fm
+  url: https://www.last.fm/music/Othiel
+- label: Bandcamp
+  url: https://othiel.bandcamp.com

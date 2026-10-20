@@ -1,0 +1,131 @@
+name: Taciturn
+slug: taciturn
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 2006
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2009)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/d6FPyuLKEbs/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=d6FPyuLKEbs
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1418594-Taciturn-2
+releases:
+- title: Éponyme
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/lzLG-xFLyUpMe2r28-AwnPy70-fxBZYmck7HCtIwaIk/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTcx/MDYtMTIzNjM1MTEz/MS5qcGVn.jpeg
+    width: 400
+    height: 400
+  listen:
+    url: https://www.youtube.com/watch?v=ZSG6jEXMLbs
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZSG6jEXMLbs
+  source: https://www.discogs.com/master/3898030-Taciturn-2-Éponyme
+  with_links: []
+- title: Maudite Aphrodite
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/vQa_yY1dg1pqnJ3s5h2X-FVY9UCDQMT7l3Py01R4lpY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTcx/MDEtMTc1MDg1NDcx/My05NDg3LmpwZWc.jpeg
+    width: 600
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch?v=2m-rC7PrY-0
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2m-rC7PrY-0
+  source: https://www.discogs.com/master/297886-Taciturn-2-Maudite-Aphrodite
+  with_links: []
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Anemone
+  cover:
+    url: https://i.discogs.com/yuei1IZEnc7MBpnpKzMMgrkOFvBzPQDz3M3C4r0BkOA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzgy/MzAtMTIzNjM1MDgx/NC5qcGVn.jpeg
+    width: 400
+    height: 400
+  listen:
+    url: https://www.youtube.com/watch?v=xrxdwg-936s
+    platform: youtube
+    embed:
+      type: youtube
+      video: xrxdwg-936s
+  source: https://www.discogs.com/master/181275-Taciturn-2-Anemone-Split-TaciturnAnemone
+  with_links:
+  - name: Anemone
+    slug: anemone
+live:
+- title: Taciturn - Live in McNeir (11/17/2018)
+  url: https://www.youtube.com/watch?v=fJcAbCU0etY
+  channel: Taciturn
+  kind: full_set
+  year: 2018
+  seconds: 3174
+  views: 472
+  embed:
+    type: youtube
+    video: fJcAbCU0etY
+- title: Taciturn - Live at Post-Everything Fest, Los Angeles, CA 1/4/2026
+  url: https://www.youtube.com/watch?v=d6FPyuLKEbs
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2026
+  seconds: 1415
+  views: 159
+  embed:
+    type: youtube
+    video: d6FPyuLKEbs
+- title: Taciturn - September 6, 2025 [Dead Mothers Fest]
+  url: https://www.youtube.com/watch?v=YlN7uY54PpQ
+  channel: Dead Mothers Collective
+  kind: full_set
+  year: 2025
+  seconds: 1550
+  views: 80
+  embed:
+    type: youtube
+    video: YlN7uY54PpQ
+- title: Taciturn 1/7/24 Tamarack, Oakland, CA FULL SET
+  url: https://www.youtube.com/watch?v=rh05dUEzcVU
+  channel: puncturing noise
+  kind: full_set
+  year: 2024
+  seconds: 1252
+  views: 49
+  embed:
+    type: youtube
+    video: rh05dUEzcVU
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1418594-Taciturn-2

@@ -1,0 +1,231 @@
+name: Marschak
+slug: marschak
+aka:
+- marschak
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2001
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2001
+  - 2009
+- - 2024
+  - null
+description: Band formed in Moscow, Russia in 2001.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Marschak/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/51dc36d56db144bfb19c5384f22a2a99.jpg
+  width: 500
+  height: 500
+  page: https://www.last.fm/music/Marschak/+images/51dc36d56db144bfb19c5384f22a2a99
+  credit: Last.fm user izual_bp
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1879739
+releases:
+- title: Marschak
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/fdef22b1-e61c-4f20-85d5-e90e352370e3/24432987684-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=nbimcJ1lSGQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: nbimcJ1lSGQ
+  source: https://musicbrainz.org/release-group/802ec131-148f-3f9d-9384-32d8ce341228
+  with_links: []
+- title: Relict
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/50bec44e-b85c-40fa-9962-55bd9d3410be/24433067577-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=IXdKgoHe8JY
+    platform: youtube
+    embed:
+      type: youtube
+      video: IXdKgoHe8JY
+  source: https://musicbrainz.org/release-group/a28e2ed4-c682-47b2-8f86-7fce759f4c6b
+  with_links: []
+live: []
+members:
+- name: Boris Belov
+  id: discogs:561763
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Silence Kit
+    slug: null
+- name: Timur Enaliev
+  id: discogs:10309429
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - bass
+  years: null
+  also:
+  - name: Loa Loa
+    slug: null
+  - name: Ricochet
+    slug: null
+  - name: Salpetriere
+    slug: null
+  - name: Ярче 1000 Солнц
+    slug: null
+  - name: Особые Условия
+    slug: null
+  - name: Squat Tag Banda
+    slug: null
+- name: Dmitriy
+  id: discogs:3088043
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Даша
+  id: discogs:3533330
+  status: former
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also:
+  - name: Ricochet
+    slug: null
+  - name: Salpetriere
+    slug: null
+  - name: Enola
+    slug: null
+- name: Мыкита Цветок
+  id: discogs:10309570
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Olše
+    slug: olse
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+  - name: Loa Loa
+    slug: null
+  - name: Panihida
+    slug: null
+  - name: Затмим
+    slug: null
+- name: Андрей Скворцов
+  id: discogs:16092222
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Olše
+    slug: olse
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+  - name: Unconform
+    slug: null
+  - name: What Are You Waiting For?
+    slug: null
+connected:
+- name: Olše
+  slug: olse
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+- name: Pro'Spect
+  slug: pro-spect
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Дмитрий Тащилин
+  - Александр Вершинин
+- name: Diving Into The Wall
+  slug: diving-into-the-wall
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Михаил Сердюков
+- name: Every Time She Lied
+  slug: every-time-she-lied
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Имам Шахбанов
+- name: SHOT TWICE
+  slug: shot-twice
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Роман Саенко
+- name: Tarkovsky
+  slug: tarkovsky
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Прощальный релиз группы
+- name: The Bride of Changes
+  slug: the-bride-of-changes
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Вадим Брайдов
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/0c9b07fc-1bc3-4b56-a9d9-04e08b823445
+- label: Last.fm
+  url: https://www.last.fm/music/Marschak
+- label: Discogs
+  url: https://www.discogs.com/artist/1879739-Marschak

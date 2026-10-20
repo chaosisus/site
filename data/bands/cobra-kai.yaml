@@ -1,0 +1,185 @@
+name: Cobra Kai
+slug: cobra-kai
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Cincinnati
+region: Ohio
+geo:
+  lat: 39.1271
+  lon: -84.5144
+formed: 1999
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Cobra Kai was a six piece screamo/a little bit of emoviolence/punk band from Cincinnati, OH.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cobra+Kai/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5cf3493523274e35be51432493cf2bf4.jpg
+  width: 700
+  height: 481
+  page: https://www.last.fm/music/Cobra+Kai
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1613651-Cobra-Kai
+releases:
+- title: Cobra Kai
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/GDZmolQSKaG42BkWUNiQGQvNP0_vknfgnA5vdZFIWjY/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDc4/MDI5LTE3NTI5NTk2/MzAtNzc4OC5qcGVn.jpeg
+    width: 600
+    height: 585
+  listen:
+    url: https://www.youtube.com/watch?v=1ZcVehAR4tk
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1ZcVehAR4tk
+  source: https://www.discogs.com/release/34478029-Cobra-Kai-Cobra-Kai
+  with_links: []
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Sutek Conspiracy
+  cover:
+    url: https://i.discogs.com/JXxSAoSwQW3baPnUGRZHBmHuglTa03DabGNNA7biSjw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODcz/NzMtMTQyNjc3MzU0/OC00NzU3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=EXFGXIvGwdQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: EXFGXIvGwdQ
+  source: https://www.discogs.com/master/586802-Cobra-Kai-Sutek-Conspiracy-Cobra-Kai-Sutek-Conspiracy
+  with_links:
+  - name: Sutek Conspiracy
+    slug: null
+live: []
+members:
+- name: Corey Barhorst
+  id: discogs:652807
+  status: current
+  roles:
+  - keyboards
+  years: null
+  also:
+  - name: KYLESA
+    slug: null
+  - name: Black Tusk
+    slug: null
+  - name: Niche
+    slug: null
+  - name: Tonto
+    slug: null
+  - name: Manshüdparti
+    slug: null
+  - name: Koan
+    slug: null
+  - name: Measurement
+    slug: null
+- name: Ryan Woods
+  id: discogs:1246486
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Defiance, Ohio
+    slug: null
+  - name: Memento Mori
+    slug: null
+  - name: Short Millie
+    slug: null
+  - name: Pretty Hot
+    slug: null
+  - name: High Dive
+    slug: null
+  - name: Pink Houses
+    slug: null
+  - name: Gal & Lad
+    slug: null
+  - name: Cha Cha Cha
+    slug: null
+  - name: Muddy River
+    slug: null
+- name: Carter Gilliss
+  id: discogs:1472769
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Good Good
+    slug: null
+  - name: Trane
+    slug: null
+  - name: The Dead Hate The Living
+    slug: null
+  - name: Black Dove
+    slug: null
+  - name: Paralyzer
+    slug: null
+- name: Tony Smart
+  id: discogs:1613647
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Brian Frey
+  id: discogs:1613650
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Short Millie
+    slug: null
+- name: Peter Woods
+  id: discogs:2686186
+  status: current
+  roles:
+  - guitar
+  - keyboards
+  - vocals
+  years: null
+  also:
+  - name: The Good Good
+    slug: null
+  - name: Short Millie
+    slug: null
+  - name: Cha Cha Cha
+    slug: null
+  - name: Muddy River
+    slug: null
+- name: Dan Reddinger
+  id: discogs:16341991
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Short Millie
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cobra+Kai
+- label: Discogs
+  url: https://www.discogs.com/artist/1613651-Cobra-Kai

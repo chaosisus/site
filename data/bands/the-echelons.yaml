@@ -1,0 +1,252 @@
+name: The Echelons
+slug: the-echelons
+aka:
+- Unable To Fully Embrace This Happiness
+- Unable to Fully Embrace This Happiness
+- echelons
+- unable to fully embrace this happiness
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Austria
+country_code: AT
+city: Klagenfurt
+region: null
+geo:
+  lat: 46.6247
+  lon: 14.3053
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Unable to fully embrace this happiness is an emotive hardcore/skramz band from Austria, now known as Echelons.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Unable+To+Fully+Embrace+This+Happiness/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0008841940_10.jpg
+  width: 1200
+  height: 900
+  page: https://echelons.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://echelons.bandcamp.com
+releases:
+- title: 2 Songs
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0545446269_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=HSABBmWJOw8
+    platform: youtube
+    embed:
+      type: youtube
+      video: HSABBmWJOw8
+  source: https://www.discogs.com/master/1055504-Unable-To-Fully-Embrace-This-Happiness-2-Songs
+  with_links: []
+- title: Enjoy Life to This
+  type: split
+  year: 2016
+  with:
+  - Commuovere
+  - Te Lloraría Un Puto Río
+  - Fei Lung
+  - Eva Ras
+  cover:
+    url: https://f4.bcbits.com/img/a2277323100_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echelons.bandcamp.com/album/enjoy-life-to-this-commouvere-eva-ras-fei-lung-te-llorar-a-un-puto-r-o-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3181678472
+      track: 3936419724
+  source: https://echelons.bandcamp.com/album/enjoy-life-to-this-commouvere-eva-ras-fei-lung-te-llorar-a-un-puto-r-o-split
+  with_links:
+  - name: Commuovere
+    slug: commuovere
+  - name: Te Lloraría Un Puto Río
+    slug: te-lloraria-un-puto-rio
+  - name: Fei Lung
+    slug: fei-lung
+  - name: Eva Ras
+    slug: eva-ras
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Pepi Rössler
+  - Lora
+  cover:
+    url: https://coverartarchive.org/release/c7530c35-85ed-4a9e-a031-00438cc09a0e/45472233040-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=_c65E6oz3vk
+    platform: youtube
+    embed:
+      type: youtube
+      video: _c65E6oz3vk
+  source: https://www.discogs.com/release/8311129-Pepi-Rössler-Lora-Unable-To-Fully-Embrace-This-Happiness-3-way-Split
+  with_links:
+  - name: Pepi Rössler
+    slug: pepi-rossler
+  - name: Lora
+    slug: lora
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Pepi Rössler
+  - Lora
+  - Nausae
+  cover:
+    url: https://f4.bcbits.com/img/a2325402200_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echelons.bandcamp.com/album/pepi-r-ssler-lora-nausae-unable-to-fully-embrace-this-happiness-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2888824293
+      track: 85511775
+  source: https://echelons.bandcamp.com/album/pepi-r-ssler-lora-nausae-unable-to-fully-embrace-this-happiness-split
+  with_links:
+  - name: Pepi Rössler
+    slug: pepi-rossler
+  - name: Lora
+    slug: lora
+  - name: Nausae
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Varicella Zoster
+  cover:
+    url: https://f4.bcbits.com/img/a1058516855_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echelons.bandcamp.com/album/split-with-varicella-zoster
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 991022920
+      track: 954891407
+  source: https://echelons.bandcamp.com/album/split-with-varicella-zoster
+  with_links:
+  - name: Varicella Zoster
+    slug: null
+- title: The Morning Sun & The End Of The World
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3293473786_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echelons.bandcamp.com/album/the-morning-sun-the-end-of-the-world
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 764181773
+      track: 3762011503
+  source: https://echelons.bandcamp.com/album/the-morning-sun-the-end-of-the-world
+  with_links: []
+live: []
+members:
+- name: Béla Ban
+  id: discogs:4885135
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Hulk Hogan
+    slug: null
+  - name: Disclone
+    slug: null
+  - name: Matando Güeros
+    slug: null
+  - name: Backyard
+    slug: null
+  - name: Opioid Crisis
+    slug: null
+  - name: Tonal Shift
+    slug: null
+- name: David Matweber
+  id: discogs:3758397
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Hulk Hogan
+    slug: null
+  - name: xshewasholdinganumbrellax
+    slug: null
+  - name: Disclone
+    slug: null
+  - name: Matando Güeros
+    slug: null
+  - name: Bicycle Terror
+    slug: null
+  - name: Blob Fish Terror Squad
+    slug: null
+  - name: Dregs
+    slug: null
+  - name: Flesh Dungeon
+    slug: null
+  - name: Better Run
+    slug: null
+  - name: kidlol korey
+    slug: null
+  - name: Va Fa Napoli
+    slug: null
+  - name: Morbide
+    slug: null
+- name: Daniel Schober
+  id: discogs:3758396
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: John F. Cannibal
+    slug: null
+  - name: Disclone
+    slug: null
+  - name: Matando Güeros
+    slug: null
+  - name: Bicycle Terror
+    slug: null
+  - name: Cryptal Echoes
+    slug: null
+  - name: Black Finger Tips
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3fed2ca6-0a28-4a10-8659-cecaf7cea933
+- label: Last.fm
+  url: https://www.last.fm/music/Unable+To+Fully+Embrace+This+Happiness
+- label: Discogs
+  url: https://www.discogs.com/artist/4885134-Unable-To-Fully-Embrace-This-Happiness
+- label: Bandcamp
+  url: https://echelons.bandcamp.com

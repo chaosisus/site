@@ -1,0 +1,98 @@
+name: restwithoutrelaxation
+slug: restwithoutrelaxation
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Eugene
+region: Oregon
+geo:
+  lat: 44.0521
+  lon: -123.0867
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Transcript Of An Exorcism (2023)'
+periods: null
+description: restwithoutrelaxation (rwr) is a four piece skramz band from eugene oregon.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/restwithoutrelaxation/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ec3bff90ad5b0e7754b83a0c60471cb5.jpg
+  width: 600
+  height: 468
+  page: https://www.last.fm/music/restwithoutrelaxation
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://restwithoutrelaxation.bandcamp.com
+releases:
+- title: Transcript Of An Exorcism
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0129170444_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://restwithoutrelaxation.bandcamp.com/album/transcript-of-an-exorcism
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 511898339
+      track: 3177973010
+  source: https://restwithoutrelaxation.bandcamp.com/album/transcript-of-an-exorcism
+  with_links: []
+live:
+- title: restwithoutrelaxation at Honey Latte Cafe  12, 4, 2022
+  url: https://www.youtube.com/watch?v=JZL6ur-9or4
+  channel: blueheronvideo
+  kind: full_set
+  year: 2022
+  seconds: 1751
+  views: 179
+  embed:
+    type: youtube
+    video: JZL6ur-9or4
+members:
+- name: Luna McGrath
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Liam Serwin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: May Welch
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sam Gudgel
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/restwithoutrelaxation
+- label: Bandcamp
+  url: https://restwithoutrelaxation.bandcamp.com

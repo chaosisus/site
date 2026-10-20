@@ -1,0 +1,90 @@
+name: yakul
+slug: yakul
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Grand Rapids
+region: Michigan
+geo:
+  lat: 42.9634
+  lon: -85.6681
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: A Black Painting (2019)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0010471487_10.jpg
+  width: 960
+  height: 960
+  page: https://yakul.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://yakul.bandcamp.com
+releases:
+- title: A Black Painting
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3464711554_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yakul.bandcamp.com/album/a-black-painting
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4249124572
+      track: 447400510
+  source: https://yakul.bandcamp.com/album/a-black-painting
+  with_links: []
+live: []
+members:
+- name: Sam Thomas
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Wilbur Murphy
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kaleigh Weber
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lake Brown
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Devon Cline
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://yakul.bandcamp.com

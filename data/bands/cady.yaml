@@ -1,0 +1,188 @@
+name: Cady
+slug: cady
+aka:
+- CADY
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: null
+region: null
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo-Violence band from United Kingdom.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5047568-CADY
+photo:
+  url: https://f4.bcbits.com/img/0027984014_10.jpg
+  width: 1200
+  height: 811
+  page: https://cadyheron.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://cadyheron.bandcamp.com
+releases:
+- title: Zodiacal Dust
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2303601836_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wolftowndiy.bandcamp.com/album/zodiacal-dust
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 977275849
+      track: 822442763
+  source: https://wolftowndiy.bandcamp.com/album/zodiacal-dust
+  with_links: []
+- title: Isle Of Flowers
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1610255898_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boslevanrecords.bandcamp.com/album/br31-isle-of-flowers-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3835540448
+      track: 1781018886
+  source: https://boslevanrecords.bandcamp.com/album/br31-isle-of-flowers-7
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - MAJOREL
+  - COMA REGALIA
+  - AGAK
+  cover:
+    url: https://f4.bcbits.com/img/a3475859052_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cadyheron.bandcamp.com/album/cady-majorel-coma-regalia-agak-split-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4279484018
+      track: 4132765609
+  source: https://cadyheron.bandcamp.com/album/cady-majorel-coma-regalia-agak-split-10
+  with_links:
+  - name: MAJOREL
+    slug: majorel
+  - name: COMA REGALIA
+    slug: coma-regalia
+  - name: AGAK
+    slug: agak
+- title: Silence Will Not Protect You
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3851150672_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/silence-will-not-protect-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4046848106
+      track: 2934378381
+  source: https://middlemanrecords.bandcamp.com/album/silence-will-not-protect-you
+  with_links: []
+- title: Forged From The Sun
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0815358277_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boslevanrecords.bandcamp.com/album/br48-forged-from-the-sun
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2045817575
+      track: 2951111635
+  source: https://boslevanrecords.bandcamp.com/album/br48-forged-from-the-sun
+  with_links: []
+- title: Limitations Of The Human Form
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1386754790_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mimizuizuru.bandcamp.com/album/limitations-of-the-human-form
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3696851955
+      track: 441671280
+  source: https://mimizuizuru.bandcamp.com/album/limitations-of-the-human-form
+  with_links: []
+live:
+- title: CADY - New Friends Fest 2023
+  url: https://www.youtube.com/watch?v=KfSuFF9MZ9g
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2023
+  seconds: 1697
+  views: 769
+  embed:
+    type: youtube
+    video: KfSuFF9MZ9g
+- title: Cady - Hope & Ruin, Brighton 14/04/24 Full Set
+  url: https://www.youtube.com/watch?v=Cebe_Jam4Ho
+  channel: Alteran Gig Cam Collective
+  kind: full_set
+  year: 2024
+  seconds: 1377
+  views: 37
+  embed:
+    type: youtube
+    video: Cebe_Jam4Ho
+members:
+- name: Loz
+  id: discogs:16659188
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Komarov
+    slug: komarov
+connected:
+- name: Komarov
+  slug: komarov
+  via:
+  - Loz
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cady
+- label: Discogs
+  url: https://www.discogs.com/artist/5047568-CADY
+- label: Bandcamp
+  url: https://cadyheron.bandcamp.com

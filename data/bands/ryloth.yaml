@@ -1,0 +1,73 @@
+name: Ryloth
+slug: ryloth
+aka:
+- RYLOTH
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Germany
+country_code: DE
+city: Hamburg
+region: null
+geo:
+  lat: 53.5507
+  lon: 9.993
+formed: 2018
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Avant-Cour (2020)'
+periods: null
+description: Ryloth is a heavy screamo band from Hamburg, Germany founded in summer 2018.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6897513-Ryloth
+photo:
+  url: https://f4.bcbits.com/img/0025531578_10.jpg
+  width: 800
+  height: 360
+  page: https://ryloth.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ryloth.bandcamp.com
+releases:
+- title: Avant-Cour
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3763828055_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://callousrecords.bandcamp.com/album/avant-cour
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2930905459
+      track: 3363911835
+  source: https://callousrecords.bandcamp.com/album/avant-cour
+  with_links: []
+live:
+- title: RYLOTH (live at Cry Me A River Fest 2019)
+  url: https://www.youtube.com/watch?v=_b4a43xY6_o
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2019
+  seconds: 319
+  views: 491
+  embed:
+    type: youtube
+    video: _b4a43xY6_o
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ryloth
+- label: Discogs
+  url: https://www.discogs.com/artist/6897513-Ryloth
+- label: Bandcamp
+  url: https://ryloth.bandcamp.com

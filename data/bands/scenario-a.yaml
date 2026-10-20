@@ -1,0 +1,54 @@
+name: SCENARIO A
+slug: scenario-a
+aka:
+- Scenario A
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Tired Device (2021)'
+periods: null
+description: Scenario A is a screamo band
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Scenario+A/+wiki
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/12326323-Scenario-A
+releases:
+- title: Tired Device
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3481989520_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/tired-device
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1824432927
+      track: 3627000638
+  source: https://middlemanrecords.bandcamp.com/album/tired-device
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Scenario+A
+- label: Discogs
+  url: https://www.discogs.com/artist/12326323-Scenario-A

@@ -1,0 +1,79 @@
+name: Wild Heart
+slug: wild-heart
+aka:
+- wild heart
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: Screamo / Emoviolence act based in Austin, Texas.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10263280-Wild-Heart-2
+photo: null
+links:
+- label: bandcamp
+  url: https://wildatheart.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Au bout de mes lèvres
+  - pique
+  - a paramount
+  - a love supreme
+  cover:
+    url: https://f4.bcbits.com/img/a1949119098_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/4-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 171198147
+      track: 2069688866
+  source: https://larry187.bandcamp.com/album/4-way-split-2
+  with_links:
+  - name: Au bout de mes lèvres
+    slug: au-bout-de-mes-levres
+  - name: pique
+    slug: pique
+  - name: a paramount
+    slug: null
+  - name: a love supreme
+    slug: null
+live:
+- title: Wild Heart - Full Show @ J.C. 't SAS, Harelbeke, Belgium (11-06-2022)
+  url: https://www.youtube.com/watch?v=TY8w0AJqNYg
+  channel: Alain Trentini
+  kind: full_set
+  year: 2022
+  seconds: 3061
+  views: 359
+  embed:
+    type: youtube
+    video: TY8w0AJqNYg
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Wild+Heart
+- label: Discogs
+  url: https://www.discogs.com/artist/10263280-Wild-Heart-2
+- label: Bandcamp
+  url: https://wildatheart.bandcamp.com

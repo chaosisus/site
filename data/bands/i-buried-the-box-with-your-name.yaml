@@ -1,0 +1,137 @@
+name: I buried the Box with your Name
+slug: i-buried-the-box-with-your-name
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Salt Lake City
+region: Utah
+geo:
+  lat: 40.7608
+  lon: -111.8911
+formed: 2014
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: To Change (2019)'
+periods: null
+description: Salt Lake City-based band started in 2014
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/I+buried+the+Box+with+your+Name/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b0aef49990909f02a591da302422b689.jpg
+  width: 828
+  height: 546
+  page: https://www.last.fm/music/I+buried+the+Box+with+your+Name
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://ibtbwyn.bandcamp.com
+releases:
+- title: To Change
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1457245802_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ibtbwyn.bandcamp.com/album/to-change
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2374676151
+      track: 2721589139
+  source: https://ibtbwyn.bandcamp.com/album/to-change
+  with_links: []
+live:
+- title: Three-Part Burial Procedure - I buried the Box with your Name - Live
+  url: https://www.youtube.com/watch?v=QsCdw1N9x60
+  channel: i buried the box with your name
+  kind: live_song
+  year: 2016
+  seconds: 91
+  views: 165
+  embed:
+    type: youtube
+    video: QsCdw1N9x60
+members:
+- name: Val Brown
+  id: null
+  status: current
+  roles:
+  - vocals
+  - electronics
+  years: null
+  also:
+  - name: Guernica
+    slug: guernica
+- name: Zach Dansie
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Cisco Garcia-Garza
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Kale Morse
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  - electronics
+  years: null
+  also: []
+- name: Clark Radford
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ryan Tuttle
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Scott Wasilewski
+  id: null
+  status: current
+  roles:
+  - cello
+  years: null
+  also: []
+- name: Sam Whitaker
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Guernica
+  slug: guernica
+  via:
+  - Val Brown
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/I+buried+the+Box+with+your+Name
+- label: Bandcamp
+  url: https://ibtbwyn.bandcamp.com

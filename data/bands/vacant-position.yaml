@@ -1,0 +1,161 @@
+name: Vacant Position
+slug: vacant-position
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Francisco
+region: California
+geo:
+  lat: 37.7749
+  lon: -122.4194
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Luna (2021)'
+periods: null
+description: Vacant Position is a hardcore band from San Francisco made up of three old people. When we were young, we played in bands like Drowning With Our Anchors, Dreadeye, Threatener, Takaru, Burial Year, A Day’s Refrain, Saturday Looks Good to Me and Finest Dearest.
+description_source:
+  label: Bandcamp
+  url: https://vacantposition.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/677c14574b6539b6c71a6f22bba4203a.jpg
+  width: 1200
+  height: 1200
+  page: https://www.last.fm/music/Vacant+Position
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://vacantposition.bandcamp.com
+releases:
+- title: Lucia
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4002395834_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vacantposition.bandcamp.com/album/lucia-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1995096386
+      track: 4109699867
+  source: https://vacantposition.bandcamp.com/album/lucia-ep
+  with_links: []
+- title: Vacant Position
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2704827730_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vacantposition.bandcamp.com/album/vacant-position
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 639720656
+      track: 2938271118
+  source: https://vacantposition.bandcamp.com/album/vacant-position
+  with_links: []
+- title: Luna
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1422727972_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vacantposition.bandcamp.com/album/luna
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2808495536
+      track: 16149449
+  source: https://vacantposition.bandcamp.com/album/luna
+  with_links: []
+live: []
+members:
+- name: Sean Andrews
+  id: discogs:205986
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: A Days Refrain
+    slug: a-days-refrain
+  - name: Takaru
+    slug: takaru
+  - name: lorrrel
+    slug: lorrrel
+  - name: No Dice
+    slug: null
+  - name: Burial Year
+    slug: null
+  - name: Tasharah
+    slug: null
+- name: Christine Bolghand
+  id: discogs:1478527
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Drowning With Our Anchors
+    slug: null
+  - name: Finest Dearest
+    slug: null
+- name: Steve Middlekauff
+  id: discogs:1478533
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: lorrrel
+    slug: lorrrel
+  - name: Saturday Looks Good To Me
+    slug: null
+  - name: Pills
+    slug: null
+  - name: Drowning With Our Anchors
+    slug: null
+  - name: Threatener
+    slug: null
+  - name: -tion
+    slug: null
+  - name: Dreadeye
+    slug: null
+connected:
+- name: lorrrel
+  slug: lorrrel
+  via:
+  - Sean Andrews
+  - Steve Middlekauff
+- name: A Days Refrain
+  slug: a-days-refrain
+  via:
+  - Sean Andrews
+- name: Takaru
+  slug: takaru
+  via:
+  - Sean Andrews
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Vacant+Position
+- label: Discogs
+  url: https://www.discogs.com/artist/8048912-Vacant-Position
+- label: Bandcamp
+  url: https://vacantposition.bandcamp.com

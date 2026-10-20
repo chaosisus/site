@@ -1,0 +1,96 @@
+name: Finaan
+slug: finaan
+aka: []
+genres:
+- screamo
+tags:
+- mathy
+country: Australia
+country_code: AU
+city: Cranbourne
+region: null
+geo:
+  lat: -38.1134
+  lon: 145.2833
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Finaan is a three piece screamo/math rock band from Cranbourne, Australia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Finaan/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7118257eb78507b6b2ea4bc770537b45.jpg
+  width: 1000
+  height: 1406
+  page: https://www.last.fm/music/Finaan
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/17446147-Finaan
+releases:
+- title: 13,900 KM
+  type: split
+  year: 2026
+  with:
+  - SieteSeisDosMilimetros
+  cover:
+    url: https://f4.bcbits.com/img/a3114832441_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ratfgrecords.bandcamp.com/album/13900-km
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3196171762
+      track: 1350832319
+  source: https://ratfgrecords.bandcamp.com/album/13900-km
+  with_links:
+  - name: SieteSeisDosMilimetros
+    slug: null
+- title: Welcome to Sunset Boulevard
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3766254993_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ratfgrecords.bandcamp.com/album/welcome-to-sunset-boulevard
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 277436175
+      track: 2387941849
+  source: https://ratfgrecords.bandcamp.com/album/welcome-to-sunset-boulevard
+  with_links: []
+- title: you are my ☆
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0070101051_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ratfgrecords.bandcamp.com/album/you-are-my
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3579880096
+      track: 1544585536
+  source: https://ratfgrecords.bandcamp.com/album/you-are-my
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Finaan
+- label: Discogs
+  url: https://www.discogs.com/artist/17446147-Finaan

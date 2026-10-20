@@ -1,0 +1,198 @@
+name: Merchant Ships
+slug: merchant-ships
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: South Bend
+region: Michigan
+geo: null
+formed: 2008
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2008
+  - 2009
+- - 2010
+  - 2010
+description: Merchant Ships was an American midwest emo and Screamo band from South Bend, Indiana.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Merchant_Ships
+photo:
+  url: https://f4.bcbits.com/img/0041494234_10.jpg
+  width: 960
+  height: 720
+  page: https://merchantshipsband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://merchantshipsband.bandcamp.com
+releases:
+- title: I Want to Forget About Everything Bad That Ever Happened, Ever
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1649152794_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://merchantshipsband.bandcamp.com/album/i-want-to-forget-everything-bad-that-ever-happened-ever
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2217182231
+      track: 1682065874
+  source: https://merchantshipsband.bandcamp.com/album/i-want-to-forget-everything-bad-that-ever-happened-ever
+  with_links: []
+- title: Bummer Times
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2699844278_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://merchantshipsband.bandcamp.com/album/bummer-times-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3117825590
+      track: 560994708
+  source: https://merchantshipsband.bandcamp.com/album/bummer-times-ep
+  with_links: []
+- title: Old Grey, Etc.
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2525238036_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://merchantshipsband.bandcamp.com/album/old-grey-etc
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3338412312
+      track: 4131960471
+  source: https://merchantshipsband.bandcamp.com/album/old-grey-etc
+  with_links: []
+- title: For Cameron
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2089143716_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://merchantshipsband.bandcamp.com/album/for-cameron
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2793573527
+      track: 2379619257
+  source: https://merchantshipsband.bandcamp.com/album/for-cameron
+  with_links: []
+live:
+- title: Merchant Ships [live]- Full Set [NEW AUDIO] @ AS220, 6/30/2010
+  url: https://www.youtube.com/watch?v=svqV3G7UGbo
+  channel: john a barbera (pkfreeeeze)
+  kind: full_set
+  year: 2010
+  seconds: 1190
+  views: 49044
+  embed:
+    type: youtube
+    video: svqV3G7UGbo
+- title: Merchant Ships Live Full Set 12/12/2008
+  url: https://www.youtube.com/watch?v=Mhggt6qH_jA
+  channel: Nicholas Stutsman
+  kind: full_set
+  year: 2008
+  seconds: 853
+  views: 16983
+  embed:
+    type: youtube
+    video: Mhggt6qH_jA
+- title: Merchant Ships live at The Elks Lodge, 1-8-2010
+  url: https://www.youtube.com/watch?v=rVUGc2-9rSs
+  channel: john a barbera (pkfreeeeze)
+  kind: full_set
+  year: 2010
+  seconds: 1111
+  views: 8146
+  embed:
+    type: youtube
+    video: rVUGc2-9rSs
+members:
+- name: Jack Senff
+  id: discogs:5801155
+  status: former
+  roles:
+  - vocals
+  years: 2008–2009, 2010
+  also:
+  - name: William Bonney
+    slug: william-bonney
+  - name: Knola
+    slug: null
+  - name: Midwest Pen Pals
+    slug: null
+- name: Nick Stutsman
+  id: discogs:3440443
+  status: former
+  roles:
+  - guitar
+  years: 2008–2009, 2010
+  also:
+  - name: Park Jefferson
+    slug: null
+  - name: Midwest Pen Pals
+    slug: null
+- name: Michael Gerstein
+  id: discogs:8114109
+  status: former
+  roles:
+  - bass
+  years: 2008–2009, 2010
+  also:
+  - name: William Bonney
+    slug: william-bonney
+  - name: The Exploration
+    slug: null
+- name: Dwayne Robinson
+  id: discogs:8114108
+  status: former
+  roles:
+  - drums
+  years: 2008–2009, 2010
+  also:
+  - name: Hive Mind
+    slug: null
+connected:
+- name: William Bonney
+  slug: william-bonney
+  via:
+  - Jack Senff
+  - Michael Gerstein
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a40f57c9-76cb-43ae-a80a-df6bf91abb1e
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Merchant_Ships
+- label: Last.fm
+  url: https://www.last.fm/music/Merchant+Ships
+- label: Discogs
+  url: https://www.discogs.com/artist/2558423-Merchant-Ships
+- label: Bandcamp
+  url: https://merchantshipsband.bandcamp.com

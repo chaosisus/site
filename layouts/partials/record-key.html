@@ -1,0 +1,5 @@
+{{- $r := .release -}}
+{{- $identity := $r.source | default "" -}}
+{{- if not $identity }}{{ with $r.listen }}{{ $identity = .url | default "" }}{{ end }}{{ end -}}
+{{- if not $identity }}{{ $identity = printf "%s|%v" $r.title ($r.year | default "") }}{{ end -}}
+{{- return (crypto.SHA256 (printf "%s|%s" .slug $identity)) -}}

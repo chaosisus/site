@@ -1,0 +1,145 @@
+name: Gre/ay
+slug: gre-ay
+aka: []
+genres:
+- screamo
+tags:
+- mathy
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/iW2CqfREZbs/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=iW2CqfREZbs
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://greslashay.bandcamp.com
+releases:
+- title: Died Here
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0366201701_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greslashay.bandcamp.com/album/died-here
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 885234965
+      track: 748370484
+  source: https://greslashay.bandcamp.com/album/died-here
+  with_links: []
+- title: Sound of a Sinking Ship
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3345099106_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greslashay.bandcamp.com/album/sound-of-a-sinking-ship
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3977694805
+      track: 3637671357
+  source: https://greslashay.bandcamp.com/album/sound-of-a-sinking-ship
+  with_links: []
+live:
+- title: '[hate5six] Gre/ay - December 13, 2024'
+  url: https://www.youtube.com/watch?v=iW2CqfREZbs
+  channel: hate5six
+  kind: full_set
+  year: 2024
+  seconds: 1461
+  views: 1813
+  embed:
+    type: youtube
+    video: iW2CqfREZbs
+- title: '[hate5six] Gre/ay - June 19, 2022'
+  url: https://www.youtube.com/watch?v=-83yL_hjMfs
+  channel: hate5six
+  kind: full_set
+  year: 2022
+  seconds: 1192
+  views: 3509
+  embed:
+    type: youtube
+    video: -83yL_hjMfs
+- title: Gre/ay - 06/11/23 @ Fete Lounge Providence
+  url: https://www.youtube.com/watch?v=CIZezq4qXEM
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2023
+  seconds: 1261
+  views: 75
+  embed:
+    type: youtube
+    video: CIZezq4qXEM
+- title: Gre/ay (LIVE) -  Ukie Club
+  url: https://www.youtube.com/watch?v=1Mi5ZS4cxSQ
+  channel: Santo Donia
+  kind: full_set
+  year: 2023
+  seconds: 1295
+  views: 202
+  embed:
+    type: youtube
+    video: 1Mi5ZS4cxSQ
+members:
+- name: Jesse Schmid
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Andrew Demarest
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mouse
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Phylix Almentero
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Gre%2Fay
+- label: Bandcamp
+  url: https://greslashay.bandcamp.com

@@ -1,0 +1,174 @@
+name: LOREM IPSUM
+slug: lorem-ipsum
+aka:
+- Lorem Ipsum
+genres:
+- screamo
+tags:
+- post-rock
+country: France
+country_code: FR
+city: Lille
+region: null
+geo:
+  lat: 50.6339
+  lon: 3.0551
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0038113942_10.jpg
+  width: 1200
+  height: 791
+  page: https://loremipsumtrio.bandcamp.com
+  credit: Bandcamp
+links:
+- label: official site
+  url: https://loremipsumtrio.weebly.com/
+- label: bandcamp
+  url: https://loremipsumtrio.bandcamp.com
+releases:
+- title: Que restera t-il ?
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2676967207_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loremipsumtrio.bandcamp.com/album/que-restera-t-il
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1402997149
+      track: 208552904
+  source: https://loremipsumtrio.bandcamp.com/album/que-restera-t-il
+  with_links: []
+- title: Vivre Encore
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2441527615_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voiceoftheunheard.bandcamp.com/album/votu049-vivre-encore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2495383738
+      track: 985922364
+  source: https://voiceoftheunheard.bandcamp.com/album/votu049-vivre-encore
+  with_links: []
+- title: Même quand ta main quittera la mienne
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3434130040_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loremipsumtrio.bandcamp.com/album/m-me-quand-ta-main-quittera-la-mienne
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3083904930
+      track: 1834328948
+  source: https://loremipsumtrio.bandcamp.com/album/m-me-quand-ta-main-quittera-la-mienne
+  with_links: []
+live:
+- title: LOREM IPSUM - BACKYARD ON THE MOON - Audio Set - SVEN SACHS
+  url: https://www.youtube.com/watch?v=S8iZvF-Lw6E
+  channel: 360° SOUND PROJECT
+  kind: full_set
+  year: 2021
+  seconds: 4793
+  views: 844
+  embed:
+    type: youtube
+    video: S8iZvF-Lw6E
+- title: Lorem Ipsum live at Alternative FM
+  url: https://www.youtube.com/watch?v=nN-VihP_AxQ
+  channel: Lorem Ipsum
+  kind: full_set
+  year: 2022
+  seconds: 1017
+  views: 245
+  embed:
+    type: youtube
+    video: nN-VihP_AxQ
+- title: Lorem Ipsum Live session Test
+  url: https://www.youtube.com/watch?v=qbfDqmzbTYc
+  channel: Ashiful Islam (Ashik)
+  kind: session
+  year: 2020
+  seconds: 1742
+  views: 8
+  embed:
+    type: youtube
+    video: qbfDqmzbTYc
+- title: "Lorem ipsum's Live broadcast \U0001F534 #asmr #satisfying"
+  url: https://www.youtube.com/watch?v=q-oeWUlX_bk
+  channel: Lorem ipsum
+  kind: full_set
+  year: 2026
+  seconds: 7771
+  views: 5
+  embed: null
+- title: Lorem ipsum's Live broadcast
+  url: https://www.youtube.com/watch?v=Lx47JqNv3I0
+  channel: Lorem ipsum
+  kind: full_set
+  year: 2026
+  seconds: 6205
+  views: 1
+  embed: null
+- title: Lorem Ipsum -  Sheela Na Gig (@ PX Live)
+  url: https://www.youtube.com/watch?v=g8XXifb90yQ
+  channel: Lorem Ipsum
+  kind: live_song
+  year: 2020
+  seconds: 202
+  views: 642
+  embed:
+    type: youtube
+    video: g8XXifb90yQ
+members:
+- name: Maxime Dufossé
+  id: discogs:7023469
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alexandre Foulon
+  id: discogs:7023470
+  status: current
+  roles:
+  - violin
+  years: null
+  also: []
+- name: Maxime Foulon
+  id: mb:079763d0-ee32-48da-bc7f-37ff18245ec1
+  status: current
+  roles:
+  - piano
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/56accbcb-f0e2-4485-a75d-a398cfdffec6
+- label: Discogs
+  url: https://www.discogs.com/artist/7023471-Lorem-Ipsum-2
+- label: Bandcamp
+  url: https://loremipsumtrio.bandcamp.com

@@ -1,0 +1,139 @@
+name: Gros Enfant Mort
+slug: gros-enfant-mort
+aka:
+- GROS ENFANT MORT
+genres:
+- screamo
+tags:
+- post-hardcore
+country: France
+country_code: FR
+city: Poitiers
+region: null
+geo:
+  lat: 46.5826
+  lon: 0.3435
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Solo screamo project from Poitier, France.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Gros+Enfant+Mort/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/acdd7902baf91b9bb04aa6dbcb0ad264.jpg
+  width: 1080
+  height: 720
+  page: https://www.last.fm/music/Gros+Enfant+Mort
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://grosenfantmort.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0038035016_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://firefliesfall.bandcamp.com/album/ff012-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 919897633
+      track: 3635468579
+  source: https://firefliesfall.bandcamp.com/album/ff012-s-t
+  with_links: []
+- title: La banalité du mal
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2815190536_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desperateinfantrecords.bandcamp.com/album/la-banalit-du-mal
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2240463533
+      track: 4004144493
+  source: https://desperateinfantrecords.bandcamp.com/album/la-banalit-du-mal
+  with_links: []
+- title: Le Sang Des Pierres
+  type: split
+  year: 2026
+  with:
+  - Gillian Carter
+  cover:
+    url: https://f4.bcbits.com/img/a2049829183_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://firefliesfall.bandcamp.com/album/ff047-le-sang-des-pierres
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 242466892
+      track: 647249708
+  source: https://firefliesfall.bandcamp.com/album/ff047-le-sang-des-pierres
+  with_links:
+  - name: Gillian Carter
+    slug: gillian-carter
+live:
+- title: GROS ENFANT MORT (FRA) - Live at Le Glazart, Paris, France 03-05-2026
+  url: https://www.youtube.com/watch?v=lRTzJTSeOSs
+  channel: FAYAFEL
+  kind: full_set
+  year: 2026
+  seconds: 1879
+  views: 215
+  embed:
+    type: youtube
+    video: lRTzJTSeOSs
+- title: GROS ENFANT MORT (FRA) - Live at Le Zorba, Paris, France 02-08-2025
+  url: https://www.youtube.com/watch?v=us8KAS_erPE
+  channel: FAYAFEL
+  kind: full_set
+  year: 2025
+  seconds: 1734
+  views: 288
+  embed:
+    type: youtube
+    video: us8KAS_erPE
+- title: GROS ENFANT MORT | LIVE 05.10.2024
+  url: https://www.youtube.com/watch?v=ZZ9-m8_-ePU
+  channel: OLD CROW MEDIA
+  kind: full_set
+  year: 2024
+  seconds: 1750
+  views: 301
+  embed:
+    type: youtube
+    video: ZZ9-m8_-ePU
+- title: 'Gros Enfant Mort  : titres en description [Live au Pub Keltia (Landerneau-29) - vendredi 15 mai 2026'
+  url: https://www.youtube.com/watch?v=1n3mO-9BpTA
+  channel: Bruno Guézennec
+  kind: full_set
+  year: 2026
+  seconds: 1267
+  views: 106
+  embed:
+    type: youtube
+    video: 1n3mO-9BpTA
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Gros+Enfant+Mort
+- label: Discogs
+  url: https://www.discogs.com/artist/7698561-Gros-Enfant-Mort
+- label: Bandcamp
+  url: https://grosenfantmort.bandcamp.com

@@ -1,0 +1,90 @@
+name: rpg'97
+slug: rpg-97
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Mexico
+country_code: MX
+city: Mexico City
+region: null
+geo:
+  lat: 19.4285
+  lon: -99.1277
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: rpg'97 is a hardcore band from Mexico City
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/rpg%2797/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f007216d31998e2df5769e3eaf8a2bd8.jpg
+  width: 1080
+  height: 719
+  page: https://www.last.fm/music/rpg%2797
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://rpg97.bandcamp.com
+releases:
+- title: Vol III
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1662827633_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rpg97.bandcamp.com/album/vol-iii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4100961468
+      track: 254064189
+  source: https://rpg97.bandcamp.com/album/vol-iii
+  with_links: []
+live: []
+members:
+- name: Adrián Bolaños
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Theophiloz ZX
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Damián Antón
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Crhistopher Calzada
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/rpg%2797
+- label: Bandcamp
+  url: https://rpg97.bandcamp.com

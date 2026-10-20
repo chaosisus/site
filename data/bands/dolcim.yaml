@@ -1,0 +1,203 @@
+name: Dolcim
+slug: dolcim
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Nashville
+region: Tennessee
+geo:
+  lat: 36.1659
+  lon: -86.7844
+formed: 2008
+formed_basis: first_release
+ended: 2010
+status: inactive
+status_basis: source
+periods: null
+description: Post-hardcore / screamo band from Nashville, TN formed from the ashes of Cease Upon The Capitol in 2008. Dolcim played their first show in June 2008 with Legacies and Monoliths, releasing their first demo that night. For the next year, the band largely played in Murfreesboro and increasingly in Nashville, TN, becoming part of then burgeoning DIY hardcore scene centered around the now defunct Little Hamilton Collective.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Dolcim/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/47b5abfc79514ed88df710805252c560.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Dolcim
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1481334-Dolcim
+releases:
+- title: I Am Casper
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/VwOx5EWWrXTSI0AvQLWhcKiSCeGFIrQiaVrx_MXu_a8/rs:fit/g:sm/q:90/h:600/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDk4/NTctMTI0NDc3Mzg3/OS5qcGVn.jpeg
+    width: 385
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=f9zld2gJ4bc
+    platform: youtube
+    embed:
+      type: youtube
+      video: f9zld2gJ4bc
+  source: https://www.discogs.com/master/127955-Dolcim-I-Am-Casper
+  with_links: []
+- title: Guillotine Ride
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/ZXhPGdZPkm4r7dIDWlUhSypFZoJC7I8SSwJ3mXJLios/rs:fit/g:sm/q:90/h:591/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjEy/MjYtMTMwMDYxOTcx/OC5qcGVn.jpeg
+    width: 591
+    height: 591
+  listen:
+    url: https://www.youtube.com/watch?v=576tnBY8ftM
+    platform: youtube
+    embed:
+      type: youtube
+      video: 576tnBY8ftM
+  source: https://www.discogs.com/master/611749-Dolcim-Guillotine-Ride
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Hammers
+  cover:
+    url: https://i.discogs.com/i4Ou91mniAtreZ3GjW76gtN9wFaAUSjPkesitN-94LU/rs:fit/g:sm/q:90/h:510/w:510/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzI1/NTYtMTMzNDE2MDYz/NS5qcGVn.jpeg
+    width: 510
+    height: 510
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=S0MvyVvu5A0,FoAiGcPePAA
+    platform: youtube
+    embed:
+      type: youtube
+      video: S0MvyVvu5A0
+      videos:
+      - S0MvyVvu5A0
+      - FoAiGcPePAA
+  source: https://www.discogs.com/master/426694-Dolcim-Hammers-Dolcim-Hammers
+  with_links:
+  - name: Hammers
+    slug: null
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Men As Trees
+  - Dying In Motion
+  - Le Pré Où Je Suis Mort
+  cover:
+    url: https://i.discogs.com/tygUZeq6zKUxAl1H2OruFR10bmUOqzMtU31du4lINf4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzA0/MzAtMTI4MzYzMTkx/Ni5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_l87YQS3oSPDMD9Yc1ABnG6hDuIEdtkY-E
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_l87YQS3oSPDMD9Yc1ABnG6hDuIEdtkY-E
+  source: https://www.discogs.com/release/2430430-Men-As-Trees-Dying-In-Motion-Le-Pre-Ou-Je-Suis-Mort-Dolcim-Men-As-Trees-Dying-In-Motion-Le-Pre-Ou-Je
+  with_links:
+  - name: Men As Trees
+    slug: null
+  - name: Dying In Motion
+    slug: dying-in-motion
+  - name: Le Pré Où Je Suis Mort
+    slug: le-pre-ou-je-suis-mort
+- title: We Carry The Fire
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/Zcrkn-tR7au_b8WlCw6l_qQC9ZsDkuecEGn4Hc2-56k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDU0/MzctMTYxMTQ5OTQz/MC03NjUzLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=dwzLwn1qjMc
+    platform: youtube
+    embed:
+      type: youtube
+      video: dwzLwn1qjMc
+  source: https://www.discogs.com/master/830884-Dolcim-We-Carry-The-Fire
+  with_links: []
+live: []
+members:
+- name: Sean Conley
+  id: discogs:1475404
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Cease Upon The Capitol
+    slug: cease-upon-the-capitol
+  - name: ENDAMORI
+    slug: endamori
+- name: Matt Strickland
+  id: discogs:1735832
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Cease Upon The Capitol
+    slug: cease-upon-the-capitol
+  - name: SUBJECTS/RULERS
+    slug: subjects-rulers
+- name: Justin Frazier
+  id: discogs:2613618
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: SUBJECTS/RULERS
+    slug: subjects-rulers
+- name: Roy Batts
+  id: discogs:2177038
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cease Upon The Capitol
+    slug: cease-upon-the-capitol
+  - name: SUBJECTS/RULERS
+    slug: subjects-rulers
+  - name: Altar Of Complaints
+    slug: null
+  - name: Sightblinder
+    slug: null
+connected:
+- name: Cease Upon The Capitol
+  slug: cease-upon-the-capitol
+  via:
+  - Sean Conley
+  - Matt Strickland
+  - Roy Batts
+- name: SUBJECTS/RULERS
+  slug: subjects-rulers
+  via:
+  - Matt Strickland
+  - Justin Frazier
+  - Roy Batts
+- name: ENDAMORI
+  slug: endamori
+  via:
+  - Sean Conley
+  - sean conley
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Dolcim
+- label: Discogs
+  url: https://www.discogs.com/artist/1481334-Dolcim

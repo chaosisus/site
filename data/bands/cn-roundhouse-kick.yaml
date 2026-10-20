@@ -1,0 +1,62 @@
+name: CN Roundhouse Kick
+slug: cn-roundhouse-kick
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- crust
+country: Germany
+country_code: DE
+city: Leipzig
+region: null
+geo:
+  lat: 51.3396
+  lon: 12.3713
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2010)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2091eae4784a4b918b7529133b461532.jpg
+  width: 720
+  height: 540
+  page: https://www.last.fm/music/CN+Roundhouse+Kick/+images/2091eae4784a4b918b7529133b461532
+  credit: Last.fm
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Gumilinski
+  - Топограф! Землемер
+  cover:
+    url: https://f4.bcbits.com/img/a4037626339_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadexratrecords.bandcamp.com/album/split-cd-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3354579879
+      track: 1101869985
+  source: https://sadexratrecords.bandcamp.com/album/split-cd-3
+  with_links:
+  - name: Gumilinski
+    slug: gumilinski
+  - name: Топограф! Землемер
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/CN+Roundhouse+Kick

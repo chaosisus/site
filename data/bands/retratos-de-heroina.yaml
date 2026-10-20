@@ -1,0 +1,276 @@
+name: Retratos de heroína
+slug: retratos-de-heroina
+aka:
+- Retratos De Heroina
+- Retratos de Heroina
+- Retratos de Heroína
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Chile
+country_code: CL
+city: Punta Arenas
+region: null
+geo:
+  lat: -53.1628
+  lon: -70.9092
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2020
+  - null
+description: Post-Hardcore / Screamo band from Punta Arenas, Chile.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/9709591-Retratos-de-heroína
+photo:
+  url: https://f4.bcbits.com/img/0042349186_10.jpg
+  width: 1200
+  height: 800
+  page: https://retratosdeheroina.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://retratosdeheroina.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - mis sueños son de tu adiós
+  cover:
+    url: https://f4.bcbits.com/img/a0254471368_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2167498649
+      track: 2582691604
+  source: https://larry187.bandcamp.com/album/split-ep
+  with_links:
+  - name: mis sueños son de tu adiós
+    slug: mis-suenos-son-de-tu-adios
+- title: Tutu
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/b55210e8-9260-4706-b7a0-9f093f5b1a6d/31910433033-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=g51D49aOp8I
+    platform: youtube
+    embed:
+      type: youtube
+      video: g51D49aOp8I
+  source: https://musicbrainz.org/release-group/a9376f2c-f501-467d-894a-ff0f38b759c8
+  with_links: []
+- title: Wonder Egg
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2114314064_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://retratosdeheroina.bandcamp.com/album/wonder-egg-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 36905539
+      track: 1521556602
+  source: https://retratosdeheroina.bandcamp.com/album/wonder-egg-ep
+  with_links: []
+- title: Biomecánica del Crecer
+  type: split
+  year: 2025
+  with:
+  - Los Puentes del Maule
+  - La Chicas de las Camelias
+  - Sunkel
+  cover:
+    url: https://f4.bcbits.com/img/a1937917024_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/4-way-split-biomec-nica-del-crecer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3393608946
+      track: 998946009
+  source: https://mcdla.bandcamp.com/album/4-way-split-biomec-nica-del-crecer
+  with_links:
+  - name: Los Puentes del Maule
+    slug: null
+  - name: La Chicas de las Camelias
+    slug: null
+  - name: Sunkel
+    slug: null
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - 吶喊 (TOKKAN)
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=OYCShg76fOM
+    platform: youtube
+    embed:
+      type: youtube
+      video: OYCShg76fOM
+  source: https://www.youtube.com/watch?v=OYCShg76fOM
+  with_links:
+  - name: 吶喊 (TOKKAN)
+    slug: null
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - 吶喊
+  cover:
+    url: https://coverartarchive.org/release/9073e149-ed39-419e-8b29-b90a094a3616/41743289137-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_mSq811s5B9htPZmRBriZq6rfZXaKrdhqo
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_mSq811s5B9htPZmRBriZq6rfZXaKrdhqo
+  source: https://musicbrainz.org/release-group/bb99eb48-cd7a-4205-89c0-b372dbf6d730
+  with_links:
+  - name: 吶喊
+    slug: null
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - tokkan
+  cover:
+    url: https://f4.bcbits.com/img/a0723147727_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://retratosdeheroina.bandcamp.com/album/split-tokkan
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 377598236
+      track: 1398498126
+  source: https://retratosdeheroina.bandcamp.com/album/split-tokkan
+  with_links:
+  - name: tokkan
+    slug: null
+- title: Kamihama Girls¹
+  type: ep
+  year: 2026
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nF5gwaGAsh08dSGqge9YRGn8HmWZjaSM8
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nF5gwaGAsh08dSGqge9YRGn8HmWZjaSM8
+  source: https://musicbrainz.org/release-group/16dce3ac-efe1-40cc-9c7d-e79ac95ac4b6
+  with_links: []
+live:
+- title: Retratos de Heroina — Fullset @ Viva La Danza 3, Santiago de Chile [20.7.2024]
+  url: https://www.youtube.com/watch?v=Q4q08k8I97A
+  channel: Movimiento Circular de los Arboles
+  kind: full_set
+  year: 2024
+  seconds: 2313
+  views: 368
+  embed:
+    type: youtube
+    video: Q4q08k8I97A
+- title: 'Retratos de heroína - En vivo Hainchazo #4 (5/05/2023)'
+  url: https://www.youtube.com/watch?v=kTZDX0q-j_U
+  channel: Kaname Records
+  kind: full_set
+  year: 2023
+  seconds: 791
+  views: 228
+  embed:
+    type: youtube
+    video: kTZDX0q-j_U
+- title: Retratos de Heroína - Ensayo 16/08/23
+  url: https://www.youtube.com/watch?v=nArWMJDY_VU
+  channel: TopilloCamara
+  kind: full_set
+  year: 2023
+  seconds: 1325
+  views: 178
+  embed:
+    type: youtube
+    video: nArWMJDY_VU
+- title: Retratos de heroína - Set Acústico (En vivo @ Muñecas Rotas 13/12/2025)
+  url: https://www.youtube.com/watch?v=ZqyH1iaGNxQ
+  channel: Kaname Records
+  kind: full_set
+  year: 2025
+  seconds: 1557
+  views: 101
+  embed:
+    type: youtube
+    video: ZqyH1iaGNxQ
+members:
+- name: Fernando
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: César
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Pablo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Valeria
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Cristóbal
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/6eddf639-6d7f-4cb8-86ec-f93ddc631c47
+- label: Last.fm
+  url: https://www.last.fm/music/Retratos+de+hero%C3%ADna
+- label: Discogs
+  url: https://www.discogs.com/artist/9709591-Retratos-de-heroína
+- label: Bandcamp
+  url: https://retratosdeheroina.bandcamp.com

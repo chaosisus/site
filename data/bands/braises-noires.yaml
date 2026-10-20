@@ -1,0 +1,78 @@
+name: Braises Noires
+slug: braises-noires
+aka:
+- Braises noires
+genres:
+- emoviolence
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Rouen
+region: null
+geo:
+  lat: 49.4431
+  lon: 1.0993
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Au revoir les rêves (2023)'
+periods: null
+description: Emoviolence from Rouen, France.
+description_source:
+  label: Bandcamp
+  url: https://braisesnoires.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0038215752_10.jpg
+  width: 675
+  height: 1200
+  page: https://braisesnoires.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://braisesnoires.bandcamp.com
+releases:
+- title: Au revoir les rêves
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3232255874_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://braisesnoires.bandcamp.com/album/au-revoir-les-r-ves
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 914924096
+      track: 4122578015
+  source: https://braisesnoires.bandcamp.com/album/au-revoir-les-r-ves
+  with_links: []
+- title: open letter
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4072380257_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://braisesnoires.bandcamp.com/album/open-letter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1679851488
+      track: 290877008
+  source: https://braisesnoires.bandcamp.com/album/open-letter
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Braises+Noires
+- label: Bandcamp
+  url: https://braisesnoires.bandcamp.com

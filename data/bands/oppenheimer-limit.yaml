@@ -1,0 +1,66 @@
+name: Oppenheimer Limit
+slug: oppenheimer-limit
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Ukraine
+country_code: UA
+city: Kyiv
+region: null
+geo:
+  lat: 50.4547
+  lon: 30.5238
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: мища & Oppenheimer Limit split (2010)'
+periods: null
+description: Screamo/Emo-violence band from Kiev, Ukraine.
+description_source:
+  label: Bandcamp
+  url: https://oppenheimerlimit.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0000522018_10.jpg
+  width: 500
+  height: 337
+  page: https://oppenheimerlimit.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://oppenheimerlimit.bandcamp.com
+releases:
+- title: мища & Oppenheimer Limit split
+  type: split
+  year: 2010
+  with:
+  - мища
+  cover:
+    url: https://f4.bcbits.com/img/a3479437777_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oppenheimerlimit.bandcamp.com/album/oppenheimer-limit-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3230285773
+      track: 1988741912
+  source: https://oppenheimerlimit.bandcamp.com/album/oppenheimer-limit-split
+  with_links:
+  - name: мища
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Oppenheimer+Limit
+- label: Discogs
+  url: https://www.discogs.com/artist/2953985-Oppenheimer-Limit
+- label: Bandcamp
+  url: https://oppenheimerlimit.bandcamp.com

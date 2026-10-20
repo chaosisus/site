@@ -1,0 +1,148 @@
+name: Soastasphrenas
+slug: soastasphrenas
+aka:
+- SOASTASPHRENAS
+- soastasphrenas
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo / Emoviolence band from Berlin, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/11542787-Soastasphrenas
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/19eaf09dc98a03a346b70ac432304476.jpg
+  width: 1009
+  height: 642
+  page: https://www.last.fm/music/soastasphrenas
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://soastasphrenas.bandcamp.com
+releases:
+- title: Moirae
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3465592333_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rrc-06-soastasphrenas-moirae
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 484647745
+      track: 1724807739
+  source: https://remorserecords.bandcamp.com/album/rrc-06-soastasphrenas-moirae
+  with_links: []
+- title: Eris
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3220086620_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vinarecords.bandcamp.com/album/eris
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3668885453
+      track: 3897173976
+  source: https://vinarecords.bandcamp.com/album/eris
+  with_links: []
+live:
+- title: soastasphrenas - eris release show full live set
+  url: https://www.youtube.com/watch?v=wnK1m41tqsk
+  channel: soastasphrenas
+  kind: full_set
+  year: 2026
+  seconds: 2154
+  views: 333
+  embed:
+    type: youtube
+    video: wnK1m41tqsk
+- title: soastasphrenas - live in jena 12.01.24
+  url: https://www.youtube.com/watch?v=2tXkVG1AAOk
+  channel: WinXPPro
+  kind: full_set
+  year: 2024
+  seconds: 1567
+  views: 164
+  embed:
+    type: youtube
+    video: 2tXkVG1AAOk
+- title: soastasphrenas live @ Neue Zukunft
+  url: https://www.youtube.com/watch?v=8eHVmZcJwpc
+  channel: Leandro Solagna
+  kind: full_set
+  year: 2025
+  seconds: 2171
+  views: 50
+  embed:
+    type: youtube
+    video: 8eHVmZcJwpc
+- title: soastasphrenas live @ Neue Zukunft
+  url: https://www.youtube.com/watch?v=67hLQttvMXs
+  channel: Leandro Solagna
+  kind: full_set
+  year: 2025
+  seconds: 1063
+  views: 34
+  embed:
+    type: youtube
+    video: 67hLQttvMXs
+members:
+- name: Nate U
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alex M
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Markos
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chris
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/soastasphrenas
+- label: Discogs
+  url: https://www.discogs.com/artist/11542787-Soastasphrenas
+- label: Bandcamp
+  url: https://soastasphrenas.bandcamp.com

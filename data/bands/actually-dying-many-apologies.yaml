@@ -1,0 +1,100 @@
+name: Actually Dying, Many Apologies
+slug: actually-dying-many-apologies
+aka:
+- ACTUALLY DYING, many apologies
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+- grind
+- emo
+country: United States
+country_code: US
+city: Lawrence
+region: Kansas
+geo:
+  lat: 38.9717
+  lon: -95.2352
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: s/t (2016)'
+periods: null
+description: Short-lived improvisational emoviolence band from Lawrence, Kansas, active in 2016.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Actually+Dying,+Many+Apologies/+wiki
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4831592-Actually-Dying-Many-Apologies
+releases:
+- title: Somewhere Between Kansas and Boston... Halfway To Oz
+  type: split
+  year: 2015
+  with:
+  - We Watched In Horror
+  cover:
+    url: https://f4.bcbits.com/img/a3549463876_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nattygray.bandcamp.com/album/somewhere-between-kansas-and-boston-halfway-to-oz-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2697964418
+      track: 1842520648
+  source: https://nattygray.bandcamp.com/album/somewhere-between-kansas-and-boston-halfway-to-oz-split-ep
+  with_links:
+  - name: We Watched In Horror
+    slug: null
+- title: s/t
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1390868648_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://confusionspecialistrecords.bandcamp.com/album/s-t-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3316576120
+      track: 3377001476
+  source: https://confusionspecialistrecords.bandcamp.com/album/s-t-ep
+  with_links: []
+live: []
+members:
+- name: Natty Gray
+  id: discogs:4831593
+  status: current
+  roles:
+  - programming
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Kizumono no Hanako
+    slug: null
+  - name: Aaron and Natty
+    slug: null
+- name: Robbie
+  id: discogs:5237274
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Actually+Dying,+Many+Apologies
+- label: Discogs
+  url: https://www.discogs.com/artist/4831592-Actually-Dying-Many-Apologies

@@ -1,0 +1,138 @@
+name: Sostre!
+slug: sostre
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+- emo
+country: United States
+country_code: US
+city: Buffalo
+region: New York
+geo:
+  lat: 42.8865
+  lon: -78.8784
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Four-piece screamo band from Buffalo, NY.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Sostre%21/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042756347_10.jpg
+  width: 1200
+  height: 800
+  page: https://sostrescreamo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sostrescreamo.bandcamp.com
+releases:
+- title: Accessory To The Murder Of My Best Friend
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2909279930_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sostrescreamo.bandcamp.com/album/accessory-to-the-murder-of-my-best-friend
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1692034515
+      track: 234686763
+  source: https://sostrescreamo.bandcamp.com/album/accessory-to-the-murder-of-my-best-friend
+  with_links: []
+- title: there is a sickness here...
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3109513177_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/there-is-a-sickness-here
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 385894925
+      track: 528722512
+  source: https://oliverglennrecords.bandcamp.com/album/there-is-a-sickness-here
+  with_links: []
+live:
+- title: Sostre! [FULL SET] Live at Area 54, Buffalo, NY, June 17, 2025
+  url: https://www.youtube.com/watch?v=AOYY4wgWdQI
+  channel: lakeeriemonster
+  kind: full_set
+  year: 2025
+  seconds: 1273
+  views: 354
+  embed:
+    type: youtube
+    video: AOYY4wgWdQI
+- title: Sostre! live at the Cambridge Community Center  2026
+  url: https://www.youtube.com/watch?v=Ke4V3ObS4Rw
+  channel: DONGLEBANQUET.MP4
+  kind: full_set
+  year: 2026
+  seconds: 1153
+  views: 82
+  embed:
+    type: youtube
+    video: Ke4V3ObS4Rw
+- title: Sostre! [FULL SET] Live at Area 54, Buffalo, NY, November 9, 2025
+  url: https://www.youtube.com/watch?v=1mED77OVaaE
+  channel: lakeeriemonster
+  kind: full_set
+  year: 2025
+  seconds: 1408
+  views: 99
+  embed:
+    type: youtube
+    video: 1mED77OVaaE
+members:
+- name: AJ Carbone
+  id: discogs:16512452
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Sam Blum
+  id: discogs:16512455
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mason Cole
+  id: discogs:16512458
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Teagan Finnegan
+  id: discogs:16512461
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sostre%21
+- label: Discogs
+  url: https://www.discogs.com/artist/16492655-Sostre!
+- label: Bandcamp
+  url: https://sostrescreamo.bandcamp.com

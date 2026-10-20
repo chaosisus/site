@@ -1,0 +1,300 @@
+name: For Your Health
+slug: for-your-health
+aka:
+- For your health
+- for your health
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Columbus
+region: Ohio
+geo:
+  lat: 39.9612
+  lon: -82.9988
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2018
+  - null
+description: For Your Health is a four-piece emoviolence band from Columbus, Ohio. They were formed in 2018 and include members from Arrows In Her. They blend the visceral shrieks and spasms of screamo with the noise and dissonance of bands like Some Girls and Blood Brothers.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/for+your+health/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b14e79523085e2a66b0ea6043aaf199a.jpg
+  width: 682
+  height: 852
+  page: https://www.last.fm/music/for+your+health
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://foryourhealth.bandcamp.com
+releases:
+- title: Death of Spring
+  type: split
+  year: 2019
+  with:
+  - Shin Guard
+  cover:
+    url: https://f4.bcbits.com/img/a2767987179_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foryourhealth.bandcamp.com/album/death-of-spring-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1944158517
+      track: 749103448
+  source: https://foryourhealth.bandcamp.com/album/death-of-spring-2
+  with_links:
+  - name: Shin Guard
+    slug: null
+- title: Nosebleeds
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0555892909_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/nosebleeds
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1659923160
+      track: 2418626040
+  source: https://middlemanrecords.bandcamp.com/album/nosebleeds
+  with_links: []
+- title: $creamo Money
+  type: split
+  year: 2021
+  with:
+  - Alice Hirsch
+  cover:
+    url: https://i.discogs.com/M_QwzJRPusRMA5neaEAEQZmpqum_mcNKaA_yiMHst9Q/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjQz/NjU5LTE2NTU3ODI1/OTAtMzQ0MC5qcGVn.jpeg
+    width: 450
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/23643659-Alice-Hirsch-For-Your-Health-creamo-Money
+  with_links:
+  - name: Alice Hirsch
+    slug: null
+- title: In Spite Of
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2476887619_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foryourhealth.bandcamp.com/album/in-spite-of
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2739369887
+      track: 3184136213
+  source: https://foryourhealth.bandcamp.com/album/in-spite-of
+  with_links: []
+- title: hymns for the scorned
+  type: split
+  year: 2022
+  with:
+  - awakebutstillinbed
+  cover:
+    url: https://f4.bcbits.com/img/a3297322651_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foryourhealth.bandcamp.com/album/hymns-for-the-scorned
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2112431887
+      track: 1458278571
+  source: https://foryourhealth.bandcamp.com/album/hymns-for-the-scorned
+  with_links:
+  - name: awakebutstillinbed
+    slug: null
+- title: This Bitter Garden
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3147785115_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foryourhealth.bandcamp.com/album/this-bitter-garden
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2647969832
+      track: 3034450007
+  source: https://foryourhealth.bandcamp.com/album/this-bitter-garden
+  with_links: []
+live:
+- title: For Your Health on Audiotree Live (Full Session)
+  url: https://www.youtube.com/watch?v=z2WXLfOp3Zk
+  channel: Audiotree
+  kind: session
+  year: 2021
+  seconds: 1441
+  views: 9595
+  embed:
+    type: youtube
+    video: z2WXLfOp3Zk
+- title: '[hate5six] For Your Health - November 19, 2020'
+  url: https://www.youtube.com/watch?v=GtRKkyE1k-M
+  channel: hate5six
+  kind: full_set
+  year: 2020
+  seconds: 1341
+  views: 20105
+  embed:
+    type: youtube
+    video: GtRKkyE1k-M
+- title: '[hate5six] For Your Health - January 20, 2023'
+  url: https://www.youtube.com/watch?v=787ncdtI6Gg
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 2018
+  views: 2593
+  embed:
+    type: youtube
+    video: 787ncdtI6Gg
+- title: For Your Health - FULL SET • 1.6.19 • Philly, Pa
+  url: https://www.youtube.com/watch?v=6TGe67VBGg0
+  channel: Feet First Productions
+  kind: full_set
+  year: 2019
+  seconds: 857
+  views: 926
+  embed:
+    type: youtube
+    video: 6TGe67VBGg0
+- title: For Your Health • FULL SET • Philly  • 10.10.21
+  url: https://www.youtube.com/watch?v=z4a6y2VoDRc
+  channel: Feet First Productions
+  kind: full_set
+  year: 2021
+  seconds: 1800
+  views: 507
+  embed:
+    type: youtube
+    video: z4a6y2VoDRc
+- title: For Your Health, FULL SET, Live at The Mr Roboto Project, September 30th, 2021
+  url: https://www.youtube.com/watch?v=g5Mq5CFmwdE
+  channel: Sixty Six Inc
+  kind: full_set
+  year: 2021
+  seconds: 1840
+  views: 194
+  embed:
+    type: youtube
+    video: g5Mq5CFmwdE
+members:
+- name: Hayden Rodriguez
+  id: discogs:7540937
+  status: current
+  roles:
+  - vocals
+  years: 2018–present
+  also: []
+- name: Rosa Delgado
+  id: discogs:8227148
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: 2020–present
+  also:
+  - name: Clavel
+    slug: clavel
+  - name: Senza
+    slug: senza
+  - name: Gøssip
+    slug: null
+  - name: Big Time Sniper
+    slug: null
+  - name: Flowersforpersephone
+    slug: null
+- name: Nicholas Marzluf
+  id: discogs:4888447
+  status: current
+  roles:
+  - backing vocals
+  - guitar
+  years: 2023–present
+  also: []
+- name: Simona Morales
+  id: mb:79e19ed6-09ce-481d-9d36-c44184bbf230
+  status: current
+  roles:
+  - backing vocals
+  - synthesizer
+  - keyboards
+  - piano
+  years: 2022–present
+  also:
+  - name: insignificant other
+    slug: null
+- name: Damian Chacon
+  id: mb:529a8114-b36e-4eb0-bd4d-ebc129671efd
+  status: former
+  roles:
+  - guitar
+  - backing vocals
+  years: 2018–2022
+  also:
+  - name: Arrows in Her
+    slug: null
+- name: Johnny DeBorde
+  id: discogs:7540935
+  status: former
+  roles:
+  - bass
+  years: 2018–present
+  also: []
+- name: Sandro Zambrano‐Villa
+  id: mb:9119a45e-ece4-431c-97f4-5595e49c037b
+  status: former
+  roles:
+  - drums
+  years: 2018–2019
+  also: []
+- name: Mike Mapes
+  id: mb:bfece0df-8512-4194-97c2-d1a21dc912ae
+  status: former
+  roles:
+  - drums
+  years: 2019–2023
+  also: []
+connected:
+- name: Clavel
+  slug: clavel
+  via:
+  - Rosa Delgado
+- name: Senza
+  slug: senza
+  via:
+  - Rosa Delgado
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3a1e54da-7869-4a75-be3a-5688029a23ae
+- label: Last.fm
+  url: https://www.last.fm/music/for+your+health
+- label: Discogs
+  url: https://www.discogs.com/artist/6788024-For-Your-Health
+- label: Bandcamp
+  url: https://foryourhealth.bandcamp.com

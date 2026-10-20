@@ -1,0 +1,161 @@
+name: Chuck Bass
+slug: chuck-bass
+aka:
+- CHUCK BASS
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Germany
+country_code: DE
+city: Kiel
+region: null
+geo:
+  lat: 54.3213
+  lon: 10.1349
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Autumn Almanac (2016)'
+periods: null
+description: Chuck Bass is a four-piece German hardcore punk band formed in Kiel, Germany in 2012.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Chuck+Bass/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/62b6084f3c4b4ad19dfa255b6836b6af.png
+  width: 960
+  height: 636
+  page: https://www.last.fm/music/Chuck+Bass
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://chuckbasshc.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1498486620_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chuckbasshc.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3023394717
+      track: 1552614907
+  source: https://chuckbasshc.bandcamp.com/album/ep
+  with_links: []
+- title: Making Waves
+  type: split
+  year: 2014
+  with:
+  - Fiesta Bizarra
+  - Uragano
+  - Urughai
+  cover:
+    url: https://f4.bcbits.com/img/a0888948873_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chuckbasshc.bandcamp.com/album/making-waves
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 739193790
+      track: 1073631901
+  source: https://www.discogs.com/master/1053354-Chuck-Bass-Fiesta-Bizarra-Uragano-Urughai-Making-Waves
+  with_links:
+  - name: Fiesta Bizarra
+    slug: fiesta-bizarra
+  - name: Uragano
+    slug: uragano
+  - name: Urughai
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Vi Som Älskade Varandra Så Mycket
+  cover:
+    url: https://f4.bcbits.com/img/a0901598194_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chuckbasshc.bandcamp.com/album/chuck-bass-vi-som-lskade-varandra-s-mycket-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2180260805
+      track: 221610218
+  source: https://chuckbasshc.bandcamp.com/album/chuck-bass-vi-som-lskade-varandra-s-mycket-split-7
+  with_links:
+  - name: Vi Som Älskade Varandra Så Mycket
+    slug: vi-som-alskade-varandra-sa-mycket
+- title: The Autumn Almanac
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4203334563_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chuckbasshc.bandcamp.com/album/the-autumn-almanac
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3547075299
+      track: 764404621
+  source: https://chuckbasshc.bandcamp.com/album/the-autumn-almanac
+  with_links: []
+live: []
+members:
+- name: Adrian Moresmau
+  id: discogs:5162567
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Hannes Westphal
+  id: discogs:5162568
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Migal
+    slug: migal
+  - name: Dieter Jackson
+    slug: null
+  - name: Кальк
+    slug: null
+- name: Felix Lohmann
+  id: discogs:5162569
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Migal
+    slug: migal
+connected:
+- name: Migal
+  slug: migal
+  via:
+  - Hannes Westphal
+  - Felix Lohmann
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Chuck+Bass
+- label: Discogs
+  url: https://www.discogs.com/artist/3451995-Chuck-Bass
+- label: Bandcamp
+  url: https://chuckbasshc.bandcamp.com

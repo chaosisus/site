@@ -1,0 +1,108 @@
+name: Sixpence
+slug: sixpence
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: Denmark
+country_code: DK
+city: Aalborg
+region: null
+geo:
+  lat: 57.048
+  lon: 9.9187
+formed: 1995
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Danish rock (Hardcore) trio from Aalborg.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1220439-Sixpence
+photo:
+  url: https://i.discogs.com/68if_VUnEPawwZtwd6JDef7_LJebgFrg4Bt4ayDF6A0/rs:fit/g:sm/q:90/h:326/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMjA0/MzktMTczNjk0NDYz/MS0zODA1LmpwZWc.jpeg
+  width: 599
+  height: 326
+  page: https://www.discogs.com/artist/1220439-Sixpence
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1220439-Sixpence
+releases:
+- title: Abreact
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/VMyf-rXJR7tFdmb3KN6-phpBK7jHtHlWuHvgm07tkkI/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzU5/NjgtMTcxNTkxMDI4/OS04MzA3LmpwZWc.jpeg
+    width: 591
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=qtqlH2cyALw
+    platform: youtube
+    embed:
+      type: youtube
+      video: qtqlH2cyALw
+  source: https://www.discogs.com/release/3475968-Sixpence-Abreact
+  with_links: []
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Envy
+  cover:
+    url: https://i.discogs.com/GtP9tiLOdWRjgkGWQu9N2Hree4jy5muxU2O4g4Nx0r8/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTg3/OTQtMTYwNTQ0NDk2/OC0yNDU4LmpwZWc.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=nUr3uob_gns
+    platform: youtube
+    embed:
+      type: youtube
+      video: nUr3uob_gns
+  source: https://www.discogs.com/release/1458794-Envy-2-Sixpence-Envy-Sixpence
+  with_links:
+  - name: Envy
+    slug: envy
+live: []
+members:
+- name: Simon Tornby
+  id: discogs:1695820
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: My Friend George
+    slug: null
+  - name: Den Nørrejyske Øs Stororkester For Opløst Mønstermusik
+    slug: null
+  - name: Fossils
+    slug: null
+  - name: Starcrash
+    slug: null
+  - name: New Money
+    slug: null
+- name: Jesper Andersen
+  id: discogs:9432313
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Janus Schumacher
+  id: discogs:9601042
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1220439-Sixpence

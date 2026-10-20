@@ -1,0 +1,236 @@
+name: Trainwreck
+slug: trainwreck
+aka:
+- TRAINWRECK
+genres:
+- screamo
+tags:
+- crust
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2005
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2015
+description: Trainwreck - Germany (2005-2015) Trainwreck (Aachen, Bremen, Göttingen) were a DIY neocrust/screamo band. They started rehearsing in October 2005. They've played five European, one UK, one Japan and two US tours towards the end of their tenure. Trainwreck's vision of crust was descendant to His Hero Is Gone, something they were never afraid to wear on their sleeves (they even covered the iconic opener 'Like Weeds' on their debut EP) but with a very emotional twist.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Trainwreck/+wiki
+photo:
+  url: https://i.discogs.com/juJ4LNgnRjiWTkvUJ4O88MaNFIBjc8z34lgClcMDduo/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk3NDY2/NS0xMjkzMTg3MjMz/LmpwZWc.jpeg
+  width: 600
+  height: 450
+  page: https://www.discogs.com/artist/974665-Trainwreck
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://trainwreck5.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0935596889_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://trainwreck5.bandcamp.com/album/ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Comadre
+  cover:
+    url: https://f4.bcbits.com/img/a2191842269_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_lQIIeMOSo9tRpfowcArwGjQ-aax1djzfY
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_lQIIeMOSo9tRpfowcArwGjQ-aax1djzfY
+  source: https://musicbrainz.org/release-group/57da237a-b058-4a71-9788-ec64c10dec8f
+  with_links:
+  - name: Comadre
+    slug: comadre
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Zann
+  - Ghostlimb
+  - Perth Express
+  cover:
+    url: https://f4.bcbits.com/img/a3013176744_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trainwreck5.bandcamp.com/album/4way-split-lp-with-zann-ghostlimb-perth-express
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 661589563
+      track: 3287427721
+  source: https://trainwreck5.bandcamp.com/album/4way-split-lp-with-zann-ghostlimb-perth-express
+  with_links:
+  - name: Zann
+    slug: zann
+  - name: Ghostlimb
+    slug: null
+  - name: Perth Express
+    slug: null
+- title: of concrete canyons and inner wastelands
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3314813579_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trainwreck5.bandcamp.com/album/of-concrete-canyons-and-inner-wastelands
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4145127571
+      track: 3841762325
+  source: https://trainwreck5.bandcamp.com/album/of-concrete-canyons-and-inner-wastelands
+  with_links: []
+- title: if there is light, it will find you
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2707559079_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trainwreck5.bandcamp.com/album/if-there-is-light-it-will-find-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1184776893
+      track: 1998818788
+  source: https://trainwreck5.bandcamp.com/album/if-there-is-light-it-will-find-you
+  with_links: []
+- title: old departures, new beginnings
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0188148990_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rockstarrecords.bandcamp.com/album/old-departures-new-beginnings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3658125920
+      track: 1137919847
+  source: https://rockstarrecords.bandcamp.com/album/old-departures-new-beginnings
+  with_links: []
+live: []
+members:
+- name: Klip Calhoun
+  id: mb:015172f7-82d8-4f12-b1f8-dd13eb6266c8
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Andreas Bongartz
+  id: discogs:1599671
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Engrave
+    slug: null
+- name: Benjamin Krasemann
+  id: discogs:1651420
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The 244GL
+    slug: the-244gl
+  - name: I Not Dance
+    slug: null
+  - name: Glasses
+    slug: null
+  - name: Six Year Plan
+    slug: null
+  - name: Wire Love
+    slug: null
+- name: Marc Aufderstrasse
+  id: discogs:1660461
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Eaves
+    slug: eaves
+  - name: Glasses
+    slug: null
+  - name: Knifefight!
+    slug: null
+  - name: The Tidal Sleep
+    slug: null
+  - name: Gift
+    slug: null
+- name: Felix Guillot
+  id: discogs:1660465
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Eaves
+    slug: eaves
+  - name: Francis Brady
+    slug: francis-brady
+- name: Michael Baum
+  id: discogs:2529883
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Drown In Frustration
+    slug: null
+  - name: Man The Change
+    slug: null
+connected:
+- name: Eaves
+  slug: eaves
+  via:
+  - Marc Aufderstrasse
+  - Felix Guillot
+- name: Francis Brady
+  slug: francis-brady
+  via:
+  - Felix Guillot
+- name: The 244GL
+  slug: the-244gl
+  via:
+  - Benjamin Krasemann
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/38180268-5a0f-4867-8d61-49ba264edd1f
+- label: Discogs
+  url: https://www.discogs.com/artist/974665-Trainwreck
+- label: Bandcamp
+  url: https://trainwreck5.bandcamp.com

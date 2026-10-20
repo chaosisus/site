@@ -1,0 +1,121 @@
+name: Kaiba
+slug: kaiba
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Pittsburgh
+region: Pennsylvania
+geo:
+  lat: 40.4406
+  lon: -79.9959
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Three Trysts (2022)'
+periods: null
+description: Kaiba are a four-piece skramz outfit formed during summer of 2019 in Athens, Ohio. They are currently based in Pittsburgh, Pennsylvania.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kaiba/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0030416268_10.jpg
+  width: 550
+  height: 367
+  page: https://kaiba.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kaiba.bandcamp.com
+releases:
+- title: Three Trysts
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4106873034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kaiba.bandcamp.com/album/three-trysts-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4170728575
+      track: 1355149810
+  source: https://tciithrecords.bandcamp.com/album/three-trysts
+  with_links: []
+live:
+- title: KAIBA - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=azk-oss8jtk
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 1468
+  views: 220
+  embed:
+    type: youtube
+    video: azk-oss8jtk
+- title: Kaiba - Live @The Union in Athens (4/16/23)
+  url: https://www.youtube.com/watch?v=UmD6SJpFwag
+  channel: Kaiba
+  kind: full_set
+  year: 2023
+  seconds: 1867
+  views: 897
+  embed:
+    type: youtube
+    video: UmD6SJpFwag
+- title: '[Modest Director] Kaiba - October 21, 2024'
+  url: https://www.youtube.com/watch?v=zZaiXt8fmKQ
+  channel: Modest Director
+  kind: full_set
+  year: 2024
+  seconds: 1775
+  views: 298
+  embed:
+    type: youtube
+    video: zZaiXt8fmKQ
+members:
+- name: Lane
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Emma
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jack
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jeff
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kaiba
+- label: Discogs
+  url: https://www.discogs.com/artist/11569694-Kaiba
+- label: Bandcamp
+  url: https://kaiba.bandcamp.com

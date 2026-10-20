@@ -1,0 +1,87 @@
+name: Drop of honey
+slug: drop-of-honey
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Boise
+region: Idaho
+geo:
+  lat: 43.6135
+  lon: -116.2035
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Boise, Idaho Screamo
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/18253518-Drop-Of-Honey
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3b1dccd5e534c98224b76cbf21faa718.jpg
+  width: 789
+  height: 641
+  page: https://www.last.fm/music/drop+of+honey
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://dropofhoney.bandcamp.com
+releases:
+- title: an unkindness
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1772505573_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dropofhoney.bandcamp.com/album/an-unkindness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3851236149
+      track: 1687812047
+  source: https://dropofhoney.bandcamp.com/album/an-unkindness
+  with_links: []
+- title: Drop of honey
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1642911019_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dropofhoney.bandcamp.com/album/drop-of-honey
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 51529582
+      track: 2752566044
+  source: https://dropofhoney.bandcamp.com/album/drop-of-honey
+  with_links: []
+live:
+- title: Drop of Honey - Live at Realms Arcade March 21st, 2024
+  url: https://www.youtube.com/watch?v=LoLqyGqz0pk
+  channel: Cheddar The Cat
+  kind: full_set
+  year: 2024
+  seconds: 1931
+  views: 108
+  embed:
+    type: youtube
+    video: LoLqyGqz0pk
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/drop+of+honey
+- label: Discogs
+  url: https://www.discogs.com/artist/18253518-Drop-Of-Honey
+- label: Bandcamp
+  url: https://dropofhoney.bandcamp.com

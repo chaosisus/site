@@ -1,0 +1,74 @@
+name: no quiero estar aquí...
+slug: no-quiero-estar-aqui
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Mexico
+country_code: MX
+city: Santiago De Querétaro
+region: null
+geo:
+  lat: 20.5881
+  lon: -100.3881
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0040522707_10.jpg
+  width: 828
+  height: 525
+  page: https://noquieroestaraqui.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://noquieroestaraqui.bandcamp.com
+releases:
+- title: '...te matará'
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2851310341_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://noquieroestaraqui.bandcamp.com/album/te-matar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1597408374
+      track: 2072763453
+  source: https://noquieroestaraqui.bandcamp.com/album/te-matar
+  with_links: []
+- title: s/t
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1916396209_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://noquieroestaraqui.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4135013317
+      track: 809577546
+  source: https://noquieroestaraqui.bandcamp.com/album/s-t
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/no+quiero+estar+aqu%C3%AD...
+- label: Bandcamp
+  url: https://noquieroestaraqui.bandcamp.com

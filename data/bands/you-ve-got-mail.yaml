@@ -1,0 +1,101 @@
+name: You've Got Mail
+slug: you-ve-got-mail
+aka:
+- you've got mail
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Valencia
+region: null
+geo:
+  lat: 39.4739
+  lon: -0.3797
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0042085055_10.jpg
+  width: 1200
+  height: 900
+  page: https://youvegotmail.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://youvegotmail.bandcamp.com
+releases:
+- title: Cease & Desist
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2890369521_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youvegotmail.bandcamp.com/album/cease-desist
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2766462398
+      track: 2639116028
+  source: https://youvegotmail.bandcamp.com/album/cease-desist
+  with_links: []
+live: []
+members:
+- name: Auri
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Heidi
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Fiora
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Xavi
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: mario
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/You%27ve+Got+Mail
+- label: Discogs
+  url: https://www.discogs.com/artist/17355847-Youve-Got-Mail
+- label: Bandcamp
+  url: https://youvegotmail.bandcamp.com

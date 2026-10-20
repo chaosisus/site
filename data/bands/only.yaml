@@ -1,0 +1,134 @@
+name: Only
+slug: only
+aka:
+- ONLY
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Berlin screamo band
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/8288bda8-5fe2-4405-b5d6-9d21044c1308
+photo:
+  url: https://f4.bcbits.com/img/0033104113_10.jpg
+  width: 1200
+  height: 1200
+  page: https://only-bln.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://only-bln.bandcamp.com
+releases:
+- title: I
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1306053447_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 151958001
+      track: 2980888242
+  source: https://shoverec.bandcamp.com/album/i
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Barabbas, du förtappade
+  - Entes Anomicos
+  cover:
+    url: https://f4.bcbits.com/img/a3648591548_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://only-bln.bandcamp.com/album/only-barabbas-du-f-rtappade
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4175474706
+      track: 3902832750
+  source: https://only-bln.bandcamp.com/album/only-barabbas-du-f-rtappade
+  with_links:
+  - name: Barabbas, du förtappade
+    slug: barabbas-du-fortappade
+  - name: Entes Anomicos
+    slug: null
+- title: Eyes Wide Open
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1967770516_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vinarecords.bandcamp.com/album/eyes-wide-open
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 363501526
+      track: 1702138400
+  source: https://vinarecords.bandcamp.com/album/eyes-wide-open
+  with_links: []
+live: []
+members:
+- name: Giulio Daverio
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Massimo Capobianco
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Keir Rodan
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Cesar Gutierrez
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8288bda8-5fe2-4405-b5d6-9d21044c1308
+- label: Discogs
+  url: https://www.discogs.com/artist/12738155-Only-6
+- label: Bandcamp
+  url: https://only-bln.bandcamp.com

@@ -1,0 +1,241 @@
+name: Knumears
+slug: knumears
+aka:
+- knumears
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2018
+  - null
+description: Knumears is a three-piece screamo act from Los Angeles, California. Originally formed in 2018 as Turn Away, they decided to change their name to Knumears (Pronounced as Numb Ears) and released their room demos in 2020 on SoundCloud. In 2022, they released a split EP with LA trio Vs Self, and a single titled One Measured Zero with an Eye.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/knumears/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6d811b751821a82c49104a859352e559.jpg
+  width: 1080
+  height: 1001
+  page: https://www.last.fm/music/knumears/+images/6d811b751821a82c49104a859352e559
+  credit: Last.fm user chuunige
+  license: null
+  reviewed: true
+links:
+- label: official site
+  url: https://knumears.com/
+- label: bandcamp
+  url: https://knumears.bandcamp.com
+releases:
+- title: A Shout to See
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2199835105_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://selfversedrecords.bandcamp.com/album/a-shout-to-see
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3277633133
+      track: 2454309044
+  source: https://selfversedrecords.bandcamp.com/album/a-shout-to-see
+  with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Vs Self
+  cover:
+    url: https://f4.bcbits.com/img/a2624588447_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://knumears.bandcamp.com/album/split-with-vs-self
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4130541166
+      track: 2666390735
+  source: https://knumears.bandcamp.com/album/split-with-vs-self
+  with_links:
+  - name: Vs Self
+    slug: vs-self
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - clay birds
+  cover:
+    url: https://f4.bcbits.com/img/a4062450740_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://knumears.bandcamp.com/album/split-with-clay-birds
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1134277987
+  source: https://knumears.bandcamp.com/album/split-with-clay-birds
+  with_links:
+  - name: clay birds
+    slug: clay-birds
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Catalyst...
+  - vs self
+  - Party Hats
+  cover:
+    url: https://coverartarchive.org/release/5efa4905-3d51-4709-8fee-5fbc73ebab2c/42291303883-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=8XIqBFt7Wqo
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8XIqBFt7Wqo
+  source: https://musicbrainz.org/release-group/ecb3f1bd-c538-44b5-aca8-e279f0cc270e
+  with_links:
+  - name: Catalyst...
+    slug: catalyst
+  - name: vs self
+    slug: vs-self
+  - name: Party Hats
+    slug: party-hats
+- title: Directions
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0268752201_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://knumears.bandcamp.com/album/directions
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 628591188
+      track: 216208123
+  source: https://knumears.bandcamp.com/album/directions
+  with_links: []
+live:
+- title: Knumears on Audiotree Live (Full Session)
+  url: https://www.youtube.com/watch?v=zMuZDAyRbR8
+  channel: Audiotree
+  kind: session
+  year: 2026
+  seconds: 1770
+  views: 19521
+  embed:
+    type: youtube
+    video: zMuZDAyRbR8
+- title: knumears live @ 1720 2/17/24
+  url: https://www.youtube.com/watch?v=LRK3qQLBqzk
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1811
+  views: 23147
+  embed:
+    type: youtube
+    video: LRK3qQLBqzk
+- title: knumears live @ 1720 (a shout to see in full + other songs) 12/22/24
+  url: https://www.youtube.com/watch?v=Iw2Pf6Yb3ZU
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 2416
+  views: 9178
+  embed:
+    type: youtube
+    video: Iw2Pf6Yb3ZU
+- title: '[hate5six] Knumears - December 01, 2023'
+  url: https://www.youtube.com/watch?v=_D29FZjuqLc
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1116
+  views: 7163
+  embed:
+    type: youtube
+    video: _D29FZjuqLc
+- title: KNUMEARS - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=EskLzAsTgF4
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1871
+  views: 2254
+  embed:
+    type: youtube
+    video: EskLzAsTgF4
+- title: Knumears - Bridged | Audiotree Live
+  url: https://www.youtube.com/watch?v=r3B5P03uKqQ
+  channel: Audiotree
+  kind: live_song
+  year: 2026
+  seconds: 240
+  views: 1737
+  embed:
+    type: youtube
+    video: r3B5P03uKqQ
+members:
+- name: Matthew Cole
+  id: discogs:17014315
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Dante Gracia II
+  id: discogs:17014309
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Vs Self
+    slug: vs-self
+- name: Frankie Lopez
+  id: discogs:17014312
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Vs Self
+  slug: vs-self
+  via:
+  - Dante Gracia II
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b52410e4-2d30-4d2a-a1d5-86090ac8dd57
+- label: Last.fm
+  url: https://www.last.fm/music/knumears
+- label: Discogs
+  url: https://www.discogs.com/artist/12398536-Knumears
+- label: Bandcamp
+  url: https://knumears.bandcamp.com

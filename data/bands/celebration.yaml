@@ -1,0 +1,109 @@
+name: Celebration
+slug: celebration
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Columbia
+region: Missouri
+geo:
+  lat: 38.9517
+  lon: -92.3341
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: SHOOK (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0011680968_10.jpg
+  width: 1200
+  height: 934
+  page: https://celebration666.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://celebration666.bandcamp.com
+releases:
+- title: Sompting
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1790489831_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://celebration666.bandcamp.com/album/sompting
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2089962046
+      track: 835619631
+  source: https://celebration666.bandcamp.com/album/sompting
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Under A Sky So Blue
+  cover:
+    url: https://f4.bcbits.com/img/a3756371337_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://celebration666.bandcamp.com/album/split-7-with-under-a-sky-so-blue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3917630208
+      track: 3000608934
+  source: https://celebration666.bandcamp.com/album/split-7-with-under-a-sky-so-blue
+  with_links:
+  - name: Under A Sky So Blue
+    slug: under-a-sky-so-blue
+- title: SHOOK
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1695108583_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://celebration666.bandcamp.com/album/shook-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3419955393
+      track: 619732340
+  source: https://celebration666.bandcamp.com/album/shook-4
+  with_links: []
+live: []
+members:
+- name: Evan Little
+  id: discogs:7105268
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rifle Cult
+    slug: null
+  - name: Nerver
+    slug: null
+  - name: Saps
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5016983-Celebration-14
+- label: Bandcamp
+  url: https://celebration666.bandcamp.com

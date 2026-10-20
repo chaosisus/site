@@ -1,0 +1,77 @@
+name: itlookssinister
+slug: itlookssinister
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Slovakia
+country_code: SK
+city: Košice
+region: null
+geo:
+  lat: 48.7144
+  lon: 21.258
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/166e8399d3c7201ac10260cb91917d29.jpg
+  width: 1108
+  height: 741
+  page: https://www.last.fm/music/itlookssinister
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://itlookssinister.bandcamp.com
+releases:
+- title: itlookssinister
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2578426334_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vezak.bandcamp.com/album/itlookssinister
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3590563133
+      track: 2770210318
+  source: https://vezak.bandcamp.com/album/itlookssinister
+  with_links: []
+live: []
+members:
+- name: Ivan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ďoďo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jonáš
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/itlookssinister
+- label: Discogs
+  url: https://www.discogs.com/artist/17539536-itlookssinister
+- label: Bandcamp
+  url: https://itlookssinister.bandcamp.com

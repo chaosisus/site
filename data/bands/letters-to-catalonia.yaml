@@ -1,0 +1,177 @@
+name: Letters To Catalonia
+slug: letters-to-catalonia
+aka:
+- Letters to Catalonia
+- letters to catalonia
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: fragmentary (2017)'
+periods: null
+description: Letters to Catalonia is a screamo band from Southern California featuring members of SeeYouSpaceCowboy, Nuvolascura, Ghost Spirit, and Curtains.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Letters+To+Catalonia/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/631b4e2f96349338e46a1d1a19ed47d0.jpg
+  width: 1080
+  height: 812
+  page: https://www.last.fm/music/Letters+To+Catalonia
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://letterstocatalonia.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - ilill
+  cover:
+    url: https://f4.bcbits.com/img/a2231256572_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterstocatalonia.bandcamp.com/album/split-w-ilill
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1669890478
+      track: 11067499
+  source: https://letterstocatalonia.bandcamp.com/album/split-w-ilill
+  with_links:
+  - name: ilill
+    slug: ilill
+- title: fragmentary
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1346946355_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterstocatalonia.bandcamp.com/album/fragmentary
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4076811217
+      track: 1536264348
+  source: https://letterstocatalonia.bandcamp.com/album/fragmentary
+  with_links: []
+live:
+- title: LETTERS TO CATALONIA Live Set @ Programme Skate & Sound
+  url: https://www.youtube.com/watch?v=ZMdI_RFw9ZY
+  channel: Derpy Catharsis
+  kind: full_set
+  year: 2018
+  seconds: 729
+  views: 3121
+  embed:
+    type: youtube
+    video: ZMdI_RFw9ZY
+members:
+- name: Jesse Price
+  id: discogs:5730019
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Recluse
+    slug: null
+  - name: SeeYouSpaceCowboy
+    slug: null
+  - name: Abrasion
+    slug: null
+- name: Dominick Larocca
+  id: discogs:5850536
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Nuvolascura
+    slug: nuvolascura
+  - name: Vril
+    slug: null
+  - name: SeeYouSpaceCowboy
+    slug: null
+  - name: Staining The Twilight Black
+    slug: null
+- name: Taylor Jewell
+  id: discogs:5850537
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Heritage Unit
+    slug: heritage-unit
+  - name: Elle
+    slug: elle
+  - name: Ghost Spirit
+    slug: ghost-spirit
+  - name: Nuvolascura
+    slug: nuvolascura
+  - name: Vril
+    slug: null
+- name: Pj Myers
+  id: discogs:5826249
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Julian Loya
+  id: discogs:5826250
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Recluse
+    slug: null
+connected:
+- name: Nuvolascura
+  slug: nuvolascura
+  via:
+  - Dominick Larocca
+  - Taylor Jewell
+- name: Elle
+  slug: elle
+  via:
+  - Taylor Jewell
+- name: Ghost Spirit
+  slug: ghost-spirit
+  via:
+  - Taylor Jewell
+- name: Heritage Unit
+  slug: heritage-unit
+  via:
+  - Taylor Jewell
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Letters+To+Catalonia
+- label: Discogs
+  url: https://www.discogs.com/artist/4817372-Letters-To-Catalonia
+- label: Bandcamp
+  url: https://letterstocatalonia.bandcamp.com

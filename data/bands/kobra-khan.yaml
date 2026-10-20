@@ -1,0 +1,158 @@
+name: Kobra Khan
+slug: kobra-khan
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Dortmund
+region: null
+geo:
+  lat: 51.5149
+  lon: 7.466
+formed: 1999
+formed_basis: source
+ended: 2001
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2001
+description: Kobra Khan was a screamo band from Dortmund, Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kobra+Khan/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4b6ecb2d0dd34f01a2ad1f9727118e5e.jpg
+  width: 500
+  height: 301
+  page: https://www.last.fm/music/Kobra+Khan
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1146155-Kobra-Khan
+releases:
+- title: S.E.D.
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/BrwpfiH4DfI-iYyE3XLKLlimK80D2idroMY3CxHqF3M/rs:fit/g:sm/q:90/h:600/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTQz/ODk3LTE1MTgzMDE5/MDYtMTE5MS5qcGVn.jpeg
+    width: 538
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=ZzLm6eDkXH0
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZzLm6eDkXH0
+  source: https://www.discogs.com/release/11543897-Kobra-Khan-SED
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - The Ultimate Warriors
+  - Kings Of Danger
+  cover:
+    url: https://i.discogs.com/PIZKAerzE_nrnpjSAVrpgejD-5atSbG-Pstei2f5NMo/rs:fit/g:sm/q:90/h:593/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzk5/MzItMTM4NjM0NTMy/My0zODczLmpwZWc.jpeg
+    width: 599
+    height: 593
+  listen:
+    url: https://www.youtube.com/watch?v=Wf5kJnK-dUg
+    platform: youtube
+    embed:
+      type: youtube
+      video: Wf5kJnK-dUg
+  source: https://www.discogs.com/release/2539932-Kobra-Khan-The-Ultimate-Warriors-Kobra-Khan-Kings-Of-Danger
+  with_links:
+  - name: The Ultimate Warriors
+    slug: null
+  - name: Kings Of Danger
+    slug: null
+- title: Pleure Qui Peut Rit Qui Veut
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/hEtdf7NqHM3C5BqjuBmBgQUQY5O8e7Xp8C0Ko0Ytb5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzA0/MzAtMTUzMDY1MjU5/My02NjIwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=KZTTqG6V8ls
+    platform: youtube
+    embed:
+      type: youtube
+      video: KZTTqG6V8ls
+  source: https://www.discogs.com/release/1970430-Kobra-Khan-Pleure-Qui-Peut-Rit-Qui-Veut
+  with_links: []
+- title: A
+  type: split
+  year: 2001
+  with:
+  - Helen Of Troy
+  cover:
+    url: https://i.discogs.com/HWYuNt2cYBdpxScurOSikF1T0-JGqDsi-4MuVROIEzE/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDA0/NzgtMTc2NjQxNzQz/My05MjcyLmpwZWc.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=VQ2iXe-vNGY
+    platform: youtube
+    embed:
+      type: youtube
+      video: VQ2iXe-vNGY
+  source: https://www.discogs.com/release/2540478-Helen-Of-Troy-2-Kobra-Khan-A-Split-Release
+  with_links:
+  - name: Helen Of Troy
+    slug: helen-of-troy
+live: []
+members:
+- name: Nils Quak
+  id: discogs:1218625
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Tristan Tzara
+    slug: tristan-tzara
+  - name: Beth Kleist
+    slug: null
+  - name: Perfect Peace
+    slug: null
+- name: Till Death
+  id: discogs:2583724
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Stefanie Busch
+  id: discogs:4191332
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ronny Glühwein
+  id: discogs:4391520
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Tristan Tzara
+    slug: tristan-tzara
+connected:
+- name: Tristan Tzara
+  slug: tristan-tzara
+  via:
+  - Nils Quak
+  - Ronny Glühwein
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kobra+Khan
+- label: Discogs
+  url: https://www.discogs.com/artist/1146155-Kobra-Khan

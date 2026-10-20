@@ -1,0 +1,155 @@
+name: Index for Potential Suicide
+slug: index-for-potential-suicide
+aka:
+- Index For Potential Suicide
+- Index For Potential Suicide.
+genres:
+- screamo
+- emoviolence
+tags:
+- powerviolence
+country: United States
+country_code: US
+city: Charleston
+region: South Carolina
+geo:
+  lat: 32.7763
+  lon: -79.9327
+formed: 1998
+formed_basis: source
+ended: 2000
+status: inactive
+status_basis: source
+periods:
+- - 1998
+  - 2000
+description: Index for Potential Suicide was formed in the summer of 1998 in Charleston, SC by Christopher Ashley of the noise/hardcore band Murder Weapon and Brian Cooper, Robert Findlater and Frank Whiteside of Intentional Resentment. The four's love for noise and experimental music was the foundation for the band's early material. the band played shows and cleared rooms with Hail Mary, Milemarker, etc.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Index+for+Potential+Suicide/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/96393a749bf344eda801bae0bdc22094.jpg
+  width: 564
+  height: 800
+  page: https://www.last.fm/music/Index+for+Potential+Suicide
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1280175-Index-For-Potential-Suicide
+releases:
+- title: Index For Potential Suicide
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/HMrc067PyTh1t7qmRypKGBDcn4hnP6dBYJvjgnledwo/rs:fit/g:sm/q:90/h:442/w:479/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDc0/MzQtMTI0MDc1Njcx/NS5qcGVn.jpeg
+    width: 479
+    height: 442
+  listen:
+    url: https://www.youtube.com/watch?v=2Bavt3ZQ2UI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2Bavt3ZQ2UI
+  source: https://www.discogs.com/master/515274-Index-For-Potential-Suicide-Index-For-Potential-Suicide
+  with_links: []
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Usurp Synapse
+  cover:
+    url: https://i.discogs.com/tg_zPXDdKJElr25H-ukdDgTOvfbKsu6mHQYmzHPKKRU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDEx/NzctMTQxODg0MDUw/Ny02ODc5LmpwZWc.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=6Gq0xi0SaD8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6Gq0xi0SaD8
+  source: https://www.discogs.com/master/105481-Index-For-Potential-Suicide-Usurp-Synapse-Index-For-Potential-Suicide-Usurp-Synapse
+  with_links:
+  - name: Usurp Synapse
+    slug: usurp-synapse
+- title: The Newest Youth Rebellion
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/Sk3xiSPnvgMmGq-mTHGBoJToApVzIvRlOT_psVLNQSQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjIy/MTYtMTI4Njg1Mzky/Mi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=-QgUisjIYUc
+    platform: youtube
+    embed:
+      type: youtube
+      video: -QgUisjIYUc
+  source: https://www.discogs.com/master/262185-Index-For-Potential-Suicide-The-Newest-Youth-Rebellion
+  with_links: []
+live: []
+members:
+- name: Shawn Williams
+  id: discogs:724624
+  status: current
+  roles:
+  - bass
+  - vocals
+  - keyboards
+  - synthesizer
+  years: null
+  also:
+  - name: Prevail
+    slug: prevail
+  - name: Belizbeha
+    slug: null
+  - name: Stretch Arm Strong
+    slug: null
+  - name: Rinse
+    slug: null
+- name: Brian Cooper
+  id: discogs:1566737
+  status: current
+  roles:
+  - synthesizer
+  - vocals
+  years: null
+  also: []
+- name: Robert Findlater
+  id: discogs:1566738
+  status: current
+  roles:
+  - drums
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Christopher Ashley
+  id: discogs:2901714
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - synthesizer
+  - bass
+  years: null
+  also:
+  - name: The Avenging Disco Godfathers Of Soul
+    slug: null
+  - name: The Slasher Film Festival Strategy
+    slug: null
+  - name: The Disease
+    slug: null
+  - name: Murder Weapon
+    slug: null
+connected:
+- name: Prevail
+  slug: prevail
+  via:
+  - Shawn Williams
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Index+for+Potential+Suicide
+- label: Discogs
+  url: https://www.discogs.com/artist/1280175-Index-For-Potential-Suicide

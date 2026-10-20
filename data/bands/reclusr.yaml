@@ -1,0 +1,204 @@
+name: reclusr
+slug: reclusr
+aka: []
+genres:
+- emoviolence
+tags:
+- shoegaze
+country: United States
+country_code: US
+city: Riverside
+region: California
+geo:
+  lat: 33.9534
+  lon: -117.3962
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: a wall of sound from riverside, ca
+description_source:
+  label: Bandcamp
+  url: https://reclusr.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0031206136_10.jpg
+  width: 1200
+  height: 895
+  page: https://reclusr.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://reclusr.bandcamp.com
+releases:
+- title: nice
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3973011954_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reclusr.bandcamp.com/album/nice
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3941184338
+      track: 3597206395
+  source: https://reclusr.bandcamp.com/album/nice
+  with_links: []
+- title: the pavement to the sun like a greedy whore (lives)
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1448138282_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reclusr.bandcamp.com/album/the-pavement-to-the-sun-like-a-greedy-whore-lives
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1839431072
+      track: 470885279
+  source: https://reclusr.bandcamp.com/album/the-pavement-to-the-sun-like-a-greedy-whore-lives
+  with_links: []
+- title: carve and stomp on a bluebird
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2822621045_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reclusr.bandcamp.com/album/carve-and-stomp-on-a-bluebird
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3169248989
+      track: 461934214
+  source: https://reclusr.bandcamp.com/album/carve-and-stomp-on-a-bluebird
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - having fun!
+  cover:
+    url: https://f4.bcbits.com/img/a2490489256_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reclusr.bandcamp.com/album/split-w-having-fun
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2207042529
+      track: 848962940
+  source: https://reclusr.bandcamp.com/album/split-w-having-fun
+  with_links:
+  - name: having fun!
+    slug: null
+- title: layer one
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1690600633_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reclusr.bandcamp.com/album/layer-one
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1683411072
+      track: 1296004730
+  source: https://reclusr.bandcamp.com/album/layer-one
+  with_links: []
+live:
+- title: Reclusr Live At Rocket 88 Los Angeles California (April 5th, 2024)
+  url: https://www.youtube.com/watch?v=PSxM0DwI5oU
+  channel: Nathan_Mejorado_Media
+  kind: full_set
+  year: 2024
+  seconds: 1766
+  views: 200
+  embed:
+    type: youtube
+    video: PSxM0DwI5oU
+- title: Reclusr 9/8/23
+  url: https://www.youtube.com/watch?v=1QARL2me7Kw
+  channel: D Fuegos
+  kind: full_set
+  year: 2023
+  seconds: 1484
+  views: 210
+  embed:
+    type: youtube
+    video: 1QARL2me7Kw
+- title: Reclusr Live @ 2v2 DEATHMATCH EXTRAVAGANZA (7/2/22)
+  url: https://www.youtube.com/watch?v=5HQ92E3dKq0
+  channel: reclusr
+  kind: full_set
+  year: 2022
+  seconds: 2330
+  views: 401
+  embed:
+    type: youtube
+    video: 5HQ92E3dKq0
+- title: Reclusr Full Set live at The Void 2/7/25
+  url: https://www.youtube.com/watch?v=1_BDH4_hz_4
+  channel: Ian Bain
+  kind: full_set
+  year: 2025
+  seconds: 1428
+  views: 134
+  embed:
+    type: youtube
+    video: 1_BDH4_hz_4
+- title: Reclusr House Show Winnetka California (February 10th, 2024)
+  url: https://www.youtube.com/watch?v=sPzzH-rd48E
+  channel: Nathan_Mejorado_Media
+  kind: full_set
+  year: 2024
+  seconds: 2291
+  views: 152
+  embed:
+    type: youtube
+    video: sPzzH-rd48E
+members:
+- name: looi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: paul
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: freddy
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f8d3f907-6113-4914-b9c3-787c62477280
+- label: Last.fm
+  url: https://www.last.fm/music/reclusr
+- label: Bandcamp
+  url: https://reclusr.bandcamp.com

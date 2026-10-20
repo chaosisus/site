@@ -1,0 +1,122 @@
+name: Karnabahar
+slug: karnabahar
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Netherlands
+country_code: NL
+city: Utrecht
+region: Utrecht
+geo:
+  lat: 52.0908
+  lon: 5.1222
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2019
+  - null
+description: Karnabahar is a screamo band based in Utrecht, the Netherlands with members from Turkey, Argentina, United Kingdom, and the Netherlands.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Karnabahar/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9b1d33b5fa875123cd3708d2fb0654df.jpg
+  width: 1413
+  height: 945
+  page: https://www.last.fm/music/Karnabahar
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://karnabahar.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Alas
+  cover:
+    url: https://f4.bcbits.com/img/a2107521560_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://khyarecords.bandcamp.com/album/split-6
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 565992627
+      track: 2009895352
+  source: https://khyarecords.bandcamp.com/album/split-6
+  with_links:
+  - name: Alas
+    slug: alas
+live:
+- title: Karnabahar - Full Live Set - ACU - Silent Call
+  url: https://www.youtube.com/watch?v=LsoYuw8wCII
+  channel: Silent Call Collective
+  kind: full_set
+  year: 2023
+  seconds: 1279
+  views: 702
+  embed:
+    type: youtube
+    video: LsoYuw8wCII
+members:
+- name: Nicolás Puig
+  id: discogs:5714108
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ostende
+    slug: ostende
+  - name: antiklesis
+    slug: antiklesis
+- name: Vincent Shore
+  id: discogs:5807244
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: GOLD
+    slug: null
+  - name: Second Guessing
+    slug: null
+  - name: GGGOLDDD
+    slug: null
+- name: Tunç Atalan
+  id: discogs:11752844
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Second Guessing
+    slug: null
+- name: Marcus Wood
+  id: discogs:14132353
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: antiklesis
+  slug: antiklesis
+  via:
+  - Nicolás Puig
+- name: Ostende
+  slug: ostende
+  via:
+  - Nicolás Puig
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Karnabahar
+- label: Discogs
+  url: https://www.discogs.com/artist/11128793-Karnabahar
+- label: Bandcamp
+  url: https://karnabahar.bandcamp.com

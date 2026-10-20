@@ -1,0 +1,78 @@
+name: Slow Panda
+slug: slow-panda
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Conway
+region: Arkansas
+geo:
+  lat: 35.0887
+  lon: -92.4421
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Slow Panda (2017)'
+periods: null
+description: Emo band from conway
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16196410-Slow-Panda
+photo:
+  url: https://i.discogs.com/M_cHfcVK142AENQXrDz6ZOK_gjX2Hl9Bp-XGm16IdZQ/rs:fit/g:sm/q:90/h:600/w:552/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2MTk2/NDEwLTE3NDg0OTU3/NjEtNzkyMi5qcGVn.jpeg
+  width: 552
+  height: 600
+  page: https://www.discogs.com/artist/16196410-Slow-Panda
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://slowpanda.bandcamp.com
+releases:
+- title: The Slow Panda
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2198174166_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://slowpanda.bandcamp.com/album/the-slow-panda-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1916007303
+      track: 2905486134
+  source: https://slowpanda.bandcamp.com/album/the-slow-panda-ep
+  with_links: []
+live: []
+members:
+- name: Natalie Yingling
+  id: discogs:16153686
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Ultra
+    slug: null
+  - name: Lap
+    slug: null
+  - name: Pancho Casanova
+    slug: null
+  - name: Alhoon
+    slug: null
+  - name: Rose Hip
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Slow+Panda
+- label: Discogs
+  url: https://www.discogs.com/artist/16196410-Slow-Panda
+- label: Bandcamp
+  url: https://slowpanda.bandcamp.com

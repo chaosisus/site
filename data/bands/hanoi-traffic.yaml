@@ -1,0 +1,154 @@
+name: Hanoi Traffic
+slug: hanoi-traffic
+aka:
+- HANOI TRAFFIC
+- hanoi traffic
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- mathy
+country: Australia
+country_code: AU
+city: Brisbane
+region: null
+geo:
+  lat: -27.4679
+  lon: 153.0281
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: towards an end (2024)'
+periods: null
+description: Mathy screamy guitar music from Meanjin (Brisbane) Australia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10615915-Hanoi-Traffic
+photo:
+  url: https://f4.bcbits.com/img/0038066067_10.jpg
+  width: 900
+  height: 1200
+  page: https://hanoi-traffic.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hanoi-traffic.bandcamp.com
+releases:
+- title: Kids With No Style
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1102458042_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/kids-with-no-style
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3671574449
+      track: 3675177520
+  source: https://tombtreetapes.bandcamp.com/album/kids-with-no-style
+  with_links: []
+- title: Kids With No Style 2
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://i.discogs.com/UkB9KJrR5FvE_fDLSqYjGPYYznU5H6LOEDGBuH2oc4Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDc5/MTYwLTE2OTYyODQy/MzQtNjEwMi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/28479160-Hanoi-Traffic-Kids-With-No-Style-2
+  with_links: []
+- title: towards an end
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1326843832_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hanoi-traffic.bandcamp.com/album/towards-an-end
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 934579758
+      track: 983564238
+  source: https://hanoi-traffic.bandcamp.com/album/towards-an-end
+  with_links: []
+live:
+- title: SCHEMA All Ages Mini-Fest Hanoi Traffic Full Set
+  url: https://www.youtube.com/watch?v=XtK0l1WLMwQ
+  channel: SCHEMA Collective
+  kind: full_set
+  year: 2021
+  seconds: 1704
+  views: 47
+  embed:
+    type: youtube
+    video: XtK0l1WLMwQ
+members:
+- name: Matt Exner
+  id: discogs:9063442
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Isaac Downs
+  id: discogs:9063448
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Salt Money
+    slug: null
+- name: Nathan Mccallum
+  id: discogs:10615918
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alexandre Fitzgerald
+  id: discogs:10615924
+  status: former
+  roles:
+  - guitar
+  - keyboards
+  years: null
+  also: []
+- name: Shawn Weinert
+  id: discogs:12467524
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Blind Girls
+    slug: blind-girls
+  - name: Salt Money
+    slug: null
+  - name: MYRA TV
+    slug: null
+connected:
+- name: Blind Girls
+  slug: blind-girls
+  via:
+  - Shawn Weinert
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/hanoi+traffic
+- label: Discogs
+  url: https://www.discogs.com/artist/10615915-Hanoi-Traffic
+- label: Bandcamp
+  url: https://hanoi-traffic.bandcamp.com

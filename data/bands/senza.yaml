@@ -1,0 +1,273 @@
+name: Senza
+slug: senza
+aka:
+- SENZA
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- blackened
+country: United States
+country_code: US
+city: Eugene
+region: Oregon
+geo:
+  lat: 44.0521
+  lon: -123.0867
+formed: 2013
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2013
+  - null
+description: Senza is a three-piece blackened screamo band from Eugene, Oregon, formed in 2013. The band released their debut full-length, Even a Worm Will Turn, in 2019.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Senza/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c7e028004ec6bef2190ff793a574a388.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/Senza
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://senza-sordino.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1265535709_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://senza-sordino.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1858919797
+      track: 2357030210
+  source: https://senza-sordino.bandcamp.com/album/s-t
+  with_links: []
+- title: '2016'
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2682613317_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://senza-sordino.bandcamp.com/album/2016-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1883172542
+  source: https://senza-sordino.bandcamp.com/album/2016-tape
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Akira
+  cover:
+    url: https://f4.bcbits.com/img/a0665483003_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://senza-sordino.bandcamp.com/album/senza-akira-2017
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 898043057
+      track: 1136294749
+  source: https://senza-sordino.bandcamp.com/album/senza-akira-2017
+  with_links:
+  - name: Akira
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Antiphony
+  cover:
+    url: https://f4.bcbits.com/img/a3755951776_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://senza-sordino.bandcamp.com/album/senza-antiphony-2017
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 656359686
+      track: 648250187
+  source: https://senza-sordino.bandcamp.com/album/senza-antiphony-2017
+  with_links:
+  - name: Antiphony
+    slug: null
+- title: Even A Worm Will Turn
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0480424317_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/even-a-worm-will-turn
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3366982152
+      track: 3654003409
+  source: https://middlemanrecords.bandcamp.com/album/even-a-worm-will-turn
+  with_links: []
+- title: Celestial Body
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3271211534_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk180-senza-celestial-body-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2400561373
+      track: 1243731850
+  source: https://dogknightsproductions.bandcamp.com/album/dk180-senza-celestial-body-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Rainmaking
+  cover:
+    url: https://f4.bcbits.com/img/a1553904898_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://senza-sordino.bandcamp.com/album/senza-rainmaking-2026
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 6468069
+      track: 2577582962
+  source: https://senza-sordino.bandcamp.com/album/senza-rainmaking-2026
+  with_links:
+  - name: Rainmaking
+    slug: rainmaking
+live:
+- title: SENZA - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=vAz_qHZA9q4
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 1600
+  views: 820
+  embed:
+    type: youtube
+    video: vAz_qHZA9q4
+- title: ZBR Fest 2019 Day 1 - 4 SENZA - full set
+  url: https://www.youtube.com/watch?v=o824UW6sUks
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2019
+  seconds: 821
+  views: 172
+  embed:
+    type: youtube
+    video: o824UW6sUks
+- title: Senza - May 11, 2019
+  url: https://www.youtube.com/watch?v=Mog8PL74fek
+  channel: Xibolton
+  kind: full_set
+  year: 2019
+  seconds: 798
+  views: 3845
+  embed:
+    type: youtube
+    video: Mog8PL74fek
+- title: Senza LIVE @ Ground Zero Studios (5/9/2024) [FULL SET]
+  url: https://www.youtube.com/watch?v=1jkAioWomhE
+  channel: InTheEyes
+  kind: full_set
+  year: 2024
+  seconds: 1081
+  views: 885
+  embed:
+    type: youtube
+    video: 1jkAioWomhE
+- title: SENZA 2+3+4+5 Tunnel Vision II + Born of Dirt + new song + Sentience (live)
+  url: https://www.youtube.com/watch?v=ojRKsSGgyMY
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2022
+  seconds: 517
+  views: 565
+  embed:
+    type: youtube
+    video: ojRKsSGgyMY
+members:
+- name: Mason Caldwell
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tim Mansell
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: hellena
+  id: person:hellena
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: The Names of Our Friends
+    slug: the-names-of-our-friends
+- name: Brandon Skinner
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Spencer Mohult
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: For Your Health
+  slug: for-your-health
+  via:
+  - Rosa Delgado
+- name: The Names of Our Friends
+  slug: the-names-of-our-friends
+  via:
+  - hellena
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/251f1e71-5c08-4076-9894-6f371d77a4b4
+- label: Last.fm
+  url: https://www.last.fm/music/Senza
+- label: Discogs
+  url: https://www.discogs.com/artist/5739808-Senza-3
+- label: Bandcamp
+  url: https://senza-sordino.bandcamp.com

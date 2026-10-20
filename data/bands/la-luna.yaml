@@ -1,0 +1,113 @@
+name: La Luna
+slug: la-luna
+aka:
+- LA LUNA
+- la luna
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Toronto
+region: Ontario
+geo:
+  lat: 43.7064
+  lon: -79.3986
+formed: 2009
+formed_basis: source
+ended: 2016
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2016
+description: Screamo band from Canada
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/ee0d1b3a-c5a2-4d7b-9744-b0579297f58a
+photo:
+  url: https://f4.bcbits.com/img/0009176719_10.jpg
+  width: 1200
+  height: 800
+  page: https://lalunaband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lalunaband.bandcamp.com
+releases:
+- title: La Luna
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3442103400_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pintsizedcollectiverecords.bandcamp.com/album/la-luna-remastered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 599976943
+      track: 2274204935
+  source: https://pintsizedcollectiverecords.bandcamp.com/album/la-luna-remastered
+  with_links: []
+- title: Always Already
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2847199525_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/always-already
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2832744173
+      track: 2001617303
+  source: https://middlemanrecords.bandcamp.com/album/always-already
+  with_links: []
+live: []
+members:
+- name: Vanessa Gloux
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nicolas Field
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alex Kurth
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Noah Michael
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Brain Fever
+  slug: brain-fever
+  via:
+  - Nicolas Field
+  - Vanessa Gloux
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ee0d1b3a-c5a2-4d7b-9744-b0579297f58a
+- label: Bandcamp
+  url: https://lalunaband.bandcamp.com

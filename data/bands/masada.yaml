@@ -1,0 +1,78 @@
+name: Masada
+slug: masada
+aka:
+- MASADA
+genres:
+- screamo
+- emo
+tags: []
+country: Germany
+country_code: DE
+city: Erlangen
+region: null
+geo:
+  lat: 49.591
+  lon: 11.0078
+formed: 1999
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: II (2021)'
+periods: null
+description: Masada is a 4-piece screamo/hardcore Band from Erlangen, Germany. In 2021, they unexpectedly released their sophomore album, "II".
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Masada/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0026278567_10.jpg
+  width: 704
+  height: 701
+  page: https://masadapunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://masadapunx.bandcamp.com
+releases:
+- title: Masada
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3574989149_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontcarerecords.bandcamp.com/album/masada
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 645674796
+      track: 2739040191
+  source: https://dontcarerecords.bandcamp.com/album/masada
+  with_links: []
+- title: II
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0818065502_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longrailrecords.bandcamp.com/album/ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 35986316
+      track: 4022518559
+  source: https://longrailrecords.bandcamp.com/album/ii
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4358978-Masada-11
+- label: Bandcamp
+  url: https://masadapunx.bandcamp.com

@@ -1,0 +1,95 @@
+name: Apousia
+slug: apousia
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Belgium
+country_code: BE
+city: null
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Apousia is a three-piece screamo band from Belgium and The Netherlands.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Apousia/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0030573647_10.jpg
+  width: 1200
+  height: 784
+  page: https://apousia.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://apousia.bandcamp.com
+releases:
+- title: Stagnating
+  type: split
+  year: 2025
+  with:
+  - Azzacov
+  - Meißel
+  - Portrëit
+  - Ikigai
+  cover:
+    url: https://f4.bcbits.com/img/a4195478829_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://apousia.bandcamp.com/album/stagnating-5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1906589090
+      track: 2669139150
+  source: https://apousia.bandcamp.com/album/stagnating-5-way-split
+  with_links:
+  - name: Azzacov
+    slug: azzacov
+  - name: Meißel
+    slug: meissel
+  - name: Portrëit
+    slug: portreit
+  - name: Ikigai
+    slug: ikigai
+live: []
+members:
+- name: Luna
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Assia
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Farah
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Apousia
+- label: Discogs
+  url: https://www.discogs.com/artist/15626010-Apousia
+- label: Bandcamp
+  url: https://apousia.bandcamp.com

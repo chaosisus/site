@@ -1,0 +1,137 @@
+name: Impression Year
+slug: impression-year
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- chaotic
+- noise
+country: Malaysia
+country_code: MY
+city: Pasir Gudang
+region: null
+geo:
+  lat: 1.462
+  lon: 103.9053
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: Emoviolence/ Chaotic Hardcore band from Malaysia that formed around 2012.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Impression+Year/+wiki
+photo:
+  url: https://i.discogs.com/qzO1Ilk_slLrRjGAWWa6_aooyA_Any5cKK9EVPJ6dCE/rs:fit/g:sm/q:90/h:398/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYzODc4/MDUtMTY4NTQ0MDMx/Mi0yNjQ2LmpwZWc.jpeg
+  width: 599
+  height: 398
+  page: https://www.discogs.com/artist/6387805-Impression-Year
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://impressionyear.bandcamp.com
+releases:
+- title: D(EMO)
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3095874732_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://impressionyear.bandcamp.com/album/d-emo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2195561408
+      track: 843814326
+  source: https://impressionyear.bandcamp.com/album/d-emo
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Old Unit
+  cover:
+    url: https://f4.bcbits.com/img/a3190363606_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://impressionyear.bandcamp.com/album/impression-year-old-unit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1668088154
+      track: 1148327364
+  source: https://impressionyear.bandcamp.com/album/impression-year-old-unit
+  with_links:
+  - name: Old Unit
+    slug: null
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - HOPE
+  cover:
+    url: https://f4.bcbits.com/img/a3662699048_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://impressionyear.bandcamp.com/album/impression-year-hope
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1793772419
+  source: https://impressionyear.bandcamp.com/album/impression-year-hope
+  with_links:
+  - name: HOPE
+    slug: null
+live: []
+members:
+- name: Taufiq
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Suffi
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Faizal
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Daniel
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Colours Octave
+  slug: colours-octave
+  via:
+  - Suffi
+  - Taufiq Hussein
+- name: Halal
+  slug: halal
+  via:
+  - Suffi
+  - Taufiq Hussein
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Impression+Year
+- label: Bandcamp
+  url: https://impressionyear.bandcamp.com

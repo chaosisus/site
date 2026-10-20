@@ -1,0 +1,88 @@
+name: north migration
+slug: north-migration
+aka:
+- North Migration
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ab2d281ad01dac2836780d85bd1c6ceb.jpg
+  width: 1280
+  height: 848
+  page: https://www.last.fm/music/north+migration
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://northmigration.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1513280111_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://northmigration.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1967915936
+      track: 2756158207
+  source: https://northmigration.bandcamp.com/album/s-t
+  with_links: []
+live: []
+members:
+- name: Vasya
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lenya
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Misha
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Andrey
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/94830322-2303-4f55-8aeb-e9fd553f8e62
+- label: Last.fm
+  url: https://www.last.fm/music/north+migration
+- label: Bandcamp
+  url: https://northmigration.bandcamp.com

@@ -1,0 +1,205 @@
+name: Tunes for Bears to Dance To
+slug: tunes-for-bears-to-dance-to
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Miami
+region: Florida
+geo:
+  lat: 25.7743
+  lon: -80.1937
+formed: 2002
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Tunes For Bears To Dance To was a short-lived five-piece screamo band from Miami, Florida. They were active from the beginning of 2002 until the end of 2004.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2640623-Tunes-For-Bears-To-Dance-To
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/538a07ec316b4d509ea90f4ad02204c0.jpg
+  width: 600
+  height: 403
+  page: https://www.last.fm/music/Tunes+for+Bears+to+Dance+To
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2640623-Tunes-For-Bears-To-Dance-To
+releases:
+- title: Asking In Askance
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/5Wf0jEJNHh1eILW1I_xy1yTXOlzj2btDEurX90cgMUg/rs:fit/g:sm/q:90/h:288/w:298/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzk3/NzU1LTE2NDkzNDc0/OTQtODEyMy5qcGVn.jpeg
+    width: 298
+    height: 288
+  listen:
+    url: https://www.youtube.com/watch?v=ksjs1I9ZbsA
+    platform: youtube
+    embed:
+      type: youtube
+      video: ksjs1I9ZbsA
+  source: https://www.discogs.com/master/2583962-Tunes-For-Bears-To-Dance-To-Asking-In-Askance-
+  with_links: []
+- title: Tunes For Bears...
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/CFxv8vx9UqcfZNYO0IakwokyXUiQsuQbedAptSb-htc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzQz/ODAtMTc0ODQ3MzAx/NS00OTg0LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=g9sZhYMRQtw
+    platform: youtube
+    embed:
+      type: youtube
+      video: g9sZhYMRQtw
+  source: https://www.discogs.com/master/718244-Tunes-For-Bears-Tunes-For-Bears
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - El Minotaur
+  cover:
+    url: https://i.discogs.com/Frz9u-rYufqF4RRXxYqdk4_CBrNuEVdBxv8-aXgX9R8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTAz/OTExLTE2MzY0MDYz/MTQtODU0Ny5qcGVn.jpeg
+    width: 600
+    height: 594
+  listen:
+    url: https://www.youtube.com/watch?v=3k6xFETG_sQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3k6xFETG_sQ
+  source: https://www.discogs.com/master/2371657-Tunes-For-Bears-To-Dance-To-El-Minotaur-A-Seven-Inch-Split
+  with_links:
+  - name: El Minotaur
+    slug: null
+live:
+- title: Tunes For Bears To Dance To at a house show in south Florida 2003
+  url: https://www.youtube.com/watch?v=8WIdznYtUbw
+  channel: Mambo Gonzalez
+  kind: full_set
+  year: 2003
+  seconds: 1010
+  views: 1287
+  embed:
+    type: youtube
+    video: 8WIdznYtUbw
+- title: Tunes For Bears To Dance To at Churchills Pub 2003
+  url: https://www.youtube.com/watch?v=H60HfxrGtt4
+  channel: Mambo Gonzalez
+  kind: full_set
+  year: 2003
+  seconds: 1220
+  views: 526
+  embed:
+    type: youtube
+    video: H60HfxrGtt4
+members:
+- name: Eric Hernandez
+  id: discogs:1107859
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: KYLESA
+    slug: null
+  - name: Shitstorm
+    slug: null
+  - name: Torche
+    slug: null
+  - name: Capsule
+    slug: null
+  - name: Louie Says
+    slug: null
+  - name: Trilobite
+    slug: null
+  - name: Psychic Mirrors
+    slug: null
+  - name: House Of Lightning
+    slug: null
+  - name: Wrong
+    slug: null
+  - name: Wastelands
+    slug: null
+  - name: The Jukes
+    slug: null
+- name: Rick Smith
+  id: discogs:1201160
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Mehkago N.T.
+    slug: null
+  - name: Shitstorm
+    slug: null
+  - name: Torche
+    slug: null
+  - name: Tyranny Of Shaw
+    slug: null
+  - name: Post Teens
+    slug: null
+  - name: Abysmal Lord
+    slug: null
+  - name: House Of Lightning
+    slug: null
+  - name: Caveman Cult
+    slug: null
+  - name: Erratix
+    slug: null
+  - name: Coffindrop
+    slug: null
+- name: Colin Smith
+  id: discogs:1483740
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Capsule
+    slug: null
+- name: David Smith
+  id: discogs:3365933
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Mehkago N.T.
+    slug: null
+  - name: Shitstorm
+    slug: null
+  - name: Tyranny Of Shaw
+    slug: null
+  - name: Rubbish
+    slug: null
+  - name: Erratix
+    slug: null
+- name: Mike Young
+  id: discogs:11056904
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Osceola
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Tunes+for+Bears+to+Dance+To
+- label: Discogs
+  url: https://www.discogs.com/artist/2640623-Tunes-For-Bears-To-Dance-To

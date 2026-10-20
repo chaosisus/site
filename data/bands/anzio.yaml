@@ -1,0 +1,123 @@
+name: Anzio
+slug: anzio
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: Rockford
+region: Illinois
+geo:
+  lat: 42.2711
+  lon: -89.094
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: L''appel Du Vide (2016)'
+periods: null
+description: Midwest Screamo // Rockford Illinois
+description_source:
+  label: Bandcamp
+  url: https://anzio.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0005191024_10.jpg
+  width: 1200
+  height: 800
+  page: https://anzio.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://anzio.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Wanderer
+  cover:
+    url: https://f4.bcbits.com/img/a2837367737_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anzio.bandcamp.com/album/anzio-wanderer-split-2015
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 165664871
+      track: 3004986077
+  source: https://anzio.bandcamp.com/album/anzio-wanderer-split-2015
+  with_links:
+  - name: Wanderer
+    slug: null
+- title: L'appel Du Vide
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2510144999_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anzio.bandcamp.com/album/lappel-du-vide-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 961637958
+      track: 4026652140
+  source: https://anzio.bandcamp.com/album/lappel-du-vide-2
+  with_links: []
+live:
+- title: Anzio live at The Temple, Rockford IL, Bobcat's final show, May 2016
+  url: https://www.youtube.com/watch?v=_J-9waT2Sts
+  channel: KingPinniped
+  kind: full_set
+  year: 2016
+  seconds: 736
+  views: 25
+  embed:
+    type: youtube
+    video: _J-9waT2Sts
+members:
+- name: Paul Shaffer
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Crowning
+    slug: crowning
+- name: Kevin Mandell
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Sam Campbell
+  id: null
+  status: current
+  roles:
+  - drums
+  - trumpet
+  years: null
+  also: []
+connected:
+- name: Crowning
+  slug: crowning
+  via:
+  - Paul Shaffer
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Anzio
+- label: Discogs
+  url: https://www.discogs.com/artist/4615258-Anzio
+- label: Bandcamp
+  url: https://anzio.bandcamp.com

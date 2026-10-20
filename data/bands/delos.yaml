@@ -1,0 +1,112 @@
+name: Delos
+slug: delos
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Bremen
+region: null
+geo:
+  lat: 53.0758
+  lon: 8.8072
+formed: 2013
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2013
+  - null
+description: Hardcore/Screamo band from Bremen, Germany (2013 - present)
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Delos/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ece9787da683409ba2f30d66875ba8c3.jpg
+  width: 1250
+  height: 843
+  page: https://www.last.fm/music/Delos/+images/ece9787da683409ba2f30d66875ba8c3
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://delossucks.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2189494924_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://delossucks.bandcamp.com/album/s-t-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3257843154
+      track: 3221048910
+  source: https://delossucks.bandcamp.com/album/s-t-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Yusuke
+  cover:
+    url: https://f4.bcbits.com/img/a0029398486_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://delossucks.bandcamp.com/album/split-7-w-yusuke
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1601794588
+      track: 2279447087
+  source: https://delossucks.bandcamp.com/album/split-7-w-yusuke
+  with_links:
+  - name: Yusuke
+    slug: yusuke
+live: []
+members:
+- name: Janis
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Matthi
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Spence
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Marcie
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Louise Cyphre
+  slug: louise-cyphre
+  via:
+  - Marcel
+sources:
+- label: Bandcamp
+  url: https://delossucks.bandcamp.com

@@ -1,0 +1,58 @@
+name: carvinginitials
+slug: carvinginitials
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Provo
+region: Utah
+geo:
+  lat: 40.2338
+  lon: -111.6585
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo band from Utah
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/carvinginitials/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6b03bdb895d8609ab6411f3786dd3dd5.jpg
+  width: 1179
+  height: 768
+  page: https://www.last.fm/music/carvinginitials
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://carvinginitials.bandcamp.com
+releases:
+- title: voicememodemos2
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1119993935_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://carvinginitials.bandcamp.com/album/voicememodemos2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1878827070
+      track: 1308153307
+  source: https://carvinginitials.bandcamp.com/album/voicememodemos2
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/carvinginitials
+- label: Bandcamp
+  url: https://carvinginitials.bandcamp.com

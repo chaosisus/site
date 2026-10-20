@@ -1,0 +1,231 @@
+name: Coma Of Eris
+slug: coma-of-eris
+aka:
+- COMA OF ERIS
+- Coma of Eris
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo supergroup featuring members of Coma Regalia and Apostles of Eris.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Coma+of+Eris/+wiki
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/16040904-Coma-of-Eris
+releases:
+- title: Coma of Eris
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1340793784_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://apostlesoferis.bandcamp.com/album/coma-of-eris
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1513236655
+      track: 511521383
+  source: https://apostlesoferis.bandcamp.com/album/coma-of-eris
+  with_links: []
+live: []
+members:
+- name: Edie Quinn
+  id: person:edie-quinn
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: '...and no one knew'
+    slug: and-no-one-knew
+  - name: birthsite
+    slug: birthsite
+  - name: Déraciné
+    slug: deracine
+  - name: It's All Quiet Here
+    slug: it-s-all-quiet-here
+  - name: Metastatic
+    slug: metastatic
+  - name: Static Intervals
+    slug: static-intervals
+  - name: WORN THROUGH
+    slug: worn-through
+- name: David Norman
+  id: discogs:6321191
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+  - name: The World That Summer
+    slug: the-world-that-summer
+- name: Jesse Mowery
+  id: discogs:2153092
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: Majorel
+    slug: majorel
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+- name: Tom Schlatter
+  id: discogs:294017
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Capacities
+    slug: capacities
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Saetia
+    slug: saetia
+  - name: The Assistant
+    slug: the-assistant
+  - name: This Ship Will Sink
+    slug: this-ship-will-sink
+  - name: What of Us
+    slug: what-of-us
+  - name: You and I
+    slug: you-and-i
+- name: Jason Wolpert
+  id: discogs:3303376
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Déformer
+    slug: deformer
+connected:
+- name: Our Future Is An Absolute Shadow
+  slug: our-future-is-an-absolute-shadow
+  via:
+  - Jesse Mowery
+  - David Norman
+- name: '...and no one knew'
+  slug: and-no-one-knew
+  via:
+  - Edie Quinn
+- name: Apostles Of Eris
+  slug: apostles-of-eris
+  via:
+  - Jesse Mowery
+- name: birthsite
+  slug: birthsite
+  via:
+  - Edie Quinn
+- name: Capacities
+  slug: capacities
+  via:
+  - Tom Schlatter
+- name: Coma Regalia
+  slug: coma-regalia
+  via:
+  - Jason Wolpert
+- name: Déformer
+  slug: deformer
+  via:
+  - Jason Wolpert
+- name: Déraciné
+  slug: deracine
+  via:
+  - Edie Quinn
+- name: Hundreds of AU
+  slug: hundreds-of-au
+  via:
+  - Tom Schlatter
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Jesse Mowery
+- name: It's All Quiet Here
+  slug: it-s-all-quiet-here
+  via:
+  - Edie Quinn
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Tom Schlatter
+- name: Majorel
+  slug: majorel
+  via:
+  - Jesse Mowery
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Edie Quinn
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Tom Schlatter
+- name: Saetia
+  slug: saetia
+  via:
+  - Tom Schlatter
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Edie Quinn
+- name: The Assistant
+  slug: the-assistant
+  via:
+  - Tom Schlatter
+- name: The World That Summer
+  slug: the-world-that-summer
+  via:
+  - David Norman
+- name: This Ship Will Sink
+  slug: this-ship-will-sink
+  via:
+  - Tom Schlatter
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Tom Schlatter
+- name: WORN THROUGH
+  slug: worn-through
+  via:
+  - Edie Quinn
+- name: You and I
+  slug: you-and-i
+  via:
+  - Tom Schlatter
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Coma+of+Eris
+- label: Discogs
+  url: https://www.discogs.com/artist/16040904-Coma-of-Eris

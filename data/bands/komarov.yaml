@@ -1,0 +1,161 @@
+name: Komarov
+slug: komarov
+aka:
+- KOMAROV
+- komarov
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Leeds
+region: England
+geo:
+  lat: 53.7965
+  lon: -1.5478
+formed: 2016
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2021)'
+periods: null
+description: Screamo band from Leeds & Newcastle.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Komarov/+wiki
+photo:
+  url: https://i.ytimg.com/vi/uCuNBkZbOVM/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=uCuNBkZbOVM
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://komarovband.bandcamp.com
+releases:
+- title: Winter '16
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3294552008_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caveofrosescollective.bandcamp.com/album/komarov-winter-16
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4197011309
+      track: 3396883168
+  source: https://caveofrosescollective.bandcamp.com/album/komarov-winter-16
+  with_links: []
+- title: Winter 15/16
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1549691461_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://komarovband.bandcamp.com/album/winter-15-16
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2562084356
+      track: 1331668510
+  source: https://komarovband.bandcamp.com/album/winter-15-16
+  with_links: []
+- title: Komarov
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1052518589_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/komarov
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 454996262
+      track: 3286593546
+  source: https://middlemanrecords.bandcamp.com/album/komarov
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Our Future Is An Absolute Shadow
+  cover:
+    url: https://f4.bcbits.com/img/a2925949300_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://witchelmrecords.bandcamp.com/album/our-future-is-an-absolute-shadow-komarov-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 247721591
+      track: 665980026
+  source: https://witchelmrecords.bandcamp.com/album/our-future-is-an-absolute-shadow-komarov-split
+  with_links:
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+live:
+- title: Komarov (live in Chemnitz 2017)
+  url: https://www.youtube.com/watch?v=s2lcWBcqbj8
+  channel: Aclys
+  kind: full_set
+  year: 2017
+  seconds: 1203
+  views: 105
+  embed:
+    type: youtube
+    video: s2lcWBcqbj8
+- title: KOMAROV - 12 Years of Pain (live video)
+  url: https://www.youtube.com/watch?v=7ld7VUAg4tw
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2024
+  seconds: 266
+  views: 489
+  embed:
+    type: youtube
+    video: 7ld7VUAg4tw
+- title: KOMAROV - 2 - "ii" (Cry Me A River Fest 2017)
+  url: https://www.youtube.com/watch?v=uCuNBkZbOVM
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2017
+  seconds: 153
+  views: 300
+  embed:
+    type: youtube
+    video: uCuNBkZbOVM
+members:
+- name: Loz
+  id: discogs:16659188
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Cady
+    slug: cady
+connected:
+- name: Cady
+  slug: cady
+  via:
+  - Loz
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5047578-Komarov-2
+- label: Bandcamp
+  url: https://komarovband.bandcamp.com

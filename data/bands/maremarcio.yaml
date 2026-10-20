@@ -1,0 +1,152 @@
+name: Maremarcio
+slug: maremarcio
+aka:
+- MAREMARCIO
+- maremarcio
+genres:
+- emo
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Parma
+region: null
+geo:
+  lat: 44.7993
+  lon: 10.3262
+formed: 2001
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2023)'
+periods: null
+description: Italian Screamo band from Parma, Emilia-Romagna.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7706068-Maremarcio
+photo:
+  url: https://f4.bcbits.com/img/0011951452_10.jpg
+  width: 1200
+  height: 800
+  page: https://maremarcio.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://maremarcio.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4118765029_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/ep-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1069348396
+      track: 3198149222
+  source: https://larry187.bandcamp.com/album/ep-2
+  with_links: []
+- title: una vita intera di cose lasciate a metà
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2475467010_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maremarcio.bandcamp.com/album/una-vita-intera-di-cose-lasciate-a-met
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 661412877
+      track: 2415669267
+  source: https://maremarcio.bandcamp.com/album/una-vita-intera-di-cose-lasciate-a-met
+  with_links: []
+- title: Che cosa sono le onde
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1299961672_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seitanshellbikepunks.bandcamp.com/album/bp-15-maremarcio-che-cosa-sono-le-onde
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 420397402
+      track: 4216107970
+  source: https://seitanshellbikepunks.bandcamp.com/album/bp-15-maremarcio-che-cosa-sono-le-onde
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Alas
+  cover:
+    url: https://f4.bcbits.com/img/a0723372093_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maremarcio.bandcamp.com/album/maremarcio-alas-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3070165137
+      track: 999279601
+  source: https://maremarcio.bandcamp.com/album/maremarcio-alas-split
+  with_links:
+  - name: Alas
+    slug: alas
+live:
+- title: Maremarcio - 29 Marzo 2025 (Parma)
+  url: https://www.youtube.com/watch?v=WfwbuIlf3fE
+  channel: Ordfrangraven
+  kind: full_set
+  year: 2025
+  seconds: 1911
+  views: 39
+  embed:
+    type: youtube
+    video: WfwbuIlf3fE
+members:
+- name: Giancarlo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Riccardo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Alessandro
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Thomas
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/maremarcio
+- label: Discogs
+  url: https://www.discogs.com/artist/7706068-Maremarcio
+- label: Bandcamp
+  url: https://maremarcio.bandcamp.com

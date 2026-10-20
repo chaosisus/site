@@ -1,0 +1,251 @@
+name: Yarostan
+slug: yarostan
+aka:
+- YAROSTAN
+genres:
+- screamo
+tags:
+- post-metal
+country: France
+country_code: FR
+city: Marseille
+region: null
+geo:
+  lat: 43.297
+  lon: 5.3811
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2016
+  - null
+description: Yarostan is a post-metal/screamo band from La-fare-les-oliviers & Marseille, France.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Yarostan/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a53963628775f3b5eff6cef42944c2ce.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/Yarostan
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://yarostan.bandcamp.com
+releases:
+- title: Les ruines de notre temps
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1469786382_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yarostan.bandcamp.com/album/les-ruines-de-notre-temps
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1439474859
+      track: 3986472024
+  source: https://yarostan.bandcamp.com/album/les-ruines-de-notre-temps
+  with_links: []
+- title: S/T
+  type: split
+  year: 2019
+  with:
+  - Aleska
+  cover:
+    url: https://f4.bcbits.com/img/a3247362158_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seasidesuiciderecords.bandcamp.com/album/ssr-003-yarostan-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2059822492
+      track: 2702640809
+  source: https://seasidesuiciderecords.bandcamp.com/album/ssr-003-yarostan-s-t
+  with_links:
+  - name: Aleska
+    slug: aleska
+- title: II LP 12
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3661131288_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hardcoreforthelosers.bandcamp.com/album/hc4l066-yarostan-ii-lp-12-2022
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1295508467
+      track: 2791890512
+  source: https://hardcoreforthelosers.bandcamp.com/album/hc4l066-yarostan-ii-lp-12-2022
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Esconder Micara
+  - Ezinegon
+  - Adelfa
+  cover:
+    url: https://f4.bcbits.com/img/a2619449489_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yarostan.bandcamp.com/album/split-w-esconder-micara-ezinegon-adelfa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1991105502
+      track: 3174065254
+  source: https://yarostan.bandcamp.com/album/split-w-esconder-micara-ezinegon-adelfa
+  with_links:
+  - name: Esconder Micara
+    slug: esconder-micara
+  - name: Ezinegon
+    slug: ezinegon
+  - name: Adelfa
+    slug: null
+- title: III
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3977371192_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr018-iii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 650819463
+      track: 2289345716
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr018-iii
+  with_links: []
+live:
+- title: Yarostan - Cathédrales de poussière (Kawati Live Session)
+  url: https://www.youtube.com/watch?v=kk0jHNcPpnA
+  channel: Kawati Studios
+  kind: session
+  year: 2025
+  seconds: 392
+  views: 931
+  embed:
+    type: youtube
+    video: kk0jHNcPpnA
+- title: Yarostan Live at Das LOT
+  url: https://www.youtube.com/watch?v=gmhwDxRVGKw
+  channel: Rotten Falafel
+  kind: full_set
+  year: 2024
+  seconds: 1808
+  views: 455
+  embed:
+    type: youtube
+    video: gmhwDxRVGKw
+- title: YAROSTAN (Marseille-France) - Sala Mogambo (Trintxerpe-Donosti) 04-11-2022
+  url: https://www.youtube.com/watch?v=YbKsk2KPiPI
+  channel: Pajarin Pank
+  kind: full_set
+  year: 2022
+  seconds: 2470
+  views: 183
+  embed:
+    type: youtube
+    video: YbKsk2KPiPI
+- title: Yarostan - L'attente + Jouer dans les ruines [Live@Le Cirque Electrique - Paris 18/04/2024]
+  url: https://www.youtube.com/watch?v=R5uqAy2C144
+  channel: ZeMrTurtle - SteelCarapace
+  kind: full_set
+  year: 2024
+  seconds: 995
+  views: 125
+  embed:
+    type: youtube
+    video: R5uqAy2C144
+- title: YAROSTAN [live]  - Cathédrales de poussière - Paris, Le Trabendo
+  url: https://www.youtube.com/watch?v=hN1ZrSyIG5g
+  channel: YAROSTAN
+  kind: live_song
+  year: 2025
+  seconds: 406
+  views: 1119
+  embed:
+    type: youtube
+    video: hN1ZrSyIG5g
+- title: Yarostan - Nous contre nous (Live à la Rue du Rock '19)
+  url: https://www.youtube.com/watch?v=M5dQLRh42II
+  channel: YAROSTAN
+  kind: live_song
+  year: 2019
+  seconds: 206
+  views: 1294
+  embed:
+    type: youtube
+    video: M5dQLRh42II
+members:
+- name: Andy
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Yann
+  id: null
+  status: current
+  roles:
+  - guitar
+  - synthesizer
+  - vocals
+  years: null
+  also: []
+- name: Giz
+  id: null
+  status: current
+  roles:
+  - bass
+  - synthesizer
+  - vocals
+  years: null
+  also: []
+- name: Micka
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jason
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Tom
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Yarostan
+- label: Bandcamp
+  url: https://yarostan.bandcamp.com

@@ -1,0 +1,94 @@
+name: jautājums
+slug: jautajums
+aka:
+- Jautajums
+- Jautājums
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Irkutsk
+region: null
+geo:
+  lat: 52.2957
+  lon: 104.2908
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Hiperpoesie (2019)'
+periods: null
+description: Еmoviolence band from Irkutsk, Russia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/jaut%C4%81jums/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0016926560_10.jpg
+  width: 1200
+  height: 676
+  page: https://jautajums.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://jautajums.bandcamp.com
+releases:
+- title: Hiperpoesie
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1568361975_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jautajums.bandcamp.com/album/hiperpoesie
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1462654645
+      track: 4071823539
+  source: https://jautajums.bandcamp.com/album/hiperpoesie
+  with_links: []
+live: []
+members:
+- name: Anton
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Yaroslav
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nikita
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gleb
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/34361e56-e5b8-4840-92cd-829b6f0bece9
+- label: Last.fm
+  url: https://www.last.fm/music/jaut%C4%81jums
+- label: Discogs
+  url: https://www.discogs.com/artist/6814843-Jautājums
+- label: Bandcamp
+  url: https://jautajums.bandcamp.com

@@ -1,0 +1,109 @@
+name: i waved back
+slug: i-waved-back
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Brooklyn
+region: New York
+geo:
+  lat: 40.6501
+  lon: -73.9496
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0047138211_10.jpg
+  width: 1200
+  height: 1200
+  page: https://iwavedback.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://iwavedback.bandcamp.com
+releases:
+- title: fire and forget
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4112991108_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iwavedback.bandcamp.com/album/fire-and-forget
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 742053458
+      track: 2844687179
+  source: https://iwavedback.bandcamp.com/album/fire-and-forget
+  with_links: []
+- title: I.L.Y
+  type: split
+  year: 2026
+  with:
+  - life
+  - ythgrp
+  cover:
+    url: https://f4.bcbits.com/img/a0149196336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/i-l-y
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1029811989
+      track: 1273024701
+  source: https://life9.bandcamp.com/album/i-l-y
+  with_links:
+  - name: life
+    slug: life
+  - name: ythgrp
+    slug: ythgrp
+live: []
+members:
+- name: julia
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: chloe
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: devin
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: penelope
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/i+waved+back
+- label: Bandcamp
+  url: https://iwavedback.bandcamp.com

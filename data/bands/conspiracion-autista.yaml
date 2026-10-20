@@ -1,0 +1,102 @@
+name: Conspiración Autista
+slug: conspiracion-autista
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Chile
+country_code: CL
+city: Chillán
+region: null
+geo:
+  lat: -36.6066
+  lon: -72.1034
+formed: 2014
+formed_basis: source
+ended: 2017
+status: inactive
+status_basis: source
+periods:
+- - 2014
+  - 2017
+description: Conspiración Autista was a screamo band from Chillán, Chile. It was formed in 2014 and ended in 2017.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Conspiraci%C3%B3n+Autista/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/864745e9dff3308a1e6c8e8f820d099f.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Conspiraci%C3%B3n+Autista
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://conspiracionautista.bandcamp.com
+releases:
+- title: Conspiración Autista
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0030067931_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://conspiracionautista.bandcamp.com/album/conspiraci-n-autista
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2002682321
+      track: 3436480547
+  source: https://conspiracionautista.bandcamp.com/album/conspiraci-n-autista
+  with_links: []
+- title: Un confuso incidente en Concepción
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0230462994_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=ZEHT2VR1FNU
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZEHT2VR1FNU
+  source: https://edicionesteratologicas.bandcamp.com/album/et001-un-confuso-incidente-en-concepci-n
+  with_links: []
+live: []
+members:
+- name: Alfonso Carrera
+  id: discogs:9301498
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Televidencia
+    slug: null
+- name: Angela Juana
+  id: discogs:9927997
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Melchora
+    slug: null
+  - name: Memorial
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/455e89b8-e1a1-41d8-a8ad-3c06feb8049f
+- label: Last.fm
+  url: https://www.last.fm/music/Conspiraci%C3%B3n+Autista
+- label: Discogs
+  url: https://www.discogs.com/artist/5438286-Conspiracion-Autista
+- label: Bandcamp
+  url: https://conspiracionautista.bandcamp.com

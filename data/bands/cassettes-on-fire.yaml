@@ -1,0 +1,117 @@
+name: Cassettes on Fire
+slug: cassettes-on-fire
+aka:
+- Cassettes On Fire
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Melbourne
+region: Florida
+geo:
+  lat: 28.0836
+  lon: -80.6081
+formed: 2006
+formed_basis: source
+ended: 2011
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2011
+description: Cassettes on Fire was screamo band made up of close friends from Melbourne, Florida. Their musical style has been called many things from ambient to epic. They have an 8 song CD titled "…Might Sink Ships", a split with Cowboys are Indians, and a split with Vessels of Energia. Cassettes on Fire played their final show May 28, 2011.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cassettes+On+Fire/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/425cedc047a849ffbc8ad688b23d6def.jpg
+  width: 600
+  height: 401
+  page: https://www.last.fm/music/Cassettes+On+Fire
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2534028
+releases:
+- title: '...Might Sink Ships'
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/t7ttuzgl1rG0qubtfZAnK4FJ_CvhzeSZ8-sNh8AmuIw/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzQx/MTMyLTE2MzI0MTYw/OTItMTIxNi5qcGVn.jpeg
+    width: 600
+    height: 572
+  listen:
+    url: https://www.youtube.com/watch?v=9k5qe8xlJRo
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9k5qe8xlJRo
+  source: https://musicbrainz.org/release-group/f0ddca6b-a3b6-4655-ba1f-bd98639e7a8b
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Vessels Of Energia
+  cover:
+    url: https://i.discogs.com/O561oxgWI3K4_l8Y5LpZ-m6OkpQWfqGtIesk-AjQqJo/rs:fit/g:sm/q:90/h:300/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjk5/NTQ0LTE2ODYwMTA3/OTYtMTQ4OS5qcGVn.jpeg
+    width: 600
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=KMvDGbdlQNg
+    platform: youtube
+    embed:
+      type: youtube
+      video: KMvDGbdlQNg
+  source: https://www.discogs.com/release/27299544-Cassettes-On-Fire-Vessels-Of-Energia-Cassettes-On-Fire-Vessels-Of-Energia
+  with_links:
+  - name: Vessels Of Energia
+    slug: null
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Cowboys Are Indians
+  cover:
+    url: https://i.discogs.com/nAPMU7QsIM_p69Xt4NVJRqLcRryxJoGOOGOWm3mk2P8/rs:fit/g:sm/q:90/h:491/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MDIy/MzUtMTQ0NzAzMTIw/MS05ODc3LmpwZWc.jpeg
+    width: 494
+    height: 491
+  listen:
+    url: https://www.youtube.com/watch?v=gXvItznyncY
+    platform: youtube
+    embed:
+      type: youtube
+      video: gXvItznyncY
+  source: https://musicbrainz.org/release-group/3ca724f3-1b9c-425e-85c4-a0ebc39a19e7
+  with_links:
+  - name: Cowboys Are Indians
+    slug: cowboys-are-indians
+live: []
+members:
+- name: Robert Caruso
+  id: discogs:6726948
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Gillian Carter
+    slug: gillian-carter
+  - name: The Caution Children
+    slug: null
+connected:
+- name: Gillian Carter
+  slug: gillian-carter
+  via:
+  - Robert Caruso
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b8a42833-77be-4cee-be45-d5a95d2a3eda
+- label: Last.fm
+  url: https://www.last.fm/music/Cassettes+On+Fire
+- label: Discogs
+  url: https://www.discogs.com/artist/2534028-Cassettes-On-Fire

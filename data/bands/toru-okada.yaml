@@ -1,0 +1,239 @@
+name: Toru Okada
+slug: toru-okada
+aka:
+- Toru okada
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2003
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods:
+- - 2003
+  - 2006
+description: Toru Okada were a screamo band from Austin, Texas. They formed in May of 2003 and announced that they were breaking up in September of 2006.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Toru+Okada/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c74336d1354749eea6fb27bee7753d31.jpg
+  width: 500
+  height: 320
+  page: https://www.last.fm/music/Toru+Okada
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://toruokada.bandcamp.com
+releases:
+- title: Toru Okada
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/1e3b780f-83c2-48bd-a5d6-6523793c8dcb/45262868602-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=SKvue5TgjW8
+    platform: youtube
+    embed:
+      type: youtube
+      video: SKvue5TgjW8
+  source: https://musicbrainz.org/release-group/278a3d4b-0302-3028-b4b0-1cbaf8c46f1e
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Die, Emperor! Die!
+  cover:
+    url: https://i.discogs.com/qSCkI00E5hbBoTjRGXOenEjv2Gz5DyskLDRSarIN_oA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQ0/MzMtMTUxMzg5NzM2/NC0yODc5LmpwZWc.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=CgXES8BmD_8
+    platform: youtube
+    embed:
+      type: youtube
+      video: CgXES8BmD_8
+  source: https://www.discogs.com/master/2166664-Toru-Okada-Die-Emperor-Die-Toru-Okada-Die-Emperor-Die
+  with_links:
+  - name: Die, Emperor! Die!
+    slug: null
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Olive Tree
+  cover:
+    url: https://i.discogs.com/WID0ty6a4OE0T3Kkd_VB7kymuDjvcHBKD7pCyjbmMq4/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Njg1/MzItMTQ1MjYyNDU5/Ny0xODYwLmpwZWc.jpeg
+    width: 600
+    height: 588
+  listen:
+    url: https://www.youtube.com/watch?v=xAFgeMIp2Vk
+    platform: youtube
+    embed:
+      type: youtube
+      video: xAFgeMIp2Vk
+  source: https://www.discogs.com/master/942373-Toru-Okada-2-Olive-Tree-Toru-Okada-Olive-Tree-
+  with_links:
+  - name: Olive Tree
+    slug: null
+- title: 7 Songs
+  type: lp
+  year: null
+  with: []
+  cover:
+    url: https://i.discogs.com/zVNla9jz40wDLNsFhGdLjNWZ6pEBfFb-MuOPJ7DuNw0/rs:fit/g:sm/q:90/h:600/w:396/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Nzg4/MDk0LTE2OTQyMDgw/NjItOTkyNi5qcGVn.jpeg
+    width: 396
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=lfYZIxW66jw
+    platform: youtube
+    embed:
+      type: youtube
+      video: lfYZIxW66jw
+  source: https://www.discogs.com/release/27788094-Toru-Okada-2-7-Songs
+  with_links: []
+- title: 8 songs
+  type: lp
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2741560396_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/8-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3417561011
+      track: 1538801554
+  source: https://larry187.bandcamp.com/album/8-songs
+  with_links: []
+live:
+- title: Toru Okada - Live 06.20.05
+  url: https://www.youtube.com/watch?v=8yxHweG_i_Y
+  channel: This Endless Breath
+  kind: full_set
+  year: 2005
+  seconds: 1522
+  views: 2176
+  embed:
+    type: youtube
+    video: 8yxHweG_i_Y
+- title: Toru Okada - Live Show - Austin Texas 2005
+  url: https://www.youtube.com/watch?v=ePInLTKec5E
+  channel: Cross My Hearth With A Knife — CMHWAK
+  kind: full_set
+  year: 2005
+  seconds: 970
+  views: 402
+  embed: null
+members:
+- name: Rusty Kelley
+  id: discogs:1498781
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: White Dog
+    slug: null
+  - name: Breathing Problem
+    slug: null
+  - name: Total Abuse
+    slug: null
+  - name: The Snobs
+    slug: null
+  - name: Country Club
+    slug: null
+  - name: Architects
+    slug: null
+  - name: Captive
+    slug: null
+  - name: Mental Abortion
+    slug: null
+  - name: Interior One
+    slug: null
+  - name: Concave / Convex
+    slug: null
+  - name: Tuol Sleng Ministries
+    slug: null
+  - name: Female Autoerotic Asphyxiation
+    slug: null
+- name: Will Wolfe
+  id: discogs:3231737
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Act Rights
+    slug: null
+  - name: Hello Caller
+    slug: null
+- name: Drew Pickell
+  id: discogs:13042479
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sam Bacarisse
+  id: discogs:13042482
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Sam Wolfe
+  id: discogs:13042485
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Clark Sieger
+  id: discogs:13042803
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alejandro Rose-Garcia
+  id: discogs:3231734
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dan Patrick
+  id: discogs:13042488
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/572f0254-a698-4e0b-89b3-c2798c838477
+- label: Last.fm
+  url: https://www.last.fm/music/Toru+Okada
+- label: Discogs
+  url: https://www.discogs.com/artist/2033881-Toru-Okada-2
+- label: Bandcamp
+  url: https://toruokada.bandcamp.com

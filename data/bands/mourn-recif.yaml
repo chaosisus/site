@@ -1,0 +1,100 @@
+name: Mourn Recif
+slug: mourn-recif
+aka:
+- MOURN RECIF
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Duncan
+region: British Columbia
+geo:
+  lat: 48.7829
+  lon: -123.7027
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo from Duncan, British Columbia, Canada.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mourn+Recif/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/36bc8c45a8172fedaa2702a62839e0fc.jpg
+  width: 1080
+  height: 810
+  page: https://www.last.fm/music/Mourn+Recif
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/16486557-Mourn-Recif
+releases:
+- title: Mourn Recif
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2239748965_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/mourn-recif
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3091010706
+      track: 1396399013
+  source: https://zegemabeachrecords.bandcamp.com/album/mourn-recif
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - A Recorded Dawn
+  cover:
+    url: https://i.discogs.com/T2YXw09_ndxy0Z_KcNvtsUAO7SceJGUaiczWOjWx0Xk/rs:fit/g:sm/q:90/h:600/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTIz/NTY1LTE3ODA0OTIx/NzgtNTM4MS5qcGVn.jpeg
+    width: 582
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=NsWQZXmi5cM
+    platform: youtube
+    embed:
+      type: youtube
+      video: NsWQZXmi5cM
+  source: https://www.discogs.com/release/37523565-Mourn-Recif-A-Recorded-Dawn-Mourn-Recif-X-A-Recorded-Dawn
+  with_links:
+  - name: A Recorded Dawn
+    slug: null
+live:
+- title: MOURN RECIF - Slow Reign (live 2024 - 4 - 27)
+  url: https://www.youtube.com/watch?v=A_bHTjJ4wL8
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2024
+  seconds: 259
+  views: 365
+  embed:
+    type: youtube
+    video: A_bHTjJ4wL8
+- title: MOURN RECIF - My Favourite Oxymoron is Partial Ceasefire (live in Vic)
+  url: https://www.youtube.com/watch?v=szRO8gbCIf0
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2025
+  seconds: 148
+  views: 133
+  embed:
+    type: youtube
+    video: szRO8gbCIf0
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mourn+Recif
+- label: Discogs
+  url: https://www.discogs.com/artist/16486557-Mourn-Recif

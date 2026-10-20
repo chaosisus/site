@@ -1,0 +1,141 @@
+name: The Cost
+slug: the-cost
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Oakland
+region: California
+geo:
+  lat: 37.8044
+  lon: -122.2708
+formed: 1999
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2003
+description: The Cost was a San Francisco Bay Area band active between 1999 and 2003. They released an album, Chimera (2002), on Lookout! Records, an EP on New Disorder Records, a split 7" with Canadian punk band d.b.s., and were featured on several compilations over the years. They toured extensively on the west coast, mainly in the Pacific Northwest, and also across the United States.
+description_source:
+  label: Bandcamp
+  url: https://the-cost.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0012212114_10.jpg
+  width: 480
+  height: 480
+  page: https://the-cost.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://the-cost.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0111398991_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://the-cost.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2114314582
+      track: 667785066
+  source: https://the-cost.bandcamp.com/album/ep
+  with_links: []
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - d.b.s.
+  cover:
+    url: https://f4.bcbits.com/img/a2858326136_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://the-cost.bandcamp.com/album/split-with-d-b-s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2191541289
+      track: 1256549210
+  source: https://the-cost.bandcamp.com/album/split-with-d-b-s
+  with_links:
+  - name: d.b.s.
+    slug: null
+- title: Chimera
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1570825724_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://the-cost.bandcamp.com/album/chimera
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 491554788
+      track: 1847648474
+  source: https://the-cost.bandcamp.com/album/chimera
+  with_links: []
+live: []
+members:
+- name: Shaun Osburn
+  id: discogs:3108931
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Wet Nap
+    slug: null
+  - name: Middle-Aged Queers
+    slug: null
+  - name: Agonist Party
+    slug: null
+- name: Michael Hoffman
+  id: discogs:3108932
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Wet Nap
+    slug: null
+- name: Stephen Loewinsohn
+  id: discogs:3108933
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Wet Nap
+    slug: null
+  - name: Communiqué
+    slug: null
+- name: Laird Rickard
+  id: discogs:4854050
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Wet Nap
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1503483-The-Cost
+- label: Bandcamp
+  url: https://the-cost.bandcamp.com

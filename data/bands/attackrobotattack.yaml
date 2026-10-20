@@ -1,0 +1,97 @@
+name: AttackRobotAttack
+slug: attackrobotattack
+aka: []
+genres:
+- screamo
+tags: []
+country: Netherlands
+country_code: NL
+city: Groningen
+region: null
+geo:
+  lat: 53.2192
+  lon: 6.5667
+formed: 2012
+formed_basis: source
+ended: 2018
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2018
+description: The bass players of Brito and Grinding Halt settled for creating music (inspired by old b-cult movies) in this bass-less drum/guitar two-piece.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/AttackRobotAttack/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://attackrobotattack.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Break Character
+  cover:
+    url: https://f4.bcbits.com/img/a1464288193_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://attackrobotattack.bandcamp.com/album/split-10-with-break-character
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2319891060
+      track: 3725457620
+  source: https://attackrobotattack.bandcamp.com/album/split-10-with-break-character
+  with_links:
+  - name: Break Character
+    slug: null
+- title: 7 Songs for the City Apocalypse
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2752216889_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://attackrobotattack.bandcamp.com/album/7-songs-for-the-city-apocalypse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3592565492
+      track: 3130936712
+  source: https://attackrobotattack.bandcamp.com/album/7-songs-for-the-city-apocalypse
+  with_links: []
+live: []
+members:
+- name: Ariën
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Eelco
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: BRITO
+  slug: brito
+  via:
+  - Ariën Siertsema
+- name: Grinding Halt
+  slug: grinding-halt
+  via:
+  - Eelco Braad
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/AttackRobotAttack
+- label: Bandcamp
+  url: https://attackrobotattack.bandcamp.com

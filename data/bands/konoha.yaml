@@ -1,0 +1,97 @@
+name: Konoha
+slug: konoha
+aka:
+- KONOHA
+- Konoha 木ノ葉
+- konoha 木ノ葉
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Modena
+region: null
+geo:
+  lat: 44.6478
+  lon: 10.9254
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2020
+  - null
+description: shinobi punx/skramz from Modena, Italy
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/konoha+%E6%9C%A8%E3%83%8E%E8%91%89/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0041348564_10.jpg
+  width: 1080
+  height: 810
+  page: https://konohaskramz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://konohaskramz.bandcamp.com
+releases:
+- title: Komorebi
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3207441191_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mevzurecords.bandcamp.com/album/komorebi-mr118
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2622164667
+      track: 2231532154
+  source: https://mevzurecords.bandcamp.com/album/komorebi-mr118
+  with_links: []
+live:
+- title: konoha 木ノ葉 - Live @ Neue Zukunft, Berlin, DE 28.03.2026 [FULL SET]
+  url: https://www.youtube.com/watch?v=9DazXGEKZhI
+  channel: Boring Emo
+  kind: full_set
+  year: 2026
+  seconds: 1735
+  views: 210
+  embed:
+    type: youtube
+    video: 9DazXGEKZhI
+- title: KONOHA (ITA) - Live at Le Klub, Paris, France 07-04-2026
+  url: https://www.youtube.com/watch?v=_LcUcSkwFy8
+  channel: FAYAFEL
+  kind: full_set
+  year: 2026
+  seconds: 1155
+  views: 135
+  embed:
+    type: youtube
+    video: _LcUcSkwFy8
+- title: Konoha - Live in Utrecht 2026
+  url: https://www.youtube.com/watch?v=Bym8XHGC9Bc
+  channel: Palligator Films
+  kind: full_set
+  year: 2026
+  seconds: 1315
+  views: 122
+  embed:
+    type: youtube
+    video: Bym8XHGC9Bc
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/konoha+%E6%9C%A8%E3%83%8E%E8%91%89
+- label: Discogs
+  url: https://www.discogs.com/artist/16485060-Konoha-木ノ葉
+- label: Bandcamp
+  url: https://konohaskramz.bandcamp.com

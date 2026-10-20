@@ -1,0 +1,180 @@
+name: Catena Collapse
+slug: catena-collapse
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: Norway
+country_code: 'NO'
+city: Trondheim
+region: Sør-Trøndelag
+geo:
+  lat: 63.4305
+  lon: 10.3951
+formed: 2000
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2007
+description: Catena Collapse was a diy band from Trondheim, Norway that existed between 2000 and 2007. With members from The Birds are spies, they report to the trees and Dominic. They have split releases with La Quiete from Italy and Sinaloa from USA. They have put out records on Adagio 830 in Germany, Heroine records in Italy, Ape Must Not Kill Ape records in Switzerland, Grab The Stars in Italy, Narshardaa in Germany and Release The Bats in Sweden.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Catena+Collapse/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d1ac1b41e3c9447d93ae2a97635db161.jpg
+  width: 594
+  height: 888
+  page: https://www.last.fm/music/Catena+Collapse
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1201842
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - La Quiete
+  cover:
+    url: https://coverartarchive.org/release/aa87bb97-648c-41f3-b633-aff4de2af143/41684271742-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=XdORIg1AoYs
+    platform: youtube
+    embed:
+      type: youtube
+      video: XdORIg1AoYs
+  source: https://musicbrainz.org/release-group/4b5bbe46-8132-39ec-8f77-2743e6e6d0ea
+  with_links:
+  - name: La Quiete
+    slug: la-quiete
+- title: Nesting and Hibernation
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/b9afd795-64bf-4fdd-8f03-5034917654b6/41684153316-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=gEynvuxMd5I
+    platform: youtube
+    embed:
+      type: youtube
+      video: gEynvuxMd5I
+  source: https://musicbrainz.org/release-group/57af40f6-5f60-35be-baff-bdbf7d015d54
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Sinaloa
+  cover:
+    url: https://coverartarchive.org/release/db052fda-c771-48c3-9fef-b4a251a9b4d0/8348046104-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=Ucskm_gDPB0
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ucskm_gDPB0
+  source: https://musicbrainz.org/release-group/61132866-359b-38fc-a1cb-6b0ae9541356
+  with_links:
+  - name: Sinaloa
+    slug: null
+- title: Rai Rai Rai / Outback Songs
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/f85d26b1-514e-4aa0-8ef3-b32740fdde75/38134877108-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_ki4xzh98RFrsCWxXcetnkhAPwm0ygivo0
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_ki4xzh98RFrsCWxXcetnkhAPwm0ygivo0
+  source: https://musicbrainz.org/release-group/5cafbec1-6579-42fe-baae-ce59af2f044b
+  with_links: []
+live:
+- title: Catena Collapse - Live @ Uffa - 01.06.2005
+  url: https://www.youtube.com/watch?v=O_pOdmqzNnc
+  channel: Bobby Sokk
+  kind: full_set
+  year: 2005
+  seconds: 1455
+  views: 833
+  embed:
+    type: youtube
+    video: O_pOdmqzNnc
+- title: Catena Collapse Live Instrumental May 2005
+  url: https://www.youtube.com/watch?v=yC6w7mANyyw
+  channel: 19x04
+  kind: full_set
+  year: 2005
+  seconds: 1138
+  views: 263
+  embed:
+    type: youtube
+    video: yC6w7mANyyw
+members:
+- name: Kjetil Holstad
+  id: discogs:1069630
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Birds Are Spies, They Report To The Trees
+    slug: null
+  - name: Wits End
+    slug: null
+  - name: Water Rats
+    slug: null
+- name: Kim Espen Johansen
+  id: discogs:1483935
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Øyvind Øverås Moland
+  id: discogs:1483938
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Dominic
+    slug: null
+  - name: Hook Line & Sinker
+    slug: null
+- name: Ove Christian Eriksen
+  id: discogs:1483939
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Henning Kleiven
+  id: discogs:11334083
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Birds Are Spies, They Report To The Trees
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3186270d-7862-480c-8975-8a3fc9b16038
+- label: Wikipedia
+  url: https://de.wikipedia.org/wiki/Catena_Collapse
+- label: Last.fm
+  url: https://www.last.fm/music/Catena+Collapse
+- label: Discogs
+  url: https://www.discogs.com/artist/1201842-Catena-Collapse

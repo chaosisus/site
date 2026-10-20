@@ -1,0 +1,101 @@
+name: Pity Sweater
+slug: pity-sweater
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Buffalo
+region: New York
+geo:
+  lat: 42.8865
+  lon: -78.8784
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: If You Were to Ever Need Us (2019)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0017535046_10.jpg
+  width: 959
+  height: 957
+  page: https://pitysweater.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://pitysweater.bandcamp.com
+releases:
+- title: Consistency
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3377366029_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pitysweater.bandcamp.com/album/consistency-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3931335388
+      track: 3155338941
+  source: https://pitysweater.bandcamp.com/album/consistency-ep
+  with_links: []
+- title: If You Were to Ever Need Us
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0144517611_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pitysweater.bandcamp.com/album/if-you-were-to-ever-need-us
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 873920910
+      track: 4182936585
+  source: https://pitysweater.bandcamp.com/album/if-you-were-to-ever-need-us
+  with_links: []
+live: []
+members:
+- name: Collin Roberts
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Christian Metzloff
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Zachary Crimi
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Pity+Sweater
+- label: Discogs
+  url: https://www.discogs.com/artist/7884275-Pity-Sweater
+- label: Bandcamp
+  url: https://pitysweater.bandcamp.com

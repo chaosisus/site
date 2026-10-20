@@ -1,0 +1,76 @@
+name: Dana Sterling
+slug: dana-sterling
+aka:
+- dana sterling
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: departure (2020)'
+periods: null
+description: dana sterling was a screamo band from Minneapolis who recorded departure in March of 2020.
+description_source:
+  label: Bandcamp
+  url: https://danasterling.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://danasterling.bandcamp.com
+releases:
+- title: departure
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0644551756_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontpanicitsadistro.bandcamp.com/album/departure
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1490548300
+      track: 1906340850
+  source: https://dontpanicitsadistro.bandcamp.com/album/departure
+  with_links: []
+live:
+- title: Dana Sterling Live Stream
+  url: https://www.youtube.com/watch?v=vtF5V1LAyn4
+  channel: Dana Sterling
+  kind: full_set
+  year: 2025
+  seconds: 1860
+  views: 7
+  embed:
+    type: youtube
+    video: vtF5V1LAyn4
+- title: Dana Sterling Live Stream
+  url: https://www.youtube.com/watch?v=ldRU8rj3RQY
+  channel: Dana Sterling
+  kind: live_song
+  year: 2025
+  seconds: 361
+  views: 5
+  embed:
+    type: youtube
+    video: ldRU8rj3RQY
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Dana+Sterling
+- label: Bandcamp
+  url: https://danasterling.bandcamp.com

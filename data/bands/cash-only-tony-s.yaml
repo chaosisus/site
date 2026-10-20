@@ -1,0 +1,192 @@
+name: Cash Only Tony's
+slug: cash-only-tony-s
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Brooklyn
+region: New York
+geo:
+  lat: 40.6501
+  lon: -73.9496
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: ORANGEBELT emoviolence from NYC
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cash+Only+Tony%27s/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/540f7dd99d4b83e8fdf5b5db885662c3.jpg
+  width: 1440
+  height: 1440
+  page: https://www.last.fm/music/Cash+Only+Tony%27s
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cashonlytonys.bandcamp.com
+releases:
+- title: Left Hand Exercise
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://i.discogs.com/1YGezsblagBgD84yBQtqL1WmjKqTcaGY4Mu9eF8DY8I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzU4/Mzk0LTE3NDUxNTk4/MjctMTYxMi5qcGVn.jpeg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=TgSsDNw29ec
+    platform: youtube
+    embed:
+      type: youtube
+      video: TgSsDNw29ec
+  source: https://www.discogs.com/release/33758394-Cash-Only-Tonys-Left-Hand-Exercise
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Autumn Sonata
+  cover:
+    url: https://f4.bcbits.com/img/a3446105940_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cashonlytonys.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3165386189
+      track: 1302171925
+  source: https://cashonlytonys.bandcamp.com/album/split
+  with_links:
+  - name: Autumn Sonata
+    slug: null
+live:
+- title: cash only tony's live @ howdy 8/7/25
+  url: https://www.youtube.com/watch?v=7sRDQtzRtBw
+  channel: hotstuff productions
+  kind: full_set
+  year: 2025
+  seconds: 1400
+  views: 3414
+  embed:
+    type: youtube
+    video: 7sRDQtzRtBw
+- title: cash only tony's live @ commonwealth skateshop 8/10/24
+  url: https://www.youtube.com/watch?v=xFYcWwEebVs
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 918
+  views: 2668
+  embed:
+    type: youtube
+    video: xFYcWwEebVs
+- title: cash only tonys live @bushwick brooklyn 3/8/25
+  url: https://www.youtube.com/watch?v=4cTQ3HQXqPc
+  channel: HourGlass
+  kind: full_set
+  year: 2025
+  seconds: 1328
+  views: 817
+  embed:
+    type: youtube
+    video: 4cTQ3HQXqPc
+- title: Cash Only Tony's - Live at Post-Everything Fest, Los Angeles, CA 1/2/2026
+  url: https://www.youtube.com/watch?v=8BkjPuBx4bc
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2026
+  seconds: 1630
+  views: 289
+  embed:
+    type: youtube
+    video: 8BkjPuBx4bc
+- title: Cash Only Tony's - January 2, 2026 [Post-Everything Fest]
+  url: https://www.youtube.com/watch?v=OXDF0nnl4ms
+  channel: Dead Mothers Collective
+  kind: full_set
+  year: 2026
+  seconds: 1730
+  views: 280
+  embed:
+    type: youtube
+    video: OXDF0nnl4ms
+- title: Cash Only Tony's | CALIFORNIA KICKS 3 Live @ Neck of the Woods 6.6.26
+  url: https://www.youtube.com/watch?v=j_6uuz5ZtRg
+  channel: Counter
+  kind: full_set
+  year: 2026
+  seconds: 1652
+  views: 267
+  embed:
+    type: youtube
+    video: j_6uuz5ZtRg
+members:
+- name: Anika
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Declan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Danny
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Memphis
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Evan
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Zack
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f37b64d1-ddd1-485c-b5a0-4dcf536a4c72
+- label: Last.fm
+  url: https://www.last.fm/music/Cash+Only+Tony%27s
+- label: Discogs
+  url: https://www.discogs.com/artist/16022160-Cash-Only-Tonys
+- label: Bandcamp
+  url: https://cashonlytonys.bandcamp.com

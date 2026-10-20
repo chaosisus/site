@@ -1,0 +1,198 @@
+name: Makara
+slug: makara
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Cupertino
+region: California
+geo:
+  lat: 37.323
+  lon: -122.0322
+formed: 1997
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Antique Dream (2001)'
+periods: null
+description: American screamo / hardcore band from Cupertino, California active in the late 1990's.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1190449-Makara-2
+photo:
+  url: https://i.discogs.com/mcHgxllIrcpA_RJvc4MFzmV_cxRRoEXwkReavOzLLgg/rs:fit/g:sm/q:90/h:385/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExOTA0/NDktMTY4NzM3NjYy/Mi04ODQ3LmpwZWc.jpeg
+  width: 600
+  height: 385
+  page: https://www.discogs.com/artist/1190449-Makara-2
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1190449-Makara-2
+releases:
+- title: Makara
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/JWVDmcmv0PAnShynsg5D-gwGOcLJus2GOZfW5zZEJlA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTAx/NDctMTM3MjM0MDEx/NC05MjIyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=hHOsWXvzXxY
+    platform: youtube
+    embed:
+      type: youtube
+      video: hHOsWXvzXxY
+  source: https://www.discogs.com/master/570036-Makara-2-Makara
+  with_links: []
+- title: You Are Cordially Invited To An Evening With
+  type: split
+  year: 1998
+  with:
+  - Shahrazad
+  cover:
+    url: https://i.discogs.com/_Hwu2Lwcx65DIrD6BWkYpP1-YC3ekaevLPUiszsWNRQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzk1/OTYtMTc1MTMzMTM1/Ni03OTAyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=mcFa25Ng-mI
+    platform: youtube
+    embed:
+      type: youtube
+      video: mcFa25Ng-mI
+  source: https://www.discogs.com/master/166346-Shahrazad-Makara-2-You-Are-Cordially-Invited-To-An-Evening-With-Shahrazad-Makara
+  with_links:
+  - name: Shahrazad
+    slug: shahrazad
+- title: The Antique Dream
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/f4MEQisf24z49etF39LLYYbJrQsWMHz45etAGVtBnGo/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDM3/NTQtMTU5OTYyMTI2/My0zMTg0LmpwZWc.jpeg
+    width: 600
+    height: 588
+  listen:
+    url: https://www.youtube.com/watch?v=LMdZiAvHYLA
+    platform: youtube
+    embed:
+      type: youtube
+      video: LMdZiAvHYLA
+  source: https://www.discogs.com/release/2003754-Makara-2-The-Antique-Dream
+  with_links: []
+live:
+- title: Makara - Full Performance (Live on KEXP)
+  url: https://www.youtube.com/watch?v=PHUMZtulLg4
+  channel: KEXP
+  kind: session
+  year: 2026
+  seconds: 2101
+  views: 156102
+  embed:
+    type: youtube
+    video: PHUMZtulLg4
+- title: Makara - Yong Song (Live on KEXP)
+  url: https://www.youtube.com/watch?v=yH4kJ4CbvEs
+  channel: KEXP
+  kind: session
+  year: 2026
+  seconds: 396
+  views: 91990
+  embed:
+    type: youtube
+    video: yH4kJ4CbvEs
+members:
+- name: Nick Barnett
+  id: discogs:906378
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ruhaeda
+    slug: ruhaeda
+  - name: Dmonstrations
+    slug: null
+  - name: Allure
+    slug: null
+  - name: Dosage & Usage
+    slug: null
+- name: James Fuhring
+  id: discogs:1303821
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Mohinder
+    slug: mohinder
+  - name: The Anasazi
+    slug: null
+  - name: Jenny Piccolo
+    slug: null
+  - name: Stumpy
+    slug: null
+- name: Chris Story
+  id: discogs:1303823
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: Shahrazad
+    slug: shahrazad
+  - name: The Anasazi
+    slug: null
+  - name: Jenny Piccolo
+    slug: null
+  - name: Мятеж
+    slug: null
+- name: Kerry-Jo Pries
+  id: discogs:1581663
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+  - name: (Nineteen) Nineteen
+    slug: null
+- name: Matt Driscoll
+  id: discogs:2154859
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ruhaeda
+    slug: ruhaeda
+  - name: The Syntax Transfer Theory
+    slug: null
+connected:
+- name: Ruhaeda
+  slug: ruhaeda
+  via:
+  - Nick Barnett
+  - Matt Driscoll
+- name: Mohinder
+  slug: mohinder
+  via:
+  - James Fuhring
+- name: Shahrazad
+  slug: shahrazad
+  via:
+  - Chris Story
+- name: Welcome the Plague Year
+  slug: welcome-the-plague-year
+  via:
+  - Kerry-Jo Pries
+- name: Yaphet Kotto
+  slug: yaphet-kotto
+  via:
+  - Chris Story
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1190449-Makara-2

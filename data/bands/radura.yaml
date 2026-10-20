@@ -1,0 +1,241 @@
+name: Radura
+slug: radura
+aka:
+- RADURA
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Italy
+country_code: IT
+city: Milan
+region: null
+geo:
+  lat: 45.4643
+  lon: 9.1895
+formed: 2015
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2015
+  - null
+description: Cosmic screamo from Milan, Italy established in 2015. Their debut album, Effetto Della Veduta D'Insieme was released in 2021.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Radura/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0045357394_10.jpg
+  width: 800
+  height: 1200
+  page: https://radura.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://radura.bandcamp.com
+releases:
+- title: Radura
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3318757463_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://radura.bandcamp.com/album/radura-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3385498664
+      track: 3998429148
+  source: https://radura.bandcamp.com/album/radura-ep
+  with_links: []
+- title: La Fine degli Uomini Faro
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3394942716_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dischidecenti.bandcamp.com/album/dd-06-radura-la-fine-degli-uomini-faro
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 728692594
+      track: 4100744371
+  source: https://dischidecenti.bandcamp.com/album/dd-06-radura-la-fine-degli-uomini-faro
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Flowers&Shelters
+  cover:
+    url: https://f4.bcbits.com/img/a1744781013_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://radura.bandcamp.com/album/split-w-flowers-shelters
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3089533935
+      track: 3182470541
+  source: https://radura.bandcamp.com/album/split-w-flowers-shelters
+  with_links:
+  - name: Flowers&Shelters
+    slug: flowers-and-shelters
+- title: Effetto Della Veduta d'Insieme
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3890127952_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voiceoftheunheard.bandcamp.com/album/votu054-effetto-della-veduta-dinsieme
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3897826760
+      track: 1923457817
+  source: https://voiceoftheunheard.bandcamp.com/album/votu054-effetto-della-veduta-dinsieme
+  with_links: []
+- title: ACQUE
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0819541032_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk193-radura-acque-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2372806131
+      track: 575507854
+  source: https://dogknightsproductions.bandcamp.com/album/dk193-radura-acque-lp
+  with_links: []
+live:
+- title: RADURA - full set @ Bloom Mezzago - Milan (IT), 10/05/2024 [4K]
+  url: https://www.youtube.com/watch?v=I6nG0F76WUA
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2024
+  seconds: 2606
+  views: 1927
+  embed:
+    type: youtube
+    video: I6nG0F76WUA
+- title: Radura live @ Life is Strage Fest
+  url: https://www.youtube.com/watch?v=4WPBo7-Z1ao
+  channel: FullHC
+  kind: full_set
+  year: 2023
+  seconds: 695
+  views: 3367
+  embed:
+    type: youtube
+    video: 4WPBo7-Z1ao
+- title: RADURA - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=C9kvbhsA1x4
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1699
+  views: 981
+  embed:
+    type: youtube
+    video: C9kvbhsA1x4
+- title: Radura live @ Jazzercise Maddalene, Vicenza - 11/12/2021
+  url: https://www.youtube.com/watch?v=Qnoc3qI5AHY
+  channel: FullHC
+  kind: full_set
+  year: 2021
+  seconds: 502
+  views: 288
+  embed:
+    type: youtube
+    video: Qnoc3qI5AHY
+- title: Radura - Live from Bratislava
+  url: https://www.youtube.com/watch?v=omgek1_fUoE
+  channel: CLUBSTREAMER
+  kind: full_set
+  year: 2019
+  seconds: 1354
+  views: 3682
+  embed:
+    type: youtube
+    video: omgek1_fUoE
+- title: Radura - Full Set - live at Wishlist 30/09/22
+  url: https://www.youtube.com/watch?v=lWL8rhya93c
+  channel: Juicy Ground Prod.
+  kind: full_set
+  year: 2022
+  seconds: 2843
+  views: 875
+  embed:
+    type: youtube
+    video: lWL8rhya93c
+members:
+- name: Mario Rizzotto
+  id: discogs:6231575
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Øjne
+    slug: jne
+  - name: Self Isolation Family
+    slug: null
+- name: Luca Giuseppe D'Aloia
+  id: discogs:9223234
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Giacomo Parodi
+  id: discogs:15981246
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Øjne
+    slug: jne
+  - name: Blame Art
+    slug: null
+- name: Andrea Bassu
+  id: discogs:9142348
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Øjne
+  slug: jne
+  via:
+  - Mario Rizzotto
+  - Giacomo Parodi
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4f8b2efd-ddff-4a23-b3df-cf310029b21f
+- label: Last.fm
+  url: https://www.last.fm/music/Radura
+- label: Discogs
+  url: https://www.discogs.com/artist/5964066-Radura
+- label: Bandcamp
+  url: https://radura.bandcamp.com

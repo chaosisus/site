@@ -1,0 +1,130 @@
+name: It's All Quiet Here
+slug: it-s-all-quiet-here
+aka:
+- it's all quiet here
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Brooklyn
+region: New York
+geo:
+  lat: 40.6501
+  lon: -73.9496
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Wave (2023)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://itsallquiethere.bandcamp.com
+releases:
+- title: Wave
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3471421544_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/wave
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3108936169
+      track: 706808423
+  source: https://middlemanrecords.bandcamp.com/album/wave
+  with_links: []
+live: []
+members:
+- name: Seth Scantlen
+  id: discogs:2807627
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - keyboards
+  years: null
+  also:
+  - name: Self Isolation Family
+    slug: null
+  - name: the lng silence
+    slug: null
+  - name: Under His Eye
+    slug: null
+  - name: Buried in Coal
+    slug: null
+- name: AJ Santillan
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Edie Quinn
+  id: person:edie-quinn
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: '...and no one knew'
+    slug: and-no-one-knew
+  - name: birthsite
+    slug: birthsite
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Déraciné
+    slug: deracine
+  - name: Metastatic
+    slug: metastatic
+  - name: Static Intervals
+    slug: static-intervals
+  - name: WORN THROUGH
+    slug: worn-through
+connected:
+- name: '...and no one knew'
+  slug: and-no-one-knew
+  via:
+  - Edie Quinn
+- name: birthsite
+  slug: birthsite
+  via:
+  - Edie Quinn
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Edie Quinn
+- name: Déraciné
+  slug: deracine
+  via:
+  - Edie Quinn
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Edie Quinn
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Edie Quinn
+- name: WORN THROUGH
+  slug: worn-through
+  via:
+  - Edie Quinn
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/It%27s+All+Quiet+Here
+- label: Discogs
+  url: https://www.discogs.com/artist/12833438-its-all-quiet-here
+- label: Bandcamp
+  url: https://itsallquiethere.bandcamp.com

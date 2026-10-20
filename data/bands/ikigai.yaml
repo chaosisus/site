@@ -1,0 +1,67 @@
+name: Ikigai
+slug: ikigai
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Switzerland
+country_code: CH
+city: null
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence band from Switzerland.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/13316967-Ikigai-3
+photo:
+  url: https://i.discogs.com/qOKFiTgRs10aePMPgHr_PFaavmxFmOujjbg5hMAG3no/rs:fit/g:sm/q:90/h:489/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzMzE2/OTY3LTE2OTA2MjUx/NzMtOTY0NS5qcGVn.jpeg
+  width: 600
+  height: 489
+  page: https://www.discogs.com/artist/13316967-Ikigai-3
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/13316967-Ikigai-3
+releases:
+- title: STAGNATING
+  type: split
+  year: 2025
+  with:
+  - Apousia
+  - Meiszel
+  - Azzacov
+  - Porteit
+  cover:
+    url: https://f4.bcbits.com/img/a1669621643_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://portreit.bandcamp.com/album/stagnating-5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3229681379
+      track: 3407660611
+  source: https://portreit.bandcamp.com/album/stagnating-5-way-split
+  with_links:
+  - name: Apousia
+    slug: apousia
+  - name: Meiszel
+    slug: meissel
+  - name: Azzacov
+    slug: azzacov
+  - name: Porteit
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/13316967-Ikigai-3

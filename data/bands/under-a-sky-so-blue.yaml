@@ -1,0 +1,176 @@
+name: Under A Sky So Blue
+slug: under-a-sky-so-blue
+aka:
+- UNDER A SKY SO BLUE
+- Under a Sky so Blue
+- Underaskysoblue
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Athens
+region: Georgia
+geo:
+  lat: 33.9609
+  lon: -83.3779
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Spectacle Provides (2017)'
+periods: null
+description: Under A Sky So Blue was a three-piece screamo/emoviolence band from Athens, Georgia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4476359-Under-a-Sky-so-Blue
+photo:
+  url: https://f4.bcbits.com/img/0009109011_10.jpg
+  width: 727
+  height: 719
+  page: https://underaskysoblue.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://underaskysoblue.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Celebration
+  cover:
+    url: https://f4.bcbits.com/img/a3196363194_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://underaskysoblue.bandcamp.com/album/split-7-with-celebration
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3457399654
+      track: 616123802
+  source: https://underaskysoblue.bandcamp.com/album/split-7-with-celebration
+  with_links:
+  - name: Celebration
+    slug: celebration
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - The Truth About Dreaming
+  cover:
+    url: https://i.discogs.com/KPH6-JO_gYEPAo0T5AnRfoMdZk03oJPcgQPx4PPTgYM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDAw/OTQtMTczOTE3ODA4/My0xNDA1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=mG9kfqgAOag
+    platform: youtube
+    embed:
+      type: youtube
+      video: mG9kfqgAOag
+  source: https://www.discogs.com/release/8440094-Thetruthaboutdreaming-Underaskysoblue-The-Truth-About-Dreaming-Under-A-Sky-So-Blue
+  with_links:
+  - name: The Truth About Dreaming
+    slug: the-truth-about-dreaming
+- title: The Spectacle Provides
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1190704457_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/the-spectacle-provides
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2865688278
+      track: 2744630803
+  source: https://zegemabeachrecords.bandcamp.com/album/the-spectacle-provides
+  with_links: []
+live:
+- title: Under A Sky So Blue 9/21/18
+  url: https://www.youtube.com/watch?v=Bn8vqr7kdko
+  channel: Connor McFall
+  kind: full_set
+  year: 2018
+  seconds: 1386
+  views: 146
+  embed:
+    type: youtube
+    video: Bn8vqr7kdko
+members:
+- name: Joseph Turner
+  id: discogs:2786561
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Nakusa
+    slug: nakusa
+- name: Oliver Vitale
+  id: discogs:5341198
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Thesamedeepwaterasyou
+    slug: thesamedeepwaterasyou
+  - name: hokkyokusaiken
+    slug: hokkyokusaiken
+  - name: Fishmonger
+    slug: null
+  - name: Apparition
+    slug: null
+  - name: Bathroom/s
+    slug: null
+  - name: Kneeler
+    slug: null
+  - name: ConSec
+    slug: null
+  - name: Cruciflys
+    slug: null
+- name: Aaron Hubbard
+  id: discogs:5341199
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Fishmonger
+    slug: null
+- name: Lucas Carver
+  id: discogs:16648934
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Nakusa
+  slug: nakusa
+  via:
+  - Joseph Turner
+- name: hokkyokusaiken
+  slug: hokkyokusaiken
+  via:
+  - Oliver Vitale
+- name: Thesamedeepwaterasyou
+  slug: thesamedeepwaterasyou
+  via:
+  - Oliver Vitale
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Under+A+Sky+So+Blue
+- label: Discogs
+  url: https://www.discogs.com/artist/4476359-Under-a-Sky-so-Blue
+- label: Bandcamp
+  url: https://underaskysoblue.bandcamp.com

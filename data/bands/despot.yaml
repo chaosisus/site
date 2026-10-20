@@ -1,0 +1,92 @@
+name: Despot
+slug: despot
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: New York
+region: null
+geo:
+  lat: 40.7143
+  lon: -74.006
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Despot is a screamo band from NYC.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Despot/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0034629165_10.jpg
+  width: 843
+  height: 1122
+  page: https://despotbk.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://despotbk.bandcamp.com
+releases:
+- title: Tangled in the Fabric Halfway to the Floor
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0047850576_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://despotbk.bandcamp.com/album/tangled-in-the-fabric-halfway-to-the-floor
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1849267435
+      track: 130684352
+  source: https://despotbk.bandcamp.com/album/tangled-in-the-fabric-halfway-to-the-floor
+  with_links: []
+live:
+- title: despot live @ trans pecos 1/21/23
+  url: https://www.youtube.com/watch?v=clpqy_QXGSI
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1218
+  views: 792
+  embed:
+    type: youtube
+    video: clpqy_QXGSI
+members:
+- name: Izzy
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Mac
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Quinn
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Isaac
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/18165330-Despot-10
+- label: Bandcamp
+  url: https://despotbk.bandcamp.com

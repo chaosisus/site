@@ -1,0 +1,174 @@
+name: Niboowin
+slug: niboowin
+aka:
+- NIBOOWIN
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+- post-hardcore
+country: United States
+country_code: US
+city: Mount Pleasant
+region: Michigan
+geo:
+  lat: 43.5978
+  lon: -84.7675
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: giving in (2024)'
+periods:
+- - 2016
+  - null
+description: Niboowin is a Screamo band with Black Metal, Punk and downright heavy shit for influences. Four friends from Central Michigan making music. From Old Soul ashes we arise.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/NIBOOWIN/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0cd697d3590259a35819b5e75235600b.jpg
+  width: 1080
+  height: 784
+  page: https://www.last.fm/music/NIBOOWIN
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://niboowin.bandcamp.com
+releases:
+- title: Breathing
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0254929354_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/breathing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 588227019
+      track: 2280288838
+  source: https://ifbrecords.bandcamp.com/album/breathing
+  with_links: []
+- title: giving in
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0079613750_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/giving-in
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 695349427
+      track: 93668119
+  source: https://zegemabeachrecords.bandcamp.com/album/giving-in
+  with_links: []
+live:
+- title: Niboowin (@ The Witch House) 2-8-18
+  url: https://www.youtube.com/watch?v=3uA_FOky5Zw
+  channel: The Art Of B
+  kind: full_set
+  year: 2018
+  seconds: 1203
+  views: 985
+  embed:
+    type: youtube
+    video: 3uA_FOky5Zw
+- title: Niboowin (Live at Fluff Fest 2019)
+  url: https://www.youtube.com/watch?v=wo5qCTq92aI
+  channel: Dildo Miez
+  kind: full_set
+  year: 2019
+  seconds: 1071
+  views: 356
+  embed:
+    type: youtube
+    video: wo5qCTq92aI
+- title: Niboowin (Credit Union) 5-3-24
+  url: https://www.youtube.com/watch?v=MhdfUNfYlCQ
+  channel: The Art Of B
+  kind: full_set
+  year: 2024
+  seconds: 1419
+  views: 111
+  embed:
+    type: youtube
+    video: MhdfUNfYlCQ
+- title: NIBOOWIN (live at Cry Me A River Fest 2019)
+  url: https://www.youtube.com/watch?v=7_FolCyHe2o
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2019
+  seconds: 189
+  views: 626
+  embed:
+    type: youtube
+    video: 7_FolCyHe2o
+- title: NIBOOWIN - 1 (live in Vienna)
+  url: https://www.youtube.com/watch?v=9Qnnj3woz-w
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2019
+  seconds: 311
+  views: 223
+  embed:
+    type: youtube
+    video: 9Qnnj3woz-w
+members:
+- name: Mikey Baugher
+  id: discogs:5296303
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Old Soul
+    slug: null
+- name: Nick Magnell
+  id: discogs:6528167
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Old Soul
+    slug: null
+- name: Jimmy Stellwagon
+  id: discogs:7582488
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Old Soul
+    slug: null
+  - name: All Hype
+    slug: null
+  - name: Under Anchor
+    slug: null
+  - name: Tornado Parade
+    slug: null
+- name: Dillion Wildey
+  id: discogs:14660859
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/NIBOOWIN
+- label: Discogs
+  url: https://www.discogs.com/artist/6621239-Niboowin
+- label: Bandcamp
+  url: https://niboowin.bandcamp.com

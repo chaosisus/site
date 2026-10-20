@@ -1,0 +1,93 @@
+name: Lack of Soul
+slug: lack-of-soul
+aka: []
+genres:
+- screamo
+tags:
+- blackened
+- sludge
+country: Croatia
+country_code: HR
+city: Zagreb
+region: null
+geo:
+  lat: 45.8144
+  lon: 15.978
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: Screamo black metal blues sludge from Zagreb.
+description_source:
+  label: Bandcamp
+  url: https://lackofsoul.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0003761843_10.jpg
+  width: 1024
+  height: 750
+  page: https://lackofsoul.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lackofsoul.bandcamp.com
+releases:
+- title: Self-titled
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3347887504_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lackofsoul.bandcamp.com/album/self-titled-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3474091369
+      track: 2097852268
+  source: https://lackofsoul.bandcamp.com/album/self-titled-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Mališa Bahat
+  cover:
+    url: https://f4.bcbits.com/img/a2487617246_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lackofsoul.bandcamp.com/album/split-with-mali-a-bahat
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 216599553
+      track: 1004007662
+  source: https://lackofsoul.bandcamp.com/album/split-with-mali-a-bahat
+  with_links:
+  - name: Mališa Bahat
+    slug: malisa-bahat
+live: []
+members:
+- name: Bojan Dunkić
+  id: discogs:3565361
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Decomposing Entity
+    slug: null
+  - name: Jaded
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lack+of+Soul
+- label: Discogs
+  url: https://www.discogs.com/artist/3731011-Lack-Of-Soul
+- label: Bandcamp
+  url: https://lackofsoul.bandcamp.com

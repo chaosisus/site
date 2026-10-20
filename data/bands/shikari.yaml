@@ -1,0 +1,226 @@
+name: Shikari
+slug: shikari
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Netherlands
+country_code: NL
+city: Groningen
+region: null
+geo:
+  lat: 53.2192
+  lon: 6.5667
+formed: 1999
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2005
+description: Dutch hardcore punk/emoviolence band from Groningen, formed in 1999.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/478428-Shikari
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ae2b41e9490848198e94ffe574bdccfd.jpg
+  width: 354
+  height: 500
+  page: https://www.last.fm/music/Shikari
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://shikari-nl.bandcamp.com
+releases:
+- title: Robot Wars
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0092266907_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shikari-nl.bandcamp.com/album/robot-wars-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3566757529
+      track: 2852194341
+  source: https://shikari-nl.bandcamp.com/album/robot-wars-10
+  with_links: []
+- title: s/t
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3229267855_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shikari-nl.bandcamp.com/album/s-t-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 854301938
+      track: 99007630
+  source: https://shikari-nl.bandcamp.com/album/s-t-7
+  with_links: []
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Seein Red
+  cover:
+    url: https://f4.bcbits.com/img/a1958043912_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shikari-nl.bandcamp.com/album/shikari-seein-red-split-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1008064872
+      track: 3792251432
+  source: https://shikari-nl.bandcamp.com/album/shikari-seein-red-split-10
+  with_links:
+  - name: Seein Red
+    slug: null
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Ação Direta
+  cover:
+    url: https://f4.bcbits.com/img/a0442858860_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shikari-nl.bandcamp.com/album/shikari-a-o-direta-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1767569914
+      track: 4294455356
+  source: https://shikari-nl.bandcamp.com/album/shikari-a-o-direta-split-7
+  with_links:
+  - name: Ação Direta
+    slug: null
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Phoenix Bodies
+  cover:
+    url: https://f4.bcbits.com/img/a1796602410_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shikari-nl.bandcamp.com/album/shikari-phoenix-bodies-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3753642067
+      track: 2941144695
+  source: https://shikari-nl.bandcamp.com/album/shikari-phoenix-bodies-split-7
+  with_links:
+  - name: Phoenix Bodies
+    slug: phoenix-bodies
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Louise Cyphre
+  cover:
+    url: https://f4.bcbits.com/img/a0994642654_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shikari-nl.bandcamp.com/album/shikari-louise-cyphre-split-9
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 405140269
+      track: 2520023767
+  source: https://shikari-nl.bandcamp.com/album/shikari-louise-cyphre-split-9
+  with_links:
+  - name: Louise Cyphre
+    slug: louise-cyphre
+live: []
+members:
+- name: Maurice van der Es
+  id: discogs:6934308
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Autumn
+    slug: null
+  - name: Draalaal
+    slug: null
+  - name: Marat
+    slug: null
+  - name: Office Killer
+    slug: null
+  - name: Allöchtöön
+    slug: null
+  - name: Modder
+    slug: null
+- name: Bas
+  id: discogs:787577
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: One Day Closer
+    slug: null
+- name: Michael
+  id: discogs:2002982
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Puinhoop (G.Z.U)
+    slug: null
+  - name: Catweazle
+    slug: null
+  - name: PCP
+    slug: null
+  - name: Bloedbad
+    slug: null
+  - name: Makiladoras
+    slug: null
+  - name: Tuco Ramirez
+    slug: null
+- name: Mark Hoogvliet
+  id: discogs:3857316
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Grinding Halt
+    slug: grinding-halt
+  - name: Office Killer
+    slug: null
+  - name: Orwell Nation
+    slug: null
+connected:
+- name: Grinding Halt
+  slug: grinding-halt
+  via:
+  - Mark Hoogvliet
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fdeeca3b-fa17-49b1-9422-1785f843e035
+- label: Last.fm
+  url: https://www.last.fm/music/Shikari
+- label: Discogs
+  url: https://www.discogs.com/artist/478428-Shikari
+- label: Bandcamp
+  url: https://shikari-nl.bandcamp.com

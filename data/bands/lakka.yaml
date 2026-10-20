@@ -1,0 +1,83 @@
+name: Lakka
+slug: lakka
+aka: []
+genres:
+- emoviolence
+tags:
+- crust
+- emo
+country: Czechia
+country_code: CZ
+city: Prague
+region: null
+geo:
+  lat: 50.088
+  lon: 14.4208
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2021)'
+periods: null
+description: Czechoslovak dark emo crust band based in Prague. Members of Kaczynski and Toufar.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lakka/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031325929_10.jpg
+  width: 1200
+  height: 649
+  page: https://lakka.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lakka.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - samorast
+  cover:
+    url: https://f4.bcbits.com/img/a2607401772_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lakka.bandcamp.com/album/split-lp-w-samorast
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4105245731
+      track: 1087652134
+  source: https://lakka.bandcamp.com/album/split-lp-w-samorast
+  with_links:
+  - name: samorast
+    slug: null
+live:
+- title: Lakka (full set; live at EKH, Wien; May 3rd, 24)
+  url: https://www.youtube.com/watch?v=yoc5x8dCHnI
+  channel: ArimmKa
+  kind: full_set
+  year: 2024
+  seconds: 1092
+  views: 217
+  embed:
+    type: youtube
+    video: yoc5x8dCHnI
+members:
+- name: Marie Fišerová
+  id: discogs:5185641
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lakka
+- label: Discogs
+  url: https://www.discogs.com/artist/7178611-Lakka
+- label: Bandcamp
+  url: https://lakka.bandcamp.com

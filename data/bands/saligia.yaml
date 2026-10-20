@@ -1,0 +1,155 @@
+name: Saligia
+slug: saligia
+aka:
+- SALIGIA
+- saligia
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Münster
+region: null
+geo:
+  lat: 51.9624
+  lon: 7.6257
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The New Innocence (2016)'
+periods: null
+description: Screamo/Emoviolence from Münster, Germany
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2100395-Saligia
+photo:
+  url: https://i.ytimg.com/vi/CPqEHe5Urz4/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=CPqEHe5Urz4
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://saligiadiy.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - amygdala
+  cover:
+    url: https://f4.bcbits.com/img/a3099390888_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://saligiadiy.bandcamp.com/album/split-7-with-amygdala
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1476833359
+      track: 636288444
+  source: https://saligiadiy.bandcamp.com/album/split-7-with-amygdala
+  with_links:
+  - name: amygdala
+    slug: amygdala
+- title: The New Innocence
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0106671198_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/the-new-innocence
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 753221973
+      track: 852475583
+  source: https://ifbrecords.bandcamp.com/album/the-new-innocence
+  with_links: []
+live:
+- title: SALIGIA - full set (Cry Me A River Fest 2017)
+  url: https://www.youtube.com/watch?v=CPqEHe5Urz4
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2017
+  seconds: 1289
+  views: 387
+  embed:
+    type: youtube
+    video: CPqEHe5Urz4
+members:
+- name: Lars Ulbrich
+  id: discogs:1531793
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Arsen aka König der Monster
+    slug: arsen-aka-konig-der-monster
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: Singaia
+    slug: singaia
+  - name: Republic of Dreams
+    slug: republic-of-dreams
+  - name: Houses In Texas
+    slug: null
+  - name: Cheerleaders Of The Apocalypse
+    slug: null
+  - name: Borigor
+    slug: null
+  - name: Extreme Disgorge
+    slug: null
+  - name: Profanation
+    slug: null
+  - name: Avengers Of Blood
+    slug: null
+  - name: Bambule
+    slug: null
+- name: Nils Jasper
+  id: discogs:2089646
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: Vorwärts Schöner Weltenkotzer
+    slug: null
+connected:
+- name: Resurrectionists
+  slug: resurrectionists
+  via:
+  - Lars Ulbrich
+  - Nils Jasper
+- name: Arsen aka König der Monster
+  slug: arsen-aka-konig-der-monster
+  via:
+  - Lars Ulbrich
+- name: Republic of Dreams
+  slug: republic-of-dreams
+  via:
+  - Lars Ulbrich
+- name: Singaia
+  slug: singaia
+  via:
+  - Lars Ulbrich
+- name: The Apoplexy Twist Orchestra
+  slug: the-apoplexy-twist-orchestra
+  via:
+  - Lars Ulbrich
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2100395-Saligia
+- label: Bandcamp
+  url: https://saligiadiy.bandcamp.com

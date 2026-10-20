@@ -1,0 +1,100 @@
+name: The Now
+slug: the-now
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Now (2001)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/-RgoZqJlfGEd24vVFamRKtMJ2A16T0uNNi4zDUzW-oI/rs:fit/g:sm/q:90/h:505/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyMzEz/ODQtMTcxOTcwNjQ2/MC01NDAyLmpwZWc.jpeg
+  width: 600
+  height: 505
+  page: https://www.discogs.com/artist/2231384-The-Now-6
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2231384
+releases:
+- title: The Now
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/0e462576-9068-420c-b6e1-2731040b1e29/27689250038-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=AIicMWkbRVw
+    platform: youtube
+    embed:
+      type: youtube
+      video: AIicMWkbRVw
+  source: https://musicbrainz.org/release-group/6b0db064-3bcd-375a-9127-598b20f1c490
+  with_links: []
+live: []
+members:
+- name: Justin Graves
+  id: discogs:998495
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: A Life Once Lost
+    slug: null
+  - name: VEXES
+    slug: null
+- name: Josh Jakubowski
+  id: discogs:1204182
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: Hot Cross
+    slug: null
+  - name: Superstitions Of The Sky
+    slug: null
+- name: Dave Turtzo
+  id: discogs:681944
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Tornado Of Knives
+    slug: null
+  - name: Get Fucked
+    slug: null
+connected:
+- name: Neil Perry
+  slug: neil-perry
+  via:
+  - Josh Jakubowski
+  - Justin Graves
+- name: Joshua Fit For Battle
+  slug: joshua-fit-for-battle
+  via:
+  - Josh Jakubowski
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3eccb45d-143c-445f-9e9a-bd02365380e9
+- label: Discogs
+  url: https://www.discogs.com/artist/2231384-The-Now-6

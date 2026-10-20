@@ -1,0 +1,109 @@
+name: WORN THROUGH
+slug: worn-through
+aka:
+- Worn Through
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Lafayette
+region: Indiana
+geo:
+  lat: 40.4167
+  lon: -86.8753
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links: []
+releases:
+- title: A Thorn, A Sliver
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1359556449_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/a-thorn-a-sliver
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1706356768
+      track: 2723392470
+  source: https://middlemanrecords.bandcamp.com/album/a-thorn-a-sliver
+  with_links: []
+live: []
+members:
+- name: Aster Lyra Scott
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Edie Quinn
+  id: person:edie-quinn
+  status: current
+  roles:
+  - guitar
+  - bass
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: '...and no one knew'
+    slug: and-no-one-knew
+  - name: birthsite
+    slug: birthsite
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Déraciné
+    slug: deracine
+  - name: It's All Quiet Here
+    slug: it-s-all-quiet-here
+  - name: Metastatic
+    slug: metastatic
+  - name: Static Intervals
+    slug: static-intervals
+connected:
+- name: '...and no one knew'
+  slug: and-no-one-knew
+  via:
+  - Edie Quinn
+- name: birthsite
+  slug: birthsite
+  via:
+  - Edie Quinn
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Edie Quinn
+- name: Déraciné
+  slug: deracine
+  via:
+  - Edie Quinn
+- name: It's All Quiet Here
+  slug: it-s-all-quiet-here
+  via:
+  - Edie Quinn
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Edie Quinn
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Edie Quinn
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Worn+Through

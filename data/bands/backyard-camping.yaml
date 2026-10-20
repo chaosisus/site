@@ -1,0 +1,147 @@
+name: Backyard Camping
+slug: backyard-camping
+aka:
+- backyard camping
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Madison
+region: Alabama
+geo:
+  lat: 34.6993
+  lon: -86.7483
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Last Catch (2022)'
+periods: null
+description: 3 piece screaming band from Madison, Alabama.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Backyard+Camping/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0006828071_10.jpg
+  width: 568
+  height: 320
+  page: https://backyardcamping.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://backyardcamping.bandcamp.com
+releases:
+- title: '"God Is Dead, But My Dog Lives" Split'
+  type: split
+  year: 2017
+  with:
+  - Fei Lung
+  - Yubari GoGo
+  - Datura
+  - Cult of Pythagoras
+  cover:
+    url: https://f4.bcbits.com/img/a4089566455_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://backyardcamping.bandcamp.com/album/god-is-dead-but-my-dog-lives-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2323182708
+      track: 2983875324
+  source: https://backyardcamping.bandcamp.com/album/god-is-dead-but-my-dog-lives-split
+  with_links:
+  - name: Fei Lung
+    slug: fei-lung
+  - name: Yubari GoGo
+    slug: yubari-gogo
+  - name: Datura
+    slug: datura
+  - name: Cult of Pythagoras
+    slug: null
+- title: Vis Nervosa
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2098871026_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://backyardcamping.bandcamp.com/album/vis-nervosa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 629999045
+      track: 2761415142
+  source: https://backyardcamping.bandcamp.com/album/vis-nervosa
+  with_links: []
+- title: Last Catch
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0105281557_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://backyardcamping.bandcamp.com/album/last-catch
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 303986257
+      track: 74733357
+  source: https://backyardcamping.bandcamp.com/album/last-catch
+  with_links: []
+live: []
+members:
+- name: Liam Pannell
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Brenner Oakes
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aubrey Guidrey
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mathew Meyer
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Elizabeth Yi
+  id: null
+  status: former
+  roles:
+  - violin
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Backyard+Camping
+- label: Discogs
+  url: https://www.discogs.com/artist/13262784-Backyard-Camping
+- label: Bandcamp
+  url: https://backyardcamping.bandcamp.com

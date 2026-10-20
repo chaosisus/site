@@ -1,0 +1,57 @@
+name: Disforia
+slug: disforia
+aka:
+- disforia
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Brazil
+country_code: BR
+city: São Luís
+region: null
+geo:
+  lat: -2.5297
+  lon: -44.3028
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: real screamo / emoviolence solo project from São Luiz, Maranhão, Brasil. all music by Ayrton Ahid.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Disforia/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://disforiaslz.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Memorial para uma inexistência
+  cover:
+    url: https://f4.bcbits.com/img/a3966232990_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://memorialparaumainexistencia.bandcamp.com/album/disforia-memorial-para-uma-inexist-ncia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 206603219
+      track: 4267965837
+  source: https://memorialparaumainexistencia.bandcamp.com/album/disforia-memorial-para-uma-inexist-ncia
+  with_links:
+  - name: Memorial para uma inexistência
+    slug: memorial-para-uma-inexistencia
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://disforiaslz.bandcamp.com

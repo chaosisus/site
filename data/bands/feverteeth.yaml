@@ -1,0 +1,93 @@
+name: Feverteeth
+slug: feverteeth
+aka: []
+genres:
+- screamo
+tags: []
+country: Australia
+country_code: AU
+city: Melbourne
+region: null
+geo:
+  lat: -37.814
+  lon: 144.9633
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2014)'
+periods: null
+description: Four friends from Melbourne, Australia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Feverteeth/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0001879355_10.jpg
+  width: 960
+  height: 640
+  page: https://feverteeth.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://feverteeth.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - The World At A Glance
+  - Shut Up Jackson
+  - Talons Like Antlers
+  cover:
+    url: https://f4.bcbits.com/img/a2428676872_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://feverteeth.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 18157087
+      track: 2630350812
+  source: https://feverteeth.bandcamp.com/album/4-way-split
+  with_links:
+  - name: The World At A Glance
+    slug: null
+  - name: Shut Up Jackson
+    slug: null
+  - name: Talons Like Antlers
+    slug: null
+- title: Inspiration / Expiration
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0402872672_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://redpandarecords.bandcamp.com/album/inspiration-expiration
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 903674148
+      track: 750959732
+  source: https://redpandarecords.bandcamp.com/album/inspiration-expiration
+  with_links: []
+live: []
+members:
+- name: Chris Malone
+  id: discogs:7989806
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Feverteeth
+- label: Discogs
+  url: https://www.discogs.com/artist/4351688-Feverteeth
+- label: Bandcamp
+  url: https://feverteeth.bandcamp.com

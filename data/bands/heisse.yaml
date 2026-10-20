@@ -1,0 +1,86 @@
+name: heiße
+slug: heisse
+aka:
+- HEISSE
+- Heiße
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Halifax
+region: Nova Scotia
+geo:
+  lat: 44.6427
+  lon: -63.5769
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: Formerly known as weak. A screamo band from Halifax, Nova Scotia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/hei%C3%9Fe/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0008432981_10.jpg
+  width: 750
+  height: 584
+  page: https://heissescreamrockers.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://heissescreamrockers.bandcamp.com
+releases:
+- title: leverage of decomposition
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1642863999_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://heissescreamrockers.bandcamp.com/album/leverage-of-decomposition
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 15946065
+      track: 652772649
+  source: https://heissescreamrockers.bandcamp.com/album/leverage-of-decomposition
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Kuronuma
+  cover:
+    url: https://f4.bcbits.com/img/a3820253900_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://heissescreamrockers.bandcamp.com/album/heisse-kuronuma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3760348276
+      track: 3182529526
+  source: https://heissescreamrockers.bandcamp.com/album/heisse-kuronuma
+  with_links:
+  - name: Kuronuma
+    slug: kuronuma
+live: []
+members: []
+connected:
+- name: FRAIL HANDS
+  slug: frail-hands
+  via:
+  - Alex Moore
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/hei%C3%9Fe
+- label: Bandcamp
+  url: https://heissescreamrockers.bandcamp.com

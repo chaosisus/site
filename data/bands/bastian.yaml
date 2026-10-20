@@ -1,0 +1,104 @@
+name: Bastian
+slug: bastian
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Cape Cod
+region: Massachusetts
+geo: null
+formed: 1997
+formed_basis: source
+ended: 1998
+status: inactive
+status_basis: source
+periods:
+- - 1997
+  - 1998
+description: Bastian was a hardcore/emo band from Cape Cod, Massachusetts from 1997-98.
+description_source:
+  label: Bandcamp
+  url: https://bastiancchc.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0032729635_10.jpg
+  width: 1026
+  height: 1200
+  page: https://bastiancchc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bastiancchc.bandcamp.com
+releases:
+- title: Sitting Still, Screaming Our Fears
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3395369326_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bastiancchc.bandcamp.com/album/sitting-still-screaming-our-fears-1997
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4139326946
+      track: 3648242075
+  source: https://bastiancchc.bandcamp.com/album/sitting-still-screaming-our-fears-1997
+  with_links: []
+live: []
+members:
+- name: Patrick Masterson
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ben Koller
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jeff Lavallee
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Evan Plante
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nate Moore
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Masterson Ben Koller
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: United Nations
+  slug: united-nations
+  via:
+  - Ben Koller
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Bastian
+- label: Bandcamp
+  url: https://bastiancchc.bandcamp.com

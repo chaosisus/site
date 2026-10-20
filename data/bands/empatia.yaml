@@ -1,0 +1,143 @@
+name: Empatía
+slug: empatia
+aka:
+- EMPATÍA
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Colombia
+country_code: CO
+city: Bogota
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2022)'
+periods:
+- - 2017
+  - null
+description: Empatía is a raw emoviolence/screamo band from Bogota, Colombia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Empat%C3%ADa/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7374399d6af94aec8010381ec0165a88.jpg
+  width: 600
+  height: 398
+  page: https://www.last.fm/music/Empat%C3%ADa/+images/7374399d6af94aec8010381ec0165a88
+  credit: Last.fm
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://empatiaviolencia.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Layqa
+  cover:
+    url: https://f4.bcbits.com/img/a3171305551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://empatiaviolencia.bandcamp.com/album/layqa-empat-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2352895211
+      track: 2988470070
+  source: https://empatiaviolencia.bandcamp.com/album/layqa-empat-a
+  with_links:
+  - name: Layqa
+    slug: null
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Amitié
+  - Marée Noire
+  cover:
+    url: https://f4.bcbits.com/img/a2107813092_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://empatiaviolencia.bandcamp.com/album/amiti-mar-e-noire-empat-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1326235894
+  source: https://empatiaviolencia.bandcamp.com/album/amiti-mar-e-noire-empat-a
+  with_links:
+  - name: Amitié
+    slug: amitie
+  - name: Marée Noire
+    slug: maree-noire
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Letterbombs
+  cover:
+    url: https://f4.bcbits.com/img/a1182176522_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://callousrecords.bandcamp.com/album/empat-a-letterbombs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1262329057
+      track: 1441483513
+  source: https://callousrecords.bandcamp.com/album/empat-a-letterbombs
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Arda
+  cover:
+    url: https://f4.bcbits.com/img/a1177424945_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://empatiaviolencia.bandcamp.com/album/empat-a-arda
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3712480751
+      track: 2890614931
+  source: https://empatiaviolencia.bandcamp.com/album/empat-a-arda
+  with_links:
+  - name: Arda
+    slug: null
+live:
+- title: EMPATÍA  - 19 de Julio,  2019 (Full Set)
+  url: https://www.youtube.com/watch?v=kzwv7w67SfY
+  channel: Javier Montilla
+  kind: full_set
+  year: 2019
+  seconds: 610
+  views: 465
+  embed:
+    type: youtube
+    video: kzwv7w67SfY
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Empat%C3%ADa
+- label: Discogs
+  url: https://www.discogs.com/artist/8137731-Empatía-3
+- label: Bandcamp
+  url: https://empatiaviolencia.bandcamp.com

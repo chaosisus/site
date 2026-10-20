@@ -1,0 +1,107 @@
+name: Battle of Blair Mountain
+slug: battle-of-blair-mountain
+aka:
+- Battle Of Blair Mountain
+- battle of blair mountain
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0044719446_10.jpg
+  width: 1000
+  height: 667
+  page: https://battleofblairmountain1921.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://battleofblairmountain1921.bandcamp.com
+releases:
+- title: Self-Titled
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0804270934_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://battleofblairmountain1921.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1743313536
+      track: 3180182579
+  source: https://battleofblairmountain1921.bandcamp.com/album/self-titled
+  with_links: []
+live:
+- title: Battle of Blair Mountain | Live on Radio Depaul
+  url: https://www.youtube.com/watch?v=8GXU7p77Q1w
+  channel: Scarsa TV
+  kind: session
+  year: 2026
+  seconds: 1641
+  views: 581
+  embed:
+    type: youtube
+    video: 8GXU7p77Q1w
+members:
+- name: Abel
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Malcolm
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dylan
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ej
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tommy
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Battle+of+Blair+Mountain
+- label: Discogs
+  url: https://www.discogs.com/artist/17345281-Battle-Of-Blair-Mountain
+- label: Bandcamp
+  url: https://battleofblairmountain1921.bandcamp.com

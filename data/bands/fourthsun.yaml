@@ -1,0 +1,63 @@
+name: FOURTHSUN
+slug: fourthsun
+aka:
+- Fourth Sun
+- Fourthsun
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Lodi
+region: null
+geo:
+  lat: 45.3099
+  lon: 9.5008
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Fourthsun is a 4-piece post-hardcore, metalcore band based in Lodi/Milan, Italy. They released their debut album titled "Eclipse" in January 2025.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/FOURTHSUN/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0037859012_10.jpg
+  width: 1200
+  height: 800
+  page: https://fourthsun.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fourthsun.bandcamp.com
+releases:
+- title: eclipse
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1309497483_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/eclipse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3485873152
+      track: 3035358741
+  source: https://shoverec.bandcamp.com/album/eclipse
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/FOURTHSUN
+- label: Discogs
+  url: https://www.discogs.com/artist/17439862-Fourthsun
+- label: Bandcamp
+  url: https://fourthsun.bandcamp.com

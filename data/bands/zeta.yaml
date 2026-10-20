@@ -1,0 +1,363 @@
+name: Zeta
+slug: zeta
+aka:
+- zeta
+genres:
+- screamo
+tags: []
+country: Venezuela
+country_code: VE
+city: Puerto La Cruz
+region: null
+geo:
+  lat: 10.2138
+  lon: -64.6328
+formed: 2003
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2003
+  - null
+description: Hardcore band from Lechería, Venezuela.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6799944-Zeta-36
+photo:
+  url: https://f4.bcbits.com/img/0009782476_10.jpg
+  width: 1200
+  height: 795
+  page: https://joinzeta.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://joinzeta.bandcamp.com
+releases:
+- title: HAEDO
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3618673281_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/haedo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 422690059
+      track: 2439362980
+  source: https://joinzeta.bandcamp.com/album/haedo
+  with_links: []
+- title: 'Las Nuevas Tendencias : Apendice A : Aurum'
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2566672825_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/las-nuevas-tendencias-apendice-a-aurum
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2218824831
+      track: 3283503366
+  source: https://joinzeta.bandcamp.com/album/las-nuevas-tendencias-apendice-a-aurum
+  with_links: []
+- title: 'Las Nuevas Tendencias : Apendice B : Sulphur'
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1298554313_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/las-nuevas-tendencias-apendice-b-sulphur
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4068092675
+      track: 1876347560
+  source: https://joinzeta.bandcamp.com/album/las-nuevas-tendencias-apendice-b-sulphur
+  with_links: []
+- title: Explosión Del Cosmos Del Alma
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4215138331_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/explosi-n-del-cosmos-del-alma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 706582591
+      track: 1640243063
+  source: https://joinzeta.bandcamp.com/album/explosi-n-del-cosmos-del-alma
+  with_links: []
+- title: WeedEdge
+  type: split
+  year: 2013
+  with:
+  - volver
+  cover:
+    url: https://f4.bcbits.com/img/a0127208949_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/weededge-split-zeta-volver
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1971902204
+      track: 2490470070
+  source: https://joinzeta.bandcamp.com/album/weededge-split-zeta-volver
+  with_links:
+  - name: volver
+    slug: null
+- title: En Medio De La Tormenta
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2888332641_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/en-medio-de-la-tormenta
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3539949187
+      track: 1129867821
+  source: https://joinzeta.bandcamp.com/album/en-medio-de-la-tormenta
+  with_links: []
+- title: Voces Del Nuevo Continente
+  type: split
+  year: 2014
+  with:
+  - No Somos Marineros
+  cover:
+    url: https://f4.bcbits.com/img/a0773373025_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/voces-del-nuevo-continente-zeta-nosomosmarineros-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4185033094
+      track: 3009590951
+  source: https://joinzeta.bandcamp.com/album/voces-del-nuevo-continente-zeta-nosomosmarineros-split
+  with_links:
+  - name: No Somos Marineros
+    slug: null
+- title: L'Antiteoria del Todo
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1266904842_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/lantiteoria-del-todo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 890442201
+      track: 908391631
+  source: https://joinzeta.bandcamp.com/album/lantiteoria-del-todo-2
+  with_links: []
+- title: Slingshot
+  type: split
+  year: 2017
+  with:
+  - Zeta w Chris Pyrate
+  - Bleu Bird
+  cover:
+    url: https://f4.bcbits.com/img/a1345466022_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/slingshot-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1698302945
+      track: 1280851579
+  source: https://joinzeta.bandcamp.com/album/slingshot-ep
+  with_links:
+  - name: Zeta w Chris Pyrate
+    slug: null
+  - name: Bleu Bird
+    slug: null
+- title: Magia Infinita
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3000181181_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/magia-infinita
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3981492704
+      track: 1161519581
+  source: https://ifbrecords.bandcamp.com/album/magia-infinita
+  with_links: []
+- title: Mochima
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1085889370_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/mochima
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3859159353
+      track: 4046001757
+  source: https://joinzeta.bandcamp.com/album/mochima
+  with_links: []
+- title: Todo Bailarlo
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4201262229_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/todo-bailarlo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3014575451
+      track: 1616626327
+  source: https://joinzeta.bandcamp.com/album/todo-bailarlo
+  with_links: []
+- title: VII Magia Infinita
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://i.discogs.com/YkEUCyfCQ9fXOoFnEA8hahhKDHNmqzT2QTvniz2CTSs/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjk5/MjI5LTE3MTU5MTI3/ODktNDk1NS5qcGVn.jpeg
+    width: 592
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_n6BfnDJBzUKPqTxJC3-ZuOhxHICm63Ecc
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_n6BfnDJBzUKPqTxJC3-ZuOhxHICm63Ecc
+  source: https://www.discogs.com/master/3798546-Zeta-36-VII-Magia-Infinita-2024
+  with_links: []
+- title: Was It Medicine To You?
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3269378117_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://joinzeta.bandcamp.com/album/was-it-medicine-to-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3444027167
+      track: 920342801
+  source: https://joinzeta.bandcamp.com/album/was-it-medicine-to-you
+  with_links: []
+live:
+- title: Zeta - Full Performance (Live on KEXP)
+  url: https://www.youtube.com/watch?v=8m75Z8UDbIQ
+  channel: KEXP
+  kind: session
+  year: 2023
+  seconds: 2172
+  views: 115722
+  embed:
+    type: youtube
+    video: 8m75Z8UDbIQ
+- title: Zeta on Audiotree Live (Full Session)
+  url: https://www.youtube.com/watch?v=TrQhFvo4vRE
+  channel: Audiotree
+  kind: session
+  year: 2017
+  seconds: 2500
+  views: 71374
+  embed:
+    type: youtube
+    video: TrQhFvo4vRE
+- title: Zeta - Magia Infinita (Live on KEXP)
+  url: https://www.youtube.com/watch?v=_c61enm8o4I
+  channel: KEXP
+  kind: session
+  year: 2023
+  seconds: 538
+  views: 30008
+  embed:
+    type: youtube
+    video: _c61enm8o4I
+- title: Zeta - ''Mochima'' Live at Little Elephant (1/3)
+  url: https://www.youtube.com/watch?v=cQBvutm_MMc
+  channel: Little Elephant
+  kind: session
+  year: 2018
+  seconds: 390
+  views: 18084
+  embed:
+    type: youtube
+    video: cQBvutm_MMc
+- title: Zeta - Magia Infinita Pt.  II / El Rompeolas | Audiotree Live
+  url: https://www.youtube.com/watch?v=FNV_vDr9GGM
+  channel: Audiotree
+  kind: session
+  year: 2017
+  seconds: 658
+  views: 29804
+  embed:
+    type: youtube
+    video: FNV_vDr9GGM
+- title: '[hate5six] Zeta - October 30, 2022'
+  url: https://www.youtube.com/watch?v=RaYB9vaDldU
+  channel: hate5six
+  kind: full_set
+  year: 2022
+  seconds: 2311
+  views: 12518
+  embed:
+    type: youtube
+    video: RaYB9vaDldU
+members:
+- name: Daniel Eduardo Hernandez Saud
+  id: discogs:6945105
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - keyboards
+  - percussion
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/6799944-Zeta-36
+- label: Bandcamp
+  url: https://joinzeta.bandcamp.com

@@ -1,0 +1,74 @@
+name: Brinna
+slug: brinna
+aka: []
+genres:
+- screamo
+tags:
+- blackened
+country: Sweden
+country_code: SE
+city: null
+region: null
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/750477435be8b84a882199b01f1e6e9f.jpg
+  width: 3312
+  height: 1265
+  page: https://www.last.fm/music/Brinna
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://brinnaband.bandcamp.com
+releases:
+- title: Tranans sista färd
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0001767696_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brinnaband.bandcamp.com/album/tranans-sista-f-rd
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1810987317
+      track: 195940868
+  source: https://brinnaband.bandcamp.com/album/tranans-sista-f-rd
+  with_links: []
+- title: Blodrosor
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1745257814_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brinnaband.bandcamp.com/album/blodrosor
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1883077132
+      track: 901819993
+  source: https://brinnaband.bandcamp.com/album/blodrosor
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/95f36c07-2f00-4b56-bea5-dc838ceac1af
+- label: Last.fm
+  url: https://www.last.fm/music/Brinna
+- label: Bandcamp
+  url: https://brinnaband.bandcamp.com

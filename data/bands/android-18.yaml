@@ -1,0 +1,83 @@
+name: Android 18
+slug: android-18
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Louisville
+region: Kentucky
+geo:
+  lat: 38.2542
+  lon: -85.7594
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Six (2015)'
+periods: null
+description: Emotional Skramz band from Louisville, Kentucky.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Android+18/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0005738642_10.jpg
+  width: 1200
+  height: 637
+  page: https://bandroid18.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bandroid18.bandcamp.com
+releases:
+- title: Six
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0664453026_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bandroid18.bandcamp.com/album/six
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3743791884
+      track: 1287121554
+  source: https://bandroid18.bandcamp.com/album/six
+  with_links: []
+live: []
+members:
+- name: Joel
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Noah
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Jake
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Joshua
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Android+18
+- label: Bandcamp
+  url: https://bandroid18.bandcamp.com

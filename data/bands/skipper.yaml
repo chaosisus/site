@@ -1,0 +1,120 @@
+name: SKIPPER
+slug: skipper
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo based in Richmond Virginia
+description_source:
+  label: Bandcamp
+  url: https://skipperrva.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0038405881_10.jpg
+  width: 690
+  height: 517
+  page: https://skipperrva.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://skipperrva.bandcamp.com
+releases:
+- title: 3 SONG
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0756814939_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skipperrva.bandcamp.com/album/3-song-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1561499160
+      track: 4034935431
+  source: https://skipperrva.bandcamp.com/album/3-song-ep
+  with_links: []
+- title: 4 demonstrations of skipper
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4094712508_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://c86drecs.bandcamp.com/album/4-demonstrations-of-skipper
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 964658607
+      track: 687402198
+  source: https://c86drecs.bandcamp.com/album/4-demonstrations-of-skipper
+  with_links: []
+live:
+- title: 2025-01.25 Skipper @ The Hole (Richmond, VA) | [FULL SET]
+  url: https://www.youtube.com/watch?v=oBJofitAcTw
+  channel: The iPhone Archivist
+  kind: full_set
+  year: 2025
+  seconds: 1099
+  views: 186
+  embed:
+    type: youtube
+    video: oBJofitAcTw
+members:
+- name: Wesley Everhart
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jon Lowry
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ethan Ly
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Thurston Owens
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Gabe Mayhugh
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://skipperrva.bandcamp.com

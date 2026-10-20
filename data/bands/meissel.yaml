@@ -1,0 +1,152 @@
+name: Meißel
+slug: meissel
+aka:
+- MEIßEL
+- Meiszel
+- meißel
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: Germany
+country_code: DE
+city: Karlsruhe
+region: null
+geo:
+  lat: 49.0094
+  lon: 8.4044
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Two-piece emoviolence from Karlsruhe Germany. Members also play in Lypurá.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/12031828-Meißel
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/84c9c3838d9598afdd39333d1d5cfbaa.jpg
+  width: 1077
+  height: 972
+  page: https://www.last.fm/music/Mei%C3%9Fel
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://meiszel.bandcamp.com
+releases:
+- title: meißel
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0907481876_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meiszel.bandcamp.com/album/mei-el
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1280808353
+      track: 2556460510
+  source: https://meiszel.bandcamp.com/album/mei-el
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - återstod
+  cover:
+    url: https://f4.bcbits.com/img/a1299089818_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meiszel.bandcamp.com/album/split-w-terstod
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2413224369
+      track: 2359472025
+  source: https://meiszel.bandcamp.com/album/split-w-terstod
+  with_links:
+  - name: återstod
+    slug: aterstod
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Apousia
+  - Azzacov
+  - Portrëit
+  - ikigai
+  cover:
+    url: https://f4.bcbits.com/img/a0298581739_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meiszel.bandcamp.com/album/split-w-ikigai-apousia-azzacov-portr-it
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2732833368
+      track: 224862626
+  source: https://meiszel.bandcamp.com/album/split-w-ikigai-apousia-azzacov-portr-it
+  with_links:
+  - name: Apousia
+    slug: apousia
+  - name: Azzacov
+    slug: azzacov
+  - name: Portrëit
+    slug: portreit
+  - name: ikigai
+    slug: ikigai
+live:
+- title: meißel - full set first show / Munich / MEISZEL EMO SCREAMO EMOVIOLENCE HARDCORE
+  url: https://www.youtube.com/watch?v=u17M6TMNFKU
+  channel: Daniel Tree
+  kind: full_set
+  year: 2024
+  seconds: 926
+  views: 154
+  embed:
+    type: youtube
+    video: u17M6TMNFKU
+members:
+- name: Daniel Baumgartner
+  id: discogs:7599686
+  status: current
+  roles:
+  - guitar
+  - bass
+  - keyboards
+  - vocals
+  years: null
+  also:
+  - name: Lypurá
+    slug: lypura
+- name: David Bastong
+  id: discogs:15832919
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Lypurá
+    slug: lypura
+connected:
+- name: Lypurá
+  slug: lypura
+  via:
+  - Daniel Baumgartner
+  - David Bastong
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mei%C3%9Fel
+- label: Discogs
+  url: https://www.discogs.com/artist/12031828-Meißel
+- label: Bandcamp
+  url: https://meiszel.bandcamp.com

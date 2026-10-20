@@ -1,0 +1,126 @@
+name: tamsen
+slug: tamsen
+aka:
+- TAMSEN
+- Tamsen
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/aDyJKUdtq2h3ujzMseDW5DRNNW7sENKJ7fclJbcP1uc/rs:fit/g:sm/q:90/h:397/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1Njk5/MTA1LTE3Mzg4ODQ5/MTQtNTQyOC5qcGVn.jpeg
+  width: 599
+  height: 397
+  page: https://www.discogs.com/artist/15699105-tamsen
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://1tamsen.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Oshera
+  cover:
+    url: https://f4.bcbits.com/img/a3020747964_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://1tamsen.bandcamp.com/album/tamsen-oshera-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1067052650
+      track: 3281851018
+  source: https://1tamsen.bandcamp.com/album/tamsen-oshera-split
+  with_links:
+  - name: Oshera
+    slug: oshera
+- title: tamsen
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0004238445_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanssoleilrecords.bandcamp.com/album/tamsen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 37735051
+      track: 1137682424
+  source: https://sanssoleilrecords.bandcamp.com/album/tamsen
+  with_links: []
+live:
+- title: tamsen Live at Aura Coffee 10/24/25
+  url: https://www.youtube.com/watch?v=fq1mI2IWrjA
+  channel: Conor
+  kind: full_set
+  year: 2025
+  seconds: 1550
+  views: 54
+  embed:
+    type: youtube
+    video: fq1mI2IWrjA
+members:
+- name: Wynnie Thompson
+  id: discogs:15699108
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Willie Chapa
+  id: discogs:15699111
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gabriel Rodriguez
+  id: discogs:16886455
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: No Evil
+    slug: null
+- name: Evan Hamilton
+  id: discogs:17574483
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/0a111c64-60a7-44b6-b9a9-3aace5493a13
+- label: Last.fm
+  url: https://www.last.fm/music/tamsen
+- label: Discogs
+  url: https://www.discogs.com/artist/15699105-tamsen
+- label: Bandcamp
+  url: https://1tamsen.bandcamp.com

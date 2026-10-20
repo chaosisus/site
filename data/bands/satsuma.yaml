@@ -1,0 +1,61 @@
+name: Satsuma
+slug: satsuma
+aka:
+- SATSUMA
+- satsuma
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Kalamazoo
+region: Michigan
+geo:
+  lat: 42.2917
+  lon: -85.5872
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Kalamazoo, USA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15976644-Satsuma-5
+photo:
+  url: https://f4.bcbits.com/img/0038883731_10.jpg
+  width: 1080
+  height: 535
+  page: https://satsumaontheweb.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://satsumaontheweb.bandcamp.com
+releases:
+- title: this is my outside voice
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0606647621_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/this-is-my-outside-voice
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2902883555
+      track: 1053684675
+  source: https://tombtreetapes.bandcamp.com/album/this-is-my-outside-voice
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15976644-Satsuma-5
+- label: Bandcamp
+  url: https://satsumaontheweb.bandcamp.com

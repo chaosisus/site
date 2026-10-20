@@ -1,0 +1,102 @@
+name: no tongue
+slug: no-tongue
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Oakland
+region: California
+geo:
+  lat: 37.8044
+  lon: -122.2708
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: BODY + MIND (2013)'
+periods: null
+description: NO TONGUE was a band from Oakland, CA.
+description_source:
+  label: Bandcamp
+  url: https://notongue.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0001562826_10.jpg
+  width: 960
+  height: 637
+  page: https://notongue.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://notongue.bandcamp.com
+releases:
+- title: /     /     /
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1221724919_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://notongue.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1671458885
+      track: 1575497677
+  source: https://notongue.bandcamp.com/album/-
+  with_links: []
+- title: BODY + MIND
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3797378632_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://notongue.bandcamp.com/album/body-mind
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 671800114
+      track: 3195317743
+  source: https://notongue.bandcamp.com/album/body-mind
+  with_links: []
+live: []
+members:
+- name: Andrew Yeung
+  id: discogs:4623642
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Matsuri
+    slug: matsuri
+  - name: Moldar
+    slug: moldar
+  - name: Ten Thousand Leagues
+    slug: null
+connected:
+- name: Matsuri
+  slug: matsuri
+  via:
+  - Andrew Yeung
+- name: Moldar
+  slug: moldar
+  via:
+  - Andrew Yeung
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/t%CC%B6o%CC%B6n%CC%B6g%CC%B6u%CC%B6e%CC%B6
+- label: Discogs
+  url: https://www.discogs.com/artist/4623641-No-Tongue
+- label: Bandcamp
+  url: https://notongue.bandcamp.com

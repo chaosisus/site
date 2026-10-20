@@ -1,0 +1,201 @@
+name: Barabbas, du förtappade
+slug: barabbas-du-fortappade
+aka:
+- Кальк/Barabbas, du förtappade
+- Кальк​ /​ Barabbas, Du Förtappade
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Discussions on Existentialism (2023)'
+periods: null
+description: Violent screamo from Stockholm, Sweden.
+description_source:
+  label: Bandcamp
+  url: https://barabbasdufortappade.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0030440406_10.jpg
+  width: 1200
+  height: 877
+  page: https://barabbasdufortappade.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://barabbasdufortappade.bandcamp.com
+releases:
+- title: Discourse
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1965529420_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wintersearecords.bandcamp.com/album/barabbas-du-f-rtappade-discourse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3084588341
+      track: 3227863718
+  source: https://wintersearecords.bandcamp.com/album/barabbas-du-f-rtappade-discourse
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - ONLY
+  - Entes Anomicos
+  cover:
+    url: https://f4.bcbits.com/img/a0871279748_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr006-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2673236802
+      track: 3435484543
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr006-split
+  with_links:
+  - name: ONLY
+    slug: only
+  - name: Entes Anomicos
+    slug: null
+- title: Кальк / Barabbas, du förtappade
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3649151258_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://barabbasdufortappade.bandcamp.com/album/barabbas-du-f-rtappade
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1032924093
+      track: 3888628174
+  source: https://barabbasdufortappade.bandcamp.com/album/barabbas-du-f-rtappade
+  with_links: []
+- title: Discussions on Existentialism
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4272043528_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jeanscenecreamers.bandcamp.com/album/barabbas-du-f-rtappade-discussions-on-existentialism
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4286414755
+      track: 272886462
+  source: https://jeanscenecreamers.bandcamp.com/album/barabbas-du-f-rtappade-discussions-on-existentialism
+  with_links: []
+live:
+- title: Barabbas, du förtappade (Stockholm) at @SocialDistanceFest 3/28/2020
+  url: https://www.youtube.com/watch?v=ZZVqpKFPXjE
+  channel: Social Distance Fest
+  kind: full_set
+  year: 2020
+  seconds: 1319
+  views: 319
+  embed:
+    type: youtube
+    video: ZZVqpKFPXjE
+- title: Barabbas, du förtappade. (S). 1. November 2025   @UFFA
+  url: https://www.youtube.com/watch?v=Ea48V70xUd8
+  channel: Bart Hansen
+  kind: full_set
+  year: 2025
+  seconds: 1199
+  views: 90
+  embed:
+    type: youtube
+    video: Ea48V70xUd8
+- title: Barabbas, du förtappade - Full Set
+  url: https://www.youtube.com/watch?v=z4ty1cw0xUs
+  channel: l t
+  kind: full_set
+  year: 2024
+  seconds: 1569
+  views: 86
+  embed:
+    type: youtube
+    video: z4ty1cw0xUs
+- title: Barabbas, Du Förtappade - Les Villa, St. Petersburg 17.08.18
+  url: https://www.youtube.com/watch?v=DI0fFZi2v_8
+  channel: A. V.
+  kind: full_set
+  year: 2018
+  seconds: 1186
+  views: 79
+  embed:
+    type: youtube
+    video: DI0fFZi2v_8
+- title: Barabbas, du förtappade - Live in Moscow (2018)
+  url: https://www.youtube.com/watch?v=Mc_fdKibqvg
+  channel: Barabbas, du förtappade
+  kind: live_song
+  year: 2018
+  seconds: 535
+  views: 91
+  embed:
+    type: youtube
+    video: Mc_fdKibqvg
+- title: Barabbas, du förtappade  - Live at Svora, Saint Petersburg
+  url: https://www.youtube.com/watch?v=KfBTrFCIgxk
+  channel: Barabbas, du förtappade
+  kind: live_song
+  year: 2018
+  seconds: 174
+  views: 76
+  embed:
+    type: youtube
+    video: KfBTrFCIgxk
+members:
+- name: Vsevolod Lukashenok
+  id: discogs:6388816
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Communal Violence
+    slug: null
+- name: Marta Głudkowska
+  id: discogs:6388818
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Communal Violence
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Barabbas,+du+f%C3%B6rtappade
+- label: Discogs
+  url: https://www.discogs.com/artist/6382096-Barabbas-du-förtappade
+- label: Bandcamp
+  url: https://barabbasdufortappade.bandcamp.com

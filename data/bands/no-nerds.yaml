@@ -1,0 +1,91 @@
+name: No Nerds
+slug: no-nerds
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Mexico
+country_code: MX
+city: Santiago De Querétaro
+region: null
+geo:
+  lat: 20.5881
+  lon: -100.3881
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Ya no somos lo que fuimos. (2019)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0015974377_10.jpg
+  width: 456
+  height: 608
+  page: https://nonerdspunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nonerdspunx.bandcamp.com
+releases:
+- title: Ya no somos lo que fuimos.
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0360360988_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nonerdspunx.bandcamp.com/album/ya-no-somos-lo-que-fuimos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1278177180
+      track: 3005157318
+  source: https://nonerdspunx.bandcamp.com/album/ya-no-somos-lo-que-fuimos
+  with_links: []
+live: []
+members:
+- name: Anguiano Cuarto
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Martín Pérez
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Anguiano IV
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Apóstol
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/No+Nerds
+- label: Bandcamp
+  url: https://nonerdspunx.bandcamp.com

@@ -1,0 +1,93 @@
+name: mourir demain
+slug: mourir-demain
+aka:
+- Mourir Demain
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Québec City
+region: Québec
+geo:
+  lat: 46.8123
+  lon: -71.2145
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence band from Québec City, Canada.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17605212-Mourir-Demain
+photo: null
+links:
+- label: bandcamp
+  url: https://mourirdemain.bandcamp.com
+releases:
+- title: un printemps silencieux
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0709987841_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lescassettesmagiques.bandcamp.com/album/un-printemps-silencieux
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3454018163
+      track: 3198217975
+  source: https://lescassettesmagiques.bandcamp.com/album/un-printemps-silencieux
+  with_links: []
+live: []
+members:
+- name: Kevin Michaud
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Guillaume Michaud
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Memo
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Oli
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Yan
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mourir+demain
+- label: Discogs
+  url: https://www.discogs.com/artist/17605212-Mourir-Demain
+- label: Bandcamp
+  url: https://mourirdemain.bandcamp.com

@@ -1,0 +1,179 @@
+name: Amukredam
+slug: amukredam
+aka:
+- AMUKREDAM
+- amukredam
+genres:
+- screamo
+tags: []
+country: Indonesia
+country_code: ID
+city: Jakarta
+region: null
+geo:
+  lat: -6.2146
+  lon: 106.8451
+formed: 2011
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2011
+  - null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ea842d2f09ea48edb525752fdedf8b9c.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Amukredam
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://amukredam.bandcamp.com
+releases:
+- title: First
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1287884557_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sailboatrecords.bandcamp.com/album/first-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 185636777
+      track: 4191503187
+  source: https://sailboatrecords.bandcamp.com/album/first-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Individual Distortion
+  cover:
+    url: https://f4.bcbits.com/img/a1182967234_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sailboatrecords.bandcamp.com/album/amukredam-individual-distortion
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3645389813
+      track: 1158130974
+  source: https://individualdistortion.bandcamp.com/album/amukredam-individual-distortion
+  with_links:
+  - name: Individual Distortion
+    slug: null
+- title: The Album
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1775169068_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sailboatrecords.bandcamp.com/album/the-album-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 374173769
+      track: 3558996729
+  source: https://sailboatrecords.bandcamp.com/album/the-album-lp
+  with_links: []
+live:
+- title: 'Amukredam Live Recording Session (Sailboat Session #1)'
+  url: https://www.youtube.com/watch?v=mNjJ_9GJcLY
+  channel: Sailboat Records
+  kind: session
+  year: 2021
+  seconds: 583
+  views: 1296
+  embed:
+    type: youtube
+    video: mNjJ_9GJcLY
+- title: Amukredam (Full Set at Rossi Musik 7.7.2012)
+  url: https://www.youtube.com/watch?v=b-jOq4lXkSg
+  channel: properlylost13
+  kind: full_set
+  year: 2012
+  seconds: 511
+  views: 713
+  embed:
+    type: youtube
+    video: b-jOq4lXkSg
+- title: '[FULLSET] 2021.12.11 Amukredam'
+  url: https://www.youtube.com/watch?v=vI-3aG58vmI
+  channel: PFvideoworks
+  kind: full_set
+  year: 2021
+  seconds: 1087
+  views: 398
+  embed:
+    type: youtube
+    video: vI-3aG58vmI
+members:
+- name: Adtria Fachri Chaniago
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mardiansyah Odi
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: PS Jati
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Toro Elmar
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Avinnala Yunus
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Odie
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Tomo
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Amukredam
+- label: Discogs
+  url: https://www.discogs.com/artist/7053255-amukredam
+- label: Bandcamp
+  url: https://amukredam.bandcamp.com

@@ -1,0 +1,228 @@
+name: Nionde Plågan
+slug: nionde-plagan
+aka:
+- NIONDE PLAGAN
+- NIONDE PLÅGAN
+- Nionde Plagan
+genres:
+- screamo
+tags:
+- post-metal
+- crust
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2012
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Transformation (2022)'
+periods: null
+description: Screamo/Post-metal band, based in Stockholm, Sweden.
+description_source:
+  label: Bandcamp
+  url: https://niondeplagan.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0015323213_10.jpg
+  width: 1200
+  height: 800
+  page: https://niondeplagan.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://niondeplagan.bandcamp.com
+releases:
+- title: Nionde Plågan
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2826030383_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://niondeplagan.bandcamp.com/album/nionde-pl-gan
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2722863204
+      track: 2284586724
+  source: https://niondeplagan.bandcamp.com/album/nionde-pl-gan
+  with_links: []
+- title: Därnere Hos Dig
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2952258703_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://niondeplagan.bandcamp.com/album/d-rnere-hos-dig-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 424798581
+      track: 3712124183
+  source: https://niondeplagan.bandcamp.com/album/d-rnere-hos-dig-2
+  with_links: []
+- title: Frustration
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1927124835_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/frustration
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2158350625
+      track: 4086353675
+  source: https://throughloverec.bandcamp.com/album/frustration
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - The World That Summer
+  cover:
+    url: https://f4.bcbits.com/img/a0769621050_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://niondeplagan.bandcamp.com/album/split-w-the-world-that-summer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3691116998
+      track: 2173973250
+  source: https://niondeplagan.bandcamp.com/album/split-w-the-world-that-summer
+  with_links:
+  - name: The World That Summer
+    slug: the-world-that-summer
+- title: Reflektion
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0184869051_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/reflektion
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4168449262
+      track: 3411337038
+  source: https://zegemabeachrecords.bandcamp.com/album/reflektion
+  with_links: []
+- title: Transformation
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1331954130_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://niondeplagan.bandcamp.com/album/transformation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1018981872
+      track: 117951731
+  source: https://niondeplagan.bandcamp.com/album/transformation
+  with_links: []
+live:
+- title: Nionde Plågan Live @ Rockborgen Borås 02-03-2013
+  url: https://www.youtube.com/watch?v=kEuFMrXGq5c
+  channel: Emil Svensson
+  kind: full_set
+  year: 2013
+  seconds: 1515
+  views: 589
+  embed:
+    type: youtube
+    video: kEuFMrXGq5c
+- title: Nionde Plågan Live @ Sockerbruket Lidköping 02-11-2013
+  url: https://www.youtube.com/watch?v=fyRpAxvtUUc
+  channel: Emil Svensson
+  kind: full_set
+  year: 2013
+  seconds: 1957
+  views: 375
+  embed:
+    type: youtube
+    video: fyRpAxvtUUc
+- title: Nionde Plågan Live På Café Mumrik 6/5 - 25
+  url: https://www.youtube.com/watch?v=kduo1CjEM08
+  channel: Basarbonisse
+  kind: full_set
+  year: 2025
+  seconds: 1945
+  views: 157
+  embed:
+    type: youtube
+    video: kduo1CjEM08
+members:
+- name: Lukas Feurst
+  id: discogs:2824982
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Trachimbrod
+    slug: trachimbrod
+  - name: I Love Your Lifestyle
+    slug: null
+- name: Behzad Mehrnoosh
+  id: discogs:3249647
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jonathan Spånberger
+  id: discogs:4217934
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Amandus Rofors
+  id: discogs:6321181
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Viktor Eklund
+  id: discogs:3874790
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Trachimbrod
+  slug: trachimbrod
+  via:
+  - Lukas Feurst
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nionde+Pl%C3%A5gan
+- label: Discogs
+  url: https://www.discogs.com/artist/4217935-Nionde-Plågan
+- label: Bandcamp
+  url: https://niondeplagan.bandcamp.com

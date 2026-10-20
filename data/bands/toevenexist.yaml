@@ -1,0 +1,61 @@
+name: toevenexist
+slug: toevenexist
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/770x0/3e1ceea6a97a08c5102b8b8a1f223c7a.jpg#3e1ceea6a97a08c5102b8b8a1f223c7a
+  width: 770
+  height: 630
+  page: https://www.last.fm/music/toevenexist
+  credit: Last.fm
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://toevenexist.bandcamp.com
+releases:
+- title: Hymns
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2549573863_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fallingapartrecords.bandcamp.com/album/far004-toevenexist-hymns
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 887171767
+      track: 1605849188
+  source: https://fallingapartrecords.bandcamp.com/album/far004-toevenexist-hymns
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d7a0db4f-9e5d-44a3-9bb9-493d83a37a67
+- label: Last.fm
+  url: https://www.last.fm/music/toevenexist
+- label: Bandcamp
+  url: https://toevenexist.bandcamp.com

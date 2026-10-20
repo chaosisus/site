@@ -1,0 +1,130 @@
+name: Arboricidio
+slug: arboricidio
+aka: []
+genres:
+- screamo
+- emo-crust
+tags:
+- crust
+country: United Kingdom
+country_code: GB
+city: London
+region: null
+geo:
+  lat: 51.5085
+  lon: -0.1257
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: What We Leave Behind (2019)'
+periods: null
+description: Arboricidio is a neo-crust d-beat band based in London with members from Spain, Italy and Germany.
+description_source:
+  label: Bandcamp
+  url: https://arboricidio.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7efbee3c4e8002fd3a368c0becf7052e.jpg
+  width: 960
+  height: 641
+  page: https://www.last.fm/music/Arboricidio
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://arboricidio.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0029558640_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://arboricidio.bandcamp.com/album/arboricidio-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2496610188
+      track: 633852873
+  source: https://arboricidio.bandcamp.com/album/arboricidio-s-t
+  with_links: []
+- title: What We Leave Behind
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1039359064_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://arboricidio.bandcamp.com/album/what-we-leave-behind
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1696469301
+      track: 3739198346
+  source: https://arboricidio.bandcamp.com/album/what-we-leave-behind
+  with_links: []
+live: []
+members:
+- name: Amy Bajeski
+  id: discogs:2422073
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Hello Bastards
+    slug: null
+  - name: Pettybone
+    slug: null
+  - name: Eakra
+    slug: null
+- name: Jose Ortega Quilez
+  id: discogs:7247540
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Wreathe
+    slug: wreathe
+  - name: Morrow
+    slug: null
+- name: Jesus Rodriguez Fonteboa
+  id: discogs:7247541
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Manu Somoza Martin
+  id: discogs:7247543
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Mauro Rosanò
+  id: discogs:7247544
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Wreathe
+  slug: wreathe
+  via:
+  - Jose Ortega Quilez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Arboricidio
+- label: Discogs
+  url: https://www.discogs.com/artist/7001670-Arboricidio
+- label: Bandcamp
+  url: https://arboricidio.bandcamp.com

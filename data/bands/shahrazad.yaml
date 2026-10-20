@@ -1,0 +1,129 @@
+name: Shahrazad
+slug: shahrazad
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Bakersfield
+region: California
+geo:
+  lat: 35.3733
+  lon: -119.0187
+formed: 1995
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: American screamo / hardcore band from Buttonwillow, California. Broke up in late 1997.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1532696-Shahrazad
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/deb11e444df348578d769d200893b597.jpg
+  width: 600
+  height: 399
+  page: https://www.last.fm/music/Shahrazad
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1532696-Shahrazad
+releases:
+- title: You Are Cordially Invited To An Evening With
+  type: split
+  year: 1998
+  with:
+  - Makara
+  cover:
+    url: https://i.discogs.com/_Hwu2Lwcx65DIrD6BWkYpP1-YC3ekaevLPUiszsWNRQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzk1/OTYtMTc1MTMzMTM1/Ni03OTAyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=mcFa25Ng-mI
+    platform: youtube
+    embed:
+      type: youtube
+      video: mcFa25Ng-mI
+  source: https://www.discogs.com/master/166346-Shahrazad-Makara-2-You-Are-Cordially-Invited-To-An-Evening-With-Shahrazad-Makara
+  with_links:
+  - name: Makara
+    slug: makara
+- title: Shahrazad
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/n9YlgEq39zXjlwZbhOtf0bdz5tk6PFjSXiMB55aBCi8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MjI1/NDYtMTQ4NTkxODk4/OS0yMDcyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=XW1sw5v1pg4
+    platform: youtube
+    embed:
+      type: youtube
+      video: XW1sw5v1pg4
+  source: https://www.discogs.com/master/879638-Shahrazad-Shahrazad
+  with_links: []
+live: []
+members:
+- name: Ryan McGill
+  id: discogs:2283158
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Alan Rowe
+  id: discogs:4110532
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Kevin Clark
+  id: discogs:4110533
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Acrylics
+    slug: null
+- name: Chris Story
+  id: discogs:1303823
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: Makara
+    slug: makara
+  - name: The Anasazi
+    slug: null
+  - name: Jenny Piccolo
+    slug: null
+  - name: Мятеж
+    slug: null
+- name: Scott Aaron Dombrowski
+  id: discogs:2309562
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Melted Gumby
+    slug: null
+connected:
+- name: Makara
+  slug: makara
+  via:
+  - Chris Story
+- name: Yaphet Kotto
+  slug: yaphet-kotto
+  via:
+  - Chris Story
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Shahrazad
+- label: Discogs
+  url: https://www.discogs.com/artist/1532696-Shahrazad

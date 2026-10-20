@@ -1,0 +1,193 @@
+name: Youth Funeral
+slug: youth-funeral
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Derry
+region: New Hampshire
+geo:
+  lat: 42.8806
+  lon: -71.3273
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Heavenward (2016)'
+periods: null
+description: Youth Funeral is a three-piece screamo band formed in 2013 in Derry, New Hampshire.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Youth+Funeral/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0006545803_10.jpg
+  width: 1200
+  height: 812
+  page: https://youthfuneral.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://youthfuneral.bandcamp.com
+releases:
+- title: Symptom of Time
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/67fe250f-8872-46e5-9114-63e76dd95928/42526007000-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=h2k6xjw4Mu0
+    platform: youtube
+    embed:
+      type: youtube
+      video: h2k6xjw4Mu0
+  source: https://musicbrainz.org/release-group/991de738-bf71-440f-aed8-e75d456682fa
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Scowler
+  cover:
+    url: https://coverartarchive.org/release/70a99caa-d1dc-4a0b-ae06-d3356cc9ac54/42525856899-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=0pOJvBivP4A
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0pOJvBivP4A
+  source: https://musicbrainz.org/release-group/7fde6b01-cd81-4c34-a902-e67781c64609
+  with_links:
+  - name: Scowler
+    slug: null
+- title: See You When I See You
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1121162486_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://music.twelvegaugehc.com/album/see-you-when-i-see-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2110031721
+      track: 501883031
+  source: https://music.twelvegaugehc.com/album/see-you-when-i-see-you
+  with_links: []
+- title: Heavenward
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3297577777_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk097-youth-funeral-heavenward-12-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1734415533
+      track: 1251116947
+  source: https://dogknightsproductions.bandcamp.com/album/dk097-youth-funeral-heavenward-12-lp
+  with_links: []
+- title: I Would Do It All Again
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://i.discogs.com/WIjH9Jacb11Bq-wias96NqQcsN40FScw_kiQeM6H8ms/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzcy/MDgtMTQ3MjYxNzM1/Mi0xNzcyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_mSy-ofeSxwZgJAZX1NKGLU-Su4IRW_1N4
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_mSy-ofeSxwZgJAZX1NKGLU-Su4IRW_1N4
+  source: https://www.discogs.com/release/8977208-Youth-Funeral-I-Would-Do-It-All-Again
+  with_links: []
+live: []
+members:
+- name: Casey Nealon
+  id: discogs:3913824
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Death Injection
+    slug: null
+  - name: Fiddlehead
+    slug: null
+  - name: Host
+    slug: null
+  - name: Glory
+    slug: null
+  - name: The Guiding Wave
+    slug: null
+- name: Mike Ralston
+  id: discogs:4070916
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Glory
+    slug: null
+  - name: The Guiding Wave
+    slug: null
+  - name: Countdown
+    slug: null
+  - name: Illusion
+    slug: null
+  - name: Ekulu
+    slug: null
+  - name: The Materialistics
+    slug: null
+- name: Spencer Benson
+  id: discogs:5232846
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Guiding Wave
+    slug: null
+- name: Travis Fitzgerald
+  id: discogs:4070914
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: New Forms
+    slug: new-forms
+connected:
+- name: New Forms
+  slug: new-forms
+  via:
+  - Travis Fitzgerald
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e1056590-6624-4824-b144-05a5fd813813
+- label: Last.fm
+  url: https://www.last.fm/music/Youth+Funeral
+- label: Discogs
+  url: https://www.discogs.com/artist/4070915-Youth-Funeral
+- label: Bandcamp
+  url: https://youthfuneral.bandcamp.com

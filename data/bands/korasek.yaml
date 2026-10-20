@@ -1,0 +1,65 @@
+name: Korasek
+slug: korasek
+aka:
+- KORASEK
+genres:
+- screamo
+tags:
+- crust
+- post-rock
+- emo
+country: Spain
+country_code: ES
+city: Segovia
+region: null
+geo:
+  lat: 40.9481
+  lon: -4.1184
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: bialowieza (2024)'
+periods: null
+description: Band with crust, post-rock and screamo influences, based in Segovia, Spain
+description_source:
+  label: Bandcamp
+  url: https://korasek.bandcamp.com
+photo:
+  url: https://i.discogs.com/eMU_wwWUN1TNw4tOdz56z1yPLri8XkUD99c7XbAJonY/rs:fit/g:sm/q:90/h:481/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NjE0/MjkzLTE3MTYzNzY2/MDQtOTE4NS5wbmc.jpeg
+  width: 599
+  height: 481
+  page: https://www.discogs.com/artist/14614293-Korasek
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://korasek.bandcamp.com
+releases:
+- title: bialowieza
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1190310033_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/bialowieza
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3798847111
+      track: 3417729604
+  source: https://zzdiy.bandcamp.com/album/bialowieza
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Korasek
+- label: Discogs
+  url: https://www.discogs.com/artist/14614293-Korasek
+- label: Bandcamp
+  url: https://korasek.bandcamp.com

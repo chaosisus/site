@@ -1,0 +1,147 @@
+name: Mihai Edrisch
+slug: mihai-edrisch
+aka: []
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Lyon
+region: Auvergne-Rhône-Alpes
+geo:
+  lat: 45.7491
+  lon: 4.8479
+formed: 2002
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2005
+description: Mihai Edrisch was born in early 2002 when four people from Lyon, France met. They rip out an intense chaotic screamo hardcore style with dark feelings rooted in the iconic French screamo tradition. Sometimes rapid and unpredictable, and sometimes loud and aerial, their music always has a desperate or melancholic presence. During their shows, Mihai Edrisch perform in almost total darkness, with only a few red lights to allow people to see moving shadows (a practice Celeste perpetuated).
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mihai+Edrisch/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/be13dad39bc44cdbae48855ad36a4fd5.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Mihai+Edrisch
+  credit: Last.fm
+links:
+- label: official site
+  url: https://web.archive.org/web/20130613093750/http://mihaiedrisch.com/
+releases:
+- title: L'Un sans l'autre
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/60bf5bd6-3541-4c84-bb8b-39c1160556db/11574469243-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=Ii49DFmXf3Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ii49DFmXf3Q
+  source: https://musicbrainz.org/release-group/06d3819c-8733-313a-88b2-9dd93572c1d1
+  with_links: []
+- title: Un jour sans lendemain
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2143754414_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echocanyonrecords.bandcamp.com/album/echo-031-mihai-edrisch-un-jour-sans-lendemain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 235130639
+      track: 851029005
+  source: https://echocanyonrecords.bandcamp.com/album/echo-031-mihai-edrisch-un-jour-sans-lendemain
+  with_links: []
+live:
+- title: Mihai Edrisch - Live (Farewell Show at Sonic, Lyon 07/2006)
+  url: https://www.youtube.com/watch?v=s6FgoK_ezdQ
+  channel: Natures With No Plagues
+  kind: full_set
+  year: 2006
+  seconds: 2201
+  views: 2435
+  embed:
+    type: youtube
+    video: s6FgoK_ezdQ
+members:
+- name: Benoit Desvignes
+  id: discogs:1466167
+  status: current
+  roles:
+  - drums
+  - piano
+  years: null
+  also:
+  - name: Daïtro
+    slug: daitro
+  - name: Baton Rouge
+    slug: null
+  - name: Ancre
+    slug: null
+- name: Florian Millet
+  id: discogs:2336003
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Lexomyl
+    slug: null
+  - name: Simfela
+    slug: null
+  - name: Télécommande
+    slug: null
+  - name: Défaite
+    slug: null
+  - name: Pinku Saido
+    slug: null
+  - name: Meurtrières
+    slug: null
+- name: Johan Girardeau
+  id: discogs:2587623
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Celeste
+    slug: celeste
+- name: Guillaume Rieth
+  id: discogs:10452211
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Celeste
+    slug: celeste
+connected:
+- name: Celeste
+  slug: celeste
+  via:
+  - Johan Girardeau
+  - Guillaume Rieth
+- name: Daïtro
+  slug: daitro
+  via:
+  - Benoit Desvignes
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fe5ff6dd-ec34-45a2-936b-80c4c6f723cf
+- label: Last.fm
+  url: https://www.last.fm/music/Mihai+Edrisch
+- label: Discogs
+  url: https://www.discogs.com/artist/1464121-Mihai-Edrisch

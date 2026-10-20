@@ -1,0 +1,211 @@
+name: Welcome the Plague Year
+slug: welcome-the-plague-year
+aka:
+- Welcome The Plague Year
+- Welcome the plague year
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2003
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2005)'
+periods: null
+description: US hardcore / screamo band formed in 2003.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/749635-Welcome-The-Plague-Year
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f353fcb763ef47e1bd05460fb921ec3f.jpg
+  width: 450
+  height: 303
+  page: https://www.last.fm/music/Welcome+the+Plague+Year
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/749635-Welcome-The-Plague-Year
+releases:
+- title: Welcome the Plague Year
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3716184269_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thearchivistlabel.bandcamp.com/album/welcome-the-plague-year
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1303389793
+      track: 3987802240
+  source: https://thearchivistlabel.bandcamp.com/album/welcome-the-plague-year
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Funeral Diner
+  cover:
+    url: https://i.discogs.com/nGBBQORBCUVz-2LSeYhV5azohmfr7NUlyBQyFOliOVk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Njgw/NjgtMTU5OTQyNjY1/MS0xMzg3LmpwZWc.jpeg
+    width: 600
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=Xi3p1C7b7_w,HNvBn8lvRgw
+    platform: youtube
+    embed:
+      type: youtube
+      video: Xi3p1C7b7_w
+      videos:
+      - Xi3p1C7b7_w
+      - HNvBn8lvRgw
+  source: https://www.discogs.com/master/538280-Welcome-The-Plague-Year-Funeral-Diner-Welcome-The-Plague-Year-Funeral-Diner
+  with_links:
+  - name: Funeral Diner
+    slug: funeral-diner
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Ampere
+  cover:
+    url: https://i.discogs.com/nq6fPQCP30lk_7cKvInQ6ynT9wQI78HkFz68OP8_CxQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzU0/MDYtMTMzMTg1Njk4/Ni5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/master/419033-Ampere-3-Welcome-The-Plague-Year-Ampere-Welcome-The-Plague-Year
+  with_links:
+  - name: Ampere
+    slug: ampere
+live:
+- title: Welcome The Plague Year 02/21/04 @ the Bruce House in Oaklyn, NJ (full set)
+  url: https://www.youtube.com/watch?v=q6tvNonJHCQ
+  channel: waxeater
+  kind: full_set
+  year: 2004
+  seconds: 1683
+  views: 2002
+  embed:
+    type: youtube
+    video: q6tvNonJHCQ
+- title: Welcome the Plague Year Live at Club Vegetable in Newark Delaware 2004
+  url: https://www.youtube.com/watch?v=z8y8Hjxskbw
+  channel: Chris Haug
+  kind: full_set
+  year: 2004
+  seconds: 1684
+  views: 224
+  embed:
+    type: youtube
+    video: z8y8Hjxskbw
+members:
+- name: Chris Smith
+  id: discogs:1409770
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: Get Fucked
+    slug: null
+- name: Jon Marinari
+  id: discogs:1409771
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: You and I
+    slug: you-and-i
+  - name: Instil
+    slug: null
+- name: Larry Everett
+  id: discogs:1567666
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: the Holy Fucking Spirit
+    slug: the-holy-fucking-spirit
+  - name: Kick Rocks
+    slug: null
+  - name: Paramedic!
+    slug: null
+  - name: Echo Constructor
+    slug: null
+- name: Kevin Hardy
+  id: discogs:826774
+  status: former
+  roles:
+  - percussion
+  years: null
+  also:
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: Bessemer Process
+    slug: null
+  - name: Crafting
+    slug: null
+- name: F. James Walton
+  id: discogs:1581661
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kerry-Jo Pries
+  id: discogs:1581663
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Makara
+    slug: makara
+  - name: (Nineteen) Nineteen
+    slug: null
+connected:
+- name: Joshua Fit For Battle
+  slug: joshua-fit-for-battle
+  via:
+  - Kevin Hardy
+  - Larry Everett
+- name: Neil Perry
+  slug: neil-perry
+  via:
+  - Chris Smith
+  - Jon Marinari
+- name: Makara
+  slug: makara
+  via:
+  - Kerry-Jo Pries
+- name: the Holy Fucking Spirit
+  slug: the-holy-fucking-spirit
+  via:
+  - Larry Everett
+- name: You and I
+  slug: you-and-i
+  via:
+  - Jon Marinari
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Welcome+the+Plague+Year
+- label: Discogs
+  url: https://www.discogs.com/artist/749635-Welcome-The-Plague-Year

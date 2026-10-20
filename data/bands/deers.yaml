@@ -1,0 +1,134 @@
+name: Deers!
+slug: deers
+aka:
+- DEERS!
+- deers
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Columbus
+region: Ohio
+geo:
+  lat: 39.9612
+  lon: -82.9988
+formed: 2008
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: deers from ohio
+description_source:
+  label: Bandcamp
+  url: https://deerscreamo.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f4a9371cef74449ea9f52de442afe77a.jpg
+  width: 500
+  height: 334
+  page: https://www.last.fm/music/Deers!/+images/f4a9371cef74449ea9f52de442afe77a
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://deerscreamo.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Matsuri
+  cover:
+    url: https://i.discogs.com/gRbubpZ6gbqFnAHbRdnHqewfj3p3-CD5OyviQxpjfio/rs:fit/g:sm/q:90/h:600/w:551/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzYz/OTQ3LTE2ODE1MjEx/NTktMjMwMC5qcGVn.jpeg
+    width: 551
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=9D31Yr5aWJw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9D31Yr5aWJw
+  source: https://www.discogs.com/master/3057551-Matsuri-Deers-Matsuri-Deers
+  with_links:
+  - name: Matsuri
+    slug: matsuri
+- title: You Were So Nice
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2284813368_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/you-were-so-nice
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1164609590
+      track: 2456611872
+  source: https://oliverglennrecords.bandcamp.com/album/you-were-so-nice
+  with_links: []
+- title: 'Laser Boys & Deers In: Heartbreak City'
+  type: split
+  year: 2026
+  with:
+  - Laser Boys
+  cover:
+    url: https://f4.bcbits.com/img/a2242006836_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deerscreamo.bandcamp.com/album/laser-boys-deers-in-heartbreak-city
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3691298432
+      track: 3507689387
+  source: https://deerscreamo.bandcamp.com/album/laser-boys-deers-in-heartbreak-city
+  with_links:
+  - name: Laser Boys
+    slug: null
+live:
+- title: (PARTIAL SET) DEERS LIVE at DIRTY DUNGAREES (3/30/25)
+  url: https://www.youtube.com/watch?v=t1x4wI6-BeY
+  channel: Whitetail Records
+  kind: full_set
+  year: 2025
+  seconds: 1086
+  views: 181
+  embed:
+    type: youtube
+    video: t1x4wI6-BeY
+members:
+- name: Jeff
+  id: discogs:3274514
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mary Ryan
+  id: discogs:3398357
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Chris
+  id: discogs:4311573
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2132204-Deers!
+- label: Bandcamp
+  url: https://deerscreamo.bandcamp.com

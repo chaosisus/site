@@ -1,0 +1,136 @@
+name: okban
+slug: okban
+aka:
+- Okban
+genres:
+- screamo
+- emo
+tags:
+- crust
+country: Spain
+country_code: ES
+city: Langreo
+region: null
+geo:
+  lat: 43.2957
+  lon: -5.6842
+formed: 1998
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2006)'
+periods: null
+description: Neo Crust/Screamo band from Langreo, Spain.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2425334-Okban
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1b7e6eb46d4b4c65a797c2744146c397.jpg
+  width: 500
+  height: 332
+  page: https://www.last.fm/music/okban
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2425334-Okban
+releases:
+- title: Okban
+  type: lp
+  year: 1998
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=A3CxVtQDKVc
+    platform: youtube
+    embed:
+      type: youtube
+      video: A3CxVtQDKVc
+  source: https://www.discogs.com/release/14659322-Okban-Okban
+  with_links: []
+- title: Hiperestesia
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2164027265_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=m0jG2IWbrqE
+    platform: youtube
+    embed:
+      type: youtube
+      video: m0jG2IWbrqE
+  source: https://ktcdomesticproductions.bandcamp.com/album/hiperestesia
+  with_links: []
+- title: la lluvia no cesará
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2580258150_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ktcdomesticproductions.bandcamp.com/album/la-lluvia-no-cesar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 562277441
+      track: 529259044
+  source: https://ktcdomesticproductions.bandcamp.com/album/la-lluvia-no-cesar
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Ictus
+  cover:
+    url: https://i.discogs.com/r06X3WB7kKrYy3WKEzCaXBQvuLmjZqKOZg0TGI6_dJU/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTg5/NDUtMTYyNjc3ODMx/OC0zODI2LmpwZWc.jpeg
+    width: 600
+    height: 580
+  listen:
+    url: https://www.youtube.com/watch?v=6BD4cRKODh0
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6BD4cRKODh0
+  source: https://www.discogs.com/release/3118945-Ictus-7-Okban-Ictus-Okban
+  with_links:
+  - name: Ictus
+    slug: null
+live: []
+members:
+- name: Senén
+  id: discogs:1549091
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: The Black Panthys Party
+    slug: null
+  - name: Gädañü
+    slug: null
+  - name: Dumange
+    slug: null
+- name: Nefta V
+  id: discogs:7610267
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Escuela De Odio
+    slug: null
+  - name: Sound Of Silence
+    slug: null
+  - name: Another Day
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/okban
+- label: Discogs
+  url: https://www.discogs.com/artist/2425334-Okban

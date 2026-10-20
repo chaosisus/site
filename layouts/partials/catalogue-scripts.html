@@ -1,0 +1,13 @@
+<div class="scrim" id="scrim" hidden></div>
+<div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="profile-name" hidden>
+  <div class="panel-bar">
+    <button class="prev" type="button" aria-keyshortcuts="k">← prev</button>
+    <button class="next" type="button" aria-keyshortcuts="j">next →</button>
+    <button class="close" type="button" aria-label="close" aria-keyshortcuts="Escape">close <kbd aria-hidden="true">esc</kbd></button>
+  </div>
+  <div class="panel-body"></div>
+</div>
+<script src="{{ partialCached "asset.html" "catalogue.js" "catalogue.js" }}" defer></script>
+<script src="{{ partialCached "asset.html" "map.js" "map.js" }}" data-css="{{ partialCached "asset.html" "map.css" "map.css" }}" defer></script>
+
+{{ partial "submissions-script.html" . }}

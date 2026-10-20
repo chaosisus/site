@@ -1,0 +1,142 @@
+name: '1905'
+slug: '1905'
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Washington
+region: District of Columbia
+geo:
+  lat: 38.8951
+  lon: -77.0364
+formed: 2000
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2006
+description: 1905 was a four-piece screamo band from Washington, D.C. They had a relatively limited musical output; only existing for a few years between 2002 and 2005.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1178325-1905
+photo:
+  url: https://f4.bcbits.com/img/0038686904_10.jpg
+  width: 873
+  height: 863
+  page: https://real1905.bandcamp.com
+  credit: Bandcamp
+links: []
+releases:
+- title: Voice
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/f9007545-2b53-462b-b0a0-914fa393331c/26785985729-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=PLA_qS9MO8WdeSE1Ev9Cj2bKbj8m7NDm_p
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: PLA_qS9MO8WdeSE1Ev9Cj2bKbj8m7NDm_p
+  source: https://musicbrainz.org/release-group/3e4d415a-19fd-3563-914a-660b4186d7aa
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Amanda Woodward
+  cover:
+    url: https://coverartarchive.org/release/0fcccc66-5073-437e-ab4d-ce09ff9470d1/6359115098-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=hM_LTyH1F7M
+    platform: youtube
+    embed:
+      type: youtube
+      video: hM_LTyH1F7M
+  source: https://musicbrainz.org/release-group/ce032506-eeda-3df7-a074-7cdd00c9699c
+  with_links:
+  - name: Amanda Woodward
+    slug: amanda-woodward
+live:
+- title: 1905 @ ABCNORIO Fall 2003
+  url: https://www.youtube.com/watch?v=mE2fGCXtjDo
+  channel: amorylucha
+  kind: full_set
+  year: 2003
+  seconds: 2123
+  views: 2305
+  embed:
+    type: youtube
+    video: mE2fGCXtjDo
+members:
+- name: Jess Kamen
+  id: discogs:1411348
+  status: current
+  roles:
+  - vocals
+  - piano
+  years: null
+  also:
+  - name: Fighting Dogs
+    slug: null
+  - name: Alms
+    slug: null
+- name: Brian Lombardozzi
+  id: discogs:1760612
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Birds & Wires
+    slug: null
+  - name: None But Equals
+    slug: null
+- name: Nick Kirby
+  id: discogs:1761099
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: None But Equals
+    slug: null
+- name: Marshall Hart
+  id: discogs:1761100
+  status: current
+  roles:
+  - percussion
+  - vocals
+  years: null
+  also: []
+- name: little a
+  id: mb:c64b4ea6-d002-487a-be4e-aec30db0fb55
+  status: former
+  roles:
+  - bass
+  years: 2001–2006
+  also:
+  - name: Tiny Bombs
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4186b93d-5433-46a6-a477-4de5c53eddb7
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/1905_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/1905
+- label: Discogs
+  url: https://www.discogs.com/artist/1178325-1905

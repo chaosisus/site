@@ -1,0 +1,157 @@
+name: Piot.
+slug: piot
+aka:
+- piot.
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Finland
+country_code: FI
+city: Oulu
+region: null
+geo:
+  lat: 65.0124
+  lon: 25.4682
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/164d1825ca6b5383159a122d12841d83.jpg
+  width: 640
+  height: 348
+  page: https://www.last.fm/music/piot.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://wearepiotdot.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3187911693_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearepiotdot.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3634563051
+      track: 3685850645
+  source: https://wearepiotdot.bandcamp.com/album/ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Eris i disnomia
+  - Drive your plow over the bones of the dead
+  - Tng
+  - Plein de vie
+  cover:
+    url: https://f4.bcbits.com/img/a1886169884_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/6-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3306973003
+      track: 970851295
+  source: https://mcdla.bandcamp.com/album/6-way-split
+  with_links:
+  - name: Eris i disnomia
+    slug: eris-i-disnomia
+  - name: Drive your plow over the bones of the dead
+    slug: drive-your-plow-over-the-bones-of-the-dead
+  - name: Tng
+    slug: tng
+  - name: Plein de vie
+    slug: plein-de-vie
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - part.parasite
+  cover:
+    url: https://f4.bcbits.com/img/a2326680947_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vinarecords.bandcamp.com/album/piot-part-parasite
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4175522057
+      track: 4085484457
+  source: https://vinarecords.bandcamp.com/album/piot-part-parasite
+  with_links:
+  - name: part.parasite
+    slug: null
+live: []
+members:
+- name: Eetu Viita
+  id: discogs:3300095
+  status: current
+  roles:
+  - vocals
+  - synthesizer
+  years: null
+  also:
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Nistikko
+    slug: null
+  - name: Qwälen
+    slug: null
+- name: Sami Aapaoja
+  id: discogs:6231687
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Christopher Livingstone
+  id: discogs:7932531
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Mustasuo
+    slug: null
+- name: Anttoni Nemtsinkoff
+  id: discogs:16967884
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Vulgar Mass
+    slug: null
+connected:
+- name: Letterbombs
+  slug: letterbombs
+  via:
+  - Eetu Viita
+  - Christopher Livingstone
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/piot.
+- label: Discogs
+  url: https://www.discogs.com/artist/15541539-Piot
+- label: Bandcamp
+  url: https://wearepiotdot.bandcamp.com

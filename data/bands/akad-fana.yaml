@@ -1,0 +1,76 @@
+name: Akad Fana
+slug: akad-fana
+aka: []
+genres:
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: null
+region: Selangor
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: S/T (2023)'
+periods: null
+description: Five piece screamo band from Malaysia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/13872508-Akad-Fana
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9baa3bea3161faf864b9e926317901e6.jpg
+  width: 1080
+  height: 750
+  page: https://www.last.fm/music/Akad+Fana
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://akadfana.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0350059099_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://akadfana.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3384752606
+      track: 2158711705
+  source: https://akadfana.bandcamp.com/album/s-t
+  with_links: []
+live:
+- title: Akad Fana live @ Rumah Api - May 24, 2025 [Multicam / Fullset]
+  url: https://www.youtube.com/watch?v=lFHjU7AGBCE
+  channel: Locust Parade
+  kind: full_set
+  year: 2025
+  seconds: 2608
+  views: 705
+  embed:
+    type: youtube
+    video: lFHjU7AGBCE
+members:
+- name: Pravind Raja
+  id: discogs:13872514
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Akad+Fana
+- label: Discogs
+  url: https://www.discogs.com/artist/13872508-Akad-Fana
+- label: Bandcamp
+  url: https://akadfana.bandcamp.com

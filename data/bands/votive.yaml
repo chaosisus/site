@@ -1,0 +1,186 @@
+name: Votive
+slug: votive
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- post-metal
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Austin, TX Screamo band
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/2750637b-e7b3-456c-a577-2b5859e40e7e
+photo:
+  url: https://i.discogs.com/6oSiW0XaYOPo0NTrh69Lyaf69Sv5OzdLqeRCWr_PF_4/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMTE1/NDc3LTE2Njg4ODQ5/NjgtMTMzNS5qcGVn.jpeg
+  width: 600
+  height: 400
+  page: https://www.discogs.com/artist/12115477-Votive-2
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://votiveatx.bandcamp.com
+releases:
+- title: Wilting
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3984346730_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/wilting
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1386502541
+      track: 716148894
+  source: https://nofuneralsound.bandcamp.com/album/wilting
+  with_links: []
+- title: Towards The Pillory
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0898037933_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/towards-the-pillory
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1034107661
+      track: 841792950
+  source: https://nofuneralsound.bandcamp.com/album/towards-the-pillory
+  with_links: []
+- title: An Infinite Capacity for Joy
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1640291702_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk190-votive-an-infinite-capacity-for-joy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3274531871
+      track: 3900022815
+  source: https://dogknightsproductions.bandcamp.com/album/dk190-votive-an-infinite-capacity-for-joy
+  with_links: []
+live:
+- title: VOTIVE - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=U6DcZ1xuT18
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1440
+  views: 412
+  embed:
+    type: youtube
+    video: U6DcZ1xuT18
+- title: Votive Live at Rubber Gloves 3/29/25
+  url: https://www.youtube.com/watch?v=c8b_9c2Fic8
+  channel: Conor
+  kind: full_set
+  year: 2025
+  seconds: 1286
+  views: 174
+  embed:
+    type: youtube
+    video: c8b_9c2Fic8
+members:
+- name: Rohan Lilauwala
+  id: discogs:5497486
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Foxmoulder
+    slug: foxmoulder
+  - name: Respire
+    slug: respire
+  - name: Quone
+    slug: null
+- name: Blake Given
+  id: discogs:5776785
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Portrayal of Guilt
+    slug: portrayal-of-guilt
+  - name: Statuette
+    slug: statuette
+  - name: Lyed
+    slug: null
+- name: Kyle Rotta
+  id: discogs:7741194
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+- name: Eli Deitz
+  id: discogs:8004966
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Shitbag
+    slug: null
+  - name: Porcelain
+    slug: null
+  - name: Dregs
+    slug: null
+connected:
+- name: Statuette
+  slug: statuette
+  via:
+  - Blake Given
+- name: Foxmoulder
+  slug: foxmoulder
+  via:
+  - Rohan Lilauwala
+- name: Gas Up Yr Hearse!
+  slug: gas-up-yr-hearse
+  via:
+  - Kyle Rotta
+- name: Portrayal of Guilt
+  slug: portrayal-of-guilt
+  via:
+  - Blake Given
+- name: Respire
+  slug: respire
+  via:
+  - Rohan Lilauwala
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/2750637b-e7b3-456c-a577-2b5859e40e7e
+- label: Discogs
+  url: https://www.discogs.com/artist/12115477-Votive-2
+- label: Bandcamp
+  url: https://votiveatx.bandcamp.com

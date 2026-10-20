@@ -1,0 +1,302 @@
+name: Locktender
+slug: locktender
+aka:
+- LOCKTENDER
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-rock
+- post-metal
+country: United States
+country_code: US
+city: Cleveland
+region: Ohio
+geo:
+  lat: 41.4995
+  lon: -81.6954
+formed: 2012
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Locktender is a concept focused hardcore band concentrating on artists and their works interpreted through music, lyrics & art. Every album is an artist, every song is a different work.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Locktender/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0035297823_10.jpg
+  width: 1200
+  height: 1200
+  page: https://locktender.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://locktender.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Brighter Arrows
+  cover:
+    url: https://f4.bcbits.com/img/a3174848406_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://locktender.bandcamp.com/album/split-10-w-brighter-arrows
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1700418065
+      track: 1357488336
+  source: https://locktender.bandcamp.com/album/split-10-w-brighter-arrows
+  with_links:
+  - name: Brighter Arrows
+    slug: null
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Cassilis
+  cover:
+    url: https://f4.bcbits.com/img/a2958895795_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://locktender.bandcamp.com/album/split-7-w-cassilis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 915552523
+      track: 640415773
+  source: https://locktender.bandcamp.com/album/split-7-w-cassilis
+  with_links:
+  - name: Cassilis
+    slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Wounded Knee
+  - Oaken
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a2213150325_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://locktender.bandcamp.com/album/4-way-split-w-coma-regalia-oaken-wounded-knee
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1546936519
+      track: 851005355
+  source: https://locktender.bandcamp.com/album/4-way-split-w-coma-regalia-oaken-wounded-knee
+  with_links:
+  - name: Wounded Knee
+    slug: wounded-knee
+  - name: Oaken
+    slug: null
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Kafka
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3806099830_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://replenishrecords.bandcamp.com/album/kafka
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 17137525
+      track: 447874601
+  source: https://replenishrecords.bandcamp.com/album/kafka
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Amber
+  cover:
+    url: https://f4.bcbits.com/img/a1131001666_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://locktender.bandcamp.com/album/split-7-w-amber
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1401097124
+      track: 3147576436
+  source: https://locktender.bandcamp.com/album/split-7-w-amber
+  with_links:
+  - name: Amber
+    slug: null
+- title: Rodin
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0968760550_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skeletallightning.bandcamp.com/album/rodin-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2633159040
+      track: 80936394
+  source: https://skeletallightning.bandcamp.com/album/rodin-2
+  with_links: []
+- title: Friedrich
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2521122700_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deadwoodrecords.bandcamp.com/album/friedrich
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4257285656
+      track: 3044929053
+  source: https://deadwoodrecords.bandcamp.com/album/friedrich
+  with_links: []
+- title: Men As Trees - Weltschmerz & Sea of Ice Songs
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4069413005_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://locktender.bandcamp.com/album/men-as-trees-weltschmerz-sea-of-ice-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 371480641
+      track: 3668014298
+  source: https://locktender.bandcamp.com/album/men-as-trees-weltschmerz-sea-of-ice-songs
+  with_links: []
+- title: Sage I
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2472059762_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icorruptrecords.bandcamp.com/album/sage-i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1350923163
+      track: 823602781
+  source: https://icorruptrecords.bandcamp.com/album/sage-i
+  with_links: []
+live:
+- title: LOCKTENDER - New Friends Fest 2022
+  url: https://www.youtube.com/watch?v=hJZv94lGKEc
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2022
+  seconds: 1996
+  views: 589
+  embed:
+    type: youtube
+    video: hJZv94lGKEc
+- title: Locktender @ Gold Sounds, Brooklyn, 5/26/24
+  url: https://www.youtube.com/watch?v=S4nHxcoGhiU
+  channel: lengthyskysleeps
+  kind: full_set
+  year: 2024
+  seconds: 2102
+  views: 130
+  embed:
+    type: youtube
+    video: S4nHxcoGhiU
+- title: LOCKTENDER - Full Set (Live) - 6/8/2026 - X-Ray Arcade - Milwaukee, WI
+  url: https://www.youtube.com/watch?v=9urOsWeRIH8
+  channel: Aaron Miller (WI)
+  kind: full_set
+  year: 2026
+  seconds: 2085
+  views: 31
+  embed:
+    type: youtube
+    video: 9urOsWeRIH8
+- title: LOCKTENDER full set 6/6/26 @ Atomic Bowl, Indianapolis
+  url: https://www.youtube.com/watch?v=k7K8xzgYIwY
+  channel: elle 2.0
+  kind: full_set
+  year: 2026
+  seconds: 1653
+  views: 8
+  embed:
+    type: youtube
+    video: k7K8xzgYIwY
+- title: LOCKTENDER 2 The Piazza (live in Kalamazoo, March 2, 2014)
+  url: https://www.youtube.com/watch?v=nAu1C85nFnQ
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2014
+  seconds: 266
+  views: 203
+  embed:
+    type: youtube
+    video: nAu1C85nFnQ
+- title: LOCKTENDER - live at Zegema Beach Records Fest Mid-West (Chicago 2022)
+  url: https://www.youtube.com/watch?v=daNWAYy0PZM
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2022
+  seconds: 227
+  views: 156
+  embed:
+    type: youtube
+    video: daNWAYy0PZM
+members:
+- name: Andrew
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jason
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Frank
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Brok
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Locktender
+- label: Discogs
+  url: https://www.discogs.com/artist/2779578-Locktender
+- label: Bandcamp
+  url: https://locktender.bandcamp.com

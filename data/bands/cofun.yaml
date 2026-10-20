@@ -1,0 +1,150 @@
+name: cofun
+slug: cofun
+aka:
+- Cofun
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Japan
+country_code: JP
+city: Osaka
+region: null
+geo:
+  lat: 34.6938
+  lon: 135.5011
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 汽水域 -kisuiiki (2015)'
+periods: null
+description: Cofun is a 3-piece screamo/punk/post-hardcore band from Osaka, Japan, active since 2011.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3130397-Cofun
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a1a509c424e76b0daa9869971b2563f5.jpg
+  width: 828
+  height: 616
+  page: https://www.last.fm/music/cofun
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cofun.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2147667217_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cofun.bandcamp.com/album/5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 40962600
+      track: 151526642
+  source: https://cofun.bandcamp.com/album/5-way-split
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - From Ten To Nine
+  cover:
+    url: https://i.discogs.com/ahuUW78MmzD1xJJ1JS0w9EexnJrwkDM-xhol628KYZo/rs:fit/g:sm/q:90/h:600/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3ODc4/ODItMTQ3MjY2MTQ5/MC0xMzM3LmpwZWc.jpeg
+    width: 493
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/7787882-Cofun-x-From-Ten-To-Nine-Split
+  with_links:
+  - name: From Ten To Nine
+    slug: null
+- title: 4songs
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0708507657_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cofun.bandcamp.com/album/4songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1123716218
+      track: 1865111575
+  source: https://cofun.bandcamp.com/album/4songs
+  with_links: []
+- title: 汽水域 -kisuiiki
+  type: split
+  year: 2015
+  with:
+  - インターホンピンポン
+  - tsubu
+  cover:
+    url: https://f4.bcbits.com/img/a3592580757_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cofun.bandcamp.com/album/kisuiiki
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1398477402
+      track: 527308678
+  source: https://cofun.bandcamp.com/album/kisuiiki
+  with_links:
+  - name: インターホンピンポン
+    slug: null
+  - name: tsubu
+    slug: null
+live:
+- title: cofun - the long excuse / a cup of sea / trains don't bring a spring breeze (live at Namba Bears)
+  url: https://www.youtube.com/watch?v=wxzUOD_Vbps
+  channel: cofun
+  kind: full_set
+  year: 2026
+  seconds: 777
+  views: 825
+  embed:
+    type: youtube
+    video: wxzUOD_Vbps
+members:
+- name: Hiroto
+  id: discogs:13288938
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ryoma
+  id: discogs:13288941
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Shun
+  id: discogs:13288944
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/cofun
+- label: Discogs
+  url: https://www.discogs.com/artist/3130397-Cofun
+- label: Bandcamp
+  url: https://cofun.bandcamp.com

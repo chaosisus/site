@@ -1,0 +1,157 @@
+name: dim
+slug: dim
+aka:
+- DIM
+genres:
+- screamo
+tags:
+- emo
+country: Georgia
+country_code: GE
+city: null
+region: Georgia
+geo: null
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2018
+  - null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0031502420_10.jpg
+  width: 800
+  height: 1200
+  page: https://dimscreamo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dimscreamo.bandcamp.com
+releases:
+- title: it feels like home
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0674243992_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/it-feels-like-home
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3506977297
+      track: 226698445
+  source: https://nofuneralsound.bandcamp.com/album/it-feels-like-home
+  with_links: []
+- title: to realize its own, the earth
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0937571162_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/to-realize-its-own-the-earth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3994477824
+      track: 3549441662
+  source: https://nofuneralsound.bandcamp.com/album/to-realize-its-own-the-earth
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - catalyst
+  cover:
+    url: https://f4.bcbits.com/img/a3536229443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dimscreamo.bandcamp.com/album/dim-catalyst-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2519084711
+      track: 992736988
+  source: https://dimscreamo.bandcamp.com/album/dim-catalyst-split
+  with_links:
+  - name: catalyst
+    slug: catalyst
+- title: planted in the soil
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1694059636_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/planted-in-the-soil
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 929967174
+      track: 2637556062
+  source: https://nofuneralsound.bandcamp.com/album/planted-in-the-soil
+  with_links: []
+live:
+- title: '[hate5six] dim - August 13, 2024'
+  url: https://www.youtube.com/watch?v=ayw_56ztM8s
+  channel: hate5six
+  kind: full_set
+  year: 2024
+  seconds: 1246
+  views: 1148
+  embed:
+    type: youtube
+    video: ayw_56ztM8s
+- title: dim live @ the wvrmhole 5/6/23
+  url: https://www.youtube.com/watch?v=aFZ3LlBXpRA
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1387
+  views: 1303
+  embed:
+    type: youtube
+    video: aFZ3LlBXpRA
+- title: dim live @ buvez 5/11/23
+  url: https://www.youtube.com/watch?v=lpEDXELgnKo
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1382
+  views: 957
+  embed:
+    type: youtube
+    video: lpEDXELgnKo
+members:
+- name: brian
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: colin
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/9c0c7bba-effa-4f02-a73a-e48eeb4d54e4
+- label: Bandcamp
+  url: https://dimscreamo.bandcamp.com

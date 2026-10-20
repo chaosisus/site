@@ -1,0 +1,204 @@
+name: The Last Forty Seconds
+slug: the-last-forty-seconds
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Northampton
+region: Massachusetts
+geo:
+  lat: 42.3251
+  lon: -72.6412
+formed: 1999
+formed_basis: source
+ended: 2001
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2001
+description: The Last Forty Seconds was a soulful, moody hardcore band that exsisted for only a short time in 1999/early 2000s, whose extremely emotive songs stood out due to the unique vocals of singer Andy Maddox. They sounded like a cross between Orchid and Portraits of Past. The Last Forty Seconds broke up, but not before releasing a 12" and 7" split with Sundowner both on Ape Must Not Kill Ape records.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Last+Forty+Seconds/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ae7d55344f1749d9c61b6f58027343d6.jpg
+  width: 451
+  height: 392
+  page: https://www.last.fm/music/The+Last+Forty+Seconds/+images/ae7d55344f1749d9c61b6f58027343d6
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2034850-The-Last-Forty-Seconds
+releases:
+- title: The Internet Killed...
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/4Fx5wLeD13_9wJrrgqcgnXdNbWuCzk4gxHes21OZ6GU/rs:fit/g:sm/q:90/h:364/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MDM3/NTctMTY3NDY0NzI3/NC0xNTI0LmpwZWc.jpeg
+    width: 600
+    height: 364
+  listen:
+    url: https://www.youtube.com/watch?v=rzOlgzFy0Ek
+    platform: youtube
+    embed:
+      type: youtube
+      video: rzOlgzFy0Ek
+  source: https://www.discogs.com/release/4903757-The-Last-Forty-Seconds-The-Chase-The-Internet-Killed
+  with_links: []
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - A Trillion Barnacle Lapse
+  cover:
+    url: https://i.discogs.com/qz0juGgUA_6KOeFisLCtC3q1EZ3GOlUrp0bDbklW-uo/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzYz/MjAtMTU5OTU3ODEy/NC00NDU0LmpwZWc.jpeg
+    width: 595
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=2JFSfyHBmUU
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2JFSfyHBmUU
+  source: https://www.discogs.com/master/1110735-The-Last-Forty-Seconds-A-Trillion-Barnicle-Lapse-The-Last-Forty-Seconds-A-Trillion-Barnacle-Lapse
+  with_links:
+  - name: A Trillion Barnacle Lapse
+    slug: a-trillion-barnacle-lapse
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Sundowner
+  cover:
+    url: https://i.discogs.com/bT0Kpbajv5cz57YiQUh8bCWDHaVTNA564jAdekyg2gk/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzYy/ODgtMTQ2OTkwMjAz/NC01OTE4LmpwZWc.jpeg
+    width: 586
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=JNf4r6V2MS0
+    platform: youtube
+    embed:
+      type: youtube
+      video: JNf4r6V2MS0
+  source: https://www.discogs.com/master/764202-The-Last-Forty-Seconds-Sundowner-4-The-Last-Forty-Seconds-Sundowner
+  with_links:
+  - name: Sundowner
+    slug: null
+live:
+- title: The Last Forty Seconds - Wayward Council - Gainesville, FL - December 2000
+  url: https://www.youtube.com/watch?v=1VvqJQK2r2Q
+  channel: Badorties
+  kind: full_set
+  year: 2000
+  seconds: 974
+  views: 290
+  embed:
+    type: youtube
+    video: 1VvqJQK2r2Q
+members:
+- name: Andy Maddox
+  id: discogs:496924
+  status: current
+  roles:
+  - bass
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Her Breath on Glass
+    slug: her-breath-on-glass
+  - name: The Saddest Landscape
+    slug: null
+  - name: mute.
+    slug: null
+- name: Stephen Pierce
+  id: discogs:1332029
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: Montcalm
+    slug: montcalm
+  - name: Aerosols
+    slug: null
+  - name: Kindling
+    slug: null
+  - name: Gold Dust
+    slug: null
+- name: Andy Skelly
+  id: discogs:1332032
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: Wolves
+    slug: wolves
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Landing
+    slug: null
+  - name: Dweller On The Threshold
+    slug: null
+  - name: Kindling
+    slug: null
+- name: Tim Glowick
+  id: discogs:2299416
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: AJ Barillaro
+  id: discogs:1601202
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Anton Bordman
+    slug: null
+  - name: Lorna Doom
+    slug: null
+- name: Jarrod Thompson
+  id: discogs:4726477
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Ampere
+  slug: ampere
+  via:
+  - Stephen Pierce
+  - Andy Skelly
+- name: Her Breath on Glass
+  slug: her-breath-on-glass
+  via:
+  - Andy Maddox
+- name: Montcalm
+  slug: montcalm
+  via:
+  - Stephen Pierce
+- name: Ritual Mess
+  slug: ritual-mess
+  via:
+  - Andy Skelly
+- name: Wolves
+  slug: wolves
+  via:
+  - Andy Skelly
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Last+Forty+Seconds
+- label: Discogs
+  url: https://www.discogs.com/artist/2034850-The-Last-Forty-Seconds

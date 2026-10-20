@@ -1,0 +1,195 @@
+name: Kodan Armada
+slug: kodan-armada
+aka:
+- KODAN ARMADA
+- The Kodan Armada
+- the Kodan Armada
+- the kodan armada
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Louisville
+region: Kentucky
+geo:
+  lat: 38.2542
+  lon: -85.7594
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2004)'
+periods: null
+description: The Kodan Armada was formed in Louisville, Kentucky in 2000 by Dan Davis. they have been signed to Magic Bullet Records and Brightskull Records (Louisville, formally "thrown brick"). This screamo / post-hardcore band dominated the local scene for five years before disbanding.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Kodan+Armada/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0025705239_10.jpg
+  width: 1072
+  height: 858
+  page: https://kodanarmada.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kodanarmada.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Montcalm
+  cover:
+    url: https://i.discogs.com/6CrMbTlQbLDttgGrA6YSb7czoelguFzIUD-z-lcmrio/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDkx/OTQtMTU0MTEzNDY3/My00MzI1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=6wc9-DaqFlQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6wc9-DaqFlQ
+  source: https://www.discogs.com/master/911573-Kodan-Armada-Montcalm-A-Split-7
+  with_links:
+  - name: Montcalm
+    slug: montcalm
+- title: Ohio Killed the Grey Ghost
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/a39fbc80-0612-49f8-a07a-144bf364dc1c/29908777082-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=83fxJg-w1Jw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 83fxJg-w1Jw
+  source: https://musicbrainz.org/release-group/0b38d877-923b-346a-b9a4-d4f33603b452
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Pretty Faces
+  cover:
+    url: https://coverartarchive.org/release/fb89f9c0-168e-407b-adf9-cd30dd0226a5/41947391177-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=BkbuyyX2Y6g
+    platform: youtube
+    embed:
+      type: youtube
+      video: BkbuyyX2Y6g
+  source: https://musicbrainz.org/release-group/590ba139-9322-4d87-8ce6-5e5daa2afaf0
+  with_links:
+  - name: Pretty Faces
+    slug: null
+- title: Mourning Against / Iwishididnthatemyself.com
+  type: split
+  year: 2004
+  with:
+  - What's Yr Damage?
+  cover:
+    url: https://coverartarchive.org/release/581db32a-3ea2-411c-9fe5-7577f4840ae1/41947377597-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=c4GboftWq10
+    platform: youtube
+    embed:
+      type: youtube
+      video: c4GboftWq10
+  source: https://musicbrainz.org/release-group/2ca0c93e-ff9d-4424-83a4-04fa56cfe7a1
+  with_links:
+  - name: What's Yr Damage?
+    slug: null
+live:
+- title: The Kodan Armada @ Aslan's How 10/20/2002
+  url: https://www.youtube.com/watch?v=-BxufJCG1HY
+  channel: Never Nervous
+  kind: full_set
+  year: 2002
+  seconds: 1483
+  views: 2862
+  embed:
+    type: youtube
+    video: -BxufJCG1HY
+members:
+- name: Ryan Swigart
+  id: discogs:1411297
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: null
+  also:
+  - name: Heartwarmer
+    slug: null
+- name: Adam Rains
+  id: discogs:2127364
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: In Tongues
+    slug: null
+  - name: Prideswallower
+    slug: null
+- name: Cory Popp
+  id: discogs:2127365
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: In Tongues
+    slug: null
+- name: Brent Woosley
+  id: discogs:2371104
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dan Davis
+  id: discogs:2713447
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Bad Secrets
+    slug: null
+  - name: Tropical Trash
+    slug: null
+  - name: Equipment Pointed Ankh
+    slug: null
+- name: Shawn Maguire
+  id: discogs:4005358
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Wurmkraut
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3d1d02cc-250d-4c11-9ada-af967576a290
+- label: Last.fm
+  url: https://www.last.fm/music/The+Kodan+Armada
+- label: Discogs
+  url: https://www.discogs.com/artist/1007184-Kodan-Armada
+- label: Bandcamp
+  url: https://kodanarmada.bandcamp.com

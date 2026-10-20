@@ -1,0 +1,75 @@
+name: Moon Pillow
+slug: moon-pillow
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: Skramz-y banjo stuff from Burbank, CA / Now called For You, Always For You.
+description_source:
+  label: Bandcamp
+  url: https://moonpillow.bandcamp.com
+photo:
+  url: https://i.discogs.com/GTr7xhKhvSKxNe9nzk54_JonN0MCLZgXA4nSDuVU1ic/rs:fit/g:sm/q:90/h:600/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcxMzQ2/NzItMTY5MDgzMzkz/MS00MzM0LnBuZw.jpeg
+  width: 420
+  height: 599
+  page: https://www.discogs.com/artist/7134672-Moon-Pillow
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://moonpillow.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Chloe Defector
+  cover:
+    url: https://f4.bcbits.com/img/a4199159029_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moonpillow.bandcamp.com/album/moon-pillow-chloe-defector-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1689491765
+      track: 3098086078
+  source: https://moonpillow.bandcamp.com/album/moon-pillow-chloe-defector-split
+  with_links:
+  - name: Chloe Defector
+    slug: null
+live:
+- title: Coping With Dystopia 12/4/20 - MOON PILLOW
+  url: https://www.youtube.com/watch?v=DvC0C-JUm-M
+  channel: Moon Pillow
+  kind: full_set
+  year: 2020
+  seconds: 1810
+  views: 189
+  embed:
+    type: youtube
+    video: DvC0C-JUm-M
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Moon+Pillow
+- label: Discogs
+  url: https://www.discogs.com/artist/7134672-Moon-Pillow
+- label: Bandcamp
+  url: https://moonpillow.bandcamp.com

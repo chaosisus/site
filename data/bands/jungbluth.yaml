@@ -1,0 +1,201 @@
+name: Jungbluth
+slug: jungbluth
+aka:
+- JUNGBLUTH
+genres:
+- screamo
+tags:
+- crust
+- post-hardcore
+country: Germany
+country_code: DE
+city: Münster
+region: null
+geo:
+  lat: 51.9624
+  lon: 7.6257
+formed: 2012
+formed_basis: source
+ended: 2017
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2017
+description: Jungbluth is a political three-piece neocrust / screamo band from Münster, Germany who was formed during Alpinist hitaus in September 2012. They are named after Karl Jungbluth, a German communist and antifascist resistance fighter during World War Two.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Jungbluth/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0000800538_10.jpg
+  width: 500
+  height: 351
+  page: https://jungbluth.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://jungbluth.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3694638537_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jungbluth.bandcamp.com/album/s-t-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4263641917
+      track: 2673224205
+  source: https://jungbluth.bandcamp.com/album/s-t-tape
+  with_links: []
+- title: part ache
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4215993817_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vendetta-records.bandcamp.com/album/part-ache
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1382928344
+      track: 2824740316
+  source: https://vendetta-records.bandcamp.com/album/part-ache
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Callow
+  cover:
+    url: https://f4.bcbits.com/img/a0348654203_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jungbluth.bandcamp.com/album/split-w-callow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1502740764
+  source: https://jungbluth.bandcamp.com/album/split-w-callow
+  with_links:
+  - name: Callow
+    slug: callow
+- title: Lovecult
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0166278871_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jungbluth.bandcamp.com/album/lovecult
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 883721337
+      track: 3644657676
+  source: https://jungbluth.bandcamp.com/album/lovecult
+  with_links: []
+live:
+- title: Jungbluth @ Moscow 2013/08/14
+  url: https://www.youtube.com/watch?v=khAIEqfSr0I
+  channel: Nervous Video
+  kind: full_set
+  year: 2013
+  seconds: 1202
+  views: 10217
+  embed:
+    type: youtube
+    video: khAIEqfSr0I
+- title: JUNGBLUTH live at The Acheron, Aug. 15th, 2014 (FULL SET)
+  url: https://www.youtube.com/watch?v=qmmaOM-uqbY
+  channel: Max Volume Silence
+  kind: full_set
+  year: 2014
+  seconds: 1230
+  views: 4629
+  embed:
+    type: youtube
+    video: qmmaOM-uqbY
+- title: Jungbluth (live in Weimar 2014)
+  url: https://www.youtube.com/watch?v=mjLbuu6Mx0o
+  channel: Aclys
+  kind: full_set
+  year: 2014
+  seconds: 1990
+  views: 313
+  embed:
+    type: youtube
+    video: mjLbuu6Mx0o
+- title: Jungbluth (live in Gera 2015)
+  url: https://www.youtube.com/watch?v=UTwf3LmG1So
+  channel: Aclys
+  kind: full_set
+  year: 2015
+  seconds: 1692
+  views: 112
+  embed:
+    type: youtube
+    video: UTwf3LmG1So
+members:
+- name: Hendrik
+  id: discogs:1993331
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Alpinist
+    slug: null
+  - name: Erfurt70
+    slug: null
+  - name: Criminal Body
+    slug: null
+  - name: Welt Im Dunkel
+    slug: null
+- name: Julian
+  id: discogs:1993332
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Alpinist
+    slug: null
+  - name: Erfurt70
+    slug: null
+  - name: Criminal Body
+    slug: null
+  - name: Welt Im Dunkel
+    slug: null
+- name: Flow
+  id: discogs:3209270
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Alpinist
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/6f581d73-56a3-4e5d-a241-9597a3a7e697
+- label: Last.fm
+  url: https://www.last.fm/music/Jungbluth
+- label: Discogs
+  url: https://www.discogs.com/artist/3021916-Jungbluth
+- label: Bandcamp
+  url: https://jungbluth.bandcamp.com

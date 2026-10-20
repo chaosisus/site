@@ -1,0 +1,106 @@
+name: Yo Sbraito
+slug: yo-sbraito
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Ancona
+region: null
+geo:
+  lat: 43.6072
+  lon: 13.5103
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2018)'
+periods: null
+description: yo sbraito is a screamo punk hc band from ancona italy.
+description_source:
+  label: Bandcamp
+  url: https://yosbraito.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/300cb1970cbe4fa59feca037f5d2d433.jpg
+  width: 1360
+  height: 2048
+  page: https://www.last.fm/music/Yo+Sbraito
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://yosbraito.bandcamp.com
+releases:
+- title: Abbiamo Tutti Perso
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1759912490_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yosbraito.bandcamp.com/album/abbiamo-tutti-perso
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 30707060
+      track: 2733850011
+  source: https://yosbraito.bandcamp.com/album/abbiamo-tutti-perso
+  with_links: []
+- title: Secondo Aspettative Altre
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0948262553_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://5feetunderrecords.bandcamp.com/album/secondo-aspettative-altre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1847281374
+      track: 2876256699
+  source: https://5feetunderrecords.bandcamp.com/album/secondo-aspettative-altre
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - MASSA NERA
+  - Thisismenotthinkingofyou
+  - EF'IL
+  cover:
+    url: https://f4.bcbits.com/img/a0934013264_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adornorecords.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3349357762
+      track: 1459838883
+  source: https://adornorecords.bandcamp.com/album/4-way-split
+  with_links:
+  - name: MASSA NERA
+    slug: massa-nera
+  - name: Thisismenotthinkingofyou
+    slug: thisismenotthinkingofyou
+  - name: EF'IL
+    slug: ef-il
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Yo+Sbraito
+- label: Discogs
+  url: https://www.discogs.com/artist/4421801-Yo-Sbraito
+- label: Bandcamp
+  url: https://yosbraito.bandcamp.com

@@ -1,0 +1,56 @@
+name: Pocket Angel
+slug: pocket-angel
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Denver
+region: Colorado
+geo:
+  lat: 39.7392
+  lon: -104.9847
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0037791750_10.jpg
+  width: 1200
+  height: 900
+  page: https://pocketangel.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://pocketangel.bandcamp.com
+releases:
+- title: Angel In the Making
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3746450502_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pocketangel.bandcamp.com/album/angel-in-the-making
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 674802961
+      track: 262965305
+  source: https://pocketangel.bandcamp.com/album/angel-in-the-making
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Pocket+Angel
+- label: Bandcamp
+  url: https://pocketangel.bandcamp.com

@@ -1,0 +1,274 @@
+name: Innards
+slug: innards
+aka:
+- innards
+genres:
+- screamo
+tags:
+- emo
+- mathy
+country: United States
+country_code: US
+city: Fort Worth
+region: Texas
+geo:
+  lat: 32.7254
+  lon: -97.3208
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: Fort Worth, Texas band.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2453039-Innards
+photo:
+  url: https://i.discogs.com/_v7o9PjLGU1eg6CxAttW9GYKYDtePWEv5tsH7-4xEqY/rs:fit/g:sm/q:90/h:338/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0NTMw/MzktMTM1NjA1NTkz/MS0yOTgxLmpwZWc.jpeg
+  width: 500
+  height: 338
+  page: https://www.discogs.com/artist/2453039-Innards
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://innards.bandcamp.com
+releases:
+- title: Cool Out, Mthrfkr
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/Y0JzS1JJ-sjP3OXPuw5mduL3DJ5crMDT7UXAm95dp-8/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjA4/MjctMTMzMTI1Njcz/OC5qcGVn.jpeg
+    width: 350
+    height: 350
+  listen:
+    url: https://www.youtube.com/watch?v=-kHesbeod0A
+    platform: youtube
+    embed:
+      type: youtube
+      video: -kHesbeod0A
+  source: https://www.discogs.com/release/3460827-Innards-Cool-Out-Mthrfkr
+  with_links: []
+- title: No Scum Allowed
+  type: split
+  year: 2011
+  with:
+  - Two Knights
+  cover:
+    url: https://i.discogs.com/9BaHjIXig0gBHtvLTyYGfIHqCn_j9toavBzQKUqMsCY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjA4/MTQtMTQzODcxOTk4/Ni04MDExLnBuZw.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=mOWYYvcDQhk
+    platform: youtube
+    embed:
+      type: youtube
+      video: mOWYYvcDQhk
+  source: https://www.discogs.com/release/3460814-Innards-Two-Knights-No-Scum-Allowed
+  with_links:
+  - name: Two Knights
+    slug: null
+- title: Tour 2011
+  type: split
+  year: 2011
+  with:
+  - Completely Fucked
+  cover:
+    url: https://i.discogs.com/5R3zhaM3blUSM1aDGC-MB643QhzYd9QGDof4jBS2ujU/rs:fit/g:sm/q:90/h:480/w:339/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MDAx/MDAtMTM3ODg3Mzcy/My0xMjE1LmpwZWc.jpeg
+    width: 339
+    height: 480
+  listen: null
+  source: https://www.discogs.com/release/4900100-Completely-Fucked-Innards-Tour-2011-Tape
+  with_links:
+  - name: Completely Fucked
+    slug: null
+- title: Tracing
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/Lhel7cBWXsW09jfIo9JTAoAWqNaa6cpdDnh7qKc79ro/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTk4/ODctMTMxODQ5ODky/MC5qcGVn.jpeg
+    width: 350
+    height: 350
+  listen:
+    url: https://www.youtube.com/watch?v=iJHW7QUf3RY
+    platform: youtube
+    embed:
+      type: youtube
+      video: iJHW7QUf3RY
+  source: https://www.discogs.com/master/1514141-Innards-Tracing
+  with_links: []
+- title: '4247'
+  type: split
+  year: 2012
+  with:
+  - мища
+  cover:
+    url: https://i.discogs.com/Ce_-0YRwp--20ZfqyKcdLrt0f_QLCQ3tTEZSitn13VU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODY1/NzAtMTMzNjMzNDkw/MS5qcGVn.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=_r1oXcSBcg4
+    platform: youtube
+    embed:
+      type: youtube
+      video: _r1oXcSBcg4
+  source: https://www.discogs.com/release/3586570-мища-Innards-4247
+  with_links:
+  - name: мища
+    slug: null
+- title: I've Lost Everything
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3129115562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://countyourluckystars.bandcamp.com/album/ive-lost-everything
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1708802969
+      track: 2260766673
+  source: https://countyourluckystars.bandcamp.com/album/ive-lost-everything
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - The Reptilian
+  cover:
+    url: https://i.discogs.com/soOzPkhnaTPl5uXkl2qnCWUozKcAl0tAJTFu3UYfghk/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjA4/MDQtMTQ5MDgzNDU0/Ni0xMjkxLmpwZWc.jpeg
+    width: 595
+    height: 600
+  listen: null
+  source: https://www.discogs.com/master/573967-Innards-The-Reptilian-Innards-The-Reptilian
+  with_links:
+  - name: The Reptilian
+    slug: null
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Adobe Homes
+  - The Reptilian
+  cover:
+    url: https://f4.bcbits.com/img/a2590472556_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thereptilianband.bandcamp.com/album/innards-the-reptilian-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1597908156
+      track: 1821586277
+  source: https://flannelgurl.bandcamp.com/album/split
+  with_links:
+  - name: Adobe Homes
+    slug: adobe-homes
+  - name: The Reptilian
+    slug: null
+- title: The Sound Of Young America
+  type: split
+  year: 2014
+  with:
+  - Calculator
+  - Capacities
+  - Itto
+  cover:
+    url: https://i.discogs.com/iLmzt2D8wfPNSZRTBJzJpsXw6FvALM09TmumjN_NDjI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MjAx/MjMtMTQwMzU4NjA0/MS01MDUyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=PLKF1BAqRMmXTN97V4Ob84-bYOjxIp8QSV
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: PLKF1BAqRMmXTN97V4Ob84-bYOjxIp8QSV
+  source: https://www.discogs.com/master/701501-Calculator-Innards-Capacities-Itto-2-The-Sound-Of-Young-America
+  with_links:
+  - name: Calculator
+    slug: null
+  - name: Capacities
+    slug: capacities
+  - name: Itto
+    slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - The Caution Children
+  cover:
+    url: https://f4.bcbits.com/img/a0976978235_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://communityrecords.bandcamp.com/album/innards-the-caution-children-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4205911086
+      track: 2704482996
+  source: https://www.discogs.com/master/1213587-Innards-The-Caution-Children-Innards-The-Caution-Children
+  with_links:
+  - name: The Caution Children
+    slug: null
+live:
+- title: Innards at Laughing Horse Books 1/4/12
+  url: https://www.youtube.com/watch?v=K22_StTj5NI
+  channel: Reid Stubblefield
+  kind: full_set
+  year: 2012
+  seconds: 926
+  views: 5125
+  embed:
+    type: youtube
+    video: K22_StTj5NI
+members:
+- name: Tommy Rabon
+  id: discogs:4810672
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Father Figure
+    slug: father-figure
+  - name: Children's Letters to God
+    slug: children-s-letters-to-god
+  - name: Joy Sores
+    slug: null
+  - name: Body Pressure
+    slug: null
+  - name: Exhalants
+    slug: null
+- name: Justin Cooley
+  id: discogs:8714239
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Leo Herrera
+  id: discogs:10177555
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Children's Letters to God
+  slug: children-s-letters-to-god
+  via:
+  - Tommy Rabon
+- name: Father Figure
+  slug: father-figure
+  via:
+  - Tommy Rabon
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2453039-Innards
+- label: Bandcamp
+  url: https://innards.bandcamp.com

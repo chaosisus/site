@@ -1,0 +1,165 @@
+name: Am I Dead Yet
+slug: am-i-dead-yet
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Belgium
+country_code: BE
+city: null
+region: null
+geo: null
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2007)'
+periods: null
+description: Belgian screamo/emoviolence band that existed for exactly one year (june 2005 until june 2006)
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1499329-Am-I-Dead-Yet
+photo:
+  url: https://i.discogs.com/IKLXZXn1fPwU8230FcmOnCOAZgpxH1jsrcV1yHs-OvQ/rs:fit/g:sm/q:90/h:500/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0OTkz/MjktMTMxMzk1MzU0/OS5qcGVn.jpeg
+  width: 495
+  height: 500
+  page: https://www.discogs.com/artist/1499329-Am-I-Dead-Yet
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1499329
+releases:
+- title: The Art Of Chaos
+  type: split
+  year: 2005
+  with:
+  - Utarid
+  cover:
+    url: https://i.discogs.com/_OJn2ZBtd4_Npjqa__-KpI0m76rn9qZF2Yv4vYuhSM0/rs:fit/g:sm/q:90/h:375/w:413/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjI2/NjEtMTMxMzk1NDY1/Ni5qcGVn.jpeg
+    width: 413
+    height: 375
+  listen:
+    url: https://www.youtube.com/watch?v=ednp2Eit6kw
+    platform: youtube
+    embed:
+      type: youtube
+      video: ednp2Eit6kw
+  source: https://www.discogs.com/release/3062661-Am-I-Dead-Yet-Utarid-The-Art-Of-Chaos
+  with_links:
+  - name: Utarid
+    slug: utarid
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Utarid
+  - The Mock Heroic
+  - A Fine Boat, That Coffin!
+  cover:
+    url: https://i.discogs.com/hl026Yg1s-W4YtAdmXNah_LhIbtIScNuBoH1lvvhYm0/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDk0/MTgtMTI4OTk1NzE0/OS5qcGVn.jpeg
+    width: 567
+    height: 567
+  listen:
+    url: https://www.youtube.com/watch?v=FLENMBmwtBI
+    platform: youtube
+    embed:
+      type: youtube
+      video: FLENMBmwtBI
+  source: https://musicbrainz.org/release-group/35463ea3-ebac-4d6d-b580-6a663e752359
+  with_links:
+  - name: Utarid
+    slug: utarid
+  - name: The Mock Heroic
+    slug: the-mock-heroic
+  - name: A Fine Boat, That Coffin!
+    slug: a-fine-boat-that-coffin
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Danse Macabre
+  cover:
+    url: https://i.discogs.com/IrRaE1c_hCk6KbC1mZ0LIyoo9pPw-i-mO8pGR5-sD50/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQ1/NzEtMTMwMzIxOTIy/NS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=23LZwUQG3Nk
+    platform: youtube
+    embed:
+      type: youtube
+      video: 23LZwUQG3Nk
+  source: https://www.discogs.com/master/828270-Danse-Macabre-9-Am-I-Dead-Yet-Split-7
+  with_links:
+  - name: Danse Macabre
+    slug: danse-macabre
+live:
+- title: Am I Dead Yet? [set 2] [@ Resistance Gallery; 03/08/2018]
+  url: https://www.youtube.com/watch?v=MFI189_TceM
+  channel: pedro montenegro
+  kind: full_set
+  year: 2018
+  seconds: 1603
+  views: 138
+  embed:
+    type: youtube
+    video: MFI189_TceM
+members:
+- name: Toon Flameng
+  id: discogs:1499326
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Thomas Hunter
+  id: discogs:1499330
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: The Mock Heroic
+    slug: the-mock-heroic
+  - name: Long Live
+    slug: null
+- name: Rik Peeters
+  id: discogs:1499327
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Millions of Them
+    slug: null
+  - name: Plague Town
+    slug: null
+  - name: Wasted Land
+    slug: null
+  - name: Nervous Mothers
+    slug: null
+  - name: Haunted Places
+    slug: null
+  - name: Permanent Debt
+    slug: null
+  - name: Parasite Circus
+    slug: null
+- name: Dave Verlinden
+  id: discogs:1499328
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: The Mock Heroic
+  slug: the-mock-heroic
+  via:
+  - Thomas Hunter
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a106a72f-614e-46a4-a3f0-8f252ea2cc6f
+- label: Discogs
+  url: https://www.discogs.com/artist/1499329-Am-I-Dead-Yet

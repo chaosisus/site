@@ -1,0 +1,189 @@
+name: Cassus
+slug: cassus
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Norwich
+region: null
+geo:
+  lat: 52.6278
+  lon: 1.2983
+formed: 2012
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2012
+  - null
+description: Cassus are a four-piece screamo band from Norwich, United Kingdom, formed in 2012.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cassus/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0033605984_10.jpg
+  width: 1200
+  height: 1200
+  page: https://cassus.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://cassus.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - I Don't Want To Know Why The Caged Bird Sings
+  cover:
+    url: https://f4.bcbits.com/img/a0735129551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cassus.bandcamp.com/album/cassus-i-dont-want-to-know-why-the-caged-bird-sings-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1576177411
+      track: 1135886931
+  source: https://cassus.bandcamp.com/album/cassus-i-dont-want-to-know-why-the-caged-bird-sings-split
+  with_links:
+  - name: I Don't Want To Know Why The Caged Bird Sings
+    slug: i-don-t-want-to-know-why-the-caged-bird-sings
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - ¡Silencio, Ahora, Silencio!
+  cover:
+    url: https://f4.bcbits.com/img/a1086749003_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cassus.bandcamp.com/album/cassus-silencio-ahora-silencio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3323330851
+      track: 4005612636
+  source: https://cassus.bandcamp.com/album/cassus-silencio-ahora-silencio
+  with_links:
+  - name: ¡Silencio, Ahora, Silencio!
+    slug: silencio-ahora-silencio
+- title: Separation Anxiety
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4032191344_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk118-cassus-separation-anxiety-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1732181459
+      track: 1252808863
+  source: https://dogknightsproductions.bandcamp.com/album/dk118-cassus-separation-anxiety-lp
+  with_links: []
+- title: Scalis Felden
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0824001003_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk188-cassus-scalis-felden-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2703864601
+      track: 2346137357
+  source: https://dogknightsproductions.bandcamp.com/album/dk188-cassus-scalis-felden-lp
+  with_links: []
+live:
+- title: CASSUS - full set (Cry Me A River Fest 2017)
+  url: https://www.youtube.com/watch?v=hmv6uiPkZwU
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2017
+  seconds: 1669
+  views: 4300
+  embed:
+    type: youtube
+    video: hmv6uiPkZwU
+- title: CASSUS - 1+2 (live at Cry Me A River Fest 2019)
+  url: https://www.youtube.com/watch?v=m9pwRi20qxI
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2019
+  seconds: 213
+  views: 423
+  embed:
+    type: youtube
+    video: m9pwRi20qxI
+members:
+- name: Alfie Adams
+  id: discogs:2116489
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Maths
+    slug: maths
+  - name: Other Half
+    slug: null
+- name: Nate Revell
+  id: discogs:5160389
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Kelvin Mace
+  id: discogs:5160390
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Tellus Effluentia
+    slug: null
+- name: Natty Peterkin
+  id: discogs:5160391
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Tellus Effluentia
+    slug: null
+- name: Sonny Patten
+  id: discogs:5160392
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Maths
+  slug: maths
+  via:
+  - Alfie Adams
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ddd9ef47-97b3-48fe-abf7-b514d20cd3a3
+- label: Discogs
+  url: https://www.discogs.com/artist/3043400-Cassus
+- label: Bandcamp
+  url: https://cassus.bandcamp.com

@@ -1,0 +1,64 @@
+name: Ixtab
+slug: ixtab
+aka:
+- ixtab
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: null
+region: Gunma
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/2OaKiCCosD0/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=2OaKiCCosD0
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ixtab-jnc.bandcamp.com
+releases:
+- title: 差出人不明のXX
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2047510113_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ixtab-jnc.bandcamp.com/album/xx
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1603019058
+  source: https://ixtab-jnc.bandcamp.com/album/xx
+  with_links: []
+live:
+- title: '[OST] IXTAB - APRIL 26, 2025'
+  url: https://www.youtube.com/watch?v=2OaKiCCosD0
+  channel: Okinawa Snuff Tapes
+  kind: full_set
+  year: 2025
+  seconds: 1171
+  views: 356
+  embed:
+    type: youtube
+    video: 2OaKiCCosD0
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ixtab-jnc.bandcamp.com

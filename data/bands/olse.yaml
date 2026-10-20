@@ -1,0 +1,230 @@
+name: Olše
+slug: olse
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2015
+formed_basis: source
+ended: 2019
+status: inactive
+status_basis: source
+periods:
+- - 2015
+  - 2019
+description: A four-piece screamo band from Saint-Petersburg, Russia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ol%C5%A1e/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b783550310f0ea8b5e1e59ebb4bd09cc.jpg
+  width: 960
+  height: 639
+  page: https://www.last.fm/music/Ol%C5%A1e
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://olshe.bandcamp.com
+releases:
+- title: Сети
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1125366775_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://drowningxpolarxbears.bandcamp.com/album/ep-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3939508154
+      track: 2925245914
+  source: https://drowningxpolarxbears.bandcamp.com/album/ep-2
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Факел
+  cover:
+    url: https://f4.bcbits.com/img/a0809103686_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://olshe.bandcamp.com/album/split-w
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3155192285
+      track: 959719492
+  source: https://olshe.bandcamp.com/album/split-w
+  with_links:
+  - name: Факел
+    slug: null
+live: []
+members:
+- name: Владислав Баранцев
+  id: mb:4cdd8a23-7de1-401b-acb4-cb45cd010b26
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+  - name: Veresk
+    slug: null
+- name: Вадим Чеповский
+  id: mb:555d8b8e-354c-4a51-b609-1914c3e64bc8
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+- name: Евгений Овчаренко
+  id: mb:44533384-a02e-4dd9-b53a-21f3b32e2a92
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+  - name: Vólan
+    slug: null
+  - name: Gendarme
+    slug: null
+- name: Валерий Тихомиров
+  id: mb:b07166ce-e699-4b61-bf36-ec04a3a78624
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+connected:
+- name: Marschak
+  slug: marschak
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+- name: Pro'Spect
+  slug: pro-spect
+  via:
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+  - Дмитрий Тащилин
+  - Александр Вершинин
+- name: Diving Into The Wall
+  slug: diving-into-the-wall
+  via:
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+  - Михаил Сердюков
+- name: Every Time She Lied
+  slug: every-time-she-lied
+  via:
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+  - Имам Шахбанов
+- name: SHOT TWICE
+  slug: shot-twice
+  via:
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+  - Роман Саенко
+- name: Tarkovsky
+  slug: tarkovsky
+  via:
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+  - Прощальный релиз группы
+- name: The Bride of Changes
+  slug: the-bride-of-changes
+  via:
+  - Вадим Брайдов
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/83f4f7ad-d20d-400d-ac5d-b926e0ad22a1
+- label: Last.fm
+  url: https://www.last.fm/music/Ol%C5%A1e
+- label: Discogs
+  url: https://www.discogs.com/artist/5147384-Olše
+- label: Bandcamp
+  url: https://olshe.bandcamp.com

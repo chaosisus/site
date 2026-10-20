@@ -1,0 +1,91 @@
+name: Cabinet
+slug: cabinet
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: New Zealand
+country_code: NZ
+city: Auckland
+region: null
+geo:
+  lat: -36.8485
+  lon: 174.7635
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: New Zealand screamo
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/89d87127-43e2-43f7-9378-a4bfe9654df6
+photo:
+  url: https://f4.bcbits.com/img/0042783502_10.jpg
+  width: 1200
+  height: 957
+  page: https://cabinetband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://cabinetband.bandcamp.com
+releases:
+- title: Debut
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1139564805_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cabinetband.bandcamp.com/album/debut
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4005168676
+      track: 3204354024
+  source: https://cabinetband.bandcamp.com/album/debut
+  with_links: []
+live: []
+members:
+- name: Ari Cornwell
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Cian Ross
+  id: null
+  status: current
+  roles:
+  - bass
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Hugo Simpson
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Alex Tyrrell
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/89d87127-43e2-43f7-9378-a4bfe9654df6
+- label: Bandcamp
+  url: https://cabinetband.bandcamp.com

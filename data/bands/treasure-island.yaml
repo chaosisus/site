@@ -1,0 +1,87 @@
+name: Treasure Island
+slug: treasure-island
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Hayward
+region: California
+geo:
+  lat: 37.6688
+  lon: -122.0808
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Set Sail (2023)'
+periods: null
+description: A screamo band from Hayward, California.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Treasure+Island/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0032551587_0.jpg
+  width: 1278
+  height: 718
+  page: https://treasureisland777.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://treasureisland777.bandcamp.com
+releases:
+- title: Set Sail
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2495035085_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://treasureisland777.bandcamp.com/album/set-sail
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2064964828
+      track: 4017274828
+  source: https://treasureisland777.bandcamp.com/album/set-sail
+  with_links: []
+live: []
+members:
+- name: Diego Lucero
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Aella Ney
+  id: null
+  status: current
+  roles:
+  - keyboards
+  years: null
+  also: []
+- name: Phoenix Roberts
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Asher Lockwood
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://treasureisland777.bandcamp.com

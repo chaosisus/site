@@ -1,0 +1,239 @@
+name: Lagrimas
+slug: lagrimas
+aka:
+- Lágrimas
+- lagrimas
+genres:
+- screamo
+tags:
+- crust
+- emo
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2019
+  - null
+description: Lagrimas is a DIY Melodic Crust/Screamo band from Watts, California (around the South Central area in LA county). Formed in 2019, they have developed a dark, lofi, and ambient sound while energetic and giving the audience a punch in their sound. They have released 5 EPs, an LP, Life Of Destruction, and a Single, ECSD, along with an LP split with Habak. Their signature sound includes a blend of melodic crust punk, screamo, and post-rock.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lagrimas/+wiki
+photo:
+  url: https://i.discogs.com/tblcXBCoi18QvumTls_ABO6L7rzQbnpdIuSuRFegr5s/rs:fit/g:sm/q:90/h:600/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk2NDgx/MjctMTcwNTAyNDk5/Mi0zMjI3LmpwZWc.jpeg
+  width: 576
+  height: 599
+  page: https://www.discogs.com/artist/9648127-Lagrimas-3
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://lagrimascrust.bandcamp.com
+releases:
+- title: lagrimas
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1111265625_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lagrimascrust.bandcamp.com/album/lagrimas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3843302261
+      track: 2345389857
+  source: https://lagrimascrust.bandcamp.com/album/lagrimas
+  with_links: []
+- title: its hard for me to accept this
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3512014940_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lagrimascrust.bandcamp.com/album/its-hard-for-me-to-accept-this
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1428171166
+      track: 3662615974
+  source: https://lagrimascrust.bandcamp.com/album/its-hard-for-me-to-accept-this
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Habak
+  cover:
+    url: https://f4.bcbits.com/img/a1308809662_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lagrimascrust.bandcamp.com/album/lagrimas-habak
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2884036345
+      track: 1327417537
+  source: https://lagrimascrust.bandcamp.com/album/lagrimas-habak
+  with_links:
+  - name: Habak
+    slug: habak
+- title: A Life Of Destruction
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3381606233_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lagrimascrust.bandcamp.com/album/a-life-of-destruction
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 529436878
+      track: 3895799564
+  source: https://lagrimascrust.bandcamp.com/album/a-life-of-destruction
+  with_links: []
+- title: im not strong enough for this
+  type: split
+  year: 2025
+  with:
+  - Habak
+  cover:
+    url: https://f4.bcbits.com/img/a0364486154_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lagrimascrust.bandcamp.com/album/im-not-strong-enough-for-this
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3290106652
+      track: 1474721587
+  source: https://lagrimascrust.bandcamp.com/album/im-not-strong-enough-for-this
+  with_links:
+  - name: Habak
+    slug: habak
+- title: like when i was a kid
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3987346509_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lagrimascrust.bandcamp.com/album/like-when-i-was-a-kid
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3729197991
+      track: 2376364884
+  source: https://lagrimascrust.bandcamp.com/album/like-when-i-was-a-kid
+  with_links: []
+live:
+- title: Lagrimas on Audiotree Live (Full Session)
+  url: https://www.youtube.com/watch?v=InQUZXwy5eQ
+  channel: Audiotree
+  kind: session
+  year: 2025
+  seconds: 1656
+  views: 65730
+  embed:
+    type: youtube
+    video: InQUZXwy5eQ
+- title: lagrimas live @ los angeles public library *cypress park branch* 12/16/23
+  url: https://www.youtube.com/watch?v=ZjAFmDNPUyg
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1626
+  views: 30111
+  embed:
+    type: youtube
+    video: ZjAFmDNPUyg
+- title: (197 Media) Lagrimas - 04/27/2023
+  url: https://www.youtube.com/watch?v=KAwfj4mwD14
+  channel: 197 Media
+  kind: full_set
+  year: 2023
+  seconds: 1400
+  views: 10749
+  embed:
+    type: youtube
+    video: KAwfj4mwD14
+- title: Lagrimas Live at El Rey theatre in Los Angeles california 07/19/2024
+  url: https://www.youtube.com/watch?v=x3YcFWkJ0-Y
+  channel: Hola Soy Keto
+  kind: full_set
+  year: 2024
+  seconds: 3173
+  views: 4278
+  embed:
+    type: youtube
+    video: x3YcFWkJ0-Y
+- title: Lagrimas - Death to All Oppressors | Audiotree Live
+  url: https://www.youtube.com/watch?v=8_gb6zOHoZ4
+  channel: Audiotree
+  kind: live_song
+  year: 2025
+  seconds: 156
+  views: 1810730
+  embed:
+    type: youtube
+    video: 8_gb6zOHoZ4
+members:
+- name: Carlos Calderon
+  id: discogs:6415208
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Wilfredo Orantes
+  id: discogs:16981234
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: José Guzman
+  id: discogs:16981237
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Arturo Samano
+  id: discogs:16981240
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/28316f46-a473-4609-bbfe-115c25e75e09
+- label: Discogs
+  url: https://www.discogs.com/artist/9648127-Lagrimas-3
+- label: Bandcamp
+  url: https://lagrimascrust.bandcamp.com

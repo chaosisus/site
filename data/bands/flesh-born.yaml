@@ -1,0 +1,321 @@
+name: Flesh Born
+slug: flesh-born
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Denton
+region: Texas
+geo:
+  lat: 33.2148
+  lon: -97.1331
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Faces of The Moving Year (2017)'
+periods: null
+description: Screamo/Emoviolence band from Denton, Texas.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3857717-Flesh-Born
+photo:
+  url: https://f4.bcbits.com/img/0044786063_10.jpg
+  width: 1200
+  height: 796
+  page: https://fleshborn.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fleshborn.bandcamp.com
+releases:
+- title: Han / All The Pain I Built Up
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3605177086_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skeletallightning.bandcamp.com/album/all-the-pain-i-built-up
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3847335039
+      track: 1508120069
+  source: https://skeletallightning.bandcamp.com/album/all-the-pain-i-built-up
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Cara Neir
+  cover:
+    url: https://f4.bcbits.com/img/a0252273610_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fleshborn.bandcamp.com/album/split-with-cara-neir
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3253336117
+      track: 783550464
+  source: https://fleshborn.bandcamp.com/album/split-with-cara-neir
+  with_links:
+  - name: Cara Neir
+    slug: null
+- title: Han
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0692004638_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skeletallightning.bandcamp.com/album/han
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2915125038
+      track: 1598414360
+  source: https://skeletallightning.bandcamp.com/album/han
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Marcy
+  - Coma Regalia
+  - Mothlight
+  cover:
+    url: https://f4.bcbits.com/img/a0420749864_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fleshborn.bandcamp.com/album/split-with-marcy-coma-regalia-and-mothlight
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3667558534
+      track: 3532476511
+  source: https://fleshborn.bandcamp.com/album/split-with-marcy-coma-regalia-and-mothlight
+  with_links:
+  - name: Marcy
+    slug: marcy
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Mothlight
+    slug: gothlight
+- title: Faces of The Moving Year
+  type: split
+  year: 2017
+  with:
+  - Ostraca
+  cover:
+    url: https://f4.bcbits.com/img/a2068165843_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fleshborn.bandcamp.com/album/faces-of-the-moving-year-split-w-ostraca
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3876914233
+      track: 83961910
+  source: https://fleshborn.bandcamp.com/album/faces-of-the-moving-year-split-w-ostraca
+  with_links:
+  - name: Ostraca
+    slug: ostraca
+live:
+- title: Flesh Born's Last Show
+  url: https://www.youtube.com/watch?v=8-xpM_p9qC0
+  channel: Michael Briggs Audio
+  kind: full_set
+  year: 2018
+  seconds: 1198
+  views: 753
+  embed:
+    type: youtube
+    video: 8-xpM_p9qC0
+- title: Flesh Born - Live at Rubber Gloves, Denton, TX 3/21/2026
+  url: https://www.youtube.com/watch?v=qdwyJo-NTqo
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2026
+  seconds: 1319
+  views: 179
+  embed:
+    type: youtube
+    video: qdwyJo-NTqo
+- title: Flesh Born @ ZBR Fest Full Set
+  url: https://www.youtube.com/watch?v=-RT0oWUmWsc
+  channel: chris sloan
+  kind: full_set
+  year: 2024
+  seconds: 1286
+  views: 277
+  embed:
+    type: youtube
+    video: -RT0oWUmWsc
+- title: The Return of Flesh Born (full set at andy's bar)
+  url: https://www.youtube.com/watch?v=Jcy46DuqYXM
+  channel: Lil Intro Vert
+  kind: full_set
+  year: 2022
+  seconds: 1364
+  views: 229
+  embed:
+    type: youtube
+    video: Jcy46DuqYXM
+- title: FLESH BORN - FULL SET - LIVE AT RUBBER GLOVES, DENTON, TX
+  url: https://www.youtube.com/watch?v=IXcGsLomckM
+  channel: Animals Mistaken For Monsters
+  kind: full_set
+  year: 2022
+  seconds: 1514
+  views: 186
+  embed:
+    type: youtube
+    video: IXcGsLomckM
+- title: Flesh Born live at Swamp Fest Day 2
+  url: https://www.youtube.com/watch?v=9NwFxOxhdlA
+  channel: Messe Jowery
+  kind: full_set
+  year: 2016
+  seconds: 769
+  views: 202
+  embed:
+    type: youtube
+    video: 9NwFxOxhdlA
+members:
+- name: Miles DeBruin
+  id: discogs:2712802
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Father Figure
+    slug: father-figure
+  - name: Two Knights
+    slug: null
+  - name: New Science Projects
+    slug: null
+  - name: Plunge
+    slug: null
+  - name: Mimisiku
+    slug: null
+  - name: Swine Flu
+    slug: null
+  - name: BIGHAND//BIGKNIFE
+    slug: null
+  - name: Echo Spring
+    slug: null
+  - name: Infernal Legions Of Mordor
+    slug: null
+  - name: Cat People
+    slug: null
+  - name: Whimper
+    slug: null
+  - name: Skimp
+    slug: null
+- name: Parker Lawson
+  id: discogs:2712804
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Father Figure
+    slug: father-figure
+  - name: Two Knights
+    slug: null
+  - name: Square Business
+    slug: null
+  - name: Joy Sores
+    slug: null
+  - name: Record Setter
+    slug: null
+  - name: Mimisiku
+    slug: null
+  - name: Chokey
+    slug: null
+  - name: Swine Flu
+    slug: null
+  - name: Infernal Legions Of Mordor
+    slug: null
+  - name: ARBYS
+    slug: null
+  - name: Nosk
+    slug: null
+  - name: Whimper
+    slug: null
+- name: Donovan Ford
+  id: discogs:4231788
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: New Science Projects
+    slug: null
+  - name: Square Business
+    slug: null
+  - name: Bludded Head
+    slug: null
+  - name: Joy Sores
+    slug: null
+  - name: Bad Times
+    slug: null
+  - name: Plunge
+    slug: null
+  - name: BIGHAND//BIGKNIFE
+    slug: null
+  - name: Star Commander
+    slug: null
+  - name: Infernal Legions Of Mordor
+    slug: null
+  - name: Whep
+    slug: null
+  - name: The Egg Punk Chorus Of Angmar
+    slug: null
+  - name: ARBYS
+    slug: null
+- name: Daniel Mitchell
+  id: discogs:4782750
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Square Business
+    slug: null
+  - name: Nosk
+    slug: null
+  - name: Cat People
+    slug: null
+connected:
+- name: Father Figure
+  slug: father-figure
+  via:
+  - Miles DeBruin
+  - Parker Lawson
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/2cab97aa-8c2a-4466-b481-e142bf14bc8c
+- label: Last.fm
+  url: https://www.last.fm/music/Flesh+Born
+- label: Discogs
+  url: https://www.discogs.com/artist/3857717-Flesh-Born
+- label: Bandcamp
+  url: https://fleshborn.bandcamp.com

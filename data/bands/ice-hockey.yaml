@@ -1,0 +1,77 @@
+name: Ice Hockey
+slug: ice-hockey
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Quad-Cities
+region: Iowa
+geo: null
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Way It Is Now (2013)'
+periods: null
+description: Screamo from the Quad-Cities (Iowa and Illinois)
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4803487-Ice-Hockey
+photo:
+  url: https://f4.bcbits.com/img/0004585977_10.jpg
+  width: 1200
+  height: 800
+  page: https://icehockey.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://icehockey.bandcamp.com
+releases:
+- title: The Way It Is Now
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3615741292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thisaintheavenrc.bandcamp.com/album/the-way-it-is-now-tahrc-020
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 726859049
+      track: 3735836074
+  source: https://www.discogs.com/master/3100506-Ice-Hockey-The-Way-It-Is-Now
+  with_links: []
+live: []
+members:
+- name: Joe Rodriguez
+  id: discogs:6932388
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Andrew Cline
+  id: discogs:9389311
+  status: current
+  roles:
+  - keyboards
+  - percussion
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ice+Hockey
+- label: Discogs
+  url: https://www.discogs.com/artist/4803487-Ice-Hockey
+- label: Bandcamp
+  url: https://icehockey.bandcamp.com

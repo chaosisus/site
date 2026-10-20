@@ -1,0 +1,155 @@
+name: Zbrucz
+slug: zbrucz
+aka:
+- zbrucz
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Slovenia
+country_code: SI
+city: Maribor
+region: Maribor
+geo:
+  lat: 46.5558
+  lon: 15.6459
+formed: 2023
+formed_basis: source
+ended: 2026
+status: inactive
+status_basis: source
+periods:
+- - 2023
+  - 2026
+description: Zbrucz (pronounced "zbruch") was a screamo ensemble from Slovenia that was founded in 2023. They're emotional and melodic with a hint of blackened hardcore. They have released demo, EP (Riparia Riparia) and a split with the band Falesia. In the fall of 2026 they announced their disbandment.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Zbrucz/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0043360890_10.jpg
+  width: 1200
+  height: 675
+  page: https://zbrucz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://zbrucz.bandcamp.com
+releases:
+- title: Riparia riparia
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0576696585_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zbrucz.bandcamp.com/album/riparia-riparia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1126625852
+      track: 3752992004
+  source: https://zbrucz.bandcamp.com/album/riparia-riparia
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Falesia
+  cover:
+    url: https://f4.bcbits.com/img/a3577308865_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zbrucz.bandcamp.com/album/split-w-falesia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3173111910
+      track: 1462607593
+  source: https://zbrucz.bandcamp.com/album/split-w-falesia
+  with_links:
+  - name: Falesia
+    slug: falesia
+live:
+- title: Zbrucz - first official show - live @ Jalla Jalla, Ljubljana, 2.2.2024
+  url: https://www.youtube.com/watch?v=TrJps6gjnhE
+  channel: Peciv0
+  kind: full_set
+  year: 2024
+  seconds: 1642
+  views: 805
+  embed:
+    type: youtube
+    video: TrJps6gjnhE
+- title: Zbrucz - live at Third Impact Fest 2025
+  url: https://www.youtube.com/watch?v=ZREOwy3vY0I
+  channel: Alter Scena Podgorje
+  kind: full_set
+  year: 2025
+  seconds: 1260
+  views: 120
+  embed:
+    type: youtube
+    video: ZREOwy3vY0I
+- title: Zbrucz - live pri Pernerju
+  url: https://www.youtube.com/watch?v=A0-0DU8oyHE
+  channel: Alter Scena Podgorje
+  kind: full_set
+  year: 2025
+  seconds: 828
+  views: 60
+  embed:
+    type: youtube
+    video: A0-0DU8oyHE
+members:
+- name: Alex
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Denis
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kristijan
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Urban
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Leila
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: '2023'
+  also: []
+- name: Julian
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2023–2025
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Zbrucz
+- label: Bandcamp
+  url: https://zbrucz.bandcamp.com

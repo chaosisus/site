@@ -1,0 +1,201 @@
+name: Bökanövsky
+slug: bokanovsky
+aka:
+- bökanövsky
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: France
+country_code: FR
+city: Toulon
+region: null
+geo:
+  lat: 43.1244
+  lon: 5.9284
+formed: 2005
+formed_basis: source
+ended: 2017
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2017
+description: We where a band from a small town in south east of France called Toulon. Born in 2005 and played our last show in 2017.
+description_source:
+  label: Bandcamp
+  url: https://bokanovsky.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0000816730_10.jpg
+  width: 800
+  height: 531
+  page: https://bokanovsky.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bokanovsky.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Tesa
+  cover:
+    url: https://f4.bcbits.com/img/a2636978311_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bokanovsky.bandcamp.com/album/split-with-tesa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 998445466
+      track: 2492924947
+  source: https://bokanovsky.bandcamp.com/album/split-with-tesa
+  with_links:
+  - name: Tesa
+    slug: null
+- title: S/T one sided
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1000855532_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bokanovsky.bandcamp.com/album/s-t-one-sided-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1213874033
+      track: 2324576413
+  source: https://bokanovsky.bandcamp.com/album/s-t-one-sided-12
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Lakmé
+  cover:
+    url: https://f4.bcbits.com/img/a1577845215_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bokanovsky.bandcamp.com/album/split-with-lakm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 569936989
+      track: 2432819708
+  source: https://bokanovsky.bandcamp.com/album/split-with-lakm
+  with_links:
+  - name: Lakmé
+    slug: lakme
+- title: We stumble
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2589378881_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bokanovsky.bandcamp.com/album/we-stumble
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 828554880
+      track: 4029598507
+  source: https://bokanovsky.bandcamp.com/album/we-stumble
+  with_links: []
+live:
+- title: BÖKANÖVSKY - LAST SHOW EVER - Toulon @ L'hélice
+  url: https://www.youtube.com/watch?v=5CBWyRoqdtE
+  channel: Clément Jeunet Fougerat (Jeunetfou)
+  kind: full_set
+  year: 2017
+  seconds: 2129
+  views: 408
+  embed:
+    type: youtube
+    video: 5CBWyRoqdtE
+- title: BÖKANÖVSKY "We stumble" (Full) @ Ollioules (21.06.09)
+  url: https://www.youtube.com/watch?v=3D2EBDlx66s
+  channel: Clément Jeunet Fougerat (Jeunetfou)
+  kind: full_set
+  year: 2009
+  seconds: 1393
+  views: 85
+  embed:
+    type: youtube
+    video: 3D2EBDlx66s
+members:
+- name: Cédric
+  id: discogs:744534
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Pierre
+  id: discogs:1826755
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Child Meadow
+    slug: child-meadow
+  - name: Grand Detour
+    slug: null
+- name: Nicolas
+  id: discogs:2709630
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Child Meadow
+    slug: child-meadow
+  - name: Chasing Paperboy
+    slug: null
+  - name: Mikey Randall
+    slug: null
+  - name: Grand Detour
+    slug: null
+  - name: Cavalcads
+    slug: null
+- name: Romain Secco
+  id: discogs:2907307
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Clément Jeunet Fougerat
+  id: discogs:12027556
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Child Meadow
+    slug: child-meadow
+  - name: Grand Detour
+    slug: null
+  - name: Cavalcads
+    slug: null
+connected:
+- name: Child Meadow
+  slug: child-meadow
+  via:
+  - Pierre
+  - Nicolas
+  - Clément Jeunet Fougerat
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1601163-Bökanövsky
+- label: Bandcamp
+  url: https://bokanovsky.bandcamp.com

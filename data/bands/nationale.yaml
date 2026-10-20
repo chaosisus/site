@@ -1,0 +1,142 @@
+name: NATIONALE
+slug: nationale
+aka:
+- nationale
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Athens
+region: Georgia
+geo:
+  lat: 33.9609
+  lon: -83.3779
+formed: 2008
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2008
+  - 2009
+- - 2010
+  - null
+description: Four-piece screamo/emo band from Athens, Georgia. Then, in the summer of 2009, the band initially split up as Carrie moved to New York City for almost a year. After she returned to Georgia, four final songs were recorded during a short-lived reunion over the summer of 2010; intended to be on an EP titled "Likes Sports", but they were never mixed or released. The band broke up shortly thereafter when Matt left Athens and moved back to his hometown of Philadelphia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4831474-NATIONALE
+photo:
+  url: https://i.discogs.com/kyrN0QImWH87dLJWgXcGxfPB3Kq3OuDGBvXYrn5VBeQ/rs:fit/g:sm/q:90/h:393/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ4MzE0/NzQtMTY5MDAzNjE1/NS04Nzk1LmpwZWc.jpeg
+  width: 599
+  height: 393
+  page: https://www.discogs.com/artist/4831474-NATIONALE
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4831474-NATIONALE
+releases:
+- title: Nationale
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/mYx72DNEW6YQ-T1sLTMH0h5ozuQXN9OIUvBXEin8EX0/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTg5/MzU4LTE3MDYxMzEy/MTctODg5Ni5qcGVn.jpeg
+    width: 600
+    height: 577
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=3BxdL28DqXw,rMmSYXTFD48,tpbfBubrjAY,7uYBndYgcVo
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3BxdL28DqXw
+      videos:
+      - 3BxdL28DqXw
+      - rMmSYXTFD48
+      - tpbfBubrjAY
+      - 7uYBndYgcVo
+  source: https://www.discogs.com/release/29589358-NATIONALE-Nationale
+  with_links: []
+- title: Living Season
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/hbvxIjFlzy6jH10mLD1SYlY6SXA-I0L26Mzy3wQTdeM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5OTg5/MzctMTc2MjE3MTE3/OS0xMDM0LmpwZWc.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=vCFLZvywlIg
+    platform: youtube
+    embed:
+      type: youtube
+      video: vCFLZvywlIg
+  source: https://www.discogs.com/release/7998937-NATIONALE-Living-Season
+  with_links: []
+live: []
+members:
+- name: Matthew Reilly
+  id: discogs:1544498
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Five Stars For Failure
+    slug: five-stars-for-failure
+  - name: Fighter Hayabusa
+    slug: null
+  - name: King Slender
+    slug: null
+- name: Daniel Shroyer
+  id: discogs:3504635
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Peregrine
+    slug: null
+  - name: Savagist
+    slug: null
+  - name: Ixian
+    slug: null
+- name: Carrie Jones
+  id: discogs:3900289
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Zack Thrower
+  id: discogs:4831479
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Pale Prophet
+    slug: null
+- name: Jake Duvall
+  id: discogs:4831472
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Life Is A Fight
+    slug: life-is-a-fight
+connected:
+- name: Five Stars For Failure
+  slug: five-stars-for-failure
+  via:
+  - Matthew Reilly
+- name: Life Is A Fight
+  slug: life-is-a-fight
+  via:
+  - Jake Duvall
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4831474-NATIONALE

@@ -1,0 +1,213 @@
+name: Party Hats
+slug: party-hats
+aka:
+- PARTY HATS
+genres:
+- screamo
+tags:
+- emo
+- mathy
+country: United States
+country_code: US
+city: Denton
+region: Texas
+geo:
+  lat: 33.2148
+  lon: -97.1331
+formed: 2021
+formed_basis: source
+ended: 2024
+status: inactive
+status_basis: source
+periods:
+- - 2021
+  - 2024
+description: Party Hats is a math rock/screamo band from Denton, Texas.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Party+Hats/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031513340_10.jpg
+  width: 1170
+  height: 763
+  page: https://partyhats.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://partyhats.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Leroy Trinket
+  - gavin m
+  cover:
+    url: https://f4.bcbits.com/img/a2752497429_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://partyhats.bandcamp.com/album/party-hats-leroy-trinket-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2503673280
+      track: 2661355241
+  source: https://partyhats.bandcamp.com/album/party-hats-leroy-trinket-split
+  with_links:
+  - name: Leroy Trinket
+    slug: null
+  - name: gavin m
+    slug: null
+- title: Fatima
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1912055641_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/fatima
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2918527958
+      track: 3380868976
+  source: https://larry187.bandcamp.com/album/fatima
+  with_links: []
+- title: Autobiographic Autopsy
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2643852277_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/autobiographic-autopsy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3284974458
+      track: 2308437192
+  source: https://larry187.bandcamp.com/album/autobiographic-autopsy
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Catalyst...
+  - vs self
+  - Knumears
+  cover:
+    url: https://f4.bcbits.com/img/a3473921929_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://partyhats.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3311678541
+  source: https://partyhats.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Catalyst...
+    slug: catalyst
+  - name: vs self
+    slug: vs-self
+  - name: Knumears
+    slug: knumears
+live:
+- title: party hats live @ al dios pvd 3/23/23
+  url: https://www.youtube.com/watch?v=zIcDpdQ8-Nk
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1398
+  views: 6895
+  embed:
+    type: youtube
+    video: zIcDpdQ8-Nk
+- title: party hats live @ industry slc 2/15/24
+  url: https://www.youtube.com/watch?v=LDb90F7Nj-o
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 894
+  views: 2836
+  embed:
+    type: youtube
+    video: LDb90F7Nj-o
+- title: Party Hats - Live at Space Ballroom, Hamden [2024-04-12]
+  url: https://www.youtube.com/watch?v=RjkXaY4BNJk
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2024
+  seconds: 1528
+  views: 212
+  embed:
+    type: youtube
+    video: RjkXaY4BNJk
+- title: PARTY HATS - Live at the Teragram Ballroom Full Set
+  url: https://www.youtube.com/watch?v=8iTromMYijI
+  channel: RightThumb Media
+  kind: full_set
+  year: 2023
+  seconds: 1681
+  views: 1826
+  embed:
+    type: youtube
+    video: 8iTromMYijI
+- title: Party Hats - Live at Rubber Gloves, Denton, TX 8/23/2024
+  url: https://www.youtube.com/watch?v=qbCvM0CLEqA
+  channel: Daniel Kirby
+  kind: full_set
+  year: 2024
+  seconds: 1478
+  views: 953
+  embed:
+    type: youtube
+    video: qbCvM0CLEqA
+- title: party hats - full set live at the beer barn
+  url: https://www.youtube.com/watch?v=fpHxA5MvGxI
+  channel: Lil Intro Vert
+  kind: full_set
+  year: 2023
+  seconds: 1448
+  views: 1734
+  embed:
+    type: youtube
+    video: fpHxA5MvGxI
+members:
+- name: ethan
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: chris
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: jonah
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/481d9e5f-b366-4d88-80cb-fdc96109646a
+- label: Last.fm
+  url: https://www.last.fm/music/Party+Hats
+- label: Discogs
+  url: https://www.discogs.com/artist/9921895-Party-Hats-2
+- label: Bandcamp
+  url: https://partyhats.bandcamp.com

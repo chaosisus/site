@@ -1,0 +1,249 @@
+name: MIDDLING
+slug: middling
+aka:
+- Middling
+- middling
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Mansfield
+region: Ohio
+geo:
+  lat: 40.7584
+  lon: -82.5155
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: Screamo from Mansfield, OH. Founded in 2022 and features members from Iwishiwasraining.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/middling/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0037723802_10.jpg
+  width: 719
+  height: 480
+  page: https://middling.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://middling.bandcamp.com
+releases:
+- title: Successful Midwest Lifestyle
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2184776647_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middling.bandcamp.com/album/successful-midwest-lifestyle-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2426264224
+      track: 3355523789
+  source: https://middling.bandcamp.com/album/successful-midwest-lifestyle-ep
+  with_links: []
+- title: Tore My Heart Out
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2304873402_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middling.bandcamp.com/album/tore-my-heart-out-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3787548604
+      track: 2533678419
+  source: https://middling.bandcamp.com/album/tore-my-heart-out-ep
+  with_links: []
+- title: SLP SPLIT
+  type: split
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2856099587_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middling.bandcamp.com/album/slp-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2479299826
+      track: 1617222347
+  source: https://middling.bandcamp.com/album/slp-split
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Pickpocket
+  cover:
+    url: https://f4.bcbits.com/img/a3829261798_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middling.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 982171363
+      track: 1332635195
+  source: https://middling.bandcamp.com/album/split
+  with_links:
+  - name: Pickpocket
+    slug: null
+- title: Wings and the arteries that reach them
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2891656427_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middling.bandcamp.com/album/wings-and-the-arteries-that-reach-them
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2859714432
+      track: 3069944270
+  source: https://middling.bandcamp.com/album/wings-and-the-arteries-that-reach-them
+  with_links: []
+- title: Fall Split
+  type: split
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1591192806_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middling.bandcamp.com/album/fall-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2944210326
+      track: 1859925122
+  source: https://middling.bandcamp.com/album/fall-split
+  with_links: []
+- title: This I Know for Certain
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3004189280_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middling.bandcamp.com/album/this-i-know-for-certain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2147870018
+      track: 382976656
+  source: https://middling.bandcamp.com/album/this-i-know-for-certain
+  with_links: []
+live:
+- title: '[hate5six] Middling - December 01, 2023'
+  url: https://www.youtube.com/watch?v=WlF8PRHwH2w
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1228
+  views: 2843
+  embed:
+    type: youtube
+    video: WlF8PRHwH2w
+- title: middling live @ gold sounds bar 3/1/24
+  url: https://www.youtube.com/watch?v=MLpZiIVmEO8
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1401
+  views: 511
+  embed:
+    type: youtube
+    video: MLpZiIVmEO8
+- title: middling live @ simmons farm 7/6/23
+  url: https://www.youtube.com/watch?v=whKSbHb2SPU
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1299
+  views: 545
+  embed:
+    type: youtube
+    video: whKSbHb2SPU
+- title: Middling - 07/06/23 live @ Simmon's Farm Middletown
+  url: https://www.youtube.com/watch?v=WsS0xY1Jy2c
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2023
+  seconds: 1460
+  views: 322
+  embed:
+    type: youtube
+    video: WsS0xY1Jy2c
+- title: MIDDLING Live (Full set) at The Mothership 5/28/2022
+  url: https://www.youtube.com/watch?v=QGlmZDOYQ38
+  channel: MIDDLING
+  kind: full_set
+  year: 2022
+  seconds: 967
+  views: 225
+  embed:
+    type: youtube
+    video: QGlmZDOYQ38
+- title: MIDDLING live at The Met 2025
+  url: https://www.youtube.com/watch?v=ryB3PajqW48
+  channel: DONGLEBANQUET.MP4
+  kind: full_set
+  year: 2025
+  seconds: 1371
+  views: 110
+  embed:
+    type: youtube
+    video: ryB3PajqW48
+members:
+- name: Jake Clark
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tim Braden
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ethan White
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/middling
+- label: Bandcamp
+  url: https://middling.bandcamp.com

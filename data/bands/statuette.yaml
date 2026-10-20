@@ -1,0 +1,152 @@
+name: Statuette
+slug: statuette
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: Statuette is a post-hardcore band from Austin, Tx featuring previous members of many local bands. Statuette's debut E.p. Losing Roots" was released in early 2012, with their second release "Residual & Timeless" following in Winter of 2012 on Never Lost Records.
+description_source:
+  label: Bandcamp
+  url: https://statuette.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0000827019_10.jpg
+  width: 975
+  height: 650
+  page: https://statuette.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://statuette.bandcamp.com
+releases:
+- title: Losing Roots
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3730899419_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://statuette.bandcamp.com/album/losing-roots
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1669293400
+      track: 137487762
+  source: https://statuette.bandcamp.com/album/losing-roots
+  with_links: []
+- title: Residual & Timeless
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1582348742_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://statuette.bandcamp.com/album/residual-timeless
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1658450512
+      track: 2026123670
+  source: https://statuette.bandcamp.com/album/residual-timeless
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Missive
+  cover:
+    url: https://f4.bcbits.com/img/a3007677629_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://statuette.bandcamp.com/album/statuette-missive-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3617107578
+      track: 1097759170
+  source: https://statuette.bandcamp.com/album/statuette-missive-split
+  with_links:
+  - name: Missive
+    slug: null
+live: []
+members:
+- name: Blake Given
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Portrayal of Guilt
+    slug: portrayal-of-guilt
+  - name: Votive
+    slug: votive
+- name: Elliot Gonzalez
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Landon Lewis
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Connor Schiesz
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Blake Wright
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Scooter
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Portrayal of Guilt
+  slug: portrayal-of-guilt
+  via:
+  - Blake Given
+- name: Votive
+  slug: votive
+  via:
+  - Blake Given
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/STATUETTE
+- label: Bandcamp
+  url: https://statuette.bandcamp.com

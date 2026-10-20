@@ -1,0 +1,87 @@
+name: Oddczar
+slug: oddczar
+aka:
+- oddczar
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Charlotte
+region: North Carolina
+geo:
+  lat: 35.2271
+  lon: -80.8431
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: One Word (2012)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4043ccc65668471ca6bf3d4ae569d4dd.jpg
+  width: 960
+  height: 660
+  page: https://www.last.fm/music/Oddczar
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://oddczar.bandcamp.com
+releases:
+- title: All That I Was Waiting For
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1213611736_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oddczar.bandcamp.com/album/all-that-i-was-waiting-for
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2972250052
+      track: 2726266708
+  source: https://oddczar.bandcamp.com/album/all-that-i-was-waiting-for
+  with_links: []
+- title: One Word
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2846511027_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oddczar.bandcamp.com/album/one-word
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 514247783
+      track: 1448251068
+  source: https://oddczar.bandcamp.com/album/one-word
+  with_links: []
+live:
+- title: oddczar FULL SET // 9-27-17 Oddboy Collective Residency at Snug Harbor
+  url: https://www.youtube.com/watch?v=dhA18QXj__w
+  channel: The Oddboy Collective
+  kind: full_set
+  year: 2017
+  seconds: 1704
+  views: 211
+  embed:
+    type: youtube
+    video: dhA18QXj__w
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Oddczar
+- label: Discogs
+  url: https://www.discogs.com/artist/3062533-Oddczar
+- label: Bandcamp
+  url: https://oddczar.bandcamp.com

@@ -1,0 +1,105 @@
+name: Love is a Black Widow
+slug: love-is-a-black-widow
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Birmingham
+region: Alabama
+geo:
+  lat: 33.5207
+  lon: -86.8025
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2014)'
+periods: null
+description: Punk/screamo from Birmingham, AL.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Love+is+a+Black+Widow/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://liabw.bandcamp.com
+releases:
+- title: This Will Never Reach You
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0364204745_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://socialcancer.bandcamp.com/album/this-will-never-reach-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3086765211
+      track: 4267106278
+  source: https://socialcancer.bandcamp.com/album/this-will-never-reach-you
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Cabin Fire
+  cover:
+    url: https://f4.bcbits.com/img/a0395586500_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://liabw.bandcamp.com/album/split-with-cabin-fire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 203080970
+      track: 2884203432
+  source: https://liabw.bandcamp.com/album/split-with-cabin-fire
+  with_links:
+  - name: Cabin Fire
+    slug: cabin-fire
+live: []
+members:
+- name: Connor
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Cash
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Reagan
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dan
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Love+is+a+Black+Widow
+- label: Discogs
+  url: https://www.discogs.com/artist/3886165-Love-Is-A-Black-Widow
+- label: Bandcamp
+  url: https://liabw.bandcamp.com

@@ -1,0 +1,134 @@
+name: Marée Noire
+slug: maree-noire
+aka:
+- MARÉE NOIRE
+- Marée noire
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Amitié/Empatìa/Marée Noire Split Album (2020)'
+periods: null
+description: Marée Noire is a five-piece French-Canadian screamo band from Montréal, Québec, formed in 2017. Montreal’s Marée Noire are crafting dark, moving music that is frantic and urgent in its delivery.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mar%C3%A9e+noire/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b97118295a07dd005becb1f5d1e132b0.jpg
+  width: 853
+  height: 568
+  page: https://www.last.fm/music/Mar%C3%A9e+noire
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mareenoiremtl.bandcamp.com
+releases:
+- title: Encéphale
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2681283063_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mareenoiremtl.bandcamp.com/album/enc-phale
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 239037071
+      track: 161667370
+  source: https://mareenoiremtl.bandcamp.com/album/enc-phale
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Crowning
+  cover:
+    url: https://f4.bcbits.com/img/a4150424380_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mareenoiremtl.bandcamp.com/album/crowning-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1918225639
+      track: 3589435006
+  source: https://mareenoiremtl.bandcamp.com/album/crowning-split
+  with_links:
+  - name: Crowning
+    slug: crowning
+- title: Amitié/Empatìa/Marée Noire Split Album
+  type: split
+  year: 2020
+  with:
+  - Empatía
+  - Amitié
+  cover:
+    url: https://f4.bcbits.com/img/a2451218904_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mareenoiremtl.bandcamp.com/album/amiti-empat-a-mar-e-noire-split-album
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1455095051
+      track: 99474070
+  source: https://mareenoiremtl.bandcamp.com/album/amiti-empat-a-mar-e-noire-split-album
+  with_links:
+  - name: Empatía
+    slug: empatia
+  - name: Amitié
+    slug: amitie
+live:
+- title: Marée Noire | Sessions Bruyantes 02.03
+  url: https://www.youtube.com/watch?v=zl9epaYqqWI
+  channel: Sessions Bruyantes
+  kind: session
+  year: 2018
+  seconds: 613
+  views: 485
+  embed:
+    type: youtube
+    video: zl9epaYqqWI
+- title: Marée Noire "Il y a des Jours..." Live 2018
+  url: https://www.youtube.com/watch?v=ruY1X1QszeE
+  channel: Marée Noire
+  kind: live_song
+  year: 2018
+  seconds: 191
+  views: 141
+  embed:
+    type: youtube
+    video: ruY1X1QszeE
+members: []
+connected:
+- name: dianacrawls
+  slug: dianacrawls
+  via:
+  - Doro Samson-Valdez
+- name: sleeping field
+  slug: sleeping-field
+  via:
+  - Michael Guglia
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mar%C3%A9e+noire
+- label: Bandcamp
+  url: https://mareenoiremtl.bandcamp.com

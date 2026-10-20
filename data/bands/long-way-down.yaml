@@ -1,0 +1,142 @@
+name: long.way.down.
+slug: long-way-down
+aka:
+- LONG.WAY.DOWN.
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- mathy
+country: United States
+country_code: US
+city: Savannah
+region: Georgia
+geo:
+  lat: 32.0835
+  lon: -81.0998
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: until there''s nothing left... (2023)'
+periods: null
+description: southeast screamo.
+description_source:
+  label: Bandcamp
+  url: https://longwaydown912.bandcamp.com
+photo:
+  url: https://i.discogs.com/YZvRkXrBvqcRankyAnPaTCcVkQkyEL9gsz-heSS6CpA/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgzNzY1/MTAtMTY4NjU3OTU5/MC0yNTcyLnBuZw.jpeg
+  width: 600
+  height: 400
+  page: https://www.discogs.com/artist/8376510-longwaydown
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://longwaydown912.bandcamp.com
+releases:
+- title: three_final_notes
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0087980571_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jeanscenecreamers.bandcamp.com/album/long-way-down-three-final-notes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4142235144
+      track: 2060961560
+  source: https://jeanscenecreamers.bandcamp.com/album/long-way-down-three-final-notes
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - who put bella in the witch elm
+  cover:
+    url: https://f4.bcbits.com/img/a0993601104_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/lwd-wpbitwe
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 781072791
+      track: 3242542135
+  source: https://larry187.bandcamp.com/album/lwd-wpbitwe
+  with_links:
+  - name: who put bella in the witch elm
+    slug: who-put-bella-in-the-witch-elm
+- title: until there's nothing left...
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2621702675_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/until-theres-nothing-left
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 127540971
+      track: 2614445409
+  source: https://zegemabeachrecords.bandcamp.com/album/until-theres-nothing-left
+  with_links: []
+live: []
+members:
+- name: Victor Balboni
+  id: discogs:12683168
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Defiant Path
+    slug: null
+- name: Jasper Huddleston
+  id: discogs:12683171
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rosemary nods upon the grave
+    slug: rosemary-nods-upon-the-grave
+  - name: Defiant Path
+    slug: null
+  - name: Street Sweeper
+    slug: null
+  - name: Found
+    slug: null
+- name: Aiden Bessent
+  id: discogs:12683252
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: PSYCHO-FRAME
+    slug: null
+  - name: Torment Trap
+    slug: null
+  - name: Warspawn
+    slug: null
+  - name: Drowned Under Concrete
+    slug: null
+connected:
+- name: Rosemary nods upon the grave
+  slug: rosemary-nods-upon-the-grave
+  via:
+  - Jasper Huddleston
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/long.way.down.
+- label: Discogs
+  url: https://www.discogs.com/artist/8376510-longwaydown
+- label: Bandcamp
+  url: https://longwaydown912.bandcamp.com

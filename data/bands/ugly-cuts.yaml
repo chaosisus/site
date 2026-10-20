@@ -1,0 +1,109 @@
+name: Ugly Cuts
+slug: ugly-cuts
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2013
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: emo/screamo from Austin, TX
+description_source:
+  label: Bandcamp
+  url: https://uglycuts.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6fa97d9e0adcd7a6dec43394d7e1375f.jpg
+  width: 960
+  height: 960
+  page: https://www.last.fm/music/Ugly+Cuts
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://uglycuts.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Flowers in the Attic
+  cover:
+    url: https://f4.bcbits.com/img/a0167957820_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uglycuts.bandcamp.com/album/ugly-cuts-flowers-in-the-attic-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 101665938
+      track: 1932051263
+  source: https://uglycuts.bandcamp.com/album/ugly-cuts-flowers-in-the-attic-split-ep
+  with_links:
+  - name: Flowers in the Attic
+    slug: null
+- title: who i thought i would be
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3469981471_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uglycuts.bandcamp.com/album/who-i-thought-i-would-be
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3928710850
+      track: 651368386
+  source: https://uglycuts.bandcamp.com/album/who-i-thought-i-would-be
+  with_links: []
+live: []
+members:
+- name: Dylan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jordan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Connor
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Robby
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ugly+Cuts
+- label: Bandcamp
+  url: https://uglycuts.bandcamp.com

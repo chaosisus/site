@@ -1,0 +1,102 @@
+name: Hauraus
+slug: hauraus
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Finland
+country_code: FI
+city: Turku
+region: null
+geo:
+  lat: 60.4515
+  lon: 22.2687
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: Finnish post-hardcore band from Turku founded in 2022.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Hauraus/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0040286401_10.jpg
+  width: 1200
+  height: 800
+  page: https://hauraus.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hauraus.bandcamp.com
+releases:
+- title: FOUR SONGS
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4260821093_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hauraus.bandcamp.com/album/four-songs-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1598112516
+      track: 827759912
+  source: https://hauraus.bandcamp.com/album/four-songs-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Kärlekslösa
+  cover:
+    url: https://f4.bcbits.com/img/a3144365852_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hauraus.bandcamp.com/album/split-with-k-rleksl-sa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3119144685
+      track: 111700437
+  source: https://hauraus.bandcamp.com/album/split-with-k-rleksl-sa
+  with_links:
+  - name: Kärlekslösa
+    slug: karlekslosa
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - sow the seed, reap the fear
+  cover:
+    url: https://f4.bcbits.com/img/a0562164415_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hauraus.bandcamp.com/album/split-with-sow-the-seed-reap-the-fear
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3977673466
+      track: 561946880
+  source: https://hauraus.bandcamp.com/album/split-with-sow-the-seed-reap-the-fear
+  with_links:
+  - name: sow the seed, reap the fear
+    slug: sow-the-seed-reap-the-fear
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Hauraus
+- label: Bandcamp
+  url: https://hauraus.bandcamp.com

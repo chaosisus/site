@@ -1,0 +1,81 @@
+name: Nube
+slug: nube
+aka: []
+genres:
+- screamo
+tags:
+- noise
+country: Italy
+country_code: IT
+city: Mantua
+region: null
+geo:
+  lat: 45.1603
+  lon: 10.7978
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo/screamo italian power trio. Just a (tiny) little math.
+description_source:
+  label: Bandcamp
+  url: https://nuberumore.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0036735631_10.jpg
+  width: 529
+  height: 472
+  page: https://nuberumore.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nuberumore.bandcamp.com
+releases:
+- title: Da lontano
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3937123150_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nuberumore.bandcamp.com/album/da-lontano
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3786498559
+      track: 688877693
+  source: https://nuberumore.bandcamp.com/album/da-lontano
+  with_links: []
+live: []
+members:
+- name: Cristian Pippa
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mirko Sala
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Francesco Cazzoli
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nube
+- label: Bandcamp
+  url: https://nuberumore.bandcamp.com

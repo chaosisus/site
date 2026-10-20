@@ -1,0 +1,211 @@
+name: Det är därför vi bygger städer
+slug: det-ar-darfor-vi-bygger-stader
+aka:
+- DET ÄR DÄRFÖR VI BYGGER STÄDER
+- Det Är Därför Vi Bygger Städer
+- det är därför vi bygger städer
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Nya Slussen (2020)'
+periods: null
+description: Screamo band from Stockholm, Sweden.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Det+%C3%A4r+d%C3%A4rf%C3%B6r+vi+bygger+st%C3%A4der/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fd270efb908eb44b1446d1ac2b95359f.jpg
+  width: 636
+  height: 395
+  page: https://www.last.fm/music/Det+%C3%A4r+d%C3%A4rf%C3%B6r+vi+bygger+st%C3%A4der
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://vibyggerstader.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Мятеж
+  cover:
+    url: https://f4.bcbits.com/img/a2965646359_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vibyggerstader.bandcamp.com/album/split-7-w
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2791994953
+      track: 2345071187
+  source: https://vibyggerstader.bandcamp.com/album/split-7-w
+  with_links:
+  - name: Мятеж
+    slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Careless
+  - sans visage
+  cover:
+    url: https://f4.bcbits.com/img/a1829810806_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vibyggerstader.bandcamp.com/album/split-12-w-careless-sans-visage
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1740286390
+      track: 2213964435
+  source: https://vibyggerstader.bandcamp.com/album/split-12-w-careless-sans-visage
+  with_links:
+  - name: Careless
+    slug: careless
+  - name: sans visage
+    slug: sans-visage
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - coma regalia
+  cover:
+    url: https://f4.bcbits.com/img/a0823969269_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vibyggerstader.bandcamp.com/album/split-7-w-coma-regalia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2709674457
+  source: https://vibyggerstader.bandcamp.com/album/split-7-w-coma-regalia
+  with_links:
+  - name: coma regalia
+    slug: coma-regalia
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Yotsuya Kaidan
+  cover:
+    url: https://f4.bcbits.com/img/a3186502983_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vibyggerstader.bandcamp.com/album/split-7-w-yotsuya-kaidan
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1420422314
+  source: https://vibyggerstader.bandcamp.com/album/split-7-w-yotsuya-kaidan
+  with_links:
+  - name: Yotsuya Kaidan
+    slug: yotsuya-kaidan
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Pettersson
+  cover:
+    url: https://f4.bcbits.com/img/a2002864562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vibyggerstader.bandcamp.com/album/split-7-w-pettersson
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3030907309
+  source: https://vibyggerstader.bandcamp.com/album/split-7-w-pettersson
+  with_links:
+  - name: Pettersson
+    slug: pettersson
+- title: Nya Slussen
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1254867890_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/lhl019-det-r-d-rf-r-vi-bygger-st-der-nya-slussen-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 978040175
+      track: 1709993786
+  source: https://dogknightsproductions.bandcamp.com/album/lhl019-det-r-d-rf-r-vi-bygger-st-der-nya-slussen-lp
+  with_links: []
+live: []
+members:
+- name: Edvin Dahlberg Svensson
+  id: discogs:3736835
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Careless
+    slug: careless
+- name: Måns Järneström
+  id: discogs:3736837
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Careless
+    slug: careless
+  - name: Nya Städer
+    slug: nya-stader
+- name: Johan Sundberg
+  id: discogs:5202865
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Disembarked
+    slug: disembarked
+connected:
+- name: Careless
+  slug: careless
+  via:
+  - Edvin Dahlberg Svensson
+  - Måns Järneström
+  - Gabriel Bhatia
+- name: Disembarked
+  slug: disembarked
+  via:
+  - Johan Sundberg
+- name: Nya Städer
+  slug: nya-stader
+  via:
+  - Måns Järneström
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f91a713d-90f2-4c6c-afff-a97ca6415ad4
+- label: Last.fm
+  url: https://www.last.fm/music/Det+%C3%A4r+d%C3%A4rf%C3%B6r+vi+bygger+st%C3%A4der
+- label: Discogs
+  url: https://www.discogs.com/artist/4913400-Det-Är-Därför-Vi-Bygger-Städer
+- label: Bandcamp
+  url: https://vibyggerstader.bandcamp.com

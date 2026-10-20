@@ -1,0 +1,151 @@
+name: Omsorg
+slug: omsorg
+aka: []
+genres:
+- screamo
+tags:
+- blackened
+country: Denmark
+country_code: DK
+city: Aalborg
+region: null
+geo:
+  lat: 57.048
+  lon: 9.9187
+formed: 2015
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Echoes (2024)'
+periods: null
+description: Omsorg is a post-hardcore three piece band from Aalborg, Denmark. Their tempo and rhythm is in constant flux and they like to blend an ambient-like sound with their brand of hardcore.
+description_source:
+  label: Bandcamp
+  url: https://omsorg.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0035440453_10.jpg
+  width: 1200
+  height: 794
+  page: https://omsorg.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://omsorg.bandcamp.com
+releases:
+- title: Черви
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2574542444_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://drowningxpolarxbears.bandcamp.com/album/ep-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3018210736
+      track: 2695114893
+  source: https://drowningxpolarxbears.bandcamp.com/album/ep-3
+  with_links: []
+- title: Moments, Movements
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2835024583_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nastycutrecords.bandcamp.com/album/moments-movements
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2647219547
+      track: 3325157671
+  source: https://nastycutrecords.bandcamp.com/album/moments-movements
+  with_links: []
+- title: Echoes
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4262402225_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://omsorg.bandcamp.com/album/echoes-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3647024115
+      track: 1954847411
+  source: https://omsorg.bandcamp.com/album/echoes-2
+  with_links: []
+live:
+- title: Omsorg - Bridge City Fest II 2021
+  url: https://www.youtube.com/watch?v=GFCVr7wyz_0
+  channel: OMSORG
+  kind: full_set
+  year: 2021
+  seconds: 738
+  views: 525
+  embed:
+    type: youtube
+    video: GFCVr7wyz_0
+- title: OMSORG live at Dive Dogs
+  url: https://www.youtube.com/watch?v=nxN4rwVoyGQ
+  channel: Dive Dogs
+  kind: full_set
+  year: 2021
+  seconds: 1313
+  views: 407
+  embed: null
+- title: OMSORG  - ECHOES (LIVE FROM ROSKILDE FESTIVAL 2024)
+  url: https://www.youtube.com/watch?v=NfIeGHF6sME
+  channel: OMSORG
+  kind: live_song
+  year: 2024
+  seconds: 216
+  views: 345
+  embed:
+    type: youtube
+    video: NfIeGHF6sME
+members:
+- name: Jan Fenger
+  id: discogs:7071245
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Out Of Bounds
+    slug: null
+- name: Trong Le
+  id: discogs:7071246
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Out Of Bounds
+    slug: null
+- name: Mads Skannerup
+  id: discogs:11112641
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Omsorg
+- label: Discogs
+  url: https://www.discogs.com/artist/12238081-Omsorg-3
+- label: Bandcamp
+  url: https://omsorg.bandcamp.com

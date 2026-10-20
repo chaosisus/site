@@ -1,0 +1,100 @@
+name: Ghost Aviary
+slug: ghost-aviary
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Palm Bay
+region: Florida
+geo:
+  lat: 28.0345
+  lon: -80.5887
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: seven inches of disappointment (2012)'
+periods: null
+description: palm bay skramz.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ghost+Aviary/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2e16315e55564c6e8759a4dcab0734eb.jpg
+  width: 576
+  height: 432
+  page: https://www.last.fm/music/Ghost+Aviary
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://ghostaviary.bandcamp.com
+releases:
+- title: Summer Of Cicada
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1797317401_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ghostaviary.bandcamp.com/album/summer-of-cicada-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 193311202
+      track: 2934283076
+  source: https://ghostaviary.bandcamp.com/album/summer-of-cicada-ep
+  with_links: []
+- title: seven inches of disappointment
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0054968863_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ghostaviary.bandcamp.com/album/seven-inches-of-disappointment
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 805993698
+      track: 3820858641
+  source: https://ghostaviary.bandcamp.com/album/seven-inches-of-disappointment
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Gillian Carter
+  cover:
+    url: https://f4.bcbits.com/img/a2508010326_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ghostaviary.bandcamp.com/album/split-with-gillian-carter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1023672444
+      track: 182462888
+  source: https://ghostaviary.bandcamp.com/album/split-with-gillian-carter
+  with_links:
+  - name: Gillian Carter
+    slug: gillian-carter
+live: []
+members: []
+connected:
+- name: Gillian Carter
+  slug: gillian-carter
+  via:
+  - Logan Rivera
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ghost+Aviary
+- label: Bandcamp
+  url: https://ghostaviary.bandcamp.com

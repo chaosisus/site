@@ -1,0 +1,143 @@
+name: basque
+slug: basque
+aka:
+- BASQUE
+- Basque
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Kitchener
+region: Ontario
+geo:
+  lat: 43.4254
+  lon: -80.5112
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Pain Without Hope Of Healing (2024)'
+periods: null
+description: Basque is a screamo band from Kitchener, Ontario.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Basque/+wiki
+photo:
+  url: https://i.discogs.com/TBJ06irEYw4jfiP7Yy-Zr1_uhHcY8d_GFCc62ysn-4M/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExNjYw/NjA5LTE3NTM3NzA4/MDUtODU1Mi5qcGVn.jpeg
+  width: 599
+  height: 400
+  page: https://www.discogs.com/artist/11660609-Basque-2
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://basquenoise.bandcamp.com
+releases:
+- title: Pain Without Hope Of Healing
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3118340799_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://firefliesfall.bandcamp.com/album/ff037-pain-without-hope-of-healing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3522777228
+      track: 2233636062
+  source: https://firefliesfall.bandcamp.com/album/ff037-pain-without-hope-of-healing
+  with_links: []
+live:
+- title: BASQUE - New Friends Fest 2022
+  url: https://www.youtube.com/watch?v=u2VfeOM8_xc
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2022
+  seconds: 844
+  views: 748
+  embed:
+    type: youtube
+    video: u2VfeOM8_xc
+- title: BASQUE - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=cV2UWMW6U3U
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1302
+  views: 342
+  embed:
+    type: youtube
+    video: cV2UWMW6U3U
+- title: Basque - Live @ The Study Room (Kitchener, ON) - June 15th 2022
+  url: https://www.youtube.com/watch?v=IbKfS4vwRQM
+  channel: no funeral
+  kind: full_set
+  year: 2022
+  seconds: 855
+  views: 871
+  embed:
+    type: youtube
+    video: IbKfS4vwRQM
+- title: BASQUE (live at Button Factory, Kitchener 07/28/2022)
+  url: https://www.youtube.com/watch?v=5-PZKH7_e28
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2022
+  seconds: 141
+  views: 180
+  embed:
+    type: youtube
+    video: 5-PZKH7_e28
+- title: BASQUE - 1 (live at Doors Pub Hamilton 07/27/2022)
+  url: https://www.youtube.com/watch?v=F7SqsXRc0q8
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2022
+  seconds: 204
+  views: 85
+  embed:
+    type: youtube
+    video: F7SqsXRc0q8
+members:
+- name: Nicolas Couture
+  id: discogs:14372747
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Alexandra Garvin
+  id: discogs:14372753
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nathaniel Murray
+  id: discogs:14372756
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jakob Dodge
+  id: discogs:14372750
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/98bcefa1-578e-4a4a-92dd-f7c450909234
+- label: Discogs
+  url: https://www.discogs.com/artist/11660609-Basque-2
+- label: Bandcamp
+  url: https://basquenoise.bandcamp.com

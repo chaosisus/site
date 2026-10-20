@@ -1,0 +1,77 @@
+name: alt of the society
+slug: alt-of-the-society
+aka: []
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Musashino
+region: null
+geo:
+  lat: 35.7061
+  lon: 139.5594
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bffbbdcda03998966a46c79569d61a5f.jpg
+  width: 960
+  height: 800
+  page: https://www.last.fm/music/alt+of+the+society
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://altofthesociety.bandcamp.com
+releases:
+- title: 呼び掛ける声が消えて行く
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1511368104_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://altofthesociety.bandcamp.com/album/--3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2046740893
+      track: 1743948393
+  source: https://altofthesociety.bandcamp.com/album/--3
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - nonrem
+  cover:
+    url: https://f4.bcbits.com/img/a2461098479_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://altofthesociety.bandcamp.com/album/chikabakuhatsu-split-nonrem-x-alt-of-the-society
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1231315555
+      track: 1909334252
+  source: https://altofthesociety.bandcamp.com/album/chikabakuhatsu-split-nonrem-x-alt-of-the-society
+  with_links:
+  - name: nonrem
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/alt+of+the+society
+- label: Bandcamp
+  url: https://altofthesociety.bandcamp.com

@@ -1,0 +1,120 @@
+name: Punch On!
+slug: punch-on
+aka:
+- PUNCH ON
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- crust
+country: United Kingdom
+country_code: GB
+city: Bristol
+region: null
+geo:
+  lat: 51.4552
+  lon: -2.5966
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Another Year in Hell (2021)'
+periods: null
+description: Bristol DIY Two Piece.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/PUNCH+ON!/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0021996587_10.jpg
+  width: 960
+  height: 1200
+  page: https://punchon.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://punchon.bandcamp.com
+releases:
+- title: I Have No History But The Length Of My Bones
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2120228761_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://callousrecords.bandcamp.com/album/crs008-i-have-no-history-but-the-length-of-my-bones
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 370270560
+      track: 2052076372
+  source: https://callousrecords.bandcamp.com/album/crs008-i-have-no-history-but-the-length-of-my-bones
+  with_links: []
+- title: Harm Passes Forward
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3547905263_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icorruptrecords.bandcamp.com/album/harm-passes-forward
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1774353107
+      track: 3713072127
+  source: https://icorruptrecords.bandcamp.com/album/harm-passes-forward
+  with_links: []
+- title: Another Year in Hell
+  type: split
+  year: 2021
+  with:
+  - Overo
+  - Zochor
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a1023769418_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/another-year-in-hell
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2732564203
+      track: 1099273209
+  source: https://zzdiy.bandcamp.com/album/another-year-in-hell
+  with_links:
+  - name: Overo
+    slug: null
+  - name: Zochor
+    slug: null
+  - name: Coma Regalia
+    slug: coma-regalia
+live: []
+members:
+- name: Sean Addicott
+  id: discogs:8101052
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Isaac Windsor
+  id: discogs:10462255
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/PUNCH+ON!
+- label: Discogs
+  url: https://www.discogs.com/artist/7656532-Punch-On!
+- label: Bandcamp
+  url: https://punchon.bandcamp.com

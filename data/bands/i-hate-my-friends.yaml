@@ -1,0 +1,116 @@
+name: I Hate My Friends
+slug: i-hate-my-friends
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Detroit
+region: Michigan
+geo:
+  lat: 42.3314
+  lon: -83.0457
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: I Hate My Friends (2025)'
+periods: null
+description: Detroit Michigan screamo
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16788739-I-Hate-My-Friends
+photo:
+  url: https://f4.bcbits.com/img/0046313915_10.jpg
+  width: 811
+  height: 1200
+  page: https://ihatemyfriends.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ihatemyfriends.bandcamp.com
+releases:
+- title: I Hate My Friends
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://i.discogs.com/kv6VbG933DnRR6QjLEPZQDuY581EhlH0XntZJyALUhg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mzg3/MTI4LTE3NjA1ODg2/MjktMTIyNy5wbmc.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=iuHkgC4lt_Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: iuHkgC4lt_Q
+  source: https://www.discogs.com/release/35387128-I-Hate-My-Friends-I-Hate-My-Friends
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Imsorrybutidontknow
+  cover:
+    url: https://i.discogs.com/Jbrc7NGuM9LMstIHVi-oG62d-9moIhG8kOHeUTuL5YM/rs:fit/g:sm/q:90/h:600/w:411/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mzg3/MDU2LTE3NjA4MDI0/NTEtNTM5NS5qcGVn.jpeg
+    width: 411
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/35387056-Imsorrybutidontknow-I-Hate-My-Friends-Split
+  with_links:
+  - name: Imsorrybutidontknow
+    slug: null
+live:
+- title: I hate my friends Live @ Ride it sculpture skatepark Hamtramck 7-22-25
+  url: https://www.youtube.com/watch?v=pJ9810lrLL8
+  channel: Screamforscreamo
+  kind: full_set
+  year: 2025
+  seconds: 1687
+  views: 352
+  embed:
+    type: youtube
+    video: pJ9810lrLL8
+- title: I hate my friends live at the Confessional Detroit, Michigan 6/13/26 (Full Set)
+  url: https://www.youtube.com/watch?v=-vX__nmU2A4
+  channel: accident prone productions
+  kind: full_set
+  year: 2026
+  seconds: 2128
+  views: 73
+  embed:
+    type: youtube
+    video: -vX__nmU2A4
+members:
+- name: dave
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: noah
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: mike
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/16788739-I-Hate-My-Friends
+- label: Bandcamp
+  url: https://ihatemyfriends.bandcamp.com

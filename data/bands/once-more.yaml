@@ -1,0 +1,99 @@
+name: Once More
+slug: once-more
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: San Antonio
+region: Texas
+geo:
+  lat: 29.4241
+  lon: -98.4936
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 5 piece screamo from texas
+description_source:
+  label: Bandcamp
+  url: https://oncemoresatx.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e0918dfd02d08b6532256bce0ebda9f5.jpg
+  width: 870
+  height: 688
+  page: https://www.last.fm/music/Once+More
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://oncemoresatx.bandcamp.com
+releases:
+- title: A Final Kiss on Poisoned Lips
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2010215136_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oncemoresatx.bandcamp.com/album/a-final-kiss-on-poisoned-lips
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2331673922
+      track: 3327026280
+  source: https://oncemoresatx.bandcamp.com/album/a-final-kiss-on-poisoned-lips
+  with_links: []
+live:
+- title: Once More (Partial) Set 8/21/25
+  url: https://www.youtube.com/watch?v=Ik7EPVr5vMM
+  channel: drechillworld
+  kind: full_set
+  year: 2025
+  seconds: 817
+  views: 245
+  embed:
+    type: youtube
+    video: Ik7EPVr5vMM
+members:
+- name: Ben Rollins
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Easton Long
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kamden Powell
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Anthony Bendele
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/9089a5fb-f757-427e-a3ec-badfb998532e
+- label: Last.fm
+  url: https://www.last.fm/music/Once+More
+- label: Bandcamp
+  url: https://oncemoresatx.bandcamp.com

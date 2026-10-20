@@ -1,0 +1,71 @@
+name: Rosa
+slug: rosa
+aka:
+- ROSA
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo / Post-rock (Tours - Paris)
+description_source:
+  label: Bandcamp
+  url: https://rosapostrock.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0035915440_10.jpg
+  width: 1200
+  height: 1200
+  page: https://rosapostrock.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://rosapostrock.bandcamp.com
+releases:
+- title: I
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1097884718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rr-02-rosa-i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 659977232
+  source: https://remorserecords.bandcamp.com/album/rr-02-rosa-i
+  with_links: []
+- title: BRUME / AURORE
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1126945025_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rosapostrock.bandcamp.com/album/brume-aurore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4024386365
+      track: 635391841
+  source: https://rosapostrock.bandcamp.com/album/brume-aurore
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://rosapostrock.bandcamp.com

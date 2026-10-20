@@ -1,0 +1,85 @@
+name: Frommyrottingflesh
+slug: frommyrottingflesh
+aka:
+- frommyrottingflesh
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2025
+  - null
+description: los angeles emo est. 2025
+description_source:
+  label: Bandcamp
+  url: https://frommyrottingflesh.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0042872840_10.jpg
+  width: 842
+  height: 1200
+  page: https://frommyrottingflesh.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://frommyrottingflesh.bandcamp.com
+releases:
+- title: frommyrottingflesh
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3020145467_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://frommyrottingflesh.bandcamp.com/album/frommyrottingflesh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 944448450
+      track: 1654277701
+  source: https://frommyrottingflesh.bandcamp.com/album/frommyrottingflesh
+  with_links: []
+live: []
+members:
+- name: andres
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: crash
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: matt
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/frommyrottingflesh
+- label: Discogs
+  url: https://www.discogs.com/artist/17941590-Frommyrottingflesh
+- label: Bandcamp
+  url: https://frommyrottingflesh.bandcamp.com

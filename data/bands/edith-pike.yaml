@@ -1,0 +1,191 @@
+name: edith pike
+slug: edith-pike
+aka:
+- Edith Pike
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Denver
+region: Colorado
+geo:
+  lat: 39.7392
+  lon: -104.9847
+formed: 2022
+formed_basis: source
+ended: 2024
+status: inactive
+status_basis: source
+periods:
+- - 2022
+  - 2024
+description: Screamo band from Denver, Colorado formed in 2022 and broke up in 2024. They released two EPs and one split that are currently only available digitally.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/edith+pike/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0032585544_10.jpg
+  width: 960
+  height: 1200
+  page: https://edithpike.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://edithpike.bandcamp.com
+releases:
+- title: edith pike
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1842076027_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edithpike.bandcamp.com/album/edith-pike
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1302613202
+      track: 2418438178
+  source: https://edithpike.bandcamp.com/album/edith-pike
+  with_links: []
+- title: in passing
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1289496372_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edithpike.bandcamp.com/album/in-passing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1237970497
+      track: 4048829783
+  source: https://edithpike.bandcamp.com/album/in-passing
+  with_links: []
+- title: Sisters of the Blessed Sacrament
+  type: split
+  year: 2024
+  with:
+  - herlovebeheadsdaisies
+  cover:
+    url: https://coverartarchive.org/release/a93375f7-3929-4ae4-8b97-ae02b3e465e6/38989130606-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=lvvbkqrPMaQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: lvvbkqrPMaQ
+  source: https://musicbrainz.org/release-group/b845ff6e-deea-46e4-bd25-50e1310cbbd9
+  with_links:
+  - name: herlovebeheadsdaisies
+    slug: herlovebeheadsdaisies
+live:
+- title: edith pike *final show* @ d3 arts 2/14/24
+  url: https://www.youtube.com/watch?v=f15r4QlWBXc
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1239
+  views: 1515
+  embed:
+    type: youtube
+    video: f15r4QlWBXc
+- title: edith pike live @ d3 arts 5/31/23
+  url: https://www.youtube.com/watch?v=iZ9E_1h21lI
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1202
+  views: 1520
+  embed:
+    type: youtube
+    video: iZ9E_1h21lI
+- title: Edith Pike in San Antonio
+  url: https://www.youtube.com/watch?v=4YCpkLuxDWs
+  channel: deadluvrs
+  kind: full_set
+  year: 2023
+  seconds: 881
+  views: 1810
+  embed:
+    type: youtube
+    video: 4YCpkLuxDWs
+- title: edith pike @ radio 1190 kvcu - 4/28/23
+  url: https://www.youtube.com/watch?v=5dwz4xjm8DI
+  channel: SHACKLED MIND
+  kind: session
+  year: 2023
+  seconds: 1145
+  views: 788
+  embed:
+    type: youtube
+    video: 5dwz4xjm8DI
+- title: edith pike @ SECRET HOUSE SHOW - 2/15/23
+  url: https://www.youtube.com/watch?v=098f3il5kyU
+  channel: SHACKLED MIND
+  kind: full_set
+  year: 2023
+  seconds: 1227
+  views: 758
+  embed:
+    type: youtube
+    video: 098f3il5kyU
+- title: Edith Pike - Live at The Firehouse, Birmingham, AL, 07/01/23 (Full Show)
+  url: https://www.youtube.com/watch?v=Bs7K-bdFDYM
+  channel: OGKUSHCONSUMER
+  kind: full_set
+  year: 2023
+  seconds: 1199
+  views: 380
+  embed:
+    type: youtube
+    video: Bs7K-bdFDYM
+members:
+- name: samuel
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: matt
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: seth
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: mac
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/bd330e54-b0f8-40af-99b8-87ee167298df
+- label: Last.fm
+  url: https://www.last.fm/music/edith+pike
+- label: Bandcamp
+  url: https://edithpike.bandcamp.com

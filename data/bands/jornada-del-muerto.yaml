@@ -1,0 +1,118 @@
+name: Jornada del Muerto
+slug: jornada-del-muerto
+aka:
+- Jornada Del Muerto
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- blackened
+country: Turkey
+country_code: TR
+city: Istanbul
+region: null
+geo:
+  lat: 41.0138
+  lon: 28.9497
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2020
+  - null
+description: A Band from İstanbul, Turkey playing blackened hardcore / screamo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Jornada+Del+Muerto/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/73ed87331e1335fcc74448bdf89b2c0f.jpg
+  width: 1024
+  height: 683
+  page: https://www.last.fm/music/Jornada+Del+Muerto
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://jornadadelmuerto.bandcamp.com
+releases:
+- title: One Last Flower
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1088551143_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desperateinfantrecords.bandcamp.com/album/one-last-flower
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4052040112
+      track: 353750361
+  source: https://desperateinfantrecords.bandcamp.com/album/one-last-flower
+  with_links: []
+- title: Pinturas Negras
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3294579258_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freshoutbreak.bandcamp.com/album/pinturas-negras
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3738109033
+      track: 4012161763
+  source: https://freshoutbreak.bandcamp.com/album/pinturas-negras
+  with_links: []
+- title: Born in Chaos
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3523197392_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jornadadelmuerto.bandcamp.com/album/born-in-chaos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 456435806
+      track: 1856721387
+  source: https://jornadadelmuerto.bandcamp.com/album/born-in-chaos
+  with_links: []
+live:
+- title: Jornada Del Muerto - Pinturas Negras (Live at Pur)
+  url: https://www.youtube.com/watch?v=IymIrvNQD-w
+  channel: Mevzu Records
+  kind: full_set
+  year: 2023
+  seconds: 987
+  views: 1028
+  embed:
+    type: youtube
+    video: IymIrvNQD-w
+- title: Jornada Del Muerto - Almost Full Set (Teslimiyet Gecesi III)
+  url: https://www.youtube.com/watch?v=MOKdcQzu9yU
+  channel: Mevzu Records
+  kind: full_set
+  year: 2021
+  seconds: 943
+  views: 509
+  embed:
+    type: youtube
+    video: MOKdcQzu9yU
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Jornada+Del+Muerto
+- label: Bandcamp
+  url: https://jornadadelmuerto.bandcamp.com

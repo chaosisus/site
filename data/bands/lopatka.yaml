@@ -1,0 +1,136 @@
+name: Lopatka
+slug: lopatka
+aka:
+- lopatka
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Past Like Scissors (2012)'
+periods: null
+description: Five-piece screamo band from Arkhangelsk and Novodvinsk (North of Russia). They started around the end of February 2009. Their first EP having been completely recorded in one day was released in summer of 2009 in Russia with help of TRVS Records (Moscow diy label).
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lopatka/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0007348861_10.jpg
+  width: 960
+  height: 720
+  page: https://lopatka.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lopatka.bandcamp.com
+releases:
+- title: lopatka
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0717128910_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trvsrecords.bandcamp.com/album/lopatka
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2364538450
+      track: 160323467
+  source: https://trvsrecords.bandcamp.com/album/lopatka
+  with_links: []
+- title: Summer 2010
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4294791042_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lopatka.bandcamp.com/album/summer-2010
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 699433831
+      track: 4244701199
+  source: https://lopatka.bandcamp.com/album/summer-2010
+  with_links: []
+- title: Past Like Scissors
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4136065902_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lopatka.bandcamp.com/album/past-like-scissors
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1597291064
+      track: 98950501
+  source: https://lopatka.bandcamp.com/album/past-like-scissors
+  with_links: []
+live: []
+members:
+- name: denis
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: maksim
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: kirill
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: duck
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: kip
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: kit
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lopatka
+- label: Bandcamp
+  url: https://lopatka.bandcamp.com

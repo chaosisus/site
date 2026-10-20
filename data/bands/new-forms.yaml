@@ -1,0 +1,159 @@
+name: New Forms
+slug: new-forms
+aka:
+- NEW FORMS
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: Boston
+region: Massachusetts
+geo:
+  lat: 42.3584
+  lon: -71.0598
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: an emoviolence band from Boston, Massachusetts
+description_source:
+  label: Bandcamp
+  url: https://newformsisaband.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0032327873_10.jpg
+  width: 1200
+  height: 900
+  page: https://newformsisaband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://newformsisaband.bandcamp.com
+releases:
+- title: As Dust Collects
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0118281057_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/as-dust-collects
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1854528798
+      track: 2536621873
+  source: https://zegemabeachrecords.bandcamp.com/album/as-dust-collects
+  with_links: []
+- title: Nothing's Sacred Anymore
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3179048581_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://newformsisaband.bandcamp.com/album/nothings-sacred-anymore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2291966459
+      track: 2937516281
+  source: https://newformsisaband.bandcamp.com/album/nothings-sacred-anymore
+  with_links: []
+live:
+- title: NEW FORMS - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=YBIcMnjuwhg
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1162
+  views: 398
+  embed:
+    type: youtube
+    video: YBIcMnjuwhg
+- title: New Forms - Live - June 22nd 2024 - Full Set -
+  url: https://www.youtube.com/watch?v=p-huPF1FdQs
+  channel: Montana Media
+  kind: full_set
+  year: 2024
+  seconds: 1129
+  views: 465
+  embed:
+    type: youtube
+    video: p-huPF1FdQs
+- title: New Forms (Boston emoviolence) live 2024-08-05 Westside Bowl, Youngstown, OH
+  url: https://www.youtube.com/watch?v=5VB42aa8HmA
+  channel: nicks2319
+  kind: full_set
+  year: 2024
+  seconds: 1163
+  views: 294
+  embed:
+    type: youtube
+    video: 5VB42aa8HmA
+- title: NEW FORMS - live at ZBR Fest 2023
+  url: https://www.youtube.com/watch?v=6wN2tgeBb84
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2023
+  seconds: 103
+  views: 320
+  embed:
+    type: youtube
+    video: 6wN2tgeBb84
+members:
+- name: Travis Fitzgerald
+  id: discogs:4070914
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Youth Funeral
+    slug: youth-funeral
+- name: Jake Letizia
+  id: discogs:5838901
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Lessener
+    slug: lessener
+  - name: Reveries
+    slug: reveries
+  - name: Districts
+    slug: null
+  - name: Twin Cyclist
+    slug: null
+  - name: Cape Crush
+    slug: null
+connected:
+- name: Lessener
+  slug: lessener
+  via:
+  - Jake Letizia
+- name: Reveries
+  slug: reveries
+  via:
+  - Jake Letizia
+- name: Youth Funeral
+  slug: youth-funeral
+  via:
+  - Travis Fitzgerald
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ae9afa90-e1e9-4f53-ba92-c9d6920f8b10
+- label: Last.fm
+  url: https://www.last.fm/music/New+Forms
+- label: Discogs
+  url: https://www.discogs.com/artist/7467236-New-Forms
+- label: Bandcamp
+  url: https://newformsisaband.bandcamp.com

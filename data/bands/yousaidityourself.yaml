@@ -1,0 +1,88 @@
+name: yousaidityourself
+slug: yousaidityourself
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Buffalo
+region: New York
+geo:
+  lat: 42.8865
+  lon: -78.8784
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/XFzzXgCuDXM/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=XFzzXgCuDXM
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://yousaidityourself.bandcamp.com
+releases:
+- title: because fate works both ways
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0323692646_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yousaidityourself.bandcamp.com/album/because-fate-works-both-ways
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1965728736
+      track: 2258770304
+  source: https://yousaidityourself.bandcamp.com/album/because-fate-works-both-ways
+  with_links: []
+live:
+- title: Yousaidityourself Live @ Screamo Fest 6/27/26
+  url: https://www.youtube.com/watch?v=XFzzXgCuDXM
+  channel: Fieldmouse Archive
+  kind: full_set
+  year: 2026
+  seconds: 1029
+  views: 102
+  embed:
+    type: youtube
+    video: XFzzXgCuDXM
+- title: yousaidityourself [FULL SET] Live at Area 54, Buffalo, NY, January 16, 2026
+  url: https://www.youtube.com/watch?v=Y65EzR0WA-I
+  channel: lakeeriemonster
+  kind: full_set
+  year: 2026
+  seconds: 788
+  views: 99
+  embed:
+    type: youtube
+    video: Y65EzR0WA-I
+- title: yousaidityourself [FULL SET] Live at Area 54, Buffalo, NY, April 11, 2026
+  url: https://www.youtube.com/watch?v=BHev8Yiom4U
+  channel: lakeeriemonster
+  kind: full_set
+  year: 2026
+  seconds: 1103
+  views: 84
+  embed:
+    type: youtube
+    video: BHev8Yiom4U
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/yousaidityourself
+- label: Bandcamp
+  url: https://yousaidityourself.bandcamp.com

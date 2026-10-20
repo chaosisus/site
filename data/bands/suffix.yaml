@@ -1,0 +1,126 @@
+name: Suffix
+slug: suffix
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2011)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/dl9_G9hX3_59bSHnX8YlYsP6EOSv2b0sMhj8oOzP3Qg/rs:fit/g:sm/q:90/h:333/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0MDA0/MDItMTc0NDUzODg3/Ni03MzMzLmpwZWc.jpeg
+  width: 500
+  height: 333
+  page: https://www.discogs.com/artist/2400402-Suffix-3
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2400402-Suffix-3
+releases:
+- title: No Matter How Fast We Run
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/auqSDV3P0PTl_88zKS2vwy9O5zbpfbWLoOtL8_Omp7M/rs:fit/g:sm/q:90/h:320/w:201/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDM4/NjMtMTMzNDc1MzU2/OS5qcGVn.jpeg
+    width: 201
+    height: 320
+  listen:
+    url: https://www.youtube.com/watch?v=P6eW5nO368w
+    platform: youtube
+    embed:
+      type: youtube
+      video: P6eW5nO368w
+  source: https://www.discogs.com/master/4182645-Suffix-3-No-Matter-How-Fast-We-Run
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Beau Navire
+  cover:
+    url: https://i.discogs.com/6PwrGx_GcjdGNPiBAhgNLHV9SG3gswPn0iV1TRSOU_Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODQy/MTYtMTQ0OTAzNTM0/MC01MzQyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=1wAfsZEEd00
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1wAfsZEEd00
+  source: https://www.discogs.com/master/681068-Suffix-3-Beau-Navire-Suffix-Beau-Navire
+  with_links:
+  - name: Beau Navire
+    slug: beau-navire
+live:
+- title: Suffix - 01/03/2011 - The Juicer - Chicago, IL (live, full set)
+  url: https://www.youtube.com/watch?v=Dc5-rn-G7LM
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2011
+  seconds: 957
+  views: 2757
+  embed:
+    type: youtube
+    video: Dc5-rn-G7LM
+- title: Suffix - 08/22/2011 - Wacky Kastle - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=dx845izj8EI
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2011
+  seconds: 1206
+  views: 1247
+  embed:
+    type: youtube
+    video: dx845izj8EI
+members:
+- name: Erik Anderson
+  id: discogs:8229940
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Lord Snow
+    slug: lord-snow
+  - name: Stormlight
+    slug: stormlight
+  - name: inosuke
+    slug: inosuke
+  - name: Lautrec
+    slug: null
+- name: Reese Dueringer
+  id: discogs:8258319
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Coping
+    slug: null
+connected:
+- name: inosuke
+  slug: inosuke
+  via:
+  - Erik Anderson
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Erik Anderson
+- name: Stormlight
+  slug: stormlight
+  via:
+  - Erik Anderson
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2400402-Suffix-3

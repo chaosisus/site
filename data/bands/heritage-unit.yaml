@@ -1,0 +1,137 @@
+name: Heritage Unit
+slug: heritage-unit
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: California
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: enjoy moving on (2017)'
+periods: null
+description: heritage unit is a screamo band from cali.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Heritage+Unit/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0006055695_10.jpg
+  width: 1200
+  height: 951
+  page: https://heritageunit.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://heritageunit.bandcamp.com
+releases:
+- title: Everything Made Obsolete
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3371079192_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://heritageunit.bandcamp.com/album/everything-made-obsolete
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3989452438
+      track: 2138769665
+  source: https://heritageunit.bandcamp.com/album/everything-made-obsolete
+  with_links: []
+- title: enjoy moving on
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1301000773_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://heritageunit.bandcamp.com/album/enjoy-moving-on
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1761853790
+      track: 4032400605
+  source: https://heritageunit.bandcamp.com/album/enjoy-moving-on
+  with_links: []
+live: []
+members:
+- name: Mark Chen
+  id: discogs:2572484
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Moldar
+    slug: moldar
+  - name: Summer Vacation
+    slug: null
+  - name: Ten Thousand Leagues
+    slug: null
+  - name: Winter Break
+    slug: null
+- name: Omar Romero
+  id: discogs:4548480
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Dream Caste
+    slug: null
+- name: Taylor Jewell
+  id: discogs:5850537
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Letters To Catalonia
+    slug: letters-to-catalonia
+  - name: Elle
+    slug: elle
+  - name: Ghost Spirit
+    slug: ghost-spirit
+  - name: Nuvolascura
+    slug: nuvolascura
+  - name: Vril
+    slug: null
+connected:
+- name: Elle
+  slug: elle
+  via:
+  - Taylor Jewell
+- name: Ghost Spirit
+  slug: ghost-spirit
+  via:
+  - Taylor Jewell
+- name: Letters To Catalonia
+  slug: letters-to-catalonia
+  via:
+  - Taylor Jewell
+- name: Moldar
+  slug: moldar
+  via:
+  - Mark Chen
+- name: Nuvolascura
+  slug: nuvolascura
+  via:
+  - Taylor Jewell
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Heritage+Unit
+- label: Discogs
+  url: https://www.discogs.com/artist/5310586-Heritage-Unit
+- label: Bandcamp
+  url: https://heritageunit.bandcamp.com

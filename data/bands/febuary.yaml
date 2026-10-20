@@ -1,0 +1,182 @@
+name: Febuary
+slug: febuary
+aka:
+- FEBUARY
+- february
+- febuary
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+- post-rock
+country: United States
+country_code: US
+city: Las Vegas
+region: Nevada
+geo:
+  lat: 36.175
+  lon: -115.1372
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - 2024
+- - 2024
+  - null
+description: Febuary is an American screamo band from Las Vegas, Nevada. They are one of the forefront and most commercially successful bands in the 2020s wave of the screamo genre, being amongst the first bands in the genre to play the major festival Coachella. They have released a full-length album and an EP.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Febuary_%28band%29
+photo:
+  url: https://f4.bcbits.com/img/0040241357_10.jpg
+  width: 954
+  height: 1200
+  page: https://febuaryxoxo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://febuaryxoxo.bandcamp.com
+releases:
+- title: February
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2424733266_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/february
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3482775687
+      track: 951993367
+  source: https://zegemabeachrecords.bandcamp.com/album/february
+  with_links: []
+- title: Run Like a Girl
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1375146515_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://febuaryxoxo.bandcamp.com/album/run-like-a-girl
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3030202637
+      track: 2195138399
+  source: https://febuaryxoxo.bandcamp.com/album/run-like-a-girl
+  with_links: []
+live:
+- title: febuary live @ the shed 11/22/24
+  url: https://www.youtube.com/watch?v=L_n6HV9BFOo
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1659
+  views: 48259
+  embed:
+    type: youtube
+    video: L_n6HV9BFOo
+- title: febuary live @ zebulon 1/25/25
+  url: https://www.youtube.com/watch?v=ki6EgLtpRXg
+  channel: hotstuff productions
+  kind: full_set
+  year: 2025
+  seconds: 1434
+  views: 15733
+  embed:
+    type: youtube
+    video: ki6EgLtpRXg
+- title: Febuary LIVE AT WKDU
+  url: https://www.youtube.com/watch?v=rwL5VJcQEyY
+  channel: WKDU PHILADELPHIA 91.7FM
+  kind: full_set
+  year: 2025
+  seconds: 1451
+  views: 10124
+  embed:
+    type: youtube
+    video: rwL5VJcQEyY
+- title: Febuary - Live at Baltimore, MD [FULL SET | NO BARRIER | 8/22/25]
+  url: https://www.youtube.com/watch?v=EfxQz5Q3jmY
+  channel: gloss
+  kind: full_set
+  year: 2025
+  seconds: 1767
+  views: 5385
+  embed:
+    type: youtube
+    video: EfxQz5Q3jmY
+members:
+- name: Rila Ogawa
+  id: discogs:15881324
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2023–present
+  also: []
+- name: Abby Walker
+  id: discogs:17435773
+  status: current
+  roles:
+  - drums
+  years: 2023–present
+  also: []
+- name: Airon Gauuf
+  id: discogs:15258600
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2023–present
+  also: []
+- name: Italy Jones
+  id: discogs:13062714
+  status: current
+  roles:
+  - bass
+  years: 2025–present
+  also:
+  - name: Clay Birds
+    slug: clay-birds
+- name: Steph Webb
+  id: discogs:17435803
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: 2023–2025
+  also: []
+- name: Dylan Samuel
+  id: null
+  status: former
+  roles:
+  - bass
+  years: '2024'
+  also: []
+connected:
+- name: Clay Birds
+  slug: clay-birds
+  via:
+  - Italy Jones
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/063d8997-c33b-4447-a064-dd6589522a4a
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Febuary_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Febuary
+- label: Discogs
+  url: https://www.discogs.com/artist/14698896-Febuary
+- label: Bandcamp
+  url: https://febuaryxoxo.bandcamp.com

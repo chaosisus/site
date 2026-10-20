@@ -1,0 +1,133 @@
+name: Portrait
+slug: portrait
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 1996
+formed_basis: source
+ended: 2001
+status: inactive
+status_basis: source
+periods:
+- - 1996
+  - 2001
+description: American emo-hardcore band from Atlanta, Georgia. Active from 1996 to 2001.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2244935-Portrait-4
+photo:
+  url: https://i.discogs.com/kp-I4LfsUfEH04xwylCOYWe0coW9ecr_v8sXRflKl38/rs:fit/g:sm/q:90/h:409/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyNDQ5/MzUtMTc1MjczOTc0/OS01MTgyLmpwZWc.jpeg
+  width: 600
+  height: 409
+  page: https://www.discogs.com/artist/2244935-Portrait-4
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2244935
+releases:
+- title: Portrait
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/s7qBgH0wjuWfljbjIotqK4bR-UTb57aDvrXi8Lv9ve0/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDA5/OTgtMTU5OTcxMDY2/Mi01NzY1LmpwZWc.jpeg
+    width: 588
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=VWqSF8oSjPs
+    platform: youtube
+    embed:
+      type: youtube
+      video: VWqSF8oSjPs
+  source: https://www.discogs.com/release/3000998-Portrait-4-Portrait
+  with_links: []
+- title: All My Chances seven inch recording
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2879419892_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stickfigurerecordings.bandcamp.com/album/all-my-chances-seven-inch-recording
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4036351047
+      track: 3392674390
+  source: https://stickfigurerecordings.bandcamp.com/album/all-my-chances-seven-inch-recording
+  with_links: []
+live: []
+members:
+- name: Jeph Burgoon
+  id: discogs:1389025
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Battlecat
+    slug: null
+  - name: The Kossabone Red
+    slug: null
+  - name: Airoes
+    slug: null
+  - name: Electrosleep International
+    slug: null
+- name: Susan Rose
+  id: discogs:1903908
+  status: current
+  roles:
+  - viola
+  years: null
+  also:
+  - name: The Weight
+    slug: null
+- name: Patrick Clarici
+  id: discogs:2144835
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Downpour
+    slug: null
+- name: James Arnold
+  id: discogs:2322592
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Daniel Fickle
+  id: discogs:2322593
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Scott McFarland
+  id: discogs:2322594
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Chapman Park
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4fd1beb2-575e-4940-bb59-2d13cf564548
+- label: Discogs
+  url: https://www.discogs.com/artist/2244935-Portrait-4

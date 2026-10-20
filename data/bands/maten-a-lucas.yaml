@@ -1,0 +1,80 @@
+name: maten a lucas
+slug: maten-a-lucas
+aka:
+- MATEN A LUCAS
+genres:
+- screamo
+tags:
+- emo
+- mathy
+country: Peru
+country_code: PE
+city: Trujillo
+region: null
+geo:
+  lat: -8.116
+  lon: -79.03
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: agresividad/dependencia (2026)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4bc734b886dc3f83757da2c365595d0b.jpg
+  width: 1200
+  height: 1600
+  page: https://www.last.fm/music/MATEN+A+LUCAS
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://matenalucas.bandcamp.com
+releases:
+- title: agresividad/dependencia
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0220988052_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://matenalucas.bandcamp.com/album/agresividad-dependencia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 53052228
+      track: 3914302082
+  source: https://matenalucas.bandcamp.com/album/agresividad-dependencia
+  with_links: []
+live:
+- title: 'maten a lucas - la floralma (full set) 21/08/2025: Buenos Aires, Trujillo'
+  url: https://www.youtube.com/watch?v=eIMSt7W_WVc
+  channel: Aguja Dinámica
+  kind: full_set
+  year: 2025
+  seconds: 1601
+  views: 220
+  embed:
+    type: youtube
+    video: eIMSt7W_WVc
+- title: maten a lucas - KillBill Fest [full set] 04/07/26
+  url: https://www.youtube.com/watch?v=vjSL_SQYBbQ
+  channel: Aguja Dinámica
+  kind: full_set
+  year: 2026
+  seconds: 1588
+  views: 112
+  embed:
+    type: youtube
+    video: vjSL_SQYBbQ
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/MATEN+A+LUCAS
+- label: Bandcamp
+  url: https://matenalucas.bandcamp.com

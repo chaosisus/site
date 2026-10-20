@@ -1,0 +1,105 @@
+name: Acrimonie
+slug: acrimonie
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: France
+country_code: FR
+city: Bordeaux
+region: New Aquitaine
+geo:
+  lat: 44.8412
+  lon: -0.5805
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2002)'
+periods: null
+description: French hardcore from Bordeaux that formed in early 2000. Some members of Acrimonie also played in G-77 and two members later formed aguirre.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Acrimonie/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e06921f7de404266b4971c221aa8cb51.jpg
+  width: 545
+  height: 350
+  page: https://www.last.fm/music/Acrimonie
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1167537-Acrimonie-2
+releases:
+- title: demo
+  type: ep
+  year: 2000
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=H7gYE-czR0k
+    platform: youtube
+    embed:
+      type: youtube
+      video: H7gYE-czR0k
+  source: https://www.youtube.com/watch?v=H7gYE-czR0k
+  with_links: []
+- title: Un Semblant De Structure Dans Le Chaos De Nos Vies
+  type: split
+  year: 2001
+  with:
+  - Cloudburst
+  cover:
+    url: https://i.discogs.com/57BNWQHQ0ME6v_4Ml4IwMoHrknbDMjVT5B6XVsYF2BM/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTM1/MDktMTYxNTk5NTEz/MS0yNzg4LmpwZWc.jpeg
+    width: 600
+    height: 583
+  listen:
+    url: https://www.youtube.com/watch?v=DaFVELxUl1s
+    platform: youtube
+    embed:
+      type: youtube
+      video: DaFVELxUl1s
+  source: https://www.discogs.com/release/1393509-Cloudburst-4-Acrimonie-2-Un-Semblant-De-Structure-Dans-Le-Chaos-De-Nos-Vies
+  with_links:
+  - name: Cloudburst
+    slug: cloudburst
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - La Quiete
+  cover:
+    url: https://i.discogs.com/buCOlqybj-pSNeLfXlwxGppLS1kMNIe0B5oxFswYL0U/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzI3/NDctMTU5OTUzOTI4/Mi0xMjQ0LmpwZWc.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=osl5bEkBXV4
+    platform: youtube
+    embed:
+      type: youtube
+      video: osl5bEkBXV4
+  source: https://www.discogs.com/master/415659-La-Quiete-Acrimonie-2-La-Quiete-Acrimonie
+  with_links:
+  - name: La Quiete
+    slug: la-quiete
+live: []
+members:
+- name: Hugues
+  id: discogs:1674367
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Aguirre
+    slug: null
+  - name: G-77
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Acrimonie
+- label: Discogs
+  url: https://www.discogs.com/artist/1167537-Acrimonie-2

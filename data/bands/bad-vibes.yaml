@@ -1,0 +1,120 @@
+name: Bad Vibes
+slug: bad-vibes
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: bv (2019)'
+periods: null
+description: Bad Vibes are a Screamo band from the south suburbs of Chicago.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Bad+Vibes/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c45b409d78834627c64e1db7d7817a53.jpg
+  width: 960
+  height: 620
+  page: https://www.last.fm/music/Bad+Vibes/+images/c45b409d78834627c64e1db7d7817a53
+  credit: Last.fm user raspberryhead
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://vadbibes.bandcamp.com
+releases:
+- title: (I)
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3922228319_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vadbibes.bandcamp.com/album/i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1168964881
+      track: 1266456534
+  source: https://vadbibes.bandcamp.com/album/i
+  with_links: []
+- title: bv
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2740807844_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vadbibes.bandcamp.com/album/bv
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 527420064
+      track: 385098472
+  source: https://vadbibes.bandcamp.com/album/bv
+  with_links: []
+live:
+- title: 'Bad Vibes - Full Set: Live at Electric Halloween 2017 (10.21.17)'
+  url: https://www.youtube.com/watch?v=hO6es43IRZg
+  channel: Cemetery Tapes
+  kind: full_set
+  year: 2017
+  seconds: 998
+  views: 1174
+  embed:
+    type: youtube
+    video: hO6es43IRZg
+- title: 'Bad Vibes - Full Set: Live at American Legion 452 (7.8.17)'
+  url: https://www.youtube.com/watch?v=0vZQoV7ycEk
+  channel: Cemetery Tapes
+  kind: full_set
+  year: 2017
+  seconds: 662
+  views: 581
+  embed:
+    type: youtube
+    video: 0vZQoV7ycEk
+members:
+- name: moe
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: quinn
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: phil
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: scott
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://vadbibes.bandcamp.com

@@ -1,0 +1,51 @@
+{{- $boot := `document.documentElement.classList.add("js");var v=location.hash.slice(1);if(!/^(grid|list|map|saved)$/.test(v))try{v=localStorage.getItem("view")}catch(e){}if(v==="list"||v==="map"||v==="saved")document.documentElement.dataset.view=v;document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".wordmark"))try{localStorage.setItem("view","grid")}catch(e){}});document.addEventListener("error",function(e){var i=e.target;if(i.tagName==="IMG"&&i.dataset.full&&i.src!==i.dataset.full){i.removeAttribute("srcset");i.src=i.dataset.full}},true)` -}}
+
+{{- $redirect := "" -}}
+{{- if and .IsPage (eq .Section "bands") }}{{ $redirect = partial "band-redirect.html" . }}{{ end -}}
+{{- $hashes := slice -}}
+{{- range slice $boot $redirect }}{{ with . }}{{ $hashes = $hashes | append (printf "'%s'" (resources.FromString (printf "inline-%s.js" (md5 .)) . | fingerprint "sha256").Data.Integrity) }}{{ end }}{{ end -}}
+{{- $connect := slice "'self'" -}}
+{{- with site.Params.formzeroEndpoint }}{{ with urls.Parse . }}{{ $connect = $connect | append (printf "%s://%s" .Scheme .Host) }}{{ end }}{{ end -}}
+{{- range site.Params.cspConnect }}{{ $connect = $connect | append . }}{{ end -}}
+<!doctype html>
+<html lang="en" data-view="grid">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' {{ delimit $hashes " " }} https://www.youtube.com https://s.ytimg.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; font-src 'self'; connect-src {{ delimit $connect " " }}; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://bandcamp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="description" content="{{ with .Params.description }}{{ . | plainify | truncate 160 }}{{ else }}{{ site.Params.description }}{{ end }}">
+    {{- $desc := "" }}{{ with .Params.description }}{{ $desc = . | plainify | truncate 160 }}{{ else }}{{ $desc = site.Params.description }}{{ end }}
+    {{- $shareTitle := cond .IsHome site.Params.tabTitle (printf "%s: %s" site.Params.tabTitle (.Params.name | default .Title)) }}
+    {{- $shareImage := "card.png" | absURL }}{{ $card := "summary_large_image" }}{{ with .Params.photo }}{{ if reflect.IsMap . }}{{ with .url }}{{ $shareImage = . }}{{ $card = "summary" }}{{ end }}{{ end }}{{ end }}
+    <link rel="canonical" href="{{ .Permalink }}">
+    <meta property="og:site_name" content="{{ site.Title }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ $shareTitle }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:image" content="{{ $shareImage }}">
+    <meta name="twitter:card" content="{{ $card }}">
+    <meta name="color-scheme" content="dark">
+    <title>{{ if .IsHome }}{{ site.Params.tabTitle }}{{ else }}{{ site.Params.tabTitle }}: {{ .Params.name | default .Title }}{{ end }}</title>
+    {{- with $redirect }}
+    <script>{{ . | safeJS }}</script>
+    {{- end }}
+    <script>{{ $boot | safeJS }}</script>
+    <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+    <link rel="icon" href="{{ "favicon-32.png" | relURL }}" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="{{ "favicon-180.png" | relURL }}">
+    <link rel="preload" href="{{ "fonts/sometype-mono-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ "fonts/special-elite-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ partialCached "asset.html" "player/player.css" "player/player.css" }}">
+    <link rel="stylesheet" href="{{ partialCached "asset.html" "site.css" "site.css" }}">
+    {{- block "head" . }}{{ end }}
+  </head>
+  <body>
+    {{ partial "header.html" . }}
+    {{ block "main" . }}{{ end }}
+    {{ block "scripts" . }}{{ end }}
+    <script src="{{ partialCached "asset.html" "saved.js" "saved.js" }}" defer></script>
+    <script src="{{ partialCached "asset.html" "profile.js" "profile.js" }}" defer></script>
+    <script src="{{ partialCached "asset.html" "player/player.js" "player/player.js" }}" data-bands="{{ with .Params.player_bands }}{{ . | relURL }}{{ else }}{{ "search.json" | relURL }}{{ end }}" defer></script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+name: Hetta
+slug: hetta
+aka:
+- HETTA
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Portugal
+country_code: PT
+city: Montijo
+region: null
+geo:
+  lat: 38.7067
+  lon: -8.9739
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Hetta is a band from the south bank of the Tejo that mixes post-hardcore and screamo with a raw, visceral urgency. Some songs dive into more extreme territory such as emoviolence, mathcore and noise rock, creating a chaotic but incredibly coherent sound. It is not music made to please, it is made to be felt, intensely and without filters.
+description_source:
+  label: Last.fm, translated
+  url: https://www.last.fm/music/Hetta/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0041258215_10.jpg
+  width: 805
+  height: 1200
+  page: https://hetta.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hetta.bandcamp.com
+releases:
+- title: Headlights
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3326125422_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/headlights
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 484567699
+      track: 3710330160
+  source: https://tombtreetapes.bandcamp.com/album/headlights
+  with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Alas
+  - Letterbombs
+  - Apostles of Eris
+  cover:
+    url: https://f4.bcbits.com/img/a2018444700_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hetta.bandcamp.com/album/split-with-alas-apostles-of-eris-and-letterbombs-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1581309081
+      track: 1057087931
+  source: https://hetta.bandcamp.com/album/split-with-alas-apostles-of-eris-and-letterbombs-2
+  with_links:
+  - name: Alas
+    slug: alas
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Apostles of Eris
+    slug: apostles-of-eris
+- title: Acetate
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2448596941_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/acetate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 185062559
+      track: 4098092954
+  source: https://tombtreetapes.bandcamp.com/album/acetate
+  with_links: []
+live:
+- title: Hetta - Acetate Release Show at Casa Capitão
+  url: https://www.youtube.com/watch?v=Hl_g7kVdKmM
+  channel: Hetta
+  kind: full_set
+  year: 2025
+  seconds: 2534
+  views: 621
+  embed:
+    type: youtube
+    video: Hl_g7kVdKmM
+- title: Hetta Iberian Tour Recap + Full Concert in León @ Secret Location
+  url: https://www.youtube.com/watch?v=sabJYU-pt5s
+  channel: Hetta
+  kind: full_set
+  year: 2026
+  seconds: 2372
+  views: 216
+  embed:
+    type: youtube
+    video: sabJYU-pt5s
+- title: HETTA@The Rincón Pío Sound, Don Benito 29/10/2022
+  url: https://www.youtube.com/watch?v=1Nf1T3gMEK8
+  channel: Radio RAG
+  kind: full_set
+  year: 2022
+  seconds: 1255
+  views: 386
+  embed:
+    type: youtube
+    video: 1Nf1T3gMEK8
+members:
+- name: João Pires
+  id: discogs:6710389
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Violent Pup
+    slug: null
+- name: Simão Simões
+  id: discogs:6876523
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Hetta
+- label: Discogs
+  url: https://www.discogs.com/artist/11816339-Hetta
+- label: Bandcamp
+  url: https://hetta.bandcamp.com

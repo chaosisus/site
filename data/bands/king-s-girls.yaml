@@ -1,0 +1,111 @@
+name: King's Girls
+slug: king-s-girls
+aka:
+- kings girls
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Halifax
+region: Nova Scotia
+geo:
+  lat: 44.6427
+  lon: -63.5769
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: KING''S GIRLS (2014)'
+periods: null
+description: kings girls is from halifax, nova scotia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/King%27s+Girls/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003434659_10.jpg
+  width: 1200
+  height: 900
+  page: https://kingsgirls.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kingsgirls.bandcamp.com
+releases:
+- title: numbers
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3190559110_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parkinglotrecords.bandcamp.com/album/numbers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3317410591
+      track: 851642477
+  source: https://parkinglotrecords.bandcamp.com/album/numbers
+  with_links: []
+- title: KING'S GIRLS
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1409802797_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kingsgirls.bandcamp.com/album/kings-girls-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 949104000
+      track: 1595243840
+  source: https://kingsgirls.bandcamp.com/album/kings-girls-2
+  with_links: []
+live: []
+members:
+- name: Dylan Chew
+  id: discogs:4744441
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: bluebird
+    slug: bluebird
+  - name: FRAIL HANDS
+    slug: frail-hands
+  - name: Soft Spot
+    slug: null
+  - name: Unreal Thought
+    slug: null
+  - name: Washing Machine
+    slug: null
+  - name: Proper Suggestions
+    slug: null
+  - name: Dye Clouds
+    slug: null
+  - name: Skywriting
+    slug: null
+connected:
+- name: bluebird
+  slug: bluebird
+  via:
+  - Dylan Chew
+  - dylan chew
+- name: FRAIL HANDS
+  slug: frail-hands
+  via:
+  - Dylan Chew
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/King%27s+Girls
+- label: Discogs
+  url: https://www.discogs.com/artist/3689433-Kings-Girls
+- label: Bandcamp
+  url: https://kingsgirls.bandcamp.com

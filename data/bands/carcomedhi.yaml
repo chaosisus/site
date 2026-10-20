@@ -1,0 +1,136 @@
+name: Carcomedhi
+slug: carcomedhi
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: Spain
+country_code: ES
+city: Nigrán
+region: null
+geo:
+  lat: 42.1415
+  lon: -8.8066
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Futuro en venta (2014)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0008623972_10.jpg
+  width: 640
+  height: 960
+  page: https://carcomedhi.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://carcomedhi.bandcamp.com
+releases:
+- title: Etilo-Eficacia
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1049263627_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://carcomedhi.bandcamp.com/album/etilo-eficacia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3242045894
+      track: 1894912953
+  source: https://carcomedhi.bandcamp.com/album/etilo-eficacia
+  with_links: []
+- title: Cristo
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0869482130_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://carcomedhi.bandcamp.com/album/cristo-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1082715881
+      track: 726611601
+  source: https://carcomedhi.bandcamp.com/album/cristo-ep
+  with_links: []
+- title: Futuro en venta
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3542394318_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://carcomedhi.bandcamp.com/album/futuro-en-venta
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1645170213
+      track: 3511929304
+  source: https://carcomedhi.bandcamp.com/album/futuro-en-venta
+  with_links: []
+live:
+- title: Carcomedhi-La Vida En Rojo (Live-Sala Gling Glo)
+  url: https://www.youtube.com/watch?v=A8I2_wROmIg
+  channel: carcomedhi
+  kind: live_song
+  year: 2006
+  seconds: 97
+  views: 1509
+  embed:
+    type: youtube
+    video: A8I2_wROmIg
+- title: Carcomedhi-Perdido Sebastian (Live-Sala Gling Glo-Vigo)
+  url: https://www.youtube.com/watch?v=d8XEzQLyIjo
+  channel: carcomedhi
+  kind: live_song
+  year: 2006
+  seconds: 157
+  views: 1133
+  embed:
+    type: youtube
+    video: d8XEzQLyIjo
+members:
+- name: Manurro
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Ruben
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Pyro
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Carcomedhi
+- label: Bandcamp
+  url: https://carcomedhi.bandcamp.com

@@ -1,0 +1,163 @@
+name: Sto Cosi Cosi
+slug: sto-cosi-cosi
+aka:
+- sto cosi cosi
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: emo violence and party hard from tokyo japan.
+description_source:
+  label: Bandcamp
+  url: https://stocosicosi.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0005393433_10.jpg
+  width: 720
+  height: 540
+  page: https://stocosicosi.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://stocosicosi.bandcamp.com
+releases:
+- title: Error
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://i.discogs.com/dLHaKKiblt8bIldEF2FE5kdOSswxMelJzmE002SMNGA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjU2/MzUtMTQxOTkwNzAw/MC00NzM4LmpwZWc.jpeg
+    width: 600
+    height: 593
+  listen:
+    url: https://www.youtube.com/watch?v=Lt9rHYZ369o
+    platform: youtube
+    embed:
+      type: youtube
+      video: Lt9rHYZ369o
+  source: https://www.discogs.com/release/6465635-Sto-Cosi-Cosi-Error-EP
+  with_links: []
+- title: Secret Agreement Under The City Lights
+  type: split
+  year: 2015
+  with:
+  - Atari
+  cover:
+    url: https://i.discogs.com/me1daX-gkimAbkcCjfLUI8r_umOMmPqDSeNHy4ipd4M/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODQz/NjctMTQ0MDM0MjE2/Ni04NTM5LmpwZWc.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=TGlHSOxUXbE
+    platform: youtube
+    embed:
+      type: youtube
+      video: TGlHSOxUXbE
+  source: https://www.discogs.com/release/7384367-Sto-Cosi-Cosi-Atari-8-Secret-Agreement-Under-The-City-Lights
+  with_links:
+  - name: Atari
+    slug: null
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Piri Reis
+  cover:
+    url: https://f4.bcbits.com/img/a4245191660_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/piri-reis-sto-cosi-cosi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1862687420
+      track: 2938391754
+  source: https://larry187.bandcamp.com/album/piri-reis-sto-cosi-cosi
+  with_links:
+  - name: Piri Reis
+    slug: piri-reis
+live:
+- title: STO COSI COSI | 10 SEPT 2016 @ FLYING SON, MIYAGI JAPAN
+  url: https://www.youtube.com/watch?v=5sxKnrwYvQY
+  channel: Mira Sutan
+  kind: full_set
+  year: 2016
+  seconds: 981
+  views: 752
+  embed:
+    type: youtube
+    video: 5sxKnrwYvQY
+- title: sto cosi cosi @ STUDIO NODE SHINJUKU
+  url: https://www.youtube.com/watch?v=pBHOaQZdAQI
+  channel: hrtk ngc
+  kind: full_set
+  year: 2013
+  seconds: 1220
+  views: 1633
+  embed:
+    type: youtube
+    video: pBHOaQZdAQI
+- title: sto cosi cosi@9spices
+  url: https://www.youtube.com/watch?v=disEnQM3138
+  channel: rxyxk
+  kind: full_set
+  year: 2012
+  seconds: 766
+  views: 878
+  embed:
+    type: youtube
+    video: disEnQM3138
+members:
+- name: Satoshi Hashizume
+  id: discogs:3352718
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Athelas
+    slug: null
+- name: So Takada
+  id: discogs:4170945
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Shiro Uchida
+  id: discogs:4170946
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Hiroki Yoshida
+  id: discogs:4170947
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sto+cosi+cosi
+- label: Discogs
+  url: https://www.discogs.com/artist/4170944-Sto-Cosi-Cosi
+- label: Bandcamp
+  url: https://stocosicosi.bandcamp.com

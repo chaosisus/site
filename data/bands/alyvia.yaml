@@ -1,0 +1,123 @@
+name: Alyvia
+slug: alyvia
+aka:
+- alyvia
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: California
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Southern California Screamo
+description_source:
+  label: Bandcamp
+  url: https://alyvia.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0040061514_10.jpg
+  width: 1200
+  height: 796
+  page: https://alyvia.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://alyvia.bandcamp.com
+releases:
+- title: alyvia
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1222943698_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alyvia.bandcamp.com/album/alyvia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2502981311
+      track: 1894277311
+  source: https://alyvia.bandcamp.com/album/alyvia
+  with_links: []
+live:
+- title: Alyvia | CALIFORNIA KICKS 3 Live @ Neck of the Woods 6.6.26
+  url: https://www.youtube.com/watch?v=V84ZbE4bv2E
+  channel: Counter
+  kind: full_set
+  year: 2026
+  seconds: 1140
+  views: 48
+  embed:
+    type: youtube
+    video: V84ZbE4bv2E
+- title: ALYVIA - FULL SET(1/22/26)
+  url: https://www.youtube.com/watch?v=0pVJR2Y_D54
+  channel: Juanpablofig
+  kind: full_set
+  year: 2026
+  seconds: 1163
+  views: 42
+  embed:
+    type: youtube
+    video: 0pVJR2Y_D54
+members:
+- name: Jack Von Bloeker
+  id: discogs:13062717
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Clay Birds
+    slug: clay-birds
+  - name: Kiowa
+    slug: null
+- name: George Jimenez
+  id: discogs:14449094
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Trains
+    slug: trains
+  - name: Youth Decline
+    slug: null
+- name: Josh Moore
+  id: discogs:16758892
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Trains
+    slug: trains
+  - name: Youth Decline
+    slug: null
+connected:
+- name: Trains
+  slug: trains
+  via:
+  - Josh Moore
+  - George Jimenez
+- name: Clay Birds
+  slug: clay-birds
+  via:
+  - Jack Von Bloeker
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Alyvia
+- label: Discogs
+  url: https://www.discogs.com/artist/16758952-Alyvia
+- label: Bandcamp
+  url: https://alyvia.bandcamp.com

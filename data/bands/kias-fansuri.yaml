@@ -1,0 +1,179 @@
+name: Kias Fansuri
+slug: kias-fansuri
+aka:
+- KIAS FANSURI
+- Kias
+- Kias.
+- kias
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: null
+region: Selangor
+geo: null
+formed: 2008
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Epic screamo band from Malaysia.
+description_source:
+  label: Bandcamp
+  url: https://kias.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0b5a00ddb5854b7a876ece3efd068e54.jpg
+  width: 440
+  height: 430
+  page: https://www.last.fm/music/Kias+Fansuri
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kias.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Only For The Sake Of Aching
+  - Synalgie Records
+  cover:
+    url: https://f4.bcbits.com/img/a4128971193_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://synalgierecords.bandcamp.com/album/only-for-the-sake-of-aching-kias-fansuri-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4112203907
+      track: 2908158569
+  source: https://www.discogs.com/release/3389608-Only-For-The-Sake-Of-Aching-Kias-Fansuri-Kias-Fansuri-Only-For-The-Sake-Of-Aching
+  with_links:
+  - name: Only For The Sake Of Aching
+    slug: only-for-the-sake-of-aching
+  - name: Synalgie Records
+    slug: null
+- title: Dua Tahun Pertama
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0679644426_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kias.bandcamp.com/album/dua-tahun-pertama
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4117035546
+      track: 2015017981
+  source: https://dogknightsproductions.bandcamp.com/album/dk173-kias-fansuri-dua-tahun-pertama-lp
+  with_links: []
+- title: Connection Part II
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0469658797_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kias.bandcamp.com/album/connection-part-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3885007288
+      track: 1271365824
+  source: https://kias.bandcamp.com/album/connection-part-ii
+  with_links: []
+- title: Swatantra
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1603116649_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kias.bandcamp.com/album/swatantra-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3701494031
+      track: 1513152866
+  source: https://kias.bandcamp.com/album/swatantra-2
+  with_links: []
+live: []
+members:
+- name: Akhmar Razak
+  id: discogs:1472481
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Elentári
+    slug: null
+- name: Azwari Zainal
+  id: discogs:1472482
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Utarid
+    slug: utarid
+  - name: Quantis
+    slug: quantis
+  - name: Piri Reis
+    slug: piri-reis
+  - name: Second Combat
+    slug: null
+- name: Qadzar Azarane
+  id: discogs:1472483
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Triangle
+    slug: null
+- name: Yusuf Zakaria
+  id: discogs:1472485
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Last Minute
+    slug: null
+  - name: Tools Of The Trade
+    slug: null
+- name: Yuhelmy Yusop
+  id: discogs:1472487
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Piri Reis
+  slug: piri-reis
+  via:
+  - Azwari Zainal
+- name: Quantis
+  slug: quantis
+  via:
+  - Azwari Zainal
+- name: Utarid
+  slug: utarid
+  via:
+  - Azwari Zainal
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kias+Fansuri
+- label: Discogs
+  url: https://www.discogs.com/artist/1358853-Kias-Fansuri
+- label: Bandcamp
+  url: https://kias.bandcamp.com

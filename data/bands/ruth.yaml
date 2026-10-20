@@ -1,0 +1,85 @@
+name: rûth
+slug: ruth
+aka:
+- rûth
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Singapore
+country_code: SG
+city: null
+region: null
+geo: null
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f90414ea9c11de78da3880ea5320b3ca.jpg
+  width: 2048
+  height: 1365
+  page: https://www.last.fm/music/r%C3%BBth
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://ru-eeth.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - ilill
+  - istilah
+  cover:
+    url: https://f4.bcbits.com/img/a3822774638_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 105755659
+      track: 1424321673
+  source: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
+  with_links:
+  - name: ilill
+    slug: ilill
+  - name: istilah
+    slug: istilah
+live:
+- title: rûth | analog factory | 21/05/16
+  url: https://www.youtube.com/watch?v=J-OiVpWz8To
+  channel: da.ruru
+  kind: full_set
+  year: 2016
+  seconds: 1438
+  views: 250
+  embed:
+    type: youtube
+    video: J-OiVpWz8To
+members: []
+connected:
+- name: Naedr
+  slug: naedr
+  via:
+  - Shafiq Agoes Djaja
+- name: Sjanse
+  slug: sjanse
+  via:
+  - Darul
+- name: Zainichi!
+  slug: zainichi
+  via:
+  - Darul
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/r%C3%BBth
+- label: Bandcamp
+  url: https://ru-eeth.bandcamp.com

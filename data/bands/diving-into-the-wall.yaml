@@ -1,0 +1,183 @@
+name: Diving Into The Wall
+slug: diving-into-the-wall
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- blackened
+country: Russia
+country_code: RU
+city: Rostov On Don
+region: null
+geo:
+  lat: 47.22
+  lon: 39.7077
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4165f5c051067849f83f4a73c4d91051.jpg
+  width: 1280
+  height: 854
+  page: https://www.last.fm/music/Diving+Into+The+Wall
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://divingintothewall.bandcamp.com
+releases:
+- title: Долгий Сезон Дождей
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3491181189_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://divingintothewall.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1851888282
+      track: 985324291
+  source: https://divingintothewall.bandcamp.com/album/-
+  with_links: []
+live: []
+members:
+- name: Михаил Сердюков
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Olše
+    slug: olse
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+- name: Руслан Гончаренко
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Olše
+    slug: olse
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+- name: Михаил Карякин
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Olše
+    slug: olse
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+- name: Дмитрий Глухов
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Olše
+    slug: olse
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
+connected:
+- name: Olše
+  slug: olse
+  via:
+  - Владислав Баранцев
+  - Вадим Чеповский
+  - Евгений Овчаренко
+  - Валерий Тихомиров
+  - Дмитрий Глухов
+- name: Marschak
+  slug: marschak
+  via:
+  - Мыкита Цветок
+  - Андрей Скворцов
+  - Дмитрий Глухов
+- name: Pro'Spect
+  slug: pro-spect
+  via:
+  - Дмитрий Тащилин
+  - Александр Вершинин
+  - Дмитрий Глухов
+- name: Every Time She Lied
+  slug: every-time-she-lied
+  via:
+  - Имам Шахбанов
+  - Дмитрий Глухов
+- name: SHOT TWICE
+  slug: shot-twice
+  via:
+  - Роман Саенко
+  - Дмитрий Глухов
+- name: The Bride of Changes
+  slug: the-bride-of-changes
+  via:
+  - Вадим Брайдов
+  - Дмитрий Глухов
+- name: Tarkovsky
+  slug: tarkovsky
+  via:
+  - Дмитрий Глухов
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Diving+Into+The+Wall
+- label: Bandcamp
+  url: https://divingintothewall.bandcamp.com

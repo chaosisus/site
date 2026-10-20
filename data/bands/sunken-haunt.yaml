@@ -1,0 +1,51 @@
+name: Sunken Haunt
+slug: sunken-haunt
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Meppen
+region: null
+geo:
+  lat: 52.6906
+  lon: 7.291
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://sunkenhaunt.bandcamp.com
+releases:
+- title: None Shall Enter / None Shall Leave
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1408205085_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sunkenhaunt.bandcamp.com/album/none-shall-enter-none-shall-leave-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4274237239
+      track: 3745763811
+  source: https://sunkenhaunt.bandcamp.com/album/none-shall-enter-none-shall-leave-ep
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sunken+Haunt
+- label: Bandcamp
+  url: https://sunkenhaunt.bandcamp.com

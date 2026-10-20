@@ -1,0 +1,144 @@
+name: Hamilton
+slug: hamilton
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Livonia
+region: Michigan
+geo:
+  lat: 42.3684
+  lon: -83.3527
+formed: 1996
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: A screamo hardcore band from Livonia, Michigan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Hamilton/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/770x0/074f335ba792d868deac12e2a5783cfa.jpg
+  width: 770
+  height: 510
+  page: https://www.last.fm/music/Hamilton
+  credit: Last.fm
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://hamilton666.bandcamp.com
+releases:
+- title: From This Wicked Fall
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/AZJdOV9lcM2PCfeeNbbyj0iS_UcN2oSwgWhh3AnlIOI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDg3/NjMtMTQwODA1Nzg3/MS0yODk3LmpwZWc.jpeg
+    width: 600
+    height: 596
+  listen: null
+  source: https://www.discogs.com/master/3167094-Hamilton-11-From-This-Wicked-Fall
+  with_links: []
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Paperback
+  cover:
+    url: https://i.discogs.com/_EvvdjmBYJTyt9zYoJ_MHrGozEX2OG7HuWmmvRHDBbI/rs:fit/g:sm/q:90/h:500/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODM5/NjktMTQwODA1ODEw/Ny0yMDk5LmpwZWc.jpeg
+    width: 498
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=dTFtdL28CGo
+    platform: youtube
+    embed:
+      type: youtube
+      video: dTFtdL28CGo
+  source: https://www.discogs.com/release/5983969-Hamilton-11-Paperback-Split
+  with_links:
+  - name: Paperback
+    slug: null
+- title: Once and Never Kings
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3294091350_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/once-and-never-kings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 224100808
+      track: 3811550383
+  source: https://larry187.bandcamp.com/album/once-and-never-kings
+  with_links: []
+live: []
+members:
+- name: James Obenour
+  id: discogs:3908984
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Silence Of Fall
+    slug: null
+  - name: The American Drama
+    slug: null
+  - name: Pillar Of Light
+    slug: null
+- name: Marty Herak
+  id: discogs:7943734
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Brian Galindo
+  id: discogs:1361893
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Killing Suspense
+    slug: null
+  - name: Few And Far Between
+    slug: null
+  - name: Silence Of Fall
+    slug: null
+  - name: Cielos
+    slug: null
+  - name: Touch the Clouds
+    slug: null
+- name: Charlie Murphy
+  id: discogs:3908981
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Silence Of Fall
+    slug: null
+  - name: Cielos
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/954041bd-a382-455f-9cb2-1fb74d53ce33
+- label: Discogs
+  url: https://www.discogs.com/artist/3104489-Hamilton-11
+- label: Bandcamp
+  url: https://hamilton666.bandcamp.com

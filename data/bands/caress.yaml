@@ -1,0 +1,56 @@
+name: caress
+slug: caress
+aka:
+- Caress
+genres:
+- emoviolence
+tags:
+- crust
+country: Switzerland
+country_code: CH
+city: Geneva
+region: null
+geo:
+  lat: 46.2022
+  lon: 6.1457
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0025284568_10.jpg
+  width: 1200
+  height: 900
+  page: https://caressemo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://caressemo.bandcamp.com
+releases:
+- title: Rien ne pourra jamais
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3183613370_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caressemo.bandcamp.com/album/rien-ne-pourra-jamais-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4055339817
+      track: 3535137332
+  source: https://caressemo.bandcamp.com/album/rien-ne-pourra-jamais-3
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://caressemo.bandcamp.com

@@ -1,0 +1,94 @@
+name: Trotsky
+slug: trotsky
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Clawson
+region: Michigan
+geo:
+  lat: 42.5334
+  lon: -83.1463
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Things We Fear Are The Things We Can’t Escape (2013)'
+periods: null
+description: Trotsky is a screamo band from Clawson, Michigan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Trotsky/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8f7e129633194d72ab120dc5ac4779c5.jpg
+  width: 500
+  height: 333
+  page: https://www.last.fm/music/Trotsky
+  credit: Last.fm
+links: []
+releases:
+- title: The Things We Fear Are The Things We Can’t Escape
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3391034705_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://driftwoodrecords.bandcamp.com/album/dwr106-the-things-we-fear-are-the-things-we-can-t-escape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2203329346
+      track: 1448162412
+  source: https://driftwoodrecords.bandcamp.com/album/dwr106-the-things-we-fear-are-the-things-we-can-t-escape
+  with_links: []
+live:
+- title: Trotsky (live at Jam's Garage)
+  url: https://www.youtube.com/watch?v=W3WqT7MYX2I
+  channel: benjamin yost
+  kind: full_set
+  year: 2020
+  seconds: 917
+  views: 144
+  embed:
+    type: youtube
+    video: W3WqT7MYX2I
+members:
+- name: Luke
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nick
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Joe
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Nathan
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Trotsky

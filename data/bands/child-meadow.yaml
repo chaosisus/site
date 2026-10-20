@@ -1,0 +1,268 @@
+name: Child Meadow
+slug: child-meadow
+aka:
+- CHILD MEADOW
+genres:
+- screamo
+tags:
+- emo
+country: France
+country_code: FR
+city: Toulon
+region: null
+geo:
+  lat: 43.1244
+  lon: 5.9284
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2018)'
+periods: null
+description: Child Meadow started in 2009 as a guitar / drum duo. Since 2017 we're a sextet. We're from Toulon, France.
+description_source:
+  label: Bandcamp
+  url: https://childmeadow.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0016123905_10.jpg
+  width: 960
+  height: 720
+  page: https://childmeadow.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://childmeadow.bandcamp.com
+releases:
+- title: Child Meadow
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/H3gaE7q3ucde3JX-5vai1cgE_a4QpzVUUbgZxur7sa8/rs:fit/g:sm/q:90/h:174/w:174/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTk5/MTItMTQ1OTI3OTEw/NS0yOTc0LnBuZw.jpeg
+    width: 174
+    height: 174
+  listen: null
+  source: https://www.discogs.com/release/8319912-Child-Meadow-Child-Meadow
+  with_links: []
+- title: Rad
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1629326874_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childmeadow.bandcamp.com/album/rad-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 620899112
+      track: 4185883384
+  source: https://childmeadow.bandcamp.com/album/rad-7
+  with_links: []
+- title: Crispy BBQ Tofu Burger
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2225123251_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caleiah.bandcamp.com/album/crispy-bbq-tofu-burger-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3173451355
+      track: 27101986
+  source: https://caleiah.bandcamp.com/album/crispy-bbq-tofu-burger-2
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Remek
+  cover:
+    url: https://f4.bcbits.com/img/a3360410192_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childmeadow.bandcamp.com/album/split-12-with-remek
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2385376483
+      track: 2812481215
+  source: https://childmeadow.bandcamp.com/album/split-12-with-remek
+  with_links:
+  - name: Remek
+    slug: null
+- title: It Hurts
+  type: split
+  year: 2016
+  with:
+  - Remek
+  - Paper plane crash
+  cover:
+    url: https://f4.bcbits.com/img/a1466422265_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/it-hurts
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 792604028
+      track: 2694693624
+  source: https://ifbrecords.bandcamp.com/album/it-hurts
+  with_links:
+  - name: Remek
+    slug: null
+  - name: Paper plane crash
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Appletop
+  cover:
+    url: https://f4.bcbits.com/img/a3319722149_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childmeadow.bandcamp.com/album/split-7-with-appletop
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 37853830
+      track: 1427911695
+  source: https://childmeadow.bandcamp.com/album/split-7-with-appletop
+  with_links:
+  - name: Appletop
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Piri Reis
+  cover:
+    url: https://f4.bcbits.com/img/a0037287319_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childmeadow.bandcamp.com/album/split-tape-with-piri-reis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3651622437
+      track: 2862999491
+  source: https://childmeadow.bandcamp.com/album/split-tape-with-piri-reis
+  with_links:
+  - name: Piri Reis
+    slug: piri-reis
+- title: Split
+  type: split
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3798027855_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://childmeadow.bandcamp.com/album/4-way-split-12
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Moss Rose
+  - Caton & Ophélie
+  - Duct Hearts
+  cover:
+    url: https://f4.bcbits.com/img/a2102919089_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lesdisquesrabat-joie.bandcamp.com/album/4-way-split-w-moss-rose-caton-oph-lie-duct-hearts-child-meadow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1132892347
+      track: 916188513
+  source: https://lesdisquesrabat-joie.bandcamp.com/album/4-way-split-w-moss-rose-caton-oph-lie-duct-hearts-child-meadow
+  with_links:
+  - name: Moss Rose
+    slug: moss-rose
+  - name: Caton & Ophélie
+    slug: null
+  - name: Duct Hearts
+    slug: null
+live:
+- title: CHILD MEADOW live im Venster99 (05.12.2013) (2/2)
+  url: https://www.youtube.com/watch?v=G9JeL1yWrUo
+  channel: PRiESTERSEMiNAR
+  kind: full_set
+  year: 2013
+  seconds: 817
+  views: 269
+  embed:
+    type: youtube
+    video: G9JeL1yWrUo
+members:
+- name: Pierre
+  id: discogs:1826755
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Bökanövsky
+    slug: bokanovsky
+  - name: Grand Detour
+    slug: null
+- name: Nicolas
+  id: discogs:2709630
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Bökanövsky
+    slug: bokanovsky
+  - name: Chasing Paperboy
+    slug: null
+  - name: Mikey Randall
+    slug: null
+  - name: Grand Detour
+    slug: null
+  - name: Cavalcads
+    slug: null
+- name: Clément Jeunet Fougerat
+  id: discogs:12027556
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Bökanövsky
+    slug: bokanovsky
+  - name: Grand Detour
+    slug: null
+  - name: Cavalcads
+    slug: null
+connected:
+- name: Bökanövsky
+  slug: bokanovsky
+  via:
+  - Pierre
+  - Nicolas
+  - Clément Jeunet Fougerat
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2554124-Child-Meadow
+- label: Bandcamp
+  url: https://childmeadow.bandcamp.com

@@ -1,0 +1,79 @@
+name: ryoushi
+slug: ryoushi
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Niigata
+region: null
+geo:
+  lat: 37.9226
+  lon: 139.0412
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: 北東 (2024)'
+periods: null
+description: Niigata skramz solo project
+description_source:
+  label: Bandcamp
+  url: https://ryoushi.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0033911409_10.jpg
+  width: 1200
+  height: 900
+  page: https://ryoushi.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ryoushi.bandcamp.com
+releases:
+- title: shinryakusurushishatachi
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2873859695_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ryoushi.bandcamp.com/album/shinryakusurushishatachi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1479191578
+      track: 2428673627
+  source: https://ryoushi.bandcamp.com/album/shinryakusurushishatachi
+  with_links: []
+- title: 北東
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3997859611_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ryoushi.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3284152008
+      track: 3088955875
+  source: https://ryoushi.bandcamp.com/album/-
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ryoushi
+- label: Bandcamp
+  url: https://ryoushi.bandcamp.com

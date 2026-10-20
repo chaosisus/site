@@ -1,0 +1,58 @@
+name: Green Grass
+slug: green-grass
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: In Life Or In Reverie (2012)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e8ec6b5eb3ea4a4cb22bb0aa3d760ffa.jpg
+  width: 624
+  height: 471
+  page: https://www.last.fm/music/Green+Grass/+images/e8ec6b5eb3ea4a4cb22bb0aa3d760ffa
+  credit: Last.fm user FMLoveChild
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://greengrassfields.bandcamp.com
+releases:
+- title: In Life Or In Reverie
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3349588545_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greengrassfields.bandcamp.com/album/in-life-or-in-reverie
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1181837645
+      track: 3872735496
+  source: https://greengrassfields.bandcamp.com/album/in-life-or-in-reverie
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://greengrassfields.bandcamp.com

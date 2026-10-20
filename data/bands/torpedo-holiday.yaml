@@ -1,0 +1,122 @@
+name: Torpedo Holiday
+slug: torpedo-holiday
+aka:
+- TORPEDO HOLIDAY
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Hamburg
+region: null
+geo:
+  lat: 53.5507
+  lon: 9.993
+formed: 2011
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2011
+  - 2015
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e48c78c72327427397205b0017c3fd74.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Torpedo+Holiday
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://torpedoholiday.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3458197100_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://torpedoholiday.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 769754914
+      track: 1818915236
+  source: https://torpedoholiday.bandcamp.com/album/s-t
+  with_links: []
+- title: konvene
+  type: split
+  year: 2013
+  with:
+  - Favorit Parker
+  cover:
+    url: https://f4.bcbits.com/img/a0110153545_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://torpedoholiday.bandcamp.com/album/konvene
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 822421764
+      track: 619275489
+  source: https://torpedoholiday.bandcamp.com/album/konvene
+  with_links:
+  - name: Favorit Parker
+    slug: null
+- title: melo / vulpo
+  type: split
+  year: 2013
+  with:
+  - Allfits
+  cover:
+    url: https://f4.bcbits.com/img/a0904040032_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://torpedoholiday.bandcamp.com/album/melo-vulpo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2001308792
+      track: 1024618242
+  source: https://torpedoholiday.bandcamp.com/album/melo-vulpo
+  with_links:
+  - name: Allfits
+    slug: null
+- title: Kuraĝo
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1814043504_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearethedaughters.bandcamp.com/album/watd08-kura-o
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 136806670
+      track: 281782348
+  source: https://wearethedaughters.bandcamp.com/album/watd08-kura-o
+  with_links: []
+live: []
+members: []
+connected:
+- name: Migal
+  slug: migal
+  via:
+  - Jan
+  - Nico Thiel
+  - Richie
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Torpedo+Holiday
+- label: Bandcamp
+  url: https://torpedoholiday.bandcamp.com

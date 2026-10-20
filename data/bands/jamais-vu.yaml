@@ -1,0 +1,83 @@
+name: Jamais Vu
+slug: jamais-vu
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: Shah Alam
+region: Selangor
+geo:
+  lat: 3.0851
+  lon: 101.5328
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Shah Alam & Kuantan consisted member from Kias, Piet Onthel, Amu Daria, Aster & Piri Reis.
+description_source:
+  label: Bandcamp
+  url: https://jamaisvupunx.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://jamaisvupunx.bandcamp.com
+releases:
+- title: Babak 1
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2439728006_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jamaisvupunx.bandcamp.com/album/babak-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4272450508
+      track: 3832795720
+  source: https://jamaisvupunx.bandcamp.com/album/babak-1
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Razones para el olvido
+  - Portia
+  - Löri
+  - Ümit
+  cover:
+    url: https://f4.bcbits.com/img/a2421611179_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/5-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2343365160
+      track: 4156747701
+  source: https://mcdla.bandcamp.com/album/5-way-split-2
+  with_links:
+  - name: Razones para el olvido
+    slug: razones-para-el-olvido
+  - name: Portia
+    slug: null
+  - name: Löri
+    slug: lori
+  - name: Ümit
+    slug: umit
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/11433611-Jamais-Vu-2
+- label: Bandcamp
+  url: https://jamaisvupunx.bandcamp.com

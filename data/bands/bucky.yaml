@@ -1,0 +1,82 @@
+name: Bucky.
+slug: bucky
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+- mathy
+country: United States
+country_code: US
+city: Merced
+region: California
+geo:
+  lat: 37.3022
+  lon: -120.483
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Bucky. (2021)'
+periods: null
+description: Emoviolence outfit from the CV
+description_source:
+  label: Bandcamp
+  url: https://buckymcbadbat.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0025352798_10.jpg
+  width: 960
+  height: 1200
+  page: https://buckymcbadbat.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://buckymcbadbat.bandcamp.com
+releases:
+- title: Bucky.
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0020124852_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://buckymcbadbat.bandcamp.com/album/bucky
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3775474646
+      track: 3996009254
+  source: https://buckymcbadbat.bandcamp.com/album/bucky
+  with_links: []
+live: []
+members:
+- name: Nick Wunker
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Lucas Morales
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Bucky.
+- label: Discogs
+  url: https://www.discogs.com/artist/10148368-Bucky
+- label: Bandcamp
+  url: https://buckymcbadbat.bandcamp.com

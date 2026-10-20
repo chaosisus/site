@@ -1,0 +1,174 @@
+name: fingerswoventogether
+slug: fingerswoventogether
+aka:
+- FINGERSWOVENTOGETHER
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Jacksonville
+region: Florida
+geo:
+  lat: 30.3322
+  lon: -81.6556
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: screamo from Jacksonville, FL.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/fingerswoventogether/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0036610156_10.jpg
+  width: 996
+  height: 863
+  page: https://fingerswoven2gether.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fingerswoven2gether.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - agile
+  - Opposition Dolls
+  cover:
+    url: https://i.discogs.com/xpbAVcfHa_9pjQ54mpnQtNJqEhjCuOFGJFw5Yb4cE_s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzE0/MjEyLTE3ODgzMjA2/OTctODgxMy5qcGVn.jpeg
+    width: 600
+    height: 598
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_l7gP0LPBOL8hi6kROBE-9RlpUH9Vb3pqU
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_l7gP0LPBOL8hi6kROBE-9RlpUH9Vb3pqU
+  source: https://www.discogs.com/master/4332642-agile-6-fingerswoventogether-Opposition-Dolls-3-way-split-
+  with_links:
+  - name: agile
+    slug: agile
+  - name: Opposition Dolls
+    slug: opposition-dolls
+- title: As the Lie Became Truth
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2779746903_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/as-the-lie-became-truth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 392396757
+      track: 2358642272
+  source: https://larry187.bandcamp.com/album/as-the-lie-became-truth
+  with_links: []
+live:
+- title: fingerswoventogether - Live @ WREK
+  url: https://www.youtube.com/watch?v=Hm9zzqJ91Ko
+  channel: WREK Atlanta
+  kind: full_set
+  year: 2025
+  seconds: 986
+  views: 581
+  embed:
+    type: youtube
+    video: Hm9zzqJ91Ko
+- title: FINGERSWOVENTOGETHER | Jacksonville, FL | 07.27.2025 |
+  url: https://www.youtube.com/watch?v=RDHdXRMO63g
+  channel: Epicure Media
+  kind: full_set
+  year: 2025
+  seconds: 1196
+  views: 229
+  embed:
+    type: youtube
+    video: RDHdXRMO63g
+- title: fingerswoventogether LIVE @ The S.P.O.T. 7/12/24
+  url: https://www.youtube.com/watch?v=bqgQaBDNSls
+  channel: Best Life Productions
+  kind: full_set
+  year: 2024
+  seconds: 1355
+  views: 355
+  embed:
+    type: youtube
+    video: bqgQaBDNSls
+- title: fingerswoventogether live at american legion post 92, hollywood, fl (3/2/25)
+  url: https://www.youtube.com/watch?v=Y_wzjvWb5hA
+  channel: fightuntilblood
+  kind: full_set
+  year: 2025
+  seconds: 1062
+  views: 153
+  embed:
+    type: youtube
+    video: Y_wzjvWb5hA
+- title: fingerswoventogether - Live at South Bend Commons (Full Set) 03-07-2025
+  url: https://www.youtube.com/watch?v=3oauSIsXA_s
+  channel: Toxic Stoke Collective
+  kind: full_set
+  year: 2025
+  seconds: 1483
+  views: 127
+  embed:
+    type: youtube
+    video: 3oauSIsXA_s
+- title: FINGERSWOVENTOGETHER Live | Jacksonville, FL | 04.25.2025 |
+  url: https://www.youtube.com/watch?v=v2tfxa-Yj_I
+  channel: Epicure Media
+  kind: full_set
+  year: 2025
+  seconds: 1548
+  views: 126
+  embed:
+    type: youtube
+    video: v2tfxa-Yj_I
+members:
+- name: Noah Williams
+  id: discogs:5373333
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Exaltarist
+    slug: null
+  - name: Flask
+    slug: null
+  - name: Unregistered Weapon
+    slug: null
+  - name: Step 2 This
+    slug: null
+- name: Amy Anez
+  id: discogs:14271373
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Gravess
+    slug: gravess
+  - name: I Love You This Much
+    slug: null
+connected:
+- name: Gravess
+  slug: gravess
+  via:
+  - Amy Anez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/fingerswoventogether
+- label: Discogs
+  url: https://www.discogs.com/artist/15362310-fingerswoventogether
+- label: Bandcamp
+  url: https://fingerswoven2gether.bandcamp.com

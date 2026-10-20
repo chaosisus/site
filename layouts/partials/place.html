@@ -1,0 +1,4 @@
+{{- $parts := slice -}}
+{{- with .Params.city }}{{ $parts = $parts | append . }}{{ else }}{{ with $.Params.region }}{{ $parts = $parts | append . }}{{ end }}{{ end -}}
+{{- with .Params.country }}{{ $parts = $parts | append . }}{{ end -}}
+{{- return delimit $parts ", " -}}

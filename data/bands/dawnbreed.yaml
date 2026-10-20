@@ -1,0 +1,236 @@
+name: Dawnbreed
+slug: dawnbreed
+aka: []
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+country: Germany
+country_code: DE
+city: Böblingen
+region: Baden-Württemberg
+geo:
+  lat: 48.6821
+  lon: 9.0117
+formed: 1994
+formed_basis: source
+ended: 2000
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 2000
+description: Emotional hardcore / Screamo band from Böblingen, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/885335-Dawnbreed
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ddcc4c8ca22b1c61fc22042dd4a94ae0.jpg
+  width: 404
+  height: 434
+  page: https://www.last.fm/music/Dawnbreed
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/885335
+releases:
+- title: Unvollkommenheit
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/Tzaqa4ObW9qPYqRHDAiVBFkHOurwgD_Q8xfibfnj5JE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTgz/NDAtMTQwNzM2ODEx/OS04Nzk2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/master/1791029-Dawnbreed-Unvollkommenheit
+  with_links: []
+- title: Amoklaufgefühl
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/fa3883f7-b4d2-4d76-a16c-675ba7a9120e/13400843680-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=BMWSMebSJMk
+    platform: youtube
+    embed:
+      type: youtube
+      video: BMWSMebSJMk
+  source: https://musicbrainz.org/release-group/05e251e2-6671-4543-a701-1680fe0ed252
+  with_links: []
+- title: Kiosk
+  type: lp
+  year: 1995
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/2ba0a96d-9f1d-46eb-89cd-8e996008223d/13400849089-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=I6hZNAMB3Pk
+    platform: youtube
+    embed:
+      type: youtube
+      video: I6hZNAMB3Pk
+  source: https://musicbrainz.org/release-group/b58201c7-9e8f-4f54-93a1-78ce7626049f
+  with_links: []
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Mine
+  cover:
+    url: https://coverartarchive.org/release/bf338365-94c5-45a8-96d2-21d02c27e582/13400853926-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=ckK66FAPTMw
+    platform: youtube
+    embed:
+      type: youtube
+      video: ckK66FAPTMw
+  source: https://musicbrainz.org/release-group/c0586505-9fb5-4d80-9fce-755c2863fc50
+  with_links:
+  - name: Mine
+    slug: null
+- title: Aroma
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/ce772faf-719d-40b8-b4fb-db99d4eff782/13400815953-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=yCuxXF9ey9E
+    platform: youtube
+    embed:
+      type: youtube
+      video: yCuxXF9ey9E
+  source: https://musicbrainz.org/release-group/f2335222-72b2-34c9-886e-2d9ec3d89ed5
+  with_links: []
+live:
+- title: Dawnbreed live at Substage Karlsruhe 1997
+  url: https://www.youtube.com/watch?v=86NWLOJLKBA
+  channel: unARTigNYC
+  kind: full_set
+  year: 1997
+  seconds: 3079
+  views: 647
+  embed:
+    type: youtube
+    video: 86NWLOJLKBA
+- title: DAWNBREED - 1995-10-13 - Stuttgart, Germany - [Röhre] - Full Live Set - Complete Show - (#013#)
+  url: https://www.youtube.com/watch?v=DhywVR_FDio
+  channel: ad acta
+  kind: full_set
+  year: 1995
+  seconds: 2557
+  views: 415
+  embed:
+    type: youtube
+    video: DhywVR_FDio
+members:
+- name: Felix Böhlken
+  id: discogs:1245456
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sabeth
+    slug: null
+- name: Helm Pfohl
+  id: discogs:1337311
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Monochrome
+    slug: null
+  - name: The Dawnbreed & Monochrome Collective
+    slug: null
+- name: Marc Calmbach
+  id: discogs:1337312
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Monochrome
+    slug: null
+  - name: The Dawnbreed & Monochrome Collective
+    slug: null
+- name: Dominik Thomann
+  id: discogs:1337314
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Monochrome
+    slug: null
+  - name: The Dawnbreed & Monochrome Collective
+    slug: null
+- name: Ahlie Schaubel
+  id: discogs:1672174
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Soulboy Collective
+    slug: null
+  - name: Monochrome
+    slug: null
+  - name: Elektrolochmann
+    slug: null
+  - name: Montevale
+    slug: null
+  - name: All Ways Ultra
+    slug: null
+- name: Tom Nachbauer
+  id: discogs:1672189
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Monochrome
+    slug: null
+  - name: The Dawnbreed & Monochrome Collective
+    slug: null
+- name: Alex Cigale
+  id: discogs:1766191
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Monochrome
+    slug: null
+  - name: The Dawnbreed & Monochrome Collective
+    slug: null
+- name: Gommel
+  id: discogs:2881979
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Monochrome
+    slug: null
+  - name: The Dawnbreed & Monochrome Collective
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/21fee0fb-d6f5-4d11-b65a-8e1b1e6e9093
+- label: Last.fm
+  url: https://www.last.fm/music/Dawnbreed
+- label: Discogs
+  url: https://www.discogs.com/artist/885335-Dawnbreed

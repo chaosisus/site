@@ -1,0 +1,75 @@
+name: Araby
+slug: araby
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Grimsby
+region: Ontario
+geo:
+  lat: 43.2001
+  lon: -79.5663
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: alone. (2012)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/39ad5daaa3844c308da646004a2f8254.jpg
+  width: 720
+  height: 485
+  page: https://www.last.fm/music/Araby/+images/39ad5daaa3844c308da646004a2f8254
+  credit: Last.fm user Drakemirow
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://araby.bandcamp.com
+releases:
+- title: alone.
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1936606059_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://araby.bandcamp.com/album/alone
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2526067170
+      track: 1657956294
+  source: https://araby.bandcamp.com/album/alone
+  with_links: []
+- title: greetings from...
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3603488279_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://araby.bandcamp.com/album/greetings-from
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2203457030
+      track: 593602948
+  source: https://araby.bandcamp.com/album/greetings-from
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://araby.bandcamp.com

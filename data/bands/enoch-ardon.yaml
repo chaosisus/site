@@ -1,0 +1,91 @@
+name: Enoch Ardon
+slug: enoch-ardon
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Spain
+country_code: ES
+city: Oviedo
+region: null
+geo:
+  lat: 43.3603
+  lon: -5.8448
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Dedos rotos (2014)'
+periods: null
+description: Enoch Ardon is a chaotic screamo band from Oviedo, Spain. They play a mid-90's style of screamo / hardcore in the vein of Orchid.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Enoch+Ardon/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/78e33877ab7f4df89bc4b791b698e90f.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Enoch+Ardon
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://enochardon.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3481111167_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://enochardon.bandcamp.com/album/s-t-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4041853279
+      track: 163995752
+  source: https://enochardon.bandcamp.com/album/s-t-7
+  with_links: []
+- title: Dedos rotos
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2284702829_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearethedaughters.bandcamp.com/album/watd05-dedos-rotos-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 538415510
+      track: 2598151338
+  source: https://wearethedaughters.bandcamp.com/album/watd05-dedos-rotos-7
+  with_links: []
+live: []
+members:
+- name: Alfonso Álvarez
+  id: mb:90b23f03-fe1a-47ee-be9d-fe6b4e21e2f3
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Baseball Furies
+    slug: null
+connected:
+- name: Hyena
+  slug: hyena
+  via:
+  - Alfonso Álvarez Suárez
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/25f77765-8a67-4a68-abc4-d46aab5fce8d
+- label: Last.fm
+  url: https://www.last.fm/music/Enoch+Ardon
+- label: Bandcamp
+  url: https://enochardon.bandcamp.com

@@ -1,0 +1,159 @@
+name: Moldar
+slug: moldar
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+country: United States
+country_code: US
+city: Pasadena
+region: California
+geo:
+  lat: 34.1478
+  lon: -118.1445
+formed: 2007
+formed_basis: source
+ended: 2009
+status: inactive
+status_basis: source
+periods:
+- - 2007
+  - 2009
+description: Moldar was a three-piece screamo band from Pasadena, California. They started in November of 2007 and their last show was on August 21, 2009.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Moldar/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/37942e489bf3404dbc3bcf02f91b5379.jpg
+  width: 600
+  height: 401
+  page: https://www.last.fm/music/Moldar
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2710811-Moldar
+releases:
+- title: Five Songs
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/-8lh-leWLfgBmed5LfjBIAcJGZQVP9r35J6cq0Ge9eY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTAx/NTU2LTE2NjYzODc3/ODAtNTUzOS5qcGVn.jpeg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=bMFADGW42-I
+    platform: youtube
+    embed:
+      type: youtube
+      video: bMFADGW42-I
+  source: https://www.discogs.com/release/24901556-Moldar-Five-Songs
+  with_links: []
+- title: Last Five
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/urpApPIZ_FohFs4eC0Mxp9IKvhJmb38ggNFkcydixAI/rs:fit/g:sm/q:90/h:320/w:296/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDEy/NjItMTMzNDgxNjA4/MC5qcGVn.jpeg
+    width: 296
+    height: 320
+  listen:
+    url: https://www.youtube.com/watch?v=LWnTPI2BSyc
+    platform: youtube
+    embed:
+      type: youtube
+      video: LWnTPI2BSyc
+  source: https://www.discogs.com/release/3541262-Moldar-Last-Five-Ep
+  with_links: []
+- title: Sell My Pipe If You Have To
+  type: split
+  year: 2009
+  with:
+  - Matsuri
+  cover:
+    url: https://i.discogs.com/jeLu3gw_fVbLOzgqGWQeS1mIM3aU5iRLLWgjCY3Ck-c/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MjU3/NTAtMTY3NTM4MTUz/MS0xNzAyLmpwZWc.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=eHWI-ghOxWk
+    platform: youtube
+    embed:
+      type: youtube
+      video: eHWI-ghOxWk
+  source: https://www.discogs.com/release/4625750-Moldar-Matsuri-Sell-My-Pipe-If-You-Have-To
+  with_links:
+  - name: Matsuri
+    slug: matsuri
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Calculator
+  cover:
+    url: https://i.discogs.com/sD6NyefXwH0ocTNYAxD2KdJVwMjH_0dFbWWzpd1j01Q/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjU1/NTQtMTQwMDk4NzYy/MS03Mjk2LmpwZWc.jpeg
+    width: 200
+    height: 200
+  listen:
+    url: https://www.youtube.com/watch?v=2tG9kCTMwHo
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2tG9kCTMwHo
+  source: https://www.discogs.com/release/5725554-Moldar-Calculator-Split-
+  with_links:
+  - name: Calculator
+    slug: null
+live: []
+members:
+- name: Mark Chen
+  id: discogs:2572484
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Heritage Unit
+    slug: heritage-unit
+  - name: Summer Vacation
+    slug: null
+  - name: Ten Thousand Leagues
+    slug: null
+  - name: Winter Break
+    slug: null
+- name: Andrew Yeung
+  id: discogs:4623642
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Matsuri
+    slug: matsuri
+  - name: no tongue
+    slug: no-tongue
+  - name: Ten Thousand Leagues
+    slug: null
+- name: Bryan
+  id: discogs:11868812
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Heritage Unit
+  slug: heritage-unit
+  via:
+  - Mark Chen
+- name: Matsuri
+  slug: matsuri
+  via:
+  - Andrew Yeung
+- name: no tongue
+  slug: no-tongue
+  via:
+  - Andrew Yeung
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Moldar
+- label: Discogs
+  url: https://www.discogs.com/artist/2710811-Moldar

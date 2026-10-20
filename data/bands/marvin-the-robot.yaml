@@ -1,0 +1,67 @@
+name: Marvin the Robot
+slug: marvin-the-robot
+aka: []
+genres:
+- screamo
+tags: []
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Аффективные расстройства моих друзей (2020)'
+periods: null
+description: Moscow, Russia. 2019-...
+description_source:
+  label: Bandcamp
+  url: https://marvintherobotband.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0024083901_10.jpg
+  width: 1200
+  height: 1200
+  page: https://marvintherobotband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://marvintherobotband.bandcamp.com
+releases:
+- title: Аффективные расстройства моих друзей
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2696356768_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marvintherobotband.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4245400011
+      track: 175666531
+  source: https://marvintherobotband.bandcamp.com/album/-
+  with_links: []
+live:
+- title: Marvin the Robot LIVE at Strum Around Studios
+  url: https://www.youtube.com/watch?v=mxOWsoKcvco
+  channel: Strum Around Studios Sandusky OH
+  kind: full_set
+  year: 2018
+  seconds: 1406
+  views: 18
+  embed:
+    type: youtube
+    video: mxOWsoKcvco
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://marvintherobotband.bandcamp.com

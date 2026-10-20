@@ -1,0 +1,94 @@
+name: Serotonin Mist
+slug: serotonin-mist
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Shinjuku City
+region: null
+geo:
+  lat: 35.6912
+  lon: 139.7085
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Hardcore band from Tokyo / Shinjuku City, Japan.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17716743-Serotonin-Mist
+photo:
+  url: https://f4.bcbits.com/img/0046636877_10.jpg
+  width: 1200
+  height: 985
+  page: https://serotoninmist.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://serotoninmist.bandcamp.com
+releases:
+- title: 現実の鏡 (Mirror of Reality)
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3428801375_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://serotoninmist.bandcamp.com/album/mirror-of-reality
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3808852708
+      track: 761022177
+  source: https://serotoninmist.bandcamp.com/album/mirror-of-reality
+  with_links: []
+live:
+- title: '[OST] SEROTONIN MIST - FEBRUARY 22, 2025'
+  url: https://www.youtube.com/watch?v=NNrXoq7x3GQ
+  channel: Okinawa Snuff Tapes
+  kind: full_set
+  year: 2025
+  seconds: 1383
+  views: 846
+  embed:
+    type: youtube
+    video: NNrXoq7x3GQ
+- title: Serotonin Mist - LIVE - 2024-09-07 at Shimokitazawa SPREAD, Japan
+  url: https://www.youtube.com/watch?v=tO07Jf5HCXI
+  channel: monji
+  kind: full_set
+  year: 2024
+  seconds: 785
+  views: 863
+  embed:
+    type: youtube
+    video: tO07Jf5HCXI
+- title: Serotonin Mist @秋葉原音楽館 2025.09.20
+  url: https://www.youtube.com/watch?v=O4IT3l2S_xk
+  channel: miyashitasammy
+  kind: full_set
+  year: 2025
+  seconds: 1332
+  views: 429
+  embed:
+    type: youtube
+    video: O4IT3l2S_xk
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Serotonin+Mist
+- label: Discogs
+  url: https://www.discogs.com/artist/17716743-Serotonin-Mist
+- label: Bandcamp
+  url: https://serotoninmist.bandcamp.com

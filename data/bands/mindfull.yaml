@@ -1,0 +1,138 @@
+name: Mindfull
+slug: mindfull
+aka: []
+genres:
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: whitebelt emoviolence from indianapolis
+description_source:
+  label: Bandcamp
+  url: https://mindfullofbullets.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/04181d12de6bd163b1de2e6ff766c170.jpg
+  width: 1178
+  height: 1200
+  page: https://www.last.fm/music/Mindfull
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mindfullofbullets.bandcamp.com
+releases:
+- title: Capriccio In C# Minor
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4251520733_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mindfullofbullets.bandcamp.com/album/capriccio-in-c-minor
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2853239324
+      track: 4128992900
+  source: https://mindfullofbullets.bandcamp.com/album/capriccio-in-c-minor
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Sykamore
+  - Edward Abbey
+  - septumswordfight
+  cover:
+    url: https://f4.bcbits.com/img/a2691985181_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mindfullofbullets.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1369771600
+      track: 3075857154
+  source: https://mindfullofbullets.bandcamp.com/album/four-way-split
+  with_links:
+  - name: Sykamore
+    slug: sykamore
+  - name: Edward Abbey
+    slug: edward-abbey
+  - name: septumswordfight
+    slug: null
+- title: If I Could Synthesize...
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1734562800_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mindfullofbullets.bandcamp.com/album/if-i-could-synthesize
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 938955607
+      track: 322758842
+  source: https://mindfullofbullets.bandcamp.com/album/if-i-could-synthesize
+  with_links: []
+live:
+- title: MINDFULL - 12/12/25 (Live at HEALER)
+  url: https://www.youtube.com/watch?v=tcUEXEVJIpg
+  channel: Plural Pictures
+  kind: full_set
+  year: 2025
+  seconds: 794
+  views: 99
+  embed:
+    type: youtube
+    video: tcUEXEVJIpg
+members:
+- name: jay
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: gavin
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: maeve
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: andrew
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mindfull
+- label: Discogs
+  url: https://www.discogs.com/artist/18302481-Mindfull
+- label: Bandcamp
+  url: https://mindfullofbullets.bandcamp.com

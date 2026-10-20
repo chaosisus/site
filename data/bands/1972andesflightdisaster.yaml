@@ -1,0 +1,94 @@
+name: 1972andesflightdisaster
+slug: 1972andesflightdisaster
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2015
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2015
+  - 2015
+description: 1972andesflightdisaster is a screamo/emo-hardcore band currently based in Los Angeles. They formed sometime in the mid-2010s in San Pedro, California, playing a 90s-influenced form of screamo. They were known for their intense live performances, often including blood and playing while on the floor. They have been on hiatus since late 2015, after releasing a solo EP and a split single with All My Wishes Were Thrown Down A Well And Should Die There.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4563296-1972andesflightdisaster
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bf0d21cb0dd9cafdaef7dc2d2d830908.jpg
+  width: 672
+  height: 684
+  page: https://www.last.fm/music/1972andesflightdisaster
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://1972afd.bandcamp.com
+releases:
+- title: Lament
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3698629041_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://badbreakrecords.bandcamp.com/album/lament
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2435376841
+      track: 2353227907
+  source: https://badbreakrecords.bandcamp.com/album/lament
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - All My Wishes Were Thrown Down a Well and Should Die There
+  cover:
+    url: https://f4.bcbits.com/img/a2284972343_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://1972afd.bandcamp.com/album/split-w-all-my-wishes-were-thrown-down-a-well-and-should-die-there
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3828270377
+  source: https://1972afd.bandcamp.com/album/split-w-all-my-wishes-were-thrown-down-a-well-and-should-die-there
+  with_links:
+  - name: All My Wishes Were Thrown Down a Well and Should Die There
+    slug: all-my-wishes-were-thrown-down-a-well-and-should-die-there
+live: []
+members:
+- name: Adryan Mardesich
+  id: discogs:4563300
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Band Aparte
+    slug: null
+  - name: whats yours is mine
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/1972andesflightdisaster
+- label: Discogs
+  url: https://www.discogs.com/artist/4563296-1972andesflightdisaster
+- label: Bandcamp
+  url: https://1972afd.bandcamp.com

@@ -1,0 +1,156 @@
+name: The Names of Our Friends
+slug: the-names-of-our-friends
+aka:
+- THE NAMES OF OUR FRIENDS
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5096042cc112a1cf902ed13c868bb8eb.jpg
+  width: 943
+  height: 941
+  page: https://www.last.fm/music/The+Names+of+Our+Friends
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://thenamesofourfriends.bandcamp.com
+releases:
+- title: Should We Know Better Than To Wonder?
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3563063866_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/should-we-know-better-than-to-wonder
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3080519893
+      track: 2203635045
+  source: https://middlemanrecords.bandcamp.com/album/should-we-know-better-than-to-wonder
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - poetry of torch
+  cover:
+    url: https://f4.bcbits.com/img/a0822570773_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thenamesofourfriends.bandcamp.com/album/the-names-of-our-friends-poetry-of-torch
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2858681784
+      track: 3118905861
+  source: https://thenamesofourfriends.bandcamp.com/album/the-names-of-our-friends-poetry-of-torch
+  with_links:
+  - name: poetry of torch
+    slug: poetry-of-torch
+live:
+- title: THE NAMES OF OUR FRIENDS LIVE @ THE WANDERING GOAT 8/14/24
+  url: https://www.youtube.com/watch?v=NJzDQEz7N2U
+  channel: Natalie Ivey
+  kind: full_set
+  year: 2024
+  seconds: 1177
+  views: 632
+  embed:
+    type: youtube
+    video: NJzDQEz7N2U
+- title: The Names of Our Friends LIVE @ The Snake Farm - 12/02/23 (Full Set)
+  url: https://www.youtube.com/watch?v=YPF3e7PXRlM
+  channel: DIY ARCHIVE PDX
+  kind: full_set
+  year: 2023
+  seconds: 734
+  views: 812
+  embed:
+    type: youtube
+    video: YPF3e7PXRlM
+- title: The Names Of Our Friends Full Set Live at PS1 Cloud House Iowa City 9.8.24 | Death in the Midwest
+  url: https://www.youtube.com/watch?v=qfJk1T58DSc
+  channel: Death in the Midwest
+  kind: full_set
+  year: 2024
+  seconds: 1280
+  views: 344
+  embed:
+    type: youtube
+    video: qfJk1T58DSc
+- title: THE NAMES OF OUR FRIENDS at ZBR FEST 2025, Chicago IL
+  url: https://www.youtube.com/watch?v=cquW4NWNQAA
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2025
+  seconds: 243
+  views: 274
+  embed:
+    type: youtube
+    video: cquW4NWNQAA
+members:
+- name: luna rain
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: kim
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: hellena
+  id: person:hellena
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Senza
+    slug: senza
+- name: claire
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Senza
+  slug: senza
+  via:
+  - hellena
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Names+of+Our+Friends
+- label: Discogs
+  url: https://www.discogs.com/artist/15085622-The-Names-of-Our-Friends
+- label: Bandcamp
+  url: https://thenamesofourfriends.bandcamp.com

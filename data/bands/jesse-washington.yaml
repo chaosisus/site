@@ -1,0 +1,94 @@
+name: jesse washington
+slug: jesse-washington
+aka:
+- Jesse Washington
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Melbourne
+region: Florida
+geo:
+  lat: 28.0836
+  lon: -80.6081
+formed: 2002
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2004
+description: Screamo from Florida. This band has split and created numerous other bands.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/jesse+washington/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0bb523b23ff941b89e49df058df9cab1.jpg
+  width: 337
+  height: 450
+  page: https://www.last.fm/music/jesse+washington
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3253763-Jesse-Washington
+releases:
+- title: One Hot Night with...Jesse Washington
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/e5bfe30f-0ea8-477c-94a1-495897e7057f/42229342392-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=KdgAkZ_l7ik
+    platform: youtube
+    embed:
+      type: youtube
+      video: KdgAkZ_l7ik
+  source: https://musicbrainz.org/release-group/66cb5e48-9247-47b9-8b9b-9aab20242901
+  with_links: []
+live: []
+members:
+- name: Dan Gent
+  id: discogs:11056895
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Matt Gent
+  id: discogs:11056898
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Shane Starek
+  id: discogs:11055533
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Andrew Elstner
+  id: discogs:1320406
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ricky
+  id: discogs:11056901
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/bf998e84-5227-4567-b1ce-ca250d876a0b
+- label: Last.fm
+  url: https://www.last.fm/music/jesse+washington
+- label: Discogs
+  url: https://www.discogs.com/artist/3253763-Jesse-Washington

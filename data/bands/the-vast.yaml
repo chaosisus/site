@@ -1,0 +1,61 @@
+name: The Vast
+slug: the-vast
+aka:
+- the vast
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: St. Louis
+region: Missouri
+geo:
+  lat: 38.6273
+  lon: -90.1979
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: This City is Sinking (2022)'
+periods: null
+description: St. Louis screamo and emoviolence band
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Vast/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0027871937_10.jpg
+  width: 1200
+  height: 734
+  page: https://thevast.band
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://thevast.band
+releases:
+- title: This City is Sinking
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2824996310_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thevast.bandcamp.com/album/this-city-is-sinking
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4229832134
+      track: 420325724
+  source: https://thevast.bandcamp.com/album/this-city-is-sinking
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Vast
+- label: Bandcamp
+  url: https://thevast.band

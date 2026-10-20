@@ -1,0 +1,114 @@
+name: Optimus Prime
+slug: optimus-prime
+aka:
+- optimus prime
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: Moscow
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Optimus Prime (2010)'
+periods: null
+description: Optimus Prime was a Moscow DIY screamo band. They started playing in 2005, at that time they couldn't find a decent bass player. After month of searching Alec met Kirill on the birthday of their friend. Soon they found Natasha, she played on viola, after misunderstandings in band comes a new guitar player Kirill's brother Denis Psycho. After repetitions they wrote 5 songs and played them on their first gig in the Jerry Rubin club. The band broken up in 2011 after last show in "Актовый зал", Moscow.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1441118-Optimus-Prime-7
+photo:
+  url: https://i.discogs.com/TLNpyoNNzAgJjZ9lt7wn-82rJaGW38EMV87686ZJ6ng/rs:fit/g:sm/q:90/h:600/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NDEx/MTgtMTM1MDMwMTk2/OC0zMDExLmpwZWc.jpeg
+  width: 399
+  height: 600
+  page: https://www.discogs.com/artist/1441118-Optimus-Prime-7
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1441118-Optimus-Prime-7
+releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Gone With The Pain
+  cover:
+    url: https://i.discogs.com/x5QPPh9Btl17W37pYfkKM1JJ2TvjLLpvs38CQJbczCU/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTI2/ODgtMTc2NTg3Mzcw/Mi0xMzg2LmpwZWc.jpeg
+    width: 600
+    height: 527
+  listen:
+    url: https://www.youtube.com/watch?v=FprAXHuRH3M
+    platform: youtube
+    embed:
+      type: youtube
+      video: FprAXHuRH3M
+  source: https://www.discogs.com/release/1752688-Optimus-Prime-7-Gone-With-The-Pain-Optimus-Prime-Gone-With-The-Pain
+  with_links:
+  - name: Gone With The Pain
+    slug: gone-with-the-pain
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - totoro
+  cover:
+    url: https://f4.bcbits.com/img/a3372391365_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trvsrecords.bandcamp.com/album/optimus-prime-totoro
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3469445535
+      track: 2461836034
+  source: https://trvsrecords.bandcamp.com/album/optimus-prime-totoro
+  with_links:
+  - name: totoro
+    slug: null
+- title: Optimus Prime
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/w89mKZ6zRprSYdgCxECGLGzP5PjqSfDb4m2tJgHUDtM/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODI3/MzQtMTc0Nzc1NjM4/Mi04NjIwLmpwZWc.jpeg
+    width: 600
+    height: 532
+  listen:
+    url: https://www.youtube.com/watch?v=lQ6avTTkG2w
+    platform: youtube
+    embed:
+      type: youtube
+      video: lQ6avTTkG2w
+  source: https://www.discogs.com/release/3982734-Optimus-Prime-7-Optimus-Prime
+  with_links: []
+live:
+- title: Optimus Prime @ Актовый зал / Москва (17.06.2011)
+  url: https://www.youtube.com/watch?v=y9l0IiOKNYg
+  channel: allsictransit
+  kind: full_set
+  year: 2011
+  seconds: 3461
+  views: 316
+  embed:
+    type: youtube
+    video: y9l0IiOKNYg
+members:
+- name: Denis
+  id: discogs:3084372
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1441118-Optimus-Prime-7

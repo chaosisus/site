@@ -1,0 +1,114 @@
+name: Ambretta
+slug: ambretta
+aka:
+- ambretta
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Lake Havasu City
+region: Arizona
+geo:
+  lat: 34.4839
+  lon: -114.3225
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0041998972_10.jpg
+  width: 1200
+  height: 800
+  page: https://ambretta.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ambretta.bandcamp.com
+releases:
+- title: Ephemeral
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2857837951_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://c86drecs.bandcamp.com/album/ephemeral
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 291574780
+      track: 3741704729
+  source: https://c86drecs.bandcamp.com/album/ephemeral
+  with_links: []
+- title: Something Has to Change
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1549319885_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ambretta.bandcamp.com/album/something-has-to-change
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3881158966
+      track: 3207873445
+  source: https://ambretta.bandcamp.com/album/something-has-to-change
+  with_links: []
+live:
+- title: Ambretta - January 3, 2026 [Post-Everything Fest]
+  url: https://www.youtube.com/watch?v=FqPB0e405fA
+  channel: Dead Mothers Collective
+  kind: full_set
+  year: 2026
+  seconds: 1291
+  views: 67
+  embed:
+    type: youtube
+    video: FqPB0e405fA
+- title: AMBRETTA - FULL VEGAS SET(5/9/26)
+  url: https://www.youtube.com/watch?v=Q2oO2fbb3SE
+  channel: Juanpablofig
+  kind: full_set
+  year: 2026
+  seconds: 1173
+  views: 58
+  embed:
+    type: youtube
+    video: Q2oO2fbb3SE
+members:
+- name: Kayli DeLeo
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Rece Zimmeht
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Otto Gericke
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ambretta.bandcamp.com

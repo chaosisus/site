@@ -1,0 +1,165 @@
+name: Ravachol
+slug: ravachol
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Norwich
+region: England
+geo:
+  lat: 52.6278
+  lon: 1.2983
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Revolution Of Every Day Life (2012)'
+periods: null
+description: Ravachol was a four-piece female-fronted screamo band from Norwich and Cornwall, United Kingdom. They formed in 2011 and kept producing music until 2015.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2226299-Ravachol
+photo:
+  url: https://f4.bcbits.com/img/0000018847_10.jpg
+  width: 737
+  height: 493
+  page: https://ravachol.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ravachol.bandcamp.com
+releases:
+- title: Great Moments In The Void
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1965668990_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orangemoustacherecords.bandcamp.com/album/great-moments-in-the-void
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3203485267
+      track: 2117636899
+  source: https://orangemoustacherecords.bandcamp.com/album/great-moments-in-the-void
+  with_links: []
+- title: True Love, Always
+  type: split
+  year: 2011
+  with:
+  - We Came Out Like Tigers
+  cover:
+    url: https://f4.bcbits.com/img/a2382773415_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ravachol.bandcamp.com/album/true-love-always-split-with-we-came-out-like-tigers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3056622754
+      track: 169820039
+  source: https://ravachol.bandcamp.com/album/true-love-always-split-with-we-came-out-like-tigers
+  with_links:
+  - name: We Came Out Like Tigers
+    slug: we-came-out-like-tigers
+- title: The Revolution Of Every Day Life
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1592605838_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ravachol.bandcamp.com/album/the-revolution-of-every-day-life
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4228408221
+      track: 3049704751
+  source: https://ravachol.bandcamp.com/album/the-revolution-of-every-day-life
+  with_links: []
+live: []
+members:
+- name: Jacob Porter
+  id: discogs:4010332
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Crows-An-Wra
+    slug: crows-an-wra
+- name: Gregory Milne
+  id: discogs:4010334
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Crows-An-Wra
+    slug: crows-an-wra
+- name: Mikee Parker
+  id: discogs:4010335
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Soma
+    slug: soma
+  - name: Crows-An-Wra
+    slug: crows-an-wra
+  - name: Trueth
+    slug: trueth
+  - name: Wild Stallions
+    slug: null
+  - name: Mia Hope
+    slug: null
+  - name: Serena Joy
+    slug: null
+  - name: Missiles Of Uncertain Destinations
+    slug: null
+  - name: Boxkite
+    slug: null
+  - name: Grim Harvest
+    slug: null
+  - name: Peat Boggs
+    slug: null
+- name: Emma Sailor
+  id: discogs:4986667
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Crows-An-Wra
+  slug: crows-an-wra
+  via:
+  - Jacob Porter
+  - Gregory Milne
+  - Mikee Parker
+- name: Soma
+  slug: soma
+  via:
+  - Mikee Parker
+- name: Trueth
+  slug: trueth
+  via:
+  - Mikee Parker
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ravachol
+- label: Discogs
+  url: https://www.discogs.com/artist/2226299-Ravachol
+- label: Bandcamp
+  url: https://ravachol.bandcamp.com

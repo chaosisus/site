@@ -1,0 +1,120 @@
+name: Junior Leagues
+slug: junior-leagues
+aka:
+- JUNIOR LEAGUES
+- Junior leagues
+- junior leagues
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Russia
+country_code: RU
+city: Rostov On Don
+region: null
+geo:
+  lat: 47.22
+  lon: 39.7077
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: путешествие на край ночи (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0036687468_10.jpg
+  width: 800
+  height: 1200
+  page: https://juniorleagues.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://juniorleagues.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - jack nance
+  cover:
+    url: https://f4.bcbits.com/img/a2334864041_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://juniorleagues.bandcamp.com/album/split-with-jack-nance
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3468011454
+      track: 1178196699
+  source: https://juniorleagues.bandcamp.com/album/split-with-jack-nance
+  with_links:
+  - name: jack nance
+    slug: null
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Kafka.
+  - The Discord Of A Forgotten Sketch
+  - Virginia On Duty
+  cover:
+    url: https://f4.bcbits.com/img/a0820025227_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://virginiaonduty.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1282911209
+      track: 3023435385
+  source: https://virginiaonduty.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Kafka.
+    slug: null
+  - name: The Discord Of A Forgotten Sketch
+    slug: the-discord-of-a-forgotten-sketch
+  - name: Virginia On Duty
+    slug: virginia-on-duty
+- title: путешествие на край ночи
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2959859434_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://juniorleagues.bandcamp.com/album/--2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3229510654
+      track: 1086313164
+  source: https://juniorleagues.bandcamp.com/album/--2
+  with_links: []
+live: []
+members:
+- name: Oleg
+  id: discogs:3601897
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: WxTxZx
+    slug: null
+  - name: Sriba Boys
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Junior+Leagues
+- label: Discogs
+  url: https://www.discogs.com/artist/6775621-Junior-Leagues
+- label: Bandcamp
+  url: https://juniorleagues.bandcamp.com

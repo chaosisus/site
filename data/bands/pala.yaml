@@ -1,0 +1,87 @@
+name: Pala
+slug: pala
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Australia
+country_code: AU
+city: Melbourne
+region: null
+geo:
+  lat: -37.814
+  lon: 144.9633
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: PALA (2022)'
+periods: null
+description: Anti-capitalist screamo based in Narrm (so-called Melbourne, Australia)
+description_source:
+  label: Bandcamp
+  url: https://palaskramz.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0030396053_10.jpg
+  width: 1200
+  height: 800
+  page: https://palaskramz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://palaskramz.bandcamp.com
+releases:
+- title: PALA
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3109057734_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://palaskramz.bandcamp.com/album/pala-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 365774769
+      track: 506659738
+  source: https://palaskramz.bandcamp.com/album/pala-ep
+  with_links: []
+live: []
+members:
+- name: Tarryn
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: David
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: AJ
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jack
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://palaskramz.bandcamp.com

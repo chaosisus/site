@@ -1,0 +1,125 @@
+name: inosuke
+slug: inosuke
+aka:
+- INOSUKE
+- Inosuke
+genres:
+- screamo
+tags:
+- post-metal
+- post-hardcore
+country: United States
+country_code: US
+city: Cleveland
+region: Ohio
+geo:
+  lat: 41.4995
+  lon: -81.6954
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Inosuke is a two-piece screamo band from Cleveland, Ohio. The band was formed in 2023.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Inosuke/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8e9c822992b228ea64ac79dcd80ae7a6.jpg
+  width: 1400
+  height: 1435
+  page: https://www.last.fm/music/Inosuke
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://inosuke.bandcamp.com
+releases:
+- title: rage/ruin
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1016291753_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/rage-ruin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1070843379
+      track: 3556814398
+  source: https://zegemabeachrecords.bandcamp.com/album/rage-ruin
+  with_links: []
+- title: Allomancer
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0416746165_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr019-allomancer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4223494188
+      track: 4243382168
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr019-allomancer
+  with_links: []
+live:
+- title: '"inosuke" full set live at It''s A Kling Thing, Akron, OH 3-11-23'
+  url: https://www.youtube.com/watch?v=QUXN2y2l4kw
+  channel: lengthyskysleeps
+  kind: full_set
+  year: 2023
+  seconds: 1487
+  views: 341
+  embed:
+    type: youtube
+    video: QUXN2y2l4kw
+members:
+- name: Jason Kallicragas
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Erik Anderson
+  id: null
+  status: current
+  roles:
+  - drums
+  - piano
+  years: null
+  also: []
+- name: formed
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Erik Anderson
+- name: Stormlight
+  slug: stormlight
+  via:
+  - Erik Anderson
+- name: Suffix
+  slug: suffix
+  via:
+  - Erik Anderson
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Inosuke
+- label: Bandcamp
+  url: https://inosuke.bandcamp.com

@@ -1,0 +1,91 @@
+name: SCHKAF
+slug: schkaf
+aka: []
+genres:
+- screamo
+tags: []
+country: Russia
+country_code: RU
+city: Veliky Novgorod
+region: null
+geo:
+  lat: 58.5213
+  lon: 31.271
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Часть I (2021)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f0168e3af3277722036f5ac83a3991fa.jpg
+  width: 1280
+  height: 853
+  page: https://www.last.fm/music/SCHKAF
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://schkaf.bandcamp.com
+releases:
+- title: Ледостав
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3641587699_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://schkaf.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1943963359
+      track: 477109362
+  source: https://schkaf.bandcamp.com/album/-
+  with_links: []
+- title: Часть I
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2558326483_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://schkaf.bandcamp.com/album/i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1884383385
+      track: 1890573292
+  source: https://schkaf.bandcamp.com/album/i
+  with_links: []
+- title: Часть II
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0293518377_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://schkaf.bandcamp.com/album/ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2394962813
+      track: 2496374043
+  source: https://schkaf.bandcamp.com/album/ii
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/SCHKAF
+- label: Bandcamp
+  url: https://schkaf.bandcamp.com

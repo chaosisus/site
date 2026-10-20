@@ -1,0 +1,78 @@
+name: Hyacinth
+slug: hyacinth
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Boston
+region: Massachusetts
+geo:
+  lat: 42.3584
+  lon: -71.0598
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://hyacinth7.bandcamp.com
+releases:
+- title: Evergreen
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4240824427_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hyacinth7.bandcamp.com/album/evergreen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4245262356
+      track: 1983508900
+  source: https://hyacinth7.bandcamp.com/album/evergreen
+  with_links: []
+live: []
+members:
+- name: Liam Kelly
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Xavier L'Italien
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: It's Always Better Late Than Never
+    slug: it-s-always-better-late-than-never
+- name: Mitch McCoy
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: It's Always Better Late Than Never
+  slug: it-s-always-better-late-than-never
+  via:
+  - Xavier L'Italien
+sources:
+- label: Bandcamp
+  url: https://hyacinth7.bandcamp.com

@@ -1,0 +1,180 @@
+name: To Forget
+slug: to-forget
+aka:
+- TO FORGET
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Charleston
+region: South Carolina
+geo:
+  lat: 32.7763
+  lon: -79.9327
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Echoes Take Their Place (2021)'
+periods: null
+description: Screamo/post hardcore band from Charleston, South Carolina.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7032691-To-Forget
+photo:
+  url: https://f4.bcbits.com/img/0042083014_10.jpg
+  width: 1170
+  height: 761
+  page: https://toforget.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://toforget.bandcamp.com
+releases:
+- title: To Forget
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2170345070_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://toforget.bandcamp.com/album/to-forget
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3050468209
+      track: 3166834152
+  source: https://toforget.bandcamp.com/album/to-forget
+  with_links: []
+- title: We Are All Condemned to Be Free
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1689502079_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://toforget.bandcamp.com/album/we-are-all-condemned-to-be-free
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2256151512
+      track: 1244996013
+  source: https://toforget.bandcamp.com/album/we-are-all-condemned-to-be-free
+  with_links: []
+- title: Echoes Take Their Place
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1786667287_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/echoes-take-their-place
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4181988873
+      track: 4109471263
+  source: https://middlemanrecords.bandcamp.com/album/echoes-take-their-place
+  with_links: []
+live: []
+members:
+- name: Nate McKinley
+  id: discogs:7957849
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Innerout
+    slug: innerout
+  - name: Sear
+    slug: sear
+  - name: Cepheus
+    slug: null
+  - name: fiasco
+    slug: null
+  - name: A Lion Out Of Place
+    slug: null
+  - name: Impact!
+    slug: null
+  - name: Art Star
+    slug: null
+  - name: Pure Pleasure
+    slug: null
+  - name: skywatching
+    slug: null
+  - name: Steadman's Quest
+    slug: null
+- name: Joe Suthers
+  id: discogs:8828662
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Innerout
+    slug: innerout
+  - name: Art Star
+    slug: null
+  - name: skywatching
+    slug: null
+- name: Andy Munz
+  id: discogs:10392997
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Sear
+    slug: sear
+  - name: Show Me Mary
+    slug: null
+  - name: Pure Pleasure
+    slug: null
+  - name: skywatching
+    slug: null
+- name: Austin Parson
+  id: discogs:7957848
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Sear
+    slug: sear
+  - name: Cepheus
+    slug: null
+  - name: Impact!
+    slug: null
+  - name: Pure Pleasure
+    slug: null
+connected:
+- name: Sear
+  slug: sear
+  via:
+  - Nate McKinley
+  - Andy Munz
+  - Austin Parson
+- name: Innerout
+  slug: innerout
+  via:
+  - Nate McKinley
+  - Joe Suthers
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/To+Forget
+- label: Discogs
+  url: https://www.discogs.com/artist/7032691-To-Forget
+- label: Bandcamp
+  url: https://toforget.bandcamp.com

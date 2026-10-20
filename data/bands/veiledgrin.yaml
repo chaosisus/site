@@ -1,0 +1,52 @@
+name: Veiledgrin
+slug: veiledgrin
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Boston
+region: Massachusetts
+geo:
+  lat: 42.3584
+  lon: -71.0598
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://veiledgrinband.bandcamp.com
+releases:
+- title: Counting Shadows and Amatory
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1122553279_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://veiledgrinband.bandcamp.com/album/counting-shadows-and-amatory
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1597594713
+      track: 3206657520
+  source: https://veiledgrinband.bandcamp.com/album/counting-shadows-and-amatory
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Veiledgrin
+- label: Bandcamp
+  url: https://veiledgrinband.bandcamp.com

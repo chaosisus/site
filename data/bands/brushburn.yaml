@@ -1,0 +1,134 @@
+name: Brushburn
+slug: brushburn
+aka:
+- brushburn
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Kutztown
+region: Pennsylvania
+geo:
+  lat: 40.5173
+  lon: -75.7774
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Brushburn is an Emo-Hardcore band from the Kutztown and Lehigh Valley area.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/brushburn/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/28dd01115ed564e6b4dbad7d2f5b1e5f.jpg
+  width: 3336
+  height: 2759
+  page: https://www.last.fm/music/brushburn
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://brushburnband.bandcamp.com
+releases:
+- title: The Most Withered Of Flowers
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0829890573_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brushburnband.bandcamp.com/album/the-most-withered-of-flowers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4037477269
+      track: 929139299
+  source: https://brushburnband.bandcamp.com/album/the-most-withered-of-flowers
+  with_links: []
+live:
+- title: Brushburn | 2026 Kingston Loves You Fest presented by Punkstyria
+  url: https://www.youtube.com/watch?v=9Duc6WbVY90
+  channel: Disembark Media
+  kind: full_set
+  year: 2026
+  seconds: 937
+  views: 1298
+  embed:
+    type: youtube
+    video: 9Duc6WbVY90
+- title: Brushburn Live @ Ukie Club 9/23/26
+  url: https://www.youtube.com/watch?v=VNiaoxTfmg4
+  channel: Fieldmouse Archive
+  kind: full_set
+  year: 2026
+  seconds: 1311
+  views: 28
+  embed:
+    type: youtube
+    video: VNiaoxTfmg4
+members:
+- name: Nathan Gammons
+  id: discogs:14008996
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Dead... On Arrival
+    slug: dead-on-arrival
+  - name: Flip The Switch
+    slug: null
+  - name: Joystick Fury
+    slug: null
+- name: Eli Schlappich
+  id: discogs:14232622
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Joystick Fury
+    slug: null
+  - name: Lady Bird
+    slug: null
+- name: June Conrad
+  id: discogs:15301812
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Lady Bird
+    slug: null
+  - name: Commodore
+    slug: null
+- name: Andrew Pletz
+  id: discogs:13711591
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Clap
+    slug: null
+  - name: Rotting Fruit
+    slug: null
+connected:
+- name: Dead... On Arrival
+  slug: dead-on-arrival
+  via:
+  - Nathan Gammons
+  - nathan gammons
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/brushburn
+- label: Discogs
+  url: https://www.discogs.com/artist/14232619-brushburn
+- label: Bandcamp
+  url: https://brushburnband.bandcamp.com

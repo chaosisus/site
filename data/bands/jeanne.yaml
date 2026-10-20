@@ -1,0 +1,79 @@
+name: Jeanne
+slug: jeanne
+aka:
+- JEANNE
+- jeanne
+genres:
+- screamo
+- emoviolence
+tags: []
+country: France
+country_code: FR
+city: Strasbourg
+region: null
+geo:
+  lat: 48.5839
+  lon: 7.7455
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: EP (2022)'
+periods: null
+description: Screamo from Strasbourg, France.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/jeanne/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0029772409_10.jpg
+  width: 903
+  height: 1200
+  page: https://jeanneskramz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://jeanneskramz.bandcamp.com
+releases:
+- title: I
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3354933961_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rrc-04-jeanne-i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 678547057
+      track: 1438538151
+  source: https://remorserecords.bandcamp.com/album/rrc-04-jeanne-i
+  with_links: []
+- title: EP
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3126429097_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rrc-04-jeanne-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2411776180
+      track: 1029519441
+  source: https://remorserecords.bandcamp.com/album/rrc-04-jeanne-ep
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/jeanne
+- label: Bandcamp
+  url: https://jeanneskramz.bandcamp.com

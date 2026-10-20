@@ -1,0 +1,61 @@
+name: Suaire
+slug: suaire
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Italy
+country_code: IT
+city: Rome
+region: null
+geo:
+  lat: 41.8919
+  lon: 12.5113
+formed: 2013
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2013
+  - 2015
+description: Suaire has been an Italian screamo band from 2013 to 2015.
+description_source:
+  label: Bandcamp
+  url: https://suaire.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0032592505_10.jpg
+  width: 960
+  height: 615
+  page: https://suaire.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://suaire.bandcamp.com
+releases:
+- title: Piaga
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0567169187_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://suaire.bandcamp.com/album/piaga
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1875935870
+      track: 2375091317
+  source: https://suaire.bandcamp.com/album/piaga
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Suaire
+- label: Bandcamp
+  url: https://suaire.bandcamp.com

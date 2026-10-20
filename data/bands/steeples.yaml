@@ -1,0 +1,145 @@
+name: Steeples
+slug: steeples
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Oklahoma City
+region: Oklahoma
+geo:
+  lat: 35.4676
+  lon: -97.5164
+formed: 2006
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2008
+description: Steeples was a screamo band from Oklahoma City. They formed in January 2006 and went on hiatus starting in March of 2008. April 2009 they resumed practicing, recorded rough demos, and played a reunion show, but went back on hiatus after.
+description_source:
+  label: Bandcamp
+  url: https://steeplesscream.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0040305558_10.jpg
+  width: 600
+  height: 360
+  page: https://steeplesscream.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://steeplesscream.bandcamp.com
+releases:
+- title: 6 Song
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3423297911_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://steeplesscream.bandcamp.com/album/6-song-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2415179344
+      track: 2338662194
+  source: https://steeplesscream.bandcamp.com/album/6-song-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Trifle Tower
+  cover:
+    url: https://f4.bcbits.com/img/a2339865708_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://steeplesscream.bandcamp.com/album/steeples-trifle-tower
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3066539892
+  source: https://steeplesscream.bandcamp.com/album/steeples-trifle-tower
+  with_links:
+  - name: Trifle Tower
+    slug: trifle-tower
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Someplace to Hide
+  - Damezumari
+  cover:
+    url: https://f4.bcbits.com/img/a2890715525_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://steeplesscream.bandcamp.com/album/3-way-split-someplace-to-hide-damezumari-steeples
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2021335426
+      track: 3796543027
+  source: https://steeplesscream.bandcamp.com/album/3-way-split-someplace-to-hide-damezumari-steeples
+  with_links:
+  - name: Someplace to Hide
+    slug: someplace-to-hide
+  - name: Damezumari
+    slug: null
+live: []
+members:
+- name: Alex Barnard
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Mako
+    slug: mako
+- name: James Hammontree
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Mako
+    slug: mako
+  - name: Someplace to Hide
+    slug: someplace-to-hide
+- name: Daniel Weaver
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Blake Foster
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Mako
+  slug: mako
+  via:
+  - Alex Barnard
+  - James Hammontree
+- name: Someplace to Hide
+  slug: someplace-to-hide
+  via:
+  - James Hammontree
+sources:
+- label: Bandcamp
+  url: https://steeplesscream.bandcamp.com

@@ -1,0 +1,235 @@
+name: Lentic Waters
+slug: lentic-waters
+aka:
+- LENTIC WATERS
+- lentic waters
+genres:
+- screamo
+tags:
+- crust
+- post-rock
+country: Germany
+country_code: DE
+city: Münster
+region: null
+geo:
+  lat: 51.9624
+  lon: 7.6257
+formed: 2010
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2010
+  - 2015
+description: Lentic Waters is a five-piece screamo band from Münster, Bielefeld, Dortmund and Oldenburg.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lentic+Waters/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0014274987_10.jpg
+  width: 1200
+  height: 839
+  page: https://lenticwaters.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lenticwaters.bandcamp.com
+releases:
+- title: self titled
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0749035137_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lenticwaters.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2962557832
+      track: 934352852
+  source: https://lenticwaters.bandcamp.com/album/self-titled
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - planks
+  cover:
+    url: https://f4.bcbits.com/img/a1646949764_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lenticwaters.bandcamp.com/album/split-with-planks
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3672211824
+      track: 745197712
+  source: https://lenticwaters.bandcamp.com/album/split-with-planks
+  with_links:
+  - name: planks
+    slug: null
+- title: Bird
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2237846804_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/bird
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 510112955
+      track: 2126003731
+  source: https://ifbrecords.bandcamp.com/album/bird
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - old soul
+  cover:
+    url: https://f4.bcbits.com/img/a3378209487_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lenticwaters.bandcamp.com/album/split-with-old-soul
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1542188538
+      track: 531169220
+  source: https://lenticwaters.bandcamp.com/album/split-with-old-soul
+  with_links:
+  - name: old soul
+    slug: null
+- title: The Path
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3991428902_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deadwoodrecords.bandcamp.com/album/the-path
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3990892319
+      track: 2655140921
+  source: https://deadwoodrecords.bandcamp.com/album/the-path
+  with_links: []
+live:
+- title: LENTIC WATERS - Full Set (live at Cry Me A River Fest 2019)
+  url: https://www.youtube.com/watch?v=0TTkryvJmwA
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2019
+  seconds: 1840
+  views: 627
+  embed:
+    type: youtube
+    video: 0TTkryvJmwA
+- title: LENTIC WATERS   full set part 1 of 2
+  url: https://www.youtube.com/watch?v=k3LAZzR2GsM
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2016
+  seconds: 770
+  views: 221
+  embed:
+    type: youtube
+    video: k3LAZzR2GsM
+- title: Lentic Waters - Miss The Stars Fest VI (Full Set)
+  url: https://www.youtube.com/watch?v=wpOXJCed8ZI
+  channel: Dildo Miez
+  kind: full_set
+  year: 2019
+  seconds: 1719
+  views: 192
+  embed:
+    type: youtube
+    video: wpOXJCed8ZI
+- title: Lentic Waters Full Set live 06.06.15 @ Astakeller Duisburg
+  url: https://www.youtube.com/watch?v=QxnRKsKE2P8
+  channel: TophMilwaukee
+  kind: full_set
+  year: 2015
+  seconds: 1724
+  views: 162
+  embed:
+    type: youtube
+    video: QxnRKsKE2P8
+members:
+- name: Jojo
+  id: discogs:1735833
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ding Dong Dead
+    slug: ding-dong-dead
+  - name: Resurrectionists
+    slug: resurrectionists
+- name: Julius Ménard
+  id: discogs:7035593
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Idle Hands
+    slug: null
+  - name: Press Gang
+    slug: null
+  - name: Dramamine
+    slug: null
+  - name: Portree
+    slug: null
+  - name: Buck Moon
+    slug: null
+- name: Sebastian Banse
+  id: discogs:3201124
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: The Gentle Art Of Chokin'
+    slug: null
+- name: Alex
+  id: discogs:13769884
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Daniel
+  id: discogs:13769887
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Ding Dong Dead
+  slug: ding-dong-dead
+  via:
+  - Jojo
+- name: Resurrectionists
+  slug: resurrectionists
+  via:
+  - Jojo
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lentic+Waters
+- label: Discogs
+  url: https://www.discogs.com/artist/2309834-Lentic-Waters
+- label: Bandcamp
+  url: https://lenticwaters.bandcamp.com

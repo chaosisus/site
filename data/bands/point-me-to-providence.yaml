@@ -1,0 +1,74 @@
+name: Point Me To Providence
+slug: point-me-to-providence
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Santa Ana
+region: California
+geo:
+  lat: 33.7456
+  lon: -117.8678
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamy emo from OC
+description_source:
+  label: Bandcamp
+  url: https://pointmetoprovidence.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://pointmetoprovidence.bandcamp.com
+releases:
+- title: …and for once, i realized what life was about
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1933964945_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pointmetoprovidence.bandcamp.com/album/and-for-once-i-realized-what-life-was-about
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 165336937
+      track: 823262416
+  source: https://pointmetoprovidence.bandcamp.com/album/and-for-once-i-realized-what-life-was-about
+  with_links: []
+live: []
+members:
+- name: Brian
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jae
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ian
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Point+Me+To+Providence
+- label: Bandcamp
+  url: https://pointmetoprovidence.bandcamp.com

@@ -1,0 +1,85 @@
+name: The Bridge
+slug: the-bridge
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Redwood City
+region: California
+geo:
+  lat: 37.4852
+  lon: -122.2364
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: zombie tapedeck (2010)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0002381991_0.png
+  width: 975
+  height: 339
+  page: https://thebridge650.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://thebridge650.bandcamp.com
+releases:
+- title: zombie tapedeck
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3315692068_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thebridge650.bandcamp.com/album/zombie-tapedeck
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3644586708
+      track: 485743670
+  source: https://thebridge650.bandcamp.com/album/zombie-tapedeck
+  with_links: []
+live: []
+members:
+- name: Matt Kolling
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jon Saflor
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mike Thompson
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jon Lervold
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://thebridge650.bandcamp.com

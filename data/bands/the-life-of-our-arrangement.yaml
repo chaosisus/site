@@ -1,0 +1,89 @@
+name: The Life of Our Arrangement
+slug: the-life-of-our-arrangement
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 2014
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Coming/Going Split (2014)'
+periods: null
+description: The Life of Our Arrangement is a two-piece screamo/post-hardcore formed in 2014.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Life+Of+Our+Arrangement/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://thelifeofourarrangement.bandcamp.com
+releases:
+- title: Coming/Going Split
+  type: split
+  year: 2014
+  with:
+  - Coming
+  - Going
+  cover:
+    url: https://f4.bcbits.com/img/a0654435231_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thelifeofourarrangement.bandcamp.com/album/the-life-of-our-arrangement-coming-going-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3390771377
+      track: 2134899200
+  source: https://thelifeofourarrangement.bandcamp.com/album/the-life-of-our-arrangement-coming-going-split
+  with_links:
+  - name: Coming
+    slug: null
+  - name: Going
+    slug: null
+- title: The Lost + Everything They Bring
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3663103020_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thelifeofourarrangement.bandcamp.com/album/the-lost-everything-they-bring
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3934916589
+      track: 2930455800
+  source: https://thelifeofourarrangement.bandcamp.com/album/the-lost-everything-they-bring
+  with_links: []
+live: []
+members:
+- name: Nate
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Travis
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Life+Of+Our+Arrangement
+- label: Bandcamp
+  url: https://thelifeofourarrangement.bandcamp.com

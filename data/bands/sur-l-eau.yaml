@@ -1,0 +1,103 @@
+name: sur l'eau
+slug: sur-l-eau
+aka:
+- Sur L'eau
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- chaotic
+country: Germany
+country_code: DE
+city: Munich
+region: null
+geo:
+  lat: 48.1374
+  lon: 11.5755
+formed: 2017
+formed_basis: source
+ended: 2024
+status: inactive
+status_basis: source
+periods:
+- - 2017
+  - 2024
+description: sur l'eau is a skramz/emoviolence band from Munich, Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/sur+l%27eau/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031911366_10.jpg
+  width: 804
+  height: 1200
+  page: https://surleau.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://surleau.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - What of Us
+  cover:
+    url: https://f4.bcbits.com/img/a3529315770_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://surleau.bandcamp.com/album/split-w-what-of-us
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 676870006
+      track: 3576126770
+  source: https://surleau.bandcamp.com/album/split-w-what-of-us
+  with_links:
+  - name: What of Us
+    slug: what-of-us
+- title: rien faire comme une bête
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1160399430_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://surleau.bandcamp.com/album/rien-faire-comme-une-b-te
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 221334806
+      track: 673403668
+  source: https://surleau.bandcamp.com/album/rien-faire-comme-une-b-te
+  with_links: []
+- title: une situation sans issue
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1030473390_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://surleau.bandcamp.com/album/une-situation-sans-issue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2727480823
+      track: 1043727393
+  source: https://surleau.bandcamp.com/album/une-situation-sans-issue
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sur+l%27eau
+- label: Discogs
+  url: https://www.discogs.com/artist/6544297-Sur-Leau
+- label: Bandcamp
+  url: https://surleau.bandcamp.com

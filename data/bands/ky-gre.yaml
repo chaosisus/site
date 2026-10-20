@@ -1,0 +1,73 @@
+name: Kyøgre
+slug: ky-gre
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Argentina
+country_code: AR
+city: Buenos Aires
+region: null
+geo:
+  lat: -34.6131
+  lon: -58.3772
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Argentina
+description_source:
+  label: Bandcamp
+  url: https://kyogre.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5310fd8c2f28c2d43d83494574c5989b.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/Ky%C3%B8gre
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kyogre.bandcamp.com
+releases:
+- title: Los Años Perdidos Se Resumen En Esto
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1486918434_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kyogre.bandcamp.com/album/los-a-os-perdidos-se-resumen-en-esto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3999169915
+      track: 948815212
+  source: https://kyogre.bandcamp.com/album/los-a-os-perdidos-se-resumen-en-esto
+  with_links: []
+live: []
+members:
+- name: Nicolás Strangis
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Guillermo Battaglia
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ky%C3%B8gre
+- label: Bandcamp
+  url: https://kyogre.bandcamp.com

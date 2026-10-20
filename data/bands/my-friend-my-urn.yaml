@@ -1,0 +1,177 @@
+name: My Friend, My Urn
+slug: my-friend-my-urn
+aka:
+- My Friend My Urn
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Phoenix
+region: Arizona
+geo:
+  lat: 33.4484
+  lon: -112.074
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: epic screamo from Phoenix, Arizona, USA.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/My+Friend,+My+Urn/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7928229149c083998fa0b4c11eafc3ea.jpg
+  width: 910
+  height: 718
+  page: https://www.last.fm/music/My+Friend,+My+Urn
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://myfriendmyurn.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Stitching
+  cover:
+    url: https://i.discogs.com/Ea-iBr4-DlCsBgRLWjFIS4o8fbJv-vXuZmGdX3jdM5g/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTI1/OTU1LTE3NjU3MzIy/NDUtNTE4MS5qcGVn.jpeg
+    width: 600
+    height: 598
+  listen:
+    url: https://www.youtube.com/watch?v=VjTh4czcX0Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: VjTh4czcX0Y
+  source: https://www.discogs.com/master/4069597-Stitching-My-Friend-My-Urn-Stitching-My-Friend-My-Urn
+  with_links:
+  - name: Stitching
+    slug: null
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Clay Birds
+  cover:
+    url: https://f4.bcbits.com/img/a2669156656_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myfriendmyurn.bandcamp.com/album/split-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1047049766
+      track: 2956431590
+  source: https://myfriendmyurn.bandcamp.com/album/split-lp
+  with_links:
+  - name: Clay Birds
+    slug: clay-birds
+live:
+- title: my friend, my urn Live @ Harb Hair (12/13/24)
+  url: https://www.youtube.com/watch?v=pquUn_zLvvc
+  channel: ShoeLaced Media
+  kind: full_set
+  year: 2024
+  seconds: 1221
+  views: 2549
+  embed:
+    type: youtube
+    video: pquUn_zLvvc
+- title: My Friend My Urn LIVE @ MySpace (12/12/2025) [FULL SET]
+  url: https://www.youtube.com/watch?v=uXNr_5C3F7Y
+  channel: InTheEyes
+  kind: full_set
+  year: 2025
+  seconds: 2094
+  views: 971
+  embed:
+    type: youtube
+    video: uXNr_5C3F7Y
+- title: My Friend My Urn Live at The Vera Project 6/22/25
+  url: https://www.youtube.com/watch?v=Hc_sOBfybXQ
+  channel: IntroduceWounds
+  kind: full_set
+  year: 2025
+  seconds: 1532
+  views: 790
+  embed:
+    type: youtube
+    video: Hc_sOBfybXQ
+- title: My Friend, My Urn live 7/05/26
+  url: https://www.youtube.com/watch?v=RgcVULsMhtQ
+  channel: Isiah Morris
+  kind: full_set
+  year: 2026
+  seconds: 1604
+  views: 410
+  embed:
+    type: youtube
+    video: RgcVULsMhtQ
+- title: My Friend, My Urn - September 6, 2025 [Dead Mothers Fest]
+  url: https://www.youtube.com/watch?v=qivGWjx51M8
+  channel: Dead Mothers Collective
+  kind: full_set
+  year: 2025
+  seconds: 1650
+  views: 208
+  embed:
+    type: youtube
+    video: qivGWjx51M8
+- title: My Friend, My Urn Full Set @ Boob House New Years Eve Show 2025
+  url: https://www.youtube.com/watch?v=5y4kQNmla_E
+  channel: SpikesToYou
+  kind: full_set
+  year: 2025
+  seconds: 1875
+  views: 184
+  embed:
+    type: youtube
+    video: 5y4kQNmla_E
+members:
+- name: Berta
+  id: discogs:7190765
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Zander
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Sterling
+  id: discogs:228891
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aidan
+  id: discogs:631335
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/5de92050-7045-4713-a631-980c6487447e
+- label: Last.fm
+  url: https://www.last.fm/music/My+Friend,+My+Urn
+- label: Discogs
+  url: https://www.discogs.com/artist/16868587-My-Friend-My-Urn
+- label: Bandcamp
+  url: https://myfriendmyurn.bandcamp.com

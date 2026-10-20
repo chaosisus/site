@@ -1,0 +1,143 @@
+name: Mans.
+slug: mans
+aka:
+- Mans
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+country: United States
+country_code: US
+city: Bloomington
+region: Illinois
+geo:
+  lat: 40.4842
+  lon: -88.9937
+formed: 2006
+formed_basis: source
+ended: 2014
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2014
+description: Mans was a four- and later three-piece screamo/emo-hardcore band from Bloomington, Illinois. They were active from 2006 to 2014.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2191568-Mans-3
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2191568-Mans-3
+releases:
+- title: Summer Twothousandseven
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/gwC5BWfsyj7duQabvWLrUEQqDfrZDunusMzyWrHlJLg/rs:fit/g:sm/q:90/h:600/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTI3/ODQtMTc2ODE0Njc3/MC01NzE4LmpwZWc.jpeg
+    width: 582
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=4valfS3EHkQ,WmLKurmFXjU,0ee1XobRUFA,CeE4yVpASVU
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4valfS3EHkQ
+      videos:
+      - 4valfS3EHkQ
+      - WmLKurmFXjU
+      - 0ee1XobRUFA
+      - CeE4yVpASVU
+  source: https://www.discogs.com/release/2812784-Mans-3-Summer-Twothousandseven
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Lion Of The North
+  cover:
+    url: https://i.discogs.com/dTqyPCqAqB0QXgolaPCfIsVDZ23yeIHh5RGd1vIATmE/rs:fit/g:sm/q:90/h:382/w:406/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Nzc2/ODUtMTcxNDMwMjYy/Ny02Mzc5LmpwZWc.jpeg
+    width: 406
+    height: 382
+  listen:
+    url: https://www.youtube.com/watch?v=jzQjQa7cyVc
+    platform: youtube
+    embed:
+      type: youtube
+      video: jzQjQa7cyVc
+  source: https://www.discogs.com/master/1089628-Lion-Of-The-North-Mans-3-Lion-Of-The-North-Mans
+  with_links:
+  - name: Lion Of The North
+    slug: lion-of-the-north
+- title: Tape
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://i.discogs.com/-8593RIBndVtH0juvUnmqqmiw9Vv9Ghhs4emoxinPAk/rs:fit/g:sm/q:90/h:509/w:317/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODcz/OTktMTcxNDMwMjc0/NS0zNDMwLmpwZWc.jpeg
+    width: 317
+    height: 509
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=QJ1ZTkICg4w,XEy-1XwRU60
+    platform: youtube
+    embed:
+      type: youtube
+      video: QJ1ZTkICg4w
+      videos:
+      - QJ1ZTkICg4w
+      - XEy-1XwRU60
+  source: https://www.discogs.com/release/7287399-Mans-Tape-2013
+  with_links: []
+live: []
+members:
+- name: John Olds
+  id: discogs:2191567
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Brother/Ghost
+    slug: null
+  - name: Brighter Arrows
+    slug: null
+- name: Colby James
+  id: discogs:2191569
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Pswingset
+    slug: null
+  - name: Brother/Ghost
+    slug: null
+  - name: French Film
+    slug: null
+- name: Mike Demopulos
+  id: discogs:2191570
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mark Perez
+  id: discogs:2191571
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Angry Gods
+    slug: null
+  - name: Harps Of Tartarus
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2191568-Mans-3

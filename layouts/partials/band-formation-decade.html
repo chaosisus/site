@@ -1,0 +1,5 @@
+{{- $decade := 0 -}}
+{{- with .Params.formed -}}
+  {{- $decade = mul (div (int .) 10) 10 -}}
+{{- end -}}
+{{- return $decade -}}

@@ -1,0 +1,137 @@
+name: Let's Get Invisible
+slug: let-s-get-invisible
+aka: []
+genres:
+- screamo
+tags:
+- grind
+country: United States
+country_code: US
+city: Woodbury
+region: Connecticut
+geo:
+  lat: 41.5445
+  lon: -73.209
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Bitter End (2019)'
+periods: null
+description: Progressive screamo band from Woodbury, Connecticut, formed in the early-2010's.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/12064873-Lets-Get-Invisible-2
+photo:
+  url: https://f4.bcbits.com/img/0017445080_10.jpg
+  width: 1200
+  height: 800
+  page: https://letsgetinvisible.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://letsgetinvisible.bandcamp.com
+releases:
+- title: Everyone Dies In Fall
+  type: split
+  year: 2013
+  with:
+  - Hookie
+  cover:
+    url: https://i.discogs.com/Syjr4pg3ladWHwVJG-cwOEZgrME2j14id9Lxsl8gImg/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTAz/NjUwLTE2Njc5NjQ3/NjAtNDc0My5qcGVn.jpeg
+    width: 592
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/25103650-Lets-Get-Invisible-2-Hookie-5-Everyone-Dies-In-Fall
+  with_links:
+  - name: Hookie
+    slug: null
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Langosta
+  cover:
+    url: https://f4.bcbits.com/img/a3173219604_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letsgetinvisible.bandcamp.com/album/lets-get-invisible-langosta
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3573061987
+      track: 208366561
+  source: https://letsgetinvisible.bandcamp.com/album/lets-get-invisible-langosta
+  with_links:
+  - name: Langosta
+    slug: null
+- title: The Bitter End
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2728668899_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letsgetinvisible.bandcamp.com/album/the-bitter-end-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2319053980
+      track: 1668425277
+  source: https://letsgetinvisible.bandcamp.com/album/the-bitter-end-2
+  with_links: []
+live:
+- title: Let’s Get Invisible live @University of Deleware 11/16/19
+  url: https://www.youtube.com/watch?v=_ILFmRHR0_E
+  channel: Let's Get Invisible
+  kind: live_song
+  year: 2019
+  seconds: 160
+  views: 47
+  embed:
+    type: youtube
+    video: _ILFmRHR0_E
+members:
+- name: Austin Traver
+  id: discogs:12510055
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Rare Beasts
+    slug: null
+  - name: All The Pretty Horses
+    slug: null
+- name: John Zaccaria
+  id: discogs:16165387
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: The Knife Kickers
+    slug: null
+  - name: River Of Salt
+    slug: null
+  - name: Gullet
+    slug: null
+- name: Brian O'Meara
+  id: discogs:16165513
+  status: current
+  roles:
+  - keyboards
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/12064873-Lets-Get-Invisible-2
+- label: Bandcamp
+  url: https://letsgetinvisible.bandcamp.com

@@ -1,0 +1,159 @@
+name: Quiet Steps
+slug: quiet-steps
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-rock
+country: Australia
+country_code: AU
+city: Brisbane
+region: null
+geo:
+  lat: -27.4679
+  lon: 153.0281
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Dying Livers / Secular (2012)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2e29cfc8b4aa420883ec36d8bfc6ed9a.jpg
+  width: 500
+  height: 306
+  page: https://www.last.fm/music/Quiet+Steps/+images/2e29cfc8b4aa420883ec36d8bfc6ed9a
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2259808-Quiet-Steps
+releases:
+- title: Quiet Steps
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/5S8lJ3QyeLinnaRX-TXWNBckU5qzJ96FEetHpNPpcVs/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTEw/OTEtMTc4MDQxMjM0/NC03NDA0LmpwZWc.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nwFJfyQJ9toOIUqFmOYxwbPKMNZWPxsPU
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nwFJfyQJ9toOIUqFmOYxwbPKMNZWPxsPU
+  source: https://www.discogs.com/release/3691091-Quiet-Steps-Quiet-Steps
+  with_links: []
+- title: Think Aloud
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1940799964_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://doomcatrecords.bandcamp.com/album/think-aloud-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3758926398
+      track: 987444077
+  source: https://doomcatrecords.bandcamp.com/album/think-aloud-2
+  with_links: []
+- title: Dying Livers / Secular
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://i.discogs.com/2TXLpylhvcFT-8AxQAKyi-SdBJsbyHKg-hI9bFx9N8M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODg1/ODAtMTM4OTY4NTYz/NC03NDUwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=ghYbeiiNSWw,rkn0-RORwdw,kUM75ASOg2s,i6QRMMGh_6Q,RXl7R3Jv4OQ,8MtIPitg_2g,YzzbzsmyWlk,1e42f1xXvTs,Yfuo3iES1fc,m21lXbPsrc0,U6pHCqgbZDA,Osuo6KSLbKI
+    platform: youtube
+    embed:
+      type: youtube
+      video: ghYbeiiNSWw
+      videos:
+      - ghYbeiiNSWw
+      - rkn0-RORwdw
+      - kUM75ASOg2s
+      - i6QRMMGh_6Q
+      - RXl7R3Jv4OQ
+      - 8MtIPitg_2g
+      - YzzbzsmyWlk
+      - 1e42f1xXvTs
+      - Yfuo3iES1fc
+      - m21lXbPsrc0
+      - U6pHCqgbZDA
+      - Osuo6KSLbKI
+  source: https://www.discogs.com/master/1152081-Quiet-Steps-Dying-Livers-Secular
+  with_links: []
+live: []
+members:
+- name: Joshua Strange
+  id: discogs:3640184
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Gil Cerrone
+    slug: gil-cerrone
+  - name: Keratin
+    slug: keratin
+  - name: To The North
+    slug: null
+  - name: Stress Waves
+    slug: null
+  - name: Nature Trails
+    slug: null
+  - name: Make More
+    slug: null
+  - name: Requin
+    slug: null
+  - name: Jazz Tiger
+    slug: null
+  - name: Craning
+    slug: null
+- name: Leon Perkin
+  id: discogs:3640185
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Old Love
+    slug: null
+- name: Robb Perkin
+  id: discogs:3640186
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Nature Trails
+    slug: null
+connected:
+- name: Gil Cerrone
+  slug: gil-cerrone
+  via:
+  - Joshua Strange
+- name: Keratin
+  slug: keratin
+  via:
+  - Joshua Strange
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Quiet+Steps
+- label: Discogs
+  url: https://www.discogs.com/artist/2259808-Quiet-Steps

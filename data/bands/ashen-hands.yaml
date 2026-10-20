@@ -1,0 +1,126 @@
+name: Ashen Hands
+slug: ashen-hands
+aka:
+- ASHEN HANDS
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Italy
+country_code: IT
+city: Bologna
+region: null
+geo:
+  lat: 44.4938
+  lon: 11.3387
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0038124942_10.jpg
+  width: 900
+  height: 1200
+  page: https://ashenhands.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ashenhands.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3065640788_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://khyarecords.bandcamp.com/album/s-t-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2653880034
+      track: 3109228878
+  source: https://khyarecords.bandcamp.com/album/s-t-2
+  with_links: []
+live:
+- title: ASHEN HANDS - full set @ Edonè Club, Bergamo (IT) - 09/05/2025 [4K]
+  url: https://www.youtube.com/watch?v=5CfP7uhmjOA
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2025
+  seconds: 1527
+  views: 217
+  embed:
+    type: youtube
+    video: 5CfP7uhmjOA
+- title: Ashen Hands - Live at Aula Studio Liberata, Cosenza Italy - 20/02/2026
+  url: https://www.youtube.com/watch?v=RkSHO5TUWvU
+  channel: Will Ashes
+  kind: full_set
+  year: 2026
+  seconds: 2134
+  views: 269
+  embed:
+    type: youtube
+    video: RkSHO5TUWvU
+- title: '[RDR] ASHEN HANDS - 25.01.25 (CDC, PARMA)'
+  url: https://www.youtube.com/watch?v=_aiEwRVWA1I
+  channel: RDR
+  kind: full_set
+  year: 2025
+  seconds: 1429
+  views: 278
+  embed:
+    type: youtube
+    video: _aiEwRVWA1I
+- title: Ashen Hands - 10/11/24 CSA Next Emerson FI - (LIVE DEBUT)
+  url: https://www.youtube.com/watch?v=pWdf8fKnZfU
+  channel: Cristo
+  kind: full_set
+  year: 2024
+  seconds: 1529
+  views: 274
+  embed:
+    type: youtube
+    video: pWdf8fKnZfU
+members:
+- name: Francesco
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alessandro
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Marco
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Will
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ashen+Hands
+- label: Bandcamp
+  url: https://ashenhands.bandcamp.com

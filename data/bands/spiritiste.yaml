@@ -1,0 +1,121 @@
+name: Spiritiste
+slug: spiritiste
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Baton Rouge
+region: Louisiana
+geo:
+  lat: 30.4433
+  lon: -91.1875
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Occult hardcore band from Baton Rouge, LA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/13875709-Spiritiste
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/297d0df1d7bf355f4e1c54cd303f7ea0.jpg
+  width: 1080
+  height: 1440
+  page: https://www.last.fm/music/Spiritiste
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://spiritiste.bandcamp.com
+releases:
+- title: Spiritiste
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4013689639_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://spiritiste.bandcamp.com/album/spiritiste
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1750939011
+      track: 2383725218
+  source: https://spiritiste.bandcamp.com/album/spiritiste
+  with_links: []
+- title: Excommunication Hymns
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0402984362_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://torjohnsonrecords.bandcamp.com/album/excommunication-hymns
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2225147831
+      track: 404837929
+  source: https://torjohnsonrecords.bandcamp.com/album/excommunication-hymns
+  with_links: []
+live:
+- title: Spiritiste - Live at Mid City Ballroom, Baton Rouge, LA 1-12-2024 Complete Set
+  url: https://www.youtube.com/watch?v=O9slFlOBWSs
+  channel: beerandrecordsmx
+  kind: full_set
+  year: 2024
+  seconds: 910
+  views: 249
+  embed:
+    type: youtube
+    video: O9slFlOBWSs
+- title: Spiritiste - Live @ King of the Monsters Fest, Mesa, AZ, 5-22-2026.
+  url: https://www.youtube.com/watch?v=rmzEqz4CTvM
+  channel: beerandrecordsmx
+  kind: full_set
+  year: 2026
+  seconds: 1613
+  views: 54
+  embed:
+    type: youtube
+    video: rmzEqz4CTvM
+members:
+- name: Billy Thompson
+  id: discogs:3324921
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: We Are The Living
+    slug: null
+  - name: Secret Smoker
+    slug: null
+  - name: Heavy Mantle
+    slug: null
+- name: Yann Kerevel
+  id: discogs:6683421
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Hunter Rose
+    slug: null
+  - name: With Arms Still Empty
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Spiritiste
+- label: Discogs
+  url: https://www.discogs.com/artist/13875709-Spiritiste
+- label: Bandcamp
+  url: https://spiritiste.bandcamp.com

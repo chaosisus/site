@@ -1,0 +1,114 @@
+name: Fuyajoh
+slug: fuyajoh
+aka: []
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Post Rock/Post Black Metal band from Tokyo.
+description_source:
+  label: Bandcamp
+  url: https://fuyajoh.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0040226611_10.jpg
+  width: 1200
+  height: 800
+  page: https://fuyajoh.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fuyajoh.bandcamp.com
+releases:
+- title: Placenta
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1975738877_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fuyajoh.bandcamp.com/album/placenta
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2698020516
+      track: 1627731360
+  source: https://fuyajoh.bandcamp.com/album/placenta
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Never Confuse Loneliness With Isolation
+  cover:
+    url: https://f4.bcbits.com/img/a2609593742_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://angmrecords.bandcamp.com/album/fuyajoh-never-confuse-loneliness-with-isolation-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3025658220
+      track: 2224917541
+  source: https://angmrecords.bandcamp.com/album/fuyajoh-never-confuse-loneliness-with-isolation-split
+  with_links:
+  - name: Never Confuse Loneliness With Isolation
+    slug: null
+live: []
+members:
+- name: Masaya Sato
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Ryohei Kamoshita
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Koki Maeda
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Yuki Machida
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Yuto Yoshihara
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fuyajoh
+- label: Bandcamp
+  url: https://fuyajoh.bandcamp.com

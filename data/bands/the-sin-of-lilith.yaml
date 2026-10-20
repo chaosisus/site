@@ -1,0 +1,99 @@
+name: The Sin Of Lilith
+slug: the-sin-of-lilith
+aka:
+- The Sin of Lilith
+genres:
+- screamo
+tags:
+- emo
+country: Czechia
+country_code: CZ
+city: null
+region: null
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: self-tittled (2012)'
+periods: null
+description: The Sin of Lilith is emo/screamo hardcore band form Orlová (CZ). They started to play in january 2010. In 2013 they change their bass player and record their self tittled album.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Sin+of+Lilith/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c0a92f58dcb9484487a1f4bd0c4fb9e1.jpg
+  width: 800
+  height: 531
+  page: https://www.last.fm/music/The+Sin+of+Lilith
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lilithpunk.bandcamp.com
+releases:
+- title: self-tittled
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0847935776_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lilithpunk.bandcamp.com/album/self-tittled-2012
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 546050508
+      track: 3299415075
+  source: https://lilithpunk.bandcamp.com/album/self-tittled-2012
+  with_links: []
+live: []
+members:
+- name: Kubajz
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Lenka
+  id: null
+  status: former
+  roles:
+  - bass
+  years: '2013'
+  also: []
+- name: Petr
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Honza
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dogma
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Dno
+  slug: dno
+  via:
+  - Winyl
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Sin+of+Lilith
+- label: Bandcamp
+  url: https://lilithpunk.bandcamp.com

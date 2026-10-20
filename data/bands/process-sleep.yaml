@@ -1,0 +1,116 @@
+name: Process // Sleep
+slug: process-sleep
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Greenville
+region: North Carolina
+geo:
+  lat: 35.6127
+  lon: -77.3663
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Process // Sleep is a screamo/emoviolence/blackened screamo band from Greenville, North Carolina.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Process+%2F%2F+Sleep/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042387271_10.jpg
+  width: 1200
+  height: 800
+  page: https://processxsleep.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://processxsleep.bandcamp.com
+releases:
+- title: Wherever You Think You Belong, You Probably Don't
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1756410536_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://processxsleep.bandcamp.com/album/wherever-you-think-you-belong-you-probably-dont
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3246867855
+      track: 3728261289
+  source: https://processxsleep.bandcamp.com/album/wherever-you-think-you-belong-you-probably-dont
+  with_links: []
+live:
+- title: Process // Sleep live at the Monstercade (January 2024)
+  url: https://www.youtube.com/watch?v=NrB4ueV8rlY
+  channel: Red Room Promos
+  kind: full_set
+  year: 2024
+  seconds: 1629
+  views: 87
+  embed:
+    type: youtube
+    video: NrB4ueV8rlY
+- title: process // sleep - “love sosa by chief keef” (live at ourfest)
+  url: https://www.youtube.com/watch?v=N_15MStvRpM
+  channel: Process // Sleep
+  kind: live_song
+  year: 2025
+  seconds: 199
+  views: 295
+  embed:
+    type: youtube
+    video: N_15MStvRpM
+members:
+- name: Jackson Chang
+  id: discogs:13624354
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Matthew Patteson
+  id: discogs:16125894
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Carter Beacham
+  id: discogs:16125897
+  status: current
+  roles:
+  - drums
+  - percussion
+  years: null
+  also: []
+- name: Isabelle Karina
+  id: discogs:16125903
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Process+%2F%2F+Sleep
+- label: Discogs
+  url: https://www.discogs.com/artist/13624351-Process-Sleep
+- label: Bandcamp
+  url: https://processxsleep.bandcamp.com

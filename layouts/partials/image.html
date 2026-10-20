@@ -1,0 +1,31 @@
+
+{{- $url := .url | default "" -}}
+{{- $fit := .fit | default false -}}
+{{- $width := int (.width | default 0) -}}
+{{- $small := $url -}}
+{{- $large := "" -}}
+{{- $sw := 0 }}{{ $lw := 0 -}}
+{{- if findRE `^https://f\d+\.bcbits\.com/img/[\w]+_\d+\.(jpg|png)$` $url -}}
+  
+  {{- if $fit }}{{ $small = replaceRE `_\d+\.(jpg|png)$` "_25.$1" $url }}
+  {{- else }}{{ $small = replaceRE `_\d+\.(jpg|png)$` "_2.$1" $url }}{{ $large = replaceRE `_\d+\.(jpg|png)$` "_16.$1" $url }}{{ $sw = 350 }}{{ $lw = 700 }}{{ end -}}
+{{- else if findRE `^https://lastfm-img\.freetls\.fastly\.net/i/u/[^/]+/[\w.]+$` $url -}}
+  
+  {{- if $fit }}{{ $small = replaceRE `/i/u/[^/]+/` "/i/u/770x0/" $url }}
+  {{- else }}{{ $small = replaceRE `/i/u/[^/]+/` "/i/u/300x300/" $url }}{{ $large = replaceRE `/i/u/[^/]+/` "/i/u/500x500/" $url }}{{ $sw = 300 }}{{ $lw = 500 }}{{ end -}}
+{{- else if findRE `^https://coverartarchive\.org/release/[\w-]+/\d+-(1200|500|250)\.jpg$` $url -}}
+  {{- $small = replaceRE `-\d+\.jpg$` "-500.jpg" $url -}}
+  {{- if not $fit }}{{ $small = replaceRE `-\d+\.jpg$` "-250.jpg" $url }}{{ $large = replaceRE `-\d+\.jpg$` "-500.jpg" $url }}{{ $sw = 250 }}{{ $lw = 500 }}{{ end -}}
+{{- else -}}
+  {{- with findRESubmatch `^https://(?:upload|thumb)\.wikimedia\.org/wikipedia/commons/(?:thumb/)?([0-9a-f]/[0-9a-f]{2})/([^/]+\.(?:jpe?g|png))(?:/\d+px-[^/]+)?$` $url 1 -}}
+    
+    {{- $m := index . 0 -}}
+    {{- $thumb := printf "https://upload.wikimedia.org/wikipedia/commons/thumb/%s/%s/{w}px-%s" (index $m 1) (index $m 2) (index $m 2) -}}
+    {{- $w := cond $fit 960 330 -}}
+    {{- if or (not $width) (gt $width $w) }}{{ $small = replace $thumb "{w}" (string $w) }}{{ end -}}
+    {{- if and (not $fit) (or (not $width) (gt $width 500)) }}{{ $large = replace $thumb "{w}" "500" }}{{ $sw = 330 }}{{ $lw = 500 }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $srcset := "" -}}
+{{- if and $large (ne $small $url) }}{{ $srcset = printf "%s %dw, %s %dw" $small $sw $large $lw }}{{ end -}}
+{{- return dict "src" $small "srcset" $srcset -}}

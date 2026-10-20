@@ -1,0 +1,111 @@
+name: '5000'
+slug: '5000'
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/a9YdUToyC8Y5f_MDMza5evCRyaHJ3JCO0DoT-f4X6DU/rs:fit/g:sm/q:90/h:412/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2Mzk4/MDEtMTUwMDE5Mzcx/Ny01ODQ2LmpwZWc.jpeg
+  width: 599
+  height: 412
+  page: https://www.discogs.com/artist/4639801-5000-4
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4639801-5000-4
+releases:
+- title: 赤線
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4095428303_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://5000tokyo.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2008827352
+      track: 2616227867
+  source: https://5000tokyo.bandcamp.com/album/-
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - rûth
+  - ilill
+  - istilah
+  cover:
+    url: https://f4.bcbits.com/img/a3822774638_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 105755659
+      track: 1424321673
+  source: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
+  with_links:
+  - name: rûth
+    slug: ruth
+  - name: ilill
+    slug: ilill
+  - name: istilah
+    slug: istilah
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Cape Light
+  cover:
+    url: https://i.discogs.com/_fudHua_OepcPcQs2Iu7kTQpwGCokBdbmmnfp7KYjNc/rs:fit/g:sm/q:90/h:511/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTU2/NDU2LTE0OTk4Mzk2/MzgtOTQyNS5qcGVn.jpeg
+    width: 600
+    height: 511
+  listen:
+    url: https://www.youtube.com/watch?v=d0wr6jsffNk
+    platform: youtube
+    embed:
+      type: youtube
+      video: d0wr6jsffNk
+  source: https://www.discogs.com/release/10556456-5000-4-Cape-Light-5000-Cape-Light
+  with_links:
+  - name: Cape Light
+    slug: cape-light
+live: []
+members:
+- name: 粟国智彦
+  id: discogs:8265027
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: ナツノムジナ
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4639801-5000-4

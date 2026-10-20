@@ -1,0 +1,140 @@
+name: Carther Matha
+slug: carther-matha
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1997)'
+periods: null
+description: Carther Matha were a french screamo / emo violence band.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Carther+Matha/+wiki
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1444877-Carther-Matha
+releases:
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Hebb
+  cover:
+    url: https://i.discogs.com/pD4EIA6U8391bPqLOvnGCAfURit6OmISklzPDBkK3HI/rs:fit/g:sm/q:90/h:490/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDQz/ODktMTQ3MTk2NTYw/MS04OTIyLmpwZWc.jpeg
+    width: 380
+    height: 490
+  listen:
+    url: https://www.youtube.com/watch?v=8jpYoQc6a9U
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8jpYoQc6a9U
+  source: https://www.discogs.com/release/8944389-Carther-Matha-Hebb-Split
+  with_links:
+  - name: Hebb
+    slug: null
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Peu Être
+  - Rachel
+  cover:
+    url: https://i.discogs.com/DRZ_vl83HX3UpiDD9ByVZ3100ACl-r5R1TxVdP3OQxY/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTc3/MzQtMTI0MTQyMDU2/Mi5qcGVn.jpeg
+    width: 500
+    height: 498
+  listen:
+    url: https://www.youtube.com/watch?v=yn0z6EFIE4A
+    platform: youtube
+    embed:
+      type: youtube
+      video: yn0z6EFIE4A
+  source: https://www.discogs.com/master/1127046-Peu-Être-Carther-Matha-Rachel-32-Peu-Être-Carther-Matha-Rachel
+  with_links:
+  - name: Peu Être
+    slug: peu-etre
+  - name: Rachel
+    slug: null
+live: []
+members:
+- name: Gérome Desmaison
+  id: discogs:1202018
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Amanda Woodward
+    slug: amanda-woodward
+  - name: Peu Être
+    slug: peu-etre
+  - name: '2138'
+    slug: null
+  - name: Aguirre
+    slug: null
+  - name: Alcatraz
+    slug: null
+  - name: Kiss The Bottle
+    slug: null
+  - name: Rouille
+    slug: null
+- name: Eric Surmont
+  id: discogs:1578031
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rachel
+    slug: null
+- name: Sébastien Janouin
+  id: discogs:1699768
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Peu Être
+    slug: peu-etre
+  - name: Öpstand
+    slug: null
+  - name: The Pneumonias
+    slug: null
+  - name: 21 Enemy
+    slug: null
+  - name: Teenage Hearts
+    slug: null
+- name: Antoine De Lassée
+  id: discogs:1699769
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rachel
+    slug: null
+  - name: Albany Academy
+    slug: null
+connected:
+- name: Peu Être
+  slug: peu-etre
+  via:
+  - Gérome Desmaison
+  - Sébastien Janouin
+- name: Amanda Woodward
+  slug: amanda-woodward
+  via:
+  - Gérome Desmaison
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Carther+Matha
+- label: Discogs
+  url: https://www.discogs.com/artist/1444877-Carther-Matha

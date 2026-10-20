@@ -1,0 +1,77 @@
+name: Burkewitz
+slug: burkewitz
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Volgograd
+region: null
+geo:
+  lat: 48.7138
+  lon: 44.4976
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Chronicles of the Cherry ravine (2015)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8b8e7e28ef5542fec2f7f16e506458ab.jpg
+  width: 1000
+  height: 671
+  page: https://www.last.fm/music/Burkewitz
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://burkewitz.bandcamp.com
+releases:
+- title: Disorder
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0271801445_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://burkewitz.bandcamp.com/album/disorder
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 713981839
+      track: 101289711
+  source: https://burkewitz.bandcamp.com/album/disorder
+  with_links: []
+- title: Chronicles of the Cherry ravine
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2231425397_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://burkewitz.bandcamp.com/album/chronicles-of-the-cherry-ravine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1816091640
+      track: 2884820904
+  source: https://burkewitz.bandcamp.com/album/chronicles-of-the-cherry-ravine
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Burkewitz
+- label: Discogs
+  url: https://www.discogs.com/artist/4991173-Burkewitz
+- label: Bandcamp
+  url: https://burkewitz.bandcamp.com

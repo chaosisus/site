@@ -1,0 +1,112 @@
+name: Orphans
+slug: orphans
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Denver
+region: Colorado
+geo:
+  lat: 39.7392
+  lon: -104.9847
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/677c13e791324e2bbae6b4d221cd7dd2.jpg
+  width: 432
+  height: 302
+  page: https://www.last.fm/music/Orphans/+images/677c13e791324e2bbae6b4d221cd7dd2
+  credit: Last.fm gallery
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://iloveorphans.bandcamp.com
+releases:
+- title: Jus Ad Bello
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0473792829_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iloveorphans.bandcamp.com/album/jus-ad-bello
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1829102257
+      track: 2874054600
+  source: https://iloveorphans.bandcamp.com/album/jus-ad-bello
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Circle Of Defeat
+  cover:
+    url: https://f4.bcbits.com/img/a2064924472_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iloveorphans.bandcamp.com/album/orphans-vs-circle-of-defeat
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1834320695
+  source: https://iloveorphans.bandcamp.com/album/orphans-vs-circle-of-defeat
+  with_links:
+  - name: Circle Of Defeat
+    slug: null
+- title: Pack Mentality
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1215044815_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iloveorphans.bandcamp.com/album/pack-mentality
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1130570903
+      track: 785641840
+  source: https://iloveorphans.bandcamp.com/album/pack-mentality
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - SWELLS
+  cover:
+    url: https://f4.bcbits.com/img/a0863909283_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iloveorphans.bandcamp.com/album/split-with-swells
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 879910121
+  source: https://iloveorphans.bandcamp.com/album/split-with-swells
+  with_links:
+  - name: SWELLS
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://iloveorphans.bandcamp.com

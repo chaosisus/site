@@ -1,0 +1,88 @@
+name: Have Faith In Me
+slug: have-faith-in-me
+aka:
+- Have Faith in Me
+- have faith in me
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Manteca
+region: California
+geo:
+  lat: 37.7974
+  lon: -121.216
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: I Won''t Forgive You For This (2024)'
+periods: null
+description: Crusty emo violence from Manteca, CA
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Have+Faith+In+Me/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f668acceb33e2a45c87d13d83146abc6.jpg
+  width: 1170
+  height: 893
+  page: https://www.last.fm/music/Have+Faith+In+Me
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://havefaithinme.bandcamp.com
+releases:
+- title: I Won't Forgive You For This
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1640564906_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://havefaithinme.bandcamp.com/album/i-wont-forgive-you-for-this
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3303221964
+      track: 1914041782
+  source: https://havefaithinme.bandcamp.com/album/i-wont-forgive-you-for-this
+  with_links: []
+live:
+- title: Have Faith In Me - 4 (Live)
+  url: https://www.youtube.com/watch?v=xABWGkU5z0U
+  channel: have faith in me
+  kind: live_song
+  year: 2023
+  seconds: 88
+  views: 192
+  embed:
+    type: youtube
+    video: xABWGkU5z0U
+members:
+- name: Ash
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Adam
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Have+Faith+In+Me
+- label: Bandcamp
+  url: https://havefaithinme.bandcamp.com

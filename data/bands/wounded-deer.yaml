@@ -1,0 +1,136 @@
+name: Wounded Deer
+slug: wounded-deer
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Jose
+region: California
+geo:
+  lat: 37.3394
+  lon: -121.895
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from San Jose, USA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/18206331-Wounded-Deer
+photo:
+  url: https://f4.bcbits.com/img/0046195202_10.jpg
+  width: 1200
+  height: 960
+  page: https://woundeddeer.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://woundeddeer.bandcamp.com
+releases:
+- title: I See You in Everything
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1969056168_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundeddeer.bandcamp.com/album/i-see-you-in-everything
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1820299117
+      track: 3398806963
+  source: https://woundeddeer.bandcamp.com/album/i-see-you-in-everything
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - seeyousoon.
+  cover:
+    url: https://f4.bcbits.com/img/a4011573165_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundeddeer.bandcamp.com/album/wounded-deer-seeyousoon-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2571337070
+      track: 163001451
+  source: https://woundeddeer.bandcamp.com/album/wounded-deer-seeyousoon-split
+  with_links:
+  - name: seeyousoon.
+    slug: seeyousoon
+live:
+- title: Wounded Deer - I See You in Everything
+  url: https://www.youtube.com/watch?v=7Ve3DUjYyGA
+  channel: Wounded Deer
+  kind: full_set
+  year: 2026
+  seconds: 993
+  views: 622
+  embed:
+    type: youtube
+    video: 7Ve3DUjYyGA
+- title: Wounded Deer | SCREAMO Live @ After Hours
+  url: https://www.youtube.com/watch?v=WfuIbCND2X0
+  channel: Counter
+  kind: full_set
+  year: 2025
+  seconds: 962
+  views: 185
+  embed:
+    type: youtube
+    video: WfuIbCND2X0
+- title: Wounded Deer | SCREAMO Live @ 924 Gilman 6.5.26
+  url: https://www.youtube.com/watch?v=p589hU1zVdc
+  channel: Counter
+  kind: full_set
+  year: 2026
+  seconds: 1201
+  views: 52
+  embed:
+    type: youtube
+    video: p589hU1zVdc
+members:
+- name: Jesus Ramos
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Slam Goldstein
+  id: null
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+- name: Paul Vanneste
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Wounded+Deer
+- label: Discogs
+  url: https://www.discogs.com/artist/18206331-Wounded-Deer
+- label: Bandcamp
+  url: https://woundeddeer.bandcamp.com

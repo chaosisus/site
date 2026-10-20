@@ -1,0 +1,179 @@
+name: Shirokuma
+slug: shirokuma
+aka:
+- shirokuma
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Sweden
+country_code: SE
+city: Söderhamn
+region: Gävleborg
+geo:
+  lat: 61.3037
+  lon: 17.0592
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Clothes I Wear For The Space I''m In (2019)'
+periods: null
+description: an Emo / hardcore band from söderhamn, sweden.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/shirokuma/+wiki
+photo:
+  url: https://i.discogs.com/HtZs5NUg_bzx7H8oqBQEUe-9Vzwj7wHPXkY-2W7BT1o/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1MzQ1/MTItMTM5ODYxMjMx/OS0yMjcwLmpwZWc.jpeg
+  width: 600
+  height: 400
+  page: https://www.discogs.com/artist/3534512-Shirokuma-3
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://shirokumaband.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2211985422_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://driftwoodrecords.bandcamp.com/album/dwr94-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 205544243
+      track: 4060725424
+  source: https://driftwoodrecords.bandcamp.com/album/dwr94-s-t
+  with_links: []
+- title: Sun Won't Set
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0422884089_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk058-shirokuma-sun-wont-set-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2008281088
+      track: 3206001711
+  source: https://dogknightsproductions.bandcamp.com/album/dk058-shirokuma-sun-wont-set-lp
+  with_links: []
+- title: Light Dies / Colours Fade
+  type: split
+  year: 2015
+  with:
+  - Light Dies
+  - Colours Fade
+  cover:
+    url: https://f4.bcbits.com/img/a2571102141_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk085-shirokuma-light-dies-colours-fade-12-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2439127445
+      track: 2781988640
+  source: https://dogknightsproductions.bandcamp.com/album/dk085-shirokuma-light-dies-colours-fade-12-ep
+  with_links:
+  - name: Light Dies
+    slug: null
+  - name: Colours Fade
+    slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Suis La Lune
+  cover:
+    url: https://f4.bcbits.com/img/a3634765696_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shirokumaband.bandcamp.com/album/split-w-suis-la-lune
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2340877595
+      track: 2611297190
+  source: https://shirokumaband.bandcamp.com/album/split-w-suis-la-lune
+  with_links:
+  - name: Suis La Lune
+    slug: suis-la-lune
+- title: Clothes I Wear For The Space I'm In
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2314050346_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk131-shirokuma-clothes-i-wear-for-the-space-im-in-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 155593788
+      track: 150073365
+  source: https://dogknightsproductions.bandcamp.com/album/dk131-shirokuma-clothes-i-wear-for-the-space-im-in-lp
+  with_links: []
+live:
+- title: Shirokuma - Live from Bratislava
+  url: https://www.youtube.com/watch?v=q2RA-27gY8Y
+  channel: CLUBSTREAMER
+  kind: full_set
+  year: 2019
+  seconds: 1660
+  views: 1014
+  embed:
+    type: youtube
+    video: q2RA-27gY8Y
+members:
+- name: jonathan
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: victor
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: fredrik
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: tomas
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/47ff7e75-c2dd-4395-810f-d9ac253fe1f0
+- label: Discogs
+  url: https://www.discogs.com/artist/3534512-Shirokuma-3
+- label: Bandcamp
+  url: https://shirokumaband.bandcamp.com

@@ -1,0 +1,160 @@
+name: Someplace to Hide
+slug: someplace-to-hide
+aka: []
+genres:
+- screamo
+tags:
+- mathy
+country: United States
+country_code: US
+city: Oklahoma City
+region: Oklahoma
+geo:
+  lat: 35.4676
+  lon: -97.5164
+formed: 2005
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2007)'
+periods: null
+description: Someplace to Hide plays heavy, melodic, sometimes technical 'screamo' in the neil perry or city of caterpillar vein. They are from oklahoma city and have gone on at least one short tour. Their first record, "Shouting Saintly, Not Ghostly" came out in 2006 on dead city records. They recorded again in 2006, but no releases has come of it yet, though plans have been made.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Someplace+to+Hide/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/247a7d38c3004188a27ae826570ab71d.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Someplace+to+Hide
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://someplacetohide.bandcamp.com
+releases:
+- title: Shouting, "Saintly, Not Ghostly!"
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0420427750_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://someplacetohide.bandcamp.com/album/shouting-saintly-not-ghostly
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1866398757
+      track: 364846103
+  source: https://someplacetohide.bandcamp.com/album/shouting-saintly-not-ghostly
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Damezumari
+  - Steeples
+  cover:
+    url: https://f4.bcbits.com/img/a2890715525_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://steeplesscream.bandcamp.com/album/3-way-split-someplace-to-hide-damezumari-steeples
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2021335426
+      track: 3796543027
+  source: https://www.discogs.com/release/2774791-Someplace-To-Hide-Damezumari-Steeples-3-Way-Split
+  with_links:
+  - name: Damezumari
+    slug: null
+  - name: Steeples
+    slug: steeples
+live: []
+members:
+- name: James Hammontree
+  id: discogs:2240756
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Steeples
+    slug: steeples
+  - name: Mako
+    slug: mako
+  - name: Mammoth Grinder
+    slug: null
+  - name: No Man's Slave
+    slug: null
+  - name: I Resign
+    slug: null
+  - name: Destroyer Destroyer
+    slug: null
+  - name: Chud
+    slug: null
+  - name: Paintscratcher
+    slug: null
+  - name: Sex Snobs
+    slug: null
+  - name: Grasseaters
+    slug: null
+  - name: Black Magnet
+    slug: null
+  - name: V.A.P.E.
+    slug: null
+- name: Jamie Schnetzler
+  id: discogs:5529621
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Destroyer Destroyer
+    slug: null
+  - name: Komarov
+    slug: null
+  - name: Paintscratcher
+    slug: null
+  - name: Convert
+    slug: null
+  - name: Viduus
+    slug: null
+- name: Noah Taylor
+  id: discogs:9376867
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Destroyer Destroyer
+    slug: null
+- name: Ryan Davis
+  id: discogs:15358119
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Idre
+    slug: null
+connected:
+- name: Mako
+  slug: mako
+  via:
+  - James Hammontree
+- name: Steeples
+  slug: steeples
+  via:
+  - James Hammontree
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Someplace+to+Hide
+- label: Discogs
+  url: https://www.discogs.com/artist/2166419-Someplace-To-Hide
+- label: Bandcamp
+  url: https://someplacetohide.bandcamp.com

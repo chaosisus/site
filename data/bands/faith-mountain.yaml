@@ -1,0 +1,77 @@
+name: Faith Mountain
+slug: faith-mountain
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Akron
+region: Ohio
+geo:
+  lat: 41.0814
+  lon: -81.519
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Our Mightiest Mountains, Our Brightest Suns (2016)'
+periods: null
+description: Three really sad kids from Akron, OH.
+description_source:
+  label: Bandcamp
+  url: https://faithmountain.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://faithmountain.bandcamp.com
+releases:
+- title: Our Mightiest Mountains, Our Brightest Suns
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2776029417_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://faithmountain.bandcamp.com/album/our-mightiest-mountains-our-brightest-suns
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1930915279
+      track: 925046295
+  source: https://myplugshouserecords.bandcamp.com/album/our-mightiest-mountains-our-brightest-suns
+  with_links: []
+live: []
+members:
+- name: Jimmy Quarbo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Gavin Smith
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Garrett Parker
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Faith+Mountain
+- label: Bandcamp
+  url: https://faithmountain.bandcamp.com

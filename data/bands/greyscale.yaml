@@ -1,0 +1,161 @@
+name: Greyscale
+slug: greyscale
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+country: United States
+country_code: US
+city: Memphis
+region: Tennessee
+geo:
+  lat: 35.1495
+  lon: -90.049
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Limn Everything (2015)'
+periods: null
+description: Greyscale (also known as GRYSCL) is a post hardcore band from Memphis, TN founded in 2012. The band features ex-members of Adaje, Close to Me, and Siddhartha.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Greyscale/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0005220270_10.jpg
+  width: 1200
+  height: 800
+  page: https://greyscaletn.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://greyscaletn.bandcamp.com
+releases:
+- title: A Breath of Fresh Air
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0156339387_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greyscaletn.bandcamp.com/album/a-breath-of-fresh-air
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3987969624
+      track: 2752091357
+  source: https://greyscaletn.bandcamp.com/album/a-breath-of-fresh-air
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a2460583610_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greyscaletn.bandcamp.com/album/greyscale-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 986214298
+      track: 1891318582
+  source: https://greyscaletn.bandcamp.com/album/greyscale-coma-regalia-split-7
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Weakness
+  cover:
+    url: https://f4.bcbits.com/img/a3474548114_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greyscaletn.bandcamp.com/album/greyscale-weakness-split-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3624682018
+      track: 4039312315
+  source: https://greyscaletn.bandcamp.com/album/greyscale-weakness-split-tape
+  with_links:
+  - name: Weakness
+    slug: null
+- title: Finding Comfort In Obsolescence
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3313119307_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greyscaletn.bandcamp.com/album/finding-comfort-in-obsolescence
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 9324843
+      track: 3505544667
+  source: https://greyscaletn.bandcamp.com/album/finding-comfort-in-obsolescence
+  with_links: []
+- title: Limn Everything
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0451671761_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greyscaletn.bandcamp.com/album/limn-everything
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1113062521
+      track: 2544186573
+  source: https://greyscaletn.bandcamp.com/album/limn-everything
+  with_links: []
+live: []
+members:
+- name: Chance
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Zohayr
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Barrett
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Sameer
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://greyscaletn.bandcamp.com

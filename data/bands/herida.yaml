@@ -1,0 +1,84 @@
+name: Herïda
+slug: herida
+aka:
+- Herida
+genres:
+- screamo
+tags:
+- crust
+- emo
+country: Spain
+country_code: ES
+city: Segovia
+region: null
+geo:
+  lat: 40.9481
+  lon: -4.1184
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: Emocrust band from Segovia, Spain
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6213760-Herïda
+photo:
+  url: https://f4.bcbits.com/img/0016382234_10.jpg
+  width: 1200
+  height: 800
+  page: https://heridacrust.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://heridacrust.bandcamp.com
+releases:
+- title: Desde las entrañas
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1995050605_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seitanshellbikepunks.bandcamp.com/album/bp-02-her-da-desde-las-entra-as
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2994433378
+      track: 587959251
+  source: https://seitanshellbikepunks.bandcamp.com/album/bp-02-her-da-desde-las-entra-as
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Tarsius Tarsier
+  cover:
+    url: https://f4.bcbits.com/img/a3506722166_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://heridacrust.bandcamp.com/album/split-her-da-tarsius-tarsier
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 530918228
+      track: 1588082456
+  source: https://heridacrust.bandcamp.com/album/split-her-da-tarsius-tarsier
+  with_links:
+  - name: Tarsius Tarsier
+    slug: tarsius-tarsier
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Herida
+- label: Discogs
+  url: https://www.discogs.com/artist/6213760-Herïda
+- label: Bandcamp
+  url: https://heridacrust.bandcamp.com

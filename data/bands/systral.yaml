@@ -1,0 +1,190 @@
+name: Systral
+slug: systral
+aka:
+- SYSTRAL
+genres:
+- screamo
+tags:
+- grind
+country: Germany
+country_code: DE
+city: Bremen
+region: Bremen
+geo:
+  lat: 53.0758
+  lon: 8.8072
+formed: 1995
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Black Smoker (1998)'
+periods: null
+description: Ultra intense, infernal, sick and brutal HC-attack from Bremen, Germany… with a deathmetal-edge and exceptional soundsamplings.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Systral/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c1c2dc1da6564ec29f174982e34b2020.jpg
+  width: 670
+  height: 423
+  page: https://www.last.fm/music/Systral
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/260620-Systral
+releases:
+- title: Maximum Entertainment
+  type: lp
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/PPPPZnpYuaKqzeJnkpqRoAdbBYyDxgLzs0iZWmCjt8U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDI3/MDktMTY3OTkwNzQy/My0zNDY1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Hsnt4IkLs3E
+    platform: youtube
+    embed:
+      type: youtube
+      video: Hsnt4IkLs3E
+  source: https://www.discogs.com/master/197635-Systral-Maximum-Entertainment
+  with_links: []
+- title: Black Smoker
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/VFQOS3H2dAem1Wcmf_QqRdd_vy-44owiMdLnlKq9sp8/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjUz/ODUtMTIyNjA3NDg4/MS5qcGVn.jpeg
+    width: 200
+    height: 200
+  listen:
+    url: https://www.youtube.com/watch?v=8Ytn_oEbw60
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8Ytn_oEbw60
+  source: https://www.discogs.com/master/93594-Systral-Black-Smoker
+  with_links: []
+- title: Present A Split
+  type: split
+  year: 1998
+  with:
+  - Acheborn
+  cover:
+    url: https://i.discogs.com/XYob7KYhwDKkG2zOblxY8VePHDGg7zZ1PYba21p7Fvk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODc4/NS0xMTY1NTQwOTc0/LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=lltl6iNghYk,NQUzhh2e6lY,BTPBgFHviwk
+    platform: youtube
+    embed:
+      type: youtube
+      video: lltl6iNghYk
+      videos:
+      - lltl6iNghYk
+      - NQUzhh2e6lY
+      - BTPBgFHviwk
+  source: https://www.discogs.com/release/848785-Systral-Acheborn-Present-A-Split-Seven-Inch
+  with_links:
+  - name: Acheborn
+    slug: null
+live:
+- title: Systral - Bremen 1996 [full show]
+  url: https://www.youtube.com/watch?v=gKhZZyk230s
+  channel: unARTigNYC
+  kind: full_set
+  year: 1996
+  seconds: 1285
+  views: 4107
+  embed:
+    type: youtube
+    video: gKhZZyk230s
+- title: Systral - Bremen 2000 [full show]
+  url: https://www.youtube.com/watch?v=4MbJxF_UUvg
+  channel: unARTigNYC
+  kind: full_set
+  year: 2000
+  seconds: 1411
+  views: 1117
+  embed:
+    type: youtube
+    video: 4MbJxF_UUvg
+- title: Systral - Live At AZ Wuppertal 05-31-98
+  url: https://www.youtube.com/watch?v=vrivB8nYONk
+  channel: Lil Intro Vert
+  kind: full_set
+  year: 1998
+  seconds: 1863
+  views: 48
+  embed:
+    type: youtube
+    video: vrivB8nYONk
+members:
+- name: Dirk Kusche
+  id: discogs:296758
+  status: current
+  roles:
+  - drums
+  - bass
+  - guitar
+  years: null
+  also:
+  - name: Rusty James
+    slug: null
+  - name: Meat
+    slug: null
+  - name: Santiago
+    slug: null
+  - name: Thank You Good Night
+    slug: null
+  - name: The Tearless Beheaded
+    slug: null
+- name: Björn Schmidt
+  id: discogs:1248115
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Carol
+    slug: carol
+  - name: Mörser
+    slug: null
+- name: Denny Schmidt
+  id: discogs:1248119
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Mörser
+    slug: null
+  - name: Minion
+    slug: null
+- name: Andy Lohmüller
+  id: discogs:6382880
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sonne
+  id: discogs:2093911
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Acme
+    slug: null
+connected:
+- name: Carol
+  slug: carol
+  via:
+  - Björn Schmidt
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Systral
+- label: Discogs
+  url: https://www.discogs.com/artist/260620-Systral

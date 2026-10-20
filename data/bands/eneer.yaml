@@ -1,0 +1,60 @@
+name: Eneer
+slug: eneer
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Dzerzhinsk
+region: Nizhegorodskaya oblast'
+geo:
+  lat: 56.2442
+  lon: 43.4554
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: s/t (2014)'
+periods: null
+description: Eneer - screamo band from Dzerzhinsk, Russia. Formed in 2012.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Eneer/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0004184561_10.jpg
+  width: 1200
+  height: 800
+  page: https://eneer.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://eneer.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1207800528_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eneer.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1578422700
+      track: 3007443577
+  source: https://eneer.bandcamp.com/album/s-t
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Eneer
+- label: Bandcamp
+  url: https://eneer.bandcamp.com

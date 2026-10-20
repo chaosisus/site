@@ -1,0 +1,66 @@
+name: blueflowerredthorns
+slug: blueflowerredthorns
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- mathy
+country: United States
+country_code: US
+city: Lima
+region: Ohio
+geo:
+  lat: 40.7426
+  lon: -84.1052
+formed: 2002
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2004)'
+periods: null
+description: blueflowerredthorns was a skramz band from Ohio that started in 2002 and ended sometime after.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/blueflowerredthorns/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fabc7d0ae462bc49a2e65ca06cfc90ff.jpg
+  width: 671
+  height: 671
+  page: https://www.last.fm/music/blueflowerredthorns/+images/fabc7d0ae462bc49a2e65ca06cfc90ff
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://blueflowerredthorns.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Roads Without Ends
+  cover:
+    url: https://f4.bcbits.com/img/a3931120642_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blueflowerredthorns.bandcamp.com/album/split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4272724856
+      track: 1849047397
+  source: https://blueflowerredthorns.bandcamp.com/album/split-ep
+  with_links:
+  - name: Roads Without Ends
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/blueflowerredthorns
+- label: Discogs
+  url: https://www.discogs.com/artist/6959343-blueflowerredthorns
+- label: Bandcamp
+  url: https://blueflowerredthorns.bandcamp.com

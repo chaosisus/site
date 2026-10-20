@@ -1,0 +1,223 @@
+name: Kaospilot
+slug: kaospilot
+aka:
+- KAOSPILOT
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Norway
+country_code: 'NO'
+city: Oslo
+region: null
+geo:
+  lat: 59.9127
+  lon: 10.7461
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Shadows (2009)'
+periods: null
+description: Kaospilot is an active screamo / hardcore band from Oslo, Norway. Their singer and bass player are now in Soul Mountain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kaospilot/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3a948354992841e8a5495f7d11df47ba.jpg
+  width: 300
+  height: 450
+  page: https://www.last.fm/music/Kaospilot
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/281432
+releases:
+- title: For Your Safety
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/e3c20197-b66b-4686-9a0b-143ca373713a/42230617943-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=zDRpWJUjBGI
+    platform: youtube
+    embed:
+      type: youtube
+      video: zDRpWJUjBGI
+  source: https://www.discogs.com/release/1583981-Kaospilot-For-Your-Safety-Pour-Votre-Sécurité-Für-Ihre-Sicherheit
+  with_links: []
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Neil Perry
+  cover:
+    url: https://coverartarchive.org/release/93b4b0bf-4bca-4b4b-a771-2343585b7f4b/42230620967-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=KXYqpHFSJNc
+    platform: youtube
+    embed:
+      type: youtube
+      video: KXYqpHFSJNc
+  source: https://musicbrainz.org/release-group/1aeaa725-a64d-4c95-83b3-954fb741df6f
+  with_links:
+  - name: Neil Perry
+    slug: neil-perry
+- title: Kaospilot
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/8578c2ef-28cd-4e98-97e3-06eaaad9ddc0/42230605000-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=U-nKTzadqxU
+    platform: youtube
+    embed:
+      type: youtube
+      video: U-nKTzadqxU
+  source: https://musicbrainz.org/release-group/9f28d02d-f56c-392f-a51e-c6e55ebb3d27
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Van Johnson
+  cover:
+    url: https://coverartarchive.org/release/58533eaf-6737-497b-881b-687b337fa3aa/42230626282-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=148IdexpluE
+    platform: youtube
+    embed:
+      type: youtube
+      video: 148IdexpluE
+  source: https://musicbrainz.org/release-group/5f2a99de-6598-4e93-97a2-5888c3bfbed5
+  with_links:
+  - name: Van Johnson
+    slug: van-johnson
+- title: Shadows
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/c60a69fe-b361-4a0a-ba47-72013b9fb8e7/42230612744-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=lJ8et8oEz8k
+    platform: youtube
+    embed:
+      type: youtube
+      video: lJ8et8oEz8k
+  source: https://musicbrainz.org/release-group/68217522-9db2-4dd2-af13-cf84a03c684e
+  with_links: []
+live:
+- title: Kaospilot  live set Renner 2004
+  url: https://www.youtube.com/watch?v=vBkrKFk6xqs
+  channel: Hokum's Hard Drive
+  kind: full_set
+  year: 2004
+  seconds: 1248
+  views: 4136
+  embed:
+    type: youtube
+    video: vBkrKFk6xqs
+- title: KAOSPILOT Live at Le Pub, Newport (2004) | LEGENDARY NORWEGIAN SCREAMO
+  url: https://www.youtube.com/watch?v=LGGmwU1VbO0
+  channel: SWMVideos
+  kind: full_set
+  year: 2004
+  seconds: 1607
+  views: 792
+  embed:
+    type: youtube
+    video: LGGmwU1VbO0
+- title: Kaospilot - Live in Newcastle
+  url: https://www.youtube.com/watch?v=fc3gwSna2PE
+  channel: Midnight Sun
+  kind: full_set
+  year: 2004
+  seconds: 1971
+  views: 804
+  embed:
+    type: youtube
+    video: fc3gwSna2PE
+- title: Kaospilot - Live in Leeds
+  url: https://www.youtube.com/watch?v=Mzk-wb3K_Uo
+  channel: Midnight Sun
+  kind: full_set
+  year: 2014
+  seconds: 1290
+  views: 568
+  embed:
+    type: youtube
+    video: Mzk-wb3K_Uo
+- title: Kaospilot - Full Set in Budapest, Hungary 2003-11-06
+  url: https://www.youtube.com/watch?v=zAfyK-7HOcs
+  channel: UnknownArtistNoTitle
+  kind: full_set
+  year: 2003
+  seconds: 1152
+  views: 91
+  embed:
+    type: youtube
+    video: zAfyK-7HOcs
+members:
+- name: Anders Braut Simonsen
+  id: discogs:1273864
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Petter Kaos
+  id: discogs:1702659
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Abolish
+    slug: null
+- name: Kristoffer Rødseth
+  id: discogs:1702662
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Abolish
+    slug: null
+- name: Mads Hornsletten
+  id: discogs:1702663
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Snöras
+    slug: null
+- name: Øystein Rånes
+  id: discogs:5484426
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Abolish
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e704fb35-7823-47bf-9519-3e94a4d204c7
+- label: Last.fm
+  url: https://www.last.fm/music/Kaospilot
+- label: Discogs
+  url: https://www.discogs.com/artist/281432-Kaospilot

@@ -1,0 +1,233 @@
+name: Flowers Taped to Pens
+slug: flowers-taped-to-pens
+aka:
+- Flowers Taped To Pens
+- flowers taped to pens
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 2013
+formed_basis: source
+ended: 2016
+status: inactive
+status_basis: source
+periods:
+- - 2013
+  - 2016
+description: Flowers Taped To Pens is a noisey screamo band playing and recording songs in a garage in San Diego, started in 2013. FTTP plays a lo-fi brand of Screamo with a prominent emo sound in terms of instrumentals that ranges from dreamy to chaotic, with clean vocals to strained screams and high pitched shrieks.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Flowers+Taped+to+Pens/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0004864513_10.jpg
+  width: 1200
+  height: 799
+  page: https://flowerstapedtopens.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://flowerstapedtopens.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Nevasca
+  - American Memories
+  - DayCare
+  cover:
+    url: https://f4.bcbits.com/img/a4247357555_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowerstapedtopens.bandcamp.com/album/flowers-taped-to-pens-nevasca-american-memories-daycare-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 514465034
+      track: 2595836918
+  source: https://flowerstapedtopens.bandcamp.com/album/flowers-taped-to-pens-nevasca-american-memories-daycare-split
+  with_links:
+  - name: Nevasca
+    slug: null
+  - name: American Memories
+    slug: american-memories
+  - name: DayCare
+    slug: null
+- title: Nice To Meet You, I Hate You
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1335284242_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://badbreakrecords.bandcamp.com/album/nice-to-meet-you-i-hate-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1717314040
+      track: 4101217417
+  source: https://badbreakrecords.bandcamp.com/album/nice-to-meet-you-i-hate-you
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Beds
+  - Bread Club
+  - Skull Kid
+  cover:
+    url: https://f4.bcbits.com/img/a1754491958_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowerstapedtopens.bandcamp.com/album/flowers-taped-to-pens-bread-club-beds-skull-kid-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3661441648
+  source: https://flowerstapedtopens.bandcamp.com/album/flowers-taped-to-pens-bread-club-beds-skull-kid-split
+  with_links:
+  - name: Beds
+    slug: null
+  - name: Bread Club
+    slug: null
+  - name: Skull Kid
+    slug: null
+- title: s/t
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3343351988_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowerstapedtopens.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3933555116
+      track: 2948195173
+  source: https://flowerstapedtopens.bandcamp.com/album/s-t
+  with_links: []
+- title: Endgame
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2674938121_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowerstapedtopens.bandcamp.com/album/endgame
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2136414188
+      track: 1103174632
+  source: https://flowerstapedtopens.bandcamp.com/album/endgame
+  with_links: []
+live:
+- title: Flowers Taped To Pens (Live, Last Show)
+  url: https://www.youtube.com/watch?v=9wx_V9dB2NQ
+  channel: Matthew Gynn
+  kind: full_set
+  year: 2021
+  seconds: 981
+  views: 9688
+  embed:
+    type: youtube
+    video: 9wx_V9dB2NQ
+- title: Flowers Taped to Pens - Well I Guess (live)
+  url: https://www.youtube.com/watch?v=0iYAOKe8FJc
+  channel: Flowers Taped to Pens
+  kind: live_song
+  year: 2014
+  seconds: 103
+  views: 17903
+  embed:
+    type: youtube
+    video: 0iYAOKe8FJc
+members:
+- name: Erik Jensen
+  id: discogs:995709
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - drums
+  - bass
+  years: null
+  also: []
+- name: Silas Smith
+  id: discogs:5016873
+  status: current
+  roles:
+  - vocals
+  - bass
+  - guitar
+  - drums
+  years: null
+  also:
+  - name: René Descartes
+    slug: rene-descartes
+  - name: Meryl Streaker
+    slug: meryl-streaker
+- name: Connie Sgarbossa
+  id: discogs:5016872
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Meryl Streaker
+    slug: meryl-streaker
+  - name: René Descartes
+    slug: rene-descartes
+  - name: SeeYouSpaceCowboy
+    slug: null
+- name: Ethan Sgarbossa
+  id: discogs:5016874
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: René Descartes
+    slug: rene-descartes
+  - name: SeeYouSpaceCowboy
+    slug: null
+  - name: Staining The Twilight Black
+    slug: null
+connected:
+- name: René Descartes
+  slug: rene-descartes
+  via:
+  - Silas Smith
+  - Connie Sgarbossa
+  - Ethan Sgarbossa
+- name: Meryl Streaker
+  slug: meryl-streaker
+  via:
+  - Silas Smith
+  - Connie Sgarbossa
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/1deba8c6-0bb9-44b1-a4f2-7216f9f109eb
+- label: Last.fm
+  url: https://www.last.fm/music/Flowers+Taped+to+Pens
+- label: Discogs
+  url: https://www.discogs.com/artist/4059376-Flowers-Taped-To-Pens
+- label: Bandcamp
+  url: https://flowerstapedtopens.bandcamp.com

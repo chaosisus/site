@@ -1,0 +1,103 @@
+name: GOTHLIGHT
+slug: gothlight
+aka:
+- Mothlight
+genres:
+- screamo
+tags:
+- shoegaze
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2014)'
+periods: null
+description: DIY punk band from Chicago.
+description_source:
+  label: Bandcamp
+  url: https://gothlightchicago.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0004437164_10.jpg
+  width: 1200
+  height: 615
+  page: https://gothlightchicago.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gothlightchicago.bandcamp.com
+releases:
+- title: memento
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4180988660_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gothlightchicago.bandcamp.com/album/memento
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 857856379
+      track: 670681978
+  source: https://gothlightchicago.bandcamp.com/album/memento
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Marcy
+  - Coma Regalia
+  - Flesh Born
+  cover:
+    url: https://f4.bcbits.com/img/a1224387544_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gothlightchicago.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1307623244
+      track: 2150544324
+  source: https://gothlightchicago.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+  with_links:
+  - name: Marcy
+    slug: marcy
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Flesh Born
+    slug: flesh-born
+live: []
+members: []
+connected:
+- name: 60659-c
+  slug: 60659-c
+  via:
+  - Thomas Carney
+- name: Gas Up Yr Hearse!
+  slug: gas-up-yr-hearse
+  via:
+  - Thomas Carney
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Thomas Carney
+- name: Majorel
+  slug: majorel
+  via:
+  - Thomas Carney
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4419092-Mothlight
+- label: Bandcamp
+  url: https://gothlightchicago.bandcamp.com

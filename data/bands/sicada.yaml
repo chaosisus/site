@@ -1,0 +1,84 @@
+name: Sicada
+slug: sicada
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Sacramento
+region: California
+geo:
+  lat: 38.5816
+  lon: -121.4944
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2014
+  - null
+description: sacramento rizz screamo
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Sicada/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0036704479_10.jpg
+  width: 1200
+  height: 900
+  page: https://sicada.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sicada.bandcamp.com
+releases:
+- title: Cellar door
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1234039048_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sicada.bandcamp.com/album/cellar-door
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4200801597
+      track: 2046946246
+  source: https://sicada.bandcamp.com/album/cellar-door
+  with_links: []
+- title: Sicada
+  type: split
+  year: 2023
+  with:
+  - S/T
+  cover:
+    url: https://f4.bcbits.com/img/a2879861011_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sicada.bandcamp.com/album/sicada
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3538927844
+      track: 254084929
+  source: https://sicada.bandcamp.com/album/sicada
+  with_links:
+  - name: S/T
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sicada
+- label: Discogs
+  url: https://www.discogs.com/artist/13381749-Sicada-2
+- label: Bandcamp
+  url: https://sicada.bandcamp.com

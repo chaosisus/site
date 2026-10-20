@@ -1,0 +1,146 @@
+name: Red Water
+slug: red-water
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+- blackened
+country: Lithuania
+country_code: LT
+city: Vilnius
+region: null
+geo:
+  lat: 54.6892
+  lon: 25.2798
+formed: 2012
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Curse On This World (2021)'
+periods: null
+description: Red Water is a Lithuanian black screamo band formed in Vilnius, Lithuania in 2012.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Red+Water/+wiki
+photo:
+  url: https://i.discogs.com/Zf8Y-veKxXWsrZQPLwLDrhZvfF3sp8Ivqb4OkcV_Km4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1MDkz/NzMtMTU0NTEyNzQ2/MS0zMjUzLmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/4509373-Red-Water
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://redwater.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0876856193_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://redwater.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2086672833
+      track: 1713417774
+  source: https://redwater.bandcamp.com/album/s-t
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - 70 cm³ Of Your Chest
+  cover:
+    url: https://i.discogs.com/dkdnWneAg_ciEgVi9UrMcCYP4HQBXqRDZZLVTO03Gk0/rs:fit/g:sm/q:90/h:326/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NDY3/NTMtMTQ0NzkzOTc3/MC01ODA4LmpwZWc.jpeg
+    width: 600
+    height: 326
+  listen: null
+  source: https://www.discogs.com/release/7746753-70-cm³-Of-Your-Chest-Red-Water-Split
+  with_links:
+  - name: 70 cm³ Of Your Chest
+    slug: 70-cm3-of-your-chest
+- title: No Life Left To Take
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3643074383_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ghiaorg.bandcamp.com/album/no-life-left-to-take
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1147977714
+      track: 496668303
+  source: https://ghiaorg.bandcamp.com/album/no-life-left-to-take
+  with_links: []
+- title: Curse On This World
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4218259629_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://redwater.bandcamp.com/album/curse-on-this-world-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3188148835
+      track: 3880349723
+  source: https://redwater.bandcamp.com/album/curse-on-this-world-ep
+  with_links: []
+live: []
+members:
+- name: andrius
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: gabrielius
+  id: discogs:4724522
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: gintas
+  id: discogs:4724525
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: linas
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: žygis
+  id: discogs:4724526
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Red+Water
+- label: Discogs
+  url: https://www.discogs.com/artist/4509373-Red-Water
+- label: Bandcamp
+  url: https://redwater.bandcamp.com

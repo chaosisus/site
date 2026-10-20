@@ -1,0 +1,78 @@
+name: Retalhos
+slug: retalhos
+aka:
+- retalhos
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Brazil
+country_code: BR
+city: Curitiba
+region: null
+geo:
+  lat: -25.4278
+  lon: -49.2731
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0044306020_10.jpg
+  width: 1200
+  height: 800
+  page: https://retalhos.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://retalhos.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - restos
+  cover:
+    url: https://f4.bcbits.com/img/a0031132972_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://retalhos.bandcamp.com/album/retalhos-restos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3863431369
+      track: 1360613500
+  source: https://retalhos.bandcamp.com/album/retalhos-restos
+  with_links:
+  - name: restos
+    slug: null
+- title: testamento
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2088149055_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://retalhos.bandcamp.com/album/testamento-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3250499428
+      track: 2203754456
+  source: https://retalhos.bandcamp.com/album/testamento-2
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Retalhos
+- label: Bandcamp
+  url: https://retalhos.bandcamp.com

@@ -1,0 +1,98 @@
+name: BURI
+slug: buri
+aka: []
+genres:
+- screamo
+tags: []
+country: Ukraine
+country_code: UA
+city: Ternopil
+region: null
+geo:
+  lat: 49.554
+  lon: 25.5907
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Розпач І Докори (2024)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://buri.bandcamp.com
+releases:
+- title: LIGHTS ON!
+  type: split
+  year: 2022
+  with:
+  - івл-івл
+  - Увага
+  - YCH
+  - Emotional Anhedonia
+  cover:
+    url: https://f4.bcbits.com/img/a1903034461_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emotionalanhedonia.bandcamp.com/album/lights-on
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 637417492
+      track: 1325893788
+  source: https://emotionalanhedonia.bandcamp.com/album/lights-on
+  with_links:
+  - name: івл-івл
+    slug: null
+  - name: Увага
+    slug: null
+  - name: YCH
+    slug: null
+  - name: Emotional Anhedonia
+    slug: null
+- title: Надворі тепліше ніж в мене на душі
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4036761466_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://buri.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2444795903
+      track: 1443235480
+  source: https://erythroleukoplakia.bandcamp.com/album/--88
+  with_links: []
+- title: Розпач І Докори
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3750199724_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://buri.bandcamp.com/album/--2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 529880270
+      track: 447181009
+  source: https://buri.bandcamp.com/album/--2
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Buri
+- label: Bandcamp
+  url: https://buri.bandcamp.com

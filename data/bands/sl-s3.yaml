@@ -1,0 +1,90 @@
+name: SL'S3
+slug: sl-s3
+aka:
+- Sl's3
+genres:
+- screamo
+tags:
+- crust
+country: Spain
+country_code: ES
+city: A Coruña
+region: null
+geo:
+  lat: 43.3713
+  lon: -8.396
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: SL'S3 was a screamo / emoviolence project placed in A Coruña, Spain. Featuring members of Hongo or Black Panda among others.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/SL%27S3/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0022247154_10.jpg
+  width: 496
+  height: 341
+  page: https://sls3acoruna.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sls3acoruna.bandcamp.com
+releases:
+- title: Con La Venda Hacia La Pared
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2660983613_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sls3acoruna.bandcamp.com/album/con-la-venda-hacia-la-pared
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1323854259
+      track: 1349180969
+  source: https://sls3acoruna.bandcamp.com/album/con-la-venda-hacia-la-pared
+  with_links: []
+live: []
+members:
+- name: Caamaño
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Barrós
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: David
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Amil
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ferdi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/SL%27S3
+- label: Bandcamp
+  url: https://sls3acoruna.bandcamp.com

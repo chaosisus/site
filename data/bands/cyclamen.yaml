@@ -1,0 +1,187 @@
+name: Cyclamen
+slug: cyclamen
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: France
+country_code: FR
+city: Le Mans
+region: null
+geo:
+  lat: 48.0021
+  lon: 0.2025
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: Screamo/post-hardcore from Le Mans, France.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4556697-Cyclamen-2
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f3413be32e92c6b9d8dfb3e08ae8947b.jpg
+  width: 800
+  height: 536
+  page: https://www.last.fm/music/Cyclamen/+images/f3413be32e92c6b9d8dfb3e08ae8947b
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://wearecyclamen.bandcamp.com
+releases:
+- title: Les mémoires
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4059834235_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearecyclamen.bandcamp.com/album/les-m-moires
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 113700417
+      track: 1718635377
+  source: https://wearecyclamen.bandcamp.com/album/les-m-moires
+  with_links: []
+- title: N.O.I.R.E.
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0426878693_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearecyclamen.bandcamp.com/album/n-o-i-r-e
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1701199037
+      track: 439603358
+  source: https://wearecyclamen.bandcamp.com/album/n-o-i-r-e
+  with_links: []
+- title: La conformité
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1469608759_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearecyclamen.bandcamp.com/album/la-conformit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 361868190
+      track: 1940201688
+  source: https://wearecyclamen.bandcamp.com/album/la-conformit
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Black Knight Satellite
+  cover:
+    url: https://f4.bcbits.com/img/a3313754471_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearecyclamen.bandcamp.com/album/split-w-black-knight-satellite
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 103697582
+      track: 412494921
+  source: https://wearecyclamen.bandcamp.com/album/split-w-black-knight-satellite
+  with_links:
+  - name: Black Knight Satellite
+    slug: null
+- title: Rotten
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4018592219_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearecyclamen.bandcamp.com/album/rotten
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 12892387
+      track: 4278340036
+  source: https://wearecyclamen.bandcamp.com/album/rotten
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Janpalach
+  cover:
+    url: https://f4.bcbits.com/img/a1359885789_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearecyclamen.bandcamp.com/album/split-with-janpalach
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1060265389
+      track: 1101183026
+  source: https://wearecyclamen.bandcamp.com/album/split-with-janpalach
+  with_links:
+  - name: Janpalach
+    slug: janpalach
+live:
+- title: Cyclamen - Live "CYNIC Japan tour 2015"
+  url: https://www.youtube.com/watch?v=NXEIruWOv5M
+  channel: Pudding Broadcastプリン放送（Taicho 隊長）
+  kind: full_set
+  year: 2015
+  seconds: 1101
+  views: 16976
+  embed:
+    type: youtube
+    video: NXEIruWOv5M
+- title: cyclamen Live at the Cyclone Shibuya Japan 2014 10 12
+  url: https://www.youtube.com/watch?v=rWUZdQolTSI
+  channel: fufux666
+  kind: full_set
+  year: 2014
+  seconds: 2001
+  views: 5547
+  embed:
+    type: youtube
+    video: rWUZdQolTSI
+members:
+- name: Benjamin Beauvilain
+  id: discogs:9118294
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Among Tides
+    slug: null
+- name: Clément Mémin
+  id: discogs:9118297
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Among Tides
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4556697-Cyclamen-2
+- label: Bandcamp
+  url: https://wearecyclamen.bandcamp.com

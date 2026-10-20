@@ -1,0 +1,99 @@
+name: Six Panels
+slug: six-panels
+aka:
+- six panels
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: North Dakota
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: demonstration (2023)'
+periods: null
+description: North Dakota 701 code screamo
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/18280077-Six-Panels
+photo:
+  url: https://i.discogs.com/CGG0nLZQiYACVS-BdyCr__upiGPAY_-72ad-jwHGQP4/rs:fit/g:sm/q:90/h:504/w:559/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4Mjgw/MDc3LTE3ODk2MTQz/MTgtMTAzOS5qcGVn.jpeg
+  width: 559
+  height: 504
+  page: https://www.discogs.com/artist/18280077-Six-Panels
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://sixfuckinpanels.bandcamp.com
+releases:
+- title: demonstration
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0048978649_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sixfuckinpanels.bandcamp.com/album/demonstration
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2622299172
+      track: 1072442580
+  source: https://sixfuckinpanels.bandcamp.com/album/demonstration
+  with_links: []
+- title: s/t
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2302923280_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sixfuckinpanels.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3825173782
+      track: 859880828
+  source: https://sixfuckinpanels.bandcamp.com/album/s-t
+  with_links: []
+live: []
+members:
+- name: ruby
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: reece
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: adam
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/six+panels
+- label: Discogs
+  url: https://www.discogs.com/artist/18280077-Six-Panels
+- label: Bandcamp
+  url: https://sixfuckinpanels.bandcamp.com

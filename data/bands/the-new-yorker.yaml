@@ -1,0 +1,133 @@
+name: The New Yorker
+slug: the-new-yorker
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Northwest
+region: Indiana
+geo: null
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Living Among Winners and Losers (2012)'
+periods: null
+description: The New Yorker is a Screamo band from Northwest, Indiana featuring members of Lord Snow and Expendable Youth.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+New+Yorker/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/10ae1220a34e0da9ec816e12fbfa590e.jpg
+  width: 720
+  height: 480
+  page: https://www.last.fm/music/The+New+Yorker/+images/10ae1220a34e0da9ec816e12fbfa590e
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://thenewyorker.bandcamp.com
+releases:
+- title: Home is Where the Trees Grow
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0880868015_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thenewyorker.bandcamp.com/album/home-is-where-the-trees-grow-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2764343947
+      track: 1293584523
+  source: https://thenewyorker.bandcamp.com/album/home-is-where-the-trees-grow-ep
+  with_links: []
+- title: Living Among Winners and Losers
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0652048826_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thenewyorker.bandcamp.com/album/living-among-winners-and-losers-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2039273874
+      track: 4267112255
+  source: https://thenewyorker.bandcamp.com/album/living-among-winners-and-losers-12
+  with_links: []
+live: []
+members:
+- name: Niko Zaglaras
+  id: discogs:2069103
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Lord Snow
+    slug: lord-snow
+  - name: Ghost Spirit
+    slug: ghost-spirit
+  - name: Raw Nerve
+    slug: null
+- name: Matt Dudzik
+  id: discogs:3757310
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Expendable Youth
+    slug: null
+  - name: ABC Gum
+    slug: null
+  - name: Escalofrio
+    slug: null
+  - name: Family Secrets
+    slug: null
+  - name: Mama
+    slug: null
+  - name: Poison Boys
+    slug: null
+  - name: Bad Mother
+    slug: null
+- name: Pete Katsaros
+  id: discogs:3762423
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mike Lippman
+  id: discogs:3762434
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Poison Boys
+    slug: null
+connected:
+- name: Ghost Spirit
+  slug: ghost-spirit
+  via:
+  - Niko Zaglaras
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Niko Zaglaras
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5810312-The-New-Yorker-2
+- label: Bandcamp
+  url: https://thenewyorker.bandcamp.com

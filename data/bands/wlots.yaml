@@ -1,0 +1,109 @@
+name: Wlots
+slug: wlots
+aka:
+- wlots
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Göteborg
+region: null
+geo:
+  lat: 57.7072
+  lon: 11.9668
+formed: 2013
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Paperking (2021)'
+periods: null
+description: post-hardcore / screamo outfit WLOTS (pronounced “vuh-lots”) offers a unique take on this genre's roots with a sound that harkens back to the early 2000’s while retaining a firm foothold in the band's dark and dreamy modern world. For its members, Wlots is a kinetic outlet for both calmer songs like My Morii and faster / heavier / crazier songs like Bitter Lemon alike, all set against a backdrop of snarling pain and somber emotion.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/wlots/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0026024214_10.jpg
+  width: 1200
+  height: 514
+  page: https://wlots.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wlots.bandcamp.com
+releases:
+- title: Sempre Piu
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1236395446_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deepelmdigital.com/album/sempre-piu
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1251684163
+      track: 1940860923
+  source: https://deepelmdigital.com/album/sempre-piu
+  with_links: []
+- title: Paperking
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2013367631_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deepelmdigital.com/album/paperking
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 321592687
+      track: 3925999915
+  source: https://deepelmdigital.com/album/paperking
+  with_links: []
+live: []
+members:
+- name: Hannes Wijk
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Robert William-Olsson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alexander Reinthal
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Philip Masek
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/wlots
+- label: Bandcamp
+  url: https://wlots.bandcamp.com

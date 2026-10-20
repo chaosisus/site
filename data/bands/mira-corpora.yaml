@@ -1,0 +1,93 @@
+name: Mira Corpora
+slug: mira-corpora
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://miracorpora.bandcamp.com
+releases:
+- title: Mira Corpora
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2465120803_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://miracorpora.bandcamp.com/album/mira-corpora
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1902407579
+      track: 1235388900
+  source: https://miracorpora.bandcamp.com/album/mira-corpora
+  with_links: []
+live: []
+members:
+- name: Isa Alvarez
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Myles Kerrigan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Javier Cañada
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ash North
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dylan Jockel
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Excrucis
+    slug: excrucis
+connected:
+- name: Excrucis
+  slug: excrucis
+  via:
+  - Dylan Jockel
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mira+Corpora
+- label: Bandcamp
+  url: https://miracorpora.bandcamp.com

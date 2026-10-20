@@ -1,0 +1,129 @@
+name: The Usual
+slug: the-usual
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: My Life Is The Pause (2012)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/99380020ed50460fa2232fc5226f78bf.jpg
+  width: 653
+  height: 435
+  page: https://www.last.fm/music/The+Usual
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://theusual.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Migrations
+  cover:
+    url: https://f4.bcbits.com/img/a0292979918_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theusual.bandcamp.com/album/split-w-migrations
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4151290858
+      track: 2887222566
+  source: https://theusual.bandcamp.com/album/split-w-migrations
+  with_links:
+  - name: Migrations
+    slug: null
+- title: Light Letters
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1801328375_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theusual.bandcamp.com/album/light-letters
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 112802968
+      track: 189981780
+  source: https://theusual.bandcamp.com/album/light-letters
+  with_links: []
+- title: My Life Is The Pause
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0407149850_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pgcassettes.bandcamp.com/album/the-usual-my-life-is-the-pause
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 423180664
+      track: 3783695722
+  source: https://pgcassettes.bandcamp.com/album/the-usual-my-life-is-the-pause
+  with_links: []
+live: []
+members:
+- name: Matt Redenbo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Eyelet
+    slug: eyelet
+- name: Guyton Cade
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Eyelet
+    slug: eyelet
+- name: Tony
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Eyelet
+  slug: eyelet
+  via:
+  - Matt Redenbo
+  - Tony Ivosevich
+  - Guyton Cade
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Usual
+- label: Bandcamp
+  url: https://theusual.bandcamp.com

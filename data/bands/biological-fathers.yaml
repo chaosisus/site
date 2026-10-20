@@ -1,0 +1,106 @@
+name: Biological Fathers
+slug: biological-fathers
+aka:
+- BIOLOGICAL FATHERS
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Part technical screamo, part groovy post-hardcore, with hints of metal
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17430652-Biological-Fathers
+photo: null
+links:
+- label: bandcamp
+  url: https://biologicalfathers.bandcamp.com
+releases:
+- title: Biological Fathers
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1493056438_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/biological-fathers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3592986907
+      track: 1801730329
+  source: https://zegemabeachrecords.bandcamp.com/album/biological-fathers
+  with_links: []
+live: []
+members:
+- name: Dave Cullen
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Crowning
+    slug: crowning
+- name: Robbie Hansen
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jesse Mowery
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lucio Oquendo
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Lowell Shaffer
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Crowning
+    slug: crowning
+  - name: Frail Body
+    slug: frail-body
+connected:
+- name: Crowning
+  slug: crowning
+  via:
+  - Lowell Shaffer
+  - Dave Cullen
+- name: Frail Body
+  slug: frail-body
+  via:
+  - Lowell Shaffer
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Biological+Fathers
+- label: Discogs
+  url: https://www.discogs.com/artist/17430652-Biological-Fathers
+- label: Bandcamp
+  url: https://biologicalfathers.bandcamp.com

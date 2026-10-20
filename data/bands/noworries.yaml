@@ -1,0 +1,120 @@
+name: noworries
+slug: noworries
+aka:
+- Noworries
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Stockton
+region: California
+geo:
+  lat: 37.9577
+  lon: -121.2908
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Down bad, man.. (2021)'
+periods: null
+description: Emotive hardcore / Stockton,CA
+description_source:
+  label: Bandcamp
+  url: https://noxworriesca.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0018767881_10.jpg
+  width: 960
+  height: 686
+  page: https://noxworriesca.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://noxworriesca.bandcamp.com
+releases:
+- title: noworries
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1850378052_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foreverneverendsrecords.bandcamp.com/album/noworries
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4058257993
+      track: 2818788147
+  source: https://foreverneverendsrecords.bandcamp.com/album/noworries
+  with_links: []
+- title: Down bad, man..
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3737734961_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://noxworriesca.bandcamp.com/album/down-bad-man
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 405259900
+      track: 2293937661
+  source: https://noxworriesca.bandcamp.com/album/down-bad-man
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Tolls
+  cover:
+    url: https://f4.bcbits.com/img/a1363614095_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://noxworriesca.bandcamp.com/album/split-with-tolls
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 807592446
+      track: 1552751540
+  source: https://noxworriesca.bandcamp.com/album/split-with-tolls
+  with_links:
+  - name: Tolls
+    slug: null
+live: []
+members:
+- name: Nelson Delcid
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Samuel Perez
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Philip J. Savala
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/noworries
+- label: Bandcamp
+  url: https://noxworriesca.bandcamp.com

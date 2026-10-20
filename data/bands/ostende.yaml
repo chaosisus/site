@@ -1,0 +1,217 @@
+name: Ostende
+slug: ostende
+aka:
+- OSTENde
+genres:
+- screamo
+tags:
+- emo
+country: Argentina
+country_code: AR
+city: Buenos Aires
+region: null
+geo:
+  lat: -34.6131
+  lon: -58.3772
+formed: 2010
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Maroma (2022)'
+periods: null
+description: Screamo/punk band from Buenos Aires, Argentina.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/OSTENde/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0027447037_10.jpg
+  width: 1190
+  height: 1200
+  page: https://ostende.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ostende.bandcamp.com
+releases:
+- title: El trayecto del mapache
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4188594219_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ostende.bandcamp.com/album/el-trayecto-del-mapache
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 510732866
+      track: 1023347291
+  source: https://ostende.bandcamp.com/album/el-trayecto-del-mapache
+  with_links: []
+- title: Ciudades de mimbre
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1855689518_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ostende.bandcamp.com/album/ciudades-de-mimbre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4249693486
+      track: 921639656
+  source: https://ostende.bandcamp.com/album/ciudades-de-mimbre
+  with_links: []
+- title: Japón
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2434060709_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ostende.bandcamp.com/album/jap-n
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2537092278
+      track: 1291277130
+  source: https://ostende.bandcamp.com/album/jap-n
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Hazlo Tu Mismx
+  cover:
+    url: https://i.discogs.com/O_mVOuJFNhfVv6KDhaT0ksEEO_0xf-VyYavQ534DMYI/rs:fit/g:sm/q:90/h:268/w:266/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTQ1/MjItMTQ0MDU2MTM4/Mi05MDMzLmpwZWc.jpeg
+    width: 266
+    height: 268
+  listen: null
+  source: https://www.discogs.com/release/7394522-Ostende-Hazlo-Tu-Mismx-Ostende-Hazlo-Tu-Mismx
+  with_links:
+  - name: Hazlo Tu Mismx
+    slug: null
+- title: Las pasiones no están muriendo
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4176565928_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://islavision.bandcamp.com/album/las-pasiones-no-est-n-muriendo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2901416578
+      track: 3736602026
+  source: https://islavision.bandcamp.com/album/las-pasiones-no-est-n-muriendo
+  with_links: []
+- title: No olvidar los faros en la niebla
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1927887855_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ostende.bandcamp.com/album/no-olvidar-los-faros-en-la-niebla
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 352705293
+      track: 3747340565
+  source: https://ostende.bandcamp.com/album/no-olvidar-los-faros-en-la-niebla
+  with_links: []
+- title: El camino de las flores
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3783824867_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ostende.bandcamp.com/album/el-camino-de-las-flores
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3214645838
+      track: 3236227217
+  source: https://ostende.bandcamp.com/album/el-camino-de-las-flores
+  with_links: []
+- title: Maroma
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://i.discogs.com/8Q84fYFnh4RCf7omjYmJwEH80Qb1HXZXdlFtnd8aCYs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjQz/NjkzLTE2NDU0MTg3/ODItMjM3OS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=TcyW87sjDJQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: TcyW87sjDJQ
+  source: https://www.discogs.com/release/22243693-Ostende-Maroma
+  with_links: []
+live:
+- title: Ostende (Sesión en la habitación del tiempo - 03/04/2022)
+  url: https://www.youtube.com/watch?v=efOTPMGNWaU
+  channel: Delvalle estudio
+  kind: full_set
+  year: 2022
+  seconds: 1224
+  views: 1361
+  embed:
+    type: youtube
+    video: efOTPMGNWaU
+- title: '[27/11/2010] Ostende FULL SET @ FLA [Buenos Aires]'
+  url: https://www.youtube.com/watch?v=x_deI4-4ycc
+  channel: waffleskram
+  kind: full_set
+  year: 2010
+  seconds: 1421
+  views: 140
+  embed:
+    type: youtube
+    video: x_deI4-4ycc
+members:
+- name: Nicolás Puig
+  id: discogs:5714108
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: antiklesis
+    slug: antiklesis
+  - name: Karnabahar
+    slug: karnabahar
+connected:
+- name: antiklesis
+  slug: antiklesis
+  via:
+  - Nicolás Puig
+- name: Karnabahar
+  slug: karnabahar
+  via:
+  - Nicolás Puig
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/OSTENde
+- label: Discogs
+  url: https://www.discogs.com/artist/3763784-Ostende
+- label: Bandcamp
+  url: https://ostende.bandcamp.com

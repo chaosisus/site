@@ -1,0 +1,205 @@
+name: Bloom Dream
+slug: bloom-dream
+aka:
+- BLOOM DREAM
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+- shoegaze
+country: United States
+country_code: US
+city: Miami
+region: Florida
+geo:
+  lat: 25.7743
+  lon: -80.1937
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: It Didn''t Have To Be This Way (2024)'
+periods: null
+description: Bloom Dream is an emotional post hardcore band hailing from south florida.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Bloom+Dream/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a6d9c0265634528cbaa0c47e8580d6f5.jpg
+  width: 800
+  height: 640
+  page: https://www.last.fm/music/Bloom+Dream
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://bloomdream.bandcamp.com
+releases:
+- title: Sleepwalking in the Garden
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3104251240_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bloomdream.bandcamp.com/album/sleepwalking-in-the-garden-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1470122703
+      track: 1112326144
+  source: https://bloomdream.bandcamp.com/album/sleepwalking-in-the-garden-ep
+  with_links: []
+- title: Empty Rooms
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2670035219_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bloomdream.bandcamp.com/album/empty-rooms
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2095798613
+      track: 228584589
+  source: https://bloomdream.bandcamp.com/album/empty-rooms
+  with_links: []
+- title: It Didn't Have To Be This Way
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3784028580_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/it-didnt-have-to-be-this-way
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1508576648
+      track: 3474248025
+  source: https://zegemabeachrecords.bandcamp.com/album/it-didnt-have-to-be-this-way
+  with_links: []
+live:
+- title: BLOOM DREAM - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=Ral0_QDS1Ls
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 1774
+  views: 552
+  embed:
+    type: youtube
+    video: Ral0_QDS1Ls
+- title: Bloom Dream (Live) - August 26, 2023 [Above Death]
+  url: https://www.youtube.com/watch?v=dJ_3Xg2cSkQ
+  channel: Above Death
+  kind: full_set
+  year: 2023
+  seconds: 1128
+  views: 940
+  embed:
+    type: youtube
+    video: dJ_3Xg2cSkQ
+- title: Bloom Dream Live at American Legion Post 92 in Hollywood, FL (9/7/24)
+  url: https://www.youtube.com/watch?v=TduI0A3_xuQ
+  channel: fightuntilblood
+  kind: full_set
+  year: 2024
+  seconds: 1608
+  views: 351
+  embed:
+    type: youtube
+    video: TduI0A3_xuQ
+- title: BLOOM DREAM - Live at Easy Going Gallery - Pensacola, FL - February 25, 2023
+  url: https://www.youtube.com/watch?v=Sl3u6PJcyY4
+  channel: Jondus850
+  kind: full_set
+  year: 2023
+  seconds: 1305
+  views: 179
+  embed:
+    type: youtube
+    video: Sl3u6PJcyY4
+- title: Bloom Dream Full Set ♦ The Albatross ♦ Jacksonville, FL ♦ 08.14.2026
+  url: https://www.youtube.com/watch?v=oAZcuGT_h9k
+  channel: Epicure Media
+  kind: full_set
+  year: 2026
+  seconds: 1266
+  views: 60
+  embed:
+    type: youtube
+    video: oAZcuGT_h9k
+- title: Bloom Dream live @ CIbola Skate Park 3/19/25
+  url: https://www.youtube.com/watch?v=fiK3DWapATQ
+  channel: fiscia
+  kind: full_set
+  year: 2025
+  seconds: 1368
+  views: 162
+  embed:
+    type: youtube
+    video: fiK3DWapATQ
+members:
+- name: James Whelan
+  id: discogs:12407944
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dylan Cournoyer
+  id: discogs:12407947
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Amnio
+    slug: null
+- name: Franky Reyes
+  id: discogs:12407953
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Gravess
+    slug: gravess
+- name: Oscar Rodriguez
+  id: discogs:12407956
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Luis Lesesma
+  id: discogs:12407968
+  status: current
+  roles:
+  - synthesizer
+  years: null
+  also: []
+connected:
+- name: Gravess
+  slug: gravess
+  via:
+  - Franky Reyes
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/bf05d276-82cf-42b5-a81b-b1e81bdd95d4
+- label: Last.fm
+  url: https://www.last.fm/music/Bloom+Dream
+- label: Discogs
+  url: https://www.discogs.com/artist/12407941-Bloom-Dream
+- label: Bandcamp
+  url: https://bloomdream.bandcamp.com

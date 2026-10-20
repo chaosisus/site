@@ -1,0 +1,58 @@
+name: mortar
+slug: mortar
+aka:
+- Mortar
+genres:
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuantan
+region: null
+geo:
+  lat: 3.8077
+  lon: 103.326
+formed: 2018
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: past present future (2018)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0013727929_10.jpg
+  width: 960
+  height: 640
+  page: https://mortarscreamo.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://mortarscreamo.bandcamp.com
+releases:
+- title: past present future
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1668669354_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/past-present-future
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1083749378
+      track: 557862413
+  source: https://nofuneralsound.bandcamp.com/album/past-present-future
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://mortarscreamo.bandcamp.com

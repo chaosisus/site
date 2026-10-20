@@ -1,0 +1,124 @@
+name: Videonauhat
+slug: videonauhat
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Finland
+country_code: FI
+city: Helsinki
+region: null
+geo:
+  lat: 60.1695
+  lon: 24.9354
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Post-hardcore / screamo from Helsinki, Finland.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15382251-Videonauhat
+photo:
+  url: https://f4.bcbits.com/img/0036063786_10.jpg
+  width: 1024
+  height: 731
+  page: https://videonauhat.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://videonauhat.bandcamp.com
+releases:
+- title: Videonauhat
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1142801733_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://videonauhat.bandcamp.com/album/videonauhat
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 867637380
+      track: 3616625360
+  source: https://videonauhat.bandcamp.com/album/videonauhat
+  with_links: []
+- title: Kadotin itseni tyhjään tilaan
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2140269310_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://videonauhat.bandcamp.com/album/kadotin-itseni-tyhj-n-tilaan
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1075177274
+      track: 2888513308
+  source: https://videonauhat.bandcamp.com/album/kadotin-itseni-tyhj-n-tilaan
+  with_links: []
+live:
+- title: Videonauhat live @Cask Room 3.8.2024
+  url: https://www.youtube.com/watch?v=yDKPGorMO3o
+  channel: J Skatton
+  kind: full_set
+  year: 2024
+  seconds: 1532
+  views: 228
+  embed:
+    type: youtube
+    video: yDKPGorMO3o
+members:
+- name: Tim
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jason
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jonne
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Vesa
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/241bc1a3-e956-4c16-84ac-6208904837dd
+- label: Last.fm
+  url: https://www.last.fm/music/Videonauhat
+- label: Discogs
+  url: https://www.discogs.com/artist/15382251-Videonauhat
+- label: Bandcamp
+  url: https://videonauhat.bandcamp.com

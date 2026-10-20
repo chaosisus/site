@@ -1,0 +1,111 @@
+name: lowmeninyellowcoats
+slug: lowmeninyellowcoats
+aka:
+- LOWMENINYELLOWCOATS
+- Lowmeninyellowcoats
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Akron
+region: Ohio
+geo:
+  lat: 41.0814
+  lon: -81.519
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: lowmeninyellowcoats (2019)'
+periods: null
+description: Biting 3-piece screamo out of Akron, Ohio. Equal parts melodic and harsh with a shit load of riffs and vulnerable, shrieky vocals.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lowmeninyellowcoats/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0016346046_10.jpg
+  width: 1024
+  height: 683
+  page: https://lowmeninyellowcoats.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lowmeninyellowcoats.bandcamp.com
+releases:
+- title: summerdemo'17
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1156022683_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lowmeninyellowcoats.bandcamp.com/album/summerdemo17
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2279908518
+      track: 1209864366
+  source: https://lowmeninyellowcoats.bandcamp.com/album/summerdemo17
+  with_links: []
+- title: lowmeninyellowcoats
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1503476981_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/lowmeninyellowcoats
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3294875216
+      track: 485594675
+  source: https://tombtreetapes.bandcamp.com/album/lowmeninyellowcoats
+  with_links: []
+live: []
+members:
+- name: ryanbrown
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: joshuafoster
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: joshuajones
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: CityCop
+  slug: citycop
+  via:
+  - Cody Mikesell
+- name: Glass Bones
+  slug: glass-bones
+  via:
+  - Cody Mikesell
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/89c1c8f3-93b9-464c-b89e-2445a8c2854d
+- label: Last.fm
+  url: https://www.last.fm/music/Lowmeninyellowcoats
+- label: Bandcamp
+  url: https://lowmeninyellowcoats.bandcamp.com

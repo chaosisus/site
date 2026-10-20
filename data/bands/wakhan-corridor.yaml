@@ -1,0 +1,101 @@
+name: Wakhan Corridor
+slug: wakhan-corridor
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: New Zealand
+country_code: NZ
+city: Hamilton
+region: null
+geo:
+  lat: -37.7833
+  lon: 175.2833
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Wakhan Corridor (2021)'
+periods: null
+description: Wakhan Corridor are a post-hardcore band from Kirikiriroa, New Zealand.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Wakhan+Corridor/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0014313364_10.jpg
+  width: 1200
+  height: 758
+  page: https://wakhancorridor.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wakhancorridor.bandcamp.com
+releases:
+- title: Wakhan Corridor
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3635534751_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wakhancorridor.bandcamp.com/album/wakhan-corridor-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3478039100
+      track: 3131099693
+  source: https://wakhancorridor.bandcamp.com/album/wakhan-corridor-2
+  with_links: []
+live: []
+members:
+- name: Adam Fulton
+  id: discogs:2133508
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sora Shima
+    slug: null
+  - name: Hedge Fund Trader
+    slug: null
+- name: Alex Leat
+  id: discogs:3818105
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Never Again
+    slug: null
+  - name: Human Future
+    slug: null
+  - name: Haunts
+    slug: null
+- name: Michael Clapham
+  id: discogs:6750075
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dylan Morgan
+  id: discogs:6750076
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Wakhan+Corridor
+- label: Discogs
+  url: https://www.discogs.com/artist/6708453-Wakhan-Corridor
+- label: Bandcamp
+  url: https://wakhancorridor.bandcamp.com

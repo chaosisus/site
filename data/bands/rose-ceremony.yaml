@@ -1,0 +1,237 @@
+name: Rose Ceremony
+slug: rose-ceremony
+aka:
+- ROSE CEREMONY
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Screamo band from Texas
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/17e46f72-dced-476b-acc5-f13d69879180
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/643fc7cbaf562c7814471a6d2e7d94db.jpg
+  width: 755
+  height: 688
+  page: https://www.last.fm/music/Rose+Ceremony
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://roseceremony.bandcamp.com
+releases:
+- title: Flint Spark Fire & Ashes
+  type: split
+  year: 2022
+  with:
+  - Kerosene Heights
+  - Drunk Uncle
+  - Thorn Tire
+  cover:
+    url: https://i.discogs.com/l6qWrip6jT_PgNqCvHBvLu9eVdPW5lzhbmzysmCVpsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzc1/MzI0LTE2ODY2ODc3/NjUtOTgzMy5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_lsnGWWXz4Wuv5Ab48eLxycS-dOl25OqMQ
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_lsnGWWXz4Wuv5Ab48eLxycS-dOl25OqMQ
+  source: https://www.discogs.com/release/27375324-Kerosene-Heights-Drunk-Uncle-2-Thorn-Tire-Rose-Ceremony-Flint-Spark-Fire-Ashes
+  with_links:
+  - name: Kerosene Heights
+    slug: null
+  - name: Drunk Uncle
+    slug: null
+  - name: Thorn Tire
+    slug: thorn-tire
+- title: Iteration II
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0647722101_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://unoazero.bandcamp.com/album/az-22-iteration-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 707264819
+      track: 3693919924
+  source: https://unoazero.bandcamp.com/album/az-22-iteration-ii
+  with_links: []
+- title: ME HERE
+  type: split
+  year: 2025
+  with:
+  - always sunny
+  cover:
+    url: https://f4.bcbits.com/img/a3070444864_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://roseceremony.bandcamp.com/album/me-here
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1737867596
+      track: 3288258209
+  source: https://roseceremony.bandcamp.com/album/me-here
+  with_links:
+  - name: always sunny
+    slug: always-sunny
+- title: somewhere the sun sets east
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1665153869_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://unoazero.bandcamp.com/album/az-26-somewhere-the-sun-sets-east
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1457563105
+      track: 2545524454
+  source: https://unoazero.bandcamp.com/album/az-26-somewhere-the-sun-sets-east
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Mold
+  cover:
+    url: https://f4.bcbits.com/img/a3262826781_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://roseceremony.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 650273389
+      track: 3189600941
+  source: https://roseceremony.bandcamp.com/album/split
+  with_links:
+  - name: Mold
+    slug: mold
+live:
+- title: Rose Ceremony - Live at Arnold House - August 26, 2023
+  url: https://www.youtube.com/watch?v=76Iw6n_K-Po
+  channel: Tiny Sounds Collective
+  kind: full_set
+  year: 2023
+  seconds: 979
+  views: 276
+  embed:
+    type: youtube
+    video: 76Iw6n_K-Po
+- title: Rose Ceremony - Full Session
+  url: https://www.youtube.com/watch?v=tkJMQW75oy4
+  channel: God Mourning America + by Lili LonelyHearts
+  kind: session
+  year: 2026
+  seconds: 1195
+  views: 163
+  embed:
+    type: youtube
+    video: tkJMQW75oy4
+- title: Rose Ceremony (Full Set) - Live at Alienated Majesty Books - September 13, 2024
+  url: https://www.youtube.com/watch?v=BFYLRKX_BGg
+  channel: Tiny Sounds Collective
+  kind: full_set
+  year: 2024
+  seconds: 1216
+  views: 129
+  embed:
+    type: youtube
+    video: BFYLRKX_BGg
+- title: Rose Ceremony Live at Rubber Gloves 5/26/25
+  url: https://www.youtube.com/watch?v=YzxdVCyFiOg
+  channel: Conor
+  kind: full_set
+  year: 2025
+  seconds: 936
+  views: 70
+  embed:
+    type: youtube
+    video: YzxdVCyFiOg
+- title: Rose Ceremony Live @ Arnold House 10/05/24
+  url: https://www.youtube.com/watch?v=fgUTxqZ536M
+  channel: miliarius
+  kind: full_set
+  year: 2024
+  seconds: 1342
+  views: 124
+  embed:
+    type: youtube
+    video: fgUTxqZ536M
+members:
+- name: Drew Carter
+  id: discogs:15427761
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Jolly Rancher
+    slug: null
+- name: Carlos Cartagena
+  id: discogs:15427764
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Josh Gibbs
+  id: discogs:15427767
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Jolly Rancher
+    slug: null
+- name: Kyle Berryman
+  id: discogs:15427770
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Jolly Rancher
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/17e46f72-dced-476b-acc5-f13d69879180
+- label: Last.fm
+  url: https://www.last.fm/music/Rose+Ceremony
+- label: Discogs
+  url: https://www.discogs.com/artist/13117470-Rose-Ceremony
+- label: Bandcamp
+  url: https://roseceremony.bandcamp.com

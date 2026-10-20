@@ -1,0 +1,132 @@
+name: Mold
+slug: mold
+aka:
+- mold
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Mold is a Screamo band from Minneapolis, Minnesota, USA and is currently releasing music under texas heart records.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mold/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0035463492_10.jpg
+  width: 1125
+  height: 705
+  page: https://mold42.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mold42.bandcamp.com
+releases:
+- title: verdigre
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2097617767_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mold42.bandcamp.com/album/verdigre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3714854576
+      track: 2068931408
+  source: https://mold42.bandcamp.com/album/verdigre
+  with_links: []
+- title: Wichita
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4244553843_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mold42.bandcamp.com/album/wichita
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1183834336
+      track: 2617226035
+  source: https://mold42.bandcamp.com/album/wichita
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Rose Ceremony
+  cover:
+    url: https://f4.bcbits.com/img/a3068994352_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mold42.bandcamp.com/album/split-with-rose-ceremony
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1090988924
+      track: 3728058479
+  source: https://mold42.bandcamp.com/album/split-with-rose-ceremony
+  with_links:
+  - name: Rose Ceremony
+    slug: rose-ceremony
+live:
+- title: MOLD - A Night at The Valley
+  url: https://www.youtube.com/watch?v=1urVwy7nDok
+  channel: MOLD
+  kind: full_set
+  year: 2026
+  seconds: 1574
+  views: 480
+  embed:
+    type: youtube
+    video: 1urVwy7nDok
+members:
+- name: Jack Owen
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Valeska Suratt
+    slug: valeska-suratt
+- name: Miriam Black
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Charlie Payne
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Valeska Suratt
+  slug: valeska-suratt
+  via:
+  - Jack Owen
+sources:
+- label: Bandcamp
+  url: https://mold42.bandcamp.com

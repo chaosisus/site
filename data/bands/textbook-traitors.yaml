@@ -1,0 +1,150 @@
+name: Textbook Traitors
+slug: textbook-traitors
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Milwaukee
+region: Wisconsin
+geo:
+  lat: 43.0389
+  lon: -87.9065
+formed: 2002
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2005
+description: Textbook Traitors are a Milwaukee, WI Hardcore band.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Textbook+Traitors/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0025695948_10.jpg
+  width: 1200
+  height: 822
+  page: https://textbooktraitors.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://textbooktraitors.bandcamp.com
+releases:
+- title: You Pull The Strings That Make Us Dance
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0628883243_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://textbooktraitors.bandcamp.com/album/you-pull-the-strings-that-make-us-dance
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4252693678
+      track: 1077648310
+  source: https://textbooktraitors.bandcamp.com/album/you-pull-the-strings-that-make-us-dance
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Rats Into Robots
+  cover:
+    url: https://coverartarchive.org/release/1ff49cbd-2d8a-4a0e-a2d2-be43a6a2f365/42057524285-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/14a09858-b0f6-413f-93df-61e5b2e91f39
+  with_links:
+  - name: Rats Into Robots
+    slug: null
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Forensics
+  cover:
+    url: https://i.discogs.com/1oNS6MyZHImgCHgvgmr53fXPPLGNC3SzG5lTXM9atkk/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTg2/MDItMTI1MjQxODE0/MC5qcGVn.jpeg
+    width: 600
+    height: 579
+  listen:
+    url: https://www.youtube.com/watch?v=yGIfe4WBa6s
+    platform: youtube
+    embed:
+      type: youtube
+      video: yGIfe4WBa6s
+  source: https://www.discogs.com/master/177576-Forensics-2-Textbook-Traitors-Forensics-Textbook-Traitors
+  with_links:
+  - name: Forensics
+    slug: null
+live:
+- title: Textbook Traitors last show
+  url: https://www.youtube.com/watch?v=R9JtK6hzfsQ
+  channel: Dylan
+  kind: full_set
+  year: 2016
+  seconds: 1759
+  views: 466
+  embed:
+    type: youtube
+    video: R9JtK6hzfsQ
+members:
+- name: Dan Heller
+  id: discogs:978581
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kevin Junius
+  id: discogs:1562666
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Matt Yancey
+  id: discogs:1562667
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Forensics
+    slug: null
+  - name: Madams
+    slug: null
+- name: John Eiglesthaler
+  id: discogs:1562668
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ben Davison
+  id: discogs:1562669
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Get Rad
+    slug: null
+  - name: Hot Coffin
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/da77cb07-13ed-4d32-96b5-3498c08c3eb8
+- label: Last.fm
+  url: https://www.last.fm/music/Textbook+Traitors
+- label: Discogs
+  url: https://www.discogs.com/artist/1324861-Textbook-Traitors
+- label: Bandcamp
+  url: https://textbooktraitors.bandcamp.com

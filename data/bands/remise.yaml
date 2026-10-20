@@ -1,0 +1,122 @@
+name: Remise
+slug: remise
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Moncton
+region: New Brunswick
+geo:
+  lat: 46.0945
+  lon: -64.7965
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Not Dead, But Barely Breathing (2014)'
+periods: null
+description: Somewhere between hardcore and screamo or post-something whatever. From Moncton, New Brunswick. Released one online demo (We've Got a Long Way to Go) and an EP/Full-Length/Bigger-than-a-fucking-demo (We're Planted, These Roots Will Remain) on cassette and digital.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Remise/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4273094c4e5c4ea1ce5e8c38ce794893.jpg
+  width: 960
+  height: 636
+  page: https://www.last.fm/music/Remise
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://remise50666.bandcamp.com
+releases:
+- title: We're Planted, These Roots Will Remain
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0791523236_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remise50666.bandcamp.com/album/were-planted-these-roots-will-remain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3175248784
+      track: 3888375836
+  source: https://remise50666.bandcamp.com/album/were-planted-these-roots-will-remain
+  with_links: []
+- title: Not Dead, But Barely Breathing
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0504023311_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remise50666.bandcamp.com/album/not-dead-but-barely-breathing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2730872065
+      track: 1877349649
+  source: https://remise50666.bandcamp.com/album/not-dead-but-barely-breathing
+  with_links: []
+live: []
+members:
+- name: Joshua Landry
+  id: discogs:3931345
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Sigil Of Aeons
+    slug: null
+  - name: Greasebeast
+    slug: null
+- name: Nick Saulnier
+  id: discogs:5469172
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jordan Jones
+  id: discogs:5469173
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jay Bustin
+  id: discogs:5469174
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Caleb Schriver
+  id: discogs:5469175
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Valerie
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Remise
+- label: Discogs
+  url: https://www.discogs.com/artist/3407159-Remise
+- label: Bandcamp
+  url: https://remise50666.bandcamp.com

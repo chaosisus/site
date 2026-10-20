@@ -1,0 +1,94 @@
+name: Admiral Phantom
+slug: admiral-phantom
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Cleveland
+region: Ohio
+geo:
+  lat: 41.4995
+  lon: -81.6954
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Shelter Dog (2016)'
+periods: null
+description: screamo/emo/post-hardcore from ohio
+description_source:
+  label: Bandcamp
+  url: https://admiralphantom.bandcamp.com
+photo:
+  url: https://i.discogs.com/L6drMl0r622L7Qv9h9V6GS_G43pXiF_TtV2Rw5JrBgQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2NzE1/MTctMTQ3NjgzNjEz/Mi00ODQ0LmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/4671517-Admiral-Phantom
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://admiralphantom.bandcamp.com
+releases:
+- title: I Don't Know Why Things Are The Way They Are But That's The Way They're Going To Be
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2610131338_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://admiralphantom.bandcamp.com/album/i-dont-know-why-things-are-the-way-they-are-but-thats-the-way-theyre-going-to-be
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1182026121
+      track: 2422786162
+  source: https://admiralphantom.bandcamp.com/album/i-dont-know-why-things-are-the-way-they-are-but-thats-the-way-theyre-going-to-be
+  with_links: []
+- title: Shelter Dog
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1063368124_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://admiralphantom.bandcamp.com/album/shelter-dog
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2214135370
+      track: 1410420573
+  source: https://admiralphantom.bandcamp.com/album/shelter-dog
+  with_links: []
+live: []
+members:
+- name: Nick Abraham
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Brendan Fenton
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Admiral+Phantom
+- label: Discogs
+  url: https://www.discogs.com/artist/4671517-Admiral-Phantom
+- label: Bandcamp
+  url: https://admiralphantom.bandcamp.com

@@ -1,0 +1,52 @@
+name: KMKMS
+slug: kmkms
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Japan
+country_code: JP
+city: Nagoya
+region: null
+geo:
+  lat: 35.1815
+  lon: 136.9064
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: null
+description_source: null
+photo: null
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Blue Friend
+  cover:
+    url: https://f4.bcbits.com/img/a1626604143_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk079-blue-friend-kmkms-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3122884520
+      track: 338213885
+  source: https://dogknightsproductions.bandcamp.com/album/dk079-blue-friend-kmkms-split-ep
+  with_links:
+  - name: Blue Friend
+    slug: blue-friend
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kmkms

@@ -1,0 +1,111 @@
+name: Coalspur
+slug: coalspur
+aka: []
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Edmonton
+region: Alberta
+geo:
+  lat: 53.5501
+  lon: -113.4687
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Others (2014)'
+periods: null
+description: Coalspur is a three piece Edmontonian screamo band birthed from good books and better friends. They maintain themes of Emo such as The Saddest Landscape, along with more sporadic, fleeting Skramz such as Loma Prieta.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Coalspur/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d27ee528b46848b4950b88f79e6a0fb6.jpg
+  width: 1280
+  height: 849
+  page: https://www.last.fm/music/Coalspur
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://coalspur.bandcamp.com
+releases:
+- title: Booze Cruise
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1211358693_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coalspur.bandcamp.com/album/booze-cruise
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2028229604
+      track: 3850387920
+  source: https://coalspur.bandcamp.com/album/booze-cruise
+  with_links: []
+- title: At Aulis
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1315375111_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coalspur.bandcamp.com/album/at-aulis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1146702318
+      track: 1889128642
+  source: https://coalspur.bandcamp.com/album/at-aulis
+  with_links: []
+- title: Others
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4024254227_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coalspur.bandcamp.com/album/others
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2116123044
+      track: 3768001127
+  source: https://coalspur.bandcamp.com/album/others
+  with_links: []
+live: []
+members:
+- name: Dan Cook
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Will Kujala
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Brady Dryer
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Coalspur
+- label: Bandcamp
+  url: https://coalspur.bandcamp.com

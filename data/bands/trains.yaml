@@ -1,0 +1,137 @@
+name: Trains
+slug: trains
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Montclair
+region: California
+geo:
+  lat: 34.0775
+  lon: -117.6898
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Trains is a screamo band from Montclair, California.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Trains/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0036356789_10.jpg
+  width: 1200
+  height: 800
+  page: https://trainsxyz.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://trainsxyz.bandcamp.com
+releases:
+- title: Trains
+  type: split
+  year: 2023
+  with:
+  - Trains to Juniper
+  cover:
+    url: https://f4.bcbits.com/img/a1344249926_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trainsxyz.bandcamp.com/album/trains
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3334837991
+      track: 786189863
+  source: https://trainsxyz.bandcamp.com/album/trains
+  with_links:
+  - name: Trains to Juniper
+    slug: null
+- title: Lorelei
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3334899417_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/lorelei
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3442353109
+      track: 1607802119
+  source: https://oliverglennrecords.bandcamp.com/album/lorelei
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Redpine
+  cover:
+    url: https://f4.bcbits.com/img/a1803984844_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trainsxyz.bandcamp.com/album/trains-redpine-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2405230542
+      track: 4247503645
+  source: https://trainsxyz.bandcamp.com/album/trains-redpine-split
+  with_links:
+  - name: Redpine
+    slug: null
+live: []
+members:
+- name: Lucien Gladstone
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Josh Moore
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Alyvia
+    slug: alyvia
+- name: George Jimenez
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Alyvia
+    slug: alyvia
+- name: Sam
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Alyvia
+  slug: alyvia
+  via:
+  - Josh Moore
+  - George Jimenez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Trains
+- label: Bandcamp
+  url: https://trainsxyz.bandcamp.com

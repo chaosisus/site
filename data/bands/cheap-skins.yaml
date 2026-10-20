@@ -1,0 +1,89 @@
+name: Cheap Skins
+slug: cheap-skins
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Cheap Skins (2013)'
+periods: null
+description: screamo from austin.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cheap+Skins/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0001231260_10.jpg
+  width: 1200
+  height: 795
+  page: https://cheapskins.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://cheapskins.bandcamp.com
+releases:
+- title: Cheap Skins
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3969150038_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cheapskins.bandcamp.com/album/cheap-skins
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3185557866
+      track: 1301883744
+  source: https://cheapskins.bandcamp.com/album/cheap-skins
+  with_links: []
+live: []
+members:
+- name: Chris Monica
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Travis Kitchen
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Scott Osment
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Children's Letters to God
+    slug: children-s-letters-to-god
+connected:
+- name: Children's Letters to God
+  slug: children-s-letters-to-god
+  via:
+  - Scott Osment
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cheap+Skins
+- label: Bandcamp
+  url: https://cheapskins.bandcamp.com

@@ -1,0 +1,121 @@
+name: Closed Hands
+slug: closed-hands
+aka: []
+genres:
+- screamo
+tags:
+- grind
+country: United Kingdom
+country_code: GB
+city: London
+region: null
+geo:
+  lat: 51.5085
+  lon: -0.1257
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/aixQBlEx9EU/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=aixQBlEx9EU
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://closedhands.bandcamp.com
+releases:
+- title: The Affliction Without...
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3173373225_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://closedhands.bandcamp.com/album/the-affliction-without
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 616162495
+      track: 520988370
+  source: https://closedhands.bandcamp.com/album/the-affliction-without
+  with_links: []
+live:
+- title: Closed Hands - Hope & Ruin, Brighton 14/04/24 Full Set
+  url: https://www.youtube.com/watch?v=aixQBlEx9EU
+  channel: Alteran Gig Cam Collective
+  kind: full_set
+  year: 2024
+  seconds: 1051
+  views: 106
+  embed:
+    type: youtube
+    video: aixQBlEx9EU
+members:
+- name: M Todd
+  id: discogs:17199283
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Hadley Sharp
+  id: discogs:17199271
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: James Pearson
+  id: discogs:17199277
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lewis Spiteri
+  id: discogs:17199280
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Manu Ricco
+  id: discogs:17199274
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Karl Foster
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Shwin Bhandari
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Closed+Hands
+- label: Discogs
+  url: https://www.discogs.com/artist/17199268-Closed-Hands
+- label: Bandcamp
+  url: https://closedhands.bandcamp.com

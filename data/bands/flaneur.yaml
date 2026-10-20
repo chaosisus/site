@@ -1,0 +1,59 @@
+name: Flâneur
+slug: flaneur
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Italy
+country_code: IT
+city: Vicenza
+region: null
+geo:
+  lat: 45.5467
+  lon: 11.5475
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Flâneur is a screamo band from Vicenza, Italy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Fl%C3%A2neur/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0040666782_10.jpg
+  width: 1002
+  height: 1200
+  page: https://flaneur.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://flaneur.bandcamp.com
+releases:
+- title: Sii Prudente
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3461262239_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flaneur.bandcamp.com/album/sii-prudente
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 698681595
+      track: 2883511982
+  source: https://flaneur.bandcamp.com/album/sii-prudente
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fl%C3%A2neur
+- label: Bandcamp
+  url: https://flaneur.bandcamp.com

@@ -1,0 +1,155 @@
+name: Longmay
+slug: longmay
+aka:
+- longmay
+genres:
+- emoviolence
+- screamo
+tags:
+- post-hardcore
+country: Canada
+country_code: CA
+city: St. John'S
+region: Newfoundland and Labrador
+geo:
+  lat: 47.5649
+  lon: -52.7093
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Torbay skramz
+description_source:
+  label: Bandcamp
+  url: https://longmayhurts.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0040492040_10.jpg
+  width: 557
+  height: 443
+  page: https://longmayhurts.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://longmayhurts.bandcamp.com
+releases:
+- title: change of heart
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2262775814_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longmayhurts.bandcamp.com/album/change-of-heart
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1716802348
+      track: 3122614089
+  source: https://longmayhurts.bandcamp.com/album/change-of-heart
+  with_links: []
+live:
+- title: Longmay - Live at the Peter E (March 27th 2026)
+  url: https://www.youtube.com/watch?v=Ofl7rALMQto
+  channel: fogtownshumidhaze
+  kind: full_set
+  year: 2026
+  seconds: 1743
+  views: 206
+  embed:
+    type: youtube
+    video: Ofl7rALMQto
+- title: LONGMAY - March 14, 2025
+  url: https://www.youtube.com/watch?v=9sSZn1i-TnQ
+  channel: Gndn Films
+  kind: full_set
+  year: 2025
+  seconds: 1133
+  views: 312
+  embed:
+    type: youtube
+    video: 9sSZn1i-TnQ
+- title: LONGMAY - March 22, 2025
+  url: https://www.youtube.com/watch?v=8QcaYktc-yM
+  channel: Gndn Films
+  kind: full_set
+  year: 2025
+  seconds: 1110
+  views: 199
+  embed:
+    type: youtube
+    video: 8QcaYktc-yM
+members:
+- name: Jordan Brenton
+  id: mb:12d6b420-7553-4467-9ae8-589c94b1137d
+  status: current
+  roles:
+  - vocals
+  years: 2024–present
+  also: []
+- name: Kristov Butt
+  id: mb:702b301e-7843-4756-b397-54806673e4ca
+  status: current
+  roles:
+  - guitar
+  years: 2024–present
+  also: []
+- name: Damon Dooley
+  id: mb:008b8fd3-8541-46d8-a950-31bf7150035f
+  status: current
+  roles:
+  - drums
+  years: 2024–present
+  also:
+  - name: Kuronuma
+    slug: kuronuma
+  - name: Gossamer
+    slug: gossamer
+  - name: Millie
+    slug: null
+  - name: shellbird
+    slug: null
+- name: Jack Heneghan
+  id: mb:8008cd80-d77c-499c-a6ee-60d254aa5fef
+  status: current
+  roles:
+  - backing vocals
+  - guitar
+  years: 2024–present
+  also:
+  - name: Kuronuma
+    slug: kuronuma
+  - name: Gossamer
+    slug: gossamer
+- name: Jordan Randell
+  id: mb:e4b0ce93-bcba-4237-afbf-dfb01832dadc
+  status: current
+  roles:
+  - bass
+  years: 2025–present
+  also: []
+connected:
+- name: Kuronuma
+  slug: kuronuma
+  via:
+  - Jack Heneghan
+  - Damon Dooley
+- name: Gossamer
+  slug: gossamer
+  via:
+  - Damon Dooley
+  - Jack Heneghan
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/09bd0b13-0acd-4e7c-be33-6a1f24f3f0b6
+- label: Last.fm
+  url: https://www.last.fm/music/Longmay
+- label: Discogs
+  url: https://www.discogs.com/artist/16712173-Longmay
+- label: Bandcamp
+  url: https://longmayhurts.bandcamp.com

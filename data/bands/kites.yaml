@@ -1,0 +1,117 @@
+name: Kites
+slug: kites
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Perth
+region: null
+geo:
+  lat: -31.9522
+  lon: 115.8614
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Shining Light Inside Me and the Shadows Cast (2017)'
+periods: null
+description: Screamo / Spoken words band from Australia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kites/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003486882_10.jpg
+  width: 827
+  height: 627
+  page: https://kitesband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kitesband.bandcamp.com
+releases:
+- title: Barely a House, Barely Even a Structure
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0802570106_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kitesband.bandcamp.com/album/barely-a-house-barely-even-a-structure-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1598999877
+      track: 1746200411
+  source: https://kitesband.bandcamp.com/album/barely-a-house-barely-even-a-structure-2
+  with_links: []
+- title: Still Tied To The Ground
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3121900678_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://agecrisis.bandcamp.com/album/kites-still-tied-to-the-ground
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1034891971
+      track: 3620100748
+  source: https://agecrisis.bandcamp.com/album/kites-still-tied-to-the-ground
+  with_links: []
+- title: The Shining Light Inside Me and the Shadows Cast
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3528259204_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kitesband.bandcamp.com/album/the-shining-light-inside-me-and-the-shadows-cast
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 14824266
+      track: 1968042858
+  source: https://kitesband.bandcamp.com/album/the-shining-light-inside-me-and-the-shadows-cast
+  with_links: []
+live: []
+members:
+- name: Michael
+  id: null
+  status: former
+  roles:
+  - drums
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Steve
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Andrew
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://kitesband.bandcamp.com

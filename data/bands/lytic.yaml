@@ -1,0 +1,137 @@
+name: Lytic
+slug: lytic
+aka:
+- LYTIC
+- lytic
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: new york city's fourth most popular screamogrind duo.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6850853-Lytic
+photo:
+  url: https://f4.bcbits.com/img/0014944614_10.jpg
+  width: 1200
+  height: 900
+  page: https://lytic.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lytic.bandcamp.com
+releases:
+- title: onesidedlp
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2669565498_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://krimskramz.bandcamp.com/album/onesidedlp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2401826730
+      track: 3145948981
+  source: https://krimskramz.bandcamp.com/album/onesidedlp
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - CHIVALÀ
+  - AMITIÉ
+  - PIQUE
+  cover:
+    url: https://f4.bcbits.com/img/a0758240747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/4-way-split-12-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2404918732
+      track: 4035912616
+  source: https://zegemabeachrecords.bandcamp.com/album/4-way-split-12-2
+  with_links:
+  - name: CHIVALÀ
+    slug: chivala
+  - name: AMITIÉ
+    slug: amitie
+  - name: PIQUE
+    slug: pique
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Shizune
+  cover:
+    url: https://i.discogs.com/u1D0lrEsAmnSHJZr_uUcfWiCdDtDZwIJKEQqW4HMRA8/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTg3/MzExLTE3NjQyNDA5/OTktMTkxNS5qcGVn.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_n8tJZa8m6a4WX9Qb0f-lz7ip_GOMQa8qU
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_n8tJZa8m6a4WX9Qb0f-lz7ip_GOMQa8qU
+  source: https://www.discogs.com/release/13587311-Shizune-Lytic-Shizune-Lytic
+  with_links:
+  - name: Shizune
+    slug: shizune
+live: []
+members:
+- name: Jamie Behar
+  id: discogs:1107524
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Saetia
+    slug: saetia
+  - name: Off Minor
+    slug: off-minor
+  - name: Coercion
+    slug: null
+  - name: Olde Ghost
+    slug: null
+  - name: Tapeworm
+    slug: null
+  - name: Guns Don't Run
+    slug: null
+  - name: Pembroke
+    slug: null
+connected:
+- name: Off Minor
+  slug: off-minor
+  via:
+  - Jamie Behar
+- name: Saetia
+  slug: saetia
+  via:
+  - Jamie Behar
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lytic
+- label: Discogs
+  url: https://www.discogs.com/artist/6850853-Lytic
+- label: Bandcamp
+  url: https://lytic.bandcamp.com

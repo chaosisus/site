@@ -1,0 +1,84 @@
+name: Daisy Chain
+slug: daisy-chain
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Newcastle
+region: null
+geo:
+  lat: -32.9295
+  lon: 151.7801
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0033459503_10.jpg
+  width: 1200
+  height: 847
+  page: https://daisychainnc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://daisychainnc.bandcamp.com
+releases:
+- title: Never Meant For Heaven
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1320278946_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daisychainnc.bandcamp.com/album/never-meant-for-heaven-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3345792983
+      track: 1448014139
+  source: https://daisychainnc.bandcamp.com/album/never-meant-for-heaven-2
+  with_links: []
+- title: S/T
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4262175296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daisychainnc.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 917198847
+      track: 3589790466
+  source: https://daisychainnc.bandcamp.com/album/s-t
+  with_links: []
+live:
+- title: Daisy Chain (Full Set) – Live at The Worm Yard | Louisville, KY | June 6, 2026
+  url: https://www.youtube.com/watch?v=XfeLWy-XQmI
+  channel: Señor Diablo
+  kind: full_set
+  year: 2026
+  seconds: 2620
+  views: 380
+  embed:
+    type: youtube
+    video: XfeLWy-XQmI
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ae0fb8e8-9bfe-459f-a4d7-d74f1684a2d8
+- label: Bandcamp
+  url: https://daisychainnc.bandcamp.com

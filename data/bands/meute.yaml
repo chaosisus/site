@@ -1,0 +1,179 @@
+name: Meüte
+slug: meute
+aka:
+- MEÜTE
+genres:
+- screamo
+tags:
+- blackened
+- post-hardcore
+- emo
+country: France
+country_code: FR
+city: Bordeaux
+region: null
+geo:
+  lat: 44.8412
+  lon: -0.5805
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Entre Chiens Et Loups (2020)'
+periods: null
+description: Emotive hardcore punk band from Bordeaux, France.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7856478-Meüte
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2654da316e1883c14da643109a269b91.jpg
+  width: 1200
+  height: 1200
+  page: https://www.last.fm/music/ME%C3%9CTE
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://meute-hxc.bandcamp.com
+releases:
+- title: S|T
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1292245248_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meute-hxc.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2600518461
+      track: 730070451
+  source: https://meute-hxc.bandcamp.com/album/s-t
+  with_links: []
+- title: Alone Together
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0623886457_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meute-hxc.bandcamp.com/album/alone-together
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 393964271
+      track: 1659999885
+  source: https://meute-hxc.bandcamp.com/album/alone-together
+  with_links: []
+- title: Entre Chiens Et Loups
+  type: split
+  year: 2020
+  with:
+  - PVST
+  cover:
+    url: https://f4.bcbits.com/img/a1052920034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meute-hxc.bandcamp.com/album/entre-chiens-et-loups
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2377306963
+      track: 3095266091
+  source: https://meute-hxc.bandcamp.com/album/entre-chiens-et-loups
+  with_links:
+  - name: PVST
+    slug: null
+live:
+- title: MEUTE - Full Performance (Live on KEXP)
+  url: https://www.youtube.com/watch?v=2OF-xpiZlGU
+  channel: KEXP
+  kind: session
+  year: 2025
+  seconds: 1915
+  views: 351180
+  embed:
+    type: youtube
+    video: 2OF-xpiZlGU
+- title: MEUTE - LoCKeDoWN2 (Live on KEXP)
+  url: https://www.youtube.com/watch?v=3MVBoIZGf-E
+  channel: KEXP
+  kind: session
+  year: 2025
+  seconds: 469
+  views: 23163
+  embed:
+    type: youtube
+    video: 3MVBoIZGf-E
+- title: MEUTE - Rooftop Session [Full Length]
+  url: https://www.youtube.com/watch?v=7FVC11hQNWE
+  channel: MEUTE
+  kind: session
+  year: 2020
+  seconds: 2180
+  views: 2483227
+  embed:
+    type: youtube
+    video: 7FVC11hQNWE
+members:
+- name: Jipé
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Philou
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Mathieu
+  id: null
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+- name: Romain
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mat
+  id: null
+  status: former
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Pierre
+  id: null
+  status: former
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ME%C3%9CTE
+- label: Discogs
+  url: https://www.discogs.com/artist/7856478-Meüte
+- label: Bandcamp
+  url: https://meute-hxc.bandcamp.com

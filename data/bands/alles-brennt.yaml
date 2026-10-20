@@ -1,0 +1,73 @@
+name: Alles Brennt
+slug: alles-brennt
+aka:
+- ALLES BRENNT
+- alles brennt
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Versmold
+region: null
+geo:
+  lat: 52.0401
+  lon: 8.1527
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: Screamo/emoviolence from Versmold, Germany
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Alles+Brennt/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://allesbrennt.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - republic of dreams
+  cover:
+    url: https://f4.bcbits.com/img/a0211292306_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://allesbrennt.bandcamp.com/album/split-w-republic-of-dreams
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2557496325
+      track: 2260344157
+  source: https://allesbrennt.bandcamp.com/album/split-w-republic-of-dreams
+  with_links:
+  - name: republic of dreams
+    slug: republic-of-dreams
+live:
+- title: 'Alles Brennt - LIVE - SchmerzGrenze (Teil II) #deutschrock #live #liveconcert'
+  url: https://www.youtube.com/watch?v=Db7GQMSDSds
+  channel: SchmerzGrenze
+  kind: full_set
+  year: 2026
+  seconds: 3951
+  views: 1053
+  embed:
+    type: youtube
+    video: Db7GQMSDSds
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Alles+Brennt
+- label: Discogs
+  url: https://www.discogs.com/artist/7798797-Alles-Brennt
+- label: Bandcamp
+  url: https://allesbrennt.bandcamp.com

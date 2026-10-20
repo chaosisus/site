@@ -1,0 +1,136 @@
+name: MAKRUH
+slug: makruh
+aka:
+- Makruh
+genres:
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: Seremban
+region: null
+geo:
+  lat: 2.7297
+  lon: 101.9381
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 'Screamo band from Seremban, Malaysia. Members of: Sudirrrman, John Macbaren, A Lot Like Turd, Foire'', Falter, Towards November.'
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/8026820-Makruh
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9dd9efa99ef17fc0e46a5fcb1c233b77.jpg
+  width: 405
+  height: 302
+  page: https://www.last.fm/music/MAKRUH
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://makruhmy.bandcamp.com
+releases:
+- title: Makruh
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1093563852_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/makruh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3861879650
+      track: 3029643622
+  source: https://tombtreetapes.bandcamp.com/album/makruh
+  with_links: []
+- title: Aftermath
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0862724764_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vanillathunderrecords.bandcamp.com/album/aftermath
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1463497712
+      track: 2210777656
+  source: https://vanillathunderrecords.bandcamp.com/album/aftermath
+  with_links: []
+live:
+- title: Makruh live @ Rumah Api - February 15, 2025 [Multicam / Fullset]
+  url: https://www.youtube.com/watch?v=yfbe-Vv9KO4
+  channel: Locust Parade
+  kind: full_set
+  year: 2025
+  seconds: 1086
+  views: 637
+  embed:
+    type: youtube
+    video: yfbe-Vv9KO4
+- title: Makruh live @ Rumah Api - May 1, 2026 [Fullset]
+  url: https://www.youtube.com/watch?v=8L7IvZ5aY6E
+  channel: Locust Parade
+  kind: full_set
+  year: 2026
+  seconds: 1180
+  views: 263
+  embed:
+    type: youtube
+    video: 8L7IvZ5aY6E
+- title: Makruh (fullset) jan 2025
+  url: https://www.youtube.com/watch?v=snzchxVAX6A
+  channel: makruh my
+  kind: full_set
+  year: 2025
+  seconds: 978
+  views: 68
+  embed:
+    type: youtube
+    video: snzchxVAX6A
+members:
+- name: Ameer
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Yat
+  id: discogs:8903923
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alang
+  id: discogs:8903917
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Sepet
+  id: discogs:8903920
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/MAKRUH
+- label: Discogs
+  url: https://www.discogs.com/artist/8026820-Makruh
+- label: Bandcamp
+  url: https://makruhmy.bandcamp.com

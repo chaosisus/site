@@ -1,0 +1,171 @@
+name: Il Mare di Ross
+slug: il-mare-di-ross
+aka:
+- Il Mare Di Ross
+- Il mare di Ross
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Cagliari
+region: Sardinia
+geo:
+  lat: 39.2305
+  lon: 9.1192
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Nulla è per sempre neppure l''inverno (2016)'
+periods: null
+description: 5-piece screamo band from Cagliari, Sardinia, Italy. Colder than ice, cold as the Ross Sea is my heart.
+description_source:
+  label: Last.fm, translated
+  url: https://www.last.fm/music/Il+Mare+di+Ross/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0007993174_10.jpg
+  width: 1200
+  height: 800
+  page: https://ilmarediross.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ilmarediross.bandcamp.com
+releases:
+- title: Fin
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2817109056_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ilmarediross.bandcamp.com/album/fin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3141227015
+      track: 470680932
+  source: https://ilmarediross.bandcamp.com/album/fin
+  with_links: []
+- title: Hydra
+  type: split
+  year: 2014
+  with:
+  - Aperture
+  - Riten
+  cover:
+    url: https://f4.bcbits.com/img/a3698158489_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=CkSvyQK7biA,zJUuTtL6Kus
+    platform: youtube
+    embed:
+      type: youtube
+      video: CkSvyQK7biA
+      videos:
+      - CkSvyQK7biA
+      - zJUuTtL6Kus
+  source: https://www.discogs.com/release/6531234-Aperture-5-Il-Mare-di-Ross-Riten-Hydra
+  with_links:
+  - name: Aperture
+    slug: aperture
+  - name: Riten
+    slug: null
+- title: Nulla è per sempre neppure l'inverno
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3292474222_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youthcore.bandcamp.com/album/ycdiy0-nulla-per-sempre-neppure-linverno
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3864763894
+      track: 805538090
+  source: https://youthcore.bandcamp.com/album/ycdiy0-nulla-per-sempre-neppure-linverno
+  with_links: []
+live:
+- title: Il mare di Ross 16-03-2013
+  url: https://www.youtube.com/watch?v=Pq8MNDcrjqQ
+  channel: unnamedzine
+  kind: full_set
+  year: 2013
+  seconds: 738
+  views: 1714
+  embed:
+    type: youtube
+    video: Pq8MNDcrjqQ
+- title: IL MARE DI ROSS - LIVE @ TERROR FEST 5. 11.05.2013
+  url: https://www.youtube.com/watch?v=yvt7LG-9Qng
+  channel: TheSkylineVideos
+  kind: full_set
+  year: 2013
+  seconds: 1051
+  views: 918
+  embed:
+    type: youtube
+    video: yvt7LG-9Qng
+members:
+- name: Francesco Curreli
+  id: discogs:4200908
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Ubiquity
+    slug: null
+  - name: Waste Away
+    slug: null
+  - name: Ofiuco
+    slug: null
+- name: Marco
+  id: discogs:5793404
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ubiquity
+    slug: null
+  - name: Mazulco
+    slug: null
+  - name: Dancæstral
+    slug: null
+- name: Marco Soggiu
+  id: discogs:6207891
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Stigmatized
+    slug: null
+- name: Michele
+  id: discogs:6207892
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Ubiquity
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Il+Mare+di+Ross
+- label: Discogs
+  url: https://www.discogs.com/artist/4200907-Il-Mare-di-Ross
+- label: Bandcamp
+  url: https://ilmarediross.bandcamp.com

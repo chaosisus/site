@@ -1,0 +1,88 @@
+name: day's eye
+slug: day-s-eye
+aka:
+- Day’s Eye
+genres:
+- screamo
+tags:
+- emo
+country: null
+country_code: null
+city: null
+region: null
+geo: null
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: MARGARET (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0009084852_10.jpg
+  width: 523
+  height: 557
+  page: https://dayseye.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dayseye.bandcamp.com
+releases:
+- title: MARGARET
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0603743772_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adabana.bandcamp.com/album/margaret-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4082438721
+      track: 1527675844
+  source: https://adabana.bandcamp.com/album/margaret-ep
+  with_links: []
+live: []
+members:
+- name: Ayumi Miura
+  id: discogs:9529747
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Hiroshi Sogabe
+  id: discogs:9529750
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Masashi Nakamura
+  id: discogs:9529753
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Sou Shinohara
+  id: discogs:13442041
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Rapunzel
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Day's+eye
+- label: Discogs
+  url: https://www.discogs.com/artist/6347930-Days-Eye
+- label: Bandcamp
+  url: https://dayseye.bandcamp.com

@@ -1,0 +1,72 @@
+name: red mage
+slug: red-mage
+aka:
+- Red Mage
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://redmage2.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Cunnalhum
+  cover:
+    url: https://f4.bcbits.com/img/a2951436296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://redmage2.bandcamp.com/album/cunnalhum-red-mage
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3683038115
+      track: 1473383927
+  source: https://redmage2.bandcamp.com/album/cunnalhum-red-mage
+  with_links:
+  - name: Cunnalhum
+    slug: null
+- title: someday not yet somewhere so far away
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1662316644_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://redmage2.bandcamp.com/album/someday-not-yet-somewhere-so-far-away
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3616357877
+      track: 2810224332
+  source: https://redmage2.bandcamp.com/album/someday-not-yet-somewhere-so-far-away
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Red+Mage
+- label: Bandcamp
+  url: https://redmage2.bandcamp.com

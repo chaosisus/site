@@ -1,0 +1,153 @@
+name: Van Johnson
+slug: van-johnson
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Ottawa
+region: Ontario
+geo:
+  lat: 45.4112
+  lon: -75.6981
+formed: 2002
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: S/T (2005)'
+periods: null
+description: Canadian Hardcore/Screamo band from Ottawa formed in 2002.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1376992-Van-Johnson
+photo:
+  url: https://i.discogs.com/XzKBOO5_QDSbGzOXfgqctkpsGlbATMaWcB-AyS5JsXo/rs:fit/g:sm/q:90/h:387/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNzY5/OTItMTI4ODg1NTUy/My5qcGVn.jpeg
+  width: 600
+  height: 387
+  page: https://www.discogs.com/artist/1376992-Van-Johnson
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1376992-Van-Johnson
+releases:
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Kaospilot
+  cover:
+    url: https://i.discogs.com/nUvmGza1Zv3CfHWAuQEtk1Tu1IXnSUdvZtR1GTqeY8k/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjYx/NjgtMTQxOTA5MDI4/NC02OTc1LmpwZWc.jpeg
+    width: 597
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=O54gKTPVUH8
+    platform: youtube
+    embed:
+      type: youtube
+      video: O54gKTPVUH8
+  source: https://www.discogs.com/master/202208-Van-Johnson-Kaospilot-Split-7
+  with_links:
+  - name: Kaospilot
+    slug: kaospilot
+- title: S/T
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0686249691_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://exoticfever.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2265636304
+      track: 1427158106
+  source: https://exoticfever.bandcamp.com/album/s-t
+  with_links: []
+live:
+- title: Van Johnson (July 9, 2004)
+  url: https://www.youtube.com/watch?v=d3T9v63LQwk
+  channel: nevermorefilmworks
+  kind: full_set
+  year: 2004
+  seconds: 1441
+  views: 235
+  embed:
+    type: youtube
+    video: d3T9v63LQwk
+- title: Van Johnson (August 12, 2005)
+  url: https://www.youtube.com/watch?v=DSjrd90-A7M
+  channel: nevermorefilmworks
+  kind: full_set
+  year: 2005
+  seconds: 1155
+  views: 180
+  embed:
+    type: youtube
+    video: DSjrd90-A7M
+- title: Van Johnson Live in Renner, South Dakota June 25th 2004
+  url: https://www.youtube.com/watch?v=ScjvAYfBFLc
+  channel: Dead Format
+  kind: full_set
+  year: 2004
+  seconds: 1144
+  views: 500
+  embed:
+    type: youtube
+    video: ScjvAYfBFLc
+members:
+- name: Dave Secretary
+  id: discogs:1600359
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Big Dick
+    slug: null
+  - name: Warp Lines
+    slug: null
+  - name: Shatnr
+    slug: null
+- name: Andru Butko
+  id: discogs:1600360
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Nick DiGaetano
+  id: discogs:1702660
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Steve Lam
+  id: discogs:1702661
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Bill Greene
+  id: discogs:1702665
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Mike Laderoute
+  id: discogs:8342292
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Robot Kill City
+    slug: null
+  - name: Shatnr
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1376992-Van-Johnson

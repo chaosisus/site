@@ -1,0 +1,143 @@
+name: SL-27
+slug: sl-27
+aka:
+- Sl-27
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Belgium
+country_code: BE
+city: Mol
+region: Flanders
+geo:
+  lat: 51.1919
+  lon: 5.1166
+formed: 2000
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2007
+description: SL-27 was a four-piece screamo-hardcore band from Mol, Belgium. They formed sometime in 2000, and were active until at least 2007.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1847931-SL-27
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d1baf6761d164a12893830ae75c26063.jpg
+  width: 500
+  height: 333
+  page: https://www.last.fm/music/Sl-27
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1847931-SL-27
+releases:
+- title: Spettro
+  type: split
+  year: 2000
+  with:
+  - Wasted Land
+  - Le Ceneri
+  - Caligola
+  cover:
+    url: https://i.discogs.com/HjrLECMIVdBDfGiuYxaeaq-a5lee2WykDZ-6J1RTiIQ/rs:fit/g:sm/q:90/h:600/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjQ0/MzQtMTM4MDMxNjU0/Mi01MTk0LmpwZWc.jpeg
+    width: 576
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=xKGheHAp0bc,jC_Z9AJOuA4,GXhTvkBHz3s,NLHJgEtaIig
+    platform: youtube
+    embed:
+      type: youtube
+      video: xKGheHAp0bc
+      videos:
+      - xKGheHAp0bc
+      - jC_Z9AJOuA4
+      - GXhTvkBHz3s
+      - NLHJgEtaIig
+  source: https://www.discogs.com/release/3224434-SL-27-Wasted-Land-Le-Ceneri-Caligola-3-Spettro
+  with_links:
+  - name: Wasted Land
+    slug: null
+  - name: Le Ceneri
+    slug: null
+  - name: Caligola
+    slug: null
+- title: It Hits You When You Least Expect It!
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/mshcPR44tp9LpH5dpYBgHJx3M134P4iWw7K3Jyx-MFA/rs:fit/g:sm/q:90/h:600/w:382/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTEx/NzQtMTY4NDAyMzE2/Ny04MDMyLmpwZWc.jpeg
+    width: 382
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/3011174-SL-27-It-Hits-You-When-You-Least-Expect-It
+  with_links: []
+- title: S/t
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3079063287_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mashnote.bandcamp.com/album/sl-27-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3748713723
+      track: 3168401067
+  source: https://mashnote.bandcamp.com/album/sl-27-s-t
+  with_links: []
+live: []
+members:
+- name: Jim Faes
+  id: discogs:1545493
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cornucopia
+    slug: null
+  - name: Spasshaas
+    slug: null
+  - name: Nervous Mothers
+    slug: null
+- name: Stig Koppen
+  id: discogs:1900163
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Kingterror
+    slug: null
+  - name: Wasted Land
+    slug: null
+  - name: Days Of Desolation
+    slug: null
+- name: Jeroen Dierckx
+  id: discogs:1900165
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ivo Rensen
+  id: discogs:2346080
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sl-27
+- label: Discogs
+  url: https://www.discogs.com/artist/1847931-SL-27

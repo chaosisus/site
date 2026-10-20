@@ -1,0 +1,149 @@
+name: Relics
+slug: relics
+aka:
+- relics
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Pennsylvania
+geo: null
+formed: 2005
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2010
+description: A hardcore band from Staten Island, NY.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Relics/+wiki
+photo:
+  url: https://i.discogs.com/i-oBQparDEVFN8NqaPOe8LvpqrUiMavRofRz8FM6Oqo/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0MDMx/MjUtMTM1NjkzMjEx/MC01NjAwLmpwZWc.jpeg
+  width: 600
+  height: 450
+  page: https://www.discogs.com/artist/1403125-Relics-2
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://relicsband.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Furnace
+  cover:
+    url: https://f4.bcbits.com/img/a1757350836_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://furnace.bandcamp.com/album/split-7-w-relics
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2164490511
+      track: 1613014248
+  source: https://www.discogs.com/master/506201-Relics-2-Furnace-4-Relics-Furnace
+  with_links:
+  - name: Furnace
+    slug: null
+- title: We Owe Ourselves This
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/465NEPlJHtO_nysdP1YmCTF6UBX0efaTxHEqiJTIVJs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzk4/MTgtMTMwNTM5MDE5/MC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=AZWg51kxYkY
+    platform: youtube
+    embed:
+      type: youtube
+      video: AZWg51kxYkY
+  source: https://www.discogs.com/master/616660-Relics-2-We-Owe-Ourselves-This
+  with_links: []
+live: []
+members:
+- name: Matt Swift
+  id: discogs:1492461
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Vaccine
+    slug: null
+  - name: Mean Man's Dream
+    slug: null
+  - name: The Living City
+    slug: null
+  - name: Corrode
+    slug: null
+- name: Michael Iampietro
+  id: discogs:2272374
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Sobriety High
+    slug: null
+  - name: Gift Horse
+    slug: null
+  - name: Garbage Time
+    slug: null
+  - name: Edge Wave
+    slug: null
+- name: Therrien Dolby
+  id: discogs:2272375
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Wasteland
+    slug: null
+  - name: Won't Belong
+    slug: null
+  - name: Mean Man's Dream
+    slug: null
+  - name: blamethevictim
+    slug: null
+- name: Meghan Minior
+  id: discogs:1332033
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: Foreign Objects
+    slug: null
+  - name: Death Evocation
+    slug: null
+  - name: Won't Belong
+    slug: null
+  - name: Siamese Twins
+    slug: null
+  - name: Longings
+    slug: null
+  - name: Succumb
+    slug: null
+  - name: Corrode
+    slug: null
+  - name: Intellectual Properties
+    slug: null
+connected:
+- name: Ampere
+  slug: ampere
+  via:
+  - Meghan Minior
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1403125-Relics-2
+- label: Bandcamp
+  url: https://relicsband.bandcamp.com

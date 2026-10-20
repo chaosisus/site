@@ -1,0 +1,99 @@
+name: Dooie Mus
+slug: dooie-mus
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+- post-rock
+country: Netherlands
+country_code: NL
+city: Haarlem
+region: null
+geo:
+  lat: 52.3808
+  lon: 4.6368
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2016
+  - null
+description: Dooie Mus is a two piece screamo band from Haarlem the Netherlands.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Dooie+Mus/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0010991211_10.jpg
+  width: 525
+  height: 350
+  page: https://dooiemus.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dooiemus.bandcamp.com
+releases:
+- title: Dooie Mus
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3151158540_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dooiemus.bandcamp.com/album/dooie-mus
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4245935329
+      track: 3332420906
+  source: https://dooiemus.bandcamp.com/album/dooie-mus
+  with_links: []
+- title: Dooie Mus II
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4202099263_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dooiemus.bandcamp.com/album/dooie-mus-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2768110114
+      track: 352840438
+  source: https://dooiemus.bandcamp.com/album/dooie-mus-ii
+  with_links: []
+- title: Dooie Mus III
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2188409470_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dooiemus.bandcamp.com/album/dooie-mus-iii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2763067723
+      track: 2952913381
+  source: https://dooiemus.bandcamp.com/album/dooie-mus-iii
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ccefb9f6-8800-4317-a2a5-6f542ab3c3d6
+- label: Last.fm
+  url: https://www.last.fm/music/Dooie+Mus
+- label: Bandcamp
+  url: https://dooiemus.bandcamp.com

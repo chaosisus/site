@@ -1,0 +1,118 @@
+name: Ding Dong Dead
+slug: ding-dong-dead
+aka:
+- ding dong dead
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2009)'
+periods: null
+description: A screamo band from Germany that as of 2010 have changed their sound and are now known as Lentic Waters.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ding+Dong+Dead/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/201dc5bb4c194f8e826f5a1bbb4ff48c.jpg
+  width: 712
+  height: 474
+  page: https://www.last.fm/music/Ding+Dong+Dead
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1625481-Ding-Dong-Dead
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Moby Dick
+  cover:
+    url: https://i.discogs.com/R0FQp3wgZkWNIsl0z2Oz2PK2NiqCeUCH6u1H1aceFII/rs:fit/g:sm/q:90/h:522/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTM3/NDk2LTE3NDcwNTgx/NjItOTQ1My5qcGVn.jpeg
+    width: 600
+    height: 522
+  listen:
+    url: https://www.youtube.com/watch?v=bPKiwml0Prg
+    platform: youtube
+    embed:
+      type: youtube
+      video: bPKiwml0Prg
+  source: https://www.discogs.com/release/33137496-Ding-Dong-Dead-Moby-Dick-29-Ding-Dong-Dead-Moby-Dick
+  with_links:
+  - name: Moby Dick
+    slug: null
+- title: nie wieder morgen!
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2148843683_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trvsrecords.bandcamp.com/album/nie-wieder-morgen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 21102509
+      track: 1364178730
+  source: https://trvsrecords.bandcamp.com/album/nie-wieder-morgen
+  with_links: []
+live: []
+members:
+- name: Jojo
+  id: discogs:1735833
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: Lentic Waters
+    slug: lentic-waters
+- name: Björn Rave
+  id: discogs:1649108
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Resurrectionists
+    slug: resurrectionists
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+  - name: Houses In Texas
+    slug: null
+  - name: Extreme Disgorge
+    slug: null
+  - name: Why We Joined Death
+    slug: null
+connected:
+- name: Resurrectionists
+  slug: resurrectionists
+  via:
+  - Björn Rave
+  - Jojo
+- name: Lentic Waters
+  slug: lentic-waters
+  via:
+  - Jojo
+- name: The Apoplexy Twist Orchestra
+  slug: the-apoplexy-twist-orchestra
+  via:
+  - Björn Rave
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ding+Dong+Dead
+- label: Discogs
+  url: https://www.discogs.com/artist/1625481-Ding-Dong-Dead

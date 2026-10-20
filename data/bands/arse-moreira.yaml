@@ -1,0 +1,136 @@
+name: arse moreira
+slug: arse-moreira
+aka:
+- Arse Moreira
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Mexico
+country_code: MX
+city: Mexico City
+region: null
+geo:
+  lat: 19.4285
+  lon: -99.1277
+formed: 2007
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2010)'
+periods: null
+description: Arse Moreira was an emo violence band from Mexico City, characterised by heavy start-stop dynamics and technical and experimental instrumentation.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/arse+moreira/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4fec1071e6aa4ee7bdd34b9d3fe9f490.jpg
+  width: 576
+  height: 432
+  page: https://www.last.fm/music/arse+moreira
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1625486-Arse-Moreira
+releases:
+- title: Misspellings
+  type: split
+  year: 2007
+  with:
+  - Kidcrash
+  cover:
+    url: https://i.discogs.com/C3l940xhoK5Rm8QiqY7UEF_vk0_MuWPohPRe2EKpfTk/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY5/OTQtMTU5MTMxMTAx/OC01MjU1LmpwZWc.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=W38rGUVlaLk
+    platform: youtube
+    embed:
+      type: youtube
+      video: W38rGUVlaLk
+  source: https://www.discogs.com/release/3176994-Arse-Moreira-Kidcrash-Misspellings
+  with_links:
+  - name: Kidcrash
+    slug: kidcrash
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Beneath Low Flying Planes
+  cover:
+    url: https://i.discogs.com/tkRgwmXaOx7702RfWhPjC4K7abOlM9AllKC03EdmTpI/rs:fit/g:sm/q:90/h:217/w:217/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDA1/NDMtMTMzODQ4MTI1/Mi05Njc2LmpwZWc.jpeg
+    width: 217
+    height: 217
+  listen:
+    url: https://www.youtube.com/watch?v=OBp_jeknx1U
+    platform: youtube
+    embed:
+      type: youtube
+      video: OBp_jeknx1U
+  source: https://www.discogs.com/release/3640543-Arse-Moreira-Beneath-Low-Flying-Planes-Arse-Moreira-Beneath-Low-Flying-Planes
+  with_links:
+  - name: Beneath Low Flying Planes
+    slug: null
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Resurrectionists
+  cover:
+    url: https://i.discogs.com/GHDAsYegW4L5ROpPV5RPrGn3Sev3bJQoayrWUqTFOww/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzE3/ODktMTcyNTMwNzU1/MC01NDk0LmpwZWc.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=MsL1FtvoL04
+    platform: youtube
+    embed:
+      type: youtube
+      video: MsL1FtvoL04
+  source: https://www.discogs.com/master/1388804-Resurrectionists-Arse-Moreira-Resurrectionists-Arse-Moreira
+  with_links:
+  - name: Resurrectionists
+    slug: resurrectionists
+live:
+- title: Arse Moreira live @ Puebla 11 de Agosto, 2007
+  url: https://www.youtube.com/watch?v=Jw6XYog0Dzs
+  channel: Infinite Machine
+  kind: full_set
+  year: 2007
+  seconds: 825
+  views: 1221
+  embed:
+    type: youtube
+    video: Jw6XYog0Dzs
+members:
+- name: Carlos Juarez
+  id: discogs:2307920
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Te Lloraría Un Puto Río
+    slug: te-lloraria-un-puto-rio
+- name: Javier Estrada
+  id: discogs:4683660
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Rodrigo Desentis
+  id: discogs:4683664
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Te Lloraría Un Puto Río
+  slug: te-lloraria-un-puto-rio
+  via:
+  - Carlos Juarez
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/arse+moreira
+- label: Discogs
+  url: https://www.discogs.com/artist/1625486-Arse-Moreira

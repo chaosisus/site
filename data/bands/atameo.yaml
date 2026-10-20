@@ -1,0 +1,144 @@
+name: Atameo
+slug: atameo
+aka:
+- ATAMEO
+- atameo
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Israel
+country_code: IL
+city: null
+region: null
+geo: null
+formed: 2018
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: LACK (2023)'
+periods: null
+description: emoviolence/screamo from israel. their debut album 'it sure is sad to hope for the best while expecting the worst' was released in february of 2022.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/atameo/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d6efe261c0b583a763f7244bd965a1f6.jpg
+  width: 1440
+  height: 1440
+  page: https://www.last.fm/music/atameo/+images/d6efe261c0b583a763f7244bd965a1f6
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://atameo.bandcamp.com
+releases:
+- title: it sure is sad to hope for the best while expecting the worst
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1624051803_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/it-sure-is-sad-to-hope-for-the-best-while-expecting-the-worst
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3236441808
+      track: 1480400158
+  source: https://zegemabeachrecords.bandcamp.com/album/it-sure-is-sad-to-hope-for-the-best-while-expecting-the-worst
+  with_links: []
+- title: LACK
+  type: split
+  year: 2023
+  with:
+  - Letterbombs
+  - Coma Regalia
+  - Keratin
+  cover:
+    url: https://f4.bcbits.com/img/a0011110922_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/lack
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2753484206
+      track: 1480058412
+  source: https://middlemanrecords.bandcamp.com/album/lack
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Keratin
+    slug: keratin
+live:
+- title: Atameo - Live at Guitar Loft 31/3/22
+  url: https://www.youtube.com/watch?v=WNIO558LqNY
+  channel: BeeranProductions
+  kind: full_set
+  year: 2022
+  seconds: 1490
+  views: 794
+  embed:
+    type: youtube
+    video: WNIO558LqNY
+- title: atameo - Full Live Show at Zimmer, TLV 30.01.20
+  url: https://www.youtube.com/watch?v=q1frD2LZyY4
+  channel: atameo
+  kind: full_set
+  year: 2020
+  seconds: 1601
+  views: 767
+  embed:
+    type: youtube
+    video: q1frD2LZyY4
+- title: Atameo (live in Leipzig 2025)
+  url: https://www.youtube.com/watch?v=4baFoAtHIng
+  channel: Aclys
+  kind: full_set
+  year: 2025
+  seconds: 1777
+  views: 200
+  embed:
+    type: youtube
+    video: 4baFoAtHIng
+members:
+- name: Ziv
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Tzahi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ori
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Itay
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/91b4d92f-7132-412c-8daf-13894c0d624e
+- label: Last.fm
+  url: https://www.last.fm/music/atameo
+- label: Discogs
+  url: https://www.discogs.com/artist/10616338-Atameo
+- label: Bandcamp
+  url: https://atameo.bandcamp.com

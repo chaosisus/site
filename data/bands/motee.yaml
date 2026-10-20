@@ -1,0 +1,52 @@
+name: MOTEE
+slug: motee
+aka:
+- motée
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo:
+  lat: 44.98
+  lon: -93.2638
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://moteeband.bandcamp.com
+releases:
+- title: '...with time'
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0314750305_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moteeband.bandcamp.com/album/with-time
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2588388563
+      track: 3855439023
+  source: https://moteeband.bandcamp.com/album/with-time
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Motee
+- label: Bandcamp
+  url: https://moteeband.bandcamp.com

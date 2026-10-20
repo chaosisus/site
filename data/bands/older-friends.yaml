@@ -1,0 +1,133 @@
+name: Older Friends
+slug: older-friends
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo, Screamo Pop band from Berlin, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17483947-Older-Friends
+photo:
+  url: https://f4.bcbits.com/img/0036937571_10.jpg
+  width: 1200
+  height: 921
+  page: https://olderfriends.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://olderfriends.bandcamp.com
+releases:
+- title: Cramo
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0077743281_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://olderfriends.bandcamp.com/album/cramo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3543376069
+      track: 1231743440
+  source: https://olderfriends.bandcamp.com/album/cramo
+  with_links: []
+- title: No Drum Policy
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2168400134_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erichfriedrecords.bandcamp.com/album/no-drum-policy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1474253218
+      track: 3865953104
+  source: https://erichfriedrecords.bandcamp.com/album/no-drum-policy
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Deshielo
+  cover:
+    url: https://f4.bcbits.com/img/a3417313575_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://olderfriends.bandcamp.com/album/split-ep-deshielo-older-friends
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3169422310
+      track: 4265140292
+  source: https://olderfriends.bandcamp.com/album/split-ep-deshielo-older-friends
+  with_links:
+  - name: Deshielo
+    slug: deshielo
+live:
+- title: Older Friends - Bethaniendamm, Berlin (28.04.2023)
+  url: https://www.youtube.com/watch?v=iAbTHfMwtSo
+  channel: Phrenokomion
+  kind: full_set
+  year: 2023
+  seconds: 837
+  views: 527
+  embed:
+    type: youtube
+    video: iAbTHfMwtSo
+members:
+- name: Cabs
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  - keyboards
+  years: null
+  also: []
+- name: Bolko
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: David
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Older+Friends
+- label: Discogs
+  url: https://www.discogs.com/artist/17483947-Older-Friends
+- label: Bandcamp
+  url: https://olderfriends.bandcamp.com

@@ -1,0 +1,183 @@
+name: Roman Candle
+slug: roman-candle
+aka:
+- ROMAN CANDLE
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Las Vegas
+region: Nevada
+geo:
+  lat: 36.175
+  lon: -115.1372
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: UNADULTERATED (2026)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/i4PiMv2Tknzv0IYV8teKb3UuGN9vV7UxrplsKqSIhWI/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNzg4/MjQ3LTE3NzA0MTg2/NjgtMTY0Ni5qcGVn.jpeg
+  width: 600
+  height: 400
+  page: https://www.discogs.com/artist/13788247-Roman-Candle-5
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://romancandlex.bandcamp.com
+releases:
+- title: Discount Fireworks
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0520555812_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://romancandlex.bandcamp.com/album/discount-fireworks
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3039781884
+      track: 118648217
+  source: https://romancandlex.bandcamp.com/album/discount-fireworks
+  with_links: []
+- title: UNADULTERATED
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/346d98c7-1cdd-4c3c-8680-2652bc056bb5/44952485178-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_lANRdwNXcaut9TNEPHcRhwlkMEF6yAME4
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_lANRdwNXcaut9TNEPHcRhwlkMEF6yAME4
+  source: https://musicbrainz.org/release-group/67dab2c4-094a-47ed-ba8c-a8132f3cf3e1
+  with_links: []
+live:
+- title: '[hate5six] Roman Candle - November 10, 2023'
+  url: https://www.youtube.com/watch?v=xRtJI_8k-Mk
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1163
+  views: 12351
+  embed:
+    type: youtube
+    video: xRtJI_8k-Mk
+- title: (197 Media) Roman Candle - 04/27/2023
+  url: https://www.youtube.com/watch?v=CkML2lngxVI
+  channel: 197 Media
+  kind: full_set
+  year: 2023
+  seconds: 1169
+  views: 9880
+  embed:
+    type: youtube
+    video: CkML2lngxVI
+- title: (197 Media) Roman Candle - Live at For the Children 2023
+  url: https://www.youtube.com/watch?v=1vhDkcEmHLQ
+  channel: 197 Media
+  kind: full_set
+  year: 2023
+  seconds: 1159
+  views: 8241
+  embed:
+    type: youtube
+    video: 1vhDkcEmHLQ
+- title: Roman Candle | Live at Reggies 5.16.26
+  url: https://www.youtube.com/watch?v=OgbPrBpsXjs
+  channel: Reggies Chicago
+  kind: full_set
+  year: 2026
+  seconds: 1273
+  views: 621
+  embed:
+    type: youtube
+    video: OgbPrBpsXjs
+- title: Roman Candle 04/14/23 (Live at the American Legion Post 8, Las Vegas, NV)
+  url: https://www.youtube.com/watch?v=57K73F4aBac
+  channel: Lil Gabe Media
+  kind: full_set
+  year: 2023
+  seconds: 1262
+  views: 1227
+  embed:
+    type: youtube
+    video: 57K73F4aBac
+- title: Roman Candle Full Set Live at Cobra Lounge Chicago 11.17.23 | Death in the Midwest
+  url: https://www.youtube.com/watch?v=CRqqb-KDie4
+  channel: Death in the Midwest
+  kind: full_set
+  year: 2023
+  seconds: 1115
+  views: 1049
+  embed:
+    type: youtube
+    video: CRqqb-KDie4
+members:
+- name: Piper Ferrari
+  id: discogs:11730785
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jonas Vece
+  id: discogs:5821144
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alex Dupuis
+  id: discogs:17553384
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Sergio Lopez
+  id: discogs:17553387
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Echoes of Amara
+    slug: echoes-of-amara
+- name: Nico Borgia
+  id: discogs:13839802
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Bryson Drace
+  id: discogs:13839805
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Echoes of Amara
+  slug: echoes-of-amara
+  via:
+  - Sergio Lopez
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8ee7e176-3431-4cc1-94a0-bc0143aca773
+- label: Discogs
+  url: https://www.discogs.com/artist/13788247-Roman-Candle-5
+- label: Bandcamp
+  url: https://romancandlex.bandcamp.com

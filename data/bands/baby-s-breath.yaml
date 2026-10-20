@@ -1,0 +1,83 @@
+name: Baby's Breath
+slug: baby-s-breath
+aka:
+- Baby’s Breath
+- baby's breath
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Providence
+region: Rhode Island
+geo:
+  lat: 41.824
+  lon: -71.4128
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Baby's Breath is a screamo band from Providence, Rhode Island. They were formed in 2024.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/baby%27s+breath/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5611433d35dab500dd0fbf645f6d564e.jpg
+  width: 790
+  height: 533
+  page: https://www.last.fm/music/baby%27s+breath
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://babysbreath.bandcamp.com
+releases:
+- title: Tough Cookie
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1454255650_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://babysbreath.bandcamp.com/album/tough-cookie
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2461888420
+      track: 372114823
+  source: https://babysbreath.bandcamp.com/album/tough-cookie
+  with_links: []
+live:
+- title: Babys Breath live at Arts Collaborative Medford, MA 3/28/25
+  url: https://www.youtube.com/watch?v=laeZpaFukz8
+  channel: BadDogVideoMagazine
+  kind: full_set
+  year: 2025
+  seconds: 964
+  views: 210
+  embed:
+    type: youtube
+    video: laeZpaFukz8
+- title: Baby's Breath *FIRST SHOW* live at The Styx 2024
+  url: https://www.youtube.com/watch?v=n6uqmsmm3NM
+  channel: DONGLEBANQUET.MP4
+  kind: full_set
+  year: 2024
+  seconds: 1038
+  views: 272
+  embed:
+    type: youtube
+    video: n6uqmsmm3NM
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/baby%27s+breath
+- label: Bandcamp
+  url: https://babysbreath.bandcamp.com

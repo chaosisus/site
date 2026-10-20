@@ -1,0 +1,252 @@
+name: Sano Ex Machina
+slug: sano-ex-machina
+aka:
+- SANO EX MACHINA
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Osaka
+region: null
+geo:
+  lat: 34.6938
+  lon: 135.5011
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2022)'
+periods: null
+description: european-style emoviolence from Osaka, Japan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/SANO+EX+MACHINA/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0026179945_10.jpg
+  width: 1200
+  height: 900
+  page: https://sanoexmachina.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sanoexmachina.bandcamp.com
+releases:
+- title: Enri
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2344848580_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youdeservehell.bandcamp.com/album/enri
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2177349084
+      track: 3063729274
+  source: https://youdeservehell.bandcamp.com/album/enri
+  with_links: []
+- title: Hello
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2394946532_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/hello-2020
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3291420011
+      track: 2437105650
+  source: https://musicbrainz.org/release-group/066eb110-ee85-4140-9308-4aed55ea9433
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - I Have Feelings
+  - Spain
+  cover:
+    url: https://f4.bcbits.com/img/a2750689394_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/split-w-i-have-feelings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2869972432
+      track: 1900732370
+  source: https://sanoexmachina.bandcamp.com/album/split-w-i-have-feelings
+  with_links:
+  - name: I Have Feelings
+    slug: i-have-feelings
+  - name: Spain
+    slug: spain
+- title: Imperial Ceremony For The Propitiation
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0650599222_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/imperial-ceremony-for-the-propitiation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2496123686
+      track: 3461782748
+  source: https://sanoexmachina.bandcamp.com/album/imperial-ceremony-for-the-propitiation
+  with_links: []
+- title: Rain
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2653932386_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/rain-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 931398659
+      track: 797884374
+  source: https://www.discogs.com/release/16686522-Sano-Ex-Machina-Rain-EP
+  with_links: []
+- title: Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/f6d90664-c9fc-4f60-b328-abd1068086a2/45720995674-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=pxZrxkh9iSs
+    platform: youtube
+    embed:
+      type: youtube
+      video: pxZrxkh9iSs
+  source: https://musicbrainz.org/release-group/eed93171-62db-4490-a23f-306575eb61f8
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - mis sueños son de tu adiós
+  cover:
+    url: https://f4.bcbits.com/img/a2153911531_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/split-w-mis-sue-os-son-de-tu-adi-s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 265192663
+      track: 705788578
+  source: https://sanoexmachina.bandcamp.com/album/split-w-mis-sue-os-son-de-tu-adi-s
+  with_links:
+  - name: mis sueños son de tu adiós
+    slug: mis-suenos-son-de-tu-adios
+- title: Osaka Emoviolence Generation
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3043035030_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/osaka-emoviolence-generation-3-cd-edition
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3976298999
+      track: 979126925
+  source: https://sanoexmachina.bandcamp.com/album/osaka-emoviolence-generation-3-cd-edition
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Geronimostilton
+  cover:
+    url: https://coverartarchive.org/release/c18671a7-426a-41a0-bde7-bfe2557dc55e/46170202354-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=NlSXsl2QSs8,9wIP8NqDwD4
+    platform: youtube
+    embed:
+      type: youtube
+      video: NlSXsl2QSs8
+      videos:
+      - NlSXsl2QSs8
+      - 9wIP8NqDwD4
+  source: https://www.discogs.com/release/21029113-Sano-Ex-Machina-x-Geronimostilton-Split
+  with_links:
+  - name: Geronimostilton
+    slug: geronimostilton
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - YСПЕХ!
+  cover:
+    url: https://f4.bcbits.com/img/a0873788203_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/split-w-y
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 706154613
+      track: 1937033527
+  source: https://sanoexmachina.bandcamp.com/album/split-w-y
+  with_links:
+  - name: YСПЕХ!
+    slug: null
+- title: the sun over the celestial zenith to decentralize timezone hierarchy
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2452599034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/the-sun-over-the-celestial-zenith-to-decentralize-timezone-hierarchy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3059663375
+      track: 3197961469
+  source: https://sanoexmachina.bandcamp.com/album/the-sun-over-the-celestial-zenith-to-decentralize-timezone-hierarchy
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/eaea9701-9224-4c04-8523-aadfbac62a55
+- label: Last.fm
+  url: https://www.last.fm/music/SANO+EX+MACHINA
+- label: Discogs
+  url: https://www.discogs.com/artist/8273401-Sano-Ex-Machina
+- label: Bandcamp
+  url: https://sanoexmachina.bandcamp.com

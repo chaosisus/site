@@ -1,0 +1,305 @@
+name: mis sueños son de tu adiós
+slug: mis-suenos-son-de-tu-adios
+aka:
+- MIS SUEÑOS DE TU ADIÓS
+- MIS SUEÑOS SON DE TU ADIÓS
+- Mis Sueños Son de Tu Adiós
+- mis sueños son de tu adios
+- mis_sueños_son_de_tu_adiós
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Argentina
+country_code: AR
+city: Viedma
+region: null
+geo:
+  lat: -40.8152
+  lon: -63.0004
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Solo screamo project from Viedma, Argentina.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/mis+sue%C3%B1os+son+de+tu+adi%C3%B3s/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0040618584_10.jpg
+  width: 1200
+  height: 900
+  page: https://mssdta.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mssdta.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - igetbulliedbytheghostinmyattic
+  - mississippi hearts
+  cover:
+    url: https://f4.bcbits.com/img/a2412829934_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hikikomoridiscos.bandcamp.com/album/3-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1988097824
+      track: 174470384
+  source: https://hikikomoridiscos.bandcamp.com/album/3-way-split
+  with_links:
+  - name: igetbulliedbytheghostinmyattic
+    slug: igetbulliedbytheghostinmyattic
+  - name: mississippi hearts
+    slug: null
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - revenate
+  - melabuh kelabu
+  - mirin bide
+  cover:
+    url: https://f4.bcbits.com/img/a1117817423_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mssdta.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3224443009
+      track: 1650229588
+  source: https://mssdta.bandcamp.com/album/4-way-split
+  with_links:
+  - name: revenate
+    slug: revenate
+  - name: melabuh kelabu
+    slug: melabuh-kelabu
+  - name: mirin bide
+    slug: mirin-bide
+- title: páginas_muertas
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://i.discogs.com/RQ-U1T-IqQvCqiFHgmi_I2MdxSvg1mvAzjlCsusqiLk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcz/MDcwLTE2MDI5NTIw/MjktODE2My5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/watch?v=63EIYQGSCaI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 63EIYQGSCaI
+  source: https://www.discogs.com/master/1913265-Mis-Sueños-Son-de-Tu-Adiós-páginas_muertas
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Retratos de heroína
+  cover:
+    url: https://f4.bcbits.com/img/a4149553827_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kanamerecords.bandcamp.com/album/split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3771118149
+      track: 2964334700
+  source: https://kanamerecords.bandcamp.com/album/split-ep
+  with_links:
+  - name: Retratos de heroína
+    slug: retratos-de-heroina
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - The Civil War In France
+  cover:
+    url: https://i.discogs.com/5UFKVUe1WVtbajdGzIa72CXD8kRvSmZJcZy3JMMI3DU/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTc0/OTU0LTE2NDc3NTA4/NjAtMTIwMi5qcGVn.jpeg
+    width: 450
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Nl4FPA6aIWY
+    platform: youtube
+    embed:
+      type: youtube
+      video: Nl4FPA6aIWY
+  source: https://www.discogs.com/release/22574954-Mis-Sueños-Son-de-Tu-AdiósCivil-War-In-France-Mis-Sueños-Son-de-Tu-Adiós-The-Civil-War-In-France
+  with_links:
+  - name: The Civil War In France
+    slug: the-civil-war-in-france
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - geronimostilton
+  - gstilty
+  cover:
+    url: https://f4.bcbits.com/img/a2595753734_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mssdta.bandcamp.com/album/gstilty-mssdta
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2076659806
+      track: 4000289847
+  source: https://mssdta.bandcamp.com/album/gstilty-mssdta
+  with_links:
+  - name: geronimostilton
+    slug: geronimostilton
+  - name: gstilty
+    slug: null
+- title: place twigs on the dead
+  type: split
+  year: 2023
+  with:
+  - 40ft to go
+  cover:
+    url: https://f4.bcbits.com/img/a1756459363_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mssdta.bandcamp.com/album/place-twigs-on-the-dead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1544758336
+      track: 4015041221
+  source: https://mssdta.bandcamp.com/album/place-twigs-on-the-dead
+  with_links:
+  - name: 40ft to go
+    slug: 40ft-to-go
+- title: '2024.25'
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2146996348_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nonadaediciones.bandcamp.com/album/202425
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3420032796
+      track: 3572117641
+  source: https://nonadaediciones.bandcamp.com/album/202425
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - letterstoyou
+  - recuerdo acariciar con miedo las alas de un ave herida
+  cover:
+    url: https://f4.bcbits.com/img/a1626117140_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mssdta.bandcamp.com/album/letterstoyou-mis-sue-os-son-de-tu-adi-s-recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2277311457
+      track: 3286464211
+  source: https://mssdta.bandcamp.com/album/letterstoyou-mis-sue-os-son-de-tu-adi-s-recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  with_links:
+  - name: letterstoyou
+    slug: letterstoyou
+  - name: recuerdo acariciar con miedo las alas de un ave herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+live:
+- title: Mis Sueños Son De Tu Adios (full set) 15/09/2024 en la Casa de Oli
+  url: https://www.youtube.com/watch?v=SNTSURqrJNI
+  channel: Loganeef
+  kind: full_set
+  year: 2024
+  seconds: 1205
+  views: 4978
+  embed:
+    type: youtube
+    video: SNTSURqrJNI
+- title: Mis Sueños Son De Tu adiós (full set) 18/11/2023 en Batacazo Cultural
+  url: https://www.youtube.com/watch?v=J5Kp1NpUDFE
+  channel: Loganeef
+  kind: full_set
+  year: 2023
+  seconds: 1357
+  views: 1932
+  embed:
+    type: youtube
+    video: J5Kp1NpUDFE
+- title: mssdta FULL SET @ la cultura del barrio [31/01/26]
+  url: https://www.youtube.com/watch?v=0Bj6O6aBL5s
+  channel: mis sueños son de tu adiós
+  kind: full_set
+  year: 2026
+  seconds: 1076
+  views: 616
+  embed:
+    type: youtube
+    video: 0Bj6O6aBL5s
+- title: mis sueños son de tu adiós @ club clásico amoral 10.3.24 (FULL SET)
+  url: https://www.youtube.com/watch?v=WE20MSAa6u4
+  channel: marm0ta
+  kind: full_set
+  year: 2024
+  seconds: 1405
+  views: 647
+  embed:
+    type: youtube
+    video: WE20MSAa6u4
+- title: Mis sueños son de tu adiós - MCDLA FEST 23.05.26
+  url: https://www.youtube.com/watch?v=2U-gXPY-5-s
+  channel: Perro Indie
+  kind: full_set
+  year: 2026
+  seconds: 2081
+  views: 406
+  embed:
+    type: youtube
+    video: 2U-gXPY-5-s
+- title: Mis Sueños Son De Tu Adiós - En vivo en Tortuguitas Noise (6/4/2024)
+  url: https://www.youtube.com/watch?v=5V_pnrgXzdk
+  channel: "Violencia Emocional \U0001FAC0"
+  kind: full_set
+  year: 2024
+  seconds: 1814
+  views: 478
+  embed:
+    type: youtube
+    video: 5V_pnrgXzdk
+members:
+- name: Enzo Raffler
+  id: discogs:7170323
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/mis+sue%C3%B1os+son+de+tu+adi%C3%B3s
+- label: Discogs
+  url: https://www.discogs.com/artist/8273402-Mis-Sueños-Son-de-Tu-Adiós
+- label: Bandcamp
+  url: https://mssdta.bandcamp.com

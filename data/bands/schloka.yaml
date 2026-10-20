@@ -1,0 +1,105 @@
+name: Schloka
+slug: schloka
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Varana (2015)'
+periods: null
+description: Malaysian hardcore band from Kuala Lumpur.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3900165-Schloka
+photo: null
+links:
+- label: bandcamp
+  url: https://schloka.bandcamp.com
+releases:
+- title: A Collaboration of Hope
+  type: split
+  year: 2014
+  with:
+  - schloka with angkor wat
+  - viriginia on duty
+  - leon
+  cover:
+    url: https://f4.bcbits.com/img/a2425272302_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://schloka.bandcamp.com/album/a-collaboration-of-hope
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 546505097
+      track: 4137496688
+  source: https://schloka.bandcamp.com/album/a-collaboration-of-hope
+  with_links:
+  - name: schloka with angkor wat
+    slug: null
+  - name: viriginia on duty
+    slug: null
+  - name: leon
+    slug: null
+- title: Varana
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1689459258_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://schloka.bandcamp.com/album/varana
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 517842545
+      track: 1738258782
+  source: https://schloka.bandcamp.com/album/varana
+  with_links: []
+live: []
+members:
+- name: Zul
+  id: discogs:6821424
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Milo Dinosaur
+    slug: null
+- name: Ahmad Falique Najmudin
+  id: discogs:6821425
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Orbit Cinta Benjamin
+    slug: orbit-cinta-benjamin
+  - name: Milo Dinosaur
+    slug: null
+connected:
+- name: Orbit Cinta Benjamin
+  slug: orbit-cinta-benjamin
+  via:
+  - Ahmad Falique Najmudin
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Schloka
+- label: Discogs
+  url: https://www.discogs.com/artist/3900165-Schloka
+- label: Bandcamp
+  url: https://schloka.bandcamp.com

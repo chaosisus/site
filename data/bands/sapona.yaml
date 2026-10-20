@@ -1,0 +1,143 @@
+name: Sapona
+slug: sapona
+aka:
+- SAPONA
+genres:
+- screamo
+tags:
+- emo
+- noise
+country: United States
+country_code: US
+city: null
+region: Michigan
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: jazzy sassy art-punk skramz from Michigan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/SAPONA/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0037394666_10.jpg
+  width: 1200
+  height: 900
+  page: https://sapona.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sapona.bandcamp.com
+releases:
+- title: Is This Your Movie Moment?
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0455456569_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sapona.bandcamp.com/album/is-this-your-movie-moment
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1455801959
+      track: 895598497
+  source: https://sapona.bandcamp.com/album/is-this-your-movie-moment
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Norfair
+  cover:
+    url: https://f4.bcbits.com/img/a3605658078_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sapona.bandcamp.com/album/split-with-norfair
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3045029075
+      track: 2893051475
+  source: https://sapona.bandcamp.com/album/split-with-norfair
+  with_links:
+  - name: Norfair
+    slug: norfair
+- title: Fine Print Saves The Headache
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2492522273_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sapona.bandcamp.com/album/fine-print-saves-the-headache
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3073048749
+      track: 331970449
+  source: https://sapona.bandcamp.com/album/fine-print-saves-the-headache
+  with_links: []
+live:
+- title: '[hate5six] Sapona - February 16, 2022'
+  url: https://www.youtube.com/watch?v=GcZmrnMfME8
+  channel: hate5six
+  kind: full_set
+  year: 2022
+  seconds: 1404
+  views: 2985
+  embed:
+    type: youtube
+    video: GcZmrnMfME8
+members:
+- name: Seth Gorny
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Josiah Gueli
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gavin Gorny
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Trevor Austin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Damian Reagin
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/SAPONA
+- label: Discogs
+  url: https://www.discogs.com/artist/14879130-Sapona
+- label: Bandcamp
+  url: https://sapona.bandcamp.com

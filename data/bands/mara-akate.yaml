@@ -1,0 +1,254 @@
+name: Mara'akate
+slug: mara-akate
+aka:
+- Mara'Akate
+- Mara’akate
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo:
+  lat: 39.7684
+  lon: -86.158
+formed: 1999
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2003
+description: Mara’akate was a screamo hardcore band from Indiana.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mara%27akate/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4469b53b1b87c24268b5d9db5254eae3.jpg
+  width: 960
+  height: 720
+  page: https://www.last.fm/music/Mara%27akate/+images/4469b53b1b87c24268b5d9db5254eae3
+  credit: Last.fm user nafuzzzi
+  license: null
+  reviewed: true
+links:
+- label: official site
+  url: http://maraakate.com/
+- label: bandcamp
+  url: https://music.maraakate.com
+releases:
+- title: 3-7-77
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2544473375_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://music.maraakate.com/album/3-7-77
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2894979955
+      track: 211762065
+  source: https://music.maraakate.com/album/3-7-77
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - Fable
+  cover:
+    url: https://f4.bcbits.com/img/a2109030050_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://music.maraakate.com/album/fable-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1861118883
+      track: 3073627402
+  source: https://music.maraakate.com/album/fable-split
+  with_links:
+  - name: Fable
+    slug: null
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Racebannon
+  cover:
+    url: https://f4.bcbits.com/img/a3186135397_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://music.maraakate.com/album/racebannon-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2566026715
+      track: 1140105784
+  source: https://music.maraakate.com/album/racebannon-split
+  with_links:
+  - name: Racebannon
+    slug: racebannon
+- title: Mara'Akate
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3934013090_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://music.maraakate.com/album/maraakate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3385074523
+      track: 2421478939
+  source: https://music.maraakate.com/album/maraakate
+  with_links: []
+- title: Enemies Of The Sun Tour
+  type: split
+  year: 2003
+  with:
+  - Rep Seki
+  cover:
+    url: https://f4.bcbits.com/img/a3475034853_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://music.maraakate.com/album/rep-seki-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3077549914
+      track: 1335939315
+  source: https://music.maraakate.com/album/rep-seki-split
+  with_links:
+  - name: Rep Seki
+    slug: null
+live: []
+members:
+- name: Antonio Leiriao
+  id: discogs:1522706
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Usurp Synapse
+    slug: usurp-synapse
+  - name: The State Secedes
+    slug: the-state-secedes
+  - name: I Am The Resurrection
+    slug: null
+  - name: Thin Fevers
+    slug: null
+  - name: Fake Piss
+    slug: null
+- name: Ben Traub
+  id: discogs:5466916
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Rooms
+    slug: null
+  - name: Thin Fevers
+    slug: null
+- name: Brian Wyrick
+  id: discogs:1570238
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Usurp Synapse
+    slug: usurp-synapse
+  - name: Thin Fevers
+    slug: null
+  - name: Conjurer
+    slug: null
+  - name: Veilcaste
+    slug: null
+  - name: Sparkle Cat
+    slug: null
+  - name: Idiot
+    slug: null
+- name: Derek Black
+  id: discogs:1491754
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Phoenix Bodies
+    slug: phoenix-bodies
+- name: Joshua Drew
+  id: discogs:1570237
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Colin May
+  id: discogs:1570241
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Phoenix Bodies
+    slug: phoenix-bodies
+  - name: Brighter Arrows
+    slug: null
+  - name: VAC
+    slug: null
+  - name: The Chesterton Hardcore Conspiracy
+    slug: null
+- name: Philip Egierski
+  id: discogs:1570239
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Clinton Tallman
+  id: discogs:1570240
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Phoenix Bodies
+  slug: phoenix-bodies
+  via:
+  - Derek Black
+  - Colin May
+- name: Usurp Synapse
+  slug: usurp-synapse
+  via:
+  - Antonio Leiriao
+  - Brian Wyrick
+- name: The State Secedes
+  slug: the-state-secedes
+  via:
+  - Antonio Leiriao
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/88fcb6c9-fc25-447f-b316-ee4bbc443e66
+- label: Last.fm
+  url: https://www.last.fm/music/Mara%27akate
+- label: Discogs
+  url: https://www.discogs.com/artist/723222-Maraakate
+- label: Bandcamp
+  url: https://music.maraakate.com

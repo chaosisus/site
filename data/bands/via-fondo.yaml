@@ -1,0 +1,123 @@
+name: Via Fondo
+slug: via-fondo
+aka:
+- VIA FONDO
+genres:
+- screamo
+tags: []
+country: Sweden
+country_code: SE
+city: Tierp
+region: null
+geo:
+  lat: 60.3427
+  lon: 17.5181
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Efter, Utan Under (2014)'
+periods: null
+description: Via Fondo is a swedish hardcore/punk/screamo band formed in Tierp early 2010.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Via+Fondo/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0002409610_10.jpg
+  width: 960
+  height: 636
+  page: https://viafondo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://viafondo.bandcamp.com
+releases:
+- title: Via Fondo
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2158366890_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://viafondo.bandcamp.com/album/via-fondo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 790733850
+      track: 2614527060
+  source: https://viafondo.bandcamp.com/album/via-fondo
+  with_links: []
+- title: Efter, Utan Under
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0717572542_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/efter-utan-under
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3706577766
+      track: 906905535
+  source: https://throughloverec.bandcamp.com/album/efter-utan-under
+  with_links: []
+live:
+- title: Via Fondo @ Kafé 44 (2012-07-07)
+  url: https://www.youtube.com/watch?v=cDU9otYmoSs
+  channel: playbacktime
+  kind: full_set
+  year: 2012
+  seconds: 1329
+  views: 673
+  embed:
+    type: youtube
+    video: cDU9otYmoSs
+members:
+- name: elina
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: simon
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: kim
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: gustaa
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: karl n
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: kimu
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Via+Fondo
+- label: Bandcamp
+  url: https://viafondo.bandcamp.com

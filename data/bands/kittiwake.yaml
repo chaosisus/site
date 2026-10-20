@@ -1,0 +1,100 @@
+name: Kittiwake.
+slug: kittiwake
+aka:
+- Kittiwake
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Columbia
+region: South Carolina
+geo:
+  lat: 34.0007
+  lon: -81.0348
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Columbia, South Carolina.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kittiwake./+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bf3a0e6ccb5ccf7b9e4cb61fb2e7212d.jpg
+  width: 666
+  height: 600
+  page: https://www.last.fm/music/Kittiwake.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kittiwakesc.bandcamp.com
+releases:
+- title: Sojourn.
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1833291924_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kittiwakesc.bandcamp.com/album/sojourn
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 746992363
+      track: 3931066607
+  source: https://kittiwakesc.bandcamp.com/album/sojourn
+  with_links: []
+live:
+- title: Kittiwake full set 3/6/26
+  url: https://www.youtube.com/watch?v=2mfI92cKV8Y
+  channel: Kittiwake Band
+  kind: full_set
+  year: 2026
+  seconds: 1108
+  views: 248
+  embed:
+    type: youtube
+    video: 2mfI92cKV8Y
+- title: Kittiwake. 11/21/25 at La Isla Bonita
+  url: https://www.youtube.com/watch?v=6w58AOx4cD4
+  channel: Alcoholics Anonymous
+  kind: full_set
+  year: 2025
+  seconds: 1187
+  views: 200
+  embed:
+    type: youtube
+    video: 6w58AOx4cD4
+- title: Kittiwake live at the Miller Manor
+  url: https://www.youtube.com/watch?v=jEIAfEHnujk
+  channel: coolcat2516
+  kind: full_set
+  year: 2026
+  seconds: 1452
+  views: 151
+  embed:
+    type: youtube
+    video: jEIAfEHnujk
+- title: Kittiwake at the Local 506 7/19/26
+  url: https://www.youtube.com/watch?v=tiTcNTkmTu0
+  channel: Necroprolapse
+  kind: full_set
+  year: 2026
+  seconds: 1477
+  views: 147
+  embed:
+    type: youtube
+    video: tiTcNTkmTu0
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kittiwake.
+- label: Bandcamp
+  url: https://kittiwakesc.bandcamp.com

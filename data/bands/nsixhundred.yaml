@@ -1,0 +1,169 @@
+name: nsixhundred
+slug: nsixhundred
+aka:
+- NSIXHUNDRED
+- Nsixhundred
+genres:
+- emoviolence
+- screamo
+tags:
+- mathy
+- grind
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: whitebelt emoviolence sasscore band from South Central LA.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Nsixhundred/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0039155686_10.jpg
+  width: 1200
+  height: 800
+  page: https://nsixhundred.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nsixhundred.bandcamp.com
+releases:
+- title: and longing for the truth i say...
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/e24db6aa-c720-4b29-b2f0-cd304d23fd87/43406015554-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=dSD-sbrDoAo
+    platform: youtube
+    embed:
+      type: youtube
+      video: dSD-sbrDoAo
+  source: https://musicbrainz.org/release-group/7e27186c-fde0-4613-b693-332eb89ff6ab
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Dance of the Seventh Crow
+  cover:
+    url: https://f4.bcbits.com/img/a2540697319_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nsixhundred.bandcamp.com/album/split-w-dance-of-the-seventh-crow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 91943250
+      track: 2826420949
+  source: https://nsixhundred.bandcamp.com/album/split-w-dance-of-the-seventh-crow
+  with_links:
+  - name: Dance of the Seventh Crow
+    slug: null
+- title: Two Songs
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://i.discogs.com/WMzYG52dAXhNASb9BeP9kRigjKcnkLEjtmj7XDpthlI/rs:fit/g:sm/q:90/h:368/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzc2/MTExLTE3ODU3MDE0/MjktOTc3MC5wbmc.jpeg
+    width: 600
+    height: 368
+  listen: null
+  source: https://www.discogs.com/release/37776111-nsixhundred-Two-Songs
+  with_links: []
+live:
+- title: nsixhundred live at Mathcore Index Fest 2025 (full set)
+  url: https://www.youtube.com/watch?v=jUQ1O3_lxTM
+  channel: Mathcore Index
+  kind: full_set
+  year: 2025
+  seconds: 1017
+  views: 3296
+  embed:
+    type: youtube
+    video: jUQ1O3_lxTM
+- title: nsixhundred live @ purgatory pizza, los angeles ca 12/13/25
+  url: https://www.youtube.com/watch?v=hpzmyH7ctHU
+  channel: todaywescream
+  kind: full_set
+  year: 2025
+  seconds: 1190
+  views: 1486
+  embed:
+    type: youtube
+    video: hpzmyH7ctHU
+- title: nsixhundred - Santa Ana House - 8/18/24 - full live set
+  url: https://www.youtube.com/watch?v=JvJwGC7IYeM
+  channel: bandsmymomfilmed
+  kind: full_set
+  year: 2024
+  seconds: 1341
+  views: 915
+  embed:
+    type: youtube
+    video: JvJwGC7IYeM
+members:
+- name: Sergio aka Gio
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jonah
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sebastian
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: John
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Joe
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Angel
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3ba192fd-92b2-4c6b-be10-ee020cccbb69
+- label: Last.fm
+  url: https://www.last.fm/music/Nsixhundred
+- label: Discogs
+  url: https://www.discogs.com/artist/15109856-nsixhundred
+- label: Bandcamp
+  url: https://nsixhundred.bandcamp.com

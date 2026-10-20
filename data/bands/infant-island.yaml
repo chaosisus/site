@@ -1,0 +1,307 @@
+name: Infant Island
+slug: infant-island
+aka:
+- INFANT ISLAND
+- infant island
+genres:
+- screamo
+tags:
+- blackened
+- post-metal
+- post-hardcore
+country: United States
+country_code: US
+city: Fredericksburg
+region: Virginia
+geo:
+  lat: 38.3032
+  lon: -77.4605
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2016
+  - null
+description: Infant Island is an American blackgaze screamo band formed in Fredericksburg, Virginia in 2016.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Infant_Island
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Infant_Island_at_Saint_Vitus.jpg/1280px-Infant_Island_at_Saint_Vitus.jpg
+  width: 1200
+  height: 800
+  page: https://commons.wikimedia.org/wiki/File:Infant_Island_at_Saint_Vitus.jpg
+  credit: Dan Ozzi
+  license: CC0
+links:
+- label: official site
+  url: https://infantisland.us/
+- label: bandcamp
+  url: https://infantisland.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Maidenhair
+  cover:
+    url: https://coverartarchive.org/release/aac19f0e-7251-49d1-a781-6657dace7e6d/44353916277-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=FUrZ_grk69E
+    platform: youtube
+    embed:
+      type: youtube
+      video: FUrZ_grk69E
+  source: https://www.discogs.com/release/9956410-Infant-Island-Maidenhair-Split
+  with_links:
+  - name: Maidenhair
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - smallhands
+  cover:
+    url: https://f4.bcbits.com/img/a1090884923_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://infantisland.bandcamp.com/album/infant-island-smallhands
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1425929679
+      track: 823518272
+  source: https://infantisland.bandcamp.com/album/infant-island-smallhands
+  with_links:
+  - name: smallhands
+    slug: null
+- title: Infant Island
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3388016376_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lefthandlabel.bandcamp.com/album/lhl006-infant-island-infant-island
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1885731712
+      track: 2651328438
+  source: https://lefthandlabel.bandcamp.com/album/lhl006-infant-island-infant-island
+  with_links: []
+- title: Hymnes Aux Désarrois De La Peau
+  type: split
+  year: 2019
+  with:
+  - Frail Body
+  - Massa Nera
+  - Dianacrawls
+  cover:
+    url: https://f4.bcbits.com/img/a0194916260_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afond-dcale.bandcamp.com/album/afc-17-hymnes-aux-d-sarrois-de-la-peau
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1386893171
+      track: 662475966
+  source: https://afond-dcale.bandcamp.com/album/afc-17-hymnes-aux-d-sarrois-de-la-peau
+  with_links:
+  - name: Frail Body
+    slug: frail-body
+  - name: Massa Nera
+    slug: massa-nera
+  - name: Dianacrawls
+    slug: dianacrawls
+- title: Beneath
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2737023301_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk141-infant-island-beneath-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1187227948
+      track: 1405871040
+  source: https://dogknightsproductions.bandcamp.com/album/dk141-infant-island-beneath-lp
+  with_links: []
+- title: Sepulcher
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1183292080_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://acrobatunstable.bandcamp.com/album/sepulcher
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2743422663
+      track: 250149818
+  source: https://acrobatunstable.bandcamp.com/album/sepulcher
+  with_links: []
+- title: Obsidian Wreath
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2522473379_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://infantisland.bandcamp.com/album/obsidian-wreath
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1184387004
+      track: 1208920935
+  source: https://infantisland.bandcamp.com/album/obsidian-wreath
+  with_links: []
+live:
+- title: Infant Island at Cactus Club 3.24.2022 full set
+  url: https://www.youtube.com/watch?v=3E8OUlmsv0o
+  channel: Peter Murphy
+  kind: full_set
+  year: 2022
+  seconds: 1447
+  views: 1156
+  embed:
+    type: youtube
+    video: 3E8OUlmsv0o
+- title: Infant Island - Charlottesville, VA - 7/30/17
+  url: https://www.youtube.com/watch?v=s5x6ajme4Cc
+  channel: James Rakestraw Jr.
+  kind: full_set
+  year: 2017
+  seconds: 1735
+  views: 1577
+  embed:
+    type: youtube
+    video: s5x6ajme4Cc
+- title: 20250-5.13 Infant Island @ The Hole (Richmond, VA) | [FULL SET]
+  url: https://www.youtube.com/watch?v=LOjrAmzd1hM
+  channel: The iPhone Archivist
+  kind: full_set
+  year: 2025
+  seconds: 1459
+  views: 192
+  embed:
+    type: youtube
+    video: LOjrAmzd1hM
+- title: Infant Island | Full Set | Howdy | Kansas City, Missouri | April 30, 2024
+  url: https://www.youtube.com/watch?v=eMu3BGT9-_s
+  channel: Lord Shaky Cam
+  kind: full_set
+  year: 2024
+  seconds: 1341
+  views: 453
+  embed:
+    type: youtube
+    video: eMu3BGT9-_s
+- title: Infant Island (FULL SET) 10/31/17
+  url: https://www.youtube.com/watch?v=CohzPKaIDBw
+  channel: OneThousandYardStare
+  kind: full_set
+  year: 2017
+  seconds: 1567
+  views: 387
+  embed:
+    type: youtube
+    video: CohzPKaIDBw
+- title: Infant Island (FULL SET) 12/23/16
+  url: https://www.youtube.com/watch?v=GOMpTwa-KGE
+  channel: OneThousandYardStare
+  kind: full_set
+  year: 2016
+  seconds: 1442
+  views: 190
+  embed:
+    type: youtube
+    video: GOMpTwa-KGE
+members:
+- name: Daniel Kost
+  id: discogs:6592539
+  status: current
+  roles:
+  - vocals
+  years: 2016–present
+  also: []
+- name: Alexander Rudenshiold
+  id: discogs:5616937
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2016–present
+  also:
+  - name: Maidenhair
+    slug: null
+  - name: Mattachine
+    slug: null
+- name: Kyle Guerra
+  id: discogs:6592540
+  status: current
+  roles:
+  - bass
+  years: 2016–present
+  also:
+  - name: smallhands
+    slug: null
+- name: Austin O'Rourke
+  id: discogs:5616938
+  status: current
+  roles:
+  - drums
+  years: 2018–present
+  also:
+  - name: smallhands
+    slug: null
+  - name: Mikau
+    slug: null
+  - name: Mattachine
+    slug: null
+- name: Winston Givler
+  id: discogs:6592545
+  status: current
+  roles:
+  - guitar
+  years: 2019–present
+  also:
+  - name: smallhands
+    slug: null
+- name: James Rakestraw
+  id: discogs:6592541
+  status: former
+  roles:
+  - drums
+  years: 2016–2018
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4dd791f1-ba66-4ad2-8ace-352c7c7d989c
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Infant_Island
+- label: Last.fm
+  url: https://www.last.fm/music/Infant+Island
+- label: Discogs
+  url: https://www.discogs.com/artist/5616939-Infant-Island
+- label: Bandcamp
+  url: https://infantisland.bandcamp.com

@@ -1,0 +1,94 @@
+name: Worried.
+slug: worried
+aka:
+- worried
+genres:
+- emoviolence
+- screamo
+tags:
+- grind
+- emo
+country: United States
+country_code: US
+city: Yuma
+region: Arizona
+geo:
+  lat: 32.7253
+  lon: -114.6244
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emotional grindcore from Arizona
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Worried./+wiki
+photo:
+  url: https://f4.bcbits.com/img/0046808149_10.jpg
+  width: 1080
+  height: 740
+  page: https://worriedgrind.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://worriedgrind.bandcamp.com
+releases:
+- title: My Blood Is Your Ink
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://i.discogs.com/PYALQvEPNvXbUafwuyX2NMI-noN5LERNxmGeuODZh40/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODQ5/NzM3LTE3ODM3MjEz/MzYtMTUzNS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_klBdgUS5zEDpYo68E4yI7_Cs02eoZm4gQ
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_klBdgUS5zEDpYo68E4yI7_Cs02eoZm4gQ
+  source: https://www.discogs.com/release/37849737-Worried-2-My-Blood-Is-Your-Ink
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - justletmego
+  cover:
+    url: https://f4.bcbits.com/img/a3241013945_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://worriedgrind.bandcamp.com/album/split-with-justletmego
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3248534360
+      track: 4115500426
+  source: https://worriedgrind.bandcamp.com/album/split-with-justletmego
+  with_links:
+  - name: justletmego
+    slug: null
+- title: With Hate
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://i.discogs.com/nsIwFnNE4NpWklUP7EejQcuK5rZ3H9OW71TnK-YqT40/rs:fit/g:sm/q:90/h:256/w:248/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODQ5/Nzc2LTE3ODM3MjE3/NzEtNzE4NC5wbmc.jpeg
+    width: 248
+    height: 256
+  listen: null
+  source: https://www.discogs.com/release/37849776-Worried-2-With-Hate
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Worried.
+- label: Discogs
+  url: https://www.discogs.com/artist/17941623-Worried-2
+- label: Bandcamp
+  url: https://worriedgrind.bandcamp.com

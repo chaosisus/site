@@ -1,0 +1,183 @@
+name: Eros + Massacre
+slug: eros-massacre
+aka:
+- EROS+MASSACRE
+- Eros & Massacre
+- Eros+Massacre
+genres:
+- screamo
+- emoviolence
+tags:
+- blackened
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: La Agonía Del Eros (2016)'
+periods: null
+description: Eros + Massacre is a band from Madrid that formed in 2012.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Eros+%252B+Massacre/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4700e2eb54f74020b6a9fdd94b9b3533.jpg
+  width: 960
+  height: 618
+  page: https://www.last.fm/music/Eros+%252B+Massacre
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://erosmassacreband.bandcamp.com
+releases:
+- title: Behind the aesthetic form lies the repressed harmony of sensuousness and reason
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2174723588_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erosmassacreband.bandcamp.com/album/behind-the-aesthetic-form-lies-the-repressed-harmony-of-sensuousness-and-reason
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3825785697
+      track: 3885974950
+  source: https://erosmassacreband.bandcamp.com/album/behind-the-aesthetic-form-lies-the-repressed-harmony-of-sensuousness-and-reason
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a3751280456_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erosmassacreband.bandcamp.com/album/eros-massacre-coma-regalia-split-8
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 863963255
+      track: 2229386496
+  source: https://erosmassacreband.bandcamp.com/album/eros-massacre-coma-regalia-split-8
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Tempano
+  cover:
+    url: https://f4.bcbits.com/img/a3314638593_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erosmassacreband.bandcamp.com/album/eros-massacre-tempano-split-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1900561479
+      track: 3577525624
+  source: https://erosmassacreband.bandcamp.com/album/eros-massacre-tempano-split-12
+  with_links:
+  - name: Tempano
+    slug: tempano
+- title: La Agonía Del Eros
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0795821898_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erosmassacreband.bandcamp.com/album/la-agon-a-del-eros
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1682152587
+      track: 999193933
+  source: https://erosmassacreband.bandcamp.com/album/la-agon-a-del-eros
+  with_links: []
+live:
+- title: EROS+MASSACRE (FullSet) @Sant feliu de guixols//mineros tour.
+  url: https://www.youtube.com/watch?v=rEwXy3kZR6o
+  channel: holofernessincabeza
+  kind: full_set
+  year: 2014
+  seconds: 951
+  views: 734
+  embed:
+    type: youtube
+    video: rEwXy3kZR6o
+- title: Eros+Massacre fullset 26/12/13 @A Casa Tomada//A Coruña//Mineros Tour
+  url: https://www.youtube.com/watch?v=RVkCf_ZL3TQ
+  channel: VagrantBlvd
+  kind: full_set
+  year: 2013
+  seconds: 990
+  views: 285
+  embed:
+    type: youtube
+    video: RVkCf_ZL3TQ
+- title: Eros  + Massacre live @atzavara
+  url: https://www.youtube.com/watch?v=uNBcXOIORxI
+  channel: VagrantBlvd
+  kind: full_set
+  year: 2014
+  seconds: 951
+  views: 121
+  embed:
+    type: youtube
+    video: uNBcXOIORxI
+members:
+- name: Juan Herranz
+  id: discogs:4803503
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Lois Anta
+  id: discogs:4803504
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Desidia
+    slug: desidia
+- name: Miguel Pardo
+  id: discogs:4803505
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Crossed
+    slug: crossed
+connected:
+- name: Desidia
+  slug: desidia
+  via:
+  - Lois Anta
+- name: Crossed
+  slug: crossed
+  via:
+  - Miguel Pardo
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Eros+%252B+Massacre
+- label: Discogs
+  url: https://www.discogs.com/artist/4269260-Eros-Massacre
+- label: Bandcamp
+  url: https://erosmassacreband.bandcamp.com

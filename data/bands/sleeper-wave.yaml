@@ -1,0 +1,191 @@
+name: Sleeper Wave
+slug: sleeper-wave
+aka:
+- SLEEPER WAVE
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Massachusetts
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: screamo from MA - joe, evan, and dylan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Sleeper+Wave/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bdde02b83349fc21f44de495e8b542bc.jpg
+  width: 6000
+  height: 4000
+  page: https://www.last.fm/music/Sleeper+Wave
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sleeperwave.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1049862477_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleeperwave.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 460428057
+      track: 811685910
+  source: https://sleeperwave.bandcamp.com/album/s-t
+  with_links: []
+- title: Tour Split
+  type: split
+  year: 2016
+  with:
+  - People's Temple Project
+  cover:
+    url: https://i.discogs.com/rqNPGNR-UWe0ZjZUJIuRr5oMEufqM6mIQL4ZD0nGEvM/rs:fit/g:sm/q:90/h:410/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NTY0/MTgtMTYwMDAyMDAy/OC0xMjQ5LmpwZWc.jpeg
+    width: 600
+    height: 410
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=8R9lY0ZjCZo,tLa2PtVS-kA
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8R9lY0ZjCZo
+      videos:
+      - 8R9lY0ZjCZo
+      - tLa2PtVS-kA
+  source: https://www.discogs.com/release/9956418-Peoples-Temple-Project-Sleeper-Wave-Tour-Split
+  with_links:
+  - name: People's Temple Project
+    slug: people-s-temple-project
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Eight Feet Under
+  cover:
+    url: https://f4.bcbits.com/img/a2778465452_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleeperwave.bandcamp.com/album/eight-feet-under-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2709635988
+      track: 1132813602
+  source: https://sleeperwave.bandcamp.com/album/eight-feet-under-split
+  with_links:
+  - name: Eight Feet Under
+    slug: null
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - People's Temple Project
+  cover:
+    url: https://f4.bcbits.com/img/a1554484481_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/peoples-temple-project-sleeper-wave
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2343973022
+      track: 4265940867
+  source: https://ifbrecords.bandcamp.com/album/peoples-temple-project-sleeper-wave
+  with_links:
+  - name: People's Temple Project
+    slug: people-s-temple-project
+live:
+- title: Sleeper Wave - Where Will We Run To | PNC Live Studio Session
+  url: https://www.youtube.com/watch?v=7PEQYpHHW_M
+  channel: PNC Live Studio
+  kind: session
+  year: 2026
+  seconds: 373
+  views: 319
+  embed:
+    type: youtube
+    video: 7PEQYpHHW_M
+- title: Sleeper Wave live in the PNC Live Studio
+  url: https://www.youtube.com/watch?v=zWPpF5BWNOQ
+  channel: PNC Live Studio
+  kind: full_set
+  year: 2026
+  seconds: 2632
+  views: 308
+  embed:
+    type: youtube
+    video: zWPpF5BWNOQ
+- title: Sleeper Wave live 2/19/16
+  url: https://www.youtube.com/watch?v=pZOnLqtsWvI
+  channel: Messe Jowery
+  kind: full_set
+  year: 2016
+  seconds: 1173
+  views: 501
+  embed:
+    type: youtube
+    video: pZOnLqtsWvI
+- title: Sleeper Wave at Mississippi Pizza (2/15/2026)
+  url: https://www.youtube.com/watch?v=dqdBMESEEgs
+  channel: Sleeper Wave
+  kind: full_set
+  year: 2026
+  seconds: 3120
+  views: 148
+  embed:
+    type: youtube
+    video: dqdBMESEEgs
+- title: Sleeper Wave Live at the Alberta Rose Theatre (5/22/2026)
+  url: https://www.youtube.com/watch?v=XqxsxyEF-2I
+  channel: Sleeper Wave
+  kind: full_set
+  year: 2026
+  seconds: 3010
+  views: 147
+  embed:
+    type: youtube
+    video: XqxsxyEF-2I
+members:
+- name: Dylan Kelly
+  id: discogs:5750687
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Joe Scibelli
+  id: discogs:5913687
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Big Man
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sleeper+Wave
+- label: Discogs
+  url: https://www.discogs.com/artist/4871092-Sleeper-Wave
+- label: Bandcamp
+  url: https://sleeperwave.bandcamp.com

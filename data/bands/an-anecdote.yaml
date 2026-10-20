@@ -1,0 +1,96 @@
+name: An Anecdote
+slug: an-anecdote
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Gothenburg
+region: null
+geo:
+  lat: 57.7072
+  lon: 11.9668
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0005202718_10.jpg
+  width: 960
+  height: 642
+  page: https://ananecdote.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ananecdote.bandcamp.com
+releases:
+- title: S/T
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0863080204_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ananecdote.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 977749346
+      track: 3796144636
+  source: https://ananecdote.bandcamp.com/album/s-t
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - facility
+  cover:
+    url: https://f4.bcbits.com/img/a3565874820_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ananecdote.bandcamp.com/album/an-anecdote-facility-split15
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4230546385
+      track: 3262576685
+  source: https://ananecdote.bandcamp.com/album/an-anecdote-facility-split15
+  with_links:
+  - name: facility
+    slug: null
+- title: EP'15
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4192582273_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ananecdote.bandcamp.com/album/ep15
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3640226577
+      track: 2789428635
+  source: https://ananecdote.bandcamp.com/album/ep15
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/An+Anecdote
+- label: Bandcamp
+  url: https://ananecdote.bandcamp.com

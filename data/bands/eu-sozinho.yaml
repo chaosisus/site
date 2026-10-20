@@ -1,0 +1,71 @@
+name: Eu Sozinho
+slug: eu-sozinho
+aka:
+- Eu sozinho
+genres:
+- screamo
+tags:
+- emo
+country: Brazil
+country_code: BR
+city: Uberlândia
+region: null
+geo:
+  lat: -18.9186
+  lon: -48.2772
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Da falência à barbárie (2017)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://eusozinho.bandcamp.com
+releases:
+- title: Mal Estar
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4178371594_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sharethisbreath.bandcamp.com/album/mal-estar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2187989507
+      track: 2260723884
+  source: https://sharethisbreath.bandcamp.com/album/mal-estar
+  with_links: []
+- title: Da falência à barbárie
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0186192795_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eusozinho.bandcamp.com/album/da-fal-ncia-barb-rie
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 374979292
+      track: 3747802813
+  source: https://eusozinho.bandcamp.com/album/da-fal-ncia-barb-rie
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Eu+Sozinho
+- label: Bandcamp
+  url: https://eusozinho.bandcamp.com

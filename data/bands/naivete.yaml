@@ -1,0 +1,139 @@
+name: Naïveté
+slug: naivete
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Mexico
+country_code: MX
+city: Puebla
+region: null
+geo:
+  lat: 19.0478
+  lon: -98.2072
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2020
+  - null
+description: We're from Puebla, Mexico. We've been playing since 2020.
+description_source:
+  label: Bandcamp
+  url: https://naivetemx.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0023690644_10.jpg
+  width: 800
+  height: 1200
+  page: https://naivetemx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://naivetemx.bandcamp.com
+releases:
+- title: naïveté
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0961541915_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://naivetemx.bandcamp.com/album/na-vet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2804232220
+      track: 2001064431
+  source: https://naivetemx.bandcamp.com/album/na-vet
+  with_links: []
+- title: Arrebato
+  type: split
+  year: 2025
+  with:
+  - Vientre
+  cover:
+    url: https://f4.bcbits.com/img/a3094380425_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://naivetemx.bandcamp.com/album/arrebato-split-w-vientre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2714037816
+      track: 788889660
+  source: https://naivetemx.bandcamp.com/album/arrebato-split-w-vientre
+  with_links:
+  - name: Vientre
+    slug: vientre
+live:
+- title: Naïveté - Noviembre 7, 2021 (Full set)
+  url: https://www.youtube.com/watch?v=X27kID7WRzI
+  channel: nortecircular
+  kind: full_set
+  year: 2021
+  seconds: 2119
+  views: 1849
+  embed:
+    type: youtube
+    video: X27kID7WRzI
+- title: Naïveté on RUIDERO Live Sessions
+  url: https://www.youtube.com/watch?v=Z5pR35A8Cbo
+  channel: AFFO
+  kind: session
+  year: 2023
+  seconds: 1753
+  views: 1057
+  embed:
+    type: youtube
+    video: Z5pR35A8Cbo
+members:
+- name: Antonio Vázquez
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Sergio Vázquez
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Arturo Escoto
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Fernando Obregón
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Joliette
+    slug: joliette
+connected:
+- name: Joliette
+  slug: joliette
+  via:
+  - Fernando Obregón
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Na%C3%AFvet%C3%A9
+- label: Discogs
+  url: https://www.discogs.com/artist/11971586-Naiveté
+- label: Bandcamp
+  url: https://naivetemx.bandcamp.com

@@ -1,0 +1,133 @@
+name: Maths
+slug: maths
+aka: []
+genres:
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: Norwich
+region: Norfolk
+geo:
+  lat: 52.6278
+  lon: 1.2983
+formed: 2006
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2006
+  - null
+description: Maths are a three-piece screamo band from Norwich, Norfolk, England, formed in 2006. Whilst Descent and Ascent (2011) dealt with themes such as adolescence and surviving the negative things that go hand in hand with it, The Fires Courting The Sea peers at life through adult eyes, looking back with nostalgia and the maturity of knowing that those bad parts were important.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Maths/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/43c3de5f80fa4f549ae345d0d09cf4c4.jpg
+  width: 604
+  height: 395
+  page: https://www.last.fm/music/Maths
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://maths.bandcamp.com
+releases:
+- title: Descent
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4002723888_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maths.bandcamp.com/album/descent
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1744715619
+      track: 1506086405
+  source: https://maths.bandcamp.com/album/descent
+  with_links: []
+- title: Ascent
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2089462861_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maths.bandcamp.com/album/ascent
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3358127907
+      track: 709726045
+  source: https://maths.bandcamp.com/album/ascent
+  with_links: []
+- title: My Porthole Sees No Ocean
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2633647684_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maths.bandcamp.com/album/my-porthole-sees-no-ocean
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3584102318
+      track: 1667664472
+  source: https://maths.bandcamp.com/album/my-porthole-sees-no-ocean
+  with_links: []
+- title: The Fires Courting the Sea
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2664936893_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maths.bandcamp.com/album/the-fires-courting-the-sea
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1068640200
+      track: 2465514776
+  source: https://maths.bandcamp.com/album/the-fires-courting-the-sea
+  with_links: []
+live: []
+members:
+- name: Zen Zsigo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Alfie Adams
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Matt
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Cassus
+  slug: cassus
+  via:
+  - Alfie Adams
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Maths
+- label: Bandcamp
+  url: https://maths.bandcamp.com

@@ -1,0 +1,117 @@
+name: Anteater
+slug: anteater
+aka:
+- ANTEATER
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Murder Mystery Tapes (2016)'
+periods: null
+description: Anteater - A Hardcore/Screamo band from Germany which founded in November 2011. They released their first S/T EP in May and are actually touring all-around germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Anteater/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0001608860_10.jpg
+  width: 1200
+  height: 443
+  page: https://anteaterband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://anteaterband.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3324051586_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anteaterband.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1351201925
+      track: 1587362130
+  source: https://anteaterband.bandcamp.com/album/ep
+  with_links: []
+- title: OXYGEN
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3222413939_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anteaterband.bandcamp.com/album/oxygen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1968069458
+      track: 70689650
+  source: https://anteaterband.bandcamp.com/album/oxygen
+  with_links: []
+- title: Murder Mystery Tapes
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0750858455_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://smokescreenteen.bandcamp.com/album/murder-mystery-tapes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1699171952
+      track: 3807781501
+  source: https://smokescreenteen.bandcamp.com/album/murder-mystery-tapes
+  with_links: []
+live:
+- title: Anteater 4 Songs at Juz Coburg
+  url: https://www.youtube.com/watch?v=Y9_35K6xYjg
+  channel: JustusOo
+  kind: full_set
+  year: 2012
+  seconds: 831
+  views: 779
+  embed:
+    type: youtube
+    video: Y9_35K6xYjg
+members:
+- name: Lincoln
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Josh
+  id: null
+  status: current
+  roles:
+  - drums
+  - cello
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://anteaterband.bandcamp.com

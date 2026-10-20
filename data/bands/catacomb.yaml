@@ -1,0 +1,107 @@
+name: Catacomb
+slug: catacomb
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Nashville
+region: Tennessee
+geo:
+  lat: 36.1659
+  lon: -86.7844
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/I6mm9PKf69nbZHOSjS3j4-MhnwqrV_EVo3xUTMyoMT0/rs:fit/g:sm/q:90/h:351/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NDAw/MjMyLTE3NzI1NzMx/NTgtNjU3NS5wbmc.jpeg
+  width: 493
+  height: 351
+  page: https://www.discogs.com/artist/17400232-Catacomb-11
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://catacombtn.bandcamp.com
+releases:
+- title: Remove The Faceplate
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3331657243_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://makeworkstudios.bandcamp.com/album/remove-the-faceplate-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2937187405
+      track: 3137286470
+  source: https://makeworkstudios.bandcamp.com/album/remove-the-faceplate-2
+  with_links: []
+- title: Man At Arms
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2947848893_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://catacombtn.bandcamp.com/album/man-at-arms
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2417828929
+      track: 1509525956
+  source: https://catacombtn.bandcamp.com/album/man-at-arms
+  with_links: []
+live:
+- title: Catacomb Debut Show @ Arcane Workshop 03.27.25
+  url: https://www.youtube.com/watch?v=hSqNFouhBgM
+  channel: Catacomb
+  kind: full_set
+  year: 2025
+  seconds: 1157
+  views: 386
+  embed:
+    type: youtube
+    video: hSqNFouhBgM
+members:
+- name: Xander Mumpower
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Colin Mumpower
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Silas Boatman
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/17400232-Catacomb-11
+- label: Bandcamp
+  url: https://catacombtn.bandcamp.com

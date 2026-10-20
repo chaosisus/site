@@ -1,0 +1,140 @@
+name: Serrate
+slug: serrate
+aka:
+- SERRATE
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Asheville
+region: North Carolina
+geo:
+  lat: 35.6009
+  lon: -82.554
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Serrate is a screamo / punk band from Asheville, North Carolina.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Serrate/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0032151806_10.jpg
+  width: 1200
+  height: 795
+  page: https://serratenc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://serratenc.bandcamp.com
+releases:
+- title: Serrate
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3651036047_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://serratenc.bandcamp.com/album/serrate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3834271600
+      track: 4068415580
+  source: https://serratenc.bandcamp.com/album/serrate
+  with_links: []
+- title: even the wind sounds dead
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3682221051_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/even-the-wind-sounds-dead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2890152195
+      track: 2711604803
+  source: https://zegemabeachrecords.bandcamp.com/album/even-the-wind-sounds-dead
+  with_links: []
+live:
+- title: Serrate live - Sly Grog Lounge - 9/13/2024 - Asheville, NC
+  url: https://www.youtube.com/watch?v=ABT-pi2lFds
+  channel: Badorties
+  kind: full_set
+  year: 2024
+  seconds: 1287
+  views: 139
+  embed:
+    type: youtube
+    video: ABT-pi2lFds
+- title: Serrate Live @ Eulogy 4/25/2024 Full Set
+  url: https://www.youtube.com/watch?v=B_LXsu1zn9Y
+  channel: nowproducing
+  kind: full_set
+  year: 2024
+  seconds: 1165
+  views: 214
+  embed:
+    type: youtube
+    video: B_LXsu1zn9Y
+- title: Serrate - Atlanta, Georgia - 2025 - Live
+  url: https://www.youtube.com/watch?v=J4UWtzipx-k
+  channel: Cross My Hearth With A Knife — CMHWAK
+  kind: full_set
+  year: 2025
+  seconds: 1341
+  views: 139
+  embed: null
+members:
+- name: Brandon Gaddis
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt Evans
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Thomas Mims
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Weak Wrists
+    slug: weak-wrists
+- name: David Reinhardt
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Weak Wrists
+  slug: weak-wrists
+  via:
+  - Thomas Mims
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Serrate
+- label: Bandcamp
+  url: https://serratenc.bandcamp.com

@@ -1,0 +1,74 @@
+name: Soma
+slug: soma
+aka:
+- SOMA
+genres:
+- screamo
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Penzance
+region: null
+geo:
+  lat: 50.1186
+  lon: -5.5371
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: If You See Me… (Let Me Be) (2022)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0029619224_10.jpg
+  width: 1200
+  height: 638
+  page: https://somapunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://somapunx.bandcamp.com
+releases:
+- title: If You See Me… (Let Me Be)
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3502827687_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://desperateinfantrecords.bandcamp.com/album/if-you-see-me-let-me-be
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1491975925
+      track: 1815329914
+  source: https://desperateinfantrecords.bandcamp.com/album/if-you-see-me-let-me-be
+  with_links: []
+live: []
+members: []
+connected:
+- name: Trueth
+  slug: trueth
+  via:
+  - Mikee Parker
+  - Taliesin Leboutillier
+- name: Crows-An-Wra
+  slug: crows-an-wra
+  via:
+  - Mikee Parker
+- name: Ravachol
+  slug: ravachol
+  via:
+  - Mikee Parker
+- name: We Came Out Like Tigers
+  slug: we-came-out-like-tigers
+  via:
+  - Taliesin Leboutillier
+sources:
+- label: Bandcamp
+  url: https://somapunx.bandcamp.com

@@ -1,0 +1,60 @@
+name: Ego Vil
+slug: ego-vil
+aka:
+- ego vil
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Brazil
+country_code: BR
+city: Volta Redonda
+region: null
+geo:
+  lat: -22.5231
+  lon: -44.1042
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: embryo (2015)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7ad884f6475b3eb684b6de61df302a00.jpg
+  width: 1280
+  height: 852
+  page: https://www.last.fm/music/Ego+Vil
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://egovil.bandcamp.com
+releases:
+- title: embryo
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3041511321_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://egovil.bandcamp.com/album/embryo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1851904796
+      track: 851197402
+  source: https://egovil.bandcamp.com/album/embryo
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ego+Vil
+- label: Bandcamp
+  url: https://egovil.bandcamp.com

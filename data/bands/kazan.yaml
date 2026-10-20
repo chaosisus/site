@@ -1,0 +1,105 @@
+name: Kazan
+slug: kazan
+aka:
+- kazan
+genres:
+- screamo
+tags:
+- crust
+- post-hardcore
+country: France
+country_code: FR
+city: Dijon
+region: null
+geo:
+  lat: 47.3134
+  lon: 5.0139
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Maslow 0 (2010)'
+periods: null
+description: post hardcore/screamo metal band from Dijon, France
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/77e16c0d-9626-49e3-8c11-bfbcacf101ce
+photo:
+  url: https://i.discogs.com/DOErY-H0URJ1JfwWY8c4x90IAjnBbU1Qtp5hD3Bv_rc/rs:fit/g:sm/q:90/h:394/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwMDIz/NjctMTM3NzQyODE1/OS04NjAyLmpwZWc.jpeg
+  width: 493
+  height: 394
+  page: https://www.discogs.com/artist/2002367-Kazan-3
+  credit: Discogs
+links:
+- label: official site
+  url: http://www.kazan-band.com/
+- label: bandcamp
+  url: https://kazan.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - After Taste
+  cover:
+    url: https://f4.bcbits.com/img/a3207427608_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kazan.bandcamp.com/album/split-ep-kazan-after-taste-2008
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2783863686
+      track: 1690724090
+  source: https://kazan.bandcamp.com/album/split-ep-kazan-after-taste-2008
+  with_links:
+  - name: After Taste
+    slug: null
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Downfall Of Gaia
+  cover:
+    url: https://coverartarchive.org/release/e66b7a46-56cf-4579-aa66-1c6585d1e988/35249735600-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=vpfvKk_uDhg
+    platform: youtube
+    embed:
+      type: youtube
+      video: vpfvKk_uDhg
+  source: https://www.discogs.com/release/3350914-Downfall-Of-Gaia-Kazan-3-Downfall-Of-Gaia-Kazan
+  with_links:
+  - name: Downfall Of Gaia
+    slug: null
+- title: Maslow 0
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1736176580_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://outofthunesrecord.bandcamp.com/album/maslow-0
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4093894977
+      track: 2520391956
+  source: https://outofthunesrecord.bandcamp.com/album/maslow-0
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/77e16c0d-9626-49e3-8c11-bfbcacf101ce
+- label: Discogs
+  url: https://www.discogs.com/artist/2002367-Kazan-3
+- label: Bandcamp
+  url: https://kazan.bandcamp.com

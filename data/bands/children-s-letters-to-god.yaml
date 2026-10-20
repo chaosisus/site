@@ -1,0 +1,120 @@
+name: Children's Letters to God
+slug: children-s-letters-to-god
+aka:
+- Children’s Letters to God
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Texas
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Pulling the Knife Out of My Back (2021)'
+periods: null
+description: US screamo
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/30f277b6-afeb-4e53-be21-05e35d7f027b
+photo:
+  url: https://f4.bcbits.com/img/0023273173_10.jpg
+  width: 1200
+  height: 900
+  page: https://childrensletterstogod.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://childrensletterstogod.bandcamp.com
+releases:
+- title: Pulling the Knife Out of My Back
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0059494470_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theghostisclearrecords.bandcamp.com/album/pulling-the-knife-out-of-my-back
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 592796403
+      track: 2820547194
+  source: https://theghostisclearrecords.bandcamp.com/album/pulling-the-knife-out-of-my-back
+  with_links: []
+live: []
+members:
+- name: Scott Osment
+  id: discogs:3693359
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Cheap Skins
+    slug: cheap-skins
+  - name: Femoral
+    slug: null
+  - name: Glassing
+    slug: null
+  - name: Weak Flesh
+    slug: null
+  - name: Deaf Club
+    slug: null
+- name: Tommy Rabon
+  id: discogs:4810672
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Innards
+    slug: innards
+  - name: Father Figure
+    slug: father-figure
+  - name: Joy Sores
+    slug: null
+  - name: Body Pressure
+    slug: null
+  - name: Exhalants
+    slug: null
+- name: Bill Indelicato
+  id: discogs:6084845
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Carl Sagan's Skate Shoes
+    slug: null
+  - name: Exhalants
+    slug: null
+connected:
+- name: Cheap Skins
+  slug: cheap-skins
+  via:
+  - Scott Osment
+- name: Father Figure
+  slug: father-figure
+  via:
+  - Tommy Rabon
+- name: Innards
+  slug: innards
+  via:
+  - Tommy Rabon
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/30f277b6-afeb-4e53-be21-05e35d7f027b
+- label: Last.fm
+  url: https://www.last.fm/music/Children's+Letters+To+God
+- label: Discogs
+  url: https://www.discogs.com/artist/8641701-Childrens-Letters-to-God
+- label: Bandcamp
+  url: https://childrensletterstogod.bandcamp.com

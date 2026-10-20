@@ -1,0 +1,123 @@
+name: I, Robot
+slug: i-robot
+aka:
+- i robot
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: New Paltz
+region: New York
+geo:
+  lat: 41.7476
+  lon: -74.0868
+formed: 1997
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods: null
+description: I, Robot was a five-piece screamo band from New Paltz, New York. They existed from 1997 to 1999, only releasing a demo cassette and a four-song 7" while they were active. A posthumous split 7" with Cable Car Theory was released in 2001, followed by a complete discography in 2002.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/716305-I-Robot
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bf1a44059a79584fa8d582df8d8160b3.jpg
+  width: 666
+  height: 666
+  page: https://www.last.fm/music/I,+Robot/+images/bf1a44059a79584fa8d582df8d8160b3
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/716305-I-Robot
+releases:
+- title: I, Robot
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/uzLaWYfVFDSq5KSSK7SwxsZPdgIvrkCSGps-exa_Zs4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzkx/NDQtMTM2OTY2MTI2/My01MjcwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=7-X4teIapVo
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7-X4teIapVo
+  source: https://www.discogs.com/master/918926-I-Robot-I-Robot
+  with_links: []
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - The Cable Car Theory
+  cover:
+    url: https://i.discogs.com/51T-fC6WiWX0OKhWCmadGyq9ln6yPItKoGkYuSZJIXc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDQ0/MzEtMTQwMzY5Mzgw/My0yMzQ5LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=V94zb3GEDRA
+    platform: youtube
+    embed:
+      type: youtube
+      video: V94zb3GEDRA
+  source: https://www.discogs.com/master/834406-The-Cable-Car-Theory-I-Robot-The-Cable-Car-Theory-I-Robot
+  with_links:
+  - name: The Cable Car Theory
+    slug: null
+live: []
+members:
+- name: Peter Bisso
+  id: discogs:2260889
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Devola
+    slug: null
+  - name: Homesick For Space
+    slug: null
+- name: Eric Talesnick
+  id: discogs:2260890
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Homesick For Space
+    slug: null
+- name: Tim Haley
+  id: discogs:3886154
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Matt Grande
+  id: discogs:3886155
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Devola
+    slug: null
+- name: Tom Courley
+  id: discogs:3886156
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Devola
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/I,+Robot
+- label: Discogs
+  url: https://www.discogs.com/artist/716305-I-Robot

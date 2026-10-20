@@ -1,0 +1,104 @@
+name: RUEN
+slug: ruen
+aka:
+- Ruen
+genres:
+- screamo
+tags: []
+country: Portugal
+country_code: PT
+city: Lisbon
+region: null
+geo:
+  lat: 38.7251
+  lon: -9.1498
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0042381286_10.jpg
+  width: 1200
+  height: 800
+  page: https://weareruen.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://weareruen.bandcamp.com
+releases:
+- title: The Tragedy of the Commons
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1411430788_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://daubconductions.bandcamp.com/album/the-tragedy-of-the-commons
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1291405667
+      track: 1344114813
+  source: https://daubconductions.bandcamp.com/album/the-tragedy-of-the-commons
+  with_links: []
+live:
+- title: Ruen @ Waahs Studio (live session)
+  url: https://www.youtube.com/watch?v=G1_UVpzloi4
+  channel: Ruen
+  kind: session
+  year: 2026
+  seconds: 1023
+  views: 1689
+  embed:
+    type: youtube
+    video: G1_UVpzloi4
+members:
+- name: Bruno
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Rover
+  id: null
+  status: current
+  roles:
+  - vocals
+  - banjo
+  years: null
+  also: []
+- name: Gui
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chip
+  id: null
+  status: current
+  roles:
+  - violin
+  years: null
+  also: []
+- name: Spike
+  id: null
+  status: current
+  roles:
+  - viola
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/18186297-RUEN-4
+- label: Bandcamp
+  url: https://weareruen.bandcamp.com

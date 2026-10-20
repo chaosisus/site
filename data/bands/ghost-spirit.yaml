@@ -1,0 +1,222 @@
+name: Ghost Spirit
+slug: ghost-spirit
+aka:
+- GHOST SPIRIT
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Hourglass (2019)'
+periods: null
+description: Ghost Spirit is an American DIY screamo band from Los Angeles, California. There is something about this screamo outfit that will instantly grab you. Perhaps it’s their lo-fi DIY sound, their tangible crunch and fuzz reminiscent of the bands losing their minds at local basement shows that most music fans grew up on. Or maybe it’s the way they mix parts of black metal’s tremolo-picked franticness and hardcore’s insistence into their vulnerable and off-kilter songs.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ghost+Spirit/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0032546149_10.jpg
+  width: 1200
+  height: 802
+  page: https://ghostspirit.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ghostspirit.bandcamp.com
+releases:
+- title: S/T
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2294631912_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ghostspirit.bandcamp.com/album/s-t-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 783997344
+      track: 2623939737
+  source: https://ghostspirit.bandcamp.com/album/s-t-lp
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Frail Hands
+  cover:
+    url: https://f4.bcbits.com/img/a4193237665_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://frailhands.bandcamp.com/album/ghost-spirit-frail-hands-split-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3816860499
+      track: 3819468625
+  source: https://frailhands.bandcamp.com/album/ghost-spirit-frail-hands-split-lp
+  with_links:
+  - name: Frail Hands
+    slug: frail-hands
+- title: Hourglass
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2628764736_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://music.twelvegaugehc.com/album/hourglass
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1031741231
+      track: 1332640538
+  source: https://music.twelvegaugehc.com/album/hourglass
+  with_links: []
+live:
+- title: (197 Media) Ghost Spirit - 04/27/2023
+  url: https://www.youtube.com/watch?v=B1ztX224JPU
+  channel: 197 Media
+  kind: full_set
+  year: 2023
+  seconds: 1025
+  views: 1082
+  embed:
+    type: youtube
+    video: B1ztX224JPU
+- title: Ghost Spirit - full set live at the observatory in santa ana california 08/11/24
+  url: https://www.youtube.com/watch?v=z7l5VHEeVsc
+  channel: matti
+  kind: full_set
+  year: 2024
+  seconds: 1087
+  views: 152
+  embed:
+    type: youtube
+    video: z7l5VHEeVsc
+- title: Ghost Spirit Live @California  Kicks Fest
+  url: https://www.youtube.com/watch?v=S_gCk_bybsI
+  channel: orindaskram
+  kind: full_set
+  year: 2026
+  seconds: 937
+  views: 29
+  embed:
+    type: youtube
+    video: S_gCk_bybsI
+members:
+- name: Niko Zaglaras
+  id: discogs:2069103
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Lord Snow
+    slug: lord-snow
+  - name: The New Yorker
+    slug: the-new-yorker
+  - name: Raw Nerve
+    slug: null
+- name: Alex Bigman
+  id: discogs:2313551
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Fight Fair
+    slug: null
+  - name: Seeing Means More
+    slug: null
+- name: Nikolas Soelter
+  id: discogs:4623643
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Calculator
+    slug: null
+  - name: Fashion Club
+    slug: null
+  - name: Never Young
+    slug: null
+  - name: Boy Scouts
+    slug: null
+  - name: Nylon Smile
+    slug: null
+- name: Evan Henkel
+  id: discogs:4890212
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Seeing Means More
+    slug: null
+- name: Taylor Jewell
+  id: discogs:5850537
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Letters To Catalonia
+    slug: letters-to-catalonia
+  - name: Heritage Unit
+    slug: heritage-unit
+  - name: Elle
+    slug: elle
+  - name: Nuvolascura
+    slug: nuvolascura
+  - name: Vril
+    slug: null
+connected:
+- name: Elle
+  slug: elle
+  via:
+  - Taylor Jewell
+- name: Heritage Unit
+  slug: heritage-unit
+  via:
+  - Taylor Jewell
+- name: Letters To Catalonia
+  slug: letters-to-catalonia
+  via:
+  - Taylor Jewell
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Niko Zaglaras
+- name: Nuvolascura
+  slug: nuvolascura
+  via:
+  - Taylor Jewell
+- name: The New Yorker
+  slug: the-new-yorker
+  via:
+  - Niko Zaglaras
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ghost+Spirit
+- label: Discogs
+  url: https://www.discogs.com/artist/5925419-Ghost-Spirit
+- label: Bandcamp
+  url: https://ghostspirit.bandcamp.com

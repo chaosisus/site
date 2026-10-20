@@ -1,0 +1,80 @@
+name: Fraera
+slug: fraera
+aka:
+- fraera
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Toronto
+region: Ontario
+geo:
+  lat: 43.7064
+  lon: -79.3986
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: miserybuiltthishome (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0eafbb5ad14bc10123a48a08ee711059.jpg
+  width: 522
+  height: 377
+  page: https://www.last.fm/music/Fraera
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://fraeradies.bandcamp.com
+releases:
+- title: miserybuiltthishome
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0472310242_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fraeradies.bandcamp.com/album/miserybuiltthishome
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2679412691
+      track: 3587409475
+  source: https://fraeradies.bandcamp.com/album/miserybuiltthishome
+  with_links: []
+live:
+- title: FRAERA   2 live (Commuovere / Respire / Foxmoulder show)
+  url: https://www.youtube.com/watch?v=kw7wbWGBuZM
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2017
+  seconds: 338
+  views: 174
+  embed:
+    type: youtube
+    video: kw7wbWGBuZM
+- title: 'ZBR Fest Show #2 - 1 - FRAERA - 1'
+  url: https://www.youtube.com/watch?v=lTpgKe3E1-w
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2017
+  seconds: 200
+  views: 169
+  embed:
+    type: youtube
+    video: lTpgKe3E1-w
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fraera
+- label: Bandcamp
+  url: https://fraeradies.bandcamp.com

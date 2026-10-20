@@ -1,0 +1,212 @@
+name: American Memories
+slug: american-memories
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Collapse (2016)'
+periods: null
+description: American Memories is an emo band based in Portland, OR. Originally a 2 piece with a tendency to lean more towards more of a screamo sound have since then refined the music they play into a full band encompassing many different aspects of emo and punk.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/American+Memories/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c9066ce8c546493fb2b454ae0c1e9ab8.jpg
+  width: 2048
+  height: 1366
+  page: https://www.last.fm/music/American+Memories
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://americanmemories.bandcamp.com
+releases:
+- title: American Memories
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1843400317_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://americanmemories.bandcamp.com/album/american-memories-e-p
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2502560293
+      track: 3382598754
+  source: https://americanmemories.bandcamp.com/album/american-memories-e-p
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Daycare
+  cover:
+    url: https://f4.bcbits.com/img/a1696874990_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://americanmemories.bandcamp.com/album/4-way-split-2013
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2041421134
+      track: 3126685875
+  source: https://americanmemories.bandcamp.com/album/4-way-split-2013
+  with_links:
+  - name: Daycare
+    slug: null
+- title: Home
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0670738336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://americanmemories.bandcamp.com/album/home
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 135285848
+      track: 1834349470
+  source: https://americanmemories.bandcamp.com/album/home
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Flowers Taped To Pens
+  - Nevasca
+  - Daycare
+  cover:
+    url: https://i.discogs.com/1ObHcIiNAHdaNs4MOp-78SWH1GhicnwpCaUVio-PD5o/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzM0/NzgtMTUxNTcyMDgx/NC0xNzU4LmpwZWc.jpeg
+    width: 595
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=qr4-S8_qJ_s,kUxzkeMXI7c,_KYTuv3hm7o,ZOQDlM5-HZo,1SG5y4IHZLs
+    platform: youtube
+    embed:
+      type: youtube
+      video: qr4-S8_qJ_s
+      videos:
+      - qr4-S8_qJ_s
+      - kUxzkeMXI7c
+      - _KYTuv3hm7o
+      - ZOQDlM5-HZo
+      - 1SG5y4IHZLs
+  source: https://www.discogs.com/master/1380997-Flowers-Taped-To-Pens-Nevasca-American-Memories-Daycare-Split
+  with_links:
+  - name: Flowers Taped To Pens
+    slug: flowers-taped-to-pens
+  - name: Nevasca
+    slug: null
+  - name: Daycare
+    slug: null
+- title: Dreadful Night
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3598508187_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://americanmemories.bandcamp.com/album/dreadful-night
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2796858448
+      track: 1677350908
+  source: https://americanmemories.bandcamp.com/album/dreadful-night
+  with_links: []
+- title: Passing of Time
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0089937388_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://americanmemories.bandcamp.com/album/passing-of-time
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3598122042
+      track: 504752411
+  source: https://americanmemories.bandcamp.com/album/passing-of-time
+  with_links: []
+- title: Collapse
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3246234655_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://americanmemories.bandcamp.com/album/collapse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4214375571
+      track: 3925736628
+  source: https://americanmemories.bandcamp.com/album/collapse
+  with_links: []
+live: []
+members:
+- name: Trey Hanawalt
+  id: discogs:4252710
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Stephen Malloy
+  id: discogs:5949183
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Joey Moody
+  id: discogs:5949184
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Elizabeth Gilliam
+  id: discogs:16370776
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Reira
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/American+Memories
+- label: Discogs
+  url: https://www.discogs.com/artist/3012618-American-Memories
+- label: Bandcamp
+  url: https://americanmemories.bandcamp.com

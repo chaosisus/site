@@ -1,0 +1,193 @@
+name: Uragano
+slug: uragano
+aka:
+- URAGANO
+- uragano
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Italy
+country_code: IT
+city: Sanremo
+region: null
+geo:
+  lat: 43.8173
+  lon: 7.7772
+formed: 2013
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: LP1 (2024)'
+periods: null
+description: Italian weird Screamo (or "Skramz" in America) band from Sanremo, Liguria.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3815319-Uragano
+photo:
+  url: https://f4.bcbits.com/img/0031905016_10.jpg
+  width: 1200
+  height: 803
+  page: https://uragano.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://uragano.bandcamp.com
+releases:
+- title: Ep I
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0884574677_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uragano.bandcamp.com/album/uragano-ep-i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2603503954
+      track: 2305627306
+  source: https://uragano.bandcamp.com/album/uragano-ep-i
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Gli Altri
+  cover:
+    url: https://f4.bcbits.com/img/a0094710211_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uragano.bandcamp.com/album/gli-altri-uragano-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2943265820
+      track: 1294948708
+  source: https://uragano.bandcamp.com/album/gli-altri-uragano-split
+  with_links:
+  - name: Gli Altri
+    slug: gli-altri
+- title: Making Waves
+  type: split
+  year: 2014
+  with:
+  - Chuck Bass
+  - Fiesta Bizarra
+  - Urughai
+  cover:
+    url: https://f4.bcbits.com/img/a1569677113_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uragano.bandcamp.com/album/making-waves
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1204481225
+      track: 3695994449
+  source: https://www.discogs.com/master/1053354-Chuck-Bass-Fiesta-Bizarra-Uragano-Urughai-Making-Waves
+  with_links:
+  - name: Chuck Bass
+    slug: chuck-bass
+  - name: Fiesta Bizarra
+    slug: fiesta-bizarra
+  - name: Urughai
+    slug: null
+- title: 'uragano #2'
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2929549342_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uragano.bandcamp.com/album/uragano-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1808452325
+      track: 3627350823
+  source: https://uragano.bandcamp.com/album/uragano-2
+  with_links: []
+- title: ウラガノ
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2077835077_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marderschadendiy.bandcamp.com/album/--2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3226437858
+      track: 3442372760
+  source: https://marderschadendiy.bandcamp.com/album/--2
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a1276985449_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uragano.bandcamp.com/album/uragano-coma-regalia-floppy-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 414167924
+  source: https://uragano.bandcamp.com/album/uragano-coma-regalia-floppy-split
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: LP1
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0838547062_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remorserecords.bandcamp.com/album/rrc-05-uragano-lp1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4202784316
+      track: 2226555172
+  source: https://remorserecords.bandcamp.com/album/rrc-05-uragano-lp1
+  with_links: []
+live: []
+members:
+- name: Luca Mele
+  id: discogs:4186445
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Hexis
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/988ca3a1-410b-4851-95e4-0990b16fa6b5
+- label: Last.fm
+  url: https://www.last.fm/music/Uragano
+- label: Discogs
+  url: https://www.discogs.com/artist/3815319-Uragano
+- label: Bandcamp
+  url: https://uragano.bandcamp.com

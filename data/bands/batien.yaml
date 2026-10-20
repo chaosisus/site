@@ -1,0 +1,111 @@
+name: Batièn
+slug: batien
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Bologna
+region: null
+geo:
+  lat: 44.4938
+  lon: 11.3387
+formed: 2014
+formed_basis: source
+ended: 2017
+status: inactive
+status_basis: source
+periods:
+- - 2014
+  - 2017
+description: Six-piece screamo cult from Bologna, Italy, formed in 2014, split up in 2017.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Bati%C3%A8n/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c6782c9b2816c93e3d578be5e025c858.jpg
+  width: 800
+  height: 531
+  page: https://www.last.fm/music/Bati%C3%A8n/+images/c6782c9b2816c93e3d578be5e025c858
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://batien.bandcamp.com
+releases:
+- title: Frammenti del mio flusso che insieme sono un puzzle, divisi i continenti
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1664174259_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://batien.bandcamp.com/album/frammenti-del-mio-flusso-che-insieme-sono-un-puzzle-divisi-i-continenti
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2831942379
+      track: 3808461940
+  source: https://batien.bandcamp.com/album/frammenti-del-mio-flusso-che-insieme-sono-un-puzzle-divisi-i-continenti
+  with_links: []
+- title: Il Fascino delle Idee
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3055693212_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longrailrecords.bandcamp.com/album/il-fascino-delle-idee
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3968269962
+      track: 3283460623
+  source: https://longrailrecords.bandcamp.com/album/il-fascino-delle-idee
+  with_links: []
+live:
+- title: Batièn live @ Spazio Ligera, Milano
+  url: https://www.youtube.com/watch?v=_u6lK41IbpM
+  channel: Batièn
+  kind: live_song
+  year: 2016
+  seconds: 68
+  views: 1267
+  embed:
+    type: youtube
+    video: _u6lK41IbpM
+- title: Batièn - Voglionounnomevoglionome Live @ Freakout
+  url: https://www.youtube.com/watch?v=4rv-yeeC8B8
+  channel: Batièn
+  kind: live_song
+  year: 2015
+  seconds: 191
+  views: 1392
+  embed:
+    type: youtube
+    video: 4rv-yeeC8B8
+members:
+- name: Kar Crash
+  id: discogs:8740687
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Self Isolation Family
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/ae60685b-f9f9-4953-a1e8-6a1656b06cab
+- label: Last.fm
+  url: https://www.last.fm/music/Bati%C3%A8n
+- label: Discogs
+  url: https://www.discogs.com/artist/5458674-Batièn
+- label: Bandcamp
+  url: https://batien.bandcamp.com

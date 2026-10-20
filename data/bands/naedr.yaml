@@ -1,0 +1,141 @@
+name: Naedr
+slug: naedr
+aka:
+- NAEDR
+- naedr
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Singapore
+country_code: SG
+city: Singapore-
+region: null
+geo:
+  lat: 1.2897
+  lon: 103.8501
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Rayau (2022)'
+periods: null
+description: Naedr (pronounced "nadir") is a screamo band based in Singapore- we aim to write honest, heavy, uplifting music.
+description_source:
+  label: Bandcamp
+  url: https://naedr.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0041998652_10.jpg
+  width: 1200
+  height: 800
+  page: https://naedr.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://naedr.bandcamp.com
+releases:
+- title: Past is Prologue
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0724013237_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/past-is-prologue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1804252337
+      track: 907170294
+  source: https://larry187.bandcamp.com/album/past-is-prologue
+  with_links: []
+- title: Rayau
+  type: split
+  year: 2022
+  with:
+  - Crowning
+  cover:
+    url: https://f4.bcbits.com/img/a0485108741_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://naedr.bandcamp.com/album/rayau
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3135606033
+      track: 1842908184
+  source: https://naedr.bandcamp.com/album/rayau
+  with_links:
+  - name: Crowning
+    slug: crowning
+live:
+- title: Naedr (Full Set - Live - 2022)
+  url: https://www.youtube.com/watch?v=b1WYqkKoLoE
+  channel: Rafael Leafar
+  kind: full_set
+  year: 2022
+  seconds: 2376
+  views: 1909
+  embed:
+    type: youtube
+    video: b1WYqkKoLoE
+- title: NAEDR Live @ ESSENTIAL VIOLENCE | 30.11.2024 // PANIC.TV
+  url: https://www.youtube.com/watch?v=oGnIW2z9rME
+  channel: PANICTV
+  kind: full_set
+  year: 2024
+  seconds: 1936
+  views: 334
+  embed:
+    type: youtube
+    video: oGnIW2z9rME
+- title: Naedr @istiafest 2025 [Full Set]
+  url: https://www.youtube.com/watch?v=-uYl9Ct7b_A
+  channel: trans posisi
+  kind: full_set
+  year: 2025
+  seconds: 1841
+  views: 46
+  embed:
+    type: youtube
+    video: -uYl9Ct7b_A
+- title: NAEDR at ZBR FEST 2024, Chicago IL
+  url: https://www.youtube.com/watch?v=fJSdW8bLjW4
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2024
+  seconds: 546
+  views: 764
+  embed:
+    type: youtube
+    video: fJSdW8bLjW4
+members:
+- name: Shafiq Agoes Djaja
+  id: discogs:8274360
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: rûth
+    slug: ruth
+  - name: Adhära
+    slug: null
+  - name: C.L.A.W.
+    slug: null
+connected:
+- name: rûth
+  slug: ruth
+  via:
+  - Shafiq Agoes Djaja
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Naedr
+- label: Discogs
+  url: https://www.discogs.com/artist/8272005-Naedr
+- label: Bandcamp
+  url: https://naedr.bandcamp.com

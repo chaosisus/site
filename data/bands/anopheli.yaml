@@ -1,0 +1,220 @@
+name: Anopheli
+slug: anopheli
+aka: []
+genres:
+- emo-crust
+tags:
+- crust
+country: United States
+country_code: US
+city: Oakland
+region: California
+geo:
+  lat: 37.8044
+  lon: -122.2708
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The ache of want (2015)'
+periods: null
+description: Cello driven emo crust from California, USA via London, England.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Anopheli/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/03be51db0cb54973c9e703e63712ccc1.jpg
+  width: 567
+  height: 423
+  page: https://www.last.fm/music/Anopheli
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://anopheli.bandcamp.com
+releases:
+- title: A hunger rarely sated
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1357758568_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anopheli.bandcamp.com/album/a-hunger-rarely-sated
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3431923385
+      track: 2551978094
+  source: https://anopheli.bandcamp.com/album/a-hunger-rarely-sated
+  with_links: []
+- title: The ache of want
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3949128027_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anopheli.bandcamp.com/album/the-ache-of-want
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1794872573
+      track: 2031134375
+  source: https://anopheli.bandcamp.com/album/the-ache-of-want
+  with_links: []
+live: []
+members:
+- name: Alex Bradshaw
+  id: discogs:935521
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Wreathe
+    slug: wreathe
+  - name: Morrow
+    slug: null
+  - name: Fall Of Efrafa
+    slug: null
+  - name: Light Bearer
+    slug: null
+  - name: Momentum
+    slug: null
+  - name: Carnist
+    slug: null
+  - name: Archivist
+    slug: null
+  - name: Eleleth
+    slug: null
+  - name: Worst Witch
+    slug: null
+  - name: Urskek
+    slug: null
+  - name: Dinomania
+    slug: null
+  - name: Median Rot
+    slug: null
+- name: Nicole
+  id: discogs:1921941
+  status: current
+  roles:
+  - cello
+  years: null
+  also:
+  - name: Morrow
+    slug: null
+- name: Anna
+  id: discogs:4483404
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Nessel
+    slug: nessel
+  - name: Amber
+    slug: null
+  - name: Archivist
+    slug: null
+  - name: Thurm
+    slug: null
+- name: Brian Cullen
+  id: discogs:4532699
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also:
+  - name: Elle
+    slug: elle
+  - name: Monuments Collapse
+    slug: null
+- name: Josh Seitman
+  id: discogs:4532701
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Detrimental Greed
+    slug: null
+  - name: Monuments Collapse
+    slug: null
+- name: lacy
+  id: discogs:4776807
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Richard
+  id: discogs:4776808
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Peter Arensdorf
+  id: discogs:5402003
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also:
+  - name: King Woman
+    slug: null
+- name: Jasmine Watson
+  id: discogs:3467403
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: No Babies
+    slug: null
+  - name: Composite
+    slug: null
+  - name: Neo Cons
+    slug: null
+  - name: Neighborhood Brats
+    slug: null
+  - name: Siamese Twins
+    slug: null
+  - name: Everybody Row
+    slug: null
+  - name: Tørsö
+    slug: null
+  - name: Screaming Fist
+    slug: null
+  - name: Urban Sprawl
+    slug: null
+connected:
+- name: Elle
+  slug: elle
+  via:
+  - Brian Cullen
+- name: Nessel
+  slug: nessel
+  via:
+  - Anna
+- name: Wreathe
+  slug: wreathe
+  via:
+  - Alex Bradshaw
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Anopheli
+- label: Discogs
+  url: https://www.discogs.com/artist/3830761-Anopheli
+- label: Bandcamp
+  url: https://anopheli.bandcamp.com

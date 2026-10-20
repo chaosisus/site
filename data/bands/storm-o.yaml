@@ -1,0 +1,284 @@
+name: Storm{O}
+slug: storm-o
+aka:
+- STORMO
+- STORM{O}
+- Storm {O}
+- Stormo
+- Storm{o}
+genres:
+- screamo
+tags:
+- mathy
+- post-hardcore
+- crust
+country: Italy
+country_code: IT
+city: Feltre
+region: Veneto
+geo:
+  lat: 46.0209
+  lon: 11.9003
+formed: 2005
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2005
+  - null
+description: Storm{O} is an Italian four-piece band that formed in 2005. The group is based in Feltre (Belluno) and their name is derived from the mingle of a dark storm and the word for a flock of black birds, stormo, in Italian. Hardcore screamed in their native language, narrow mathematical passages and runaway emotional explosions give shape to an unconventional and somehow unique music.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Storm%7BO%7D/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/75aff29869ba35b1efe913084fb76f2a.jpg
+  width: 673
+  height: 479
+  page: https://www.last.fm/music/Storm%7BO%7D
+  credit: Last.fm
+links:
+- label: official site
+  url: http://www.stormomusic.com/
+- label: bandcamp
+  url: https://stormo.bandcamp.com
+releases:
+- title: Self-Titled
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3423302517_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stormo.bandcamp.com/album/self-titled-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1821841231
+      track: 263707967
+  source: https://stormo.bandcamp.com/album/self-titled-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Icon Of Hyemes
+  cover:
+    url: https://coverartarchive.org/release/9701d3c1-2c38-4c9d-adf1-a538b011decd/37907483367-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/818e1d72-fd00-481f-90f5-14826d3bdf55
+  with_links:
+  - name: Icon Of Hyemes
+    slug: null
+- title: SOSPESI NEL VUOTO BRUCEREMO IN UN ATTIMO E IL CERCHIO SARÀ CHIUSO
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0925615732_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dischibervisti.bandcamp.com/album/sospesi-nel-vuoto-bruceremo-in-un-attimo-e-il-cerchio-sar-chiuso
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2021913838
+      track: 984223547
+  source: https://dischibervisti.bandcamp.com/album/sospesi-nel-vuoto-bruceremo-in-un-attimo-e-il-cerchio-sar-chiuso
+  with_links: []
+- title: Ere
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0132503240_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/ere
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3299593709
+      track: 1128130600
+  source: https://shoverec.bandcamp.com/album/ere
+  with_links: []
+- title: Finis Terrae
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2543962987_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skeletallightning.bandcamp.com/album/finis-terrae
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2670817073
+      track: 1878056475
+  source: https://skeletallightning.bandcamp.com/album/finis-terrae
+  with_links: []
+- title: Endocannibalismo
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1206150123_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stormo.bandcamp.com/album/endocannibalismo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2419701666
+      track: 4233269614
+  source: https://stormo.bandcamp.com/album/endocannibalismo
+  with_links: []
+- title: Tagli / Talee
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3496655715_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stormo.bandcamp.com/album/tagli-talee-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2927999364
+      track: 1074052382
+  source: https://stormo.bandcamp.com/album/tagli-talee-2
+  with_links: []
+- title: SOGNI CHE INVADONO IL CIELO
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3543744906_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stormo.bandcamp.com/album/sogni-che-invadono-il-cielo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1549276861
+      track: 837981969
+  source: https://stormo.bandcamp.com/album/sogni-che-invadono-il-cielo
+  with_links: []
+live:
+- title: Storm{o} live @ Bocciodromo 29/10/2021
+  url: https://www.youtube.com/watch?v=nORx5J4cnF8
+  channel: FullHC
+  kind: full_set
+  year: 2021
+  seconds: 859
+  views: 663
+  embed:
+    type: youtube
+    video: nORx5J4cnF8
+- title: STORM{O} live @Fluff Fest 2016
+  url: https://www.youtube.com/watch?v=aWfmAQleF4U
+  channel: DeathBikePunkHead
+  kind: full_set
+  year: 2016
+  seconds: 1569
+  views: 6120
+  embed:
+    type: youtube
+    video: aWfmAQleF4U
+members:
+- name: Gabriele Coldepin
+  id: mb:d6da8e6b-e130-469d-8a44-8c3ec74a55d7
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Giacomo Rento
+  id: discogs:3865906
+  status: current
+  roles:
+  - guitar
+  - banjo
+  years: null
+  also:
+  - name: Storm{O}
+    slug: null
+  - name: Self Isolation Family
+    slug: null
+- name: Luca Rocco
+  id: discogs:3865908
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Storm{O}
+    slug: null
+- name: Federico Trimeri
+  id: discogs:3865910
+  status: current
+  roles:
+  - bass
+  - electronics
+  years: null
+  also:
+  - name: KZ9
+    slug: null
+  - name: Storm{O}
+    slug: null
+- name: Michael Barletta
+  id: discogs:3733368
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Lantern
+    slug: lantern
+  - name: 'Up There: The Clouds'
+    slug: null
+  - name: Girless & The Orphan
+    slug: null
+  - name: And So Your Life Is Ruined
+    slug: null
+  - name: The First True Primavera
+    slug: null
+  - name: Psico Galera
+    slug: null
+- name: Stefano Rutolini
+  id: discogs:4330182
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Baphomet's Blood
+    slug: null
+  - name: Spirale
+    slug: null
+connected:
+- name: Lantern
+  slug: lantern
+  via:
+  - Michael Barletta
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3aa10d4b-adcc-42c1-aeb3-4adb8d996686
+- label: Last.fm
+  url: https://www.last.fm/music/Storm%7BO%7D
+- label: Discogs
+  url: https://www.discogs.com/artist/14436860-Stormo-2
+- label: Bandcamp
+  url: https://stormo.bandcamp.com

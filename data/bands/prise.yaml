@@ -1,0 +1,60 @@
+name: PriSe
+slug: prise
+aka:
+- Prise
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: Liverpool
+region: null
+geo:
+  lat: 53.4106
+  lon: -2.9779
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: prise (2024)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0036056488_10.jpg
+  width: 750
+  height: 688
+  page: https://prisehc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://prisehc.bandcamp.com
+releases:
+- title: prise
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3436185376_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://prisehc.bandcamp.com/album/prise
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1292217701
+      track: 4037288436
+  source: https://prisehc.bandcamp.com/album/prise
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/PriSe
+- label: Bandcamp
+  url: https://prisehc.bandcamp.com

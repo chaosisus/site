@@ -1,0 +1,59 @@
+name: Griseville
+slug: griseville
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Nantes
+region: null
+geo:
+  lat: 47.2172
+  lon: -1.5534
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: French Screamo from Nantes - FR
+description_source:
+  label: Bandcamp
+  url: https://griseville.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/428f498e3e9f461874ad9f85d91d69b6.jpg
+  width: 1440
+  height: 1440
+  page: https://www.last.fm/music/Griseville
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://griseville.bandcamp.com
+releases:
+- title: Griseville
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2511190480_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://griseville.bandcamp.com/album/griseville
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3265315083
+      track: 2487203483
+  source: https://griseville.bandcamp.com/album/griseville
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Griseville
+- label: Bandcamp
+  url: https://griseville.bandcamp.com

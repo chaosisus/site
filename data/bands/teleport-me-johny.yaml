@@ -1,0 +1,61 @@
+name: Teleport me, Johny
+slug: teleport-me-johny
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Estonia
+country_code: EE
+city: Tallinn
+region: null
+geo:
+  lat: 59.437
+  lon: 24.7535
+formed: 2009
+formed_basis: source
+ended: 2011
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2011
+description: In fall of 2009, 3 guys joined together to form the first screamo/post-rock band in Estonia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Teleport+me,+Johny/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/86bb341dc6e54dd8b2861fc984cd77a0.jpg
+  width: 604
+  height: 452
+  page: https://www.last.fm/music/Teleport+me,+Johny
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://teleportmejohny.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0676245624_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://teleportmejohny.bandcamp.com/album/ep-2010
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1224064205
+      track: 2069793565
+  source: https://teleportmejohny.bandcamp.com/album/ep-2010
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Teleport+me,+Johny
+- label: Bandcamp
+  url: https://teleportmejohny.bandcamp.com

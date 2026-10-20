@@ -1,0 +1,224 @@
+name: Aspergers
+slug: aspergers
+aka:
+- aspergers
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2010
+formed_basis: source
+ended: 2014
+status: inactive
+status_basis: source
+periods:
+- - 2010
+  - 2014
+description: Aspergers were an emoviolence band from Saint Petersburg, Russia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Aspergers/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c24de13c76e04e458af2cd5c2b9d3762.jpg
+  width: 1024
+  height: 680
+  page: https://www.last.fm/music/Aspergers
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://twentytwo.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Lost Generation, Last Revolution
+  cover:
+    url: https://i.discogs.com/6dMaUUyCzHQTFBiTcgJtAndSP_d1_msQBiwWEpXKM0c/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzA5/NzEtMTc4OTY1NTI3/Ni05MjY4LmpwZWc.jpeg
+    width: 600
+    height: 584
+  listen:
+    url: https://www.youtube.com/watch?v=YEdLNlJRRqs
+    platform: youtube
+    embed:
+      type: youtube
+      video: YEdLNlJRRqs
+  source: https://www.discogs.com/release/3930971-Aspergers-Lost-Generation-Last-Revolution-Aspergers-Lost-Generation-Last-Revolution
+  with_links:
+  - name: Lost Generation, Last Revolution
+    slug: lost-generation-last-revolution
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - My Aprils
+  cover:
+    url: https://i.discogs.com/ilFfSdHbMOXsBwzslCrRA6vqutxrBYo-VFvHL7Ezljo/rs:fit/g:sm/q:90/h:402/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjY4/NTEtMTQ1NDI2NTMy/MC04MDc1LmpwZWc.jpeg
+    width: 600
+    height: 402
+  listen: null
+  source: https://www.discogs.com/master/599161-My-Aprils-Aspergers-My-Aprils-Aspergers
+  with_links:
+  - name: My Aprils
+    slug: null
+- title: Aspergers
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1139080921_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://twentytwo.bandcamp.com/album/aspergers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 503476906
+      track: 2589383309
+  source: https://twentytwo.bandcamp.com/album/aspergers
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3536044650_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://twentytwo.bandcamp.com/album/aspergers-1849-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1463836723
+      track: 731676720
+  source: https://twentytwo.bandcamp.com/album/aspergers-1849-split
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - It's More Like A Message To You
+  cover:
+    url: https://i.discogs.com/Bg3hXepPyNcW0flmVBsVSBvT3lyFGCmHvmfnJl0pGHE/rs:fit/g:sm/q:90/h:600/w:409/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NTcx/NTgtMTQwNDYzNDQx/MS01NTk5LmpwZWc.jpeg
+    width: 409
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=VFoKovQW2y0
+    platform: youtube
+    embed:
+      type: youtube
+      video: VFoKovQW2y0
+  source: https://www.discogs.com/release/5857158-Aspergers-Its-More-Like-A-Message-To-You-Aspergers-Its-More-Like-A-Message-To-You
+  with_links:
+  - name: It's More Like A Message To You
+    slug: it-s-more-like-a-message-to-you
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Bronekot
+  cover:
+    url: https://f4.bcbits.com/img/a3638730504_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://twentytwo.bandcamp.com/album/bronekot-aspergers-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2166646865
+      track: 1016375315
+  source: https://twentytwo.bandcamp.com/album/bronekot-aspergers-split
+  with_links:
+  - name: Bronekot
+    slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Namatjira
+  cover:
+    url: https://f4.bcbits.com/img/a1330103404_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://twentytwo.bandcamp.com/album/namatjira-aspergers-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1942745095
+      track: 2592774873
+  source: https://twentytwo.bandcamp.com/album/namatjira-aspergers-split
+  with_links:
+  - name: Namatjira
+    slug: null
+live: []
+members:
+- name: anton
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: sergey
+  id: discogs:3009102
+  status: former
+  roles:
+  - drums
+  years: 2011–2014
+  also: []
+- name: daniil
+  id: discogs:3006580
+  status: former
+  roles:
+  - guitar
+  years: 2010–2011
+  also: []
+- name: evgeny
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Danya
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2010–2011
+  also: []
+- name: Zhenya
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Seryozha
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2011–2014
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Aspergers
+- label: Discogs
+  url: https://www.discogs.com/artist/2796418-Aspergers
+- label: Bandcamp
+  url: https://twentytwo.bandcamp.com

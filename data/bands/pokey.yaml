@@ -1,0 +1,77 @@
+name: Pokey
+slug: pokey
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Fort Collins
+region: Colorado
+geo:
+  lat: 40.5853
+  lon: -105.0844
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Everything I Used to Like Changed For the Worse and Everything I''ve Always Hated Stayed the Same (2013)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://pokeymusic.bandcamp.com
+releases:
+- title: Everything I Used to Like Changed For the Worse and Everything I've Always Hated Stayed the Same
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3843667213_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nodirectionrecords.bandcamp.com/album/everything-i-used-to-like-changed-for-the-worse-and-everything-ive-always-hated-stayed-the-same
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2666717679
+      track: 2147753350
+  source: https://nodirectionrecords.bandcamp.com/album/everything-i-used-to-like-changed-for-the-worse-and-everything-ive-always-hated-stayed-the-same
+  with_links: []
+live: []
+members:
+- name: Sean
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Amos
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Walter
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Pokey
+- label: Bandcamp
+  url: https://pokeymusic.bandcamp.com

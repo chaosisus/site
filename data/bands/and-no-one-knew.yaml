@@ -1,0 +1,138 @@
+name: '...and no one knew'
+slug: and-no-one-knew
+aka:
+- '...And No One Knew'
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Indiana
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/9837409-And-No-One-Knew
+releases:
+- title: debris
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3569523800_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/debris
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2422393210
+      track: 2341592972
+  source: https://middlemanrecords.bandcamp.com/album/debris
+  with_links: []
+- title: Symptoms
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0181710519_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/symptoms
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 450655284
+      track: 2027467252
+  source: https://middlemanrecords.bandcamp.com/album/symptoms
+  with_links: []
+live: []
+members:
+- name: Alex Barkley
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Aeryn Santillan
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Nina Palumbo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Edie Quinn
+  id: person:edie-quinn
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: birthsite
+    slug: birthsite
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Déraciné
+    slug: deracine
+  - name: It's All Quiet Here
+    slug: it-s-all-quiet-here
+  - name: Metastatic
+    slug: metastatic
+  - name: Static Intervals
+    slug: static-intervals
+  - name: WORN THROUGH
+    slug: worn-through
+connected:
+- name: birthsite
+  slug: birthsite
+  via:
+  - Edie Quinn
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Edie Quinn
+- name: Déraciné
+  slug: deracine
+  via:
+  - Edie Quinn
+- name: It's All Quiet Here
+  slug: it-s-all-quiet-here
+  via:
+  - Edie Quinn
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Edie Quinn
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Edie Quinn
+- name: WORN THROUGH
+  slug: worn-through
+  via:
+  - Edie Quinn
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/...and+no+one+knew
+- label: Discogs
+  url: https://www.discogs.com/artist/9837409-And-No-One-Knew

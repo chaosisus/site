@@ -1,0 +1,92 @@
+name: Adiós Caballos
+slug: adios-caballos
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Spain
+country_code: ES
+city: Almería
+region: null
+geo:
+  lat: 36.8381
+  lon: -2.4597
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0041068639_10.jpg
+  width: 800
+  height: 1200
+  page: https://adioscaballos.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://adioscaballos.bandcamp.com
+releases:
+- title: Llora
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3830868343_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adioscaballos.bandcamp.com/album/llora
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 713824121
+      track: 1272729470
+  source: https://adioscaballos.bandcamp.com/album/llora
+  with_links: []
+- title: Otoño
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0416576507_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adioscaballos.bandcamp.com/album/oto-o
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4260515687
+      track: 2255733186
+  source: https://adioscaballos.bandcamp.com/album/oto-o
+  with_links: []
+- title: Edificios Abandonados
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3743326694_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adioscaballos.bandcamp.com/album/edificios-abandonados
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1938718672
+      track: 1176014435
+  source: https://adioscaballos.bandcamp.com/album/edificios-abandonados
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Adi%C3%B3s+Caballos
+- label: Bandcamp
+  url: https://adioscaballos.bandcamp.com

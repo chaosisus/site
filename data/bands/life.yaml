@@ -1,0 +1,254 @@
+name: Life
+slug: life
+aka:
+- LIFE
+- life
+genres:
+- screamo
+tags:
+- emo
+- crust
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2017
+  - null
+description: LIFE (life) - emotive hardcore/blackened screamo solo project of Damián Ojeda (see also Sadness)
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Life/+wiki
+photo:
+  url: https://i.ytimg.com/vi/vBlKfal0r7E/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=vBlKfal0r7E
+  credit: New Friends TV (YouTube)
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://life9.bandcamp.com
+releases:
+- title: coma garden
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2061761636_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/coma-garden
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4287042528
+      track: 1381747113
+  source: https://life9.bandcamp.com/album/coma-garden
+  with_links: []
+- title: '...and still it flutters'
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1553869271_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/and-still-it-flutters
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 516598108
+      track: 367694275
+  source: https://life9.bandcamp.com/album/and-still-it-flutters
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - body shirt
+  cover:
+    url: https://f4.bcbits.com/img/a3706635230_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/body-shirt-life
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1798103189
+      track: 1219456688
+  source: https://life9.bandcamp.com/album/body-shirt-life
+  with_links:
+  - name: body shirt
+    slug: body-shirt
+- title: drifting in the moonlight. it became even louder than before
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1642786556_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/drifting-in-the-moonlight-it-became-even-louder-than-before
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1026317408
+      track: 1854273315
+  source: https://life9.bandcamp.com/album/drifting-in-the-moonlight-it-became-even-louder-than-before
+  with_links: []
+- title: my heart the dreaming memory
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2980165635_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/my-heart-the-dreaming-memory
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3936506186
+      track: 899897098
+  source: https://life9.bandcamp.com/album/my-heart-the-dreaming-memory
+  with_links: []
+- title: we won't say a word until tomorrow
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2982761803_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/we-wont-say-a-word-until-tomorrow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 781881974
+      track: 487371273
+  source: https://life9.bandcamp.com/album/we-wont-say-a-word-until-tomorrow
+  with_links: []
+- title: I.L.Y
+  type: split
+  year: 2026
+  with:
+  - i waved back
+  - ythgrp
+  cover:
+    url: https://f4.bcbits.com/img/a0149196336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/i-l-y
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1029811989
+      track: 1273024701
+  source: https://life9.bandcamp.com/album/i-l-y
+  with_links:
+  - name: i waved back
+    slug: i-waved-back
+  - name: ythgrp
+    slug: ythgrp
+- title: limer
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0048913064_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/limer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1708469375
+      track: 2345192071
+  source: https://life9.bandcamp.com/album/limer
+  with_links: []
+- title: rerecordings
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1661814121_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://life9.bandcamp.com/album/rerecordings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2123452295
+      track: 3191534760
+  source: https://life9.bandcamp.com/album/rerecordings
+  with_links: []
+live:
+- title: LIFE - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=vBlKfal0r7E
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 1579
+  views: 3071
+  embed:
+    type: youtube
+    video: vBlKfal0r7E
+members:
+- name: Adam Smith
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Euclid C Finder
+    slug: euclid-c-finder
+- name: Damian Ojeda
+  id: discogs:5523743
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: letterstoyou
+    slug: letterstoyou
+  - name: youreyesinmine
+    slug: youreyesinmine
+connected:
+- name: Euclid C Finder
+  slug: euclid-c-finder
+  via:
+  - Adam Smith
+- name: letterstoyou
+  slug: letterstoyou
+  via:
+  - Damian Ojeda
+- name: youreyesinmine
+  slug: youreyesinmine
+  via:
+  - Damian Ojeda
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/6cbc00cc-2ef4-40be-b7ed-def5300591af
+- label: Discogs
+  url: https://www.discogs.com/artist/6986017-Life-69
+- label: Bandcamp
+  url: https://life9.bandcamp.com

@@ -1,0 +1,152 @@
+name: Luciente
+slug: luciente
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: Germany
+country_code: DE
+city: Erfurt
+region: null
+geo:
+  lat: 50.9773
+  lon: 11.0354
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Über den Abgrund geneigt (2019)'
+periods: null
+description: Neocrust/screamo from Erfurt, Germany
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Luciente/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0005480281_10.jpg
+  width: 1200
+  height: 800
+  page: https://luciente.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://luciente.bandcamp.com
+releases:
+- title: 3rd record
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1053796106_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://luciente.bandcamp.com/album/3rd-record
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3159637439
+      track: 2729763498
+  source: https://luciente.bandcamp.com/album/3rd-record
+  with_links: []
+- title: Fragment
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3124733605_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://luciente.bandcamp.com/album/fragment
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3080049150
+      track: 2106065722
+  source: https://luciente.bandcamp.com/album/fragment
+  with_links: []
+- title: luciente
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0307854883_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://luciente.bandcamp.com/album/luciente
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3577399067
+      track: 2969956469
+  source: https://luciente.bandcamp.com/album/luciente
+  with_links: []
+- title: Über den Abgrund geneigt
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0835797379_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://luciente.bandcamp.com/album/ber-den-abgrund-geneigt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4239425242
+      track: 2222485094
+  source: https://luciente.bandcamp.com/album/ber-den-abgrund-geneigt
+  with_links: []
+live:
+- title: Luciente Live @ Fabrica | 04.10.2019
+  url: https://www.youtube.com/watch?v=_CXCMT7-kss
+  channel: Headfullofnoise
+  kind: full_set
+  year: 2019
+  seconds: 1540
+  views: 165
+  embed:
+    type: youtube
+    video: _CXCMT7-kss
+members:
+- name: Bjarne
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Langi
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jufi
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Steppl
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Luciente
+- label: Discogs
+  url: https://www.discogs.com/artist/7572332-Luciente-2
+- label: Bandcamp
+  url: https://luciente.bandcamp.com

@@ -1,0 +1,104 @@
+name: Laliberté
+slug: laliberte
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0044939427_10.jpg
+  width: 864
+  height: 682
+  page: https://lalalalaliberte.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lalalalaliberte.bandcamp.com
+releases:
+- title: first position
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3143694791_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lalalalaliberte.bandcamp.com/album/first-position
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 101358375
+      track: 936758494
+  source: https://lalalalaliberte.bandcamp.com/album/first-position
+  with_links: []
+live:
+- title: LaLiberté @ Glow Hall | Void Live Set
+  url: https://www.youtube.com/watch?v=NBgCO-VJJ-0
+  channel: THE VOID
+  kind: full_set
+  year: 2025
+  seconds: 1901
+  views: 122
+  embed:
+    type: youtube
+    video: NBgCO-VJJ-0
+members:
+- name: Matthew Hocutt
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sunny Betz
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Samara Savine
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Shaye Rosengarden
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: evan svoboda
+  id: null
+  status: former
+  roles:
+  - electronics
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lalibert%C3%A9
+- label: Bandcamp
+  url: https://lalalalaliberte.bandcamp.com

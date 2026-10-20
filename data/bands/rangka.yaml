@@ -1,0 +1,91 @@
+name: Rangka
+slug: rangka
+aka:
+- rangka
+genres:
+- screamo
+tags: []
+country: Singapore
+country_code: SG
+city: null
+region: null
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: S/T (2015)'
+periods: null
+description: Screamo band from Singapore.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Rangka/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c82cddf8087c8b1319412e839f6945d7.jpg
+  width: 640
+  height: 640
+  page: https://www.last.fm/music/Rangka
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://rangkaisdead.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0964356845_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://canopusdistro.bandcamp.com/album/cd08-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1168660957
+      track: 1785280341
+  source: https://canopusdistro.bandcamp.com/album/cd08-s-t
+  with_links: []
+live:
+- title: Rangka (Live at Lithe House) (full set)
+  url: https://www.youtube.com/watch?v=Boc7GZ86Qag
+  channel: Puteri Nurainn
+  kind: full_set
+  year: 2016
+  seconds: 1558
+  views: 394
+  embed:
+    type: youtube
+    video: Boc7GZ86Qag
+members:
+- name: C arl
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: R uz
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: P uteri
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Rangka
+- label: Discogs
+  url: https://www.discogs.com/artist/4562868-Rangka
+- label: Bandcamp
+  url: https://rangkaisdead.bandcamp.com

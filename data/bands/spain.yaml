@@ -1,0 +1,77 @@
+name: Spain
+slug: spain
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Kingston
+region: New York
+geo:
+  lat: 41.927
+  lon: -73.9974
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0044997212_10.jpg
+  width: 676
+  height: 1200
+  page: https://spainhv.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://spainhv.bandcamp.com
+releases:
+- title: Bathyal
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3732774479_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://spainhv.bandcamp.com/album/bathyal
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2987444454
+      track: 3763591343
+  source: https://spainhv.bandcamp.com/album/bathyal
+  with_links: []
+live: []
+members:
+- name: Sofia Peeters
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Lynn Tuimil
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Lorraine Salisbury
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://spainhv.bandcamp.com

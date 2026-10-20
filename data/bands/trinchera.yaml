@@ -1,0 +1,87 @@
+name: Trinchera
+slug: trinchera
+aka:
+- trinchera
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Colombia
+country_code: CO
+city: Bogotá
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/mimvZD2KEo0/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=mimvZD2KEo0
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ttrinchera.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2623092016_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ttrinchera.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2021608670
+      track: 2006957373
+  source: https://ttrinchera.bandcamp.com/album/s-t
+  with_links: []
+- title: Transmisión VI
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0511750651_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://casiloperdemostodo.bandcamp.com/album/transmisi-n-vi-trinchera
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 835317568
+      track: 1230222764
+  source: https://casiloperdemostodo.bandcamp.com/album/transmisi-n-vi-trinchera
+  with_links: []
+live:
+- title: Trinchera en vivo (Vientos cruzados presentando a MSSDTA) 24.05.2026 | BdR Lab
+  url: https://www.youtube.com/watch?v=mimvZD2KEo0
+  channel: Baño de Ruda Lab
+  kind: full_set
+  year: 2026
+  seconds: 1075
+  views: 396
+  embed:
+    type: youtube
+    video: mimvZD2KEo0
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Trinchera
+- label: Bandcamp
+  url: https://ttrinchera.bandcamp.com

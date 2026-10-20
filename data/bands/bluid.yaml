@@ -1,0 +1,139 @@
+name: Bluid
+slug: bluid
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Vittorio Veneto
+region: Veneto
+geo:
+  lat: 45.9803
+  lon: 12.3006
+formed: 1998
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Bluid (2000)'
+periods: null
+description: Bluid was an emo / hardcore band from Italy, that featured members of a well-known Italian hardcore band, With love.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Bluid/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/af8b2866b6c698a3efbf967254be4379.jpg
+  width: 590
+  height: 623
+  page: https://www.last.fm/music/Bluid
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/954342-Bluid
+releases:
+- title: Sangue Tortura Estasi Lacrime
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/zVxN0absI-fd_rgJmUy_0_Q8rmyxyPYl32VW2NxBV0Y/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTA0/NTM3LTE2NjA4OTgy/OTYtODQ1MC5qcGVn.jpeg
+    width: 600
+    height: 580
+  listen:
+    url: https://www.youtube.com/watch?v=3euTiQlePPI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3euTiQlePPI
+  source: https://www.discogs.com/release/11504537-Bluid-Sangue-Tortura-Estasi-Lacrime
+  with_links: []
+- title: Bluid
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/KpGRpw8K_4xpvMbdHjgwvVyNWLP9sEtyJYBMIj0MBdA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzEw/NDUtMTI0NDc4OTg5/MS5qcGVn.jpeg
+    width: 600
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch?v=KGIxWwRK66g
+    platform: youtube
+    embed:
+      type: youtube
+      video: KGIxWwRK66g
+  source: https://www.discogs.com/master/1287473-Bluid-Bluid
+  with_links: []
+live: []
+members:
+- name: Giovanni Donadini
+  id: discogs:1080313
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: With Love
+    slug: with-love
+  - name: Nastro mortal
+    slug: null
+  - name: Primorje
+    slug: null
+  - name: Arbre Du Ténéré
+    slug: null
+  - name: Tambour Doux
+    slug: null
+- name: Nico Vascellari
+  id: discogs:1289343
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: With Love
+    slug: with-love
+  - name: Enacoid
+    slug: null
+  - name: Duran Ballet
+    slug: null
+  - name: Lago Morto
+    slug: null
+  - name: Bus De La Lum
+    slug: null
+  - name: Ninos Du Brasil
+    slug: null
+  - name: Nico & The Vascellaris
+    slug: null
+- name: Paolo Riscica
+  id: discogs:1890891
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: With Love
+    slug: with-love
+- name: Emanuele
+  id: discogs:3033182
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Nicola Crosato
+  id: discogs:4621426
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Kirlian
+    slug: null
+connected:
+- name: With Love
+  slug: with-love
+  via:
+  - Giovanni Donadini
+  - Nico Vascellari
+  - Paolo Riscica
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Bluid
+- label: Discogs
+  url: https://www.discogs.com/artist/954342-Bluid

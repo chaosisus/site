@@ -1,0 +1,133 @@
+name: Letters of Marque
+slug: letters-of-marque
+aka:
+- Letters Of Marque
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Westfield
+region: Massachusetts
+geo:
+  lat: 42.1251
+  lon: -72.7495
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2026)'
+periods: null
+description: Screamo band from Westfield, Massachusetts, US.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/14152729-Letters-Of-Marque
+photo:
+  url: https://f4.bcbits.com/img/0033456750_10.jpg
+  width: 801
+  height: 600
+  page: https://lom41312.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lom41312.bandcamp.com
+releases:
+- title: I
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0685225361_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lom41312.bandcamp.com/album/i-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1908159051
+      track: 3343228866
+  source: https://lom41312.bandcamp.com/album/i-4
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - snowfall
+  - A Home Beneath
+  - Sue
+  cover:
+    url: https://coverartarchive.org/release/6bdcd54e-fa3b-4992-b203-94a67f1af48d/46255609436-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/cd98880e-770b-4156-badc-a0f8c9399a3c
+  with_links:
+  - name: snowfall
+    slug: null
+  - name: A Home Beneath
+    slug: null
+  - name: Sue
+    slug: null
+live:
+- title: letters of marque live @ emo night in as220 2/17
+  url: https://www.youtube.com/watch?v=0kdU9k2YuZg
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1053
+  views: 1604
+  embed:
+    type: youtube
+    video: 0kdU9k2YuZg
+- title: Letters of Marque - 07/06/23 live @ Simmon's Farm Middletown
+  url: https://www.youtube.com/watch?v=UQxYT-cMUXg
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2023
+  seconds: 1056
+  views: 923
+  embed:
+    type: youtube
+    video: UQxYT-cMUXg
+- title: letters of marque live @ trash bridge 8/17/23
+  url: https://www.youtube.com/watch?v=jXvxpUp8Z3Q
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1440
+  views: 490
+  embed:
+    type: youtube
+    video: jXvxpUp8Z3Q
+- title: Letters of Marque - 2023-03-25 Herter Hall, UMass Amherst, Amherst, MA
+  url: https://www.youtube.com/watch?v=M3_2FeQ5-OY
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2023
+  seconds: 956
+  views: 333
+  embed:
+    type: youtube
+    video: M3_2FeQ5-OY
+members:
+- name: khalid
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3a9cafde-0bad-42e3-9b72-270824d15b2b
+- label: Last.fm
+  url: https://www.last.fm/music/Letters+of+Marque
+- label: Discogs
+  url: https://www.discogs.com/artist/14152729-Letters-Of-Marque
+- label: Bandcamp
+  url: https://lom41312.bandcamp.com

@@ -1,0 +1,105 @@
+name: Muerto Rico
+slug: muerto-rico
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Serbia
+country_code: RS
+city: Belgrade
+region: null
+geo:
+  lat: 44.804
+  lon: 20.4651
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Undermost (2015)'
+periods: null
+description: A three piece screamo/punk band from Belgrade, Serbia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Muerto+Rico/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0004622244_10.jpg
+  width: 500
+  height: 498
+  page: https://muertorico.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://muertorico.bandcamp.com
+releases:
+- title: Undermost
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1359981834_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://muertorico.bandcamp.com/album/undermost
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1309041521
+      track: 172251433
+  source: https://muertorico.bandcamp.com/album/undermost
+  with_links: []
+- title: Worst Coast
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2782897916_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://muertorico.bandcamp.com/album/worst-coast
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1490268095
+      track: 1887833777
+  source: https://muertorico.bandcamp.com/album/worst-coast
+  with_links: []
+live: []
+members:
+- name: Filip Gašić
+  id: discogs:3091761
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Technicolor Lies
+    slug: null
+- name: Stefan Slavković
+  id: discogs:3606397
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Young Husbands
+    slug: null
+- name: Kosta Jovanović
+  id: discogs:3606398
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Yobo
+    slug: null
+  - name: Young Husbands
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Muerto+Rico
+- label: Discogs
+  url: https://www.discogs.com/artist/4007693-Muerto-Rico
+- label: Bandcamp
+  url: https://muertorico.bandcamp.com

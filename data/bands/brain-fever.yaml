@@ -1,0 +1,157 @@
+name: Brain Fever
+slug: brain-fever
+aka:
+- brain fever
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Canada
+country_code: CA
+city: Calgary
+region: Alberta
+geo:
+  lat: 51.0501
+  lon: -114.0853
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: La Luna (2012)'
+periods: null
+description: Brain Fever is a four-piece screamo/post-hardcore band from Calgary, Canada.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Brain+Fever/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/deab3fbfa1c2474ca64fc9934940f74e.jpg
+  width: 500
+  height: 332
+  page: https://www.last.fm/music/Brain+Fever
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://brainfever.bandcamp.com
+releases:
+- title: Brain Fever
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1785343160_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pintsizedcollectiverecords.bandcamp.com/album/brain-fever
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 45287640
+      track: 89925224
+  source: https://pintsizedcollectiverecords.bandcamp.com/album/brain-fever
+  with_links: []
+- title: hands in hands in hands
+  type: split
+  year: 2011
+  with:
+  - creeper
+  - being a bear
+  - mighty atom
+  cover:
+    url: https://f4.bcbits.com/img/a0477978177_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brainfever.bandcamp.com/album/hands-in-hands-in-hands-4-way-split-w-creeper-being-a-bear-and-mighty-atom
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 995753538
+      track: 422829310
+  source: https://brainfever.bandcamp.com/album/hands-in-hands-in-hands-4-way-split-w-creeper-being-a-bear-and-mighty-atom
+  with_links:
+  - name: creeper
+    slug: null
+  - name: being a bear
+    slug: null
+  - name: mighty atom
+    slug: null
+- title: La Luna
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2415386089_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brainfever.bandcamp.com/album/la-luna
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2336569223
+  source: https://www.discogs.com/release/3725730-Brain-Fever-La-Luna
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - The Discord Of A Forgotten Sketch
+  cover:
+    url: https://f4.bcbits.com/img/a2458548276_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brainfever.bandcamp.com/album/split-w-the-discord-of-a-forgotten-sketch
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1598896283
+      track: 3953988614
+  source: https://brainfever.bandcamp.com/album/split-w-the-discord-of-a-forgotten-sketch
+  with_links:
+  - name: The Discord Of A Forgotten Sketch
+    slug: the-discord-of-a-forgotten-sketch
+live: []
+members:
+- name: Nicolas Field
+  id: discogs:4182565
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: La Luna
+    slug: la-luna
+  - name: Gnats
+    slug: null
+  - name: Digest
+    slug: null
+- name: Vanessa Gloux
+  id: discogs:4633814
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: La Luna
+    slug: la-luna
+  - name: Fabulous Dad
+    slug: null
+  - name: Digest
+    slug: null
+  - name: Never Better
+    slug: null
+connected:
+- name: La Luna
+  slug: la-luna
+  via:
+  - Nicolas Field
+  - Vanessa Gloux
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Brain+Fever
+- label: Discogs
+  url: https://www.discogs.com/artist/2529683-Brain-Fever
+- label: Bandcamp
+  url: https://brainfever.bandcamp.com

@@ -1,0 +1,188 @@
+name: Mohinder
+slug: mohinder
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Cupertino
+region: California
+geo:
+  lat: 37.323
+  lon: -122.0322
+formed: 1993
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Transient Sequences (1999)'
+periods: null
+description: 1993. The kids were on a hunt for a new sound and got hooked on a strain of emotional hardcore percolating up from Goleta and San Diego. Cupertino had Mohinder.
+description_source:
+  label: Bandcamp
+  url: https://mohinder.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0021474261_10.jpg
+  width: 1200
+  height: 819
+  page: https://mohinder.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mohinder.bandcamp.com
+releases:
+- title: Nitwits
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0588244913_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mohinder.bandcamp.com/album/nitwits
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3019226023
+      track: 2074026780
+  source: https://mohinder.bandcamp.com/album/nitwits
+  with_links: []
+- title: The Mission
+  type: lp
+  year: 1994
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0460820006_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mohinder.bandcamp.com/album/the-mission
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2521545002
+      track: 179540392
+  source: https://mohinder.bandcamp.com/album/the-mission
+  with_links: []
+- title: Transient Sequences
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/UwoFjgKBleEr_mspfGZySTyDJ-j2tVlNMx6gmglPQxk/rs:fit/g:sm/q:90/h:368/w:369/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzkz/MTYtMTI1MTQ5MDMx/OC5qcGVn.jpeg
+    width: 369
+    height: 368
+  listen:
+    url: https://www.youtube.com/watch?v=g-8cvU-pAuw
+    platform: youtube
+    embed:
+      type: youtube
+      video: g-8cvU-pAuw
+  source: https://www.discogs.com/master/646077-Mohinder-Transient-Sequences
+  with_links: []
+- title: O Nation, You Bleed From Many Wounds, 1896
+  type: lp
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2083874865_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mohinder.bandcamp.com/album/o-nation-you-bleed-from-many-wounds-1896
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3738585419
+      track: 206972542
+  source: https://mohinder.bandcamp.com/album/o-nation-you-bleed-from-many-wounds-1896
+  with_links: []
+live: []
+members:
+- name: Clay Parton
+  id: discogs:588449
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Duster
+    slug: null
+  - name: Eiafuawn
+    slug: null
+  - name: Jenny Piccolo
+    slug: null
+  - name: Calm
+    slug: null
+  - name: Breasts
+    slug: null
+  - name: El Buzzard
+    slug: null
+  - name: Valium Aggelein
+    slug: null
+  - name: Stumpy
+    slug: null
+  - name: Vomit Pancakes
+    slug: null
+  - name: Parton Kooper Planetarium
+    slug: null
+  - name: two boys alright
+    slug: null
+  - name: Sooj
+    slug: null
+- name: Albert Menduno
+  id: discogs:629824
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Haelah
+    slug: null
+  - name: Calm
+    slug: null
+  - name: A-Set
+    slug: null
+- name: James Fuhring
+  id: discogs:1303821
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Makara
+    slug: makara
+  - name: The Anasazi
+    slug: null
+  - name: Jenny Piccolo
+    slug: null
+  - name: Stumpy
+    slug: null
+- name: Canaan Dove Amber
+  id: discogs:2364058
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Duster
+    slug: null
+  - name: Calm
+    slug: null
+  - name: Helvetia
+    slug: null
+  - name: Valium Aggelein
+    slug: null
+  - name: Sooj
+    slug: null
+connected:
+- name: Makara
+  slug: makara
+  via:
+  - James Fuhring
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mohinder
+- label: Discogs
+  url: https://www.discogs.com/artist/862160-Mohinder
+- label: Bandcamp
+  url: https://mohinder.bandcamp.com

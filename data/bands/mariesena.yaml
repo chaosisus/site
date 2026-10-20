@@ -1,0 +1,139 @@
+name: Mariesena
+slug: mariesena
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Ukraine
+country_code: UA
+city: Odesa
+region: null
+geo:
+  lat: 46.4857
+  lon: 30.7438
+formed: 2012
+formed_basis: source
+ended: 2014
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2014
+description: Mariesena is the four friends from Odessa - the city on the Black Sea. Most of all they like to hang out on the 3rd floor of an abandoned shoe factory, where they play their dark, melodic and emotional music in styles such as emo, screamo and post-hardcore. With music Mariesena expresses their personal experiences of love, broken friendship, memories from childhood and adult philosophy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mariesena/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a3b573d56c76448ac4be8619f1926064.jpg
+  width: 1280
+  height: 960
+  page: https://www.last.fm/music/Mariesena/+images/a3b573d56c76448ac4be8619f1926064
+  credit: Last.fm user ValikMonster
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://mariesena.bandcamp.com
+releases:
+- title: Self-Titled
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1122536911_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mariesena.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 363796648
+      track: 3066606884
+  source: https://mariesena.bandcamp.com/album/self-titled
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Aleska
+  - Bears
+  cover:
+    url: https://f4.bcbits.com/img/a2180192780_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mariesena.bandcamp.com/album/3-way-split-w-aleska-bears
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2527992247
+      track: 3790975340
+  source: https://mariesena.bandcamp.com/album/3-way-split-w-aleska-bears
+  with_links:
+  - name: Aleska
+    slug: aleska
+  - name: Bears
+    slug: null
+- title: Ruth
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0708687336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontlivelikeme.bandcamp.com/album/ruth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 524909992
+      track: 4086123571
+  source: https://dontlivelikeme.bandcamp.com/album/ruth
+  with_links: []
+live: []
+members:
+- name: valik
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: artem m
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: artem b
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: artem k
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Yotsuya Kaidan
+  slug: yotsuya-kaidan
+  via:
+  - Валик Лапшин
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c91c6d86-3a36-47de-8618-00019122b315
+- label: Last.fm
+  url: https://www.last.fm/music/Mariesena
+- label: Discogs
+  url: https://www.discogs.com/artist/3853675-Mariesena
+- label: Bandcamp
+  url: https://mariesena.bandcamp.com

@@ -1,0 +1,79 @@
+name: Lorne Malvo
+slug: lorne-malvo
+aka:
+- LORNE MALVO
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Sillé Le Guillaume
+region: null
+geo:
+  lat: 48.1832
+  lon: -0.1289
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Murailles (2023)'
+periods: null
+description: screamo hardcore band from le mans, france.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6025732-Lorne-Malvo
+photo:
+  url: https://f4.bcbits.com/img/0031030570_10.jpg
+  width: 1200
+  height: 655
+  page: https://wearelornemalvo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wearelornemalvo.bandcamp.com
+releases:
+- title: Lorne Malvo
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3258372635_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/lorne-malvo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1445738521
+      track: 3279266065
+  source: https://zegemabeachrecords.bandcamp.com/album/lorne-malvo
+  with_links: []
+- title: Murailles
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0105104429_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seasidesuiciderecords.bandcamp.com/album/ssr-021-lorne-malvo-murailles
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1585604042
+      track: 3360479690
+  source: https://seasidesuiciderecords.bandcamp.com/album/ssr-021-lorne-malvo-murailles
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lorne+Malvo
+- label: Discogs
+  url: https://www.discogs.com/artist/6025732-Lorne-Malvo
+- label: Bandcamp
+  url: https://wearelornemalvo.bandcamp.com

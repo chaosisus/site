@@ -1,0 +1,67 @@
+name: ingoodhands
+slug: ingoodhands
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Texas
+geo: null
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: life with my name on it (2022)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://ing00dhands.bandcamp.com
+releases:
+- title: life with my name on it
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2596330638_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ing00dhands.bandcamp.com/album/life-with-my-name-on-it
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3208125132
+      track: 2436832124
+  source: https://ing00dhands.bandcamp.com/album/life-with-my-name-on-it
+  with_links: []
+- title: st
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1891886071_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ing00dhands.bandcamp.com/album/st
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2745436119
+      track: 666520530
+  source: https://ing00dhands.bandcamp.com/album/st
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ingoodhands
+- label: Bandcamp
+  url: https://ing00dhands.bandcamp.com

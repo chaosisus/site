@@ -1,0 +1,143 @@
+name: Clavel
+slug: clavel
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- chaotic
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: Clavel formed in late Fall 2017, to prove the personal is political.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Clavel/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d6b673d5e326a05689bb9e3fe496abd7.jpg
+  width: 300
+  height: 300
+  page: https://www.last.fm/music/Clavel
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://clavelfeels.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Emma Goldman
+  cover:
+    url: https://f4.bcbits.com/img/a3504020064_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://clavelfeels.bandcamp.com/album/emma-goldman-clavel-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4057049391
+      track: 3894142531
+  source: https://clavelfeels.bandcamp.com/album/emma-goldman-clavel-split
+  with_links:
+  - name: Emma Goldman
+    slug: emma-goldman
+live:
+- title: Clavel - May 29, 2019
+  url: https://www.youtube.com/watch?v=22mhe6H1AAM
+  channel: Xibolton
+  kind: full_set
+  year: 2019
+  seconds: 907
+  views: 170
+  embed:
+    type: youtube
+    video: 22mhe6H1AAM
+- title: Clavel - April 7, 2019
+  url: https://www.youtube.com/watch?v=PMK3UZzAZ8c
+  channel: Xibolton
+  kind: full_set
+  year: 2019
+  seconds: 853
+  views: 142
+  embed:
+    type: youtube
+    video: PMK3UZzAZ8c
+- title: Clavel (Live) @ Honey Hive Gallery 01.17.2019 (FULL SET BOOTLEG)
+  url: https://www.youtube.com/watch?v=7Luie-x1ifQ
+  channel: fungipower
+  kind: full_set
+  year: 2019
+  seconds: 751
+  views: 51
+  embed:
+    type: youtube
+    video: 7Luie-x1ifQ
+members:
+- name: Rosa Delgado
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2017–present
+  also: []
+- name: edward
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2017–2018
+  also: []
+- name: eric
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: 2017–2019
+  also: []
+- name: mike
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2019–2020
+  also: []
+- name: tyler
+  id: null
+  status: former
+  roles:
+  - drums
+  years: 2017–2022
+  also: []
+- name: jaime
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: 2020–2022
+  also: []
+connected:
+- name: For Your Health
+  slug: for-your-health
+  via:
+  - Rosa Delgado
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Clavel
+- label: Bandcamp
+  url: https://clavelfeels.bandcamp.com

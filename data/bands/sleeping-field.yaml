@@ -1,0 +1,113 @@
+name: sleeping field
+slug: sleeping-field
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2014
+formed_basis: source
+ended: 2019
+status: inactive
+status_basis: source
+periods:
+- - 2014
+  - 2019
+description: Canadian post-hardcore band based in Montreal, Quebec. Formed in 2014 under the name Fedderweit; changed name to Sleeping Field in 2016.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10667944-Sleeping-Field
+photo: null
+links:
+- label: bandcamp
+  url: https://sleepingfield.bandcamp.com
+releases:
+- title: sleeping field
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3063294974_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleepingfield.bandcamp.com/album/sleeping-field
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3805409626
+      track: 267982165
+  source: https://sleepingfield.bandcamp.com/album/sleeping-field
+  with_links: []
+live: []
+members:
+- name: Pierre-Charles Payer
+  id: discogs:10666948
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Zyphoid Process
+    slug: null
+- name: Simon Talbot
+  id: discogs:10666957
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Screaming Demons
+    slug: null
+  - name: The Zyphoid Process
+    slug: null
+  - name: Polish Mi Yaya
+    slug: null
+- name: Maxance Vassart
+  id: discogs:10667059
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: The Zyphoid Process
+    slug: null
+- name: Michael Guglia
+  id: discogs:10667950
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Marée Noire
+    slug: maree-noire
+  - name: Cloudhopper
+    slug: null
+  - name: Polish Mi Yaya
+    slug: null
+- name: Huy-Binh Nguyen
+  id: discogs:10668943
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Marée Noire
+  slug: maree-noire
+  via:
+  - Michael Guglia
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sleeping+Field
+- label: Discogs
+  url: https://www.discogs.com/artist/10667944-Sleeping-Field
+- label: Bandcamp
+  url: https://sleepingfield.bandcamp.com

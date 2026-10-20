@@ -1,0 +1,83 @@
+name: Semi-Illegal
+slug: semi-illegal
+aka:
+- Semi-Illegal Tribute
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Fort Wayne
+region: Indiana
+geo:
+  lat: 41.1306
+  lon: -85.1289
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2025
+  - null
+description: Screamo band from Fort Wayne, Indiana. Formed in April 2025.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/18208251-Semi-Illegal
+photo:
+  url: https://i.discogs.com/RN0ONE8WMdxYyNE94uEILZGYQiRg_J50mBbTfVe0CMA/rs:fit/g:sm/q:90/h:398/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4MjA4/MjUxLTE3ODgyNDk5/MjQtNzk0Mi5qcGVn.jpeg
+  width: 599
+  height: 398
+  page: https://www.discogs.com/artist/18208251-Semi-Illegal
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://semi-illegaltribute.bandcamp.com
+releases:
+- title: frail as the leaves that shiver on spray
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2841074946_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://semi-illegaltribute.bandcamp.com/album/frail-as-the-leaves-that-shiver-on-spray
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2886116300
+      track: 4076385653
+  source: https://semi-illegaltribute.bandcamp.com/album/frail-as-the-leaves-that-shiver-on-spray
+  with_links: []
+live: []
+members:
+- name: xya
+  id: discogs:16636763
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ash
+  id: discogs:16636766
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Semi-Illegal
+- label: Discogs
+  url: https://www.discogs.com/artist/18208251-Semi-Illegal
+- label: Bandcamp
+  url: https://semi-illegaltribute.bandcamp.com

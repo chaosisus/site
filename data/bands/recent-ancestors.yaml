@@ -1,0 +1,92 @@
+name: Recent Ancestors
+slug: recent-ancestors
+aka:
+- recent ancestors
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: s/t (2021)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://recentancestors.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2676150664_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://behappyrecords.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3902281852
+      track: 4183040310
+  source: https://behappyrecords.bandcamp.com/album/s-t
+  with_links: []
+live: []
+members:
+- name: Craig Woods
+  id: discogs:870451
+  status: current
+  roles:
+  - guitar
+  - bass
+  - keyboards
+  - vocals
+  years: null
+  also:
+  - name: Fall On Deaf Years
+    slug: fall-on-deaf-years
+  - name: Towers
+    slug: null
+  - name: D'amore
+    slug: null
+  - name: Kick Rocks
+    slug: null
+  - name: A Million Fucking Towers
+    slug: null
+  - name: Public Towers
+    slug: null
+  - name: Peter & Craig
+    slug: null
+  - name: Elder
+    slug: null
+  - name: The Combine
+    slug: null
+  - name: Pain Within
+    slug: null
+  - name: Ryerose
+    slug: null
+  - name: Hot Bagels
+    slug: null
+connected:
+- name: Fall On Deaf Years
+  slug: fall-on-deaf-years
+  via:
+  - Craig Woods
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Recent+Ancestors
+- label: Discogs
+  url: https://www.discogs.com/artist/10606762-Recent-Ancestors
+- label: Bandcamp
+  url: https://recentancestors.bandcamp.com

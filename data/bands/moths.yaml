@@ -1,0 +1,165 @@
+name: MOTHS
+slug: moths
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Houston
+region: null
+geo:
+  lat: 29.7633
+  lon: -95.3633
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: FRESHDIRT (2017)'
+periods: null
+description: screamo/experimental band from Houston, Texas.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Moths/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0013390963_10.jpg
+  width: 900
+  height: 600
+  page: https://moths.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://moths.bandcamp.com
+releases:
+- title: Moths
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1900746722_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moths.bandcamp.com/album/moths
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1984341317
+      track: 3442921448
+  source: https://moths.bandcamp.com/album/moths
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Gillian Carter
+  cover:
+    url: https://f4.bcbits.com/img/a1687675706_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moths.bandcamp.com/album/split-w-gillian-carter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2912038018
+      track: 3783692219
+  source: https://moths.bandcamp.com/album/split-w-gillian-carter
+  with_links:
+  - name: Gillian Carter
+    slug: gillian-carter
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - HAUNTER
+  cover:
+    url: https://f4.bcbits.com/img/a1437143717_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moths.bandcamp.com/album/moths-haunter-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 187798852
+      track: 2112819765
+  source: https://moths.bandcamp.com/album/moths-haunter-split
+  with_links:
+  - name: HAUNTER
+    slug: null
+- title: FRESHDIRT
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3891209712_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://infiniteweed.bandcamp.com/album/freshdirt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1811391453
+      track: 1674819327
+  source: https://infiniteweed.bandcamp.com/album/freshdirt
+  with_links: []
+live:
+- title: Like Moths to Flames ~ Full set ~ 1/30/14 on ROCK HARD LIVE
+  url: https://www.youtube.com/watch?v=6fcAY2wPexo
+  channel: Rock Hard Live
+  kind: full_set
+  year: 2014
+  seconds: 1841
+  views: 16943
+  embed:
+    type: youtube
+    video: 6fcAY2wPexo
+- title: Moths. Live (Full Set) @ Rabbitfoot Records. Titusville FL 01/03/2013
+  url: https://www.youtube.com/watch?v=rBjDynVki3M
+  channel: Moths Noise
+  kind: full_set
+  year: 2013
+  seconds: 1792
+  views: 929
+  embed:
+    type: youtube
+    video: rBjDynVki3M
+members:
+- name: Ryan Valadez
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Alex Blanchard
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chris Dunaway
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Burger
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://moths.bandcamp.com

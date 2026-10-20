@@ -1,0 +1,220 @@
+name: Prevail
+slug: prevail
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Myrtle Beach
+region: South Carolina
+geo:
+  lat: 33.6891
+  lon: -78.8867
+formed: 1994
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Time To Die (1999)'
+periods: null
+description: Hardcore band from Scranton/Florence/Columbia, South Carolina (USA), active between 1994 - 1998 and 2025.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/795913-Prevail-2
+photo:
+  url: https://f4.bcbits.com/img/0031736829_10.jpg
+  width: 1079
+  height: 950
+  page: https://prevailhc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://prevailhc.bandcamp.com
+releases:
+- title: '...With Such Emotion'
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/gFORwJSo9XnonEwSiU3iQcs3Jc05wlxlkMuvbExJIOA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjUw/NDItMTUyOTg2Mjk0/OC03NDc3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=PqnFbXeS3hw
+    platform: youtube
+    embed:
+      type: youtube
+      video: PqnFbXeS3hw
+  source: https://www.discogs.com/master/903417-Prevail-2-With-Such-Emotion
+  with_links: []
+- title: Forget The Differences
+  type: split
+  year: 1996
+  with:
+  - Stretch Arm Strong
+  cover:
+    url: https://i.discogs.com/KVDQGj4G6sSbTpIQVXSFgb-d3vCHE6TiCu4CqiLAHdE/rs:fit/g:sm/q:90/h:389/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1MjI0/NS0xMTc2NjcyNDAz/LmpwZWc.jpeg
+    width: 400
+    height: 389
+  listen:
+    url: https://www.youtube.com/watch?v=QFmS0cDgJ7o
+    platform: youtube
+    embed:
+      type: youtube
+      video: QFmS0cDgJ7o
+  source: https://www.discogs.com/master/539292-Prevail-2-Stretch-Arm-Strong-Forget-The-Differences
+  with_links:
+  - name: Stretch Arm Strong
+    slug: null
+- title: New Foundations
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/dwdMplSk3FgodEQzBVLjHOOFtrqJ0vnvQf6Z6mrPlNk/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTc4/NjctMTcxNDk0MjEy/OS01ODY5LmpwZWc.jpeg
+    width: 595
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kP37PI6xOfcQJJDIvp0jyWonvvWGLdOVI
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kP37PI6xOfcQJJDIvp0jyWonvvWGLdOVI
+  source: https://www.discogs.com/release/3457867-Prevail-2-New-Foundations
+  with_links: []
+- title: Prevail
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0063614456_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://prevailhc.bandcamp.com/album/prevail
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1532334277
+      track: 2197502608
+  source: https://prevailhc.bandcamp.com/album/prevail
+  with_links: []
+- title: Time To Die
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/uSlBht5yLZR41nxkQ0BDewCiMZL6a4OsfqcEtBVhXf8/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTc0/MDEwLTE3NzUzMjIw/NTctOTU3My5qcGVn.jpeg
+    width: 450
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/36974010-Prevail-2-Time-To-Die
+  with_links: []
+- title: Faded Words...
+  type: lp
+  year: null
+  with: []
+  cover:
+    url: https://i.discogs.com/F2z1ohhjdPp5MN0BdhnOihweFReYMprJwISQD9aRnUk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTc5/NDM2LTE3MjA1NjMx/OTUtOTAwMy5wbmc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/31179436-Prevail-2-Faded-Words
+  with_links: []
+live: []
+members:
+- name: Jaime Owens
+  id: discogs:795916
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tommy Davis
+  id: discogs:2601432
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Hassan I Sabbah
+    slug: hassan-i-sabbah
+  - name: Rinse
+    slug: null
+- name: Evan Sellers
+  id: discogs:4356447
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Chris Massey
+  id: discogs:4720668
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mark Rodgers
+  id: discogs:4720671
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Rinse
+    slug: null
+- name: Steve Hart
+  id: discogs:11162792
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Day Of Suffering
+    slug: null
+  - name: No Tomorrow
+    slug: null
+  - name: Mania For Conquest
+    slug: null
+  - name: Sect
+    slug: null
+  - name: Bakteerit
+    slug: null
+- name: Shawn Williams
+  id: discogs:724624
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Index for Potential Suicide
+    slug: index-for-potential-suicide
+  - name: Belizbeha
+    slug: null
+  - name: Stretch Arm Strong
+    slug: null
+  - name: Rinse
+    slug: null
+- name: Brad Jordan
+  id: discogs:4398090
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Hassan I Sabbah
+  slug: hassan-i-sabbah
+  via:
+  - Tommy Davis
+- name: Index for Potential Suicide
+  slug: index-for-potential-suicide
+  via:
+  - Shawn Williams
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/795913-Prevail-2
+- label: Bandcamp
+  url: https://prevailhc.bandcamp.com

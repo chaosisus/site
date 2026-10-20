@@ -1,0 +1,245 @@
+name: Lich
+slug: lich
+aka:
+- LICH
+genres:
+- screamo
+tags:
+- crust
+country: United Kingdom
+country_code: GB
+city: Kent
+region: null
+geo: null
+formed: 2010
+formed_basis: source
+ended: 2017
+status: inactive
+status_basis: source
+periods:
+- - 2010
+  - 2017
+description: Sludge/Hardcore band from Kent/London, United Kingdom.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2148062-Lich-2
+photo:
+  url: https://f4.bcbits.com/img/0004112574_10.jpg
+  width: 720
+  height: 482
+  page: https://lich.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lich.bandcamp.com
+releases:
+- title: Lich
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/LWdneyB95cMqGmeaxsp0TtjBbBZg72ArEN1-oq5OwqE/rs:fit/g:sm/q:90/h:600/w:451/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDYx/NDktMTQ3MDkyMTIw/OS0yMDU4LmpwZWc.jpeg
+    width: 451
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Qi_PchpbxDQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: Qi_PchpbxDQ
+  source: https://www.discogs.com/master/925231-Lich-2-Lich
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Resurrectionists
+  cover:
+    url: https://f4.bcbits.com/img/a1506273221_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lich.bandcamp.com/album/split-12-w-resurrectionists
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3300373512
+      track: 2231426540
+  source: https://lich.bandcamp.com/album/split-12-w-resurrectionists
+  with_links:
+  - name: Resurrectionists
+    slug: resurrectionists
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Human Junk
+  - Man Hands
+  cover:
+    url: https://coverartarchive.org/release/409d319a-f87d-4c93-8cad-265c91d4e3e8/41996018496-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/57248025-5904-42d8-ad19-85442342e307
+  with_links:
+  - name: Human Junk
+    slug: null
+  - name: Man Hands
+    slug: null
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Man Hands
+  cover:
+    url: https://f4.bcbits.com/img/a3119790474_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lich.bandcamp.com/album/split-10-w-man-hands
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1113257710
+      track: 520690698
+  source: https://lich.bandcamp.com/album/split-10-w-man-hands
+  with_links:
+  - name: Man Hands
+    slug: null
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Human Junk
+  cover:
+    url: https://f4.bcbits.com/img/a2566897161_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://winhteinrecords.bandcamp.com/album/lich-human-junk-5
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4133012453
+      track: 3352752354
+  source: https://lich.bandcamp.com/album/split-5-w-human-junk
+  with_links:
+  - name: Human Junk
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Ossario
+  cover:
+    url: https://f4.bcbits.com/img/a4053653663_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freshoutbreak.bandcamp.com/album/split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2763291690
+      track: 4232487129
+  source: https://freshoutbreak.bandcamp.com/album/split-2
+  with_links:
+  - name: Ossario
+    slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Moloch
+  cover:
+    url: https://f4.bcbits.com/img/a3858770854_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lich.bandcamp.com/album/split-w-moloch
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1415626311
+      track: 3765280558
+  source: https://lich.bandcamp.com/album/split-w-moloch
+  with_links:
+  - name: Moloch
+    slug: null
+live: []
+members:
+- name: Rob
+  id: discogs:1923059
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Me and Goliath
+    slug: me-and-goliath
+  - name: Kilik
+    slug: null
+- name: Derek Ludwig
+  id: discogs:5744390
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Battle of Wolf 359
+    slug: battle-of-wolf-359
+  - name: Narwhal
+    slug: null
+  - name: Constraint
+    slug: null
+  - name: Human Achievement
+    slug: null
+- name: Oli
+  id: discogs:9380338
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Samantha Fairclough
+  id: discogs:13779709
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Battle of Wolf 359
+    slug: battle-of-wolf-359
+  - name: Jøtnarr
+    slug: null
+  - name: Grim Harvest
+    slug: null
+- name: Steve Martens
+  id: discogs:13779712
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Me and Goliath
+    slug: me-and-goliath
+  - name: Kilik
+    slug: null
+connected:
+- name: Battle of Wolf 359
+  slug: battle-of-wolf-359
+  via:
+  - Derek Ludwig
+  - Samantha Fairclough
+- name: Me and Goliath
+  slug: me-and-goliath
+  via:
+  - Rob
+  - Steve Martens
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/647f7358-f896-4493-977b-877b0536a1a5
+- label: Discogs
+  url: https://www.discogs.com/artist/2148062-Lich-2
+- label: Bandcamp
+  url: https://lich.bandcamp.com

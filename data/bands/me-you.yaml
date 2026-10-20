@@ -1,0 +1,146 @@
+name: Me + You
+slug: me-you
+aka:
+- Me Vs. You
+- Me+You
+- Me+you
+- me+you
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Redondo Beach
+region: California
+geo:
+  lat: 33.8492
+  lon: -118.3884
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2022
+  - null
+description: Screamo band from Redondo Beach, California.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1424370-MeYou
+photo: null
+links:
+- label: bandcamp
+  url: https://meplusyou.bandcamp.com
+releases:
+- title: Is An Empty Bottle
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1208145196_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/is-an-empty-bottle
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1280758912
+      track: 4249575201
+  source: https://oliverglennrecords.bandcamp.com/album/is-an-empty-bottle
+  with_links: []
+- title: Short-Lived Memory
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1716310332_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meplusyou.bandcamp.com/album/short-lived-memory
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 171891736
+      track: 2739649510
+  source: https://meplusyou.bandcamp.com/album/short-lived-memory
+  with_links: []
+- title: Connecting the dots
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0003213718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meplusyou.bandcamp.com/album/connecting-the-dots
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1540204623
+      track: 393337234
+  source: https://meplusyou.bandcamp.com/album/connecting-the-dots
+  with_links: []
+live: []
+members:
+- name: David L
+  id: discogs:16069272
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kyle R
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nicholas Z
+  id: discogs:16069266
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Diego R
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Aidan J
+  id: null
+  status: current
+  roles:
+  - saxophone
+  years: null
+  also: []
+- name: Topher Beauchamp
+  id: discogs:16069269
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Aiden Jennings
+  id: discogs:16069275
+  status: former
+  roles:
+  - saxophone
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/me%252Byou
+- label: Discogs
+  url: https://www.discogs.com/artist/1424370-MeYou
+- label: Bandcamp
+  url: https://meplusyou.bandcamp.com

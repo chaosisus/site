@@ -1,0 +1,111 @@
+name: Fröken Agda
+slug: froken-agda
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Umeå
+region: null
+geo:
+  lat: 63.8284
+  lon: 20.2597
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Västerbottens plink plonk screamo
+description_source:
+  label: Bandcamp
+  url: https://frokenagda.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0044896341_10.jpg
+  width: 1200
+  height: 861
+  page: https://frokenagda.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://frokenagda.bandcamp.com
+releases:
+- title: Smultronstället
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1652422527_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://frokenagda.bandcamp.com/album/smultronst-llet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2467261115
+      track: 1573654006
+  source: https://frokenagda.bandcamp.com/album/smultronst-llet
+  with_links: []
+- title: Umeå Split
+  type: split
+  year: 2026
+  with:
+  - Ionlyfeelsafewheniminyourarms
+  cover:
+    url: https://f4.bcbits.com/img/a2037795072_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://frokenagda.bandcamp.com/album/ume-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2082795911
+      track: 380658471
+  source: https://frokenagda.bandcamp.com/album/ume-split
+  with_links:
+  - name: Ionlyfeelsafewheniminyourarms
+    slug: null
+live:
+- title: Fröken Agda live @ Verket, Umeå [13 Nov 2025]
+  url: https://www.youtube.com/watch?v=3zC-xIzqZgk
+  channel: Bring Da Ruckus Hardcore
+  kind: full_set
+  year: 2025
+  seconds: 1956
+  views: 220
+  embed:
+    type: youtube
+    video: 3zC-xIzqZgk
+- title: FRÖKEN AGDA LIVE @ VERKET, UMEÅ [Mörker på ingång]
+  url: https://www.youtube.com/watch?v=6QSuzkpP-Xk
+  channel: New day Rising
+  kind: full_set
+  year: 2025
+  seconds: 1549
+  views: 146
+  embed:
+    type: youtube
+    video: 6QSuzkpP-Xk
+- title: 'Fröken Agda Live @ Verket 25-09-2026 Start Today #001 FULL SET'
+  url: https://www.youtube.com/watch?v=v1K6Ndp5Q38
+  channel: Start Today
+  kind: full_set
+  year: 2026
+  seconds: 1966
+  views: 39
+  embed:
+    type: youtube
+    video: v1K6Ndp5Q38
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fr%C3%B6ken+Agda
+- label: Discogs
+  url: https://www.discogs.com/artist/17798433-Fröken-Agda
+- label: Bandcamp
+  url: https://frokenagda.bandcamp.com

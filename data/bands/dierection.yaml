@@ -1,0 +1,89 @@
+name: dierection
+slug: dierection
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: EP (2015)'
+periods: null
+description: Emoviolence from Moscow, Russia. By the same members of Minaret.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Dierection/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0006332831_10.jpg
+  width: 1200
+  height: 800
+  page: https://dierection.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dierection.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2399060166_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dierection.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2980870420
+      track: 3631800235
+  source: https://dierection.bandcamp.com/album/ep
+  with_links: []
+live: []
+members:
+- name: Oleg
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Yegor
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Timur
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Sergey
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Dierection
+- label: Bandcamp
+  url: https://dierection.bandcamp.com

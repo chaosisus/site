@@ -1,0 +1,76 @@
+name: calmandsecure
+slug: calmandsecure
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Columbus
+region: Ohio
+geo:
+  lat: 39.9612
+  lon: -82.9988
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://calmandsecure.bandcamp.com
+releases:
+- title: Glass In The Mouth Of The Sun
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0323845358_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://calmandsecure.bandcamp.com/album/glass-in-the-mouth-of-the-sun
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 17292033
+      track: 2331992472
+  source: https://calmandsecure.bandcamp.com/album/glass-in-the-mouth-of-the-sun
+  with_links: []
+live: []
+members:
+- name: Jonathan Thompson
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Chaz Frazer
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Sean Vandegrift
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Darrell Chess
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/calmandsecure
+- label: Bandcamp
+  url: https://calmandsecure.bandcamp.com

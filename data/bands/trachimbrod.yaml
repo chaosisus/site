@@ -1,0 +1,183 @@
+name: Trachimbrod
+slug: trachimbrod
+aka:
+- TRACHIMBROD
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2008
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Leda (2016)'
+periods: null
+description: Trachimbrod (Come Across Trachimbrod) is a post-rock band from Jönköping, Sweden formed in 2008.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Trachimbrod/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/19b5e6891d564bfda7f81c617332a9b0.jpg
+  width: 621
+  height: 413
+  page: https://www.last.fm/music/Trachimbrod
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://trachimbrod.bandcamp.com
+releases:
+- title: Eating People Is Easy
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/lCP4r_fBEgYlhW1aVad2LbFzeb_RM9tQf6Ei0k5R0Gg/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjU0/OTktMTMyNzUxMTMz/OC5qcGVn.jpeg
+    width: 300
+    height: 300
+  listen: null
+  source: https://www.discogs.com/release/3365499-Come-Across-Trachimbrod-Eating-People-Is-Easy
+  with_links: []
+- title: Eclarion
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/jDkl-axRpPfZPUfzLrqhRcj51kwKJD_XF5QDEUeTd74/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjU0/OTEtMTMyNzUxMDk1/OC5qcGVn.jpeg
+    width: 200
+    height: 200
+  listen: null
+  source: https://www.discogs.com/master/485272-Come-Across-Trachimbrod-Eclarion
+  with_links: []
+- title: Come Across Trachimbrod | Marasme
+  type: split
+  year: 2010
+  with:
+  - Marasme
+  cover:
+    url: https://i.discogs.com/efunUad6aFcRYmUOklwpg4WoDCtaGAk4xOIP4W50IQw/rs:fit/g:sm/q:90/h:200/w:289/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDc5/MzAtMTI3ODYyNjQy/Ny5qcGVn.jpeg
+    width: 289
+    height: 200
+  listen: null
+  source: https://www.discogs.com/release/2347930-Come-Across-Trachimbrod-and-Marasme-Come-Across-Trachimbrod-Marasme-Split-CD
+  with_links:
+  - name: Marasme
+    slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Sore Eyelids
+  cover:
+    url: https://i.discogs.com/rGHnqjxf-QLaND5I7FKLL-Y2pMA1g4PD9yi1M8BuOmQ/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzE4/NDYtMTM2ODcyODQ5/Ni03MjM5LmpwZWc.jpeg
+    width: 400
+    height: 400
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nS6aUdafcpp5l68z3k5h2JQdTxVjFrHno
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nS6aUdafcpp5l68z3k5h2JQdTxVjFrHno
+  source: https://www.discogs.com/master/595457-Trachimbrod-Sore-Eyelids-Split
+  with_links:
+  - name: Sore Eyelids
+    slug: null
+- title: Leda
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3479811624_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk103-trachimbrod-leda-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3017004845
+      track: 3057124602
+  source: https://dogknightsproductions.bandcamp.com/album/dk103-trachimbrod-leda-lp
+  with_links: []
+live:
+- title: Trachimbrod ~ Live @ Tabačka Kulturfabrik, Košice
+  url: https://www.youtube.com/watch?v=LEmP8TCdNZI
+  channel: fffourth
+  kind: full_set
+  year: 2012
+  seconds: 948
+  views: 1649
+  embed:
+    type: youtube
+    video: LEmP8TCdNZI
+members:
+- name: Hannes Ek
+  id: discogs:2824980
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Max Anderhell
+  id: discogs:2824981
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Lukas Feurst
+  id: discogs:2824982
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Nionde Plågan
+    slug: nionde-plagan
+  - name: I Love Your Lifestyle
+    slug: null
+- name: Gustaf Byström
+  id: discogs:2824984
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dino Kuljaninovic
+  id: discogs:2824985
+  status: current
+  roles:
+  - backing vocals
+  - guitar
+  years: null
+  also: []
+- name: Kristoffer Byström
+  id: discogs:4997288
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Bromma Disco
+    slug: null
+connected:
+- name: Nionde Plågan
+  slug: nionde-plagan
+  via:
+  - Lukas Feurst
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/22434f98-cd92-4abd-8ddf-686b69a66cbf
+- label: Last.fm
+  url: https://www.last.fm/music/Trachimbrod
+- label: Discogs
+  url: https://www.discogs.com/artist/2290807-Trachimbrod
+- label: Bandcamp
+  url: https://trachimbrod.bandcamp.com

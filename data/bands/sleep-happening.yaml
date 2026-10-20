@@ -1,0 +1,85 @@
+name: sleep//happening
+slug: sleep-happening
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Yakima
+region: Washington
+geo:
+  lat: 46.6021
+  lon: -120.5059
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 9" (2015)'
+periods: null
+description: SLEEP//HAPPENING is a 4-piece Screamo band from Yakima WA
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/sleep%2F%2Fhappening/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4bf7c5572354284087a5ac7109a4fcc8.jpg
+  width: 1000
+  height: 1000
+  page: https://www.last.fm/music/sleep%2F%2Fhappening
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sleephappening.bandcamp.com
+releases:
+- title: 9"
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2709653486_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleephappening.bandcamp.com/album/9
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 273989427
+      track: 952542020
+  source: https://sleephappening.bandcamp.com/album/9
+  with_links: []
+live: []
+members:
+- name: garty
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: ashlei
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: xaq
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: jon
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sleep%2F%2Fhappening
+- label: Bandcamp
+  url: https://sleephappening.bandcamp.com

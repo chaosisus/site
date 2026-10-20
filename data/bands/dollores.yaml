@@ -1,0 +1,83 @@
+name: Dollores
+slug: dollores
+aka:
+- DOLLORES
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Ukraine
+country_code: UA
+city: null
+region: Vinnytsia
+geo: null
+formed: 2010
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 2010
+  - 2012
+description: Dollores is an emo/rock band with female screaming vocals formed in 2010 in Vinnitsa, Ukraine.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Dollores/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f78598a8cf424a94900f9ddff50c872c.jpg
+  width: 1212
+  height: 1246
+  page: https://www.last.fm/music/Dollores
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://dollores.bandcamp.com
+releases:
+- title: Dollores
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/lufZQr3k0aK7n-K7euNMWKuYkY_JuxEWy2WWhIPLVnc/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODkz/MzUtMTQwNTUwMjE0/NC03NjE2LmpwZWc.jpeg
+    width: 300
+    height: 300
+  listen: null
+  source: https://www.discogs.com/release/5889335-Dollores-Dollores
+  with_links: []
+- title: Orphan
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1531030160_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dollores.bandcamp.com/album/orphan
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3239736553
+      track: 3528503784
+  source: https://dollores.bandcamp.com/album/orphan
+  with_links: []
+live: []
+members:
+- name: Тоня
+  id: mb:79a64ef0-1a56-47fe-a7d2-591f162d983e
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/072f9248-1955-48bf-9060-cd384fae9d02
+- label: Last.fm
+  url: https://www.last.fm/music/Dollores
+- label: Discogs
+  url: https://www.discogs.com/artist/3914837-Dollores
+- label: Bandcamp
+  url: https://dollores.bandcamp.com

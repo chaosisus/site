@@ -1,0 +1,86 @@
+name: 4BPM
+slug: 4bpm
+aka: []
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Lethbridge
+region: Alberta
+geo:
+  lat: 49.7
+  lon: -112.8186
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: To you, someday (2024)'
+periods: null
+description: Skarmz/screamo/fast band from Lethbridge, Alberta.
+description_source:
+  label: Bandcamp
+  url: https://4bpm.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0036882408_10.jpg
+  width: 1200
+  height: 932
+  page: https://4bpm.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://4bpm.bandcamp.com
+releases:
+- title: Attic Sounds
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0689256487_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://4bpm.bandcamp.com/album/attic-sounds
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 410499046
+      track: 1318235292
+  source: https://4bpm.bandcamp.com/album/attic-sounds
+  with_links: []
+- title: To you, someday
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1423191147_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://4bpm.bandcamp.com/album/to-you-someday
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1147450899
+      track: 1806200125
+  source: https://4bpm.bandcamp.com/album/to-you-someday
+  with_links: []
+live:
+- title: 4BPM- Playing The Field- Live in Fernie, August 28th, 2021
+  url: https://www.youtube.com/watch?v=fOQYT44LzV4
+  channel: 4BPM
+  kind: live_song
+  year: 2021
+  seconds: 133
+  views: 238
+  embed:
+    type: youtube
+    video: fOQYT44LzV4
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/4BPM
+- label: Bandcamp
+  url: https://4bpm.bandcamp.com

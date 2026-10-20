@@ -1,0 +1,89 @@
+name: Nivra
+slug: nivra
+aka: []
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Sassari
+region: null
+geo:
+  lat: 40.7259
+  lon: 8.5555
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/64377037457dceb165eeb79b2f614864.jpg
+  width: 1200
+  height: 898
+  page: https://www.last.fm/music/Nivra
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nivraskramz.bandcamp.com
+releases:
+- title: Rena
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1870619287_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nivraskramz.bandcamp.com/album/rena
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3195342048
+      track: 1095114682
+  source: https://nivraskramz.bandcamp.com/album/rena
+  with_links: []
+live: []
+members:
+- name: Kira
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Posa
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Manu
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Ga
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b35f5c7e-071a-459c-b276-8edcfa9054d7
+- label: Last.fm
+  url: https://www.last.fm/music/Nivra
+- label: Bandcamp
+  url: https://nivraskramz.bandcamp.com

@@ -1,0 +1,69 @@
+name: aphotique
+slug: aphotique
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Trio from Saint-Petersburg
+description_source:
+  label: Bandcamp
+  url: https://aphotique.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1bf9609442ba4724293cdcb110f8870f.jpg
+  width: 1280
+  height: 853
+  page: https://www.last.fm/music/aphotique
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://aphotique.bandcamp.com
+releases:
+- title: '59'
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1774638995_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aphotique.bandcamp.com/album/59
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1013129325
+      track: 153921048
+  source: https://aphotique.bandcamp.com/album/59
+  with_links: []
+live:
+- title: Aphotique - full show  @ zoccolo 2.0 04/20/25
+  url: https://www.youtube.com/watch?v=vSGIcrhU5pY
+  channel: Pavel Kireev
+  kind: full_set
+  year: 2025
+  seconds: 1693
+  views: 83
+  embed:
+    type: youtube
+    video: vSGIcrhU5pY
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/aphotique
+- label: Bandcamp
+  url: https://aphotique.bandcamp.com

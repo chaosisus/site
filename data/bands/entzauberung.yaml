@@ -1,0 +1,112 @@
+name: Entzauberung
+slug: entzauberung
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: France
+country_code: FR
+city: Paris
+region: null
+geo:
+  lat: 48.8534
+  lon: 2.3488
+formed: 2015
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2021)'
+periods: null
+description: Entzauberung is a one man emoviolence band from Paris, France.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Entzauberung/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://entzauberung.bandcamp.com
+releases:
+- title: Entzauberung
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2934542595_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://entzauberung.bandcamp.com/album/entzauberung
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 161102373
+      track: 2948043267
+  source: https://entzauberung.bandcamp.com/album/entzauberung
+  with_links: []
+- title: The Love We Think We Deserve
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0460731253_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://entzauberung.bandcamp.com/album/the-love-we-think-we-deserve
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2614823817
+      track: 3999869060
+  source: https://entzauberung.bandcamp.com/album/the-love-we-think-we-deserve
+  with_links: []
+- title: Drops
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4106861757_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/drops
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2455511002
+      track: 2165497856
+  source: https://larry187.bandcamp.com/album/drops
+  with_links: []
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - mirin bide
+  cover:
+    url: https://f4.bcbits.com/img/a0770585109_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://entzauberung.bandcamp.com/album/split-with-mirin-bide
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2304821202
+      track: 3142229611
+  source: https://entzauberung.bandcamp.com/album/split-with-mirin-bide
+  with_links:
+  - name: mirin bide
+    slug: mirin-bide
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Entzauberung
+- label: Discogs
+  url: https://www.discogs.com/artist/6431445-Entzauberung
+- label: Bandcamp
+  url: https://entzauberung.bandcamp.com

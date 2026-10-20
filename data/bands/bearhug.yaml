@@ -1,0 +1,150 @@
+name: Bearhug
+slug: bearhug
+aka: []
+genres:
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: Glasgow
+region: Scotland
+geo:
+  lat: 55.8651
+  lon: -4.2576
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Glasgow, Scotland.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15373104-Bearhug-4
+photo:
+  url: https://i.discogs.com/ED3TLN-kEXHQhvYFP-0QoBHHtL1wwl7R9FgNrSvPQKQ/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1Mzcz/MTA0LTE3ODY3MTk0/NjctNzAwMi5qcGVn.jpeg
+  width: 600
+  height: 400
+  page: https://www.discogs.com/artist/15373104-Bearhug-4
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/15373104-Bearhug-4
+releases:
+- title: Twenty Twenty Four Split
+  type: split
+  year: 2024
+  with:
+  - snooker
+  cover:
+    url: https://f4.bcbits.com/img/a3691596275_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hunkofplasticrecords.bandcamp.com/album/twenty-twenty-four-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2406444232
+      track: 3098495700
+  source: https://hunkofplasticrecords.bandcamp.com/album/twenty-twenty-four-split
+  with_links:
+  - name: snooker
+    slug: null
+- title: Bearhug
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1678458280_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hunkofplasticrecords.bandcamp.com/album/bearhug
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 789201276
+      track: 279373407
+  source: https://hunkofplasticrecords.bandcamp.com/album/bearhug
+  with_links: []
+live:
+- title: Bearhug - The Audio Lounge, Glasgow - 22.11.24
+  url: https://www.youtube.com/watch?v=20rCs55kGIk
+  channel: Hunkofplastic Records
+  kind: full_set
+  year: 2024
+  seconds: 1463
+  views: 554
+  embed:
+    type: youtube
+    video: 20rCs55kGIk
+- title: Bearhug first show (FULL SET)
+  url: https://www.youtube.com/watch?v=1wfDFkMmjIU
+  channel: studdedturtlezine
+  kind: full_set
+  year: 2024
+  seconds: 1225
+  views: 203
+  embed:
+    type: youtube
+    video: 1wfDFkMmjIU
+- title: Bearhug - FULL SET 8/8/25
+  url: https://www.youtube.com/watch?v=9P0u7gSgW4I
+  channel: studdedturtlezine
+  kind: full_set
+  year: 2025
+  seconds: 1163
+  views: 112
+  embed:
+    type: youtube
+    video: 9P0u7gSgW4I
+members:
+- name: ienvyyourheartforbeingclosertoyouthanieverwillbe
+  id: mb:44d3074d-0501-4051-9af0-5bfc8fb5c1b3
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: nest
+    slug: null
+- name: nest
+  id: mb:096be4f7-858b-4ee7-a24d-9fd7bf240f53
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Nathaniel Lue
+  id: discogs:15377931
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Allmylifeneededwasasenseofsomeplacetogo
+    slug: null
+- name: West McGuire
+  id: discogs:15377934
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Faking Pretty
+    slug: null
+- name: Finlay Mayers-Porras
+  id: discogs:16363633
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: John Osbourne
+  id: discogs:16363639
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/f81dff6b-1db6-4dbc-8866-e2bf9a312347
+- label: Discogs
+  url: https://www.discogs.com/artist/15373104-Bearhug-4

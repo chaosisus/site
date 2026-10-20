@@ -1,0 +1,115 @@
+name: Kuronuma
+slug: kuronuma
+aka: []
+genres:
+- screamo
+tags:
+- shoegaze
+country: Canada
+country_code: CA
+city: St. John'S
+region: Newfoundland and Labrador
+geo:
+  lat: 47.5649
+  lon: -52.7093
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: screamo from St. John's, Newfoundland.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Kuronuma/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0007075094_10.jpg
+  width: 960
+  height: 719
+  page: https://kuronuma.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kuronuma.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0798392826_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kuronuma.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1407016914
+      track: 170106349
+  source: https://kuronuma.bandcamp.com/album/ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - heiße
+  cover:
+    url: https://f4.bcbits.com/img/a3117438992_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kuronuma.bandcamp.com/album/hei-e-kuronuma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3497751254
+      track: 2824000420
+  source: https://kuronuma.bandcamp.com/album/hei-e-kuronuma
+  with_links:
+  - name: heiße
+    slug: heisse
+live: []
+members:
+- name: Jack Heneghan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Longmay
+    slug: longmay
+- name: Riley Pike
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jamie Perry
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Damon Dooley
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Longmay
+    slug: longmay
+connected:
+- name: Longmay
+  slug: longmay
+  via:
+  - Jack Heneghan
+  - Damon Dooley
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kuronuma
+- label: Discogs
+  url: https://www.discogs.com/artist/5640279-Kuronuma
+- label: Bandcamp
+  url: https://kuronuma.bandcamp.com

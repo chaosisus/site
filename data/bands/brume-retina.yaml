@@ -1,0 +1,150 @@
+name: Brume Retina
+slug: brume-retina
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Agresse Gueule (2010)'
+periods: null
+description: French screamo/punk/hardcore/noise rock band founded in 2005
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1441112-Brume-Retina
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4766c2643f7b4f7bb5753d42722e84e4.jpg
+  width: 500
+  height: 333
+  page: https://www.last.fm/music/Brume+Retina
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1441112-Brume-Retina
+releases:
+- title: Linéaire Des Libres
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/5jqT7NueqfYks4hbMdEfvMcmCw1K7kjc-3AY5wiA7PU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTEy/ODctMTc3NDYwNTEy/NC02NzE3LmpwZWc.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=4yHH7gMoMOw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4yHH7gMoMOw
+  source: https://www.discogs.com/release/2451287-Brume-Retina-Linéaire-Des-Libres
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Hiro
+  cover:
+    url: https://i.discogs.com/JnQrKGjPNAVqQaNKpjXAOcDPJcsZG_NflmlF303pmtk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDk4/MTYtMTY0NDc2NzI3/NC04MzQzLmpwZWc.jpeg
+    width: 600
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch?v=FZZbi87FGdQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: FZZbi87FGdQ
+  source: https://www.discogs.com/master/127904-Brume-Retina-Hiro-17-Brume-Retina-Hiro
+  with_links:
+  - name: Hiro
+    slug: null
+- title: Agresse Gueule
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/n8opOCL1VAdLa4GsIeHEfPGEuthK2_nPFgnD8U5Xf3g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjAx/NTctMTY1NjgzOTQ4/MS04OTMwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=X3aNPmT3xLQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: X3aNPmT3xLQ
+  source: https://www.discogs.com/master/401418-Brume-Retina-Agresse-Gueule
+  with_links: []
+live: []
+members:
+- name: Thomas Calégari
+  id: discogs:1130120
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Lab°
+    slug: null
+  - name: General Dub
+    slug: null
+  - name: Urine
+    slug: null
+  - name: DSB
+    slug: null
+  - name: K-Iman
+    slug: null
+  - name: Asylum Pyre
+    slug: null
+- name: Thomas Giraud
+  id: discogs:2573736
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Gameness
+    slug: gameness
+- name: Jérôme Sigonneau
+  id: discogs:2573762
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Gameness
+    slug: gameness
+  - name: Revok
+    slug: null
+- name: Vincent Fouere
+  id: discogs:2573775
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Gameness
+    slug: gameness
+  - name: Call Us As You Wish !
+    slug: null
+  - name: Seekers Of The Truth
+    slug: null
+  - name: You Will Never Appear On TV With Such A Face
+    slug: null
+  - name: Ride That Sexy Horse
+    slug: null
+connected:
+- name: Gameness
+  slug: gameness
+  via:
+  - Thomas Giraud
+  - Jérôme Sigonneau
+  - Vincent Fouere
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Brume+Retina
+- label: Discogs
+  url: https://www.discogs.com/artist/1441112-Brume-Retina

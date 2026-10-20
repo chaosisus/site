@@ -1,0 +1,101 @@
+name: Nunca pasa nada
+slug: nunca-pasa-nada
+aka:
+- NUNCA PASA NADA
+- Nunca Pasa Nada
+- nunca pasa nada
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Colombia
+country_code: CO
+city: Bello
+region: null
+geo:
+  lat: 6.3373
+  lon: -75.558
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo band from Bello, Colombia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17143015-Nunca-Pasa-Nada
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/697fc3c9ce9601252be522c2f53e6da4.jpg
+  width: 1205
+  height: 1135
+  page: https://www.last.fm/music/NUNCA+PASA+NADA
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/17143015-Nunca-Pasa-Nada
+releases:
+- title: ronda 8 cantos
+  type: split
+  year: 2025
+  with:
+  - Cielöscuro
+  - Emily!Brontë
+  - Escara
+  - Malenia
+  - Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+  - Impulso Feral
+  - Kattleya
+  cover:
+    url: https://f4.bcbits.com/img/a4157596749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1057128619
+      track: 309791179
+  source: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+  with_links:
+  - name: Cielöscuro
+    slug: cieloscuro
+  - name: Emily!Brontë
+    slug: emily-bronte
+  - name: Escara
+    slug: escara
+  - name: Malenia
+    slug: malenia
+  - name: Recuerdo Acariciar con Miedo las Alas de un Ave Herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: Impulso Feral
+    slug: impulso-feral
+  - name: Kattleya
+    slug: kattleya
+- title: guia para comprender los sueños
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3697799137_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nidofisicos.bandcamp.com/album/nunca-pasa-nada-guia-para-comprender-los-sue-os
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3888715518
+      track: 3360845541
+  source: https://nidofisicos.bandcamp.com/album/nunca-pasa-nada-guia-para-comprender-los-sue-os
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/NUNCA+PASA+NADA
+- label: Discogs
+  url: https://www.discogs.com/artist/17143015-Nunca-Pasa-Nada

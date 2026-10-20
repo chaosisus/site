@@ -1,0 +1,162 @@
+name: Tenue
+slug: tenue
+aka:
+- TENUE
+- Tênue
+genres:
+- screamo
+- emo-crust
+tags:
+- crust
+- emo
+country: Spain
+country_code: ES
+city: A Guarda
+region: Galicia
+geo:
+  lat: 41.9013
+  lon: -8.8742
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2016
+  - null
+description: Tenue are a 4-piece hardcore punk band from A Guarda, Spain. Their music blends elements of emo, neocrust, screamo, black metal and ambient soundscapes. They released their debut 4-song "Demo MMXVII" in 2017, their follow up full length "Anábasis" in 2018, a half-hourlong track called "Territorios" in 2021 and their latest album "Arcos, Bóvedas, Pórticos" in 2024.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Tenue/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4ee64b6ab874200f20cf881abc8aae20.jpg
+  width: 1200
+  height: 1050
+  page: https://www.last.fm/music/Tenue
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://tenuepunx.bandcamp.com
+releases:
+- title: Anabasis
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2202611325_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seitanshellbikepunks.bandcamp.com/album/bp-03-tenue-anabasis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2144514153
+      track: 2153869694
+  source: https://seitanshellbikepunks.bandcamp.com/album/bp-03-tenue-anabasis
+  with_links: []
+- title: Territorios
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2181308607_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theplagueofman.bandcamp.com/album/territorios
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4260545939
+  source: https://theplagueofman.bandcamp.com/album/territorios
+  with_links: []
+- title: Arcos, Bóvedas, Pórticos
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0234129845_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/arcos-b-vedas-p-rticos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1619958824
+      track: 1078315749
+  source: https://zegemabeachrecords.bandcamp.com/album/arcos-b-vedas-p-rticos
+  with_links: []
+live:
+- title: TENUE - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=aO-Nz0xry1o
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 1904
+  views: 973
+  embed:
+    type: youtube
+    video: aO-Nz0xry1o
+- title: Tenue Live @ Punks Contra O Apartheid, CS O Fuscalho, A Guarda 06/12/25
+  url: https://www.youtube.com/watch?v=iS7t5bXtb7E
+  channel: pepeelgras
+  kind: full_set
+  year: 2025
+  seconds: 1908
+  views: 598
+  embed:
+    type: youtube
+    video: iS7t5bXtb7E
+- title: '[RDR] TENUE - 29.8.24 (PUB LA GROTTA PIUMAZZO)'
+  url: https://www.youtube.com/watch?v=Q_BWgxO2Vq4
+  channel: RDR
+  kind: full_set
+  year: 2024
+  seconds: 2225
+  views: 1224
+  embed:
+    type: youtube
+    video: Q_BWgxO2Vq4
+- title: Tenue (live at Fluff Fest 2023)
+  url: https://www.youtube.com/watch?v=QzgXO_U9zek
+  channel: Aclys
+  kind: full_set
+  year: 2023
+  seconds: 783
+  views: 1286
+  embed:
+    type: youtube
+    video: QzgXO_U9zek
+- title: Tenue - Live Buril 2022
+  url: https://www.youtube.com/watch?v=ez6VCzkiMjI
+  channel: Napalm Fest
+  kind: full_set
+  year: 2022
+  seconds: 823
+  views: 1148
+  embed:
+    type: youtube
+    video: ez6VCzkiMjI
+- title: Tenue Territorios Live in Vienna Full Set
+  url: https://www.youtube.com/watch?v=nrTX7jEmuok
+  channel: Rotten Falafel
+  kind: full_set
+  year: 2022
+  seconds: 2316
+  views: 823
+  embed:
+    type: youtube
+    video: nrTX7jEmuok
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c0ed4f64-d8c3-48d1-868a-f041953fb92c
+- label: Last.fm
+  url: https://www.last.fm/music/Tenue
+- label: Discogs
+  url: https://www.discogs.com/artist/6605593-Tenue
+- label: Bandcamp
+  url: https://tenuepunx.bandcamp.com

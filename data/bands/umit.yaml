@@ -1,0 +1,102 @@
+name: Ümit
+slug: umit
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Mexico
+country_code: MX
+city: null
+region: null
+geo: null
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Ambient/Screamo duo from Mexico. Since 2021
+description_source:
+  label: Bandcamp
+  url: https://umit.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0043284157_10.jpg
+  width: 1200
+  height: 1200
+  page: https://umit.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://umit.bandcamp.com
+releases:
+- title: Tek Atış
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2946929180_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://umit.bandcamp.com/album/tek-at
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1550837742
+      track: 2311899618
+  source: https://umit.bandcamp.com/album/tek-at
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Jamais Vu
+  - Razones para el olvido
+  - Portia
+  - Löri
+  cover:
+    url: https://f4.bcbits.com/img/a1901170249_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://umit.bandcamp.com/album/5-way-split-jamais-vu-razones-para-el-olvido-portia-l-ri-mit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1648600244
+      track: 3033358566
+  source: https://umit.bandcamp.com/album/5-way-split-jamais-vu-razones-para-el-olvido-portia-l-ri-mit
+  with_links:
+  - name: Jamais Vu
+    slug: jamais-vu
+  - name: Razones para el olvido
+    slug: razones-para-el-olvido
+  - name: Portia
+    slug: null
+  - name: Löri
+    slug: lori
+live: []
+members:
+- name: Elí Gutiérrez
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Christian Gutiérrez
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%C3%9Cmit
+- label: Discogs
+  url: https://www.discogs.com/artist/17582691-Ümit-4
+- label: Bandcamp
+  url: https://umit.bandcamp.com

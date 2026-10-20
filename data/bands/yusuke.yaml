@@ -1,0 +1,160 @@
+name: Yusuke
+slug: yusuke
+aka:
+- YUSUKE
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: null
+region: Illinois
+geo: null
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2014)'
+periods: null
+description: Normal/Pekin/Sunnyland/Champaign, Illinois screamo founded in April 2013. Four people playing fast screamo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Yusuke/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003869326_10.jpg
+  width: 960
+  height: 643
+  page: https://yusuke.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://yusuke.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2141004587_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4029752224
+      track: 3933647355
+  source: https://larry187.bandcamp.com/album/ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Delos
+  cover:
+    url: https://f4.bcbits.com/img/a1642812357_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yusuke.bandcamp.com/album/split-7-with-delos-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2342743561
+      track: 3983060445
+  source: https://yusuke.bandcamp.com/album/split-7-with-delos-2
+  with_links:
+  - name: Delos
+    slug: delos
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Lori Berenson
+  cover:
+    url: https://f4.bcbits.com/img/a2933384383_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yusuke.bandcamp.com/album/split-12-with-lori-berenson
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2617588125
+      track: 2999579449
+  source: https://yusuke.bandcamp.com/album/split-12-with-lori-berenson
+  with_links:
+  - name: Lori Berenson
+    slug: lori
+live:
+- title: Yusuke - First Show (FULL SET 5/31/13)
+  url: https://www.youtube.com/watch?v=QGrgahCZrG8
+  channel: Ben
+  kind: full_set
+  year: 2013
+  seconds: 1041
+  views: 702
+  embed:
+    type: youtube
+    video: QGrgahCZrG8
+members:
+- name: Tyler Berchtold
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tony Smith
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ryan Hill
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+- name: Matt Smith
+  id: null
+  status: current
+  roles:
+  - bass
+  - piano
+  years: null
+  also:
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+connected:
+- name: Gas Up Yr Hearse!
+  slug: gas-up-yr-hearse
+  via:
+  - Ryan Hill
+  - Matt Smith
+  - Thomas Carney
+- name: 60659-c
+  slug: 60659-c
+  via:
+  - Thomas Carney
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Thomas Carney
+- name: Majorel
+  slug: majorel
+  via:
+  - Thomas Carney
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Yusuke
+- label: Bandcamp
+  url: https://yusuke.bandcamp.com

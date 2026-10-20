@@ -1,0 +1,115 @@
+name: Sear
+slug: sear
+aka:
+- SEAR
+- sear
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Charleston
+region: South Carolina
+geo:
+  lat: 32.7763
+  lon: -79.9327
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Sear is a band with members from both North Carolina and South Carolina, USA and they have released one EP named "Grief in V stages" (2023). Their music is said to have combined influences from various different genres such as screamo, black metal, grindcore, and death metal.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Sear/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042194316_10.jpg
+  width: 1197
+  height: 1200
+  page: https://searcultt.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://searcultt.bandcamp.com
+releases:
+- title: Grief In V Stages
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1226370754_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/grief-in-v-stages
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 459791202
+      track: 3233117805
+  source: https://tombtreetapes.bandcamp.com/album/grief-in-v-stages
+  with_links: []
+- title: O Merciful
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1014939562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/o-merciful
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2905215743
+      track: 2683190385
+  source: https://tombtreetapes.bandcamp.com/album/o-merciful
+  with_links: []
+live: []
+members:
+- name: Austin Parson
+  id: null
+  status: current
+  roles:
+  - drums
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: To Forget
+    slug: to-forget
+- name: Nate McKinley
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Innerout
+    slug: innerout
+  - name: To Forget
+    slug: to-forget
+- name: Travis Wolfe
+  id: null
+  status: current
+  roles:
+  - synthesizer
+  years: null
+  also: []
+connected:
+- name: To Forget
+  slug: to-forget
+  via:
+  - Nate McKinley
+  - Andy Munz
+  - Austin Parson
+- name: Innerout
+  slug: innerout
+  via:
+  - Nate McKinley
+sources:
+- label: Bandcamp
+  url: https://searcultt.bandcamp.com

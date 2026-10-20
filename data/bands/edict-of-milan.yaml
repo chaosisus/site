@@ -1,0 +1,107 @@
+name: Edict of Milan
+slug: edict-of-milan
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Sioux Falls
+region: South Dakota
+geo:
+  lat: 43.5437
+  lon: -96.728
+formed: 1999
+formed_basis: source
+ended: 2000
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2000
+description: Edict of Milan was a short-lived four-piece screamo/emo-hardcore band from Sioux Falls, South Dakota.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4087998-Edict-Of-Milan
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/867eaad1c9a34984c9dcc96c285525c1.jpg
+  width: 640
+  height: 480
+  page: https://www.last.fm/music/Edict+of+Milan
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4087998
+releases:
+- title: Edict of Milan
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/ee14f351-6ba4-4a54-9107-3e08eef88c33/41686047877-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=axJXPaq_OKQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: axJXPaq_OKQ
+  source: https://musicbrainz.org/release-group/628767db-21c3-4280-81c9-6089ce623c05
+  with_links: []
+live: []
+members:
+- name: Aaron Hagen
+  id: discogs:11023568
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Sinking Steps...Rising Eyes
+    slug: sinking-steps-rising-eyes
+- name: Dan Nissen
+  id: discogs:11023565
+  status: current
+  roles:
+  - drums
+  - piano
+  years: null
+  also:
+  - name: Examination of the...
+    slug: examination-of-the
+- name: Jon Parker
+  id: discogs:2739624
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Nodes Of Ranvier
+    slug: null
+  - name: March In Arms
+    slug: null
+- name: David
+  id: discogs:11023562
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Examination of the...
+  slug: examination-of-the
+  via:
+  - Dan Nissen
+- name: Sinking Steps...Rising Eyes
+  slug: sinking-steps-rising-eyes
+  via:
+  - Aaron Hagen
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e7e7b4c0-e22a-4c0b-aa4e-0fda062f7677
+- label: Last.fm
+  url: https://www.last.fm/music/Edict+of+Milan
+- label: Discogs
+  url: https://www.discogs.com/artist/4087998-Edict-Of-Milan

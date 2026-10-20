@@ -1,0 +1,68 @@
+name: Pathos
+slug: pathos
+aka: []
+genres:
+- screamo
+tags: []
+country: Singapore
+country_code: SG
+city: null
+region: null
+geo: null
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Pathos (2011)'
+periods: null
+description: Pathos is a five piece screamo band from Singapore and they sure have stories to tell.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Pathos/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/de530a33fd28495f86007484162a9d0b.jpg
+  width: 960
+  height: 638
+  page: https://www.last.fm/music/Pathos/+images/de530a33fd28495f86007484162a9d0b
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://peythos.bandcamp.com
+releases:
+- title: Pathos
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0762020676_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://peythos.bandcamp.com/album/pathos-e-p
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3165817477
+      track: 3839331456
+  source: https://peythos.bandcamp.com/album/pathos-e-p
+  with_links: []
+live: []
+members: []
+connected:
+- name: Sjanse
+  slug: sjanse
+  via:
+  - Wall Probo
+  - Amatos
+- name: istilah
+  slug: istilah
+  via:
+  - Amatos
+- name: Zainichi!
+  slug: zainichi
+  via:
+  - Wall Probo
+sources:
+- label: Bandcamp
+  url: https://peythos.bandcamp.com

@@ -1,0 +1,873 @@
+name: To Be Gentle
+slug: to-be-gentle
+aka:
+- TO BE GENTLE
+- To be gentle
+- to be gentle
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+- post-rock
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2017
+  - null
+description: Eugene, Oregon's To Be Gentle was a three-piece that drew from the cathartic screamo framework, while building upon it and expanding it outward into an idiosyncratic sound that they could call their own. They played a melodic style of screamo that implemented the sonic tenets of many other genres, including post-rock, atmospheric black metal, emo, melodic hardcore, and even ambient at times.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/To+Be+Gentle/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5cb723474266be7b50ecde36f694f811.jpg
+  width: 1440
+  height: 1054
+  page: https://www.last.fm/music/To+Be+Gentle
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://tobegentle.bandcamp.com
+releases:
+- title: I LOVE YOU
+  type: split
+  year: 2018
+  with:
+  - thisisasummaryofwhoiam
+  cover:
+    url: https://f4.bcbits.com/img/a3491490420_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/i-love-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2221503152
+      track: 3804317499
+  source: https://tobegentle.bandcamp.com/album/i-love-you
+  with_links:
+  - name: thisisasummaryofwhoiam
+    slug: null
+- title: L'autre Côté de la Peur
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1844013733_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/lautre-c-t-de-la-peur
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2440131040
+      track: 536960659
+  source: https://larry187.bandcamp.com/album/lautre-c-t-de-la-peur
+  with_links: []
+- title: To Be Gentle
+  type: split
+  year: 2019
+  with:
+  - i love you
+  cover:
+    url: https://f4.bcbits.com/img/a3825035328_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/to-be-gentle-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4261053103
+      track: 3929520282
+  source: https://larry187.bandcamp.com/album/to-be-gentle-2
+  with_links:
+  - name: i love you
+    slug: null
+- title: Deterred Route
+  type: split
+  year: 2020
+  with:
+  - Opheliac
+  cover:
+    url: https://i.discogs.com/iT3cSt582GInI82vCyFtTc8sqZ3s1i7RpYvTABMWOsI/rs:fit/g:sm/q:90/h:600/w:554/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODk4/MDQ4LTE2NTAwOTE2/MDItMTE4Ny5qcGVn.jpeg
+    width: 554
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=yxwUp2SNy94
+    platform: youtube
+    embed:
+      type: youtube
+      video: yxwUp2SNy94
+  source: https://www.discogs.com/release/22898048-To-Be-Gentle-Opheliac-Deterred-Route
+  with_links:
+  - name: Opheliac
+    slug: null
+- title: Every Day/Ardent Light
+  type: ep
+  year: 2020
+  with:
+  - Jean Scene Creamers
+  - Every Day
+  - Ardent Light
+  cover:
+    url: https://f4.bcbits.com/img/a0539572683_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jeanscenecreamers.bandcamp.com/album/to-be-gentle-every-day-ardent-light
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2473199633
+      track: 2711095040
+  source: https://www.discogs.com/release/17401525-To-Be-Gentle-Every-DayArdent-Light
+  with_links:
+  - name: Jean Scene Creamers
+    slug: null
+  - name: Every Day
+    slug: null
+  - name: Ardent Light
+    slug: null
+- title: Letters To
+  type: split
+  year: 2020
+  with:
+  - Indisposed
+  cover:
+    url: https://f4.bcbits.com/img/a0533511092_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/letters-to
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 23111135
+      track: 413803909
+  source: https://larry187.bandcamp.com/album/letters-to
+  with_links:
+  - name: Indisposed
+    slug: indisposed
+- title: septemberthirteenthtwentytwenty
+  type: split
+  year: 2020
+  with:
+  - sowithout.
+  cover:
+    url: https://f4.bcbits.com/img/a0314888495_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sowithout.bandcamp.com/album/septemberthirteenthtwentytwenty
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3083133553
+      track: 2435304555
+  source: https://sowithout.bandcamp.com/album/septemberthirteenthtwentytwenty
+  with_links:
+  - name: sowithout.
+    slug: sowithout
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - armywives
+  - Alas
+  - mirin bide
+  cover:
+    url: https://f4.bcbits.com/img/a2299532476_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/split-with-armywives-alas-mirin-bide
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 287917520
+      track: 3288439608
+  source: https://tobegentle.bandcamp.com/album/split-with-armywives-alas-mirin-bide
+  with_links:
+  - name: armywives
+    slug: armywives
+  - name: Alas
+    slug: alas
+  - name: mirin bide
+    slug: mirin-bide
+- title: Ataraxy
+  type: split
+  year: 2021
+  with:
+  - Sadness
+  cover:
+    url: https://f4.bcbits.com/img/a2314770515_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/ataraxy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3882365271
+      track: 3689862758
+  source: https://tobegentle.bandcamp.com/album/ataraxy
+  with_links:
+  - name: Sadness
+    slug: null
+- title: Catatonia
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2141633681_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/catatonia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3467549081
+      track: 3238601341
+  source: https://tobegentle.bandcamp.com/album/catatonia
+  with_links: []
+- title: Dooms of Love
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0870256287_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/dooms-of-love
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1686608513
+      track: 3544899166
+  source: https://tobegentle.bandcamp.com/album/dooms-of-love
+  with_links: []
+- title: Holy Numbers
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2232232589_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/holy-numbers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1076447820
+  source: https://tobegentle.bandcamp.com/album/holy-numbers
+  with_links: []
+- title: I Love You, But I Will Not Forgive You
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2003018000_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/i-love-you-but-i-will-not-forgive-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2142058120
+      track: 2214068063
+  source: https://tobegentle.bandcamp.com/album/i-love-you-but-i-will-not-forgive-you
+  with_links: []
+- title: Isoldeve (To Shake the Hand of Your Deepest Fear)
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2935798933_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/isoldeve-to-shake-the-hand-of-your-deepest-fear
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1152758010
+      track: 372337627
+  source: https://tobegentle.bandcamp.com/album/isoldeve-to-shake-the-hand-of-your-deepest-fear
+  with_links: []
+- title: Lessons in Self-Acceptance
+  type: ep
+  year: 2021
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=bty8CVLyQQA,QRVxw_jV7wU
+    platform: youtube
+    embed:
+      type: youtube
+      video: bty8CVLyQQA
+      videos:
+      - bty8CVLyQQA
+      - QRVxw_jV7wU
+  source: https://musicbrainz.org/release-group/48ff3dbe-0043-425e-b424-effc20f98d5b
+  with_links: []
+- title: let us go then, you and i
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3061947496_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/let-us-go-then-you-and-i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 648543274
+      track: 4282016439
+  source: https://tobegentle.bandcamp.com/album/let-us-go-then-you-and-i
+  with_links: []
+- title: The Sound of the Muse
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/82b62d5e-27ba-4ce5-b044-8ea5b9369a2f/43362655336-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=t3QgGz2aHhw,rYdGvyQRD-Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: t3QgGz2aHhw
+      videos:
+      - t3QgGz2aHhw
+      - rYdGvyQRD-Y
+  source: https://musicbrainz.org/release-group/ea59b21f-3544-46d1-b61d-39c5bca3e2ad
+  with_links: []
+- title: Trauma Responses
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2600598521_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/trauma-responses
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 224502482
+      track: 2581171480
+  source: https://tobegentle.bandcamp.com/album/trauma-responses
+  with_links: []
+- title: A Haunting Admission
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3017874334_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/a-haunting-admission
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 227943806
+      track: 2591850193
+  source: https://tobegentle.bandcamp.com/album/a-haunting-admission
+  with_links: []
+- title: 'A Place To Rest My Ruined Head: A Sonic Memoir'
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2326378736_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/a-place-to-rest-my-ruined-head-a-sonic-memoir
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3662437824
+      track: 1759502868
+  source: https://tobegentle.bandcamp.com/album/a-place-to-rest-my-ruined-head-a-sonic-memoir
+  with_links: []
+- title: A Reflection
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4069811992_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/a-reflection
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4010995460
+      track: 2375469592
+  source: https://tobegentle.bandcamp.com/album/a-reflection
+  with_links: []
+- title: Amplifier
+  type: split
+  year: 2022
+  with:
+  - Opheliac
+  cover:
+    url: https://f4.bcbits.com/img/a0425618376_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/amplifier-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4241125702
+      track: 3303726414
+  source: https://tobegentle.bandcamp.com/album/amplifier-2
+  with_links:
+  - name: Opheliac
+    slug: null
+- title: Endless Circles / Pathways To Emotional Arrest
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1462330352_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/endless-circles-pathways-to-emotional-arrest
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1310973842
+      track: 594271055
+  source: https://tobegentle.bandcamp.com/album/endless-circles-pathways-to-emotional-arrest
+  with_links: []
+- title: Eternal Mathgrind of the Spotless Mind
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3541729125_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/eternal-mathgrind-of-the-spotless-mind
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 481503982
+      track: 507148686
+  source: https://musicbrainz.org/release-group/c69235ca-b87f-4535-9e24-821452b93288
+  with_links: []
+- title: Every Time
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/708fffa9-c59d-4709-961a-1da5d14e6d4e/42723966354-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=cdpZaJG1Jew,WyLM2yVHYf4
+    platform: youtube
+    embed:
+      type: youtube
+      video: cdpZaJG1Jew
+      videos:
+      - cdpZaJG1Jew
+      - WyLM2yVHYf4
+  source: https://musicbrainz.org/release-group/071b9b12-e7e2-45e0-bfec-d87dc5a7e070
+  with_links: []
+- title: it always hurts and one day it will win
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0430501416_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/it-always-hurts-and-one-day-it-will-win
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 539008932
+      track: 3608878427
+  source: https://tombtreetapes.bandcamp.com/album/it-always-hurts-and-one-day-it-will-win
+  with_links: []
+- title: Love Is the Only Way Out
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3506143986_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/love-is-the-only-way-out-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3357967685
+      track: 2612997857
+  source: https://tobegentle.bandcamp.com/album/love-is-the-only-way-out-2
+  with_links: []
+- title: Unbroken
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0661813629_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/unbroken
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2579401518
+      track: 4146002776
+  source: https://tombtreetapes.bandcamp.com/album/unbroken
+  with_links: []
+- title: Worlds Collide
+  type: split
+  year: 2022
+  with:
+  - The Civil War in France
+  - Face Turn
+  - old pride
+  - Summer 2000
+  cover:
+    url: https://f4.bcbits.com/img/a3308800700_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://faceturntx.bandcamp.com/album/worlds-collide
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1222349122
+      track: 794368218
+  source: https://faceturntx.bandcamp.com/album/worlds-collide
+  with_links:
+  - name: The Civil War in France
+    slug: the-civil-war-in-france
+  - name: Face Turn
+    slug: null
+  - name: old pride
+    slug: old-pride
+  - name: Summer 2000
+    slug: null
+- title: Wounded
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0111930593_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/wounded
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3492048131
+      track: 3640205914
+  source: https://larry187.bandcamp.com/album/wounded
+  with_links: []
+- title: Aural Trauma and Anti-Sound
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2525477915_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/aural-trauma-and-anti-sound
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2896850577
+      track: 2274938179
+  source: https://tobegentle.bandcamp.com/album/aural-trauma-and-anti-sound
+  with_links: []
+- title: I Am Wailing On the Eighth Storey, Unready To End My Life
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3392138436_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/i-am-wailing-on-the-eighth-storey-unready-to-end-my-life
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4126312517
+      track: 2319506851
+  source: https://tobegentle.bandcamp.com/album/i-am-wailing-on-the-eighth-storey-unready-to-end-my-life
+  with_links: []
+- title: Loneliness Will Sit Over Our Roofs With Brooding Wings
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3478007288_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/loneliness-will-sit-over-our-roofs-with-brooding-wings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3951985865
+      track: 1927444688
+  source: https://tobegentle.bandcamp.com/album/loneliness-will-sit-over-our-roofs-with-brooding-wings
+  with_links: []
+- title: Symptomatic
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1523970926_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/symptomatic
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3287283953
+      track: 1889010546
+  source: https://tobegentle.bandcamp.com/album/symptomatic
+  with_links: []
+- title: Unyielding Joy / Elements Conducive To Unassailable Heartbreak
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0199258727_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/unyielding-joy-elements-conducive-to-unassailable-heartbreak
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3438651727
+      track: 1794723817
+  source: https://tobegentle.bandcamp.com/album/unyielding-joy-elements-conducive-to-unassailable-heartbreak
+  with_links: []
+- title: What Keeps Me Here
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2117813755_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/what-keeps-me-here
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2566406242
+      track: 4034810562
+  source: https://tobegentle.bandcamp.com/album/what-keeps-me-here
+  with_links: []
+- title: Wilted
+  type: split
+  year: 2023
+  with:
+  - Snip
+  cover:
+    url: https://f4.bcbits.com/img/a2235951625_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/wilted-split-with-snip
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1126370372
+      track: 2774968900
+  source: https://tobegentle.bandcamp.com/album/wilted-split-with-snip
+  with_links:
+  - name: Snip
+    slug: null
+- title: CGDGBD A#FCFAC
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/83caf170-7a43-4d81-bd31-93b943996cc3/39201794394-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/06c212b1-c483-44f2-87e1-32ba3d5efccb
+  with_links: []
+- title: Inner Child Healing
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1450153275_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/inner-child-healing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 85677754
+      track: 832221711
+  source: https://tobegentle.bandcamp.com/album/inner-child-healing
+  with_links: []
+- title: I Am a Spiritual Being Having a Human Experience
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0719279247_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/i-am-a-spiritual-being-having-a-human-experience
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2718343048
+      track: 3074850579
+  source: https://tobegentle.bandcamp.com/album/i-am-a-spiritual-being-having-a-human-experience
+  with_links: []
+- title: If You Are Reading This We Are All Connected and We All Love You
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4103700348_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tobegentle.bandcamp.com/album/if-you-are-reading-this-we-are-all-connected-and-we-all-love-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 97157178
+      track: 2709242411
+  source: https://tobegentle.bandcamp.com/album/if-you-are-reading-this-we-are-all-connected-and-we-all-love-you
+  with_links: []
+live:
+- title: To Be Gentle LIVE at The Rabbit Hole Portland, OR
+  url: https://www.youtube.com/watch?v=F7HJdeAWE9s
+  channel: To Be Gentle
+  kind: full_set
+  year: 2022
+  seconds: 1232
+  views: 3410
+  embed:
+    type: youtube
+    video: F7HJdeAWE9s
+- title: TO BE GENTLE Live at Timewarp Records 6/29/19
+  url: https://www.youtube.com/watch?v=qlxblq_juiE
+  channel: Niklas Börjesson
+  kind: full_set
+  year: 2019
+  seconds: 1320
+  views: 564
+  embed:
+    type: youtube
+    video: qlxblq_juiE
+- title: To Be Gentle live at Real Art Tacoma 12/17/2021
+  url: https://www.youtube.com/watch?v=G_uKPBSw0jI
+  channel: Real Art Tacoma
+  kind: full_set
+  year: 2021
+  seconds: 1515
+  views: 289
+  embed:
+    type: youtube
+    video: G_uKPBSw0jI
+- title: To Be Gentle - A Thousand Words LIVE at Casa Weon PORTLAND, OR
+  url: https://www.youtube.com/watch?v=Ko2XdtTRkC0
+  channel: To Be Gentle
+  kind: live_song
+  year: 2022
+  seconds: 153
+  views: 1357
+  embed:
+    type: youtube
+    video: Ko2XdtTRkC0
+members:
+- name: Eve Beeker
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Sam Beeker
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Isaac Andreason
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Dakota Seven
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Tristan Day
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/35ae2b20-6824-45f5-aba9-2ecc1fa0a7b6
+- label: Last.fm
+  url: https://www.last.fm/music/To+Be+Gentle
+- label: Discogs
+  url: https://www.discogs.com/artist/7008474-To-Be-Gentle
+- label: Bandcamp
+  url: https://tobegentle.bandcamp.com

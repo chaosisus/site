@@ -1,0 +1,108 @@
+name: Waternoose
+slug: waternoose
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo:
+  lat: 34.0522
+  lon: -118.2437
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: All Pain, No Feeling (2021)'
+periods: null
+description: US punk metalcore band
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10915444-Waternoose
+photo:
+  url: https://i.ytimg.com/vi/fV3hY6v_wrc/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=fV3hY6v_wrc
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://waternoose.bandcamp.com
+releases:
+- title: All Pain, No Feeling
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1128218133_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://waternoose.bandcamp.com/album/all-pain-no-feeling
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 221254923
+      track: 4164209701
+  source: https://waternoose.bandcamp.com/album/all-pain-no-feeling
+  with_links: []
+live:
+- title: Waternoose - Live at The Rec Center in Los Angeles (Mixed Audio)
+  url: https://www.youtube.com/watch?v=fV3hY6v_wrc
+  channel: EVERSHIT
+  kind: full_set
+  year: 2023
+  seconds: 957
+  views: 215
+  embed:
+    type: youtube
+    video: fV3hY6v_wrc
+- title: WATERNOOSE - 08-20-2021 (LOS ANGELES, CA)
+  url: https://www.youtube.com/watch?v=C364abbTfzQ
+  channel: Hola Soy Keto
+  kind: full_set
+  year: 2021
+  seconds: 1022
+  views: 160
+  embed:
+    type: youtube
+    video: C364abbTfzQ
+members:
+- name: Leo Ulfelder
+  id: discogs:6028931
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Plagues
+    slug: null
+  - name: Fissure
+    slug: null
+  - name: Deaf Club
+    slug: null
+  - name: Nihil Unbound
+    slug: null
+- name: Juan Valles
+  id: discogs:10915447
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Waternoose
+- label: Discogs
+  url: https://www.discogs.com/artist/10915444-Waternoose
+- label: Bandcamp
+  url: https://waternoose.bandcamp.com

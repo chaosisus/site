@@ -1,0 +1,108 @@
+name: Depiction of Man
+slug: depiction-of-man
+aka:
+- Depiction Of Man
+- Depiction of man
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Seattle
+region: Washington
+geo:
+  lat: 47.6062
+  lon: -122.3321
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Metallic HC/Screamo from Seattle
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/7827db75-3297-4c74-941e-758b6bf6fb5a
+photo:
+  url: https://f4.bcbits.com/img/0045842782_10.jpg
+  width: 1200
+  height: 796
+  page: https://depictionofman.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://depictionofman.bandcamp.com
+releases:
+- title: Depiction Of Man
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2819305117_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://depictionofman.bandcamp.com/album/depiction-of-man
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1287908431
+      track: 1938986237
+  source: https://depictionofman.bandcamp.com/album/depiction-of-man
+  with_links: []
+live:
+- title: Depiction Of Man | Live at Baba Yaga 7-23-25
+  url: https://www.youtube.com/watch?v=b4I2JgUFLl4
+  channel: IntroduceWounds
+  kind: full_set
+  year: 2025
+  seconds: 1045
+  views: 168
+  embed:
+    type: youtube
+    video: b4I2JgUFLl4
+members:
+- name: Mel
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jeff
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Kane
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Seb
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ben
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/7827db75-3297-4c74-941e-758b6bf6fb5a
+- label: Last.fm
+  url: https://www.last.fm/music/Depiction+of+Man
+- label: Discogs
+  url: https://www.discogs.com/artist/14532106-Depiction-Of-Man
+- label: Bandcamp
+  url: https://depictionofman.bandcamp.com

@@ -1,0 +1,144 @@
+name: Niño Symbol Ohhh!
+slug: nino-symbol-ohhh
+aka:
+- Niño Symbol Ohhh
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Chile
+country_code: CL
+city: Santiago
+region: null
+geo:
+  lat: -33.4569
+  lon: -70.6483
+formed: 2005
+formed_basis: source
+ended: 2009
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2009
+description: Screamo/punk band from Santiago, Chile. Formed in 2005 and disbanded in 2009.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4698753-Niño-Symbol-Ohhh!
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ad2f8bebe8e34f20a31258ace2960e5d.jpg
+  width: 1600
+  height: 1200
+  page: https://www.last.fm/music/Ni%C3%B1o+Symbol+Ohhh!
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://ninosymbolohhh.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Teoría de un Sueño Muerto
+  cover:
+    url: https://f4.bcbits.com/img/a4044672740_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ninosymbolohhh.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3614804508
+      track: 2221748720
+  source: https://ninosymbolohhh.bandcamp.com/album/split
+  with_links:
+  - name: Teoría de un Sueño Muerto
+    slug: teoria-de-un-sueno-muerto
+- title: Humboldt
+  type: split
+  year: null
+  with:
+  - Derain
+  - La Chica de las Camelias
+  - Eris I Disnomia
+  cover:
+    url: https://f4.bcbits.com/img/a1360083574_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/4-way-split-humboldt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3067202983
+      track: 2177029436
+  source: https://bsdj.bandcamp.com/album/4-way-split-humboldt
+  with_links:
+  - name: Derain
+    slug: derain
+  - name: La Chica de las Camelias
+    slug: null
+  - name: Eris I Disnomia
+    slug: eris-i-disnomia
+- title: Espacios vacíos
+  type: lp
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1306735368_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ninosymbolohhh.bandcamp.com/album/espacios-vac-os
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3871151313
+      track: 1420664879
+  source: https://ninosymbolohhh.bandcamp.com/album/espacios-vac-os
+  with_links: []
+- title: Vacío Oscuro
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3357549726_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ninosymbolohhh.bandcamp.com/album/vac-o-oscuro-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2444508091
+      track: 3360184434
+  source: https://ninosymbolohhh.bandcamp.com/album/vac-o-oscuro-ep
+  with_links: []
+live:
+- title: Niño Symbol Ohhh! - PGE Live Session
+  url: https://www.youtube.com/watch?v=a8lXDqSZsGo
+  channel: Perro Gris Estudio
+  kind: session
+  year: 2024
+  seconds: 596
+  views: 1158
+  embed:
+    type: youtube
+    video: a8lXDqSZsGo
+members:
+- name: HPP_SPS
+  id: discogs:6446236
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ni%C3%B1o+Symbol+Ohhh!
+- label: Discogs
+  url: https://www.discogs.com/artist/4698753-Niño-Symbol-Ohhh!
+- label: Bandcamp
+  url: https://ninosymbolohhh.bandcamp.com

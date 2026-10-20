@@ -1,0 +1,123 @@
+name: Auszenseiter
+slug: auszenseiter
+aka:
+- auszenseiter
+genres:
+- screamo
+tags:
+- emo
+- crust
+country: Germany
+country_code: DE
+city: null
+region: North Rhine-Westphalia
+geo: null
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Misère (2019)'
+periods: null
+description: Screamo/crust from North Rhine-Westphalia, Germany
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/auszenseiter/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0017202342_10.jpg
+  width: 1200
+  height: 853
+  page: https://auszenseiter.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://auszenseiter.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0881132721_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://auszenseiter.bandcamp.com/album/s-t-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3677627494
+      track: 255885873
+  source: https://auszenseiter.bandcamp.com/album/s-t-tape
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Marais
+  cover:
+    url: https://f4.bcbits.com/img/a3551021037_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://auszenseiter.bandcamp.com/album/split-12-with-marais
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1583191428
+      track: 3950506113
+  source: https://auszenseiter.bandcamp.com/album/split-12-with-marais
+  with_links:
+  - name: Marais
+    slug: marais
+- title: Misère
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2232029407_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icorruptrecords.bandcamp.com/album/mis-re
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2433177092
+      track: 614159221
+  source: https://icorruptrecords.bandcamp.com/album/mis-re
+  with_links: []
+live: []
+members:
+- name: oliver
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: stefan
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: tom
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: waldemar
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/auszenseiter
+- label: Discogs
+  url: https://www.discogs.com/artist/3342188-Auszenseiter
+- label: Bandcamp
+  url: https://auszenseiter.bandcamp.com

@@ -1,0 +1,132 @@
+name: Pettersson
+slug: pettersson
+aka:
+- PETTERSSON
+- pettersson
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Austria
+country_code: AT
+city: Vienna
+region: null
+geo:
+  lat: 48.2085
+  lon: 16.3721
+formed: 2016
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Ashen Plain (2024)'
+periods: null
+description: screamo / post-hardcore from vienna.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Pettersson/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0008414003_10.jpg
+  width: 1200
+  height: 805
+  page: https://pettersson.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://pettersson.bandcamp.com
+releases:
+- title: Rift and Seam
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0095269788_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hardcoreforthelosers.bandcamp.com/album/hc4l006-pettersson-rift-and-seam-lp-12-2016
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3850091692
+      track: 1010259019
+  source: https://hardcoreforthelosers.bandcamp.com/album/hc4l006-pettersson-rift-and-seam-lp-12-2016
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - det är därför vi bygger städer
+  cover:
+    url: https://f4.bcbits.com/img/a1505443697_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pettersson.bandcamp.com/album/split-7-w-det-r-d-rf-r-vi-bygger-st-der
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 361589195
+      track: 2600999105
+  source: https://pettersson.bandcamp.com/album/split-7-w-det-r-d-rf-r-vi-bygger-st-der
+  with_links:
+  - name: det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+- title: Ashen Plain
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0526182235_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/ashen-plain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 502967078
+      track: 1329652211
+  source: https://zzdiy.bandcamp.com/album/ashen-plain
+  with_links: []
+live:
+- title: pettersson FULL SET (24.02.24)
+  url: https://www.youtube.com/watch?v=rZq5R-o4kXU
+  channel: quentttin
+  kind: full_set
+  year: 2024
+  seconds: 1695
+  views: 111
+  embed:
+    type: youtube
+    video: rZq5R-o4kXU
+members:
+- name: adrian
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: dominik
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: tobias
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/33ed0844-81ef-4509-88bf-5b0b96d90806
+- label: Last.fm
+  url: https://www.last.fm/music/Pettersson
+- label: Discogs
+  url: https://www.discogs.com/artist/1137976-Pettersson
+- label: Bandcamp
+  url: https://pettersson.bandcamp.com

@@ -1,0 +1,142 @@
+name: FERGUSON
+slug: ferguson
+aka:
+- Ferguson
+genres:
+- emo
+- screamo
+tags: []
+country: Switzerland
+country_code: CH
+city: Zürich
+region: null
+geo:
+  lat: 47.3667
+  lon: 8.55
+formed: 1994
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: In Black And Red (2008)'
+periods: null
+description: 90emo/ hardcore band from Switzerland. Formed in 1994.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ferguson/+wiki
+photo:
+  url: https://i.discogs.com/thqb1XGogupQZ6nUj0jjHi0rDTfip_85wBoWvipI4lQ/rs:fit/g:sm/q:90/h:600/w:410/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1NzEw/MDUtMTMyNjcyMjE4/MC5qcGVn.jpeg
+  width: 410
+  height: 599
+  page: https://www.discogs.com/artist/2571005-Ferguson-3
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://fergusonhc.bandcamp.com
+releases:
+- title: In Black And Red
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2214886126_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fergusonhc.bandcamp.com/album/in-black-and-red
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3153508287
+      track: 1621206273
+  source: https://fergusonhc.bandcamp.com/album/in-black-and-red
+  with_links: []
+live: []
+members:
+- name: Simon Füllemann
+  id: discogs:1200213
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cataract
+    slug: null
+  - name: Mine
+    slug: null
+  - name: Armicide
+    slug: null
+  - name: Arma Gathas
+    slug: null
+  - name: Damage I.D.
+    slug: null
+- name: Ricky Dürst
+  id: discogs:1200217
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Cataract
+    slug: null
+  - name: Mine
+    slug: null
+  - name: Armicide
+    slug: null
+  - name: Damage I.D.
+    slug: null
+  - name: Lions
+    slug: null
+  - name: Last Warning
+    slug: null
+  - name: Safe State
+    slug: null
+- name: Marianne Hofstetter
+  id: discogs:1760752
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Mr. Willis of Ohio
+    slug: mr-willis-of-ohio
+  - name: Profax
+    slug: null
+  - name: Sundowner
+    slug: null
+  - name: Farrokh Bulsara
+    slug: null
+- name: Christian Unsinn
+  id: discogs:2576216
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Blue Water Boy
+    slug: null
+  - name: Mine
+    slug: null
+  - name: Gnezl Drei
+    slug: null
+  - name: Crush My Calm
+    slug: null
+- name: Carsten Nebel
+  id: discogs:2576236
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Sundowner
+    slug: null
+connected:
+- name: Mr. Willis of Ohio
+  slug: mr-willis-of-ohio
+  via:
+  - Marianne Hofstetter
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2571005-Ferguson-3
+- label: Bandcamp
+  url: https://fergusonhc.bandcamp.com

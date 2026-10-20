@@ -1,0 +1,245 @@
+name: Snag
+slug: snag
+aka:
+- SNAG
+- snag
+- snag.
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Milwaukee
+region: Wisconsin
+geo:
+  lat: 43.0389
+  lon: -87.9065
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: American emo-hardcore band from Milwaukee, Wisconsin.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5765941-Snag-8
+photo:
+  url: https://f4.bcbits.com/img/0017019876_10.jpg
+  width: 750
+  height: 486
+  page: https://snagmke.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://snagmke.bandcamp.com
+releases:
+- title: A Dying Emperor Within A Dying Empire
+  type: split
+  year: 2017
+  with:
+  - Social Caterpillar
+  cover:
+    url: https://f4.bcbits.com/img/a0540918850_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://snagmke.bandcamp.com/album/a-dying-emperor-within-a-dying-empire-snag-social-caterpillar-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4149120149
+      track: 571919875
+  source: https://snagmke.bandcamp.com/album/a-dying-emperor-within-a-dying-empire-snag-social-caterpillar-split
+  with_links:
+  - name: Social Caterpillar
+    slug: null
+- title: Snag
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3078197084_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadreact.bandcamp.com/album/snag
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2327003868
+      track: 1175156195
+  source: https://sadreact.bandcamp.com/album/snag
+  with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Swallows Nest
+  cover:
+    url: https://f4.bcbits.com/img/a2592663153_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://snagmke.bandcamp.com/album/split-with-swallows-nest
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 265796125
+      track: 1159387132
+  source: https://snagmke.bandcamp.com/album/split-with-swallows-nest
+  with_links:
+  - name: Swallows Nest
+    slug: swallows-nest
+- title: Death Doula
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1671473172_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadreact.bandcamp.com/album/death-doula
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2780199453
+      track: 2356518718
+  source: https://sadreact.bandcamp.com/album/death-doula
+  with_links: []
+- title: MMXXIII
+  type: split
+  year: 2023
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a0736087093_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://snagmke.bandcamp.com/album/mmxxiii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3627858212
+      track: 692822488
+  source: https://snagmke.bandcamp.com/album/mmxxiii
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: All The Cages Holding Us Will One Day Turn To Dust
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0693396237_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://snagmke.bandcamp.com/album/all-the-cages-holding-us-will-one-day-turn-to-dust
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 781253572
+      track: 3256436095
+  source: https://snagmke.bandcamp.com/album/all-the-cages-holding-us-will-one-day-turn-to-dust
+  with_links: []
+live:
+- title: SNAG - New Friends Fest 2022
+  url: https://www.youtube.com/watch?v=HZ2fPxarIBg
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2022
+  seconds: 1348
+  views: 372
+  embed:
+    type: youtube
+    video: HZ2fPxarIBg
+- title: SNAG - Full Set (Live) - 9/18/2025 - MKE Ultra - Milwaukee, WI
+  url: https://www.youtube.com/watch?v=IJC8pqqp8_A
+  channel: Aaron Miller (WI)
+  kind: full_set
+  year: 2025
+  seconds: 1282
+  views: 308
+  embed:
+    type: youtube
+    video: IJC8pqqp8_A
+- title: Snag Full Set Live at Cactus Club Milwaukee 11.9.23 | Death in the Midwest
+  url: https://www.youtube.com/watch?v=Okcg7KOLmIw
+  channel: Death in the Midwest
+  kind: full_set
+  year: 2023
+  seconds: 1860
+  views: 379
+  embed:
+    type: youtube
+    video: Okcg7KOLmIw
+- title: Snag at Social Distance Fest 4 (full set)
+  url: https://www.youtube.com/watch?v=fuKTbUUs3Ck
+  channel: snag mke
+  kind: full_set
+  year: 2021
+  seconds: 1290
+  views: 414
+  embed:
+    type: youtube
+    video: fuKTbUUs3Ck
+- title: SNAG at ZBR FEST 2024, Chicago IL
+  url: https://www.youtube.com/watch?v=ze7kWrdvg-E
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2024
+  seconds: 244
+  views: 237
+  embed:
+    type: youtube
+    video: ze7kWrdvg-E
+- title: SNAG - live at Zegema Beach Records Fest Mid-West (Chicago 2022)
+  url: https://www.youtube.com/watch?v=J4gP8emOU7U
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2022
+  seconds: 72
+  views: 335
+  embed:
+    type: youtube
+    video: J4gP8emOU7U
+members:
+- name: Peter Murphy
+  id: discogs:5765940
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Bitter Pill
+    slug: null
+- name: Sam Szymborski
+  id: discogs:5765942
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Ladybird
+    slug: null
+- name: Bryan Wysocki
+  id: discogs:5765944
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5765941-Snag-8
+- label: Bandcamp
+  url: https://snagmke.bandcamp.com

@@ -1,0 +1,111 @@
+name: Marcy
+slug: marcy
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Milwaukee
+region: Wisconsin
+geo:
+  lat: 43.0389
+  lon: -87.9065
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Swells Split (2015)'
+periods: null
+description: d.i.y milwaukee based emo violence.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1903727-Marcy-3
+photo:
+  url: https://f4.bcbits.com/img/0004381417_10.jpg
+  width: 960
+  height: 640
+  page: https://marcymusic.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://marcymusic.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Father Figure
+  cover:
+    url: https://i.discogs.com/AITtfDwd_eOJ9B3vX9j6GHBbZelZnsnzBnfwDx95XjE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNzU1/MzUtMTQ3Nzc4NDE1/My04NTUxLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=NFIFfktgM68
+    platform: youtube
+    embed:
+      type: youtube
+      video: NFIFfktgM68
+  source: https://www.discogs.com/master/1084221-Father-Figure-Marcy-3-Father-Figure-Marcy
+  with_links:
+  - name: Father Figure
+    slug: father-figure
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Coma Regalia
+  - Mothlight
+  - Flesh Born
+  - Middle-Man Records
+  cover:
+    url: https://f4.bcbits.com/img/a1042771095_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 428409662
+      track: 2215232475
+  source: https://marcymusic.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Mothlight
+    slug: gothlight
+  - name: Flesh Born
+    slug: flesh-born
+  - name: Middle-Man Records
+    slug: null
+- title: Swells Split
+  type: split
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4256120123_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marcymusic.bandcamp.com/album/swells-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1355041094
+      track: 2157118048
+  source: https://marcymusic.bandcamp.com/album/swells-split
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Marcy
+- label: Discogs
+  url: https://www.discogs.com/artist/1903727-Marcy-3
+- label: Bandcamp
+  url: https://marcymusic.bandcamp.com

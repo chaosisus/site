@@ -1,0 +1,135 @@
+name: Mavro Gala
+slug: mavro-gala
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Greece
+country_code: GR
+city: Athens
+region: null
+geo:
+  lat: 37.9838
+  lon: 23.7278
+formed: 2015
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Tenderness (2023)'
+periods: null
+description: Mavro Gala/Μαύρο Γάλα (lit. Black Milk) is a screamo/post-hardcore band formed in Athens, Greece in 2015, borrowing its moniker from Paul Celan’s harrowing poem “Death Fugue". This group navigates the tumultuous waters of life, post-financial crisis in Greece, using their music as a dissonant scream against the cacophony of systemic burdens.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Mavro+Gala/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0014689321_10.jpg
+  width: 1200
+  height: 900
+  page: https://mavrogala.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mavrogala.bandcamp.com
+releases:
+- title: Cassette EP
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3055629807_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mavrogala.bandcamp.com/album/cassette-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3510631465
+      track: 466636629
+  source: https://mavrogala.bandcamp.com/album/cassette-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Broken Fingers
+  - yubari gogo
+  cover:
+    url: https://f4.bcbits.com/img/a3353180513_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://broken-fingers.bandcamp.com/album/split-w-yubari-gogo-mavro-gala
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2646982639
+      track: 863881384
+  source: https://mavrogala.bandcamp.com/album/split-w-broken-fingers-yubari-gogo
+  with_links:
+  - name: Broken Fingers
+    slug: broken-fingers
+  - name: yubari gogo
+    slug: yubari-gogo
+- title: Hands // Tired
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3180725284_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mavrogala.bandcamp.com/album/hands-tired
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3345310667
+      track: 4176983339
+  source: https://mavrogala.bandcamp.com/album/hands-tired
+  with_links: []
+- title: Tenderness
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3782829529_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mavrogala.bandcamp.com/album/tenderness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1816874894
+      track: 2752839897
+  source: https://mavrogala.bandcamp.com/album/tenderness
+  with_links: []
+live: []
+members:
+- name: Haris Z
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Alex B
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Giannis G
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mavro+Gala
+- label: Bandcamp
+  url: https://mavrogala.bandcamp.com

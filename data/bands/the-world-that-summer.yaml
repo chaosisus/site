@@ -1,0 +1,153 @@
+name: The World That Summer
+slug: the-world-that-summer
+aka:
+- THE WORLD THAT SUMMER
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Hamilton
+region: Ontario
+geo:
+  lat: 43.2501
+  lon: -79.8496
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Eight Feet Under 2x12" 8-band/4-country split (2017)'
+periods: null
+description: Canadian screamo-hardcore band from Hamilton, Ontario.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4803121-The-World-That-Summer
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/040841c82f7a4d2bb9839b4d63c864c6.jpg
+  width: 1200
+  height: 383
+  page: https://www.last.fm/music/The+World+That+Summer/+images/040841c82f7a4d2bb9839b4d63c864c6
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://theworldthatsummer.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Apostles Of Eris
+  cover:
+    url: https://f4.bcbits.com/img/a2193910697_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theworldthatsummer.bandcamp.com/album/apostles-of-eris-split-cassette
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 774549464
+      track: 4265035032
+  source: https://theworldthatsummer.bandcamp.com/album/apostles-of-eris-split-cassette
+  with_links:
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
+- title: Eight Feet Under 2x12" 8-band/4-country split
+  type: split
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4220216727_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theworldthatsummer.bandcamp.com/album/eight-feet-under-2x12-8-band-4-country-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 800924028
+      track: 3264232785
+  source: https://theworldthatsummer.bandcamp.com/album/eight-feet-under-2x12-8-band-4-country-split
+  with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - NIONDE PLÅGAN
+  cover:
+    url: https://f4.bcbits.com/img/a0140546495_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theworldthatsummer.bandcamp.com/album/nionde-pl-gan-split-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2124458321
+      track: 534223210
+  source: https://theworldthatsummer.bandcamp.com/album/nionde-pl-gan-split-10
+  with_links:
+  - name: NIONDE PLÅGAN
+    slug: nionde-plagan
+live: []
+members:
+- name: Jesse Stratton
+  id: discogs:6321179
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+- name: Michael Szeles
+  id: discogs:6321180
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Oliver Liddycoat
+  id: discogs:6321182
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Steven Vos
+  id: discogs:6321183
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: David Norman
+  id: discogs:6321191
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+  - name: Coma Of Eris
+    slug: coma-of-eris
+connected:
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - David Norman
+- name: Our Future Is An Absolute Shadow
+  slug: our-future-is-an-absolute-shadow
+  via:
+  - David Norman
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+World+That+Summer
+- label: Discogs
+  url: https://www.discogs.com/artist/4803121-The-World-That-Summer
+- label: Bandcamp
+  url: https://theworldthatsummer.bandcamp.com

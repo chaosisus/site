@@ -1,0 +1,75 @@
+name: Look, It's A Giraffe!
+slug: look-it-s-a-giraffe
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Hungary
+country_code: HU
+city: Eger
+region: null
+geo:
+  lat: 47.9027
+  lon: 20.3733
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The floor is lava (2011)'
+periods: null
+description: We are an indie-emo/punkrock band from Hungary.
+description_source:
+  label: Bandcamp
+  url: https://zsirafbazdmeg.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://zsirafbazdmeg.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Öt Percünk Maradt
+  cover:
+    url: https://f4.bcbits.com/img/a3316860200_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zsirafbazdmeg.bandcamp.com/album/split-with-t-perc-nk-maradt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 157781769
+      track: 2295011776
+  source: https://zsirafbazdmeg.bandcamp.com/album/split-with-t-perc-nk-maradt
+  with_links:
+  - name: Öt Percünk Maradt
+    slug: ot-percunk-maradt
+- title: The floor is lava
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2240831012_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zsirafbazdmeg.bandcamp.com/album/the-floor-is-lava-2011-hudini-records
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2457804347
+      track: 1929792826
+  source: https://zsirafbazdmeg.bandcamp.com/album/the-floor-is-lava-2011-hudini-records
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Look%2C+It%27s+A+Giraffe%21
+- label: Bandcamp
+  url: https://zsirafbazdmeg.bandcamp.com

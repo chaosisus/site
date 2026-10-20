@@ -1,0 +1,77 @@
+name: Shorts
+slug: shorts
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Boulder
+region: Colorado
+geo:
+  lat: 40.015
+  lon: -105.2706
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0046378831_10.jpg
+  width: 1200
+  height: 900
+  page: https://shorts7.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://shorts7.bandcamp.com
+releases:
+- title: Beautiful Drawings
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2147188944_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shorts7.bandcamp.com/album/beautiful-drawings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2477893547
+      track: 4092446181
+  source: https://shorts7.bandcamp.com/album/beautiful-drawings
+  with_links: []
+live: []
+members:
+- name: zane manning
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: graeme laurent
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: ari epshtein
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://shorts7.bandcamp.com

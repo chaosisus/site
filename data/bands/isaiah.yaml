@@ -1,0 +1,116 @@
+name: Isaïah
+slug: isaiah
+aka:
+- isaiah
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Belgium
+country_code: BE
+city: Huy
+region: Wallonia
+geo:
+  lat: 50.5189
+  lon: 5.2328
+formed: 2007
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 2007
+  - 2012
+description: Emoviolence / screamo outfit from Huy (near Liège), Belgium. Existed from 2007-2012 in a few different configurations. The band played their last show in Nancy, FR on 14 Feb, 2012.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3068795-Isaïah
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/60c3b088610f4f0d96e62a5d138f77d9.jpg
+  width: 405
+  height: 620
+  page: https://www.last.fm/music/Isa%C3%AFah
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3068795-Isaïah
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - the bride of changes
+  cover:
+    url: https://f4.bcbits.com/img/a2941898298_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trvsrecords.bandcamp.com/album/the-bride-of-changes-isaiah
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 895207364
+      track: 2690736554
+  source: https://trvsrecords.bandcamp.com/album/the-bride-of-changes-isaiah
+  with_links:
+  - name: the bride of changes
+    slug: the-bride-of-changes
+live: []
+members:
+- name: Guillaume
+  id: discogs:3088376
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Damien
+  id: discogs:3088377
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Geoffrey
+  id: discogs:3088378
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Torn In My Pride
+    slug: null
+- name: Nicolas
+  id: discogs:3088381
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Torn In My Pride
+    slug: null
+- name: Mario
+  id: discogs:3088384
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Romain Hoedt
+  id: discogs:4593605
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Deuil
+    slug: null
+  - name: Wyatt E.
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Isa%C3%AFah
+- label: Discogs
+  url: https://www.discogs.com/artist/3068795-Isaïah

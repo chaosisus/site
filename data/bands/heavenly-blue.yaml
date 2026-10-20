@@ -1,0 +1,184 @@
+name: Heavenly Blue
+slug: heavenly-blue
+aka:
+- HEAVENLY BLUE
+- HEAVENLY BLUE INTL.
+- Heavenly blue
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Michigan
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2024)'
+periods: null
+description: Screamo band from Michigan formerly known as Youth Novel.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/13383231-Heavenly-Blue-2
+photo:
+  url: https://f4.bcbits.com/img/0032520326_10.jpg
+  width: 1200
+  height: 796
+  page: https://heavenlyblueintl.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://heavenlyblueintl.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Sunlight Ascending
+  cover:
+    url: https://i.discogs.com/-iDKxl9REjLEVaaja2DFu_VPMQnMh5neB0WE6ALllec/rs:fit/g:sm/q:90/h:600/w:394/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzgw/MjgxLTE3MjYxOTc3/MjItNDI4OC5qcGVn.jpeg
+    width: 394
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=o2j1rp00SNs
+    platform: youtube
+    embed:
+      type: youtube
+      video: o2j1rp00SNs
+  source: https://www.discogs.com/release/31380281-Heavenly-Blue-2-Sunlight-Ascending-Split
+  with_links:
+  - name: Sunlight Ascending
+    slug: null
+- title: We Have The Answer
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3072708456_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://heavenlyblueintl.bandcamp.com/album/we-have-the-answer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 544568878
+      track: 1675072314
+  source: https://heavenlyblueintl.bandcamp.com/album/we-have-the-answer
+  with_links: []
+live:
+- title: '[hate5six] Heavenly Blue - May 01, 2023'
+  url: https://www.youtube.com/watch?v=cZhmS_TBJRo
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 892
+  views: 2225
+  embed:
+    type: youtube
+    video: cZhmS_TBJRo
+- title: HEAVENLY BLUE - New Friends Fest '24
+  url: https://www.youtube.com/watch?v=8ygXzmiNFuA
+  channel: New Friends TV
+  kind: full_set
+  year: 2024
+  seconds: 1714
+  views: 668
+  embed:
+    type: youtube
+    video: 8ygXzmiNFuA
+- title: HEAVENLY BLUE - New Friends Fest 2023
+  url: https://www.youtube.com/watch?v=HC11fZQD4eM
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2023
+  seconds: 1321
+  views: 1359
+  embed:
+    type: youtube
+    video: HC11fZQD4eM
+- title: Heavenly Blue Full Set Live at SliceHub Peoria 3.3.24 | Death in the Midwest
+  url: https://www.youtube.com/watch?v=7xNc4GnjBPw
+  channel: Death in the Midwest
+  kind: full_set
+  year: 2024
+  seconds: 1277
+  views: 397
+  embed:
+    type: youtube
+    video: 7xNc4GnjBPw
+- title: Heavenly Blue - Live @ Maxwells (Waterloo, ON) - August 1 2024
+  url: https://www.youtube.com/watch?v=rw-xxlHrvw8
+  channel: no funeral
+  kind: full_set
+  year: 2024
+  seconds: 1691
+  views: 264
+  embed:
+    type: youtube
+    video: rw-xxlHrvw8
+- title: HEAVENLY BLUE - Live @ Gold Sounds - May 1st, 2023
+  url: https://www.youtube.com/watch?v=Cn_8smCXeLs
+  channel: Never Better
+  kind: full_set
+  year: 2023
+  seconds: 852
+  views: 198
+  embed:
+    type: youtube
+    video: Cn_8smCXeLs
+members:
+- name: Maya Chun
+  id: discogs:5237185
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Youth Novel
+    slug: youth-novel
+  - name: Serpent Column
+    slug: null
+  - name: Bonglord
+    slug: null
+- name: Jon Riley
+  id: discogs:14446091
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Youth Novel
+    slug: youth-novel
+- name: Andrew Coughlin
+  id: discogs:14446094
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Youth Novel
+    slug: youth-novel
+  - name: It Happened One Night
+    slug: null
+- name: Juno Parsons
+  id: discogs:14446100
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Mover Shaker
+    slug: null
+connected:
+- name: Youth Novel
+  slug: youth-novel
+  via:
+  - Jon Riley
+  - Andrew Coughlin
+  - Maya Chun
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/13383231-Heavenly-Blue-2
+- label: Bandcamp
+  url: https://heavenlyblueintl.bandcamp.com

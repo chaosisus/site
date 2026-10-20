@@ -1,0 +1,72 @@
+name: revenate
+slug: revenate
+aka:
+- Revenate
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- emo
+country: Indonesia
+country_code: ID
+city: null
+region: East Java
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: Revenate is a screamo band from East Java, Indonesia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/revenate/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031988203_10.jpg
+  width: 828
+  height: 824
+  page: https://revenate.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://revenate.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - melabuh kelabu
+  - mis sueños son de tu adiós
+  - mirin bide
+  cover:
+    url: https://f4.bcbits.com/img/a1049346456_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://paskarecords.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3977363590
+      track: 4052762607
+  source: https://paskarecords.bandcamp.com/album/4-way-split
+  with_links:
+  - name: melabuh kelabu
+    slug: melabuh-kelabu
+  - name: mis sueños son de tu adiós
+    slug: mis-suenos-son-de-tu-adios
+  - name: mirin bide
+    slug: mirin-bide
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/revenate
+- label: Discogs
+  url: https://www.discogs.com/artist/8739649-Revenate
+- label: Bandcamp
+  url: https://revenate.bandcamp.com

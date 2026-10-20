@@ -1,0 +1,116 @@
+name: red touches yellow
+slug: red-touches-yellow
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Seattle
+region: Washington
+geo:
+  lat: 47.6062
+  lon: -122.3321
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: ophidiophobic sasscore from seattle
+description_source:
+  label: Bandcamp
+  url: https://redtouchesyellow.bandcamp.com
+photo:
+  url: https://i.ytimg.com/vi/DbY-B3I2sA8/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=DbY-B3I2sA8
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://redtouchesyellow.bandcamp.com
+releases:
+- title: kill a fellow
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3262228509_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://redtouchesyellow.bandcamp.com/album/kill-a-fellow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3267326801
+      track: 4217024246
+  source: https://redtouchesyellow.bandcamp.com/album/kill-a-fellow
+  with_links: []
+live:
+- title: Red Touches Yellow - first concert, full set - Live at The Landing Strip (Des Moines, WA) - 11/12/25
+  url: https://www.youtube.com/watch?v=DbY-B3I2sA8
+  channel: Klaydawg Barks
+  kind: full_set
+  year: 2025
+  seconds: 668
+  views: 353
+  embed:
+    type: youtube
+    video: DbY-B3I2sA8
+- title: Red Touches Yellow - Live at Yakima Maker Space (2/18/26)
+  url: https://www.youtube.com/watch?v=1rOykKenPbQ
+  channel: Boingo’s Sound Space
+  kind: full_set
+  year: 2026
+  seconds: 747
+  views: 22
+  embed:
+    type: youtube
+    video: 1rOykKenPbQ
+members:
+- name: pebble
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: alisha
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: noa
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: hunter
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: ellie
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Red+Touches+Yellow
+- label: Bandcamp
+  url: https://redtouchesyellow.bandcamp.com

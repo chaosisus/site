@@ -1,0 +1,103 @@
+name: Souffrance
+slug: souffrance
+aka:
+- SOUFFRANCE
+genres:
+- emoviolence
+tags: []
+country: Indonesia
+country_code: ID
+city: Padang
+region: null
+geo:
+  lat: -0.9492
+  lon: 100.3543
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Skramz from West Sumatera, Indonesia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/SOUFFRANCE/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/770x0/234ce47aa588014d46673a74d839d62f.jpg#234ce47aa588014d46673a74d839d62f
+  width: 770
+  height: 741
+  page: https://lastfm-img.freetls.fastly.net/i/u/770x0/234ce47aa588014d46673a74d839d62f.jpg#234ce47aa588014d46673a74d839d62f
+  credit: lastfm-img.freetls.fastly.net
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://souffrance.bandcamp.com
+releases:
+- title: To Grieve Deeply, Is to Have Loved Fully
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1111034683_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://souffrance.bandcamp.com/album/to-grieve-deeply-is-to-have-loved-fully
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 422291572
+      track: 2853198146
+  source: https://souffrance.bandcamp.com/album/to-grieve-deeply-is-to-have-loved-fully
+  with_links: []
+live: []
+members:
+- name: Adit
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Rivanka
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jorgie
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Avin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dewa
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Raka
+  id: null
+  status: current
+  roles:
+  - keyboards
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/SOUFFRANCE
+- label: Bandcamp
+  url: https://souffrance.bandcamp.com

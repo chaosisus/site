@@ -1,0 +1,126 @@
+name: The Diamond Stretch
+slug: the-diamond-stretch
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Champaign
+region: Illinois
+geo:
+  lat: 40.1164
+  lon: -88.2434
+formed: 2007
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 2007
+  - 2012
+description: Hardcore/screamo from Champaign, IL. 2007-2012
+description_source:
+  label: Bandcamp
+  url: https://thediamondstretch.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0000014771_10.jpg
+  width: 800
+  height: 1200
+  page: https://thediamondstretch.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://thediamondstretch.bandcamp.com
+releases:
+- title: '2010'
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3292370314_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediamondstretch.bandcamp.com/album/2010
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2539557911
+      track: 1633739754
+  source: https://thediamondstretch.bandcamp.com/album/2010
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Rusalka
+  cover:
+    url: https://f4.bcbits.com/img/a4003997348_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediamondstretch.bandcamp.com/album/rusalka-the-diamond-stretch-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 586231973
+      track: 3637890614
+  source: https://thediamondstretch.bandcamp.com/album/rusalka-the-diamond-stretch-split
+  with_links:
+  - name: Rusalka
+    slug: null
+live: []
+members:
+- name: Andrew Pritchard
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Enta
+    slug: enta
+- name: Greg Clow
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jake Mott
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt Farmer
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Nick Brannock
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Enta
+    slug: enta
+connected:
+- name: Enta
+  slug: enta
+  via:
+  - Nick Brannock
+  - Andrew Pritchard
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Diamond+Stretch
+- label: Bandcamp
+  url: https://thediamondstretch.bandcamp.com

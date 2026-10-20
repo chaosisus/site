@@ -1,0 +1,267 @@
+name: Gil Cerrone
+slug: gil-cerrone
+aka:
+- GIL CERRONE
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- emo
+country: Australia
+country_code: AU
+city: Melbourne
+region: null
+geo:
+  lat: -37.814
+  lon: 144.9633
+formed: 2017
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2017
+  - null
+description: Screamo / Post-Hardcore Band from Melbourne, Australia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/11593991-Gil-Cerrone
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ae03d30dec70ee03a88088eb53a7001d.jpg
+  width: 4096
+  height: 2745
+  page: https://www.last.fm/music/Gil+Cerrone
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://gilcerrone.bandcamp.com
+releases:
+- title: Eastern Ranges
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1435078757_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://teamglasses.bandcamp.com/album/eastern-ranges
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 750047645
+      track: 160058137
+  source: https://teamglasses.bandcamp.com/album/eastern-ranges
+  with_links: []
+- title: Coronach
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1888592276_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/coronach
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1689660899
+      track: 81492087
+  source: https://tombtreetapes.bandcamp.com/album/coronach
+  with_links: []
+- title: Consumer
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0953986189_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/consumer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2372140993
+      track: 2118132848
+  source: https://tombtreetapes.bandcamp.com/album/consumer
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Letterbombs
+  cover:
+    url: https://f4.bcbits.com/img/a2555041084_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gilcerrone.bandcamp.com/album/letterbombs-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2369961765
+      track: 2004106369
+  source: https://gilcerrone.bandcamp.com/album/letterbombs-split
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Poetry of Torch
+  cover:
+    url: https://f4.bcbits.com/img/a2777234141_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gilcerrone.bandcamp.com/album/poetry-of-torch-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2833172437
+      track: 4248233006
+  source: https://gilcerrone.bandcamp.com/album/poetry-of-torch-split
+  with_links:
+  - name: Poetry of Torch
+    slug: poetry-of-torch
+live:
+- title: Gil Cerrone 2021-02-06 The Tote Upstairs
+  url: https://www.youtube.com/watch?v=pHQePHm3t5Q
+  channel: kingbean28
+  kind: full_set
+  year: 2021
+  seconds: 1214
+  views: 564
+  embed:
+    type: youtube
+    video: pHQePHm3t5Q
+- title: gil cerrone @ spit 29/8/25
+  url: https://www.youtube.com/watch?v=eUH42gS7Uho
+  channel: bski productions
+  kind: full_set
+  year: 2025
+  seconds: 1216
+  views: 253
+  embed:
+    type: youtube
+    video: eUH42gS7Uho
+- title: Gil Cerrone - Live - Singing Bird Studios - 2024
+  url: https://www.youtube.com/watch?v=hf_hYn5Ey68
+  channel: honkey_dong
+  kind: full_set
+  year: 2024
+  seconds: 1094
+  views: 291
+  embed:
+    type: youtube
+    video: hf_hYn5Ey68
+- title: '[pain.program] Gil Cerrone - Live at Season Three - 15.11.24'
+  url: https://www.youtube.com/watch?v=f7-q9_QhOZ0
+  channel: pain.program
+  kind: full_set
+  year: 2024
+  seconds: 1391
+  views: 246
+  embed:
+    type: youtube
+    video: f7-q9_QhOZ0
+- title: '[pain.program] Gil Cerrone - Live at Vinnies Dive Bar - 16.01.25'
+  url: https://www.youtube.com/watch?v=dQ__f8g9ECY
+  channel: pain.program
+  kind: full_set
+  year: 2025
+  seconds: 1414
+  views: 132
+  embed:
+    type: youtube
+    video: dQ__f8g9ECY
+- title: Gil Cerrone live at the Crown and Anchor, Adelaide, 25/1/2025.
+  url: https://www.youtube.com/watch?v=N0IfsnBIu_k
+  channel: DOSSY618
+  kind: full_set
+  year: 2025
+  seconds: 1360
+  views: 97
+  embed:
+    type: youtube
+    video: N0IfsnBIu_k
+members:
+- name: Joshua Strange
+  id: discogs:3640184
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Quiet Steps
+    slug: quiet-steps
+  - name: Keratin
+    slug: keratin
+  - name: To The North
+    slug: null
+  - name: Stress Waves
+    slug: null
+  - name: Nature Trails
+    slug: null
+  - name: Make More
+    slug: null
+  - name: Requin
+    slug: null
+  - name: Jazz Tiger
+    slug: null
+  - name: Craning
+    slug: null
+- name: Jordan Daniels
+  id: discogs:12952494
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Darcy Barrow
+  id: discogs:12952497
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Liam Barrow
+  id: discogs:12952500
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Michael Zuccon
+  id: discogs:14301222
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Palisades
+    slug: null
+  - name: Old Love
+    slug: null
+connected:
+- name: Keratin
+  slug: keratin
+  via:
+  - Joshua Strange
+- name: Quiet Steps
+  slug: quiet-steps
+  via:
+  - Joshua Strange
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fa2eccfa-d2cf-4a0c-b3d6-242e123132f5
+- label: Last.fm
+  url: https://www.last.fm/music/Gil+Cerrone
+- label: Discogs
+  url: https://www.discogs.com/artist/11593991-Gil-Cerrone
+- label: Bandcamp
+  url: https://gilcerrone.bandcamp.com

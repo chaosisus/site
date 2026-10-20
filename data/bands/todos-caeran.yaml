@@ -1,0 +1,228 @@
+name: Todos Caerán
+slug: todos-caeran
+aka:
+- Todos Caeran
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Edmonton
+region: Alberta
+geo:
+  lat: 53.5501
+  lon: -113.4687
+formed: 2006
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: Todos Caerán is a band from Edmonton, Alberta.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Todos+Caer%C3%A1n/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/be89a87873da40cca678c3193d99c57a.jpg
+  width: 720
+  height: 480
+  page: https://www.last.fm/music/Todos+Caer%C3%A1n
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://todoscaeran.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3943479737_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todoscaeran.bandcamp.com/album/s-t-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2431163098
+      track: 2159979315
+  source: https://todoscaeran.bandcamp.com/album/s-t-ep
+  with_links: []
+- title: After Dark
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/A4y-tIqiLFOe3bgAq2KbZaUQf4uhpiJguDkhcuUIQMY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTc0/NzYtMTcwNDQ5MDQ1/OS0zODUyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=lyEtzklA4Eo
+    platform: youtube
+    embed:
+      type: youtube
+      video: lyEtzklA4Eo
+  source: https://www.discogs.com/release/3217476-Todos-Caerán-After-Dark
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Lizards Have Personalities
+  - Silencio Ahora Silencio
+  - Book of Caverns
+  cover:
+    url: https://f4.bcbits.com/img/a0215463169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todoscaeran.bandcamp.com/album/lizards-have-personalities-silencio-ahora-silencio-todos-caer-n-book-of-caverns-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 948679664
+      track: 2502603933
+  source: https://todoscaeran.bandcamp.com/album/lizards-have-personalities-silencio-ahora-silencio-todos-caer-n-book-of-caverns-4-way-split
+  with_links:
+  - name: Lizards Have Personalities
+    slug: null
+  - name: Silencio Ahora Silencio
+    slug: silencio-ahora-silencio
+  - name: Book of Caverns
+    slug: book-of-caverns
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Mahria
+  cover:
+    url: https://f4.bcbits.com/img/a1311267237_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk011-mahria-todos-caer-n-split-10-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 684890096
+      track: 380546922
+  source: https://dogknightsproductions.bandcamp.com/album/dk011-mahria-todos-caer-n-split-10-ep
+  with_links:
+  - name: Mahria
+    slug: mahria
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Gumilinski
+  cover:
+    url: https://f4.bcbits.com/img/a0866650045_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk016-todos-caeran-gumilinski-split-7-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3952101126
+      track: 3944772542
+  source: https://dogknightsproductions.bandcamp.com/album/dk016-todos-caeran-gumilinski-split-7-ep
+  with_links:
+  - name: Gumilinski
+    slug: gumilinski
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Bears
+  cover:
+    url: https://f4.bcbits.com/img/a0834703806_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todoscaeran.bandcamp.com/album/todos-caer-n-bears-split-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1016109429
+      track: 3726413419
+  source: https://todoscaeran.bandcamp.com/album/todos-caer-n-bears-split-10
+  with_links:
+  - name: Bears
+    slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Polina
+  - Bonehouse
+  - Kaddish
+  cover:
+    url: https://f4.bcbits.com/img/a0604617964_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todoscaeran.bandcamp.com/album/4-way-split-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2977374284
+      track: 2982674868
+  source: https://todoscaeran.bandcamp.com/album/4-way-split-lp
+  with_links:
+  - name: Polina
+    slug: null
+  - name: Bonehouse
+    slug: null
+  - name: Kaddish
+    slug: kaddish
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Tel Fyr
+  cover:
+    url: https://f4.bcbits.com/img/a0050782532_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pintsizedcollectiverecords.bandcamp.com/album/tel-fyr-todos-caer-n
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3891987469
+      track: 3220909210
+  source: https://pintsizedcollectiverecords.bandcamp.com/album/tel-fyr-todos-caer-n
+  with_links:
+  - name: Tel Fyr
+    slug: null
+- title: Town of Cats
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0728255389_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk050-todos-caer-n-town-of-cats-12-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 864333065
+      track: 3270686264
+  source: https://dogknightsproductions.bandcamp.com/album/dk050-todos-caer-n-town-of-cats-12-lp
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Todos+Caer%C3%A1n
+- label: Discogs
+  url: https://www.discogs.com/artist/2564320-Todos-Caerán
+- label: Bandcamp
+  url: https://todoscaeran.bandcamp.com

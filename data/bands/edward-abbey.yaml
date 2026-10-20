@@ -1,0 +1,91 @@
+name: Edward Abbey
+slug: edward-abbey
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: West Lafayette
+region: Indiana
+geo:
+  lat: 40.4259
+  lon: -86.9081
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://edwardabbey.bandcamp.com
+releases:
+- title: Letters I Haven't Sent
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0642828419_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edwardabbey.bandcamp.com/album/letters-i-havent-sent
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3030593373
+      track: 3953828045
+  source: https://edwardabbey.bandcamp.com/album/letters-i-havent-sent
+  with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Mindfull
+  - Septumswordfight
+  - Sykamore
+  cover:
+    url: https://f4.bcbits.com/img/a1674360323_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edwardabbey.bandcamp.com/album/four-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3824370947
+      track: 2768299939
+  source: https://edwardabbey.bandcamp.com/album/four-way-split-2
+  with_links:
+  - name: Mindfull
+    slug: mindfull
+  - name: Septumswordfight
+    slug: null
+  - name: Sykamore
+    slug: sykamore
+live: []
+members:
+- name: Rishabh Deglurker
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ian King
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/18302484-Edward-Abbey-3
+- label: Bandcamp
+  url: https://edwardabbey.bandcamp.com

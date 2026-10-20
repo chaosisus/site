@@ -1,0 +1,132 @@
+name: page girl
+slug: page-girl
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Screamo band from ATL. Formed in September of 2024.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/page+girl/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/624afb7a2cc7dcd6df6ead8c37712e6f.jpg
+  width: 1026
+  height: 726
+  page: https://www.last.fm/music/page+girl
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://pagegirl.bandcamp.com
+releases:
+- title: Carry Me Along, Blind Dog
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0284975947_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pagegirl.bandcamp.com/album/carry-me-along-blind-dog
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 41705594
+      track: 641056104
+  source: https://pagegirl.bandcamp.com/album/carry-me-along-blind-dog
+  with_links: []
+live:
+- title: page girl live at arte tattoos 4/5/25
+  url: https://www.youtube.com/watch?v=3uUOqmjlSz4
+  channel: page girl
+  kind: full_set
+  year: 2025
+  seconds: 1570
+  views: 408
+  embed:
+    type: youtube
+    video: 3uUOqmjlSz4
+- title: page girl - Live at Arte Tattoo 2nd Location (Full Set) 04-05-2025
+  url: https://www.youtube.com/watch?v=g33n1tIurvY
+  channel: Toxic Stoke Collective
+  kind: full_set
+  year: 2025
+  seconds: 1570
+  views: 130
+  embed:
+    type: youtube
+    video: g33n1tIurvY
+- title: Page Girl - Atlanta, Georgia - Dec 2025 - Live - Screamo
+  url: https://www.youtube.com/watch?v=XD2EtoP3_U8
+  channel: Cross My Hearth With A Knife — CMHWAK
+  kind: full_set
+  year: 2025
+  seconds: 1078
+  views: 170
+  embed: null
+- title: Page Girl - Atlanta Georgia - 2025 - Live Music Set
+  url: https://www.youtube.com/watch?v=MDYhrf1WBIo
+  channel: Cross My Hearth With A Knife — CMHWAK
+  kind: full_set
+  year: 2025
+  seconds: 1461
+  views: 133
+  embed: null
+members:
+- name: Eden Brown
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Leah Rickman
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Myles Willis
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Peter Green
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Sam
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/page+girl
+- label: Bandcamp
+  url: https://pagegirl.bandcamp.com

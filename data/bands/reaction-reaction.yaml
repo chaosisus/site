@@ -1,0 +1,143 @@
+name: Reaction-Reaction!
+slug: reaction-reaction
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Barcelona
+region: null
+geo:
+  lat: 41.3888
+  lon: 2.159
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2008)'
+periods: null
+description: Reaction-Reaction! is a screamo band from Spain.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Reaction-Reaction!/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/67712b457736cde6b0b962ef7c4bbbb5.jpg
+  width: 534
+  height: 467
+  page: https://www.last.fm/music/Reaction-Reaction!
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://reactionreaction.bandcamp.com
+releases:
+- title: Self titled
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1297110584_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reactionreaction.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 774108176
+      track: 4132873210
+  source: https://reactionreaction.bandcamp.com/album/self-titled
+  with_links: []
+- title: Chasing A Fuck
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2514054007_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reactionreaction.bandcamp.com/album/is-chasing-a-fuck
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1036351716
+      track: 3425332121
+  source: https://www.discogs.com/release/3358333-Reaction-Reaction-Chasing-A-Fuck
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0082923957_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reactionreaction.bandcamp.com/album/three-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2191604066
+      track: 3978349365
+  source: https://reactionreaction.bandcamp.com/album/three-way-split
+  with_links: []
+live: []
+members:
+- name: Pol Rodellar
+  id: discogs:2398793
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Heads And Heads
+    slug: heads-and-heads
+  - name: Mujeres
+    slug: null
+- name: Víctor Saldaña
+  id: discogs:2566854
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: The Destroyed Room
+    slug: null
+  - name: Zephyr Lake
+    slug: null
+  - name: Síctor Valdaña And The Check This Outs
+    slug: null
+  - name: Ok Socks
+    slug: null
+  - name: Rude Mentally Denis
+    slug: null
+- name: Arnau Sanz
+  id: discogs:3405262
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Heads And Heads
+    slug: heads-and-heads
+  - name: Mujeres
+    slug: null
+  - name: Naturalesa Salvatge
+    slug: null
+connected:
+- name: Heads And Heads
+  slug: heads-and-heads
+  via:
+  - Pol Rodellar
+  - Arnau Sanz
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Reaction-Reaction!
+- label: Discogs
+  url: https://www.discogs.com/artist/2589495-Reaction-Reaction!
+- label: Bandcamp
+  url: https://reactionreaction.bandcamp.com

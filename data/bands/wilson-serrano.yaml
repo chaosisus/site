@@ -1,0 +1,109 @@
+name: Wilson Serrano
+slug: wilson-serrano
+aka: []
+genres:
+- screamo
+tags: []
+country: Ecuador
+country_code: EC
+city: Cuenca
+region: null
+geo:
+  lat: -2.8953
+  lon: -78.9963
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0030620889_10.jpg
+  width: 1200
+  height: 800
+  page: https://wilsonserrano404.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wilsonserrano404.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Cuando Nada Queda La Naturaleza Tomará Su Lugar
+  cover:
+    url: https://f4.bcbits.com/img/a1130312579_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wilsonserrano404.bandcamp.com/album/cuando-nada-queda-la-naturaleza-tomar-su-lugar-wilson-serrano-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1847731946
+      track: 1578300050
+  source: https://wilsonserrano404.bandcamp.com/album/cuando-nada-queda-la-naturaleza-tomar-su-lugar-wilson-serrano-split
+  with_links:
+  - name: Cuando Nada Queda La Naturaleza Tomará Su Lugar
+    slug: null
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - anecso x100pre
+  cover:
+    url: https://f4.bcbits.com/img/a4138739055_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wilsonserrano404.bandcamp.com/album/wilson-anecso-x100pre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2359608507
+      track: 3262557054
+  source: https://wilsonserrano404.bandcamp.com/album/wilson-anecso-x100pre
+  with_links:
+  - name: anecso x100pre
+    slug: null
+live: []
+members:
+- name: Joaquín Galarza
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Bernarda Zenteno
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Santiago Yánez
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: David Vélez
+  id: null
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Wilson+Serrano
+- label: Bandcamp
+  url: https://wilsonserrano404.bandcamp.com

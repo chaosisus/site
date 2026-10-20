@@ -1,0 +1,166 @@
+name: Francis Brady
+slug: francis-brady
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2002
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Meyoui.(Revolt).Mankind (2003)'
+periods: null
+description: Francis Brady was founded in summer 2002 and broke up just one and a half year later after releasing several records. They mainly played shows in Germany and went on tour in scandinavia in the summer of 2003.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Francis+Brady/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d99ea5199b71471da02db780dedb6c77.jpg
+  width: 1024
+  height: 768
+  page: https://www.last.fm/music/Francis+Brady/+images/d99ea5199b71471da02db780dedb6c77
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1574502-Francis-Brady
+releases:
+- title: Francis Brady
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/51y806-FMpI2xDBoHilM84mSCCje5vFsBycVXGfMj4Q/rs:fit/g:sm/q:90/h:160/w:160/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDAw/NDgtMTMzODQ2MTAy/Mi04MzA2LmpwZWc.jpeg
+    width: 160
+    height: 160
+  listen:
+    url: https://www.youtube.com/watch?v=7rz9x7BeX80
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7rz9x7BeX80
+  source: https://www.discogs.com/release/3640048-Francis-Brady-Francis-Brady
+  with_links: []
+- title: Meyoui.(Revolt).Mankind
+  type: split
+  year: 2003
+  with:
+  - Eaves
+  cover:
+    url: https://i.discogs.com/0zphF-LX0cn5ltfX4BjS5dPspXzSFc1Ct16a-xCBCjA/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzQz/MTctMTMwMjg3MDQx/NC5qcGVn.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=DkPQnMH3ssI
+    platform: youtube
+    embed:
+      type: youtube
+      video: DkPQnMH3ssI
+  source: https://www.discogs.com/release/1934317-Eaves-Francis-Brady-MeyouiRevoltMankind
+  with_links:
+  - name: Eaves
+    slug: eaves
+live: []
+members:
+- name: Marcel
+  id: discogs:1407897
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Felix Guillot
+  id: discogs:1660465
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Eaves
+    slug: eaves
+  - name: Trainwreck
+    slug: trainwreck
+- name: Stefan
+  id: discogs:2261381
+  status: current
+  roles:
+  - synthesizer
+  - keyboards
+  years: null
+  also: []
+- name: Mücke
+  id: discogs:2261388
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Daniel
+  id: discogs:2261398
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ines
+  id: discogs:2261410
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Tristan Tzara
+    slug: tristan-tzara
+- name: Jörg
+  id: discogs:2261412
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tim Kockentiedt
+  id: discogs:1978396
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Arktika
+    slug: null
+- name: Sabine Schnitzler
+  id: discogs:2300881
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Deleometer
+    slug: deleometer
+connected:
+- name: Deleometer
+  slug: deleometer
+  via:
+  - Sabine Schnitzler
+- name: Eaves
+  slug: eaves
+  via:
+  - Felix Guillot
+- name: Trainwreck
+  slug: trainwreck
+  via:
+  - Felix Guillot
+- name: Tristan Tzara
+  slug: tristan-tzara
+  via:
+  - Ines
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Francis+Brady
+- label: Discogs
+  url: https://www.discogs.com/artist/1574502-Francis-Brady

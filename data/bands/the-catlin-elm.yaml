@@ -1,0 +1,94 @@
+name: The Catlin Elm
+slug: the-catlin-elm
+aka:
+- the catlin elm
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-rock
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2011)'
+periods: null
+description: A screamo band from montreal. In the early 2000's they were A Quiet Night… For a Kidnapping (raw driven emoviolence). That died a fiery death shortly after they recorded their (horrible sounding but passionate) demo. Which was truly a higher caliber band in song structure, sound, recording and overall spirit.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Catlin+Elm/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0010511623_10.jpg
+  width: 600
+  height: 449
+  page: https://thecatlinelm.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://thecatlinelm.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a2936099931_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thecatlinelm.bandcamp.com/album/split-7-w-coma-regalia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4272614548
+      track: 2224925963
+  source: https://thecatlinelm.bandcamp.com/album/split-7-w-coma-regalia
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+live: []
+members:
+- name: Arch
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Brian
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Greg
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Adam
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Catlin+Elm
+- label: Bandcamp
+  url: https://thecatlinelm.bandcamp.com

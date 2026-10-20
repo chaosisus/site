@@ -1,0 +1,189 @@
+name: Paris in the making
+slug: paris-in-the-making
+aka:
+- Paris In The Making
+- Paris in the Making
+genres:
+- screamo
+tags:
+- post-rock
+- emo
+country: Singapore
+country_code: SG
+city: null
+region: null
+geo: null
+formed: 2004
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Solve Et Coagula (2016)'
+periods: null
+description: Paris In The Making is a five piece outfit from Singapore. Heavily.
+description_source:
+  label: Bandcamp
+  url: https://parisinthemaking.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c6980ad3a20d453f9b6f2ec2929ea434.jpg
+  width: 600
+  height: 405
+  page: https://www.last.fm/music/Paris+in+the+Making/+images/c6980ad3a20d453f9b6f2ec2929ea434
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://parisinthemaking.bandcamp.com
+releases:
+- title: Origins
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0846484569_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parisinthemaking.bandcamp.com/album/origins
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2027411424
+      track: 3465446397
+  source: https://parisinthemaking.bandcamp.com/album/origins
+  with_links: []
+- title: POLYMORPHOUS
+  type: split
+  year: 2013
+  with:
+  - ANECHOIS
+  cover:
+    url: https://f4.bcbits.com/img/a3620973342_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parisinthemaking.bandcamp.com/album/polymorphous-split-tape-with-anechois
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4059232482
+      track: 1539807597
+  source: https://parisinthemaking.bandcamp.com/album/polymorphous-split-tape-with-anechois
+  with_links:
+  - name: ANECHOIS
+    slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Last Kiss To Die Of Visceroth
+  cover:
+    url: https://f4.bcbits.com/img/a3292926788_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parisinthemaking.bandcamp.com/album/paris-in-the-making-lktdov-split-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2343101248
+      track: 3272286135
+  source: https://parisinthemaking.bandcamp.com/album/paris-in-the-making-lktdov-split-tape
+  with_links:
+  - name: Last Kiss To Die Of Visceroth
+    slug: null
+- title: Solve Et Coagula
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2896444961_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://canopusdistro.bandcamp.com/album/cd10-solve-et-coagula
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3023452284
+      track: 677067970
+  source: https://canopusdistro.bandcamp.com/album/cd10-solve-et-coagula
+  with_links: []
+live:
+- title: Paris In The Making - Cadence Of Dissension (Live) HD
+  url: https://www.youtube.com/watch?v=p4OIuBiJV0w
+  channel: Paris In The Making
+  kind: full_set
+  year: 2014
+  seconds: 1565
+  views: 1709
+  embed:
+    type: youtube
+    video: p4OIuBiJV0w
+- title: PARIS IN THE MAKING- LIVE 230515
+  url: https://www.youtube.com/watch?v=sjucu2MYOk8
+  channel: Sonixdeathmonkey
+  kind: full_set
+  year: 2015
+  seconds: 1683
+  views: 261
+  embed:
+    type: youtube
+    video: sjucu2MYOk8
+- title: Paris In The Making (full set)
+  url: https://www.youtube.com/watch?v=GpwjZdEUMQQ
+  channel: James Chua
+  kind: full_set
+  year: 2013
+  seconds: 1971
+  views: 534
+  embed:
+    type: youtube
+    video: GpwjZdEUMQQ
+members:
+- name: Suhayl Agoes Djaja
+  id: discogs:6169882
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Sjanse
+    slug: sjanse
+- name: Izzad Radzali Shah
+  id: discogs:6521686
+  status: former
+  roles: []
+  years: 2007–2011
+  also:
+  - name: Yumi
+    slug: yumi
+  - name: Daily Ritual
+    slug: null
+  - name: Sial
+    slug: null
+  - name: Laga
+    slug: null
+  - name: Anxious Living
+    slug: null
+  - name: Declaration
+    slug: null
+  - name: Beach Things
+    slug: null
+  - name: Marmalia
+    slug: null
+connected:
+- name: Sjanse
+  slug: sjanse
+  via:
+  - Suhayl Agoes Djaja
+- name: Yumi
+  slug: yumi
+  via:
+  - Izzad Radzali Shah
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Paris+in+the+Making
+- label: Discogs
+  url: https://www.discogs.com/artist/3298811-Paris-In-The-Making
+- label: Bandcamp
+  url: https://parisinthemaking.bandcamp.com

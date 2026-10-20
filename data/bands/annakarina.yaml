@@ -1,0 +1,157 @@
+name: Annakarina
+slug: annakarina
+aka:
+- ANNAKARINA
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Pittsburgh
+region: Pennsylvania
+geo:
+  lat: 40.4406
+  lon: -79.9959
+formed: 2010
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2010
+  - 2015
+- - 2020
+  - null
+description: Annakarina is the work of Chloe June from 2010-2015 and brought back to life in 2020
+description_source:
+  label: Bandcamp
+  url: https://annakarina.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1f50e8bf306c437dba6c24763e4be9ba.jpg
+  width: 960
+  height: 586
+  page: https://www.last.fm/music/Annakarina
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://annakarina.bandcamp.com
+releases:
+- title: UNCEREMONY
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1446898562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nostalgiarecords.bandcamp.com/album/unceremony
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3915781651
+      track: 1778073582
+  source: https://nostalgiarecords.bandcamp.com/album/unceremony
+  with_links: []
+- title: There Will Always Be Loose Ends
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1757710308_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://endlessbummerrecs.bandcamp.com/album/there-will-always-be-loose-ends
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3706537762
+      track: 3904815452
+  source: https://endlessbummerrecs.bandcamp.com/album/there-will-always-be-loose-ends
+  with_links: []
+- title: Always Moving Forward
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1187866070_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/always-moving-forward
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3977833974
+      track: 658275110
+  source: https://zzdiy.bandcamp.com/album/always-moving-forward
+  with_links: []
+live:
+- title: Annakarina - Always Moving Forward Live
+  url: https://www.youtube.com/watch?v=mT4ACexuKi8
+  channel: Annakarina
+  kind: full_set
+  year: 2021
+  seconds: 753
+  views: 4238
+  embed:
+    type: youtube
+    video: mT4ACexuKi8
+- title: Annakarina at Bates Hardcore Gym 03/09/15
+  url: https://www.youtube.com/watch?v=cRv2adcnXqA
+  channel: Drew Clouse
+  kind: full_set
+  year: 2015
+  seconds: 1645
+  views: 1224
+  embed:
+    type: youtube
+    video: cRv2adcnXqA
+- title: Annakarina FULL SET @ Charleroi VFW 12.15.12
+  url: https://www.youtube.com/watch?v=buzqTE2w52A
+  channel: Brian Dellinger
+  kind: full_set
+  year: 2012
+  seconds: 1861
+  views: 346
+  embed:
+    type: youtube
+    video: buzqTE2w52A
+- title: ANNAKARINA - FULL SHOW @ THE MR ROBOTO PROJECT PITTSBUGH PA 5 6 2015
+  url: https://www.youtube.com/watch?v=TP7YDZmlu1I
+  channel: Jesus Sadida
+  kind: full_set
+  year: 2015
+  seconds: 1011
+  views: 100
+  embed:
+    type: youtube
+    video: TP7YDZmlu1I
+members:
+- name: Shawn Decker
+  id: discogs:1385977
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Chloe June
+  id: discogs:10340284
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Short Fictions
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Annakarina
+- label: Discogs
+  url: https://www.discogs.com/artist/4387473-Annakarina
+- label: Bandcamp
+  url: https://annakarina.bandcamp.com

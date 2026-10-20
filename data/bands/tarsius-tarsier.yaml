@@ -1,0 +1,98 @@
+name: Tarsius Tarsier
+slug: tarsius-tarsier
+aka: []
+genres:
+- screamo
+tags:
+- crust
+- emo
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/dac8dd794c6b423ec2069c51b4995c50.jpg
+  width: 5472
+  height: 3648
+  page: https://www.last.fm/music/Tarsius+Tarsier/+images/dac8dd794c6b423ec2069c51b4995c50
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://tarsiustarsier.bandcamp.com
+releases:
+- title: Ceremonia de Atadura de Manos
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1715917671_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tarsiustarsier.bandcamp.com/album/ceremonia-de-atadura-de-manos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3812484798
+      track: 1341124746
+  source: https://tarsiustarsier.bandcamp.com/album/ceremonia-de-atadura-de-manos
+  with_links: []
+- title: La Boca del Culturista
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1544593655_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tarsiustarsier.bandcamp.com/album/la-boca-del-culturista-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3118057120
+      track: 221500978
+  source: https://tarsiustarsier.bandcamp.com/album/la-boca-del-culturista-2
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Herïda
+  cover:
+    url: https://f4.bcbits.com/img/a0793601592_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tarsiustarsier.bandcamp.com/album/split-tarsius-tarsier-her-da
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3987876822
+      track: 2229144107
+  source: https://tarsiustarsier.bandcamp.com/album/split-tarsius-tarsier-her-da
+  with_links:
+  - name: Herïda
+    slug: herida
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Tarsius+Tarsier
+- label: Discogs
+  url: https://www.discogs.com/artist/4273645-Tarsius-Tarsier
+- label: Bandcamp
+  url: https://tarsiustarsier.bandcamp.com

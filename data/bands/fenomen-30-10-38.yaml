@@ -1,0 +1,96 @@
+name: Fenömen 30.10.38
+slug: fenomen-30-10-38
+aka:
+- Fenomen 30.10.38
+genres:
+- screamo
+tags: []
+country: Russia
+country_code: RU
+city: null
+region: null
+geo: null
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2012)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0000018065_10.jpg
+  width: 522
+  height: 604
+  page: https://fenomen301038.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fenomen301038.bandcamp.com
+releases:
+- title: '# 1'
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2299640522_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fenomen301038.bandcamp.com/album/1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 360992299
+      track: 749235935
+  source: https://fenomen301038.bandcamp.com/album/1
+  with_links: []
+- title: Путешествие
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1342003957_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fenomen301038.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1908861548
+      track: 1038738100
+  source: https://fenomen301038.bandcamp.com/album/-
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - My Aprils
+  - Samantha Smith
+  cover:
+    url: https://f4.bcbits.com/img/a1216190876_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fenomen301038.bandcamp.com/album/split-with-my-aprils-and-samantha-smith
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 27771027
+      track: 3596652457
+  source: https://fenomen301038.bandcamp.com/album/split-with-my-aprils-and-samantha-smith
+  with_links:
+  - name: My Aprils
+    slug: null
+  - name: Samantha Smith
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fenomen+30.10.38
+- label: Bandcamp
+  url: https://fenomen301038.bandcamp.com

@@ -1,0 +1,170 @@
+name: Only for the Sake of Aching
+slug: only-for-the-sake-of-aching
+aka:
+- Only For The Sake Of Aching
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Aurich
+region: Niedersachsen
+geo:
+  lat: 53.4696
+  lon: 7.4824
+formed: 2004
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2008
+description: Screamo band from Aurich, Germany. Active from 2005-8.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1949298-Only-For-The-Sake-Of-Aching
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1d92e19b18ae45cdb86076311e5d1052.jpg
+  width: 768
+  height: 1024
+  page: https://www.last.fm/music/Only+for+the+Sake+of+Aching
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1949298
+releases:
+- title: Robotic Society
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/QD2MIYksU8OTiHiGjuICRDfWrcFwMl1fJp-lQ_-LhuU/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NDQx/NzUtMTcxNDI5Mjg2/Ny0zMjU4LmpwZWc.jpeg
+    width: 600
+    height: 586
+  listen:
+    url: https://www.youtube.com/watch?v=T_nLNQy815g
+    platform: youtube
+    embed:
+      type: youtube
+      video: T_nLNQy815g
+  source: https://www.discogs.com/release/4644175-Only-For-The-Sake-Of-Aching-Robotic-Society
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Amalthea
+  cover:
+    url: https://i.discogs.com/7qd3g8Kj7raX9DVWLsXBmkYTxxHd4MYePBdsqa91KNY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDk0/MTEtMTU5OTcwMDg1/Mi0xMTY0LmpwZWc.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=a_-EJKna0So
+    platform: youtube
+    embed:
+      type: youtube
+      video: a_-EJKna0So
+  source: https://www.discogs.com/release/2609411-Only-For-The-Sake-Of-Aching-Amalthea-4-Only-For-The-Sake-Of-Aching-Amalthea
+  with_links:
+  - name: Amalthea
+    slug: null
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - The Third Memory
+  cover:
+    url: https://coverartarchive.org/release/f22fd5ca-522e-4f01-bbab-8ef2e65d2862/43706124985-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=-GKwAS1BYa8
+    platform: youtube
+    embed:
+      type: youtube
+      video: -GKwAS1BYa8
+  source: https://musicbrainz.org/release-group/9e0b86c7-78ed-45bc-a83c-9c410b1d9ab1
+  with_links:
+  - name: The Third Memory
+    slug: the-third-memory
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Kias Fansuri
+  - Synalgie Records
+  cover:
+    url: https://f4.bcbits.com/img/a4128971193_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://synalgierecords.bandcamp.com/album/only-for-the-sake-of-aching-kias-fansuri-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4112203907
+      track: 2908158569
+  source: https://www.discogs.com/release/3389608-Only-For-The-Sake-Of-Aching-Kias-Fansuri-Kias-Fansuri-Only-For-The-Sake-Of-Aching
+  with_links:
+  - name: Kias Fansuri
+    slug: kias-fansuri
+  - name: Synalgie Records
+    slug: null
+live: []
+members:
+- name: Dirk
+  id: discogs:1339052
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: black everest
+    slug: black-everest
+  - name: They Sleep We Live
+    slug: they-sleep-we-live
+- name: Sebastian Stralucke
+  id: discogs:1760426
+  status: current
+  roles:
+  - keyboards
+  years: null
+  also:
+  - name: black everest
+    slug: black-everest
+  - name: Sundowning
+    slug: null
+- name: Jens Niehoff
+  id: discogs:7571924
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: black everest
+    slug: black-everest
+  - name: They Sleep We Live
+    slug: they-sleep-we-live
+  - name: BRUECKEN
+    slug: null
+connected:
+- name: black everest
+  slug: black-everest
+  via:
+  - Dirk
+  - Sebastian Stralucke
+  - Jens Niehoff
+- name: They Sleep We Live
+  slug: they-sleep-we-live
+  via:
+  - Dirk
+  - Jens Niehoff
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c11abfdb-1b4c-4828-b9a2-46040f2d729d
+- label: Last.fm
+  url: https://www.last.fm/music/Only+for+the+Sake+of+Aching
+- label: Discogs
+  url: https://www.discogs.com/artist/1949298-Only-For-The-Sake-Of-Aching

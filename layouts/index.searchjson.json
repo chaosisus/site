@@ -1,0 +1,22 @@
+
+{{- $bands := slice -}}
+{{- range sort (where site.RegularPages "Section" "bands") "Params.name" -}}
+  {{- $p := .Params -}}
+  {{- $releases := slice -}}
+  {{- /* Non-map entries stay as empty placeholders so positions match data-play-release in profile.html. */ -}}
+  {{- range $p.releases }}{{ if not (reflect.IsMap .) }}{{ $releases = $releases | append dict }}{{ else -}}
+    {{- $r := dict "key" (partial "record-key.html" (dict "slug" $p.slug "release" .)) "title" .title "type" .type "year" .year "with" (.with | default slice) -}}
+    {{- with .cover }}{{ if reflect.IsMap . }}{{ $r = merge $r (dict "cover" (dict "url" (partial "image.html" (dict "url" .url "width" .width)).src)) }}{{ end }}{{ end -}}
+    {{- with .listen }}{{ if reflect.IsMap . }}{{ $r = merge $r (dict "listen" (dict "url" .url "platform" .platform "embed" .embed)) }}{{ end }}{{ end -}}
+    {{- $releases = $releases | append $r -}}
+  {{- end }}{{ end -}}
+  {{- $band := dict "name" $p.name "slug" $p.slug "city" $p.city "region" $p.region "country" $p.country "releases" $releases "description" (truncate 600 "" ($p.description | default "")) -}}
+  {{- $live := slice -}}
+  {{- range $p.live }}{{ if and (reflect.IsMap .) .url }}{{ $live = $live | append (dict "title" .title "url" .url "kind" .kind "year" .year "embed" .embed) }}{{ end }}{{ end -}}
+  {{- with $live }}{{ $band = merge $band (dict "live" .) }}{{ end -}}
+  {{- $members := slice -}}
+  {{- range $p.members }}{{ if and (reflect.IsMap .) .name }}{{ $members = $members | append .name }}{{ end }}{{ end -}}
+  {{- with $members }}{{ $band = merge $band (dict "members" .) }}{{ end -}}
+  {{- $bands = $bands | append $band -}}
+{{- end -}}
+{{- jsonify $bands -}}

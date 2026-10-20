@@ -1,0 +1,142 @@
+name: Jasemine
+slug: jasemine
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 1993
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1995)'
+periods: null
+description: Jasemine were an old french emotional hardcore band. They released a demotape and a couple splits with Elements Of Need and Ivich, each of them containing 2 songs already released in the tape.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Jasemine/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2bae147e74efb7c9870e223d78a1911e.jpg
+  width: 766
+  height: 513
+  page: https://www.last.fm/music/Jasemine
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1235693-Jasemine
+releases:
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Elements Of Need
+  cover:
+    url: https://i.discogs.com/6cxK9TXKWwmffeUU3coVpZV9COxak6nbvCD7sFooVA4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Nzcz/NDktMTY1NjY0ODMw/OC02NDQxLmpwZWc.jpeg
+    width: 600
+    height: 591
+  listen:
+    url: https://www.youtube.com/watch?v=nWLcaG7FAW0
+    platform: youtube
+    embed:
+      type: youtube
+      video: nWLcaG7FAW0
+  source: https://www.discogs.com/master/3496815-Elements-Of-Need-Jasmine-Elements-Of-Need-Jasmine
+  with_links:
+  - name: Elements Of Need
+    slug: elements-of-need
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Ivich
+  cover:
+    url: https://i.discogs.com/UpqQsTWzoDqrr3rtBqYNcxsFrI7Ei_Z-tlPvlIcDKqg/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzk1/MTktMTY1NjY0ODQ3/NC0zNTkwLmpwZWc.jpeg
+    width: 591
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Kgv5QS2X0xw
+    platform: youtube
+    embed:
+      type: youtube
+      video: Kgv5QS2X0xw
+  source: https://www.discogs.com/master/91084-Ivich-Jasemine-Ivich-Jasemine
+  with_links:
+  - name: Ivich
+    slug: ivich
+live: []
+members:
+- name: Christophe Mora
+  id: discogs:1086558
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Undone
+    slug: undone
+  - name: Finger Print
+    slug: null
+  - name: Year Of No Light
+    slug: null
+  - name: Inertie
+    slug: null
+  - name: Daymare
+    slug: null
+  - name: Kiss The Bottle
+    slug: null
+  - name: G-77
+    slug: null
+  - name: Ire
+    slug: null
+  - name: Demain Les Chiens
+    slug: null
+  - name: Naciste Con Voz
+    slug: null
+- name: Thomas Guillanton
+  id: discogs:1222620
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Knut
+    slug: null
+  - name: Finger Print
+    slug: null
+  - name: Ananda
+    slug: null
+  - name: Chère Catastrophe
+    slug: null
+  - name: L'Invention de Morel
+    slug: null
+- name: Jérome Bessout
+  id: discogs:1222622
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Finger Print
+    slug: null
+  - name: Ananda
+    slug: null
+  - name: Chère Catastrophe
+    slug: null
+connected:
+- name: Undone
+  slug: undone
+  via:
+  - Christophe Mora
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Jasemine
+- label: Discogs
+  url: https://www.discogs.com/artist/1235693-Jasemine

@@ -1,0 +1,66 @@
+name: Kelut
+slug: kelut
+aka:
+- KELUT
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Peoria
+region: Illinois
+geo:
+  lat: 40.6936
+  lon: -89.589
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0004810832_10.jpg
+  width: 498
+  height: 363
+  page: https://kelut.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kelut.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Mrtex
+  cover:
+    url: https://f4.bcbits.com/img/a3708073635_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/mrtex-kelut-split-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2017286894
+      track: 3728649442
+  source: https://ifbrecords.bandcamp.com/album/mrtex-kelut-split-lp
+  with_links:
+  - name: Mrtex
+    slug: mrtex
+live: []
+members: []
+connected:
+- name: Gas Up Yr Hearse!
+  slug: gas-up-yr-hearse
+  via:
+  - Ryan Hill
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kelut
+- label: Bandcamp
+  url: https://kelut.bandcamp.com

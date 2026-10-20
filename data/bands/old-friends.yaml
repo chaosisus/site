@@ -1,0 +1,76 @@
+name: Old Friends
+slug: old-friends
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: Guatemala
+country_code: GT
+city: Guatemala City
+region: null
+geo:
+  lat: 14.6407
+  lon: -90.5133
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The End is What Matters (2012)'
+periods: null
+description: Old Friends is a Post Hardcore/screamo band from Guatemala.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Old+Friends/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://oldfriends.bandcamp.com
+releases:
+- title: The End is What Matters
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1363005581_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oldfriends.bandcamp.com/album/the-end-is-what-matters
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1681787490
+      track: 302467186
+  source: https://oldfriends.bandcamp.com/album/the-end-is-what-matters
+  with_links: []
+live: []
+members:
+- name: Gerry
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Tyler
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Martin
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://oldfriends.bandcamp.com

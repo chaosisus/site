@@ -1,0 +1,172 @@
+name: The Sons Of Saturn
+slug: the-sons-of-saturn
+aka:
+- The Sons of Saturn
+genres:
+- screamo
+tags:
+- emo
+country: France
+country_code: FR
+city: Lyon
+region: Auvergne-Rhône-Alpes
+geo:
+  lat: 45.7491
+  lon: 4.8479
+formed: 2003
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods:
+- - 2003
+  - 2006
+description: French screamo hardcore band formed in 2003. After some shows in and around Lyon (their hometown), they wanted to travel, meet people and discover new landscapes, so they toured for most of the 2004, covering almost all of Europe. They toured again, covering the rest of the European countries they didn't manage to see earlier and in the beggining of 2005, Morgan, who used to sing in Gameness became the new singer.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Sons+Of+Saturn/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b07bfacc39e74a3f9a16ffc5c4fda889.jpg
+  width: 600
+  height: 398
+  page: https://www.last.fm/music/The+Sons+Of+Saturn
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2591113-The-Sons-Of-Saturn
+releases:
+- title: The Red
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/MPid-P67IdDNAUcxdZYAoka8dm6Kr9SDUwXRaZ1Ae4Q/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDc2/OTAtMTQ1Njc0MDI1/Ni02MDM3LmpwZWc.jpeg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=ATiZAXm9Xt0
+    platform: youtube
+    embed:
+      type: youtube
+      video: ATiZAXm9Xt0
+  source: https://www.discogs.com/release/4247690-The-Sons-Of-Saturn-The-Red-EP
+  with_links: []
+- title: Pure
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/VQUTIOvJP8WV2se-JFqpWUjkRa3t02jtGMwohpbJsjk/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjA1/OTMtMTQ3MjYyMTI5/NC04NTcyLmpwZWc.jpeg
+    width: 600
+    height: 535
+  listen:
+    url: https://www.youtube.com/watch?v=L7cu6SJMP9M
+    platform: youtube
+    embed:
+      type: youtube
+      video: L7cu6SJMP9M
+  source: https://www.discogs.com/master/3006092-The-Sons-Of-Saturn-Pure
+  with_links: []
+- title: You'll Never Want To Do Anything Else Ever Again
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/j3JbeiPMF4aSIV6VDoOmjvv4L1OPGakhl6q_nUJ3jwk/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDc3/MjItMTYzNzIyMDI0/Mi0zMjc0LmpwZWc.jpeg
+    width: 600
+    height: 541
+  listen:
+    url: https://www.youtube.com/watch?v=HcHvvN3EiJE
+    platform: youtube
+    embed:
+      type: youtube
+      video: HcHvvN3EiJE
+  source: https://www.discogs.com/release/3807722-The-Sons-Of-Saturn-Youll-Never-Want-To-Do-Anything-Else-Ever-Again
+  with_links: []
+live: []
+members:
+- name: Morgan Flament
+  id: discogs:2575058
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Gameness
+    slug: gameness
+  - name: Guillotine
+    slug: null
+- name: Julien
+  id: discogs:2591112
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Frank Garcia
+  id: discogs:3353584
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Loup
+    slug: null
+  - name: Socrates
+    slug: null
+  - name: Sheik Anorak / Weasel Walter Duo
+    slug: null
+  - name: Hallux Valgus
+    slug: null
+  - name: Neige Morte
+    slug: null
+  - name: Kandinsky
+    slug: null
+  - name: Acmé
+    slug: null
+  - name: Videoiid
+    slug: null
+  - name: Håla Duett
+    slug: null
+  - name: Sex Cuts
+    slug: null
+  - name: Høst På Norsk
+    slug: null
+  - name: Vultures, Hyenas and Coyotes
+    slug: null
+- name: Boris LifSchutz
+  id: discogs:3934358
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Okkultokrati
+    slug: null
+  - name: Hombre Malo
+    slug: null
+  - name: Skara
+    slug: null
+- name: David Wilson Goncalves
+  id: discogs:15496020
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rivera
+    slug: null
+  - name: Kuuk
+    slug: null
+  - name: Skara
+    slug: null
+  - name: Guillotine
+    slug: null
+connected:
+- name: Gameness
+  slug: gameness
+  via:
+  - Morgan Flament
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Sons+Of+Saturn
+- label: Discogs
+  url: https://www.discogs.com/artist/2591113-The-Sons-Of-Saturn

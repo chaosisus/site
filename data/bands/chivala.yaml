@@ -1,0 +1,184 @@
+name: Chivàla
+slug: chivala
+aka:
+- CHIVALA
+- CHIVALÀ
+- Chivala
+- Chivalà
+- Chivála
+- chivàla
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Italy
+country_code: IT
+city: Bari
+region: null
+geo:
+  lat: 41.1207
+  lon: 16.8698
+formed: 2018
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: chivàla is an emotive post-hardcore band from Italy.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/chiv%C3%A0la/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0037572056_10.jpg
+  width: 1200
+  height: 872
+  page: https://chivalanonloso.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://chivalanonloso.bandcamp.com
+releases:
+- title: EP II
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2131323226_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chivalanonloso.bandcamp.com/album/ep-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 707812047
+      track: 2627686537
+  source: https://chivalanonloso.bandcamp.com/album/ep-ii
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Lytic
+  - Amitié
+  - Pique
+  cover:
+    url: https://f4.bcbits.com/img/a2923429588_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chivalanonloso.bandcamp.com/album/split-amiti-chiv-la-lytic-pique
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2799029706
+      track: 553934629
+  source: https://chivalanonloso.bandcamp.com/album/split-amiti-chiv-la-lytic-pique
+  with_links:
+  - name: Lytic
+    slug: lytic
+  - name: Amitié
+    slug: amitie
+  - name: Pique
+    slug: pique
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Suirami
+  cover:
+    url: https://f4.bcbits.com/img/a2623613270_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chivalanonloso.bandcamp.com/album/split-chiv-la-suirami
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 391487018
+      track: 3610194774
+  source: https://chivalanonloso.bandcamp.com/album/split-chiv-la-suirami
+  with_links:
+  - name: Suirami
+    slug: null
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Reste
+  cover:
+    url: https://f4.bcbits.com/img/a3193017685_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chivalanonloso.bandcamp.com/album/split-chiv-la-reste
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3268686210
+  source: https://chivalanonloso.bandcamp.com/album/split-chiv-la-reste
+  with_links:
+  - name: Reste
+    slug: reste
+- title: Baota
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3447640965_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nofuneralsound.bandcamp.com/album/baota
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1368006163
+      track: 1324058054
+  source: https://nofuneralsound.bandcamp.com/album/baota
+  with_links: []
+live:
+- title: 20230709 - Chivàla - live @ Baitattack!
+  url: https://www.youtube.com/watch?v=-3FayvqMh0s
+  channel: baitattack!
+  kind: full_set
+  year: 2023
+  seconds: 2293
+  views: 270
+  embed:
+    type: youtube
+    video: -3FayvqMh0s
+members:
+- name: Andrea Annese
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Giordano Bufi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Giuseppe Del Re
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Luca Occhionigro
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/chiv%C3%A0la
+- label: Discogs
+  url: https://www.discogs.com/artist/6509421-Chivàla
+- label: Bandcamp
+  url: https://chivalanonloso.bandcamp.com

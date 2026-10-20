@@ -1,0 +1,126 @@
+name: Polemarch
+slug: polemarch
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Finland
+country_code: FI
+city: Tampere
+region: null
+geo:
+  lat: 61.4991
+  lon: 23.7871
+formed: 2008
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Polemarch (2014)'
+periods: null
+description: Polemarch is a finnish hardcore punk band with emo and screamo tendencies. In fall 2013 they finished working on their debut LP, which is due to be released as soon as possible.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Polemarch/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ba7e077a75bb4d03bfe93e150653f844.jpg
+  width: 600
+  height: 398
+  page: https://www.last.fm/music/Polemarch
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://polemarch.bandcamp.com
+releases:
+- title: La Fiesta De Disfraces
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3318106978_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://polemarch.bandcamp.com/album/la-fiesta-de-disfraces
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2832011366
+      track: 1734643763
+  source: https://polemarch.bandcamp.com/album/la-fiesta-de-disfraces
+  with_links: []
+- title: A Static Future
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0620871507_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://polemarch.bandcamp.com/album/a-static-future
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1091228437
+      track: 2446991483
+  source: https://polemarch.bandcamp.com/album/a-static-future
+  with_links: []
+- title: Polemarch
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0845942687_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://polemarch.bandcamp.com/album/polemarch
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2861279598
+      track: 270716398
+  source: https://polemarch.bandcamp.com/album/polemarch
+  with_links: []
+live: []
+members:
+- name: Jonne Haapa-aho
+  id: discogs:3000869
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Tryer
+    slug: null
+- name: Vesa Ahonen
+  id: discogs:3000871
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Tryer
+    slug: null
+- name: Valtteri Numminen
+  id: discogs:4180374
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Lighthouse Project
+    slug: null
+  - name: Ironteeth
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Polemarch
+- label: Discogs
+  url: https://www.discogs.com/artist/3093751-Polemarch
+- label: Bandcamp
+  url: https://polemarch.bandcamp.com

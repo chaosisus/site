@@ -1,0 +1,69 @@
+name: Vivre Sa Vie
+slug: vivre-sa-vie
+aka:
+- Vivre sa Vie
+- Vivre sa vie
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: Violent emo from Stockholm that started in 2015.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Vivre+sa+vie/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a37cb5365476dda3f6d06c9f6252a32b.jpg
+  width: 960
+  height: 720
+  page: https://www.last.fm/music/Vivre+sa+vie/+images/a37cb5365476dda3f6d06c9f6252a32b
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://vivresavieskramz.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - La Petite Mort/Little Death
+  - Young Mountain
+  cover:
+    url: https://f4.bcbits.com/img/a0808952165_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vivresavieskramz.bandcamp.com/album/vivre-sa-vie-x-la-petite-mort-little-death-x-young-mountain-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2257216184
+      track: 4130844748
+  source: https://vivresavieskramz.bandcamp.com/album/vivre-sa-vie-x-la-petite-mort-little-death-x-young-mountain-split
+  with_links:
+  - name: La Petite Mort/Little Death
+    slug: null
+  - name: Young Mountain
+    slug: young-mountain
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Vivre+sa+vie
+- label: Bandcamp
+  url: https://vivresavieskramz.bandcamp.com

@@ -1,0 +1,73 @@
+name: Teardrinker
+slug: teardrinker
+aka: []
+genres:
+- screamo
+tags:
+- sludge
+country: Netherlands
+country_code: NL
+city: Rotterdam
+region: null
+geo:
+  lat: 51.9225
+  lon: 4.4792
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2025
+  - null
+description: Post-hardcore/sludge/screamo from Rotterdam, featuring members of Lijkschouwer, Void Diver, nûh & VULVA.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Teardrinker/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0047624143_10.jpg
+  width: 900
+  height: 1200
+  page: https://teardrinkerband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://teardrinkerband.bandcamp.com
+releases:
+- title: Killing the Flowers Will Not Delay Spring
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4002334848_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fiadh.bandcamp.com/album/killing-the-flowers-will-not-delay-spring
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 419773448
+      track: 506598426
+  source: https://fiadh.bandcamp.com/album/killing-the-flowers-will-not-delay-spring
+  with_links: []
+live: []
+members:
+- name: Kim Hoorweg
+  id: discogs:852436
+  status: current
+  roles:
+  - vocals
+  - cello
+  years: null
+  also:
+  - name: Vulva
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Teardrinker
+- label: Discogs
+  url: https://www.discogs.com/artist/16348702-Teardrinker
+- label: Bandcamp
+  url: https://teardrinkerband.bandcamp.com

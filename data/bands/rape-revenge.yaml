@@ -1,0 +1,109 @@
+name: Rape Revenge
+slug: rape-revenge
+aka: []
+genres:
+- screamo
+tags:
+- powerviolence
+- grind
+country: Canada
+country_code: CA
+city: Calgary
+region: Alberta
+geo:
+  lat: 51.0501
+  lon: -114.0853
+formed: 2011
+formed_basis: source
+ended: 2013
+status: inactive
+status_basis: source
+periods:
+- - 2011
+  - 2013
+description: Rape Revenge was a hardcore band from Calgary, Alberta, Canada, active from around 2011 until 2013. A quartet made up of members Samantha, Ethan, Jesse, Matt, the band held feminist and vegan straight edge views, as well as a 'do-it-yourself' ethic.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Rape+Revenge/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/710b0047af09439f9fdc567e1ab046b9.jpg
+  width: 500
+  height: 351
+  page: https://www.last.fm/music/Rape+Revenge
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://raperevenge.bandcamp.com
+releases:
+- title: Paper Cage
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0011819799_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raperevenge.bandcamp.com/album/paper-cage
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3322653242
+      track: 367675565
+  source: https://raperevenge.bandcamp.com/album/paper-cage
+  with_links: []
+- title: Rape Revenge
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1508865405_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raperevenge.bandcamp.com/album/rape-revenge-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4245322077
+      track: 1731157025
+  source: https://raperevenge.bandcamp.com/album/rape-revenge-2
+  with_links: []
+live: []
+members:
+- name: Jesse Destruct
+  id: discogs:4416568
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Decoydecoy
+    slug: null
+  - name: Sawlung
+    slug: null
+- name: Matt Elbows
+  id: discogs:5585952
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Think Don't Pray
+    slug: null
+  - name: Lab Rat
+    slug: null
+- name: Samantha Trees
+  id: discogs:5585953
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Self Rule
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Rape+Revenge
+- label: Discogs
+  url: https://www.discogs.com/artist/1900628-Rape-Revenge
+- label: Bandcamp
+  url: https://raperevenge.bandcamp.com

@@ -1,0 +1,53 @@
+name: Verdriet
+slug: verdriet
+aka:
+- verdriet
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Colombia
+country_code: CO
+city: Bogotá
+region: null
+geo:
+  lat: 4.6097
+  lon: -74.0817
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://verdri3t.bandcamp.com
+releases:
+- title: Transmisión VIII
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0189453623_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://casiloperdemostodo.bandcamp.com/album/transmisi-n-viii-verdriet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 232242617
+      track: 1156153113
+  source: https://casiloperdemostodo.bandcamp.com/album/transmisi-n-viii-verdriet
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Verdriet
+- label: Bandcamp
+  url: https://verdri3t.bandcamp.com

@@ -1,0 +1,93 @@
+name: camille corot
+slug: camille-corot
+aka:
+- Camille Corot
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Hungary
+country_code: HU
+city: null
+region: null
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1556e936d106d9b817289ee3d579a7d3.jpg
+  width: 1080
+  height: 709
+  page: https://www.last.fm/music/Camille+Corot
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://camillecorot.bandcamp.com
+releases:
+- title: mögöttem semmi, előttem semmi
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0252158377_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://camillecorot.bandcamp.com/album/m-g-ttem-semmi-el-ttem-semmi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2067419211
+      track: 2091245044
+  source: https://camillecorot.bandcamp.com/album/m-g-ttem-semmi-el-ttem-semmi
+  with_links: []
+- title: nem látom a végét, talán nem is létezik
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2754287294_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coopinterieurrecords.bandcamp.com/album/nem-l-tom-a-v-g-t-tal-n-nem-is-l-tezik
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2389742214
+      track: 4265484424
+  source: https://coopinterieurrecords.bandcamp.com/album/nem-l-tom-a-v-g-t-tal-n-nem-is-l-tezik
+  with_links: []
+live:
+- title: camille corot - full set
+  url: https://www.youtube.com/watch?v=qM965Vsh_Mo
+  channel: l t
+  kind: full_set
+  year: 2024
+  seconds: 1473
+  views: 175
+  embed:
+    type: youtube
+    video: qM965Vsh_Mo
+- title: camille corot @vittula 2024_11_16
+  url: https://www.youtube.com/watch?v=YKZTa_rMIR8
+  channel: blphgr
+  kind: full_set
+  year: 2024
+  seconds: 1398
+  views: 21
+  embed:
+    type: youtube
+    video: YKZTa_rMIR8
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Camille+Corot
+- label: Bandcamp
+  url: https://camillecorot.bandcamp.com

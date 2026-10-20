@@ -1,0 +1,111 @@
+name: '...and today it was you'
+slug: and-today-it-was-you
+aka:
+- '...and today, it was you'
+- and today it was you
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: reflections (2024)'
+periods: null
+description: San Diego Screamo, formerly in flowers taped to pens and Meryl streaker
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/11542760-And-Today-It-Was-You
+photo:
+  url: https://f4.bcbits.com/img/0034419557_10.jpg
+  width: 843
+  height: 564
+  page: https://andtodayitwasyou.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://andtodayitwasyou.bandcamp.com
+releases:
+- title: and today it was you
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2053112116_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/and-today-it-was-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4213092778
+      track: 3913444015
+  source: https://bsdj.bandcamp.com/album/and-today-it-was-you
+  with_links: []
+- title: reflections
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0611267240_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/reflections
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2351031698
+      track: 2734337088
+  source: https://oliverglennrecords.bandcamp.com/album/reflections
+  with_links: []
+live: []
+members:
+- name: silas
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: mikey
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: seabass
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: dylan
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/...and+today+it+was+you
+- label: Discogs
+  url: https://www.discogs.com/artist/11542760-And-Today-It-Was-You
+- label: Bandcamp
+  url: https://andtodayitwasyou.bandcamp.com

@@ -1,0 +1,149 @@
+name: Remingtin
+slug: remingtin
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Columbus
+region: Ohio
+geo:
+  lat: 39.9612
+  lon: -82.9988
+formed: 1993
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1993
+  - 1999
+description: 'Remingtin aka Remingtin: West Fucking Triad was an emo / post-hardcore band. Formed around 1993, broke up in 1999. Added another member and was thus known as blow up.'
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Remingtin/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/87e3f411b18654236bedc82770d5289e.jpg
+  width: 770
+  height: 595
+  page: https://www.last.fm/music/Remingtin
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1006641-Remingtin
+releases:
+- title: Remingtin
+  type: split
+  year: 1997
+  with:
+  - Balm in Gilead
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=XHSdP8YcW78
+    platform: youtube
+    embed:
+      type: youtube
+      video: XHSdP8YcW78
+  source: https://www.discogs.com/release/31117835-Remingtin-Remingtin
+  with_links:
+  - name: Balm in Gilead
+    slug: null
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Balm In Gilead
+  cover:
+    url: https://i.discogs.com/yMuwE9SlalG_UgJeFKTdKwetRUUpO9Iw5WFxwCRfPLw/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzk1/NjktMTcyNTMwNTIx/MC0zNjQ3LmpwZWc.jpeg
+    width: 600
+    height: 588
+  listen:
+    url: https://www.youtube.com/watch?v=Q_meh1GPR0s
+    platform: youtube
+    embed:
+      type: youtube
+      video: Q_meh1GPR0s
+  source: https://www.discogs.com/release/3039569-Remingtin-Balm-In-Gilead-Split-7-Inch
+  with_links:
+  - name: Balm In Gilead
+    slug: null
+- title: West Fucking Triad
+  type: split
+  year: 1999
+  with:
+  - The Book Of Dead Names
+  cover:
+    url: https://i.discogs.com/fy9SE7TwdaGfBwyUtY6r6CY7GJkcwLptXtkT3dIorY8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDY5/MDUtMTY1OTY2MDU3/NC0xNTMyLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=swp-uvdXubw
+    platform: youtube
+    embed:
+      type: youtube
+      video: swp-uvdXubw
+  source: https://www.discogs.com/release/1946905-The-Book-Of-Dead-Names-Remingtin-West-Fucking-Triad-The-Book-Of-Dead-Names-Remingtin-West-Fucking-Tr
+  with_links:
+  - name: The Book Of Dead Names
+    slug: book-of-dead-names
+live: []
+members:
+- name: Adam Bennati
+  id: discogs:1470737
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Blow Up
+    slug: blow-up
+  - name: The Lack
+    slug: null
+  - name: Early Man
+    slug: null
+  - name: Children
+    slug: null
+  - name: Betaroric
+    slug: null
+- name: Tim Ramage
+  id: discogs:1535190
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Blow Up
+    slug: blow-up
+  - name: The Lack
+    slug: null
+  - name: Early Man
+    slug: null
+  - name: Sea Of Air
+    slug: null
+  - name: Betaroric
+    slug: null
+- name: Joe Howell
+  id: discogs:1720266
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Blow Up
+    slug: blow-up
+connected:
+- name: Blow Up
+  slug: blow-up
+  via:
+  - Adam Bennati
+  - Tim Ramage
+  - Joe Howell
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Remingtin
+- label: Discogs
+  url: https://www.discogs.com/artist/1006641-Remingtin

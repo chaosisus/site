@@ -1,0 +1,91 @@
+name: Döda Löv
+slug: doda-lov
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: null
+region: Skåne County
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Allt Vi Har Kvar (2015)'
+periods: null
+description: A four piece screamo/skramz band from south Sweden.
+description_source:
+  label: Bandcamp
+  url: https://dodalov.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0005105450_10.jpg
+  width: 1200
+  height: 799
+  page: https://dodalov.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dodalov.bandcamp.com
+releases:
+- title: Allt Vi Har Kvar
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2337834722_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dodalov.bandcamp.com/album/allt-vi-har-kvar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3622842996
+      track: 719179737
+  source: https://dodalov.bandcamp.com/album/allt-vi-har-kvar
+  with_links: []
+live: []
+members:
+- name: Jonatan
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Fredrik
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Gutte
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: David
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/D%C3%B6da+L%C3%B6v
+- label: Discogs
+  url: https://www.discogs.com/artist/4958402-Döda-Löv
+- label: Bandcamp
+  url: https://dodalov.bandcamp.com

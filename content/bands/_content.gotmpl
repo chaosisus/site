@@ -1,0 +1,4 @@
+
+{{- range $slug, $band := site.Data.bands }}
+  {{- $.AddPage (dict "path" $slug "title" $band.name "params" $band) }}
+{{- end }}

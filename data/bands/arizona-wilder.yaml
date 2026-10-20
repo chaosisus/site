@@ -1,0 +1,103 @@
+name: Arizona Wilder
+slug: arizona-wilder
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- mathy
+country: United States
+country_code: US
+city: Milwaukee
+region: Wisconsin
+geo:
+  lat: 43.0389
+  lon: -87.9065
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Dando (2012)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0000202756_10.jpg
+  width: 720
+  height: 480
+  page: https://arizonawilder.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://arizonawilder.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Alta
+  cover:
+    url: https://f4.bcbits.com/img/a2065860065_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://arizonawilder.bandcamp.com/album/tape-split-with-alta
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1624291959
+      track: 712420024
+  source: https://arizonawilder.bandcamp.com/album/tape-split-with-alta
+  with_links:
+  - name: Alta
+    slug: null
+- title: Dando
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0676596399_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://arizonawilder.bandcamp.com/album/dando
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1700976433
+      track: 1457747589
+  source: https://arizonawilder.bandcamp.com/album/dando
+  with_links: []
+live: []
+members:
+- name: David Algrim
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Brandon Chapin
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Phil Cowan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Mike Bitsas
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/arizona+wilder
+- label: Bandcamp
+  url: https://arizonawilder.bandcamp.com

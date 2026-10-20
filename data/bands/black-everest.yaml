@@ -1,0 +1,126 @@
+name: black everest
+slug: black-everest
+aka:
+- BLACK EVEREST
+- Black Everest
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2011
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2011
+  - 2015
+description: German hardcore/screamo/crust band active from 2011-15. The band broke up when the drummer quit in May 2015.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2634687-Black-Everest
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d6d6d039d18241dbaaa6f582982e1053.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/black+everest
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2634687-Black-Everest
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Captain, Your Ship Is Sinking
+  cover:
+    url: https://i.discogs.com/wFeBGVj0XdLPtGpWZbokbNur8K8DVTXFplfsijuPdcU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTYz/MDQtMTM2NjU0NDU1/OC02OTM3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kp0Om42XO8YZbzfYlWY8EcSgLoXLPLJgk
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kp0Om42XO8YZbzfYlWY8EcSgLoXLPLJgk
+  source: https://www.discogs.com/master/911817-Captain-Your-Ship-Is-Sinking-Black-Everest-Captain-Your-Ship-Is-Sinking-Black-Everest
+  with_links:
+  - name: Captain, Your Ship Is Sinking
+    slug: captain-your-ship-is-sinking
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Reka
+  cover:
+    url: https://i.discogs.com/EjTYMoT4HdgTqDvYi8TnSARQV3Pqeh2GOaM4F1SaTQc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTE3/ODItMTM5NTI2NTg2/NS05MzkzLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=_CbFQDcch1A
+    platform: youtube
+    embed:
+      type: youtube
+      video: _CbFQDcch1A
+  source: https://www.discogs.com/master/667480-Reka-Black-Everest-Reka-Black-Everest
+  with_links:
+  - name: Reka
+    slug: null
+live: []
+members:
+- name: Dirk
+  id: discogs:1339052
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Only for the Sake of Aching
+    slug: only-for-the-sake-of-aching
+  - name: They Sleep We Live
+    slug: they-sleep-we-live
+- name: Sebastian Stralucke
+  id: discogs:1760426
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Only for the Sake of Aching
+    slug: only-for-the-sake-of-aching
+  - name: Sundowning
+    slug: null
+- name: Jens Niehoff
+  id: discogs:7571924
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Only for the Sake of Aching
+    slug: only-for-the-sake-of-aching
+  - name: They Sleep We Live
+    slug: they-sleep-we-live
+  - name: BRUECKEN
+    slug: null
+connected:
+- name: Only for the Sake of Aching
+  slug: only-for-the-sake-of-aching
+  via:
+  - Dirk
+  - Sebastian Stralucke
+  - Jens Niehoff
+- name: They Sleep We Live
+  slug: they-sleep-we-live
+  via:
+  - Dirk
+  - Jens Niehoff
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/black+everest
+- label: Discogs
+  url: https://www.discogs.com/artist/2634687-Black-Everest

@@ -1,0 +1,249 @@
+name: Virginia On Duty
+slug: virginia-on-duty
+aka:
+- VIRGINIA ON DUTY
+- Virginia on duty
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: null
+region: null
+geo: null
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: A screamo/emo violence band from Malaysia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2564919-Virginia-On-Duty
+photo:
+  url: https://f4.bcbits.com/img/0005666743_10.jpg
+  width: 960
+  height: 960
+  page: https://virginiaonduty.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://virginiaonduty.bandcamp.com
+releases:
+- title: Origins
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2418459840_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://virginiaonduty.bandcamp.com/album/origins
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1795731867
+      track: 2644702480
+  source: https://www.discogs.com/release/12855350-Virginia-On-Duty-Origins
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Dying In Motion
+  - Heads And Heads
+  - The Plague Sermon
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=Ki0R8HwLl08
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ki0R8HwLl08
+  source: https://www.youtube.com/watch?v=Ki0R8HwLl08
+  with_links:
+  - name: Dying In Motion
+    slug: dying-in-motion
+  - name: Heads And Heads
+    slug: heads-and-heads
+  - name: The Plague Sermon
+    slug: null
+- title: Consonance
+  type: split
+  year: 2013
+  with:
+  - Blue Friend
+  - Pathos
+  - Sjanse
+  cover:
+    url: https://i.discogs.com/iQHyDbOCum95Kx2LrS15BkCr83Nn_YI39Fo7NzsCTTM/rs:fit/g:sm/q:90/h:541/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDM2/NzUtMTQ2MTcwODU4/Ni04NDkzLmpwZWc.jpeg
+    width: 336
+    height: 541
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=-IEBJT496O4,-Y4wTmCoKBI
+    platform: youtube
+    embed:
+      type: youtube
+      video: -IEBJT496O4
+      videos:
+      - -IEBJT496O4
+      - -Y4wTmCoKBI
+  source: https://www.discogs.com/release/8443675-Blue-Friend-Pathos-7-Sjanse-Virginia-On-Duty-Consonance
+  with_links:
+  - name: Blue Friend
+    slug: blue-friend
+  - name: Pathos
+    slug: pathos
+  - name: Sjanse
+    slug: sjanse
+- title: Cursed
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2711767581_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://quietstilldead.bandcamp.com/album/qsd018-virginia-on-duty-cursed-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2122458342
+      track: 1916818270
+  source: https://quietstilldead.bandcamp.com/album/qsd018-virginia-on-duty-cursed-tape
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Sjanse
+  cover:
+    url: https://f4.bcbits.com/img/a0262754526_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://virginiaonduty.bandcamp.com/album/sjanse-virginia-on-duty-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2167426313
+      track: 156705141
+  source: https://virginiaonduty.bandcamp.com/album/sjanse-virginia-on-duty-split-7
+  with_links:
+  - name: Sjanse
+    slug: sjanse
+- title: Domination Of Human and Nature
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1853276246_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=Gr65JoOUoZE
+    platform: youtube
+    embed:
+      type: youtube
+      video: Gr65JoOUoZE
+  source: https://virginiaonduty.bandcamp.com/album/domination-of-human-and-nature
+  with_links: []
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Kafka.
+  - The Discord Of A Forgotten Sketch
+  - Junior Leagues
+  cover:
+    url: https://f4.bcbits.com/img/a0820025227_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://virginiaonduty.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1282911209
+      track: 3023435385
+  source: https://virginiaonduty.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Kafka.
+    slug: null
+  - name: The Discord Of A Forgotten Sketch
+    slug: the-discord-of-a-forgotten-sketch
+  - name: Junior Leagues
+    slug: junior-leagues
+live:
+- title: Virginia On Duty - The Wknd Sessions Ep. 117 (full performance)
+  url: https://www.youtube.com/watch?v=F1RG8HoGc0M
+  channel: The Wknd
+  kind: session
+  year: 2020
+  seconds: 1185
+  views: 17818
+  embed:
+    type: youtube
+    video: F1RG8HoGc0M
+- title: Virginia On Duty - not a FNBKL CD launch party @tandangstore5354
+  url: https://www.youtube.com/watch?v=pBI0QTouDJ4
+  channel: Snailz’s Room Rexs.
+  kind: full_set
+  year: 2022
+  seconds: 1336
+  views: 396
+  embed:
+    type: youtube
+    video: pBI0QTouDJ4
+members:
+- name: Samsul Abd Rahman
+  id: discogs:5018370
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Reset To Zilch
+    slug: null
+- name: Azedan Hamdan
+  id: discogs:5018374
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Osmantikos
+    slug: null
+  - name: Ratchet
+    slug: null
+- name: Saffiudin
+  id: discogs:6169883
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Mohd Saffiuddin Bin Md Isa
+  id: discogs:9486349
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Dramacoma
+    slug: null
+  - name: Collusion
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2564919-Virginia-On-Duty
+- label: Bandcamp
+  url: https://virginiaonduty.bandcamp.com

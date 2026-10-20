@@ -1,0 +1,143 @@
+name: Brahm
+slug: brahm
+aka:
+- BRAHM
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: null
+region: Bay Area
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Brahm is a screamo band from the Bay Area, California, affiliated with Zegema Beach Records.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Brahm/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0039982139_10.jpg
+  width: 1200
+  height: 1200
+  page: https://brahm-ca.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://brahm-ca.bandcamp.com
+releases:
+- title: Without Honor and Humanity
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1479435486_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/without-honor-and-humanity
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1829445214
+      track: 3588885036
+  source: https://zegemabeachrecords.bandcamp.com/album/without-honor-and-humanity
+  with_links: []
+- title: I try to rage against it
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2383866907_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/i-try-to-rage-against-it
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1007876661
+      track: 3828648301
+  source: https://zegemabeachrecords.bandcamp.com/album/i-try-to-rage-against-it
+  with_links: []
+- title: '10:44'
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0044113639_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brahm-ca.bandcamp.com/album/10-44-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 988362996
+      track: 264621776
+  source: https://brahm-ca.bandcamp.com/album/10-44-2
+  with_links: []
+live:
+- title: Brahm | SCREAMO Live @ After Hours
+  url: https://www.youtube.com/watch?v=gilp3aufdGM
+  channel: Counter
+  kind: full_set
+  year: 2025
+  seconds: 1145
+  views: 572
+  embed:
+    type: youtube
+    video: gilp3aufdGM
+- title: BRAHM Vol.2 3-15-25 SubRosa
+  url: https://www.youtube.com/watch?v=xi1B5YCjBVE
+  channel: Masked Ataraxia
+  kind: full_set
+  year: 2025
+  seconds: 1304
+  views: 192
+  embed:
+    type: youtube
+    video: xi1B5YCjBVE
+members:
+- name: Griffin Slinker
+  id: discogs:4832388
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Ryan Waranauskas
+  id: discogs:10964144
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Nick Aganad
+  id: discogs:10964147
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Thomas Sherry
+  id: discogs:10964150
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Spy
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5852887-Brahm-5
+- label: Bandcamp
+  url: https://brahm-ca.bandcamp.com

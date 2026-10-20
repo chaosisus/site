@@ -1,0 +1,121 @@
+name: ENDAMORI
+slug: endamori
+aka:
+- Endamori
+- endamori
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Nashville
+region: Tennessee
+geo:
+  lat: 36.1659
+  lon: -86.7844
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: a progressive apocalyptic/hardcore/screamo violence band from nashville, tn
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/endamori/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0001325326_10.jpg
+  width: 490
+  height: 327
+  page: https://endamori.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://endamori.bandcamp.com
+releases:
+- title: e.p.
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2734317809_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://endamori.bandcamp.com/album/e-p
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1270961465
+      track: 132289911
+  source: https://endamori.bandcamp.com/album/e-p
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - BIG MACHINE
+  cover:
+    url: https://f4.bcbits.com/img/a1224736749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1642884969
+      track: 572735512
+  source: https://zegemabeachrecords.bandcamp.com/album/split
+  with_links:
+  - name: BIG MACHINE
+    slug: null
+live: []
+members:
+- name: brandon mcnutt
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: josh davis
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: sean conley
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Cease Upon The Capitol
+    slug: cease-upon-the-capitol
+  - name: Dolcim
+    slug: dolcim
+connected:
+- name: Cease Upon The Capitol
+  slug: cease-upon-the-capitol
+  via:
+  - Sean Conley
+  - sean conley
+- name: Dolcim
+  slug: dolcim
+  via:
+  - Sean Conley
+  - sean conley
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/endamori
+- label: Bandcamp
+  url: https://endamori.bandcamp.com

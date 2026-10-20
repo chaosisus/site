@@ -1,0 +1,195 @@
+name: Careless
+slug: careless
+aka:
+- CARELESS
+- careless
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Stockholm
+region: Stockholm
+geo:
+  lat: 59.3294
+  lon: 18.0687
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: Swedish screamo (previously post-hardcore) band Careless from Stockholm, Sweden.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Careless/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0002783454_10.jpg
+  width: 803
+  height: 1200
+  page: https://careless.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://careless.bandcamp.com
+releases:
+- title: Careless
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1858559576_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://careless.bandcamp.com/album/careless
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2052110227
+      track: 3400619315
+  source: https://careless.bandcamp.com/album/careless
+  with_links: []
+- title: Recording Static
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2319378977_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihearttruelove.bandcamp.com/album/careless-recording-static-7-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3913213680
+      track: 1250846784
+  source: https://ihearttruelove.bandcamp.com/album/careless-recording-static-7-ep
+  with_links: []
+- title: I Wish You Away
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2193898165_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/i-wish-you-away
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 293668582
+      track: 4230221297
+  source: https://throughloverec.bandcamp.com/album/i-wish-you-away
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Sans Visage
+  - Det är därför vi bygger städer
+  cover:
+    url: https://f4.bcbits.com/img/a1104420808_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://careless.bandcamp.com/album/split-12-w-sans-visage-det-r-d-rf-r-vi-bygger-st-der
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1326413298
+      track: 2005763843
+  source: https://careless.bandcamp.com/album/split-12-w-sans-visage-det-r-d-rf-r-vi-bygger-st-der
+  with_links:
+  - name: Sans Visage
+    slug: sans-visage
+  - name: Det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+live: []
+members:
+- name: Tommy Utter
+  id: discogs:3736809
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Shervin Ashrafi
+  id: discogs:3736810
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gabriel Bhatia
+  id: discogs:3736811
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+  - name: No Omega
+    slug: null
+  - name: Dagdrömmarna
+    slug: null
+  - name: Time to Heal
+    slug: null
+  - name: Mystery Language
+    slug: null
+  - name: Speedway
+    slug: null
+- name: Edvin Dahlberg Svensson
+  id: discogs:3736835
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+- name: Måns Järneström
+  id: discogs:3736837
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+  - name: Nya Städer
+    slug: nya-stader
+- name: André Ampuero
+  id: discogs:4777246
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Nya Städer
+    slug: nya-stader
+  - name: Tomorrow, St. Peter
+    slug: null
+connected:
+- name: Det är därför vi bygger städer
+  slug: det-ar-darfor-vi-bygger-stader
+  via:
+  - Edvin Dahlberg Svensson
+  - Måns Järneström
+  - Gabriel Bhatia
+- name: Nya Städer
+  slug: nya-stader
+  via:
+  - Måns Järneström
+  - André Ampuero
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3736808-Careless-3
+- label: Bandcamp
+  url: https://careless.bandcamp.com

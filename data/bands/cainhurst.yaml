@@ -1,0 +1,88 @@
+name: Cainhurst
+slug: cainhurst
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- noise
+- blackened
+country: United Kingdom
+country_code: GB
+city: Bristol
+region: null
+geo:
+  lat: 51.4552
+  lon: -2.5966
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: UK Screamo/Hardcore
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/artist/c73aa1e1-9f9b-4934-8661-3ddff319f750
+photo:
+  url: https://f4.bcbits.com/img/0045363682_10.jpg
+  width: 1200
+  height: 1200
+  page: https://cainhurstswv.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://cainhurstswv.bandcamp.com
+releases:
+- title: A Ceremony
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3770015363_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cainhurstswv.bandcamp.com/album/a-ceremony
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4293830309
+      track: 2384324306
+  source: https://cainhurstswv.bandcamp.com/album/a-ceremony
+  with_links: []
+- title: A Sacrifice
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1056267614_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cainhurstswv.bandcamp.com/album/a-sacrifice
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 960174474
+      track: 4047638359
+  source: https://cainhurstswv.bandcamp.com/album/a-sacrifice
+  with_links: []
+live:
+- title: '[EYES OF MALICE] CAINHURST - 25TH MARCH 2023'
+  url: https://www.youtube.com/watch?v=PJZ1XOBg3oc
+  channel: EYES OF MALICE
+  kind: full_set
+  year: 2023
+  seconds: 1536
+  views: 693
+  embed:
+    type: youtube
+    video: PJZ1XOBg3oc
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c73aa1e1-9f9b-4934-8661-3ddff319f750
+- label: Bandcamp
+  url: https://cainhurstswv.bandcamp.com

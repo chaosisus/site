@@ -1,0 +1,82 @@
+name: A Doll For Abigail
+slug: a-doll-for-abigail
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Chicago, Illinois.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/18135426-A-Doll-For-Abigail
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4f4ecd1db9e5f80ac46fcdea07b22179.jpg
+  width: 1170
+  height: 851
+  page: https://www.last.fm/music/A+Doll+For+Abigail
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://dollforabigail.bandcamp.com
+releases:
+- title: A Doll For Abigail
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0574459808_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dollforabigail.bandcamp.com/album/a-doll-for-abigail
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1103748048
+      track: 1568648206
+  source: https://dollforabigail.bandcamp.com/album/a-doll-for-abigail
+  with_links: []
+live: []
+members:
+- name: Sean Paul Matt Jr
+  id: discogs:18135438
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Cole Rickert
+  id: discogs:18135429
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Michael Caboose
+  id: discogs:18135435
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/A+Doll+For+Abigail
+- label: Discogs
+  url: https://www.discogs.com/artist/18135426-A-Doll-For-Abigail
+- label: Bandcamp
+  url: https://dollforabigail.bandcamp.com

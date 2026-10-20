@@ -1,0 +1,59 @@
+name: mt. hiraeth
+slug: mt-hiraeth
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+country: United States
+country_code: US
+city: Springfield
+region: Missouri
+geo:
+  lat: 37.2153
+  lon: -93.2982
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Holy agony (2024)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0036351613_10.jpg
+  width: 1200
+  height: 845
+  page: https://mthiraeth.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mthiraeth.bandcamp.com
+releases:
+- title: Holy agony
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0100341036_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mthiraeth.bandcamp.com/album/holy-agony
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3571283548
+      track: 3599927858
+  source: https://mthiraeth.bandcamp.com/album/holy-agony
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mt.+Hiraeth
+- label: Bandcamp
+  url: https://mthiraeth.bandcamp.com

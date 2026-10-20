@@ -1,0 +1,111 @@
+name: LIVEON
+slug: liveon
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Vicenza
+region: null
+geo:
+  lat: 45.5467
+  lon: 11.5475
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: INFINE CORREREMO IL RISCHIO DI AFFONDARE DI NUOVO (2023)'
+periods: null
+description: one man band, from vicenza, Italy.
+description_source:
+  label: Bandcamp
+  url: https://liveon1.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d90aed43c2d3ade0fce2b871e5c74210.jpg
+  width: 500
+  height: 500
+  page: https://www.last.fm/music/Liveon/+images/d90aed43c2d3ade0fce2b871e5c74210
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://liveon1.bandcamp.com
+releases:
+- title: COME UN QUADRO TEDESCO
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3603546868_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://liveon1.bandcamp.com/album/come-un-quadro-tedesco
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4245869641
+      track: 231715961
+  source: https://liveon1.bandcamp.com/album/come-un-quadro-tedesco
+  with_links: []
+- title: DOVE TUTTO FINISCE
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4152642205_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://liveon1.bandcamp.com/album/dove-tutto-finisce
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2311315327
+      track: 1627526720
+  source: https://liveon1.bandcamp.com/album/dove-tutto-finisce
+  with_links: []
+- title: LE LUNE
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2452787477_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://liveon1.bandcamp.com/album/le-lune
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1870431953
+      track: 2559623400
+  source: https://liveon1.bandcamp.com/album/le-lune
+  with_links: []
+- title: INFINE CORREREMO IL RISCHIO DI AFFONDARE DI NUOVO
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0409528484_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://liveon1.bandcamp.com/album/infine-correremo-il-rischio-di-affondare-di-nuovo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3042951497
+      track: 893796499
+  source: https://liveon1.bandcamp.com/album/infine-correremo-il-rischio-di-affondare-di-nuovo
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Liveon
+- label: Bandcamp
+  url: https://liveon1.bandcamp.com

@@ -1,0 +1,140 @@
+name: The State Secedes
+slug: the-state-secedes
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Long Island
+region: New York
+geo: null
+formed: 1997
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1997
+  - 1999
+description: 1997-1999 - The States Secedes was a punk/hardcore band from Long Island, NY.
+description_source:
+  label: Bandcamp
+  url: https://thestatesecedes.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f7de441f5cddfe99c5697f14a4de75b9.jpg
+  width: 600
+  height: 412
+  page: https://www.last.fm/music/The+State+Secedes
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://thestatesecedes.bandcamp.com
+releases:
+- title: The State Secedes
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0290209453_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thestatesecedes.bandcamp.com/album/the-state-secedes-25th-anniversary-remaster
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3355869257
+      track: 866135155
+  source: https://thestatesecedes.bandcamp.com/album/the-state-secedes-25th-anniversary-remaster
+  with_links: []
+live: []
+members:
+- name: Antonio Leiriao
+  id: discogs:1522706
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Usurp Synapse
+    slug: usurp-synapse
+  - name: Mara'akate
+    slug: mara-akate
+  - name: I Am The Resurrection
+    slug: null
+  - name: Thin Fevers
+    slug: null
+  - name: Fake Piss
+    slug: null
+- name: Myles Karr
+  id: discogs:1608665
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Books Lie
+    slug: null
+  - name: I Am The Resurrection
+    slug: null
+  - name: Sheryl's Magnetic Aura
+    slug: null
+  - name: The Motaba-Erehwon Conspiracy
+    slug: null
+- name: Robert English
+  id: discogs:2184762
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Edgar
+    slug: edgar
+- name: Daniel Boles
+  id: discogs:4203843
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Tetsuo
+    slug: null
+- name: Matthew Gordon
+  id: discogs:4246722
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Helen of Troy
+    slug: helen-of-troy
+  - name: Tetsuo
+    slug: null
+  - name: Kaiju Daisenso
+    slug: null
+connected:
+- name: Edgar
+  slug: edgar
+  via:
+  - Robert English
+- name: Helen of Troy
+  slug: helen-of-troy
+  via:
+  - Matthew Gordon
+- name: Mara'akate
+  slug: mara-akate
+  via:
+  - Antonio Leiriao
+- name: Usurp Synapse
+  slug: usurp-synapse
+  via:
+  - Antonio Leiriao
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+State+Secedes
+- label: Discogs
+  url: https://www.discogs.com/artist/2169385-The-State-Secedes
+- label: Bandcamp
+  url: https://thestatesecedes.bandcamp.com

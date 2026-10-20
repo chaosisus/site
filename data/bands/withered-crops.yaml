@@ -1,0 +1,55 @@
+name: Withered Crops
+slug: withered-crops
+aka: []
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: St. John'S
+region: Newfoundland and Labrador
+geo:
+  lat: 47.5649
+  lon: -52.7093
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://witheredcrops.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - monroe
+  cover:
+    url: https://f4.bcbits.com/img/a2088366276_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://witheredcrops.bandcamp.com/album/withered-crops-monroe
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4138498026
+      track: 3672002951
+  source: https://witheredcrops.bandcamp.com/album/withered-crops-monroe
+  with_links:
+  - name: monroe
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Withered+Crops
+- label: Bandcamp
+  url: https://witheredcrops.bandcamp.com

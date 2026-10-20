@@ -1,0 +1,84 @@
+name: Hyena
+slug: hyena
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo:
+  lat: 40.4165
+  lon: -3.7026
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: s/t (2017)'
+periods: null
+description: Emocrust band based in Madrid with members of Ura, Wild Animals, Enoch Ardon, Equilibrio and Orchis Simia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Hyena/+wiki
+photo:
+  url: https://i.discogs.com/seJIqiHzZhwZbSWvvyVuBDrBw--ENqAhL5FyIaOfle8/rs:fit/g:sm/q:90/h:401/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU4MTI1/NDctMTQ5Njk5NDcy/Ni05NTk5LmpwZWc.jpeg
+  width: 599
+  height: 401
+  page: https://www.discogs.com/artist/5812547-Hyena-18
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://hyenacrust.bandcamp.com
+releases:
+- title: s/t
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4108195208_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hyenacrust.bandcamp.com/album/hyena-s-t-2017
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4053948447
+      track: 1364807368
+  source: https://hyenacrust.bandcamp.com/album/hyena-s-t-2017
+  with_links: []
+live: []
+members:
+- name: Alfonso Álvarez Suárez
+  id: discogs:3713362
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Enoch Ardon
+    slug: enoch-ardon
+  - name: Wild Animals
+    slug: null
+  - name: Weak
+    slug: null
+- name: Victoria Fernández-Oruña
+  id: discogs:5870043
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Enoch Ardon
+  slug: enoch-ardon
+  via:
+  - Alfonso Álvarez Suárez
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5812547-Hyena-18
+- label: Bandcamp
+  url: https://hyenacrust.bandcamp.com

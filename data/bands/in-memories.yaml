@@ -1,0 +1,116 @@
+name: In Memories
+slug: in-memories
+aka:
+- in memories
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: Athens
+region: Georgia
+geo:
+  lat: 33.9609
+  lon: -83.3779
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Purpose of Truth (2019)'
+periods: null
+description: Emotional Hardcore from Ga.
+description_source:
+  label: Bandcamp
+  url: https://inmemories.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ca92e54a9b09e13a6e4972f9e1b87765.jpg
+  width: 960
+  height: 960
+  page: https://www.last.fm/music/In+Memories
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://inmemories.bandcamp.com
+releases:
+- title: Purpose of Truth
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2255589514_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://inmemories.bandcamp.com/album/purpose-of-truth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3013555199
+      track: 1480740767
+  source: https://inmemories.bandcamp.com/album/purpose-of-truth
+  with_links: []
+- title: Self-titled
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2711563034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://inmemories.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3936664422
+      track: 883546835
+  source: https://inmemories.bandcamp.com/album/self-titled
+  with_links: []
+live: []
+members:
+- name: Chris
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Aaron
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Quinn
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Blake
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Carla
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/In+Memories
+- label: Discogs
+  url: https://www.discogs.com/artist/10961147-In-Memories
+- label: Bandcamp
+  url: https://inmemories.bandcamp.com

@@ -1,0 +1,146 @@
+name: Pyre
+slug: pyre
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 5 piece screamo band from NJ/Philly.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/12992964-Pyre-10
+photo:
+  url: https://i.discogs.com/PrtAs9pneCk_7_wzpcYlh13fBatrU817twVlKocJGQ8/rs:fit/g:sm/q:90/h:417/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyOTky/OTY0LTE3MDQ0MDEy/MjktOTI2NS5qcGVn.jpeg
+  width: 599
+  height: 417
+  page: https://www.discogs.com/artist/12992964-Pyre-10
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://pyrenj.bandcamp.com
+releases:
+- title: Happiness Is Hard To Find
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1313830438_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jeanscenecreamers.bandcamp.com/album/pyre-happiness-is-hard-to-find
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1240078939
+      track: 1542483983
+  source: https://jeanscenecreamers.bandcamp.com/album/pyre-happiness-is-hard-to-find
+  with_links: []
+- title: 'post marked stamps #4 pyre - biliardo'
+  type: split
+  year: 2023
+  with:
+  - biliardo
+  cover:
+    url: https://f4.bcbits.com/img/a1493427404_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pyrenj.bandcamp.com/album/post-marked-stamps-4-pyre-biliardo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 897618464
+      track: 1899829105
+  source: https://pyrenj.bandcamp.com/album/post-marked-stamps-4-pyre-biliardo
+  with_links:
+  - name: biliardo
+    slug: biliardo
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Who Put Bella In The Witch Elm
+  - Final Resting Pose
+  - Stress Spells
+  cover:
+    url: https://i.discogs.com/MeCWfJjIaKrb3MQ_sj_NpRydO7igr6-Y9rhe8_6t1cc/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDI1/NzEwLTE3MzI4NDkw/MTktODc2NC5qcGVn.jpeg
+    width: 600
+    height: 578
+  listen: null
+  source: https://www.discogs.com/master/3917290-Who-Put-Bella-In-The-Witch-Elm-Final-Resting-Pose-Stress-Spells-Pyre-10-Split
+  with_links:
+  - name: Who Put Bella In The Witch Elm
+    slug: who-put-bella-in-the-witch-elm
+  - name: Final Resting Pose
+    slug: null
+  - name: Stress Spells
+    slug: stress-spells
+- title: this is how we lose fullness
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1040293817_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pyrenj.bandcamp.com/album/this-is-how-we-lose-fullness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4093653235
+      track: 3808364771
+  source: https://pyrenj.bandcamp.com/album/this-is-how-we-lose-fullness
+  with_links: []
+live:
+- title: '[hate5six] Pyre - April 17, 2023'
+  url: https://www.youtube.com/watch?v=0ARtPD-tEZU
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1054
+  views: 3388
+  embed:
+    type: youtube
+    video: 0ARtPD-tEZU
+- title: '[hate5six] Pyre - December 15, 2023'
+  url: https://www.youtube.com/watch?v=F_lDsEfA5k4
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1250
+  views: 1435
+  embed:
+    type: youtube
+    video: F_lDsEfA5k4
+- title: pyre live @ the laundromat 7/15/23
+  url: https://www.youtube.com/watch?v=mlDUsHd7nSY
+  channel: hotstuff productions
+  kind: full_set
+  year: 2023
+  seconds: 1322
+  views: 989
+  embed:
+    type: youtube
+    video: mlDUsHd7nSY
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/12992964-Pyre-10
+- label: Bandcamp
+  url: https://pyrenj.bandcamp.com

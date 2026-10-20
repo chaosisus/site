@@ -1,0 +1,120 @@
+name: Morningviews
+slug: morningviews
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Italy
+country_code: IT
+city: Castiglione Del Lago
+region: null
+geo:
+  lat: 43.1246
+  lon: 12.0398
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0039286745_10.jpg
+  width: 857
+  height: 1200
+  page: https://morningviews.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://morningviews.bandcamp.com
+releases:
+- title: La sindrome dell'età dell'oro
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1699662253_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morningviews.bandcamp.com/album/la-sindrome-dellet-delloro
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3168960369
+      track: 2608757160
+  source: https://morningviews.bandcamp.com/album/la-sindrome-dellet-delloro
+  with_links: []
+- title: Anedonia
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1085652241_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morningviews.bandcamp.com/album/anedonia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3631701610
+      track: 2945424060
+  source: https://morningviews.bandcamp.com/album/anedonia
+  with_links: []
+live:
+- title: MORNINGVIEWS Live Session @ U.M.M. [2026]
+  url: https://www.youtube.com/watch?v=hvuWBj1NWwU
+  channel: U.M.M. Recording Studio
+  kind: session
+  year: 2026
+  seconds: 3085
+  views: 206
+  embed:
+    type: youtube
+    video: hvuWBj1NWwU
+members:
+- name: Roberto Duca
+  id: discogs:5811051
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Elephant Brain
+    slug: null
+- name: Simone Casaglia
+  id: discogs:13421151
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Angelo Corbacelli
+  id: discogs:13421154
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+- name: Roberto Lucarelli
+  id: discogs:13421157
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  - percussion
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Morningviews
+- label: Discogs
+  url: https://www.discogs.com/artist/7218177-Morningviews
+- label: Bandcamp
+  url: https://morningviews.bandcamp.com

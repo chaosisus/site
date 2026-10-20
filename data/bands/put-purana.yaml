@@ -1,0 +1,165 @@
+name: Put Pùrana
+slug: put-purana
+aka:
+- PUT PURANA
+- PUT PÙRANA
+- Put Puràna
+- Put P​ù​rana
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- emo
+country: Italy
+country_code: IT
+city: Lombardia
+region: null
+geo: null
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Put Pùrana is a five-piece screamo band from Brianza/Milano.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Put+P%C3%B9rana/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0035685792_10.jpg
+  width: 1200
+  height: 800
+  page: https://putpurana.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://putpurana.bandcamp.com
+releases:
+- title: Sospinti da una Massa Remota
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1065735349_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://putpurana.bandcamp.com/album/sospinti-da-una-massa-remota
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1234748914
+      track: 2582242243
+  source: https://putpurana.bandcamp.com/album/sospinti-da-una-massa-remota
+  with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Tromblon
+  cover:
+    url: https://f4.bcbits.com/img/a1085295460_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://putpurana.bandcamp.com/album/put-p-rana-tromblon-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3747464958
+      track: 2615270584
+  source: https://putpurana.bandcamp.com/album/put-p-rana-tromblon-split
+  with_links:
+  - name: Tromblon
+    slug: tromblon
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Reverie
+  cover:
+    url: https://f4.bcbits.com/img/a3518152681_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://putpurana.bandcamp.com/album/reverie-put-p-rana-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 235036553
+      track: 1231343934
+  source: https://putpurana.bandcamp.com/album/reverie-put-p-rana-split
+  with_links:
+  - name: Reverie
+    slug: reverie
+live:
+- title: PUT PÙRANA - full set live @ Libero Pensiero - Lecco (IT), 01/5/2025 [4K]
+  url: https://www.youtube.com/watch?v=C_swdSDdVSo
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2025
+  seconds: 1926
+  views: 680
+  embed:
+    type: youtube
+    video: C_swdSDdVSo
+- title: PUT PÙRANA - full set @ SOS Fornace - Milan (IT), 01/24/2025 [4K]
+  url: https://www.youtube.com/watch?v=XFOq2QHaBTs
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2025
+  seconds: 2033
+  views: 195
+  embed:
+    type: youtube
+    video: XFOq2QHaBTs
+- title: Put Pùrana Live @ Cox18 (Milano) - 25/04/2024
+  url: https://www.youtube.com/watch?v=g3FuD4Emng0
+  channel: Put Pùrana
+  kind: full_set
+  year: 2024
+  seconds: 2384
+  views: 591
+  embed:
+    type: youtube
+    video: g3FuD4Emng0
+- title: Put Pùrana Live @ Cox18 (Milano) - 15/04/2023
+  url: https://www.youtube.com/watch?v=kNq_QZvC-xU
+  channel: Put Pùrana
+  kind: full_set
+  year: 2023
+  seconds: 2311
+  views: 436
+  embed:
+    type: youtube
+    video: kNq_QZvC-xU
+- title: Put Pùrana - live @ Magazzino sul Po, Torino 26/04/24
+  url: https://www.youtube.com/watch?v=riVRF7mEATk
+  channel: Turin Moving Parts
+  kind: full_set
+  year: 2024
+  seconds: 1948
+  views: 111
+  embed:
+    type: youtube
+    video: riVRF7mEATk
+- title: PUT PÙRANA (ITA) - Live at L'Aubergine 3000, Malakoff, France 19-04-2024
+  url: https://www.youtube.com/watch?v=pVoUetMn8Ok
+  channel: FAYAFEL
+  kind: full_set
+  year: 2024
+  seconds: 832
+  views: 89
+  embed:
+    type: youtube
+    video: pVoUetMn8Ok
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Put+P%C3%B9rana
+- label: Bandcamp
+  url: https://putpurana.bandcamp.com

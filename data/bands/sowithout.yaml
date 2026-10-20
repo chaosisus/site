@@ -1,0 +1,80 @@
+name: sowithout.
+slug: sowithout
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Las Vegas
+region: Nevada
+geo:
+  lat: 36.175
+  lon: -115.1372
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: septemberthirteenthtwentytwenty (2020)'
+periods: null
+description: 5-piece screamo from Las Vegas, Nevada.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/sowithout./+wiki
+photo:
+  url: https://f4.bcbits.com/img/0018958715_10.jpg
+  width: 795
+  height: 1200
+  page: https://sowithout.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sowithout.bandcamp.com
+releases:
+- title: septemberthirteenthtwentynineteen.
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0451068741_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sowithout.bandcamp.com/album/septemberthirteenthtwentynineteen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2319606302
+      track: 3807682997
+  source: https://sowithout.bandcamp.com/album/septemberthirteenthtwentynineteen
+  with_links: []
+- title: septemberthirteenthtwentytwenty
+  type: split
+  year: 2020
+  with:
+  - to be gentle
+  cover:
+    url: https://f4.bcbits.com/img/a0314888495_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sowithout.bandcamp.com/album/septemberthirteenthtwentytwenty
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3083133553
+      track: 2435304555
+  source: https://sowithout.bandcamp.com/album/septemberthirteenthtwentytwenty
+  with_links:
+  - name: to be gentle
+    slug: to-be-gentle
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sowithout.
+- label: Bandcamp
+  url: https://sowithout.bandcamp.com

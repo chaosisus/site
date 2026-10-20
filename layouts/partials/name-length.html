@@ -1,0 +1,3 @@
+{{- $longest := 4 -}}
+{{- range split . " " }}{{ $longest = math.Max $longest (strings.RuneCount .) }}{{ end -}}
+{{- return int $longest -}}
