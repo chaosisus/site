@@ -63,7 +63,7 @@
     {{- range $bands }}{{ partial "band-item.html" . }}{{ end }}
   </div>
   {{- if $bands }}
-  <p class="empty" id="empty" hidden>nothing matches. <button class="reset" type="button">clear search and filters</button></p>
+  <p class="empty" id="empty" hidden>no bands match. <button class="reset" type="button">clear search and filters</button></p>
   {{- else }}
   <p class="empty">no bands published yet.</p>
   {{- end }}

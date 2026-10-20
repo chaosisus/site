@@ -31,7 +31,7 @@ jobs:
       - name: Deploy
         uses: https://codeberg.org/git-pages/action@v2
         with:
-          site: http://chaosis.us/
+          site: https://chaosis.us/
           server: codeberg.page
           token: ${{ forgejo.token }}
           source: public/

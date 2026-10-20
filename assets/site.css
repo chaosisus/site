@@ -366,6 +366,7 @@ html:not(.js) .filters, html:not(.js) .filters-toggle { display: none; }
 .list-head { display: none; }
 .empty { margin: 0; padding: 40px 0; color: var(--muted); }
 .empty .reset { margin-left: 8px; }
+:root[data-saved-empty] .empty { display: none; }
 [data-view="map"] .bands,
 [data-view="map"] #label-sort,
 [data-view="map"] [aria-labelledby="label-sort"] { display: none; }

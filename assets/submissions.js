@@ -20,7 +20,7 @@
     } finally {
       clearTimeout(timer);
     }
-    if (response.status === 429) throw new Error("too many sends. wait a minute and try again.");
+    if (response.status === 429) throw new Error("too many submissions. wait a minute and try again.");
     const result = response.ok ? await response.json().catch(() => null) : null;
     if (!result || result.success !== true) throw new Error("couldn't send. try again.");
   }
@@ -46,7 +46,7 @@
     ["status", "status", "select", ""],
     ["members", "members", "textarea", "one per line: name, what they play, other bands"],
     ["releases", "releases", "textarea", "titles and years, or links to listen"],
-    ["extra", "extra", "textarea", "anything else: notes, links, whatever helps"],
+    ["extra", "extra", "textarea", "anything else that helps: notes, links"],
   ];
 
   const readDraft = () => { try { return JSON.parse(localStorage.getItem(DRAFT) || "{}"); } catch (e) { return {}; } };
@@ -116,7 +116,7 @@
           form.reset();
           dup.hidden = true;
           out.textContent = "";
-          success.textContent = "sent. thanks, it gets read before anything is added.";
+          success.textContent = "thanks, the band was submitted.";
           success.hidden = false;
           body.closest('.panel').scrollTop = 0;
           success.focus({ preventScroll: true });
@@ -128,7 +128,7 @@
         return;
       }
       if (!localSubmit) {
-        out.textContent = "sending isn't set up yet. your draft is kept in this browser.";
+        out.textContent = "sending isn't available right now. your draft is kept in this browser.";
         return;
       }
       delete band._website;
@@ -200,9 +200,9 @@
           await localSubmit(row, out);
         } else if (FORMZERO) {
           await send(row);
-          out.textContent = 'issue submitted for review';
+          out.textContent = 'thanks, the issue was submitted.';
         } else {
-          throw new Error("sending isn't set up yet.");
+          throw new Error("sending isn't available right now.");
         }
         form.reset();
         fill();

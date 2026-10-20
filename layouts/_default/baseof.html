@@ -16,15 +16,17 @@
     <meta name="description" content="{{ with .Params.description }}{{ . | plainify | truncate 160 }}{{ else }}{{ site.Params.description }}{{ end }}">
     {{- $desc := "" }}{{ with .Params.description }}{{ $desc = . | plainify | truncate 160 }}{{ else }}{{ $desc = site.Params.description }}{{ end }}
     {{- $shareTitle := cond .IsHome site.Params.tabTitle (printf "%s: %s" site.Params.tabTitle (.Params.name | default .Title)) }}
-    {{- $shareImage := "card.png" | absURL }}{{ $card := "summary_large_image" }}{{ with .Params.photo }}{{ if reflect.IsMap . }}{{ with .url }}{{ $shareImage = . }}{{ $card = "summary" }}{{ end }}{{ end }}{{ end }}
+    {{- $shareImage := "" }}{{ with .Params.photo }}{{ if reflect.IsMap . }}{{ $shareImage = .url | default "" }}{{ end }}{{ end }}
     <link rel="canonical" href="{{ .Permalink }}">
     <meta property="og:site_name" content="{{ site.Title }}">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{{ $shareTitle }}">
     <meta property="og:description" content="{{ $desc }}">
     <meta property="og:url" content="{{ .Permalink }}">
-    <meta property="og:image" content="{{ $shareImage }}">
-    <meta name="twitter:card" content="{{ $card }}">
+    {{- with $shareImage }}
+    <meta property="og:image" content="{{ . }}">
+    {{- end }}
+    <meta name="twitter:card" content="summary">
     <meta name="color-scheme" content="dark">
     <title>{{ if .IsHome }}{{ site.Params.tabTitle }}{{ else }}{{ site.Params.tabTitle }}: {{ .Params.name | default .Title }}{{ end }}</title>
     {{- with $redirect }}

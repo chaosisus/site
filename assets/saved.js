@@ -129,13 +129,14 @@
     list.querySelectorAll('.saved-albums').forEach((el) => el.remove());
     const savedView = document.documentElement.dataset.view === 'saved';
     tools.hidden = !savedView;
+    document.documentElement.toggleAttribute('data-saved-empty', savedView && !entries.length);
     exportButton.disabled = !entries.length;
     if (!savedView) {
       bar.hidden = !readError;
       if (readError) status.textContent = readError;
       return;
     }
-    status.textContent = readError || notice || (entries.length ? '' : 'nothing saved yet. the star on a record keeps it here.');
+    status.textContent = readError || notice || (entries.length ? '' : 'nothing saved yet, star an album to save it here');
     bar.hidden = false;
     for (const card of list.querySelectorAll('a.band:not([hidden])')) {
       const slug = card.pathname.replace(/\/$/, '').split('/').pop();

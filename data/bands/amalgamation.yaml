@@ -1,0 +1,244 @@
+name: Amalgamation
+slug: amalgamation
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Washington
+region: District of Columbia
+geo:
+  lat: 38.8951
+  lon: -77.0364
+formed: 1996
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/mHQ3moZhlu7Pp--2mkU_zAZ9yntsvZoBgAPpiEhuSMM/rs:fit/g:sm/q:90/h:396/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyNjc3/Ni0xMzY0MDk3NDY0/LTIxMTgucG5n.jpeg
+  width: 577
+  height: 396
+  page: https://www.discogs.com/artist/826776-Amalgamation
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/826776-Amalgamation
+releases:
+- title: Amalgamation
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/-Xm02Uhqae3zWPvSu_lLFlMYyC7ztkSKp8nNnO06I9w/rs:fit/g:sm/q:90/h:347/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODUw/NTk3LTE3NzA4NDk0/NDEtNzQzOC5qcGVn.jpeg
+    width: 600
+    height: 347
+  listen: null
+  source: https://www.discogs.com/release/32850597-Amalgamation-Amalgamation
+  with_links: []
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Left In Ruins
+  cover:
+    url: https://i.discogs.com/m7IHKWnKpOtWBR2dad0peWKcW76USsK2scuvsbCrnhg/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjIw/NzUtMTY2MDQyNzY2/MS0yNzQ0LmpwZWc.jpeg
+    width: 594
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=OQMH0BcweNs
+    platform: youtube
+    embed:
+      type: youtube
+      video: OQMH0BcweNs
+  source: https://www.discogs.com/release/2562075-Amalgamation-Left-In-Ruins-2-Amalgamation-Left-In-Ruins
+  with_links:
+  - name: Left In Ruins
+    slug: null
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Jeromes Dream
+  cover:
+    url: https://i.discogs.com/vWFoxCc5AGVKaJFZX0I_HYtol0x_L8K9TGDHmLuHqfU/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjky/MjktMTU5OTQ1NDgw/OC05NTUyLmpwZWc.jpeg
+    width: 600
+    height: 581
+  listen:
+    url: https://www.youtube.com/watch?v=yoi4MQ_KNlI
+    platform: youtube
+    embed:
+      type: youtube
+      video: yoi4MQ_KNlI
+  source: https://www.discogs.com/master/318395-Amalgamation-Jeromes-Dream-Amalgamation-Jeromes-Dream
+  with_links:
+  - name: Jeromes Dream
+    slug: jeromes-dream
+live:
+- title: Amalgamation | One Shot - 1 | Advance Accounts | CA Inter May 2025 | CA Rakesh Kalra
+  url: https://www.youtube.com/watch?v=XJdot8oqJ1U
+  channel: Unacademy CA Intermediate Group 1 & Group 2
+  kind: full_set
+  year: 2025
+  seconds: 3102
+  views: 14695
+  embed:
+    type: youtube
+    video: XJdot8oqJ1U
+- title: Amalgamation "Resurrected" live at  Space Theatre, San Francisco
+  url: https://www.youtube.com/watch?v=YB5_czQyKOs
+  channel: Amalgamation
+  kind: live_song
+  year: 2019
+  seconds: 88
+  views: 370
+  embed:
+    type: youtube
+    video: YB5_czQyKOs
+members:
+- name: Jacob Long
+  id: discogs:604577
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Black Eyes
+    slug: null
+  - name: Mi Ami
+    slug: null
+  - name: Corcoran Quartet
+    slug: null
+  - name: Living Breathing Music
+    slug: null
+  - name: Skate Laws
+    slug: null
+  - name: The No-Gos
+    slug: null
+- name: Eazy
+  id: discogs:1605416
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Matt Safer
+  id: discogs:2025545
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Pat Vogel
+  id: discogs:2025547
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Crispus Attucks
+    slug: null
+  - name: Tradition Dies Here
+    slug: null
+  - name: Lotus Fucker
+    slug: null
+  - name: Sick Fix
+    slug: null
+  - name: State Violence
+    slug: null
+  - name: Rations
+    slug: null
+  - name: Blockhead
+    slug: null
+  - name: Human Shield
+    slug: null
+  - name: Semper Eadem
+    slug: null
+  - name: What Lies Ahead
+    slug: null
+  - name: Sem Hastro
+    slug: null
+  - name: Rashōmon
+    slug: null
+- name: Chad Matheny
+  id: discogs:2587403
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Emperor X
+    slug: null
+  - name: The Cadets
+    slug: null
+- name: Adam Witt
+  id: discogs:2697428
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Forbes Graham
+  id: discogs:476393
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Kayo Dot
+    slug: null
+  - name: Calliope Quartet
+    slug: null
+  - name: Xthoughtstreamsx
+    slug: null
+  - name: Construction Party
+    slug: null
+  - name: Jacob William Quartet
+    slug: null
+  - name: Jazz Composers Alliance Orchestra
+    slug: null
+  - name: Bathysphere
+    slug: null
+- name: andrew black
+  id: discogs:650882
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Explosion
+    slug: null
+  - name: Good Clean Fun
+    slug: null
+  - name: Face The Enemy
+    slug: null
+  - name: Title Tracks
+    slug: null
+  - name: Jenhitt
+    slug: null
+  - name: Beasts Of No Nation
+    slug: null
+  - name: Holy Fever
+    slug: null
+  - name: Godcollider
+    slug: null
+  - name: The Primals
+    slug: null
+  - name: Be Well
+    slug: null
+  - name: Sunblind
+    slug: null
+- name: Chris Chang
+  id: discogs:2025546
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/826776-Amalgamation

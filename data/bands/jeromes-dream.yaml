@@ -60,7 +60,7 @@ releases:
   source: https://musicbrainz.org/release-group/7be146ee-9627-40dd-b80a-a85263f87ecb
   with_links:
   - name: Amalgamation
-    slug: null
+    slug: amalgamation
 - title: Split
   type: split
   year: 1999
