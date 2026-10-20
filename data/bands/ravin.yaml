@@ -47,6 +47,31 @@ releases:
       track: 670856179
   source: https://ravin.bandcamp.com/album/ravin
   with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Elephant Opinions
+  - Eora
+  - hyaena
+  cover:
+    url: https://f4.bcbits.com/img/a1058555192_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elephantopinions.bandcamp.com/album/eora-elephant-opinions-hyaena-ravin-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 48152567
+  source: https://elephantopinions.bandcamp.com/album/eora-elephant-opinions-hyaena-ravin-4-way-split
+  with_links:
+  - name: Elephant Opinions
+    slug: elephant-opinions
+  - name: Eora
+    slug: null
+  - name: hyaena
+    slug: null
 - title: Ravin II
   type: lp
   year: 2015

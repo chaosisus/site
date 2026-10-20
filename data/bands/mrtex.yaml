@@ -35,6 +35,26 @@ links: []
 releases:
 - title: Split
   type: split
+  year: 2015
+  with:
+  - People's Temple Project
+  cover:
+    url: https://f4.bcbits.com/img/a1255632691_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://peoplestempleproject.bandcamp.com/album/mrtex-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1834848540
+      track: 1339797366
+  source: https://peoplestempleproject.bandcamp.com/album/mrtex-split
+  with_links:
+  - name: People's Temple Project
+    slug: people-s-temple-project
+- title: Split
+  type: split
   year: 2017
   with:
   - Kelut
@@ -53,6 +73,26 @@ releases:
   with_links:
   - name: Kelut
     slug: kelut
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Synodus Horrenda
+  cover:
+    url: https://f4.bcbits.com/img/a3533391713_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://synodushorrenda.bandcamp.com/album/split-with-mrtex
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1458479938
+      track: 3258099815
+  source: https://synodushorrenda.bandcamp.com/album/split-with-mrtex
+  with_links:
+  - name: Synodus Horrenda
+    slug: synodus-horrenda
 - title: Riot/Mutiny
   type: split
   year: 2019

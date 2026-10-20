@@ -47,6 +47,28 @@ releases:
       track: 2835897328
   source: https://saatleriayarlamaenst.bandcamp.com/album/s-t
   with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - EF'IL
+  - Us Pàlm
+  cover:
+    url: https://f4.bcbits.com/img/a2333644038_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=VOAh7FHd39M
+    platform: youtube
+    embed:
+      type: youtube
+      video: VOAh7FHd39M
+  source: https://efilmy.bandcamp.com/album/3-way-split-us-p-lm-russia-efil-malaysia-saatleri-ayarlama-enstit-s-turkey
+  with_links:
+  - name: EF'IL
+    slug: ef-il
+  - name: Us Pàlm
+    slug: null
 live: []
 members:
 - name: Enes Tüfekçi

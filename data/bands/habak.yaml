@@ -128,6 +128,26 @@ releases:
   with_links:
   - name: Lágrimas
     slug: lagrimas
+- title: im not strong enough for this
+  type: split
+  year: 2025
+  with:
+  - Lagrimas
+  cover:
+    url: https://f4.bcbits.com/img/a0364486154_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lagrimascrust.bandcamp.com/album/im-not-strong-enough-for-this
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3290106652
+      track: 1474721587
+  source: https://lagrimascrust.bandcamp.com/album/im-not-strong-enough-for-this
+  with_links:
+  - name: Lagrimas
+    slug: lagrimas
 - title: mil orquideas enmedio del desierto
   type: lp
   year: 2025

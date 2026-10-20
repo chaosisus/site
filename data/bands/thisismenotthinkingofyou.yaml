@@ -34,26 +34,6 @@ links:
 - label: bandcamp
   url: https://thisismenotthinkingofyou.bandcamp.com
 releases:
-- title: Split
-  type: split
-  year: 2015
-  with:
-  - Us Pàlm
-  cover:
-    url: https://f4.bcbits.com/img/a1606757905_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://thisismenotthinkingofyou.bandcamp.com/album/split-w-us-p-lm
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 925080429
-      track: 4053881719
-  source: https://thisismenotthinkingofyou.bandcamp.com/album/split-w-us-p-lm
-  with_links:
-  - name: Us Pàlm
-    slug: null
 - title: Control/Reform
   type: lp
   year: 2015
@@ -108,6 +88,26 @@ releases:
 - title: Split
   type: split
   year: 2015
+  with:
+  - Us Pàlm
+  cover:
+    url: https://f4.bcbits.com/img/a1606757905_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thisismenotthinkingofyou.bandcamp.com/album/split-w-us-p-lm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 925080429
+      track: 4053881719
+  source: https://thisismenotthinkingofyou.bandcamp.com/album/split-w-us-p-lm
+  with_links:
+  - name: Us Pàlm
+    slug: null
+- title: Split
+  type: split
+  year: 2015
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3594850010_10.jpg
@@ -139,6 +139,34 @@ releases:
       track: 2761984987
   source: https://lonelyboyrecords.bandcamp.com/album/the-limbic-system
   with_links: []
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - I Hate Sex
+  - Yotsuya Kaidan
+  - Ghostlate
+  - Healing Powers
+  cover:
+    url: https://f4.bcbits.com/img/a2813650480_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihatesex.bandcamp.com/album/i-hate-sex-thisismenotthinkingofyou-yotsuya-kaidan-ghostlate-healing-powers-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 732871777
+  source: https://ihatesex.bandcamp.com/album/i-hate-sex-thisismenotthinkingofyou-yotsuya-kaidan-ghostlate-healing-powers-split
+  with_links:
+  - name: I Hate Sex
+    slug: i-hate-sex
+  - name: Yotsuya Kaidan
+    slug: yotsuya-kaidan
+  - name: Ghostlate
+    slug: null
+  - name: Healing Powers
+    slug: healing-powers
 - title: Swollen Tongues
   type: ep
   year: 2017

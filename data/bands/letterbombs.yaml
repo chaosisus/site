@@ -420,6 +420,29 @@ releases:
   with_links:
   - name: Återstod
     slug: aterstod
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Absent From The Morning Headcount
+  - Chevalier
+  cover:
+    url: https://f4.bcbits.com/img/a2871689934_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aftmhc.bandcamp.com/album/3-way-split-w-chevalier-and-letterbombs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2320738047
+      track: 2316220704
+  source: https://aftmhc.bandcamp.com/album/3-way-split-w-chevalier-and-letterbombs
+  with_links:
+  - name: Absent From The Morning Headcount
+    slug: absent-from-the-morning-headcount
+  - name: Chevalier
+    slug: chevalier
 live: []
 members:
 - name: Jussi Pohjanen

@@ -104,6 +104,26 @@ releases:
   with_links:
   - name: Is This Real
     slug: null
+- title: unfinished final songs
+  type: split
+  year: 2005
+  with:
+  - A Petal Fallen
+  cover:
+    url: https://f4.bcbits.com/img/a3141092220_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://apetalfallen.bandcamp.com/album/unfinished-final-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1420892223
+      track: 1653648861
+  source: https://apetalfallen.bandcamp.com/album/unfinished-final-songs
+  with_links:
+  - name: A Petal Fallen
+    slug: a-petal-fallen
 live:
 - title: This Ship Will Sink 02/21/04 @ the Bruce House in Oaklyn, NJ (full set)
   url: https://www.youtube.com/watch?v=dHAv2zj2iTs

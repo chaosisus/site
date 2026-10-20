@@ -32,6 +32,25 @@ links:
 - label: bandcamp
   url: https://maritalroles.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Coma Regalia
+  cover:
+    url: https://coverartarchive.org/release/4aa8fa05-9756-4ae4-b4f8-c665f8fe2a86/41595619438-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=Se6l-jo8HA8
+    platform: youtube
+    embed:
+      type: youtube
+      video: Se6l-jo8HA8
+  source: https://musicbrainz.org/release-group/156efd4b-b05e-4a3a-89c8-521d1911446e
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
 - title: The Sick Nutsman
   type: ep
   year: 2013

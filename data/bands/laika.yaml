@@ -44,6 +44,26 @@ releases:
       track: 463122912
   source: https://laikaphl.bandcamp.com/album/basement-tape
   with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Anodes
+  cover:
+    url: https://f4.bcbits.com/img/a4057309623_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anodes.bandcamp.com/album/split-w-laika
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 32458303
+      track: 439131549
+  source: https://anodes.bandcamp.com/album/split-w-laika
+  with_links:
+  - name: Anodes
+    slug: anodes
 live: []
 members: []
 connected: []

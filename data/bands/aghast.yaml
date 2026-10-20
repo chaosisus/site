@@ -65,6 +65,20 @@ releases:
       track: 1287652799
   source: https://aghast1.bandcamp.com/album/mcd-cd-polaroid
   with_links: []
+- title: Spain Tour 2004 - The Cheap Split CDr On Plastik Sleeve
+  type: split
+  year: 2004
+  with:
+  - Tekken
+  cover:
+    url: https://i.discogs.com/vWnC7PAD3sTT_wRFfBh9PrMH3upLZfdJwQ_otJQVsn4/rs:fit/g:sm/q:90/h:449/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzA4/MjktMTQzNzY4MjY1/Mi0xMjkxLmpwZWc.jpeg
+    width: 466
+    height: 449
+  listen: null
+  source: https://www.discogs.com/release/7270829-Aghast-4-Tekken-3-Spain-Tour-2004-The-Cheap-Split-CDr-On-Plastik-Sleeve
+  with_links:
+  - name: Tekken
+    slug: null
 - title: Split
   type: split
   year: 2004
@@ -84,20 +98,6 @@ releases:
   source: https://aghast1.bandcamp.com/album/split-mcd-10-w-1000-travels-of-jawaharlal
   with_links:
   - name: 1000 TRAVELS OF JAWAHARLAL
-    slug: null
-- title: Spain Tour 2004 - The Cheap Split CDr On Plastik Sleeve
-  type: split
-  year: 2004
-  with:
-  - Tekken
-  cover:
-    url: https://i.discogs.com/vWnC7PAD3sTT_wRFfBh9PrMH3upLZfdJwQ_otJQVsn4/rs:fit/g:sm/q:90/h:449/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzA4/MjktMTQzNzY4MjY1/Mi0xMjkxLmpwZWc.jpeg
-    width: 466
-    height: 449
-  listen: null
-  source: https://www.discogs.com/release/7270829-Aghast-4-Tekken-3-Spain-Tour-2004-The-Cheap-Split-CDr-On-Plastik-Sleeve
-  with_links:
-  - name: Tekken
     slug: null
 - title: Split
   type: split
@@ -195,6 +195,25 @@ releases:
   with_links:
   - name: akoge
     slug: null
+- title: Split
+  type: split
+  year: null
+  with:
+  - Baron Noir
+  cover:
+    url: https://f4.bcbits.com/img/a2564826012_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aurevoirbaronnoir.bandcamp.com/album/aghast-baron-noir-split-release
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4248696843
+  source: https://aurevoirbaronnoir.bandcamp.com/album/aghast-baron-noir-split-release
+  with_links:
+  - name: Baron Noir
+    slug: baron-noir
 live:
 - title: Aghast - 2012-05-19 - Toulouse, La Dynamo [FULL SET]
   url: https://www.youtube.com/watch?v=yXpQTVZVStY

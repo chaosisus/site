@@ -71,6 +71,38 @@ releases:
   with_links:
   - name: Komarov
     slug: komarov
+- title: Cube
+  type: split
+  year: 2022
+  with:
+  - Eyelet
+  - Hawak
+  - Joliette
+  - Elle
+  - Burial Etiquette
+  cover:
+    url: https://f4.bcbits.com/img/a3844959718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eyelet.bandcamp.com/album/cube-a-6-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3775325181
+      track: 3355324347
+  source: https://eyelet.bandcamp.com/album/cube-a-6-way-split
+  with_links:
+  - name: Eyelet
+    slug: eyelet
+  - name: Hawak
+    slug: hawak
+  - name: Joliette
+    slug: joliette
+  - name: Elle
+    slug: elle
+  - name: Burial Etiquette
+    slug: burial-etiquette
 - title: Split
   type: split
   year: 2025

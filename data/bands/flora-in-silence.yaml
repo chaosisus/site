@@ -51,6 +51,29 @@ releases:
       track: 1749923834
   source: https://florainsilence.bandcamp.com/album/embers-trickle-up
   with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - ythgrp
+  - neverhaveiever
+  cover:
+    url: https://f4.bcbits.com/img/a2071457116_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ythgrp.bandcamp.com/album/split-w-flora-in-silence-neverhaveiever-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 274621906
+      track: 2942256837
+  source: https://ythgrp.bandcamp.com/album/split-w-flora-in-silence-neverhaveiever-2
+  with_links:
+  - name: ythgrp
+    slug: ythgrp
+  - name: neverhaveiever
+    slug: null
 live:
 - title: Flora in Silence Live at Sly Grog Lounge
   url: https://www.youtube.com/watch?v=CqmEHdv8FjE

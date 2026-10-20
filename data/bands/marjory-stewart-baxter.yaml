@@ -36,23 +36,6 @@ links:
 - label: bandcamp
   url: https://marjorystewartbaxter.bandcamp.com
 releases:
-- title: Split
-  type: split
-  year: 2016
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a3640867925_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://marjorystewartbaxter.bandcamp.com/album/4-way-split
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3151026347
-      track: 3211613265
-  source: https://marjorystewartbaxter.bandcamp.com/album/4-way-split
-  with_links: []
 - title: self-untitled
   type: lp
   year: 2016
@@ -70,6 +53,49 @@ releases:
       track: 1676036736
   source: https://marjorystewartbaxter.bandcamp.com/album/self-untitled
   with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3640867925_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://marjorystewartbaxter.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3151026347
+      track: 3211613265
+  source: https://marjorystewartbaxter.bandcamp.com/album/4-way-split
+  with_links: []
+- title: нет / да
+  type: split
+  year: 2016
+  with:
+  - kusto.
+  - Escapism
+  - Fennec The Fox
+  cover:
+    url: https://f4.bcbits.com/img/a2556699152_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kvsto.bandcamp.com/album/from-4-way-split-w-escapism-fennec-the-fox-marjory-stewart-baxter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1398771569
+      track: 252085128
+  source: https://kvsto.bandcamp.com/album/from-4-way-split-w-escapism-fennec-the-fox-marjory-stewart-baxter
+  with_links:
+  - name: kusto.
+    slug: kusto
+  - name: Escapism
+    slug: escapism
+  - name: Fennec The Fox
+    slug: null
 live:
 - title: Marjory Stewart-Baxter @ Studio Wieloślad 25-10-2k17 Warszawa FULL SHOW
   url: https://www.youtube.com/watch?v=9oumomiiaIM

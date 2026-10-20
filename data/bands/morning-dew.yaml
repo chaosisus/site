@@ -74,6 +74,26 @@ releases:
     slug: middling
   - name: Leonardo Decapitated
     slug: null
+- title: Cold Hearts Warmer Words
+  type: split
+  year: 2024
+  with:
+  - Kicked in the head by a horse
+  cover:
+    url: https://f4.bcbits.com/img/a2568097085_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kickedintheheadbyahorse.bandcamp.com/album/cold-hearts-warmer-words
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1357810400
+      track: 3401112448
+  source: https://kickedintheheadbyahorse.bandcamp.com/album/cold-hearts-warmer-words
+  with_links:
+  - name: Kicked in the head by a horse
+    slug: kicked-in-the-head-by-a-horse
 - title: You Left the Light on in the Van
   type: split
   year: 2025

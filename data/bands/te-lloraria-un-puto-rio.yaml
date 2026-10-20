@@ -80,6 +80,35 @@ releases:
   with_links:
   - name: мища
     slug: null
+- title: Enjoy Life to This
+  type: split
+  year: 2016
+  with:
+  - The Echelons
+  - Commuovere
+  - Fei Lung
+  - Eva Ras
+  cover:
+    url: https://f4.bcbits.com/img/a2277323100_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echelons.bandcamp.com/album/enjoy-life-to-this-commouvere-eva-ras-fei-lung-te-llorar-a-un-puto-r-o-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3181678472
+      track: 3936419724
+  source: https://echelons.bandcamp.com/album/enjoy-life-to-this-commouvere-eva-ras-fei-lung-te-llorar-a-un-puto-r-o-split
+  with_links:
+  - name: The Echelons
+    slug: the-echelons
+  - name: Commuovere
+    slug: commuovere
+  - name: Fei Lung
+    slug: fei-lung
+  - name: Eva Ras
+    slug: eva-ras
 live: []
 members:
 - name: Manuel Armida

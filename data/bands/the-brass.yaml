@@ -32,6 +32,20 @@ links:
 - label: bandcamp
   url: https://thebrass.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Her Breath on Glass
+  cover:
+    url: https://i.discogs.com/7E8mIliY_x3eB-vS8mOUszOC_Y-jG6bThiWp6rhFzhk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM2/NDktMTU5OTQzMzc2/My0zNzIwLmpwZWc.jpeg
+    width: 597
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/3653649-Her-Breath-On-Glass-The-Brass-Her-Breath-On-Glass-The-Brass
+  with_links:
+  - name: Her Breath on Glass
+    slug: her-breath-on-glass
 - title: Four Songs
   type: ep
   year: 2022

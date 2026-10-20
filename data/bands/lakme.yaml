@@ -61,6 +61,26 @@ releases:
   with_links: []
 - title: Split
   type: split
+  year: 2008
+  with:
+  - Bökanövsky
+  cover:
+    url: https://f4.bcbits.com/img/a1577845215_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bokanovsky.bandcamp.com/album/split-with-lakm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 569936989
+      track: 2432819708
+  source: https://bokanovsky.bandcamp.com/album/split-with-lakm
+  with_links:
+  - name: Bökanövsky
+    slug: bokanovsky
+- title: Split
+  type: split
   year: 2010
   with:
   - Bökanövsky

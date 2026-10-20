@@ -65,6 +65,26 @@ releases:
   with_links:
   - name: Fuck, Wolves!
     slug: fuck-wolves
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Fuck, Wolves!
+  cover:
+    url: https://f4.bcbits.com/img/a0223123441_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fuckwolves.bandcamp.com/album/split-with-chaos-is
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 477243024
+      track: 2849933618
+  source: https://fuckwolves.bandcamp.com/album/split-with-chaos-is
+  with_links:
+  - name: Fuck, Wolves!
+    slug: fuck-wolves
 - title: EP
   type: ep
   year: 2011

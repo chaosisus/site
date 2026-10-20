@@ -34,6 +34,25 @@ links:
 releases:
 - title: Split
   type: split
+  year: 2007
+  with:
+  - Noisy Sins of the Insect
+  cover:
+    url: https://i.discogs.com/sO8z_bbdkZqOiyq3wknTEo7jEOkGyRig1oZOYh0og_8/rs:fit/g:sm/q:90/h:600/w:383/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MjEy/MDUtMTY4MzQ2MDE5/My01MTk5LmpwZWc.jpeg
+    width: 383
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=ZHYv5UpQVSM
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZHYv5UpQVSM
+  source: https://www.discogs.com/release/3521205-Noisy-Sins-Of-The-Insect-Daighila-Noisy-Sins-Of-The-Insect-Daighila
+  with_links:
+  - name: Noisy Sins of the Insect
+    slug: noisy-sins-of-the-insect
+- title: Split
+  type: split
   year: 2010
   with:
   - FANZUI XIANGFA

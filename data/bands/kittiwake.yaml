@@ -33,6 +33,26 @@ links:
 - label: bandcamp
   url: https://kittiwakesc.bandcamp.com
 releases:
+- title: will we be alright?
+  type: split
+  year: 2025
+  with:
+  - ofalltheirbrokenparts
+  cover:
+    url: https://f4.bcbits.com/img/a0484449482_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ofalltheirbrokenparts.bandcamp.com/album/will-we-be-alright
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4054184472
+      track: 3332160146
+  source: https://ofalltheirbrokenparts.bandcamp.com/album/will-we-be-alright
+  with_links:
+  - name: ofalltheirbrokenparts
+    slug: ofalltheirbrokenparts
 - title: Sojourn.
   type: lp
   year: 2026

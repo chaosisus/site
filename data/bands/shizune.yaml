@@ -171,6 +171,25 @@ releases:
   with_links:
   - name: LYTIC
     slug: lytic
+- title: Immagine Residua
+  type: split
+  year: 2022
+  with:
+  - '[''selvə]'
+  cover:
+    url: https://f4.bcbits.com/img/a0760158705_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://selvapbs.bandcamp.com/album/immagine-residua
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3269786691
+  source: https://selvapbs.bandcamp.com/album/immagine-residua
+  with_links:
+  - name: '[''selvə]'
+    slug: selv
 - title: Breviario d'oblio
   type: ep
   year: 2025

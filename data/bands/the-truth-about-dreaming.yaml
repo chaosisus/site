@@ -51,6 +51,20 @@ releases:
       track: 3400948445
   source: https://thetruthaboutdreaming.bandcamp.com/album/the-act-of-falling
   with_links: []
+- title: Disgrace To The Corpse Of Tim
+  type: split
+  year: 2013
+  with:
+  - Crocodile Hiss
+  cover:
+    url: https://i.discogs.com/hTM3FZemGQPKly-N7jPWkL7KmycUqCO3pd8k_I18BD8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDg1/MDg1LTE2ODc2NTQy/ODktNzI0OS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/27485085-The-Truth-About-Dreaming-Crocodile-Hiss-Disgrace-To-The-Corpse-Of-Tim
+  with_links:
+  - name: Crocodile Hiss
+    slug: crocodile-hiss
 - title: Split
   type: split
   year: 2013
@@ -72,23 +86,38 @@ releases:
     slug: waller
 - title: Split
   type: split
-  year: 2014
+  year: 2013
   with:
-  - Zaraesihn
+  - iwontstopwonderinguntilyoustopbreathing
   cover:
-    url: https://f4.bcbits.com/img/a3233095389_10.jpg
+    url: https://i.discogs.com/OuhkeggvFjpUw1bpYONtAnaGY4tyWwU2dZBPj4eCK6s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDYx/ODAzLTE2ODM5NTY5/MjUtNzU1NS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/27061803-The-Truth-About-Dreaming-iwontstopwonderinguntilyoustopbreathing-Split
+  with_links:
+  - name: iwontstopwonderinguntilyoustopbreathing
+    slug: iwontstopwonderinguntilyoustopbreathing
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Anne Hero
+  cover:
+    url: https://f4.bcbits.com/img/a2003492135_10.jpg
     width: 1200
     height: 1200
   listen:
-    url: https://thetruthaboutdreaming.bandcamp.com/album/split-with-zaraesihn
+    url: https://annehero.bandcamp.com/album/split-7-w-the-truth-about-dreaming
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2258390393
-  source: https://thetruthaboutdreaming.bandcamp.com/album/split-with-zaraesihn
+      album: 3885814334
+      track: 1516239272
+  source: https://annehero.bandcamp.com/album/split-7-w-the-truth-about-dreaming
   with_links:
-  - name: Zaraesihn
-    slug: null
+  - name: Anne Hero
+    slug: anne-hero
 - title: Noise Attack Devastating Lansing Vol. 2
   type: ep
   year: 2014
@@ -106,6 +135,25 @@ releases:
       track: 201524517
   source: https://thetruthaboutdreaming.bandcamp.com/album/noise-attack-devastating-lansing-vol-2
   with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Zaraesihn
+  cover:
+    url: https://f4.bcbits.com/img/a3233095389_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thetruthaboutdreaming.bandcamp.com/album/split-with-zaraesihn
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2258390393
+  source: https://thetruthaboutdreaming.bandcamp.com/album/split-with-zaraesihn
+  with_links:
+  - name: Zaraesihn
+    slug: null
 - title: Split
   type: split
   year: 2014

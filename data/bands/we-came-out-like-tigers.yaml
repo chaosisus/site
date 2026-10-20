@@ -34,6 +34,26 @@ links:
 - label: bandcamp
   url: https://wecameoutliketigers.bandcamp.com
 releases:
+- title: True Love, Always
+  type: split
+  year: 2011
+  with:
+  - Ravachol
+  cover:
+    url: https://f4.bcbits.com/img/a2382773415_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ravachol.bandcamp.com/album/true-love-always-split-with-we-came-out-like-tigers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3056622754
+      track: 169820039
+  source: https://ravachol.bandcamp.com/album/true-love-always-split-with-we-came-out-like-tigers
+  with_links:
+  - name: Ravachol
+    slug: ravachol
 - title: We Came Out Like Tigers
   type: ep
   year: 2011

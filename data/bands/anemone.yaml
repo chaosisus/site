@@ -31,6 +31,25 @@ links:
 - label: bandcamp
   url: https://anemone1.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Taciturn
+  cover:
+    url: https://i.discogs.com/yuei1IZEnc7MBpnpKzMMgrkOFvBzPQDz3M3C4r0BkOA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzgy/MzAtMTIzNjM1MDgx/NC5qcGVn.jpeg
+    width: 400
+    height: 400
+  listen:
+    url: https://www.youtube.com/watch?v=xrxdwg-936s
+    platform: youtube
+    embed:
+      type: youtube
+      video: xrxdwg-936s
+  source: https://www.discogs.com/master/181275-Taciturn-2-Anemone-Split-TaciturnAnemone
+  with_links:
+  - name: Taciturn
+    slug: taciturn
 - title: Coronaria
   type: lp
   year: 2018

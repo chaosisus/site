@@ -111,6 +111,26 @@ releases:
       track: 1643450055
   source: https://loritheband.bandcamp.com/album/obtusion-aversion
   with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Letterbombs
+  cover:
+    url: https://f4.bcbits.com/img/a1367817004_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adagio830-records.bandcamp.com/album/split-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 459767772
+      track: 2481464624
+  source: https://adagio830-records.bandcamp.com/album/split-4
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
 - title: s/t
   type: lp
   year: 2024

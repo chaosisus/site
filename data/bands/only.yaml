@@ -35,6 +35,29 @@ links:
 - label: bandcamp
   url: https://only-bln.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Barabbas, du förtappade
+  - Entes Anomicos
+  cover:
+    url: https://f4.bcbits.com/img/a0871279748_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr006-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2673236802
+      track: 3435484543
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr006-split
+  with_links:
+  - name: Barabbas, du förtappade
+    slug: barabbas-du-fortappade
+  - name: Entes Anomicos
+    slug: null
 - title: I
   type: ep
   year: 2022

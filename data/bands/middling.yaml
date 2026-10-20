@@ -107,6 +107,29 @@ releases:
   with_links:
   - name: Pickpocket
     slug: null
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Morning Dew
+  - Leonardo Decapitated
+  cover:
+    url: https://f4.bcbits.com/img/a1502044201_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morningdewmaryland.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3169481704
+      track: 1268297809
+  source: https://morningdewmaryland.bandcamp.com/album/four-way-split
+  with_links:
+  - name: Morning Dew
+    slug: morning-dew
+  - name: Leonardo Decapitated
+    slug: null
 - title: Wings and the arteries that reach them
   type: ep
   year: 2023

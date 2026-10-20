@@ -53,6 +53,25 @@ releases:
       track: 1464525311
   source: https://youareinmyseptember.bandcamp.com/album/self-titled
   with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Scream into nowhere
+  cover:
+    url: https://i.discogs.com/XZJUyFsM1SUQYL-7e16uEDlY7zNs3Fg-0YjwZ4TE-Uc/rs:fit/g:sm/q:90/h:288/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTY0/MDAyLTE2NjM1OTUz/NzUtNDY4Ni5qcGVn.jpeg
+    width: 300
+    height: 288
+  listen:
+    url: https://www.youtube.com/watch?v=awWm4QlTGwk
+    platform: youtube
+    embed:
+      type: youtube
+      video: awWm4QlTGwk
+  source: https://www.discogs.com/release/24564002-Scream-Into-Nowhere-You-Are-In-My-September-Scream-Into-Nowhere-You-Are-In-My-September
+  with_links:
+  - name: Scream into nowhere
+    slug: scream-into-nowhere
 - title: To The Open Hearts
   type: lp
   year: 2010

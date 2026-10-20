@@ -38,6 +38,23 @@ links:
 - label: bandcamp
   url: https://eyelet.bandcamp.com
 releases:
+- title: S/T
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2089557164_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eyelet.bandcamp.com/album/s-t-2014
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 747429843
+      track: 357574940
+  source: https://eyelet.bandcamp.com/album/s-t-2014
+  with_links: []
 - title: Split
   type: split
   year: 2014
@@ -58,23 +75,6 @@ releases:
   with_links:
   - name: CROWNING
     slug: crowning
-- title: S/T
-  type: ep
-  year: 2014
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a2089557164_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://eyelet.bandcamp.com/album/s-t-2014
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 747429843
-      track: 357574940
-  source: https://eyelet.bandcamp.com/album/s-t-2014
-  with_links: []
 - title: Nervewracker
   type: lp
   year: 2015
@@ -220,6 +220,26 @@ releases:
     slug: our-future-is-an-absolute-shadow
   - name: Burial Etiquette
     slug: burial-etiquette
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Crowning
+  cover:
+    url: https://f4.bcbits.com/img/a1751558857_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crowningpool.bandcamp.com/album/eyelet-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1171973254
+      track: 862011171
+  source: https://crowningpool.bandcamp.com/album/eyelet-split
+  with_links:
+  - name: Crowning
+    slug: crowning
 - title: Solenoid
   type: lp
   year: 2026

@@ -28,6 +28,34 @@ photo:
   credit: Last.fm
 links: []
 releases:
+- title: Consonance
+  type: split
+  year: 2013
+  with:
+  - Sjanse
+  - Pathos
+  - Virginia On Duty
+  cover:
+    url: https://i.discogs.com/iQHyDbOCum95Kx2LrS15BkCr83Nn_YI39Fo7NzsCTTM/rs:fit/g:sm/q:90/h:541/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDM2/NzUtMTQ2MTcwODU4/Ni04NDkzLmpwZWc.jpeg
+    width: 336
+    height: 541
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=-IEBJT496O4,-Y4wTmCoKBI
+    platform: youtube
+    embed:
+      type: youtube
+      video: -IEBJT496O4
+      videos:
+      - -IEBJT496O4
+      - -Y4wTmCoKBI
+  source: https://www.discogs.com/release/8443675-Blue-Friend-Pathos-7-Sjanse-Virginia-On-Duty-Consonance
+  with_links:
+  - name: Sjanse
+    slug: sjanse
+  - name: Pathos
+    slug: pathos
+  - name: Virginia On Duty
+    slug: virginia-on-duty
 - title: I Will Be Your Blue Friend
   type: lp
   year: 2014
@@ -45,26 +73,6 @@ releases:
       track: 367910228
   source: https://dogknightsproductions.bandcamp.com/album/dk066-blue-friend-i-will-be-your-blue-friend-lp
   with_links: []
-- title: Split
-  type: split
-  year: 2015
-  with:
-  - KMKMS
-  cover:
-    url: https://f4.bcbits.com/img/a1626604143_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://dogknightsproductions.bandcamp.com/album/dk079-blue-friend-kmkms-split-ep
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3122884520
-      track: 338213885
-  source: https://dogknightsproductions.bandcamp.com/album/dk079-blue-friend-kmkms-split-ep
-  with_links:
-  - name: KMKMS
-    slug: kmkms
 - title: Home | Violence
   type: split
   year: 2015
@@ -88,6 +96,26 @@ releases:
     slug: null
   - name: Violence
     slug: null
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - KMKMS
+  cover:
+    url: https://f4.bcbits.com/img/a1626604143_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk079-blue-friend-kmkms-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3122884520
+      track: 338213885
+  source: https://dogknightsproductions.bandcamp.com/album/dk079-blue-friend-kmkms-split-ep
+  with_links:
+  - name: KMKMS
+    slug: kmkms
 live:
 - title: blue friend FULL SET (LAST EVER SHOW 01.02.2016)
   url: https://www.youtube.com/watch?v=w221rjXRYks

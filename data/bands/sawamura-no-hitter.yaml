@@ -64,6 +64,26 @@ releases:
       album: 416786170
   source: https://nohitter.bandcamp.com/album/bluey-heeler-saved-my-life
   with_links: []
+- title: SPLITTER
+  type: split
+  year: 2025
+  with:
+  - sissysissysissy
+  cover:
+    url: https://f4.bcbits.com/img/a2951609500_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sissysissysissy.bandcamp.com/album/splitter
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 561483204
+      track: 2376072870
+  source: https://sissysissysissy.bandcamp.com/album/splitter
+  with_links:
+  - name: sissysissysissy
+    slug: sissysissysissy
 live:
 - title: SAWAMURA NO HITTER live at empty bottle 4/11/24
   url: https://www.youtube.com/watch?v=-f9X7EcTaNY

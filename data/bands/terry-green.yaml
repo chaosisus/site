@@ -70,6 +70,31 @@ releases:
       track: 4267265865
   source: https://zzdiy.bandcamp.com/album/terry-green
   with_links: []
+- title: Meditations In Affinity - Confluence
+  type: split
+  year: 2020
+  with:
+  - Eyelet
+  - Kid, Feral
+  - Big Water
+  cover:
+    url: https://f4.bcbits.com/img/a3656646987_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eyelet.bandcamp.com/album/meditations-in-affinity-confluence-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3020465542
+  source: https://eyelet.bandcamp.com/album/meditations-in-affinity-confluence-4-way-split
+  with_links:
+  - name: Eyelet
+    slug: eyelet
+  - name: Kid, Feral
+    slug: kid-feral
+  - name: Big Water
+    slug: big-water
 - title: PROVISIONAL LIVING
   type: lp
   year: 2024

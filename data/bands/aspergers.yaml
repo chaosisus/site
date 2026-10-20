@@ -69,6 +69,26 @@ releases:
   with_links:
   - name: My Aprils
     slug: null
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - It's More Like a Message to You
+  cover:
+    url: https://f4.bcbits.com/img/a4282451159_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://itsmorelikeamessagetoyou.bandcamp.com/album/aspergers-its-more-like-a-message-to-you-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 473366993
+      track: 2180217113
+  source: https://itsmorelikeamessagetoyou.bandcamp.com/album/aspergers-its-more-like-a-message-to-you-split
+  with_links:
+  - name: It's More Like a Message to You
+    slug: it-s-more-like-a-message-to-you
 - title: Aspergers
   type: ep
   year: 2012
@@ -162,6 +182,25 @@ releases:
   with_links:
   - name: Namatjira
     slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - '1849'
+  cover:
+    url: https://i.discogs.com/5d5rTl5QxJGjFyHTRC_G-s1lyQ_ZA6gr5a-WbU8mZWE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjQ0/OTYtMTM3OTU4OTcy/My0xOTMzLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=mtVKIZiI3hg
+    platform: youtube
+    embed:
+      type: youtube
+      video: mtVKIZiI3hg
+  source: https://www.discogs.com/master/598912-Aspergers-1849-Aspergers-1849
+  with_links:
+  - name: '1849'
+    slug: '1849'
 live: []
 members:
 - name: anton

@@ -30,6 +30,29 @@ links:
 - label: bandcamp
   url: https://spainhv.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Sano Ex Machina
+  - I Have Feelings
+  cover:
+    url: https://f4.bcbits.com/img/a2750689394_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/split-w-i-have-feelings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2869972432
+      track: 1900732370
+  source: https://sanoexmachina.bandcamp.com/album/split-w-i-have-feelings
+  with_links:
+  - name: Sano Ex Machina
+    slug: sano-ex-machina
+  - name: I Have Feelings
+    slug: i-have-feelings
 - title: Bathyal
   type: ep
   year: 2026

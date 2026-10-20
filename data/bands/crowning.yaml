@@ -36,6 +36,26 @@ links:
 - label: bandcamp
   url: https://crowningpool.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Eyelet
+  cover:
+    url: https://f4.bcbits.com/img/a3147009583_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eyelet.bandcamp.com/album/split-w-crowning
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1265869947
+      track: 2567165980
+  source: https://eyelet.bandcamp.com/album/split-w-crowning
+  with_links:
+  - name: Eyelet
+    slug: eyelet
 - title: Funeral Designs
   type: ep
   year: 2017
@@ -135,26 +155,6 @@ releases:
       track: 3547367482
   source: https://zegemabeachrecords.bandcamp.com/album/survival-sickness
   with_links: []
-- title: Split
-  type: split
-  year: 2022
-  with:
-  - Eyelet
-  cover:
-    url: https://f4.bcbits.com/img/a1751558857_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://crowningpool.bandcamp.com/album/eyelet-split
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1171973254
-      track: 862011171
-  source: https://crowningpool.bandcamp.com/album/eyelet-split
-  with_links:
-  - name: Eyelet
-    slug: eyelet
 - title: Rayau
   type: split
   year: 2022
@@ -175,6 +175,26 @@ releases:
   with_links:
   - name: Naedr
     slug: naedr
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Eyelet
+  cover:
+    url: https://f4.bcbits.com/img/a1751558857_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crowningpool.bandcamp.com/album/eyelet-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1171973254
+      track: 862011171
+  source: https://crowningpool.bandcamp.com/album/eyelet-split
+  with_links:
+  - name: Eyelet
+    slug: eyelet
 - title: Split
   type: split
   year: 2024

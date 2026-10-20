@@ -51,6 +51,26 @@ releases:
       track: 3734365334
   source: https://obscuredwingtipmemoir.bandcamp.com/album/flee-from-the
   with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Flowersfightforsunshine
+  cover:
+    url: https://f4.bcbits.com/img/a3045299826_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowersfightforsunshine.bandcamp.com/album/split-with-obscured-wingtip-memoir
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4172065793
+      track: 2801484119
+  source: https://flowersfightforsunshine.bandcamp.com/album/split-with-obscured-wingtip-memoir
+  with_links:
+  - name: Flowersfightforsunshine
+    slug: flowersfightforsunshine
 - title: Three Songs
   type: ep
   year: 2023

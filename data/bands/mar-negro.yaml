@@ -48,6 +48,31 @@ releases:
       track: 2457374735
   source: https://marnegropunx.bandcamp.com/album/verano-2017
   with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Inquiry Last Scenery
+  - Bethari
+  - Poetry Of Torch
+  cover:
+    url: https://i.discogs.com/Ek-LVY3zAGlJu-nuCDeT81Fbl3ECiyXDGklXGvtdhq0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTc3/NTczLTE1Mzc5NTIx/OTAtMzY1My5qcGVn.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=FiGEASHROJw
+    platform: youtube
+    embed:
+      type: youtube
+      video: FiGEASHROJw
+  source: https://www.discogs.com/master/2623589-Inquiry-Last-Scenery-Bethari-Mar-Negro-Poetry-Of-Torch-Split-Tape
+  with_links:
+  - name: Inquiry Last Scenery
+    slug: inquiry-last-scenery
+  - name: Bethari
+    slug: bethari
+  - name: Poetry Of Torch
+    slug: poetry-of-torch
 - title: III
   type: ep
   year: 2019

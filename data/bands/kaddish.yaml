@@ -36,6 +36,25 @@ links:
 - label: bandcamp
   url: https://kaddishuk.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Battle of Wolf 359
+  cover:
+    url: https://i.discogs.com/gw400mmq7xUy0hyr_g2TclJxZSqRKRkk0BxsvKYZ2G4/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDM0/ODktMTUyNzUyMzU2/MC03NDg3LmpwZWc.jpeg
+    width: 589
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=iiC89vMy578
+    platform: youtube
+    embed:
+      type: youtube
+      video: iiC89vMy578
+  source: https://www.discogs.com/master/828273-Battle-Of-Wolf-359-And-Kaddish-Battle-Of-Wolf-359-And-Kaddish
+  with_links:
+  - name: Battle of Wolf 359
+    slug: battle-of-wolf-359
 - title: s/t
   type: lp
   year: 2010

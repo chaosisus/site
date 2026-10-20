@@ -34,6 +34,26 @@ links:
 - label: bandcamp
   url: https://fuckwolves.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Chaos Is...
+  cover:
+    url: https://f4.bcbits.com/img/a2554617400_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chaosishxc.bandcamp.com/album/split-lp-w-fuck-wolves-2008
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 600310421
+      track: 2927860342
+  source: https://chaosishxc.bandcamp.com/album/split-lp-w-fuck-wolves-2008
+  with_links:
+  - name: Chaos Is...
+    slug: chaos-is
 - title: Es ist alles in Ordnung... nur in einer anderen
   type: ep
   year: 2010
@@ -88,6 +108,25 @@ releases:
       track: 3102061532
   source: https://fuckwolves.bandcamp.com/album/und-zwischen-all-unseren-tr-mmern-und-traumgebilden
   with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - AfterLife Kids
+  cover:
+    url: https://f4.bcbits.com/img/a2750509937_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afterlifekidsmosh.bandcamp.com/album/afterlife-kids-fuck-wolves-live-split-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2052360127
+  source: https://www.discogs.com/release/4144472-Afterlife-Kids-Fuck-Wolves-Afterlife-Kids-Vs-Fuck-Wolves
+  with_links:
+  - name: AfterLife Kids
+    slug: afterlife-kids
 - title: Jetzt ist nicht jetzt, jetzt ist immer.
   type: lp
   year: 2014

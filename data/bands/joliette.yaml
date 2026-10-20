@@ -181,6 +181,38 @@ releases:
       track: 2638803319
   source: https://zegemabeachrecords.bandcamp.com/album/luz-devora
   with_links: []
+- title: Cube
+  type: split
+  year: 2022
+  with:
+  - Eyelet
+  - Hawak
+  - Elle
+  - Our Future Is an Absolute Shadow
+  - Burial Etiquette
+  cover:
+    url: https://f4.bcbits.com/img/a3844959718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eyelet.bandcamp.com/album/cube-a-6-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3775325181
+      track: 3355324347
+  source: https://eyelet.bandcamp.com/album/cube-a-6-way-split
+  with_links:
+  - name: Eyelet
+    slug: eyelet
+  - name: Hawak
+    slug: hawak
+  - name: Elle
+    slug: elle
+  - name: Our Future Is an Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+  - name: Burial Etiquette
+    slug: burial-etiquette
 - title: Luz de Bengala
   type: ep
   year: 2023

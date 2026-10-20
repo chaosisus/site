@@ -124,6 +124,26 @@ releases:
       video: VaGUFH8r3lI
   source: https://aleska.bandcamp.com/album/construire-ou-d-truire-lp
   with_links: []
+- title: S/T
+  type: split
+  year: 2019
+  with:
+  - Yarostan
+  cover:
+    url: https://f4.bcbits.com/img/a3247362158_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seasidesuiciderecords.bandcamp.com/album/ssr-003-yarostan-s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2059822492
+      track: 2702640809
+  source: https://seasidesuiciderecords.bandcamp.com/album/ssr-003-yarostan-s-t
+  with_links:
+  - name: Yarostan
+    slug: yarostan
 live: []
 members:
 - name: Vince

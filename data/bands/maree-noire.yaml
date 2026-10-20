@@ -96,6 +96,20 @@ releases:
     slug: empatia
   - name: Amitié
     slug: amitie
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Frail Body
+  cover:
+    url: https://i.discogs.com/8h7HZte2NJZZ_OXVgR8eHefi-3brBhbjl-SVsQc0-qc/rs:fit/g:sm/q:90/h:498/w:319/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njcw/MTc3LTE1NzkyOTk0/MTktMTMxNy5qcGVn.jpeg
+    width: 319
+    height: 498
+  listen: null
+  source: https://www.discogs.com/master/1669748-Frail-Body-Marée-Noire-split
+  with_links:
+  - name: Frail Body
+    slug: frail-body
 live:
 - title: Marée Noire | Sessions Bruyantes 02.03
   url: https://www.youtube.com/watch?v=zl9epaYqqWI

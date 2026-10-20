@@ -38,6 +38,25 @@ links:
 - label: bandcamp
   url: https://catalystsucks420.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Aussitôt Mort
+  cover:
+    url: https://i.discogs.com/aEBocgCjEybxeHgJC4y3rSxeV-XXZTgRcF0u8fJMgaY/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTU0/NjctMTQxNzI2NjA0/NC0zNTU4LmpwZWc.jpeg
+    width: 600
+    height: 585
+  listen:
+    url: https://www.youtube.com/watch?v=fIFSxJUWXX0
+    platform: youtube
+    embed:
+      type: youtube
+      video: fIFSxJUWXX0
+  source: https://musicbrainz.org/release-group/9f3f111b-cf04-4a70-9c77-9b72694fb128
+  with_links:
+  - name: Aussitôt Mort
+    slug: aussitot-mort
 - title: CATALYST
   type: lp
   year: 2021
@@ -115,6 +134,26 @@ releases:
       track: 3731634897
   source: https://larry187.bandcamp.com/album/ep-2023
   with_links: []
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - dim
+  cover:
+    url: https://f4.bcbits.com/img/a3536229443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dimscreamo.bandcamp.com/album/dim-catalyst-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2519084711
+      track: 992736988
+  source: https://dimscreamo.bandcamp.com/album/dim-catalyst-split
+  with_links:
+  - name: dim
+    slug: dim
 - title: Split
   type: split
   year: 2024

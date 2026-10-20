@@ -38,6 +38,22 @@ links:
 - label: bandcamp
   url: https://mssdta.bandcamp.com
 releases:
+- title: páginas_muertas
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://i.discogs.com/RQ-U1T-IqQvCqiFHgmi_I2MdxSvg1mvAzjlCsusqiLk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcz/MDcwLTE2MDI5NTIw/MjktODE2My5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/watch?v=63EIYQGSCaI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 63EIYQGSCaI
+  source: https://www.discogs.com/master/1913265-Mis-Sueños-Son-de-Tu-Adiós-páginas_muertas
+  with_links: []
 - title: Split
   type: split
   year: 2020
@@ -87,22 +103,6 @@ releases:
     slug: melabuh-kelabu
   - name: mirin bide
     slug: mirin-bide
-- title: páginas_muertas
-  type: lp
-  year: 2020
-  with: []
-  cover:
-    url: https://i.discogs.com/RQ-U1T-IqQvCqiFHgmi_I2MdxSvg1mvAzjlCsusqiLk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcz/MDcwLTE2MDI5NTIw/MjktODE2My5qcGVn.jpeg
-    width: 600
-    height: 450
-  listen:
-    url: https://www.youtube.com/watch?v=63EIYQGSCaI
-    platform: youtube
-    embed:
-      type: youtube
-      video: 63EIYQGSCaI
-  source: https://www.discogs.com/master/1913265-Mis-Sueños-Son-de-Tu-Adiós-páginas_muertas
-  with_links: []
 - title: Split
   type: split
   year: 2020
@@ -125,6 +125,26 @@ releases:
     slug: retratos-de-heroina
 - title: Split
   type: split
+  year: 2020
+  with:
+  - Sano Ex Machina
+  cover:
+    url: https://f4.bcbits.com/img/a2153911531_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/split-w-mis-sue-os-son-de-tu-adi-s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 265192663
+      track: 705788578
+  source: https://sanoexmachina.bandcamp.com/album/split-w-mis-sue-os-son-de-tu-adi-s
+  with_links:
+  - name: Sano Ex Machina
+    slug: sano-ex-machina
+- title: Split
+  type: split
   year: 2022
   with:
   - The Civil War In France
@@ -142,6 +162,49 @@ releases:
   with_links:
   - name: The Civil War In France
     slug: the-civil-war-in-france
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - 44.caliberloveletter
+  - LETTERBOMBS
+  cover:
+    url: https://f4.bcbits.com/img/a3267329467_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/3-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 217528010
+      track: 1857303536
+  source: https://larry187.bandcamp.com/album/3-way-split
+  with_links:
+  - name: 44.caliberloveletter
+    slug: 44-caliberloveletter
+  - name: LETTERBOMBS
+    slug: letterbombs
+- title: place twigs on the dead
+  type: split
+  year: 2023
+  with:
+  - 40ft to go
+  cover:
+    url: https://f4.bcbits.com/img/a1756459363_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mssdta.bandcamp.com/album/place-twigs-on-the-dead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1544758336
+      track: 4015041221
+  source: https://mssdta.bandcamp.com/album/place-twigs-on-the-dead
+  with_links:
+  - name: 40ft to go
+    slug: 40ft-to-go
 - title: Split
   type: split
   year: 2023
@@ -165,26 +228,26 @@ releases:
     slug: geronimostilton
   - name: gstilty
     slug: null
-- title: place twigs on the dead
+- title: Split
   type: split
   year: 2023
   with:
-  - 40ft to go
+  - Burial Etiquette
   cover:
-    url: https://f4.bcbits.com/img/a1756459363_10.jpg
+    url: https://f4.bcbits.com/img/a1679362690_10.jpg
     width: 1200
     height: 1200
   listen:
-    url: https://mssdta.bandcamp.com/album/place-twigs-on-the-dead
+    url: https://burialetiquette.bandcamp.com/album/mis-sue-os-son-de-tu-adi-s-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1544758336
-      track: 4015041221
-  source: https://mssdta.bandcamp.com/album/place-twigs-on-the-dead
+      album: 760852079
+      track: 46414414
+  source: https://burialetiquette.bandcamp.com/album/mis-sue-os-son-de-tu-adi-s-split
   with_links:
-  - name: 40ft to go
-    slug: 40ft-to-go
+  - name: Burial Etiquette
+    slug: burial-etiquette
 - title: '2024.25'
   type: lp
   year: 2026

@@ -85,6 +85,29 @@ releases:
       track: 413355334
   source: https://sailboatrecords.bandcamp.com/album/ai
   with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Maskros
+  - Astrid
+  cover:
+    url: https://f4.bcbits.com/img/a1951338271_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maskros.bandcamp.com/album/five-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3323745778
+      track: 3973669960
+  source: https://maskros.bandcamp.com/album/five-way-split
+  with_links:
+  - name: Maskros
+    slug: maskros
+  - name: Astrid
+    slug: astrid
 live:
 - title: A CITY SORROW BUILT - Live at Memori Fest Surabaya 2025
   url: https://www.youtube.com/watch?v=haVkn9dbE8c

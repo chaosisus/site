@@ -68,6 +68,29 @@ releases:
       track: 921639656
   source: https://ostende.bandcamp.com/album/ciudades-de-mimbre
   with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - ¡Silencio, Ahora, Silencio!
+  - Mahria
+  cover:
+    url: https://f4.bcbits.com/img/a1142196851_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://silencioahorasilencio.bandcamp.com/album/5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2216019219
+      track: 2756305928
+  source: https://silencioahorasilencio.bandcamp.com/album/5-way-split
+  with_links:
+  - name: ¡Silencio, Ahora, Silencio!
+    slug: silencio-ahora-silencio
+  - name: Mahria
+    slug: mahria
 - title: Japón
   type: ep
   year: 2014

@@ -37,6 +37,31 @@ links:
 - label: bandcamp
   url: https://thediscordofaforgottensketch.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Beau Navire
+  - Carrion Spring
+  - Te Lloraría Un Puto Río
+  cover:
+    url: https://i.discogs.com/KCN7szqw9qbRBS4U1SaEuuS2wMps3lNo10M7HdAcxgk/rs:fit/g:sm/q:90/h:442/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0OTg1/NzItMTM5NDkzMTMw/OC0xMjY0LmpwZWc.jpeg
+    width: 600
+    height: 442
+  listen:
+    url: https://www.youtube.com/watch?v=005hy3FXTAY
+    platform: youtube
+    embed:
+      type: youtube
+      video: 005hy3FXTAY
+  source: https://www.discogs.com/master/665347-Beau-Navire-Carrion-Spring-Te-Lloraria-Un-Puto-Rio-The-Discord-Of-A-Forgotten-Sketch-Beau-Navire-Car
+  with_links:
+  - name: Beau Navire
+    slug: beau-navire
+  - name: Carrion Spring
+    slug: carrion-spring
+  - name: Te Lloraría Un Puto Río
+    slug: te-lloraria-un-puto-rio
 - title: don't pay more than 5$
   type: lp
   year: 2011

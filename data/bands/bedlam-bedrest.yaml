@@ -47,6 +47,26 @@ releases:
       video: XRSpLwgKp0E
   source: https://www.discogs.com/master/3796563-bedlam-bedrest-To-My-Dearest-Friend
   with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Burial Etiquette
+  cover:
+    url: https://f4.bcbits.com/img/a0402495813_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://burialetiquette.bandcamp.com/album/bedlam-bedrest-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2727455448
+      track: 1460554180
+  source: https://burialetiquette.bandcamp.com/album/bedlam-bedrest-split
+  with_links:
+  - name: Burial Etiquette
+    slug: burial-etiquette
 live:
 - title: bedlam bedrest last show live @ purgatory pizza, los angeles ca 12/13/25
   url: https://www.youtube.com/watch?v=uWHdaVH26YA

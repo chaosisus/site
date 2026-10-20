@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://mahriaskram.bandcamp.com
 releases:
+- title: Self-Titled
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0090952052_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mahriaskram.bandcamp.com/album/self-titled-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2125835997
+      track: 966571086
+  source: https://mahriaskram.bandcamp.com/album/self-titled-lp
+  with_links: []
 - title: Split
   type: split
   year: 2011
@@ -54,23 +71,6 @@ releases:
   with_links:
   - name: Todos Caerán
     slug: todos-caeran
-- title: Self-Titled
-  type: lp
-  year: 2011
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a0090952052_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://mahriaskram.bandcamp.com/album/self-titled-lp
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 2125835997
-      track: 966571086
-  source: https://mahriaskram.bandcamp.com/album/self-titled-lp
-  with_links: []
 - title: Split
   type: split
   year: 2012
@@ -108,6 +108,43 @@ releases:
       track: 1509905616
   source: https://mahriaskram.bandcamp.com/album/7-split
   with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - ¡Silencio, Ahora, Silencio!
+  - Ostende
+  cover:
+    url: https://f4.bcbits.com/img/a1142196851_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://silencioahorasilencio.bandcamp.com/album/5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2216019219
+      track: 2756305928
+  source: https://silencioahorasilencio.bandcamp.com/album/5-way-split
+  with_links:
+  - name: ¡Silencio, Ahora, Silencio!
+    slug: silencio-ahora-silencio
+  - name: Ostende
+    slug: ostende
+- title: Tour Press Split
+  type: split
+  year: 2014
+  with:
+  - The Sky Above And Earth Below
+  cover:
+    url: https://i.discogs.com/-b3TOn7F4JhnHa7_muyrqSuQmjFj_VoOgKZnLcXPdpY/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDY5/NTYtMTQ3MTIxMTA0/OC03NTE3LmpwZWc.jpeg
+    width: 600
+    height: 578
+  listen: null
+  source: https://www.discogs.com/release/8906956-The-Sky-Above-And-Earth-Below-Mahria-Tour-Press-Split
+  with_links:
+  - name: The Sky Above And Earth Below
+    slug: the-sky-above-and-earth-below
 - title: Analemma
   type: lp
   year: 2017

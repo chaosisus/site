@@ -35,6 +35,26 @@ links:
 - label: bandcamp
   url: https://woundedkneerock.bandcamp.com
 releases:
+- title: Bay of Dead Pigs
+  type: split
+  year: 2013
+  with:
+  - AIRHOCKEY
+  cover:
+    url: https://f4.bcbits.com/img/a3798079850_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundedkneerock.bandcamp.com/album/bay-of-dead-pigs-ep-split-w-airhockey
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 977123314
+      track: 2799488327
+  source: https://woundedkneerock.bandcamp.com/album/bay-of-dead-pigs-ep-split-w-airhockey
+  with_links:
+  - name: AIRHOCKEY
+    slug: null
 - title: Split
   type: split
   year: 2013
@@ -60,26 +80,6 @@ releases:
   - name: Coma Regalia
     slug: coma-regalia
   - name: Oaken
-    slug: null
-- title: Bay of Dead Pigs
-  type: split
-  year: 2013
-  with:
-  - AIRHOCKEY
-  cover:
-    url: https://f4.bcbits.com/img/a3798079850_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://woundedkneerock.bandcamp.com/album/bay-of-dead-pigs-ep-split-w-airhockey
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 977123314
-      track: 2799488327
-  source: https://woundedkneerock.bandcamp.com/album/bay-of-dead-pigs-ep-split-w-airhockey
-  with_links:
-  - name: AIRHOCKEY
     slug: null
 - title: Split
   type: split
@@ -133,6 +133,26 @@ releases:
     slug: null
   - name: DUCK LITTLE BROTHER DUCK
     slug: null
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Gillian Carter
+  - Messes
+  - CityCop
+  cover:
+    url: https://i.discogs.com/xbhF1HrSmGEU_Fwe7y8lSLRzRejYyV6ExsYtEfTqO88/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NjQy/OTEtMTQ4NTk4NzMz/Mi00MTc1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/9764291-Gillian-Carter-Wounded-Knee-9-Messes-CityCop-4-Way-Split
+  with_links:
+  - name: Gillian Carter
+    slug: gillian-carter
+  - name: Messes
+    slug: null
+  - name: CityCop
+    slug: citycop
 live:
 - title: Wounded Knee (FULL SET, SPLIT RELEASE) @ Two Devils Vape Shoppe
   url: https://www.youtube.com/watch?v=WYGI2m1Qd9o

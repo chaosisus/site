@@ -51,6 +51,22 @@ releases:
       track: 869808984
   source: https://aperturesummonstoyomi.bandcamp.com/album/prologue
   with_links: []
+- title: Enough Is Enough
+  type: split
+  year: 2010
+  with:
+  - Aperture
+  cover: null
+  listen:
+    url: https://aperturesummonstoyomi.bandcamp.com/album/enough-is-enough
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1570680278
+  source: https://aperturesummonstoyomi.bandcamp.com/album/enough-is-enough
+  with_links:
+  - name: Aperture
+    slug: aperture
 live: []
 members:
 - name: Slater Clampitt

@@ -56,6 +56,37 @@ releases:
   with_links:
   - name: the bride of changes
     slug: the-bride-of-changes
+- title: Connections Part 2 (A Sixway Split Record)
+  type: split
+  year: 2010
+  with:
+  - Suis La Lune
+  - The Saddest Landscape
+  - Captain, Your Ship Is Sinking
+  - Kias Fansuri
+  - Adorno
+  cover:
+    url: https://coverartarchive.org/release/004e05f1-7f6b-4e5c-ac66-73f0e0c370f6/43619771715-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nICjzig6fkpOAUlwY8E-DYKpXMb7OfnnM
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nICjzig6fkpOAUlwY8E-DYKpXMb7OfnnM
+  source: https://musicbrainz.org/release-group/2cb33d06-de1b-4743-9f82-1325b43fa33d
+  with_links:
+  - name: Suis La Lune
+    slug: suis-la-lune
+  - name: The Saddest Landscape
+    slug: null
+  - name: Captain, Your Ship Is Sinking
+    slug: captain-your-ship-is-sinking
+  - name: Kias Fansuri
+    slug: kias-fansuri
+  - name: Adorno
+    slug: null
 live: []
 members:
 - name: Guillaume

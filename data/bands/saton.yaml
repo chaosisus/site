@@ -69,6 +69,26 @@ releases:
       track: 1323029757
   source: https://yoyodynerecords.bandcamp.com/album/sat-n-niin
   with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Vientre
+  cover:
+    url: https://f4.bcbits.com/img/a4067815182_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vvientre.bandcamp.com/album/split-w-sat-n
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3858707513
+      track: 1323459932
+  source: https://vvientre.bandcamp.com/album/split-w-sat-n
+  with_links:
+  - name: Vientre
+    slug: vientre
 - title: A la espera del momento
   type: lp
   year: 2023

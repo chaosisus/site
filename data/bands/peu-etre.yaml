@@ -54,6 +54,25 @@ releases:
   with_links:
   - name: Robot-Monster
     slug: null
+- title: Friendly Split Corporation
+  type: split
+  year: 1995
+  with:
+  - Anomie
+  cover:
+    url: https://coverartarchive.org/release/842db4e4-edc4-474b-a75c-bef96ae096cb/43696617514-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=-kiWrXUwQ-g
+    platform: youtube
+    embed:
+      type: youtube
+      video: -kiWrXUwQ-g
+  source: https://musicbrainz.org/release-group/25f3733c-d66e-4cd4-96c8-37a63e73457d
+  with_links:
+  - name: Anomie
+    slug: anomie
 - title: Peu Être
   type: ep
   year: 1995

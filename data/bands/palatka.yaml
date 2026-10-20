@@ -37,6 +37,26 @@ links:
 releases:
 - title: Split
   type: split
+  year: 1996
+  with:
+  - The End of the Century Party
+  cover:
+    url: https://f4.bcbits.com/img/a0417783191_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theendofthecenturyparty.bandcamp.com/album/split-7-w-palatka
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1103243151
+      track: 3785133380
+  source: https://theendofthecenturyparty.bandcamp.com/album/split-7-w-palatka
+  with_links:
+  - name: The End of the Century Party
+    slug: the-end-of-the-century-party
+- title: Split
+  type: split
   year: 1997
   with:
   - AssholeParade

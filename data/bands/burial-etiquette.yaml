@@ -92,6 +92,38 @@ releases:
   with_links:
   - name: Coma Regalia
     slug: coma-regalia
+- title: Cube
+  type: split
+  year: 2022
+  with:
+  - Eyelet
+  - Hawak
+  - Joliette
+  - Elle
+  - Our Future Is an Absolute Shadow
+  cover:
+    url: https://f4.bcbits.com/img/a3844959718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eyelet.bandcamp.com/album/cube-a-6-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3775325181
+      track: 3355324347
+  source: https://eyelet.bandcamp.com/album/cube-a-6-way-split
+  with_links:
+  - name: Eyelet
+    slug: eyelet
+  - name: Hawak
+    slug: hawak
+  - name: Joliette
+    slug: joliette
+  - name: Elle
+    slug: elle
+  - name: Our Future Is an Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
 - title: Post Marked Stamps
   type: ep
   year: 2022
@@ -109,6 +141,26 @@ releases:
       track: 2938012797
   source: https://burialetiquette.bandcamp.com/album/post-marked-stamps
   with_links: []
+- title: a tale of two cities
+  type: split
+  year: 2023
+  with:
+  - onewaymirror
+  cover:
+    url: https://f4.bcbits.com/img/a0932496972_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://onewaymirror.bandcamp.com/album/a-tale-of-two-cities-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 785216908
+      track: 761690500
+  source: https://onewaymirror.bandcamp.com/album/a-tale-of-two-cities-split
+  with_links:
+  - name: onewaymirror
+    slug: onewaymirror
 - title: A Tale Of Two Cities / onewaymirror
   type: ep
   year: 2023

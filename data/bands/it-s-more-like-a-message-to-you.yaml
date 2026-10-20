@@ -55,6 +55,25 @@ releases:
   with_links:
   - name: Aspergers
     slug: aspergers
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Aspergers
+  cover:
+    url: https://i.discogs.com/Bg3hXepPyNcW0flmVBsVSBvT3lyFGCmHvmfnJl0pGHE/rs:fit/g:sm/q:90/h:600/w:409/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NTcx/NTgtMTQwNDYzNDQx/MS01NTk5LmpwZWc.jpeg
+    width: 409
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=VFoKovQW2y0
+    platform: youtube
+    embed:
+      type: youtube
+      video: VFoKovQW2y0
+  source: https://www.discogs.com/release/5857158-Aspergers-Its-More-Like-A-Message-To-You-Aspergers-Its-More-Like-A-Message-To-You
+  with_links:
+  - name: Aspergers
+    slug: aspergers
 live: []
 members:
 - name: Володя

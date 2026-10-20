@@ -35,6 +35,32 @@ links: []
 releases:
 - title: Split
   type: split
+  year: 2011
+  with:
+  - Todos Caerán
+  - Lizards Have Personalities
+  - Silencio Ahora Silencio
+  cover:
+    url: https://f4.bcbits.com/img/a0215463169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todoscaeran.bandcamp.com/album/lizards-have-personalities-silencio-ahora-silencio-todos-caer-n-book-of-caverns-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 948679664
+      track: 2502603933
+  source: https://todoscaeran.bandcamp.com/album/lizards-have-personalities-silencio-ahora-silencio-todos-caer-n-book-of-caverns-4-way-split
+  with_links:
+  - name: Todos Caerán
+    slug: todos-caeran
+  - name: Lizards Have Personalities
+    slug: null
+  - name: Silencio Ahora Silencio
+    slug: silencio-ahora-silencio
+- title: Split
+  type: split
   year: 2013
   with:
   - Coma Regalia

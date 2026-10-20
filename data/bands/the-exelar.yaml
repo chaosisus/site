@@ -28,6 +28,20 @@ photo:
   credit: Last.fm
 links: []
 releases:
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - With Love
+  cover:
+    url: https://i.discogs.com/HC6zHahvMChxELQKUQNP_DYAZVEq6m2kvJMQlIcc8nU/rs:fit/g:sm/q:90/h:150/w:163/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjEw/NTktMTM1NzgxMjAw/OC0xMjQyLmpwZWc.jpeg
+    width: 163
+    height: 150
+  listen: null
+  source: https://www.discogs.com/release/2221059-The-Exelar-With-Love-The-Exelar-With-Love
+  with_links:
+  - name: With Love
+    slug: with-love
 - title: Witness Relocation Program
   type: lp
   year: 2004

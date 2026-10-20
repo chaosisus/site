@@ -94,6 +94,44 @@ releases:
       track: 1506358438
   source: https://nidofisicos.bandcamp.com/album/muchas-formas-de-decir-casa-remaster
   with_links: []
+- title: ronda 8 cantos
+  type: split
+  year: 2025
+  with:
+  - Nunca pasa nada
+  - Cielöscuro
+  - Emily!Brontë
+  - Escara
+  - Malenia
+  - Impulso Feral
+  - Kattleya
+  cover:
+    url: https://f4.bcbits.com/img/a4157596749_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1057128619
+      track: 309791179
+  source: https://mcdla.bandcamp.com/album/8-way-split-ronda-8-cantos
+  with_links:
+  - name: Nunca pasa nada
+    slug: nunca-pasa-nada
+  - name: Cielöscuro
+    slug: cieloscuro
+  - name: Emily!Brontë
+    slug: emily-bronte
+  - name: Escara
+    slug: escara
+  - name: Malenia
+    slug: malenia
+  - name: Impulso Feral
+    slug: impulso-feral
+  - name: Kattleya
+    slug: kattleya
 - title: s/t
   type: lp
   year: 2025

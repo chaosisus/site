@@ -47,6 +47,34 @@ releases:
       track: 3839331456
   source: https://peythos.bandcamp.com/album/pathos-e-p
   with_links: []
+- title: Consonance
+  type: split
+  year: 2013
+  with:
+  - Sjanse
+  - Blue Friend
+  - Virginia On Duty
+  cover:
+    url: https://i.discogs.com/iQHyDbOCum95Kx2LrS15BkCr83Nn_YI39Fo7NzsCTTM/rs:fit/g:sm/q:90/h:541/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDM2/NzUtMTQ2MTcwODU4/Ni04NDkzLmpwZWc.jpeg
+    width: 336
+    height: 541
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=-IEBJT496O4,-Y4wTmCoKBI
+    platform: youtube
+    embed:
+      type: youtube
+      video: -IEBJT496O4
+      videos:
+      - -IEBJT496O4
+      - -Y4wTmCoKBI
+  source: https://www.discogs.com/release/8443675-Blue-Friend-Pathos-7-Sjanse-Virginia-On-Duty-Consonance
+  with_links:
+  - name: Sjanse
+    slug: sjanse
+  - name: Blue Friend
+    slug: blue-friend
+  - name: Virginia On Duty
+    slug: virginia-on-duty
 live: []
 members: []
 connected:

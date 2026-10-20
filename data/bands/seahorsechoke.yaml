@@ -69,6 +69,30 @@ releases:
       track: 1445542818
   source: https://seahorsechoke.bandcamp.com/album/split
   with_links: []
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - journal
+  cover:
+    url: https://coverartarchive.org/release/0cd405c7-1dda-4b96-958c-a276b4f8c4e3/39048939538-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=cOmqaCNEkS8,shwDx0n26i4,xCI483RiBzU,JcFoD2srjPc
+    platform: youtube
+    embed:
+      type: youtube
+      video: cOmqaCNEkS8
+      videos:
+      - cOmqaCNEkS8
+      - shwDx0n26i4
+      - xCI483RiBzU
+      - JcFoD2srjPc
+  source: https://musicbrainz.org/release-group/b928a2b7-4c8b-4e7b-bc18-1686852b676c
+  with_links:
+  - name: journal
+    slug: journal
 live:
 - title: Seahorsechoke opening for vs self in phx 9/15/23
   url: https://www.youtube.com/watch?v=AR8c6TvACn4

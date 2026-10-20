@@ -115,6 +115,32 @@ releases:
       track: 2440238387
   source: https://voiceoftheunheard.bandcamp.com/album/votu063-uusi-vuosi
   with_links: []
+- title: 4-way split 2
+  type: split
+  year: 2023
+  with:
+  - Letterbombs
+  - Hetta
+  - Apostles of Eris
+  cover:
+    url: https://f4.bcbits.com/img/a0306111368_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterbombs.bandcamp.com/album/4-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3829489971
+      track: 2716101656
+  source: https://letterbombs.bandcamp.com/album/4-way-split-2
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Hetta
+    slug: hetta
+  - name: Apostles of Eris
+    slug: apostles-of-eris
 - title: Split
   type: split
   year: 2023

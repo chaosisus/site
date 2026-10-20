@@ -52,6 +52,37 @@ releases:
       track: 665556573
   source: https://gasupyrhearse.bandcamp.com/album/a-banner-year-for-the-sum-of-our-losses-ep
   with_links: []
+- title: Sordid States Volume One
+  type: split
+  year: 2013
+  with:
+  - Coma Regalia
+  - Anodes
+  - Dessa Sons
+  - Acidic Tree
+  - The Story Changes
+  cover:
+    url: https://f4.bcbits.com/img/a0344310032_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gasupyrhearse.bandcamp.com/album/sordid-states-volume-one
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 453153485
+  source: https://gasupyrhearse.bandcamp.com/album/sordid-states-volume-one
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Anodes
+    slug: anodes
+  - name: Dessa Sons
+    slug: null
+  - name: Acidic Tree
+    slug: null
+  - name: The Story Changes
+    slug: null
 - title: Split
   type: split
   year: 2013
@@ -91,37 +122,6 @@ releases:
   with_links:
   - name: Fire Academy
     slug: fire-academy
-- title: Sordid States Volume One
-  type: split
-  year: 2013
-  with:
-  - Coma Regalia
-  - Anodes
-  - Dessa Sons
-  - Acidic Tree
-  - The Story Changes
-  cover:
-    url: https://f4.bcbits.com/img/a0344310032_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://gasupyrhearse.bandcamp.com/album/sordid-states-volume-one
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 453153485
-  source: https://gasupyrhearse.bandcamp.com/album/sordid-states-volume-one
-  with_links:
-  - name: Coma Regalia
-    slug: coma-regalia
-  - name: Anodes
-    slug: anodes
-  - name: Dessa Sons
-    slug: null
-  - name: Acidic Tree
-    slug: null
-  - name: The Story Changes
-    slug: null
 - title: Split
   type: split
   year: 2015
@@ -142,6 +142,26 @@ releases:
   with_links:
   - name: Iwakura
     slug: null
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Untold Want
+  cover:
+    url: https://f4.bcbits.com/img/a1971668199_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://untoldwant.bandcamp.com/album/split-with-gas-up-yr-hearse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1227249832
+      track: 2810338602
+  source: https://untoldwant.bandcamp.com/album/split-with-gas-up-yr-hearse
+  with_links:
+  - name: Untold Want
+    slug: untold-want
 live:
 - title: Gas Up Yr Hearse @ Wayne Manor, KZOO, MI 7/13/13
   url: https://www.youtube.com/watch?v=vFQOq63vlsI

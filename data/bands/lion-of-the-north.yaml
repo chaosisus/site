@@ -83,6 +83,29 @@ releases:
   with_links:
   - name: Mans
     slug: mans
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Antilles
+  - Mans
+  cover:
+    url: https://f4.bcbits.com/img/a1942038920_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kidsistereverything.bandcamp.com/album/mans-lion-of-the-north-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3253329264
+      track: 2426402618
+  source: https://kidsistereverything.bandcamp.com/album/mans-lion-of-the-north-split
+  with_links:
+  - name: Antilles
+    slug: antilles
+  - name: Mans
+    slug: mans
 live: []
 members:
 - name: Harrison Hickok

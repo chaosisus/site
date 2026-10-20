@@ -68,6 +68,31 @@ releases:
       track: 3412386029
   source: https://aperturesummonstoyomi.bandcamp.com/album/epilogue
   with_links: []
+- title: Hydra
+  type: split
+  year: 2014
+  with:
+  - Il Mare di Ross
+  - Riten
+  cover:
+    url: https://f4.bcbits.com/img/a3698158489_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=CkSvyQK7biA,zJUuTtL6Kus
+    platform: youtube
+    embed:
+      type: youtube
+      video: CkSvyQK7biA
+      videos:
+      - CkSvyQK7biA
+      - zJUuTtL6Kus
+  source: https://www.discogs.com/release/6531234-Aperture-5-Il-Mare-di-Ross-Riten-Hydra
+  with_links:
+  - name: Il Mare di Ross
+    slug: il-mare-di-ross
+  - name: Riten
+    slug: null
 live: []
 members:
 - name: Dylan

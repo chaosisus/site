@@ -82,6 +82,29 @@ releases:
       track: 2645800032
   source: https://warrenofohms.bandcamp.com/album/threatening-costume
   with_links: []
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Apostles Of Eris
+  - Encarsia
+  cover:
+    url: https://f4.bcbits.com/img/a2893823970_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://apostlesoferis.bandcamp.com/album/encarsia-apostles-of-eris-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4172508267
+      track: 3644725621
+  source: https://apostlesoferis.bandcamp.com/album/encarsia-apostles-of-eris-split
+  with_links:
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
+  - name: Encarsia
+    slug: null
 - title: Alone/Together
   type: split
   year: 2023

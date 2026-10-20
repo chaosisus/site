@@ -110,6 +110,25 @@ releases:
       track: 4029598507
   source: https://bokanovsky.bandcamp.com/album/we-stumble
   with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Lakmé
+  cover:
+    url: https://i.discogs.com/1_lBH9QhZxOUPkmUddNiSCDUnwCzTvmVOxHEKfeGv1Q/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTA4/ODctMTI3NDgwMDU1/MC5qcGVn.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=jJNEiPMn0NU
+    platform: youtube
+    embed:
+      type: youtube
+      video: jJNEiPMn0NU
+  source: https://www.discogs.com/release/2290887-Bökanövsky-Lakmé-Bökanövsky-Lakmé
+  with_links:
+  - name: Lakmé
+    slug: lakme
 live:
 - title: BÖKANÖVSKY - LAST SHOW EVER - Toulon @ L'hélice
   url: https://www.youtube.com/watch?v=5CBWyRoqdtE

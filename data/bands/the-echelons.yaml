@@ -42,9 +42,9 @@ releases:
   year: 2016
   with: []
   cover:
-    url: https://f4.bcbits.com/img/a0545446269_10.jpg
-    width: 1200
-    height: 1200
+    url: https://i.discogs.com/Rr8QtdWBUzIXvSu571AL60_sGO7WKqkh6HVep2lPCVU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NjY0/NjQtMTQ3ODEyNjE4/NC0zNjk0LmpwZWc.jpeg
+    width: 600
+    height: 600
   listen:
     url: https://www.youtube.com/watch?v=HSABBmWJOw8
     platform: youtube
@@ -52,6 +52,22 @@ releases:
       type: youtube
       video: HSABBmWJOw8
   source: https://www.discogs.com/master/1055504-Unable-To-Fully-Embrace-This-Happiness-2-Songs
+  with_links: []
+- title: 7 Songs
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://i.discogs.com/gTMH2SLnOS2tEkxmHpoGnurixwIZbqhzIV_lvlKA3uM/rs:fit/g:sm/q:90/h:600/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMjAw/MjMtMTQ1OTk4Njk2/Mi05ODMyLmpwZWc.jpeg
+    width: 448
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=3l5movnW4j4
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3l5movnW4j4
+  source: https://www.discogs.com/master/983586-Unable-To-Fully-Embrace-This-Happiness-7-Songs
   with_links: []
 - title: Enjoy Life to This
   type: split
@@ -82,28 +98,6 @@ releases:
     slug: fei-lung
   - name: Eva Ras
     slug: eva-ras
-- title: Split
-  type: split
-  year: 2016
-  with:
-  - Pepi Rössler
-  - Lora
-  cover:
-    url: https://coverartarchive.org/release/c7530c35-85ed-4a9e-a031-00438cc09a0e/45472233040-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=_c65E6oz3vk
-    platform: youtube
-    embed:
-      type: youtube
-      video: _c65E6oz3vk
-  source: https://www.discogs.com/release/8311129-Pepi-Rössler-Lora-Unable-To-Fully-Embrace-This-Happiness-3-way-Split
-  with_links:
-  - name: Pepi Rössler
-    slug: pepi-rossler
-  - name: Lora
-    slug: lora
 - title: Split
   type: split
   year: 2016

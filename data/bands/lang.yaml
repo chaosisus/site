@@ -66,6 +66,26 @@ releases:
       track: 1621740994
   source: https://dogknightsproductions.bandcamp.com/album/dk146-lang-there-is-no-reply-but-sweet-wind-blew-lp
   with_links: []
+- title: Dolor / 遠来
+  type: split
+  year: 2021
+  with:
+  - Boneflower
+  cover:
+    url: https://f4.bcbits.com/img/a1406175104_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boneflower.bandcamp.com/album/dolor
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2879888335
+      track: 2924557259
+  source: https://boneflower.bandcamp.com/album/dolor
+  with_links:
+  - name: Boneflower
+    slug: boneflower
 - title: L
   type: split
   year: 2021
