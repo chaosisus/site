@@ -5,6 +5,8 @@ aka:
 genres:
 - screamo
 tags:
+- emo
+- post-hardcore
 - crust
 country: Germany
 country_code: DE
@@ -50,9 +52,42 @@ releases:
       track: 2607848543
   source: https://tombtreetapes.bandcamp.com/album/cold-haven
   with_links: []
+- title: HAVEN
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2553637098_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jota-band.bandcamp.com/album/haven
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2217489312
+      track: 1578527352
+  source: https://jota-band.bandcamp.com/album/haven
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Ya Bunayya
+  cover:
+    url: https://i.discogs.com/vDBESfgMxtOdhZa0bXQNYuHS6bO9Qmpv5z1Ol7mmAzk/rs:fit/g:sm/q:90/h:442/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzIx/NDc4LTE3NjM3MzA5/NzEtMjIwMC5qcGVn.jpeg
+    width: 600
+    height: 442
+  listen: null
+  source: https://www.discogs.com/release/35721478-Ya-Bunayya-Jota-32-Split-2025
+  with_links:
+  - name: Ya Bunayya
+    slug: null
 live: []
 members: []
 connected: []
 sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15938961-Jota-32
 - label: Bandcamp
   url: https://jota-band.bandcamp.com

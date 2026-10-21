@@ -15,12 +15,11 @@ region: New York
 geo:
   lat: 40.7143
   lon: -74.006
-formed: 2015
+formed: 2013
 formed_basis: first_release
 ended: null
-status: inactive
-status_basis: last_release
-status_note: 'latest record: Meditations In Affinity: Cultivation (2019)'
+status: active
+status_basis: source
 periods: null
 description: People's Temple Project is a screamo band from New York City, New York.
 description_source:
@@ -36,6 +35,34 @@ links:
 - label: bandcamp
   url: https://peoplestempleproject.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0471236829_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://peoplestempleproject.bandcamp.com/album/demo-2013
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3176747361
+      track: 986290623
+  source: https://peoplestempleproject.bandcamp.com/album/demo-2013
+  with_links: []
+- title: Demo 2
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://i.discogs.com/HjZAJv_ypENTipWwBzSEqeHeyMEl5EWL4k1VD22Bekg/rs:fit/g:sm/q:90/h:367/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzM0/OTItMTY4NDAyMDc4/Ny0zNzEzLmpwZWc.jpeg
+    width: 380
+    height: 367
+  listen: null
+  source: https://www.discogs.com/release/6173492-Peoples-Temple-Project-Demo-2
+  with_links: []
 - title: Split
   type: split
   year: 2015
@@ -56,25 +83,23 @@ releases:
   with_links:
   - name: MRTEX
     slug: mrtex
-- title: Tour Split
+- title: Tour Demo
   type: split
   year: 2016
   with:
   - Sleeper Wave
   cover:
-    url: https://i.discogs.com/rqNPGNR-UWe0ZjZUJIuRr5oMEufqM6mIQL4ZD0nGEvM/rs:fit/g:sm/q:90/h:410/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NTY0/MTgtMTYwMDAyMDAy/OC0xMjQ5LmpwZWc.jpeg
-    width: 600
-    height: 410
+    url: https://f4.bcbits.com/img/a1702242850_10.jpg
+    width: 1200
+    height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=8R9lY0ZjCZo,tLa2PtVS-kA
-    platform: youtube
+    url: https://peoplestempleproject.bandcamp.com/album/tour-demo-split-w-sleeper-wave
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 8R9lY0ZjCZo
-      videos:
-      - 8R9lY0ZjCZo
-      - tLa2PtVS-kA
-  source: https://www.discogs.com/release/9956418-Peoples-Temple-Project-Sleeper-Wave-Tour-Split
+      type: bandcamp
+      album: 759504583
+      track: 255217055
+  source: https://peoplestempleproject.bandcamp.com/album/tour-demo-split-w-sleeper-wave
   with_links:
   - name: Sleeper Wave
     slug: sleeper-wave

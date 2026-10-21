@@ -3,9 +3,10 @@ slug: heisse
 aka:
 - HEISSE
 - Heiße
+- WEAK
+- weak.
 genres:
 - screamo
-- emoviolence
 tags: []
 country: Canada
 country_code: CA
@@ -14,17 +15,17 @@ region: Nova Scotia
 geo:
   lat: 44.6427
   lon: -63.5769
-formed: 2015
+formed: 2014
 formed_basis: first_release
 ended: null
 status: inactive
 status_basis: last_release
 status_note: 'latest record: Split (2016)'
 periods: null
-description: Formerly known as weak. A screamo band from Halifax, Nova Scotia.
+description: Now known as heiße. A screamo band from Halifax, Nova Scotia.
 description_source:
   label: Last.fm
-  url: https://www.last.fm/music/hei%C3%9Fe/+wiki
+  url: https://www.last.fm/music/weak./+wiki
 photo:
   url: https://f4.bcbits.com/img/0008432981_10.jpg
   width: 750
@@ -35,6 +36,23 @@ links:
 - label: bandcamp
   url: https://heissescreamrockers.bandcamp.com
 releases:
+- title: weak.
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1219086095_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://funeralsounds.bandcamp.com/album/weak
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 136521005
+      track: 3917718650
+  source: https://funeralsounds.bandcamp.com/album/weak
+  with_links: []
 - title: leverage of decomposition
   type: ep
   year: 2015
@@ -73,14 +91,39 @@ releases:
   - name: Kuronuma
     slug: kuronuma
 live: []
-members: []
+members:
+- name: Alex Moore
+  id: discogs:6647032
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: FRAIL HANDS
+    slug: frail-hands
+  - name: NEW RUINS
+    slug: new-ruins
+  - name: Grief
+    slug: null
+  - name: Glint
+    slug: null
+  - name: One Track Mind
+    slug: null
+  - name: heavenscoldhands
+    slug: null
 connected:
+- name: NEW RUINS
+  slug: new-ruins
+  via:
+  - Alex Moore
 - name: FRAIL HANDS
   slug: frail-hands
   via:
   - Alex Moore
 sources:
 - label: Last.fm
-  url: https://www.last.fm/music/hei%C3%9Fe
+  url: https://www.last.fm/music/weak.
+- label: Discogs
+  url: https://www.discogs.com/artist/4671518-Heiße
 - label: Bandcamp
   url: https://heissescreamrockers.bandcamp.com
