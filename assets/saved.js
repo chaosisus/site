@@ -190,6 +190,13 @@
     requestAnimationFrame(() => { syncing = false; syncButtons(); });
   }).observe(document.body, { childList: true, subtree: true });
   if (list) list.addEventListener('filtered', render);
+  const savedCount = document.querySelector('.view [data-view="saved"] .saved-n');
+  const countSaved = () => {
+    if (!savedCount) return;
+    savedCount.textContent = String(entries.length);
+    savedCount.hidden = !entries.length;
+  };
+  document.addEventListener('saved:change', countSaved);
   syncButtons();
   document.dispatchEvent(new Event('saved:change'));
 })();

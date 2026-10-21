@@ -13,6 +13,7 @@
   const topReset = filters && filters.querySelector(".reset");
   const empty = document.getElementById("empty");
   const count = document.getElementById("result-count");
+  const visibleCount = document.getElementById("results-count");
   const pills = [...document.querySelectorAll(".pill[data-filter]")];
   const sorts = [...document.querySelectorAll(".pill[data-sort]")];
   const head = list.querySelector(".list-head");
@@ -371,6 +372,7 @@
     moreResults.textContent = `show all ${placed} matches`;
     if (fittedFor !== state.country) { fittedFor = state.country; fitCountries(); }
     count.textContent = shown === 1 ? "1 band" : `${shown} bands`;
+    if (visibleCount) visibleCount.textContent = shown === 1 ? "1 band" : `${shown.toLocaleString("en-US")} bands`;
     const next = new URLSearchParams(location.search);
     for (const key of keys) {
       if (state[key]) next.set(key, state[key]);
@@ -434,7 +436,7 @@
     });
   }
 
-  const viewButtons = document.querySelectorAll(".view button");
+  const viewButtons = document.querySelectorAll(".view button[data-view]");
   function setView(view) {
     root.dataset.view = view;
     viewButtons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
@@ -530,6 +532,15 @@
     if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     open(link.href, true);
+  });
+  const randomButton = document.querySelector("#results-row .random");
+  if (randomButton) randomButton.addEventListener("click", async () => {
+    const rows = visible();
+    if (!rows.length) return;
+    opener = rows[Math.floor(Math.random() * rows.length)];
+    const slug = new URL(opener.href).pathname.split("/").filter(Boolean).pop();
+    await open(opener.href, true);
+    if (window.screamoPlayer) window.screamoPlayer.play(slug);
   });
   prevButton.addEventListener("click", () => step(-1));
   nextButton.addEventListener("click", () => step(1));

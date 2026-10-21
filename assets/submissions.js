@@ -234,6 +234,8 @@
   button.className = 'add-link';
   button.textContent = 'add band';
   button.addEventListener('click', () => window.catalogue.show(new URL('#add-band', location.href).href, () => addForm()));
+  const acts = document.querySelector('#results-row .results-acts');
+  if (acts) { acts.append(button); return; }
   const row = document.createElement('div');
   row.className = 'add-row';
   row.append(button);

@@ -58,6 +58,12 @@
   </section>
   {{- end }}
   <p class="vh" id="result-count" aria-live="polite"></p>
+  {{- if $bands }}
+  <div class="add-row" id="results-row">
+    <span class="results-count" id="results-count" aria-hidden="true"></span>
+    <span class="results-acts"><button class="add-link random" type="button" title="open a random band from what is shown">random</button></span>
+  </div>
+  {{- end }}
   <div class="bands" id="bands" data-index="{{ "search.json" | relURL }}">
     <div class="list-head" aria-hidden="true"><span></span><span>band</span><span>from</span><span>years</span><span>status</span></div>
     {{- range $bands }}{{ partial "band-item.html" . }}{{ end }}
