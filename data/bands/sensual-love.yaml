@@ -93,7 +93,17 @@ releases:
   source: https://www.discogs.com/release/2822400-Sensual-Love-Within-Dirty-Places
   with_links: []
 live: []
-members: []
+members:
+- name: Krise
+  id: discogs:1928910
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Anarchophobia
+    slug: null
 connected: []
 sources:
 - label: Last.fm

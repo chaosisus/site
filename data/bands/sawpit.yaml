@@ -100,8 +100,61 @@ releases:
   - name: Former Members Of Alfonsín
     slug: null
 live: []
-members: []
-connected: []
+members:
+- name: Takashi Araki
+  id: discogs:418270
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Off-end
+    slug: null
+- name: Shinsuke Takaki
+  id: discogs:8054449
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Yuka Yoshimura
+  id: discogs:817549
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: OOIOO
+    slug: null
+  - name: DMBQ
+    slug: null
+  - name: Metalchicks
+    slug: null
+  - name: Hydro-Guru
+    slug: null
+  - name: Badge 714
+    slug: null
+  - name: Mensu
+    slug: null
+- name: Daichi Takasugi
+  id: discogs:1322578
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Envy
+    slug: envy
+  - name: Not Enough
+    slug: null
+  - name: Beyonds
+    slug: null
+connected:
+- name: Envy
+  slug: envy
+  via:
+  - Daichi Takasugi
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Sawpit

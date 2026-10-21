@@ -65,7 +65,25 @@ releases:
   source: https://www.discogs.com/release/5904231-Another-Sevenfold-Another-Sevenfold
   with_links: []
 live: []
-members: []
+members:
+- name: Joseph Matthew
+  id: discogs:12252892
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: William Daniel
+  id: discogs:12252895
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: James Daniel
+  id: discogs:12252898
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

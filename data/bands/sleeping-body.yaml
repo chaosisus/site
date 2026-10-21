@@ -66,7 +66,43 @@ releases:
   source: https://www.youtube.com/watch?v=djiq17akiRI
   with_links: []
 live: []
-members: []
+members:
+- name: Carl Hollowell
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Jeff Hunt
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jeff Leeper
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Chad Percy
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Justin Wood
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

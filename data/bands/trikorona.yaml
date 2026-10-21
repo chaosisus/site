@@ -158,8 +158,129 @@ releases:
   listen: null
   source: https://www.discogs.com/release/27760755-Trikorona-様々な困惑-Various-Embarassements
   with_links: []
-live: []
-members: []
+live:
+- title: TRIKORONA (live at Urayasu 2026)
+  url: https://www.youtube.com/watch?v=OirBZrZvuv4
+  channel: 魔王(酔いどれ)
+  kind: full_set
+  year: 2026
+  seconds: 964
+  views: 273
+  embed:
+    type: youtube
+    video: OirBZrZvuv4
+- title: '[OST] TRIKORONA - APRIL 26, 2025'
+  url: https://www.youtube.com/watch?v=wdOdke4GOVY
+  channel: Okinawa Snuff Tapes
+  kind: full_set
+  year: 2025
+  seconds: 1525
+  views: 408
+  embed:
+    type: youtube
+    video: wdOdke4GOVY
+- title: Trikorona - [ 孔 鴉 ] at Revolver Taipei 13th Jul 2019 (Full Set)
+  url: https://www.youtube.com/watch?v=XlfME4mXy1k
+  channel: vhsliverecord
+  kind: full_set
+  year: 2019
+  seconds: 1609
+  views: 397
+  embed:
+    type: youtube
+    video: XlfME4mXy1k
+- title: Trikorona 2023-02-25 El Puente
+  url: https://www.youtube.com/watch?v=mt9GVMRNJ7A
+  channel: kingbean28
+  kind: full_set
+  year: 2023
+  seconds: 1393
+  views: 97
+  embed:
+    type: youtube
+    video: mt9GVMRNJ7A
+- title: Trikorona 2023-04-29 Morgana
+  url: https://www.youtube.com/watch?v=LUYjYCAU4g8
+  channel: kingbean28
+  kind: full_set
+  year: 2023
+  seconds: 1498
+  views: 39
+  embed:
+    type: youtube
+    video: LUYjYCAU4g8
+- title: Trikorona 2023-04-23 El Puente
+  url: https://www.youtube.com/watch?v=M_pBV_Hlgg8
+  channel: kingbean28
+  kind: full_set
+  year: 2023
+  seconds: 1598
+  views: 34
+  embed:
+    type: youtube
+    video: M_pBV_Hlgg8
+members:
+- name: Koyama
+  id: discogs:2718184
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Monma
+  id: discogs:2866270
+  status: current
+  roles:
+  - bass
+  - noise
+  years: null
+  also: []
+- name: Yoichi Hattori
+  id: discogs:4724328
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Snatcher
+    slug: null
+  - name: Spy Master
+    slug: null
+  - name: Shit & The Midnight Mexican Highway
+    slug: null
+- name: Takuya Koreeda
+  id: discogs:6188104
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Coffins
+    slug: null
+  - name: Curtainrail
+    slug: null
+  - name: Lorimop
+    slug: null
+  - name: Unconscious Disharmonic Malfunction
+    slug: null
+  - name: Mortify
+    slug: null
+- name: Naoki Nomoto
+  id: discogs:3537560
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Sine
+    slug: null
+  - name: Unconscious Disharmonic Malfunction
+    slug: null
+  - name: TCS
+    slug: null
+  - name: Plugdead
+    slug: null
 connected: []
 sources:
 - label: Last.fm

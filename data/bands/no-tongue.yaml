@@ -69,21 +69,7 @@ releases:
   source: https://notongue.bandcamp.com/album/body-mind
   with_links: []
 live: []
-members:
-- name: Andrew Yeung
-  id: discogs:4623642
-  status: current
-  roles:
-  - guitar
-  - vocals
-  years: null
-  also:
-  - name: Matsuri
-    slug: matsuri
-  - name: Moldar
-    slug: moldar
-  - name: Ten Thousand Leagues
-    slug: null
+members: []
 connected:
 - name: Matsuri
   slug: matsuri

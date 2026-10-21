@@ -162,8 +162,102 @@ releases:
       video: WUFXP49g4CA
   source: https://www.discogs.com/release/1523212-Sutek-Conspiracy-Sutek-Conspiracy
   with_links: []
-live: []
-members: []
+live:
+- title: The Sutek Conspiracy live in Todd's basement [November 13, 1999]
+  url: https://www.youtube.com/watch?v=DaFXfnVNTDk
+  channel: Dave Hofer
+  kind: full_set
+  year: 1999
+  seconds: 1055
+  views: 104
+  embed: null
+- title: The Sutek Conspiracy live in Todd's basement [August 12, 2000]
+  url: https://www.youtube.com/watch?v=rcUbpUKaVWI
+  channel: Dave Hofer
+  kind: full_set
+  year: 2000
+  seconds: 1175
+  views: 159
+  embed: null
+- title: The Sutek Conspiracy live in Todd's basement [c.2000]
+  url: https://www.youtube.com/watch?v=FWT4C4qJtTM
+  channel: Dave Hofer
+  kind: full_set
+  year: 2000
+  seconds: 1141
+  views: 131
+  embed: null
+members:
+- name: Jeremy Armstrong
+  id: discogs:738134
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: End Me
+    slug: null
+  - name: Bo Knows
+    slug: null
+  - name: Ignorant Eyes
+    slug: null
+  - name: Totally Ridiculous
+    slug: null
+  - name: Young Chargers
+    slug: null
+  - name: Aging
+    slug: null
+  - name: Mental Fitness
+    slug: null
+- name: Leila Rauf
+  id: discogs:1225521
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Bastard Noise
+    slug: null
+  - name: Amber Asylum
+    slug: null
+  - name: Valkyrie
+    slug: null
+  - name: Hammers Of Misfortune
+    slug: null
+  - name: Novice Brown
+    slug: null
+  - name: Memento Mori
+    slug: null
+  - name: Saros
+    slug: null
+  - name: Vastum
+    slug: null
+  - name: Ionophore
+    slug: null
+  - name: Cardinal Wyrm
+    slug: null
+  - name: Fyrhtu
+    slug: null
+- name: Alex Bond
+  id: discogs:3952912
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Brazil
+    slug: null
+  - name: The Dream Is Dead
+    slug: null
+  - name: Horsewhip
+    slug: null
+- name: Joe
+  id: discogs:1105628
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

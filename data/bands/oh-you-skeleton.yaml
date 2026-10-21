@@ -69,7 +69,42 @@ releases:
   source: https://www.discogs.com/release/35532670-Oh-You-Skeleton-Oh-You-Skeleton
   with_links: []
 live: []
-members: []
+members:
+- name: Justin
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: 2002–2003
+  also: []
+- name: Greg
+  id: null
+  status: former
+  roles:
+  - bass
+  years: 2002–2003
+  also: []
+- name: Andy
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2002–2003
+  also: []
+- name: Mitchell
+  id: null
+  status: former
+  roles:
+  - drums
+  years: 2002–2003
+  also: []
+- name: Christian
+  id: null
+  status: former
+  roles:
+  - drums
+  years: '2003'
+  also: []
 connected: []
 sources:
 - label: Last.fm

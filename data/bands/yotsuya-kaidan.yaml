@@ -197,16 +197,9 @@ members:
   also:
   - name: Mariesena
     slug: mariesena
-  - name: Breath Control Play
-    slug: breath-control-play
   - name: Marejada
     slug: marejada
 connected:
-- name: Breath Control Play
-  slug: breath-control-play
-  via:
-  - Валик Лапшин
-  - "\U0001F42F Кількість примірників обмежена"
 - name: Marejada
   slug: marejada
   via:

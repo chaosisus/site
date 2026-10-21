@@ -81,7 +81,51 @@ releases:
   source: https://www.discogs.com/release/27070140-El-Minotaur-El-Minotaur
   with_links: []
 live: []
-members: []
+members:
+- name: Keenan Wolverton
+  id: discogs:2715140
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Big Alive
+    slug: null
+  - name: The Adrian Fortress
+    slug: null
+- name: Warren Sandwell
+  id: discogs:2715141
+  status: current
+  roles:
+  - percussion
+  - vocals
+  years: null
+  also: []
+- name: Josh Head
+  id: discogs:12959691
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Bogart
+    slug: null
+- name: Jason Spell
+  id: discogs:1093309
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Poor Man's Vision
+    slug: null
+  - name: Delta Flood
+    slug: null
+  - name: The Adrian Fortress
+    slug: null
 connected: []
 sources:
 - label: Last.fm

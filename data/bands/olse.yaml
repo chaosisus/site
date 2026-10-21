@@ -90,8 +90,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
   - name: Veresk
@@ -112,8 +110,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
 - name: Евгений Овчаренко
@@ -132,8 +128,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
   - name: Vólan
@@ -156,8 +150,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
 connected:
@@ -203,14 +195,6 @@ connected:
   - Евгений Овчаренко
   - Валерий Тихомиров
   - Роман Саенко
-- name: Tarkovsky
-  slug: tarkovsky
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Прощальный релиз группы
 - name: The Bride of Changes
   slug: the-bride-of-changes
   via:

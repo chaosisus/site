@@ -69,8 +69,50 @@ releases:
   source: https://www.discogs.com/master/397183-The-Monaco-Heartattack-The-Monaco-Heartattack
   with_links: []
 live: []
-members: []
+members:
+- name: Suffi
+  id: discogs:10947497
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+  - name: Halal
+    slug: halal
+  - name: Colours Octave
+    slug: colours-octave
+- name: Ahmad Daniel Ismail
+  id: discogs:10947503
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+- name: Fauzan Abd Aziz
+  id: discogs:14945669
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+  - name: Syahid
+    slug: null
+  - name: Day Of Tomorrow
+    slug: null
 connected:
+- name: Impression Year
+  slug: impression-year
+  via:
+  - Suffi
+  - Ahmad Daniel Ismail
+  - Fauzan Abd Aziz
 - name: Colours Octave
   slug: colours-octave
   via:

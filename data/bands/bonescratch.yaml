@@ -120,7 +120,29 @@ releases:
   - name: Sawpit
     slug: sawpit
 live: []
-members: []
+members:
+- name: Satoshi Chikada
+  id: discogs:2737458
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Black Film Dance
+    slug: null
+  - name: Discotortion
+    slug: null
+- name: Hiromichi Kanno
+  id: discogs:3270024
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Carnival Of Dark-Split
+    slug: the-carnival-of-dark-split
+  - name: Next Style
+    slug: null
+  - name: F.I.X
+    slug: null
 connected:
 - name: The Carnival Of Dark-Split
   slug: the-carnival-of-dark-split

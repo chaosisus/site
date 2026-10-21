@@ -1,0 +1,159 @@
+name: Altraüma
+slug: altrauma
+aka:
+- altraüma
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Málaga
+region: null
+geo:
+  lat: 36.7202
+  lon: -4.4203
+formed: 2006
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Manual de Supervivencia (2018)'
+periods: null
+description: Emo screamo post-punk band from Málaga, Spain.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5527173-Altraüma
+photo:
+  url: https://f4.bcbits.com/img/0013283195_10.jpg
+  width: 1200
+  height: 800
+  page: https://altrauma.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://altrauma.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Pura Vida
+  cover:
+    url: https://i.discogs.com/QffiCy1DfJnXWiO_agmwfCERMIFY1gAwDF-bu9aqtPg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDE5/OTk2LTE1NDY1OTg0/ODEtNjc2Ni5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=PLqq8VuChv_wIOfNWQJq_3nT08qSkxewPP
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: PLqq8VuChv_wIOfNWQJq_3nT08qSkxewPP
+  source: https://www.discogs.com/master/1479289-Altraüma-Pura-Vida-6-Split
+  with_links:
+  - name: Pura Vida
+    slug: null
+- title: Soja
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1477100029_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://altrauma.bandcamp.com/album/soja
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 532090907
+      track: 157447425
+  source: https://altrauma.bandcamp.com/album/soja
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - pura vida.
+  cover:
+    url: https://f4.bcbits.com/img/a1884489297_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://altrauma.bandcamp.com/album/split-w-pura-vida
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1639435940
+      track: 2850899481
+  source: https://altrauma.bandcamp.com/album/split-w-pura-vida
+  with_links:
+  - name: pura vida.
+    slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - shonen bat
+  cover:
+    url: https://f4.bcbits.com/img/a0857679603_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://altrauma.bandcamp.com/album/split-w-shonen-bat
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 917334265
+      track: 2858059930
+  source: https://altrauma.bandcamp.com/album/split-w-shonen-bat
+  with_links:
+  - name: shonen bat
+    slug: null
+- title: Manual de Supervivencia
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0458893776_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cactustapes.bandcamp.com/album/manual-de-supervivencia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3270831761
+      track: 3043680526
+  source: https://cactustapes.bandcamp.com/album/manual-de-supervivencia
+  with_links: []
+live:
+- title: ALTRAÜMA — Hand 2 Paw Online Festival 2021
+  url: https://www.youtube.com/watch?v=atF8osF5sxI
+  channel: CSA Las Vegas
+  kind: full_set
+  year: 2021
+  seconds: 1531
+  views: 426
+  embed:
+    type: youtube
+    video: atF8osF5sxI
+members:
+- name: Jorge Álvaro Morilla
+  id: discogs:8740684
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Self Isolation Family
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c2c7b352-d660-44fb-9e1c-a76b28e74755
+- label: Last.fm
+  url: https://www.last.fm/music/Altra%C3%BCma
+- label: Discogs
+  url: https://www.discogs.com/artist/5527173-Altraüma
+- label: Bandcamp
+  url: https://altrauma.bandcamp.com

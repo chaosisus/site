@@ -80,7 +80,66 @@ releases:
   source: https://judoboy.bandcamp.com/album/complementary-vision-of-sickness
   with_links: []
 live: []
-members: []
+members:
+- name: Aslak Lefèvre
+  id: discogs:1932043
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Bonjour Afrique
+    slug: null
+- name: Hervé Goardou
+  id: discogs:2943288
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Kickback
+    slug: null
+  - name: Hellmotel
+    slug: null
+  - name: The Distance
+    slug: null
+- name: Romain Deflandre
+  id: discogs:2943290
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Hellmotel
+    slug: null
+  - name: Waiting For Better Days
+    slug: null
+- name: Frédéric Duhoux
+  id: discogs:3654758
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mac Motel
+  id: discogs:4370216
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Hellmotel
+    slug: null
+- name: Julien Lefort
+  id: discogs:3654757
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Baron Noir
+    slug: baron-noir
+  - name: Bain de Sang
+    slug: null
 connected:
 - name: Baron Noir
   slug: baron-noir

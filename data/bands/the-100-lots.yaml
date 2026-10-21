@@ -1,0 +1,87 @@
+name: The 100 Lots
+slug: the-100-lots
+aka:
+- THE 100 LOTS
+genres:
+- emo
+- screamo
+tags: []
+country: null
+country_code: null
+city: null
+region: null
+geo: null
+formed: 1997
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Hyaku-Hikari (百光) (1999)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/5205549-The-100-Lots
+releases:
+- title: One Hundred Lots
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/btl8eWvdc2nE9XF71La61nvcfit-yM_5aV0cNhHfceM/rs:fit/g:sm/q:90/h:406/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzU1/ODI1LTE3NjQwMjk1/MjktNzYyMi5qcGVn.jpeg
+    width: 600
+    height: 406
+  listen: null
+  source: https://www.discogs.com/release/35755825-One-Hundred-Lots-One-Hundred-Lots
+  with_links: []
+- title: Hyaku-Hikari (百光)
+  type: split
+  year: 1999
+  with:
+  - There Is A Light That Never Goes Out
+  cover:
+    url: https://i.discogs.com/x8XUWNClTltGIJTu2pDXMaOG8GokWCiUQdcfGOMIw-4/rs:fit/g:sm/q:90/h:378/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTEz/MDM0LTE0OTE4Mzcy/NTItMjYzNy5qcGVn.jpeg
+    width: 600
+    height: 378
+  listen:
+    url: https://www.youtube.com/watch?v=kan3BGKr-Y8
+    platform: youtube
+    embed:
+      type: youtube
+      video: kan3BGKr-Y8
+  source: https://www.discogs.com/release/10113034-The-100-Lots-There-Is-A-Light-That-Never-Goes-Out-Hyaku-Hikari-百光
+  with_links:
+  - name: There Is A Light That Never Goes Out
+    slug: there-is-a-light-that-never-goes-out
+live: []
+members:
+- name: Wataru Kitamura
+  id: discogs:2574598
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Wag Platy
+    slug: null
+  - name: Just One Day
+    slug: null
+  - name: Org.
+    slug: null
+  - name: S Is For Sound
+    slug: null
+- name: Katoman
+  id: discogs:3599639
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Double
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/THE+100+LOTS
+- label: Discogs
+  url: https://www.discogs.com/artist/5205549-The-100-Lots

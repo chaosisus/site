@@ -50,7 +50,37 @@ releases:
   source: https://www.discogs.com/release/13901284-Mary-Reilly-2-Mary-Reilly
   with_links: []
 live: []
-members: []
+members:
+- name: Ricardo Martins
+  id: discogs:856719
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Pop Dell'Arte
+    slug: null
+  - name: Lobster
+    slug: null
+  - name: Adorno
+    slug: null
+  - name: Papaya
+    slug: null
+  - name: Suchi Rukara
+    slug: null
+  - name: Asneira
+    slug: null
+  - name: I Had Plans
+    slug: null
+  - name: Cangarra
+    slug: null
+  - name: Familea Miranda
+    slug: null
+  - name: Jibóia
+    slug: null
+  - name: Objects
+    slug: null
+  - name: Bruxas/Cobras
+    slug: null
 connected: []
 sources:
 - label: Last.fm

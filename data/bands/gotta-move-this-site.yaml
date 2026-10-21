@@ -1,0 +1,86 @@
+name: Gotta Move This Site
+slug: gotta-move-this-site
+aka: []
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2002
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 2nd (2003)'
+periods: null
+description: gotta move this site is a punk band that was active in the early 2000s based in Tokyo, Japan.
+description_source:
+  label: Bandcamp
+  url: https://gottamovethissite.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0001384228_10.jpg
+  width: 720
+  height: 510
+  page: https://gottamovethissite.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gottamovethissite.bandcamp.com
+releases:
+- title: 1st
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0600699327_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gottamovethissite.bandcamp.com/album/1st-cd-r
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2740189332
+      track: 3732448803
+  source: https://gottamovethissite.bandcamp.com/album/1st-cd-r
+  with_links: []
+- title: 2nd
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0133104913_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gottamovethissite.bandcamp.com/album/2nd-cd-r
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1399012677
+      track: 1703468749
+  source: https://gottamovethissite.bandcamp.com/album/2nd-cd-r
+  with_links: []
+live:
+- title: gotta move this site - Live at Hatsudai WALL
+  url: https://www.youtube.com/watch?v=UUcL1kcKFt8
+  channel: Kagawa Daishiro
+  kind: full_set
+  year: 2020
+  seconds: 975
+  views: 26
+  embed:
+    type: youtube
+    video: UUcL1kcKFt8
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Gotta+Move+This+Site
+- label: Bandcamp
+  url: https://gottamovethissite.bandcamp.com

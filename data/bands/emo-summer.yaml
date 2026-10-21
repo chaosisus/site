@@ -62,7 +62,67 @@ releases:
   source: https://www.discogs.com/release/4067062-Emo-Summer-Eclipse
   with_links: []
 live: []
-members: []
+members:
+- name: Alan Kasameyer
+  id: discogs:1386471
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Giant Haystacks
+    slug: null
+  - name: Your Mother
+    slug: null
+  - name: Airfix Kits
+    slug: null
+  - name: Morse Code Heartbeat
+    slug: null
+  - name: Siberia
+    slug: null
+  - name: Chu Chi Nut Nut & The Pine Cone Express
+    slug: null
+  - name: El Sancho
+    slug: null
+- name: Joe Demaree
+  id: discogs:2488973
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Your Mother
+    slug: null
+  - name: Ringwurm
+    slug: null
+  - name: The Unit Breed
+    slug: null
+  - name: Lemming
+    slug: null
+  - name: Chu Chi Nut Nut & The Pine Cone Express
+    slug: null
+  - name: Captain Nowhere
+    slug: null
+- name: Tony Assimos
+  id: discogs:3811312
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Janitors Against Apartheid
+    slug: null
+  - name: Fuck Shit City
+    slug: null
+  - name: Shitty Wikkets
+    slug: null
+  - name: Angora
+    slug: null
+  - name: Crippled Strippers
+    slug: null
+  - name: Chu Chi Nut Nut & The Pine Cone Express
+    slug: null
+  - name: Surgery Cult
+    slug: null
+  - name: Ritual Cross
+    slug: null
 connected: []
 sources:
 - label: Last.fm

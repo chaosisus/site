@@ -49,7 +49,23 @@ releases:
   source: https://cesturekha.bandcamp.com/album/demo-2008
   with_links: []
 live: []
-members: []
+members:
+- name: Hafiz Shuib
+  id: discogs:11370239
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Inquiry Last Scenery
+    slug: inquiry-last-scenery
+  - name: Gaur
+    slug: null
+  - name: BOHR
+    slug: null
+  - name: Body Rag
+    slug: null
+  - name: Annihilation Turbo Kids
+    slug: null
 connected:
 - name: Inquiry Last Scenery
   slug: inquiry-last-scenery

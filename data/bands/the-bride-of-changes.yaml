@@ -112,8 +112,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
 connected:
 - name: Olše
   slug: olse
@@ -150,11 +148,6 @@ connected:
   via:
   - Вадим Брайдов
   - Роман Саенко
-- name: Tarkovsky
-  slug: tarkovsky
-  via:
-  - Вадим Брайдов
-  - Прощальный релиз группы
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0fa61d39-b50b-4c8e-98ca-aec9d8dc828d

@@ -183,6 +183,13 @@ members:
   also:
   - name: Wurmkraut
     slug: null
+- name: Andrew Turner
+  id: person:andrew-turner
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

@@ -208,67 +208,8 @@ live:
   embed:
     type: youtube
     video: iQ2j6JdAM2k
-members:
-- name: Прощальный релиз группы
-  id: null
-  status: current
-  roles: []
-  years: null
-  also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
-connected:
-- name: Olše
-  slug: olse
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Прощальный релиз группы
-- name: Marschak
-  slug: marschak
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Прощальный релиз группы
-- name: Pro'Spect
-  slug: pro-spect
-  via:
-  - Прощальный релиз группы
-  - Дмитрий Тащилин
-  - Александр Вершинин
-- name: Every Time She Lied
-  slug: every-time-she-lied
-  via:
-  - Прощальный релиз группы
-  - Имам Шахбанов
-- name: SHOT TWICE
-  slug: shot-twice
-  via:
-  - Прощальный релиз группы
-  - Роман Саенко
-- name: The Bride of Changes
-  slug: the-bride-of-changes
-  via:
-  - Вадим Брайдов
-  - Прощальный релиз группы
-- name: Diving Into The Wall
-  slug: diving-into-the-wall
-  via:
-  - Прощальный релиз группы
+members: []
+connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Tarkovsky

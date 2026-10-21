@@ -420,10 +420,10 @@ members:
   - harmonica
   years: null
   also:
+  - name: The Caution Children
+    slug: the-caution-children
   - name: Ghost Aviary
     slug: ghost-aviary
-  - name: The Caution Children
-    slug: null
   - name: Witchbender
     slug: null
   - name: Small Life Within
@@ -442,10 +442,10 @@ members:
   - bass
   years: null
   also:
+  - name: The Caution Children
+    slug: the-caution-children
   - name: Cassettes on Fire
     slug: cassettes-on-fire
-  - name: The Caution Children
-    slug: null
 - name: Matthew Horner
   id: discogs:3803806
   status: former
@@ -467,6 +467,11 @@ members:
   - name: Leg Biters
     slug: null
 connected:
+- name: The Caution Children
+  slug: the-caution-children
+  via:
+  - Logan Rivera
+  - Bob Caruso
 - name: Cassettes on Fire
   slug: cassettes-on-fire
   via:

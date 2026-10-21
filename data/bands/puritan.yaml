@@ -122,8 +122,56 @@ releases:
   with_links:
   - name: Officer Down
     slug: null
-live: []
-members: []
+live:
+- title: Puritan Live 3/8/1997 at Mind over matter fest Michigan
+  url: https://www.youtube.com/watch?v=nVypeRZbkXw
+  channel: timmorrisvideos
+  kind: full_set
+  year: 1997
+  seconds: 1605
+  views: 2538
+  embed:
+    type: youtube
+    video: nVypeRZbkXw
+- title: Puritan - Live - Gainesville, Florida - 1997
+  url: https://www.youtube.com/watch?v=meEyJZd6jdQ
+  channel: Cross My Hearth With A Knife — CMHWAK
+  kind: full_set
+  year: 1997
+  seconds: 1672
+  views: 264
+  embed: null
+members:
+- name: Demian Fenton
+  id: discogs:809544
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Otesanek
+    slug: null
+  - name: Facedowninshit
+    slug: null
+  - name: Serpent Throne
+    slug: null
+  - name: Pissgrave
+    slug: null
+- name: Chad Pfeiffer
+  id: discogs:2601433
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Hassan I Sabbah
+    slug: hassan-i-sabbah
+  - name: Otesanek
+    slug: null
+- name: Vijay Hariharan
+  id: discogs:4279339
+  status: current
+  roles: []
+  years: null
+  also: []
 connected:
 - name: Hassan I Sabbah
   slug: hassan-i-sabbah

@@ -48,8 +48,44 @@ releases:
   source: https://www.youtube.com/watch?v=myf7hW3_gX8
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Nick Weitzel
+  id: mb:36035e7c-44df-4bf9-9d22-a4947f40a74c
+  status: former
+  roles: []
+  years: 1997–1998
+  also: []
+- name: Matt Curl
+  id: mb:838912a6-d04d-445d-98ba-f051aa01e570
+  status: former
+  roles: []
+  years: 1997–1999
+  also: []
+- name: Matt Kornegay
+  id: mb:f754f27a-5135-4690-afcd-0c6e5e9e3a61
+  status: former
+  roles: []
+  years: 1997–1999
+  also: []
+- name: Sean Edmunson
+  id: mb:14888169-9f9d-4d38-a8ff-dc4af8d6c651
+  status: former
+  roles: []
+  years: 1998–1999
+  also: []
+- name: Daris King
+  id: mb:2d78545d-83b5-429a-ae21-1e3ded6ba496
+  status: former
+  roles: []
+  years: 1998–1999
+  also:
+  - name: If It Doesn't Kill You
+    slug: if-it-doesn-t-kill-you
+connected:
+- name: If It Doesn't Kill You
+  slug: if-it-doesn-t-kill-you
+  via:
+  - Daris King
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/97224efa-2a79-4153-9867-24cd0d224e92

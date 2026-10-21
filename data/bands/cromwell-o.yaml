@@ -50,7 +50,51 @@ releases:
   source: https://www.discogs.com/master/1654445-Cromwell-O-Danse-Ce-Soir-Soumet-Toi-Demain-
   with_links: []
 live: []
-members: []
+members:
+- name: Gilles Auvinet
+  id: discogs:1203089
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Anomie
+    slug: anomie
+  - name: Aside
+    slug: null
+  - name: An-Attâ
+    slug: null
+  - name: Escape
+    slug: null
+- name: Séverin Chaline
+  id: discogs:1441048
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ubris
+    slug: null
+  - name: LØVVE
+    slug: null
+- name: Guillaume Brot
+  id: discogs:6383499
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Anes Et Bateaux
+    slug: null
+  - name: Monnocle
+    slug: null
+  - name: Llamame La Muerte
+    slug: null
+  - name: Guns'n'gänseblümchen
+    slug: null
+  - name: Tu Brüles Mon Esprit
+    slug: null
+  - name: United Color Of Black Metal
+    slug: null
+  - name: Warranty
+    slug: null
 connected:
 - name: Anomie
   slug: anomie

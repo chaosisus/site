@@ -45,7 +45,37 @@ releases:
       video: SePpK-mMYb0
   source: https://www.discogs.com/release/26837054-Lost-Gravity-3-Demo
   with_links: []
-live: []
+live:
+- title: LOST GRAVITY - Live at St. Moritz Club, London 12/10/2019
+  url: https://www.youtube.com/watch?v=4ZVZJ3r-UHc
+  channel: LOST GRAVITY
+  kind: full_set
+  year: 2019
+  seconds: 3227
+  views: 160
+  embed:
+    type: youtube
+    video: 4ZVZJ3r-UHc
+- title: LOST GRAVITY - Rock&Buh Festival 2018 (side stage view)
+  url: https://www.youtube.com/watch?v=6FKT896MAco
+  channel: LOST GRAVITY
+  kind: live_song
+  year: 2018
+  seconds: 600
+  views: 609
+  embed:
+    type: youtube
+    video: 6FKT896MAco
+- title: 'Lost Gravity: On The Road - Den Fest IV, Hatfield 29/07/2017'
+  url: https://www.youtube.com/watch?v=T-n8FZY6UmA
+  channel: LOST GRAVITY
+  kind: live_song
+  year: 2017
+  seconds: 227
+  views: 77
+  embed:
+    type: youtube
+    video: T-n8FZY6UmA
 members: []
 connected: []
 sources:

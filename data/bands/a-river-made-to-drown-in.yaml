@@ -44,8 +44,54 @@ releases:
       video: OuuwQ3r9q2I
   source: https://www.youtube.com/watch?v=OuuwQ3r9q2I
   with_links: []
-live: []
-members: []
+live:
+- title: A River Made To Drown In Live at Hoopla's
+  url: https://www.youtube.com/watch?v=OBFqXEb2BrA
+  channel: Thomas Scott
+  kind: full_set
+  year: 2003
+  seconds: 1189
+  views: 297
+  embed:
+    type: youtube
+    video: OBFqXEb2BrA
+members:
+- name: Eric Hales
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Michael Hammond
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: William Sampson
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Thomas Scott
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Edward Reed
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -54,7 +54,42 @@ releases:
   - name: Against The Odds
     slug: null
 live: []
-members: []
+members:
+- name: Josh Stein
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jeremy Moule
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Timmy Gallogly
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dane Colella
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Christopher Bock
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

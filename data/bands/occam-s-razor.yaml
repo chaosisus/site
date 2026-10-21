@@ -116,8 +116,62 @@ releases:
   with_links:
   - name: They Found My Naked Corpse Face Down In The Snow
     slug: they-found-my-naked-corpse-face-down-in-the-snow
-live: []
-members: []
+live:
+- title: Occam's Razor Live Feed
+  url: https://www.youtube.com/watch?v=QDSF1env9xE
+  channel: Occam's Razor Food & Canning
+  kind: full_set
+  year: 2026
+  seconds: 2127
+  views: 6
+  embed:
+    type: youtube
+    video: QDSF1env9xE
+- title: Occam's Razor Live Feed
+  url: https://www.youtube.com/watch?v=dtkKpoEOmRU
+  channel: Occam's Razor Food & Canning
+  kind: full_set
+  year: 2026
+  seconds: 2573
+  views: 4
+  embed:
+    type: youtube
+    video: dtkKpoEOmRU
+members:
+- name: Mikey O'Connell
+  id: discogs:2516379
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Dead Elizabeth
+    slug: null
+- name: Logan Siler
+  id: discogs:2516380
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Jordan Sobolew
+  id: discogs:2516381
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+- name: Florian Keller
+  id: discogs:3337796
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Baby Lou
+    slug: null
 connected: []
 sources:
 - label: Last.fm

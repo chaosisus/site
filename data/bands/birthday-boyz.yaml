@@ -86,7 +86,33 @@ releases:
   source: https://www.discogs.com/release/1996060-Birthday-Boyz-The-Bro-Cycle
   with_links: []
 live: []
-members: []
+members:
+- name: Hunter Hunt-Hendrix
+  id: discogs:1692390
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Liturgy
+    slug: null
+  - name: Survival
+    slug: null
+- name: Greg P. Smith
+  id: discogs:3289195
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Survival
+    slug: null
+- name: Jeff Bobula
+  id: discogs:3289196
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Survival
+    slug: null
 connected: []
 sources:
 - label: Last.fm

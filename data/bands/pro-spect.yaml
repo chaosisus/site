@@ -87,8 +87,6 @@ members:
     slug: olse
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
   - name: Aurora
@@ -110,8 +108,6 @@ members:
     slug: olse
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
   - name: Show Me a Dinosaur
@@ -151,12 +147,6 @@ connected:
   - Дмитрий Тащилин
   - Александр Вершинин
   - Роман Саенко
-- name: Tarkovsky
-  slug: tarkovsky
-  via:
-  - Прощальный релиз группы
-  - Дмитрий Тащилин
-  - Александр Вершинин
 - name: The Bride of Changes
   slug: the-bride-of-changes
   via:

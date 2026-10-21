@@ -696,6 +696,7 @@ a.add-link { text-decoration: none; }
 .addband form { display: grid; gap: 14px; max-width: 560px; }
 .addband-field { display: grid; gap: 4px; }
 .addband-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+.addband-note { margin: 0 0 18px; max-width: 560px; color: var(--muted); font-size: 14px; }
 .addband-success { margin: 0 0 18px; color: var(--ink); font-size: 14px; }
 .addband label { color: var(--muted); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
 .addband input, .addband select, .addband textarea { width: 100%; box-sizing: border-box; padding: 7px 9px; border: 1px solid var(--line-strong); background: var(--field); color: var(--ink); font: inherit; font-size: 14px; }

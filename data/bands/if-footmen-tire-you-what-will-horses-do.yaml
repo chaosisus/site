@@ -110,7 +110,39 @@ releases:
   - name: Raven Mccoy
     slug: null
 live: []
-members: []
+members:
+- name: Andreas Norström
+  id: discogs:4955530
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Rickard Blixt
+  id: discogs:5357895
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: David Larsson
+  id: discogs:5357896
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Erik G
+  id: discogs:14155858
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

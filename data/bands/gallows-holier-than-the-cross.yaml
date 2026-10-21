@@ -46,7 +46,20 @@ releases:
   source: https://www.youtube.com/watch?v=A2x1KM7Th-o
   with_links: []
 live: []
-members: []
+members:
+- name: Guerra JD Hairston
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Joe Chapa
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

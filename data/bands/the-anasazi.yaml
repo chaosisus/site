@@ -69,7 +69,75 @@ releases:
   source: https://www.discogs.com/master/570079-The-Anasazi-Calculating-Components-And-Compound-Formulas-For-Mass-Population-Reconstruction---AKA-Me
   with_links: []
 live: []
-members: []
+members:
+- name: Josh Anzano
+  id: discogs:773703
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Titan
+    slug: null
+  - name: La Otracina
+    slug: null
+  - name: Green & Wood
+    slug: null
+  - name: Anzano
+    slug: null
+- name: James Fuhring
+  id: discogs:1303821
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Mohinder
+    slug: mohinder
+  - name: Makara
+    slug: makara
+  - name: Jenny Piccolo
+    slug: null
+  - name: Stumpy
+    slug: null
+- name: Chris Story
+  id: discogs:1303823
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: Makara
+    slug: makara
+  - name: Shahrazad
+    slug: shahrazad
+  - name: Jenny Piccolo
+    slug: null
+  - name: Мятеж
+    slug: null
+- name: Casey Watson
+  id: discogs:1579612
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: Look Back And Laugh
+    slug: null
+  - name: Mindless Mutant
+    slug: null
+  - name: Violent Minds
+    slug: null
+  - name: Never Healed
+    slug: null
+  - name: No Tolerance
+    slug: null
+  - name: The Old Firm Casuals
+    slug: null
+  - name: War All The Time
+    slug: null
+  - name: Sunblind
+    slug: null
 connected:
 - name: Makara
   slug: makara

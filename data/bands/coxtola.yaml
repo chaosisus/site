@@ -1,0 +1,150 @@
+name: coxtola
+slug: coxtola
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Italy
+country_code: IT
+city: Sondrio
+region: null
+geo:
+  lat: 46.1685
+  lon: 9.8713
+formed: 2012
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Italian emo-punk band from the Sondrio area, Valtellina, near Milan, Lombardy. Active since 2012.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4293648-coXtola
+photo: null
+links:
+- label: bandcamp
+  url: https://coxtola.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - fune di fuga
+  cover:
+    url: https://f4.bcbits.com/img/a3944639746_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coxtola.bandcamp.com/album/coxtola-fune-di-fuga-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2625291847
+      track: 3142687644
+  source: https://coxtola.bandcamp.com/album/coxtola-fune-di-fuga-split
+  with_links:
+  - name: fune di fuga
+    slug: null
+- title: di versi al vento
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0471836763_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coxtola.bandcamp.com/album/di-versi-al-vento
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 720611490
+      track: 3150055526
+  source: https://coxtola.bandcamp.com/album/di-versi-al-vento
+  with_links: []
+- title: certi giorni sono peggio di altri
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3112865799_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coxtola.bandcamp.com/album/certi-giorni-sono-peggio-di-altri
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 377374692
+      track: 3072840612
+  source: https://coxtola.bandcamp.com/album/certi-giorni-sono-peggio-di-altri
+  with_links: []
+live: []
+members:
+- name: schweps
+  id: discogs:7083522
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Dark Mirror
+    slug: null
+  - name: Lucta
+    slug: null
+  - name: Potere Negativo
+    slug: null
+  - name: Anubis (VxHC)
+    slug: null
+- name: gaspare
+  id: discogs:8004802
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Gradinata Nord
+    slug: null
+  - name: To Ashes
+    slug: null
+  - name: Reclaim
+    slug: null
+  - name: Angelica Mariner
+    slug: null
+  - name: Gnukeig
+    slug: null
+  - name: Scalpo
+    slug: null
+  - name: Potere Negativo
+    slug: null
+- name: tux
+  id: discogs:15584862
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Anubis (VxHC)
+    slug: null
+- name: tiax
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/coXtola
+- label: Discogs
+  url: https://www.discogs.com/artist/4293648-coXtola
+- label: Bandcamp
+  url: https://coxtola.bandcamp.com

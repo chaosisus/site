@@ -51,7 +51,17 @@ releases:
       video: 2HQwPelU5bs
   source: https://www.youtube.com/watch?v=2HQwPelU5bs
   with_links: []
-live: []
+live:
+- title: He Called Himself Jesus - Live @ Актовый Зал (29.01.10)
+  url: https://www.youtube.com/watch?v=LqgU0nrIXDQ
+  channel: Boring Emo
+  kind: live_song
+  year: 2010
+  seconds: 167
+  views: 709
+  embed:
+    type: youtube
+    video: LqgU0nrIXDQ
 members: []
 connected: []
 sources:

@@ -48,7 +48,35 @@ releases:
   source: https://www.youtube.com/watch?v=LCRD8AGz-z8
   with_links: []
 live: []
-members: []
+members:
+- name: Jet
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Maurice
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Wouter
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Maarten
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected:
 - name: Shikari
   slug: shikari

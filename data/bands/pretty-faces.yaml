@@ -87,7 +87,70 @@ releases:
   - name: How To Beat A Dead Horse
     slug: null
 live: []
-members: []
+members:
+- name: Daniel Madden
+  id: discogs:1133962
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Daniel Striped Tiger
+    slug: null
+  - name: Complaints
+    slug: null
+  - name: Four Eyes
+    slug: null
+  - name: Laika's Orbit
+    slug: null
+- name: Myke Cameron
+  id: discogs:1483770
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Bravo Fucking Bravo
+    slug: null
+  - name: Luau
+    slug: null
+  - name: Consumer
+    slug: null
+- name: Ian Gustafson
+  id: discogs:2944981
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Halfsour
+    slug: null
+  - name: Babydriver
+    slug: null
+- name: Chris Basso
+  id: discogs:2944983
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matt Bingham
+  id: discogs:2944985
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt Sisto
+  id: discogs:3212658
+  status: former
+  roles:
+  - synthesizer
+  - programming
+  years: null
+  also:
+  - name: Christians & Lions
+    slug: null
 connected: []
 sources:
 - label: Last.fm

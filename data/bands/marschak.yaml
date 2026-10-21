@@ -140,8 +140,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
   - name: Loa Loa
@@ -167,8 +165,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
   - name: Unconform
@@ -210,12 +206,6 @@ connected:
   - Мыкита Цветок
   - Андрей Скворцов
   - Роман Саенко
-- name: Tarkovsky
-  slug: tarkovsky
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Прощальный релиз группы
 - name: The Bride of Changes
   slug: the-bride-of-changes
   via:

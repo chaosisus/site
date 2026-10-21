@@ -53,7 +53,48 @@ releases:
   source: https://www.discogs.com/release/25654759-She-Notes-The-Chariots-Winter-Demo
   with_links: []
 live: []
-members: []
+members:
+- name: Drew Button
+  id: discogs:1302139
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Lye By Mistake
+    slug: null
+- name: Derek Button
+  id: discogs:1302143
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Lye By Mistake
+    slug: null
+- name: Bryan
+  id: discogs:16416838
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Chris Sommer
+  id: discogs:16416841
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Matt Tenney
+  id: discogs:16416844
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Shagy
+  id: discogs:16416847
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

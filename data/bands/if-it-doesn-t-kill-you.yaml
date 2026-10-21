@@ -68,8 +68,52 @@ releases:
   source: https://www.discogs.com/release/33633555-If-It-Doesnt-Kill-You-If-It-Doesnt-Kill-You
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Erick Murillo
+  id: discogs:2846772
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Future Islands
+    slug: null
+  - name: The Kickass
+    slug: null
+- name: Adam Slight
+  id: discogs:7919120
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Daris King
+  id: discogs:7919121
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Hovel
+    slug: hovel
+  - name: Network Of Terror
+    slug: null
+  - name: Clout Funeral
+    slug: null
+- name: Sean Edmundson
+  id: discogs:7919122
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Hovel
+  slug: hovel
+  via:
+  - Daris King
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/If+It+Doesn%27t+Kill+You

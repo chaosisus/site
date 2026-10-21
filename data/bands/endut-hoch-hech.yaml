@@ -46,7 +46,15 @@ releases:
   source: https://www.discogs.com/release/8589348-Endut-Hoch-Hech-Spring-Demo
   with_links: []
 live: []
-members: []
+members:
+- name: Khoa Anh Phạm
+  id: discogs:7264751
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ashbel
+    slug: null
 connected: []
 sources:
 - label: Discogs

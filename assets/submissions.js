@@ -58,6 +58,7 @@
     root.className = "addband";
     root.innerHTML = `
       <h2 id="profile-name">add a band</h2>
+      <p class="addband-note">please, only submit screamo bands with releases and stream links.</p>
       <p class="addband-success" role="status" tabindex="-1" hidden></p>
       <form>
         <div hidden aria-hidden="true"><label for="add-website">website</label><input id="add-website" name="_website" type="text" tabindex="-1" autocomplete="off"></div>

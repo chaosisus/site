@@ -88,8 +88,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
   - name: Маяк
@@ -125,11 +123,6 @@ connected:
   via:
   - Имам Шахбанов
   - Роман Саенко
-- name: Tarkovsky
-  slug: tarkovsky
-  via:
-  - Прощальный релиз группы
-  - Имам Шахбанов
 - name: The Bride of Changes
   slug: the-bride-of-changes
   via:

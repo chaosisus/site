@@ -69,27 +69,8 @@ releases:
   source: https://erythroleukoplakia.bandcamp.com/album/split-2
   with_links: []
 live: []
-members:
-- name: "\U0001F42F Кількість примірників обмежена"
-  id: null
-  status: current
-  roles: []
-  years: null
-  also:
-  - name: Marejada
-    slug: marejada
-  - name: Yotsuya Kaidan
-    slug: yotsuya-kaidan
-connected:
-- name: Yotsuya Kaidan
-  slug: yotsuya-kaidan
-  via:
-  - Валик Лапшин
-  - "\U0001F42F Кількість примірників обмежена"
-- name: Marejada
-  slug: marejada
-  via:
-  - "\U0001F42F Кількість примірників обмежена"
+members: []
+connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Breath+Control+Play

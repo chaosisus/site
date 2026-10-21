@@ -68,8 +68,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
 - name: Руслан Гончаренко
@@ -90,8 +88,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
 - name: Михаил Карякин
@@ -111,8 +107,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
 - name: Дмитрий Глухов
@@ -132,8 +126,6 @@ members:
     slug: pro-spect
   - name: SHOT TWICE
     slug: shot-twice
-  - name: Tarkovsky
-    slug: tarkovsky
   - name: The Bride of Changes
     slug: the-bride-of-changes
 connected:
@@ -171,10 +163,6 @@ connected:
   slug: the-bride-of-changes
   via:
   - Вадим Брайдов
-  - Дмитрий Глухов
-- name: Tarkovsky
-  slug: tarkovsky
-  via:
   - Дмитрий Глухов
 sources:
 - label: Last.fm
