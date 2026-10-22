@@ -445,21 +445,6 @@ releases:
     slug: chevalier
 live: []
 members:
-- name: Jussi Pohjanen
-  id: discogs:2611943
-  status: current
-  roles:
-  - guitar
-  years: null
-  also:
-  - name: Nistikko
-    slug: null
-  - name: Harmer
-    slug: null
-  - name: Temppeliherrat
-    slug: null
-  - name: Cold Hell
-    slug: null
 - name: Roope Palve
   id: discogs:2907450
   status: current
@@ -485,11 +470,11 @@ members:
   - vocals
   years: null
   also:
-  - name: Piot.
-    slug: piot
   - name: Nistikko
     slug: null
   - name: Qwälen
+    slug: null
+  - name: Piot.
     slug: null
 - name: Christopher Livingstone
   id: discogs:7932531
@@ -499,9 +484,31 @@ members:
   - vocals
   years: null
   also:
-  - name: Piot.
-    slug: piot
   - name: Mustasuo
+    slug: null
+  - name: Piot.
+    slug: null
+- name: Juuso Suomela
+  id: null
+  status: current
+  roles:
+  - drums
+  years: 2023–present
+  also: []
+- name: Jussi Pohjanen
+  id: discogs:2611943
+  status: former
+  roles:
+  - guitar
+  years: –2023
+  also:
+  - name: Nistikko
+    slug: null
+  - name: Harmer
+    slug: null
+  - name: Temppeliherrat
+    slug: null
+  - name: Cold Hell
     slug: null
 connected:
 - name: Piot.
