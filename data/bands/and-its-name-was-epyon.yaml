@@ -57,6 +57,29 @@ releases:
   with_links:
   - name: Without
     slug: without
+- title: '...And Its Name Was Epyon'
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/32Fbf8Opg_M/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=32Fbf8Opg_M
+    platform: youtube
+    embed:
+      type: youtube
+      video: 32Fbf8Opg_M
+    tracks:
+    - title: War in the Pocket
+      start: 0
+    - title: Dark Histories
+      start: 218
+    - title: Return to Forever
+      start: 475
+  source: https://www.youtube.com/watch?v=32Fbf8Opg_M
+  with_links: []
 - title: 'Meditations In Affinity: Cultivation'
   type: split
   year: 2019
@@ -64,7 +87,6 @@ releases:
   - Nerver
   - People's Temple Project
   - Apostles Of Eris
-  - Zegema Beach Records
   cover:
     url: https://f4.bcbits.com/img/a0423556907_10.jpg
     width: 1200
@@ -84,8 +106,6 @@ releases:
     slug: people-s-temple-project
   - name: Apostles Of Eris
     slug: apostles-of-eris
-  - name: Zegema Beach Records
-    slug: null
 - title: VISIT TO A GRAVE
   type: ep
   year: 2019
