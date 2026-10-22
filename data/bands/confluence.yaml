@@ -89,7 +89,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: North Folk
+    slug: null
 - name: Matt DeBellis
   id: null
   status: current

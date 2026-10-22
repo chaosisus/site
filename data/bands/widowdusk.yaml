@@ -277,7 +277,9 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Yesterday's Advice
+    slug: null
 - name: Levi Lucas
   id: null
   status: former

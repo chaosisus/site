@@ -141,7 +141,37 @@ live:
   embed:
     type: youtube
     video: Ny3mXQsvMOs
-members: []
+members:
+- name: Chloe
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Yesterday's Advice
+    slug: null
+  - name: Chloe Campbell
+    slug: null
+- name: Magy
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Bekah
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Swirl Circuit
+    slug: null
+- name: Taylor
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm
