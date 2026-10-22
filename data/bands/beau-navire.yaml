@@ -18,9 +18,8 @@ geo:
 formed: 2009
 formed_basis: source
 ended: null
-status: inactive
-status_basis: last_release
-status_note: 'latest record: Lumens (2012)'
+status: active
+status_basis: source
 periods: null
 description: Beau Navire is a screamo band formed in 2009 in Oakland, California
 description_source:
@@ -303,7 +302,7 @@ members:
   status: current
   roles:
   - guitar
-  years: null
+  years: 2010–present
   also:
   - name: Jeromes Dream
     slug: jeromes-dream

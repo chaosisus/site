@@ -5,25 +5,27 @@ aka:
 genres:
 - emo
 - screamo
-tags: []
+tags:
+- blackened
 country: United States
 country_code: US
-city: San Diego
-region: null
+city: Orlando
+region: Florida
 geo:
-  lat: 32.7157
-  lon: -117.1647
+  lat: 28.5383
+  lon: -81.3792
 formed: 1999
 formed_basis: source
-ended: null
+ended: 2004
 status: inactive
-status_basis: last_release
-status_note: 'latest record: The Aviary (2010)'
-periods: null
-description: The newer Kite Flying Society is a band from San Diego, CA, USA. They made melodic music with an upbeat yet earthy edge. Their lyrics are heartfelt and often based around a penchant for the sea. Their debut album, 'Where is the Glow?' was released on July 28th 2006. In October 2006 they won 'Best New Artist' at the San Diego Music Awards. In February 2008 they announced their split for good, leaving an unfinished album "The Aviary" which might be published on their myspace some time during 2008.
+status_basis: source
+periods:
+- - 1999
+  - 2004
+description: Screamo band from Orlando, Florida, formed in 1999. Their recordings include the self-titled EP and Jochem; Init Records collected their studio recordings, demos and live tracks on A Discography in 2006.
 description_source:
-  label: Last.fm
-  url: https://www.last.fm/music/Kite+Flying+Society/+wiki
+  label: Editor summary of Init Records
+  url: https://initrecords.bandcamp.com/album/a-discography
 photo:
   url: https://i.discogs.com/UfqN4MThL_ogVcei0anOQEUlvcuTGl4S0UajxCzHZus/rs:fit/g:sm/q:90/h:447/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI4NDY4/MzAtMTc1ODQ1NDc0/My0yODY0LnBuZw.jpeg
   width: 600
@@ -31,8 +33,8 @@ photo:
   page: https://www.discogs.com/artist/2846830-Kite-Flying-Society-2
   credit: Discogs
 links:
-- label: bandcamp
-  url: https://kiteflyingsociety.bandcamp.com
+- label: discogs
+  url: https://www.discogs.com/artist/2846830-Kite-Flying-Society-2
 releases:
 - title: Kite Flying Society
   type: ep
@@ -80,40 +82,6 @@ releases:
       type: youtube
       video: 1Y7JiEbW4d8
   source: https://www.discogs.com/release/8508373-Kite-Flying-Society-2-Jochem
-  with_links: []
-- title: The Aviary
-  type: lp
-  year: 2010
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a0701090304_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://kiteflyingsociety.bandcamp.com/album/the-aviary
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 2188777192
-      track: 2445889086
-  source: https://kiteflyingsociety.bandcamp.com/album/the-aviary
-  with_links: []
-- title: Where Is The Glow?
-  type: lp
-  year: 2010
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a1829331666_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://kiteflyingsociety.bandcamp.com/album/where-is-the-glow-remastered
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1368811935
-      track: 3266793258
-  source: https://kiteflyingsociety.bandcamp.com/album/where-is-the-glow-remastered
   with_links: []
 live: []
 members:
@@ -269,5 +237,3 @@ connected:
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2846830-Kite-Flying-Society-2
-- label: Bandcamp
-  url: https://kiteflyingsociety.bandcamp.com

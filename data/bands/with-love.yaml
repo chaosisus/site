@@ -16,7 +16,7 @@ geo:
 formed: 1995
 formed_basis: source
 ended: null
-status: active
+status: inactive
 status_basis: source
 periods:
 - - 1995
@@ -35,6 +35,17 @@ links:
 - label: bandcamp
   url: https://withlove-nineties.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/J5KWF6Pyhc-IKnoAx4VkUkSiu12lDy0mKVv7MZfTo8k/rs:fit/g:sm/q:90/h:449/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njgx/Mzc4LTE1Nzk1MjQ2/MzctNTQyOC5qcGVn.jpeg
+    width: 600
+    height: 449
+  listen: null
+  source: https://www.discogs.com/release/14681378-With-Love-Demo
+  with_links: []
 - title: Meniños Da Rua / Bontà
   type: split
   year: 1996

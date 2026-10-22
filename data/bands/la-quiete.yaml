@@ -16,9 +16,8 @@ geo:
 formed: 2000
 formed_basis: source
 ended: null
-status: inactive
-status_basis: last_release
-status_note: 'latest record: Split (2009)'
+status: active
+status_basis: source
 periods: null
 description: La Quiete is a screamo band from Forlì, Italy that formed in 2000. They have released many splits with bands including Acrimonie, Catena Collapse, The Apoplexy Twist Orchestra, K.C. Milian, The Pine and Louise Cyphre. They also released the full-length La Fine Non è La Fine and a 7"+VCD with three videos made by Italian artists Erica il Cane, Blu and Kabu. Their latest album, Tenpeun 01-05, contains songs from various past splits, demos, unpublished songs and videos.
 description_source:
@@ -249,6 +248,23 @@ releases:
   with_links:
   - name: Louise Cyphre
     slug: louise-cyphre
+- title: s/t (2006 - Remastered)
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1008657813_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laquiete.bandcamp.com/album/s-t-2006-remastered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3345548440
+      track: 1118351624
+  source: https://laquiete.bandcamp.com/album/s-t-2006-remastered
+  with_links: []
 - title: Tenpeun 01.05
   type: lp
   year: 2005
@@ -266,22 +282,34 @@ releases:
       track: 1949825922
   source: https://laquiete.bandcamp.com/album/tenpeun-0105
   with_links: []
-- title: 2006/2009
-  type: lp
+- title: La Quiete
+  type: ep
   year: 2008
   with: []
   cover:
-    url: https://f4.bcbits.com/img/a2113779164_10.jpg
-    width: 1200
-    height: 1200
+    url: https://i.discogs.com/DYddiIR4YaSJzIx5EBmqSdqt6vYXS56V4lf2jyVGwWg/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzYw/MDQtMTI3Mzg4MjA1/Mi5qcGVn.jpeg
+    width: 600
+    height: 585
   listen:
-    url: https://laquiete.bandcamp.com/album/2006-2009
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=jrw0lq3PyUE
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 2153032325
-      track: 3746603321
-  source: https://laquiete.bandcamp.com/album/2006-2009
+      type: youtube
+      video: jrw0lq3PyUE
+    tracks:
+    - title: Cosa Sei Disposto A Perdere
+      start: 0
+      side: A
+    - title: 'Musica Per Un Giardino Segreto #4'
+      start: 134
+      side: A
+    - title: Le Conseguenze Di Un Abbraccio
+      start: 273
+      side: B
+    - title: Gemelli Siamesi
+      start: 406
+      side: B
+  source: https://www.discogs.com/master/578390-La-Quiete-La-Quiete
   with_links: []
 - title: Split
   type: split
