@@ -1,0 +1,53 @@
+name: moss
+slug: moss
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: Glasgow
+region: Scotland
+geo: null
+formed: 2001
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2015
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/97df2d5cc559434930ebebd7534f963e.jpg
+  width: 710
+  height: 566
+  page: https://www.last.fm/music/Moss/+images/97df2d5cc559434930ebebd7534f963e
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mossglasgow.bandcamp.com
+releases:
+- title: moss
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4278158933_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mossglasgow.bandcamp.com/album/moss
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 872637808
+  source: https://mossglasgow.bandcamp.com/album/moss
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://mossglasgow.bandcamp.com

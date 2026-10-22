@@ -1,0 +1,114 @@
+name: Leda
+slug: leda
+aka: []
+genres:
+- emoviolence
+tags:
+- blackened
+country: Italy
+country_code: IT
+city: Rome
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Rome, Italy.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16610612-Leda-19
+photo:
+  url: https://ondalternativa.it/wp-content/uploads/2025/06/LEDA2.jpg
+  width: 1600
+  height: 1200
+  page: https://ondalternativa.it/
+  credit: Onda Alternativa
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/16610612-Leda-19
+releases:
+- title: Leda
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1249849832_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nohoperecords.bandcamp.com/album/leda-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3593064581
+  source: https://nohoperecords.bandcamp.com/album/leda-ep
+live: []
+members:
+- name: Fausto
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Andrea
+  id: null
+  status: current
+  roles:
+  - guitar
+  - noise
+  - vocals
+  years: null
+  also: []
+- name: Dale
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Leo
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Marco
+  id: null
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+- name: Stefano
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ben
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Francesco
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/16610612-Leda-19

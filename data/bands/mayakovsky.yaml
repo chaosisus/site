@@ -1,0 +1,78 @@
+name: Mayakovsky
+slug: mayakovsky
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: New Brunswick
+region: New Jersey
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://mayakovskynj.bandcamp.com
+releases:
+- title: Mayakovsky
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1568534802_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mayakovskynj.bandcamp.com/album/mayakovsky
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 217372366
+  source: https://mayakovskynj.bandcamp.com/album/mayakovsky
+live: []
+members:
+- name: Amy
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Cooper
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Corey
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/cac46069-cb64-4ae6-b82f-e1335df028c8
+- label: Last.fm
+  url: https://www.last.fm/music/Mayakovsky
+- label: Bandcamp
+  url: https://mayakovskynj.bandcamp.com

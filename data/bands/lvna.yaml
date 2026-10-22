@@ -1,0 +1,126 @@
+name: LVNA
+slug: lvna
+aka:
+- Lvna
+genres:
+- screamo
+tags: []
+country: Indonesia
+country_code: ID
+city: Kediri
+region: null
+geo: null
+formed: 2016
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ba282571be7a90749f9adc9bbccab8b0.jpg
+  width: 1080
+  height: 1080
+  page: https://www.last.fm/music/LVNA
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lvnasovnd.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3512765833_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lvnasovnd.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4226162246
+  source: https://lvnasovnd.bandcamp.com/album/demo
+- title: Before Growing
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3311371448_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lvnasovnd.bandcamp.com/album/before-growing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3484309959
+  source: https://lvnasovnd.bandcamp.com/album/before-growing
+- title: Nirmala
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3623980524_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lvnasovnd.bandcamp.com/album/nirmala
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4267328102
+  source: https://lvnasovnd.bandcamp.com/album/nirmala
+- title: Passage To The East
+  type: split
+  year: 2024
+  with:
+  - Farah Rud
+  - Nothing Else
+  - Repressed
+  - Plaintive
+  cover:
+    url: https://f4.bcbits.com/img/a0742294942_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stevenhouserecords.bandcamp.com/album/passage-to-the-east
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4074314336
+  source: https://stevenhouserecords.bandcamp.com/album/passage-to-the-east
+live: []
+members:
+- name: Zonda
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Agil
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Brodin
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Muh
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/LVNA
+- label: Bandcamp
+  url: https://lvnasovnd.bandcamp.com

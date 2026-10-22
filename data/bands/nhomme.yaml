@@ -1,0 +1,95 @@
+name: nhomme
+slug: nhomme
+aka:
+- NHOMME
+- Nhomme
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+- blackened
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo: null
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Two (2019)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fab10ec8d862dad7567185c7dc1e32fc.jpg
+  width: 960
+  height: 638
+  page: https://www.last.fm/music/nhomme
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nhomme.bandcamp.com
+releases:
+- title: 一種の過音
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2894382556_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/--6
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1100243158
+  source: https://zegemabeachrecords.bandcamp.com/album/--6
+- title: Two
+  type: split
+  year: 2019
+  with:
+  - pale
+  - 冬蟲夏草
+  - 明日の叙景
+  cover:
+    url: https://coverartarchive.org/release/aace67f6-4af8-40d9-b3f7-463dbbed9d59/31273844065-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=96ukCKioaTA,291mUiwSpP4,70E_FWmGw3U,tf1GW0X3_yU
+    platform: youtube
+    embed:
+      type: youtube
+      video: 96ukCKioaTA
+      videos:
+      - 96ukCKioaTA
+      - 291mUiwSpP4
+      - 70E_FWmGw3U
+      - tf1GW0X3_yU
+    tracks:
+    - title: Pale - Dakhme
+      seconds: 344
+    - title: 淋檎の謳(Apple Poetry)
+      seconds: 170
+    - title: Tochu-Kaso - Toy
+      seconds: 159
+    - title: Asunojokei - Dear Coldness
+      seconds: 276
+  source: https://musicbrainz.org/release-group/9697d40c-89c8-4305-8aa0-a5a1c0b1559c
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/73dae7bd-8b04-4439-b530-db497f4db227
+- label: Last.fm
+  url: https://www.last.fm/music/nhomme
+- label: Discogs
+  url: https://www.discogs.com/artist/7487263-Nhomme
+- label: Bandcamp
+  url: https://nhomme.bandcamp.com

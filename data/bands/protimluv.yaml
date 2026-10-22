@@ -1,0 +1,53 @@
+name: Protimluv
+slug: protimluv
+aka: []
+genres:
+- screamo
+tags: []
+country: Czechia
+country_code: CZ
+city: Prague
+region: null
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo (2024)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/163bf4831b2a902125d99c78e6259d37.jpg
+  width: 2000
+  height: 1500
+  page: https://www.last.fm/music/Protimluv
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://protimluv.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2555459480_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://protimluv.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4099636286
+  source: https://protimluv.bandcamp.com/album/demo
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Protimluv
+- label: Bandcamp
+  url: https://protimluv.bandcamp.com

@@ -1,0 +1,126 @@
+name: Claire Voyancé
+slug: claire-voyance
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- shoegaze
+- post-hardcore
+country: Finland
+country_code: FI
+city: Vaasa
+region: null
+geo: null
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2019
+  - null
+description: Claire Voyancé is a band from Vaasa, Finland, which incorporates elements of screamo, shoegaze, and ambient into its music. Formed in 2019, Claire Voyancé quickly made a name for themselves during the sudden burst of new underground Finnish emo bands, along with Alas, Letterbombs, Moshimoshi, and Gallows (Fin). At the time of writing, the band has released a few singles and a split cassette/2x 7” with fellow Finnish screamo-band Alas, and are working hard on a new and definitive album.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Claire+Voyanc%C3%A9/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/eecec077c1499d1610500d1a78d71826.jpg
+  width: 1030
+  height: 845
+  page: https://www.last.fm/music/Claire+Voyanc%C3%A9
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://clairevoyance.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2021
+  with:
+  - Alas
+  cover:
+    url: https://f4.bcbits.com/img/a0279900568_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://clairevoyance.bandcamp.com/album/alas-claire-voyanc-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1597775831
+  source: https://clairevoyance.bandcamp.com/album/alas-claire-voyanc-split
+- title: In Retrospect
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3262753890_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/in-retrospect-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1780029058
+  source: https://larry187.bandcamp.com/album/in-retrospect-2
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Letterbombs
+  cover:
+    url: https://i.discogs.com/7K_J9d19_tn0aq3g9v4XcpWA5h01Me3h7kwry_rjokI/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzIy/NzgzLTE3NTQyNDcw/MTMtNDg4Mi5qcGVn.jpeg
+    width: 600
+    height: 585
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=-sOHhwIrz5Y,St235H1-G54,CMhvNgkQKQw,vPlEMrDOrio
+    platform: youtube
+    embed:
+      type: youtube
+      video: -sOHhwIrz5Y
+      videos:
+      - -sOHhwIrz5Y
+      - St235H1-G54
+      - CMhvNgkQKQw
+      - vPlEMrDOrio
+    tracks:
+    - title: Marianne
+      seconds: 134
+    - title: Leonard
+      seconds: 103
+    - title: Little Axel
+      seconds: 132
+    - title: An Apparition Scales The Corner
+      seconds: 301
+  source: https://www.discogs.com/release/34722783-Letterbombs-Claire-Voyancé-Letterbombs-Claire-Voyancé
+live: []
+members:
+- name: Juuso Suomela
+  id: discogs:7991042
+  status: current
+  roles:
+  - drums
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Instant
+    slug: null
+  - name: Kuvotus
+    slug: null
+  - name: Touch Starved
+    slug: null
+  - name: Petturi
+    slug: null
+  - name: Gallows (Fin)
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Claire+Voyanc%C3%A9
+- label: Discogs
+  url: https://www.discogs.com/artist/9029266-Claire-Voyancé
+- label: Bandcamp
+  url: https://clairevoyance.bandcamp.com

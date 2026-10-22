@@ -1,0 +1,148 @@
+name: Lâche
+slug: lache
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Norway
+country_code: 'NO'
+city: Trondheim
+region: null
+geo: null
+formed: 2019
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Lâche is a post hardcore/screamo band. Residing in Trondheim, Norway.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/L%C3%A2che/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0016162850_10.jpg
+  width: 1200
+  height: 800
+  page: https://lachehc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lachehc.bandcamp.com
+releases:
+- title: Split Seven
+  type: split
+  year: 2019
+  with:
+  - Copper & Stars
+  cover:
+    url: https://f4.bcbits.com/img/a2435071653_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lachehc.bandcamp.com/album/split-seven
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 854950847
+  source: https://lachehc.bandcamp.com/album/split-seven
+- title: SANS
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3915349631_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lachehc.bandcamp.com/album/sans
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3736016651
+  source: https://lachehc.bandcamp.com/album/sans
+- title: Two Songs
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0070739397_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=mxwCMP3jh_w,YWDphgNud4o
+    platform: youtube
+    embed:
+      type: youtube
+      video: mxwCMP3jh_w
+      videos:
+      - mxwCMP3jh_w
+      - YWDphgNud4o
+    tracks:
+    - title: Åpenbaringen
+      seconds: 126
+    - title: Cope
+      seconds: 228
+  source: https://www.discogs.com/master/2968117-Lâche-2-Two-Songs
+- title: HELL
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0267794512_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lachehc.bandcamp.com/album/hell
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2064507704
+  source: https://lachehc.bandcamp.com/album/hell
+live: []
+members:
+- name: Jan Rune Kaasbøll
+  id: discogs:2092480
+  status: current
+  roles:
+  - drums
+  - percussion
+  years: null
+  also:
+  - name: Vi Gruer Oss
+    slug: null
+  - name: Svartsyn
+    slug: null
+  - name: Johnny And The Remains
+    slug: null
+- name: Tord Nyheim Hovde
+  id: discogs:3850165
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Concrete Steps
+    slug: null
+  - name: Fuckleberry Hinn
+    slug: null
+- name: Lars-Sverre Finstad
+  id: discogs:7159318
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Svartsyn
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/L%C3%A2che
+- label: Discogs
+  url: https://www.discogs.com/artist/7150328-Lâche-2
+- label: Bandcamp
+  url: https://lachehc.bandcamp.com

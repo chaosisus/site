@@ -1,0 +1,71 @@
+name: Flirt
+slug: flirt
+aka:
+- FLIRT
+- flirt
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Leipzig
+region: null
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo band from Leipzig, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/9846190-Flirt-19
+photo:
+  url: https://i.discogs.com/c56ZJcKRW3CRdxR9BaImwyN0aaxBqP-QFKklt6KOUqU/rs:fit/g:sm/q:90/h:514/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk4NDYx/OTAtMTY5MjYwNDQ4/Mi04NTE4LmpwZWc.jpeg
+  width: 599
+  height: 514
+  page: https://www.discogs.com/artist/9846190-Flirt-19
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/9846190-Flirt-19
+releases:
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Orbit Cinta Benjamin
+  cover:
+    url: https://f4.bcbits.com/img/a3512908336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://badhealthrecords.bandcamp.com/album/split-orbit-cinta-benjamin-flirt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3662533749
+  source: https://badhealthrecords.bandcamp.com/album/split-orbit-cinta-benjamin-flirt
+- title: Flirt
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1532666600_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zzdiy.bandcamp.com/album/flirt-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2977366285
+  source: https://zzdiy.bandcamp.com/album/flirt-10
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/9846190-Flirt-19

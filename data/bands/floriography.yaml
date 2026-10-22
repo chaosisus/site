@@ -1,0 +1,79 @@
+name: Floriography
+slug: floriography
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Göteborg
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo (2026)'
+periods: null
+description: Young screamo band from sweden making wacky sad music!
+description_source:
+  label: Bandcamp
+  url: https://floriography031.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0045426854_10.jpg
+  width: 1200
+  height: 479
+  page: https://floriography031.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://floriography031.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0013443770_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://floriography031.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4066972507
+  source: https://floriography031.bandcamp.com/album/demo
+live: []
+members:
+- name: Leon
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Noah
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Sam
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Floriography
+- label: Bandcamp
+  url: https://floriography031.bandcamp.com

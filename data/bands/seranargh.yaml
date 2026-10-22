@@ -1,0 +1,83 @@
+name: Seranargh
+slug: seranargh
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo : Manuskrip Kerapuhan (2026)'
+periods: null
+description: Seranargh is a Mathy Skramz band from Klang Valley, Malaysia, formed in November 2025. Their name is derived from the Malay phrase “sumpah seranah,” symbolizing intense emotion and confrontation. They blend Screamo/Skramz, Hardcore Punk, Math Rock, and Midwest Emo, with a subtle Nusantara influence, creating a chaotic yet calculated sound inspired by bands like Envy and Sans Visage.
+description_source:
+  label: Bandcamp
+  url: https://seranargh.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0045114067_10.jpg
+  width: 675
+  height: 1200
+  page: https://seranargh.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://seranargh.bandcamp.com
+releases:
+- title: 'Demo : Manuskrip Kerapuhan'
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0323130963_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seranargh.bandcamp.com/album/demo-manuskrip-kerapuhan
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3070449854
+  source: https://seranargh.bandcamp.com/album/demo-manuskrip-kerapuhan
+live: []
+members:
+- name: Hariz
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nol
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mal
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Peng
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Seranargh
+- label: Bandcamp
+  url: https://seranargh.bandcamp.com

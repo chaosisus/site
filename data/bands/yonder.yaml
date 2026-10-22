@@ -1,0 +1,66 @@
+name: yonder
+slug: yonder
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: demo (2025)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0040806851_10.jpg
+  width: 351
+  height: 586
+  page: https://yonderworld.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://yonderworld.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3359714963_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yonderworld.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 745713716
+  source: https://yonderworld.bandcamp.com/album/demo
+live: []
+members:
+- name: sarah
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: marko
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://yonderworld.bandcamp.com

@@ -1,0 +1,88 @@
+name: Errata
+slug: errata
+aka:
+- errata
+genres:
+- screamo
+tags:
+- mathy
+- post-hardcore
+country: Brazil
+country_code: BR
+city: São Paulo
+region: null
+geo: null
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Cognac Al Dente (2012)'
+periods: null
+description: Jazzcore band from North Bend (US)
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Errata/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003542211_10.jpg
+  width: 612
+  height: 612
+  page: https://errata.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://errata.bandcamp.com
+releases:
+- title: Cognac Al Dente
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3291385061_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://errata.bandcamp.com/album/cognac-al-dente
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2395235213
+  source: https://errata.bandcamp.com/album/cognac-al-dente
+live: []
+members:
+- name: titi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: gyosa
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: frágua
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: nuno
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: aron
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/87368c16-4638-42d6-bbc7-f92bd3f4d8a9
+- label: Bandcamp
+  url: https://errata.bandcamp.com

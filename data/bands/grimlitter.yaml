@@ -1,0 +1,74 @@
+name: grimlitter
+slug: grimlitter
+aka:
+- Grimlitter
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Follicle (2023)'
+periods: null
+description: Screamo band from Brooklyn, NY.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/14584255-Grimlitter
+photo:
+  url: https://f4.bcbits.com/img/0034393398_10.jpg
+  width: 1170
+  height: 738
+  page: https://grimlitter.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://grimlitter.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://i.discogs.com/S70pTu8gy6Ve9xTvl6JS-oyrWJtJxESSM-Y-ZCEsz4c/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjYy/NzA0LTE3MzUxNTQz/NzAtMjc0OC5qcGVn.jpeg
+    width: 597
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/32662704-Grimlitter-Demo-
+- title: Follicle
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1404285937_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nMW4pGA6uYjezon5UO0vjpJV3cxLjwx4w
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nMW4pGA6uYjezon5UO0vjpJV3cxLjwx4w
+    tracks:
+    - title: Glass
+      seconds: 152
+    - title: She Views Her Canvas
+      seconds: 182
+  source: https://www.discogs.com/master/3550121-Grimlitter-Follicle
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/grimlitter
+- label: Discogs
+  url: https://www.discogs.com/artist/14584255-Grimlitter
+- label: Bandcamp
+  url: https://grimlitter.bandcamp.com

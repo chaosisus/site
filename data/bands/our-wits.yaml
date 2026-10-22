@@ -1,0 +1,106 @@
+name: Our Wits
+slug: our-wits
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New Jersey
+geo: null
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2014
+  - null
+description: Kristeva meets de Beauvoir in the moshpit. NJ post-screamo quartet founded in 2014.
+description_source:
+  label: Bandcamp
+  url: https://ourwitsnj.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0042599545_10.jpg
+  width: 1200
+  height: 800
+  page: https://ourwitsnj.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ourwitsnj.bandcamp.com
+releases:
+- title: The Manifesto
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0523207949_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ourwitsnj.bandcamp.com/album/the-manifesto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1920148901
+  source: https://ourwitsnj.bandcamp.com/album/the-manifesto
+- title: Let Me Join You
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0774129930_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fiadh.bandcamp.com/album/let-me-join-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3438000112
+  source: https://fiadh.bandcamp.com/album/let-me-join-you
+live: []
+members:
+- name: Dean Scordilis
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt Billy
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mark Boulanger
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Massa Nera
+    slug: massa-nera
+- name: Nagee Diaz-Corpening
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/54b1fad3-403d-4a83-a3e1-194d3f51b790
+- label: Last.fm
+  url: https://www.last.fm/music/Our+Wits
+- label: Bandcamp
+  url: https://ourwitsnj.bandcamp.com

@@ -1,0 +1,89 @@
+name: Sephia
+slug: sephia
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo (2025)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0040444553_10.jpg
+  width: 1200
+  height: 1200
+  page: https://sephiaemo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sephiaemo.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0656927517_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sephiaemo.bandcamp.com/album/demo-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2323381445
+  source: https://sephiaemo.bandcamp.com/album/demo-2025
+live: []
+members:
+- name: Iskandar
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Adnin
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Danny
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ray
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tavian
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sephia
+- label: Bandcamp
+  url: https://sephiaemo.bandcamp.com

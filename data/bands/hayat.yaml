@@ -1,0 +1,81 @@
+name: Hayat
+slug: hayat
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo: Gulat / B.U.M.I (2025)'
+periods: null
+description: Hayat is a Malaysian screamo band blending skramz chaos with atmospheric post-rock and math-rock layers. Their music channels raw emotions — regret, mental struggle, isolation, and grief — through fierce vocals and dense soundscapes.
+description_source:
+  label: Bandcamp
+  url: https://hayat.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0041556071_10.jpg
+  width: 720
+  height: 905
+  page: https://hayat.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hayat.bandcamp.com
+releases:
+- title: 'Demo: Gulat / B.U.M.I'
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2168395083_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hayat.bandcamp.com/album/demo-gulat-b-u-m-i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 737340864
+  source: https://hayat.bandcamp.com/album/demo-gulat-b-u-m-i
+live: []
+members:
+- name: Zuan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nol
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Maz
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Peng
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://hayat.bandcamp.com

@@ -1,0 +1,100 @@
+name: STEZK
+slug: stezk
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: Czechia
+country_code: CZ
+city: Prague
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 4 piece emohc/crust band from Prague (CZ). Born from the love of raw 90s emo hc and heavy, apocalyptic crust, we blend melody and chaos, vulnerability and rage. We don’t stick to genres—we just play what feels urgent.
+description_source:
+  label: Bandcamp
+  url: https://stezk.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0039367414_10.jpg
+  width: 1200
+  height: 222
+  page: https://stezk.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://stezk.bandcamp.com
+releases:
+- title: Live_Futra_Orlová_25
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3047533643_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stezk.bandcamp.com/album/live-futra-orlov-25
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 306507984
+  source: https://stezk.bandcamp.com/album/live-futra-orlov-25
+- title: Na pokraji
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0935988916_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stezk.bandcamp.com/album/na-pokraji
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3609500566
+  source: https://stezk.bandcamp.com/album/na-pokraji
+live: []
+members:
+- name: Josíf
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Lukáš
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Tomáš
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mič
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/STEZK
+- label: Bandcamp
+  url: https://stezk.bandcamp.com

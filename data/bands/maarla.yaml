@@ -1,0 +1,47 @@
+name: Maarla
+slug: maarla
+aka: []
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Nantes
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://maarla.bandcamp.com
+releases:
+- title: Le chant des ruines
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0815720945_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maarla.bandcamp.com/album/le-chant-des-ruines
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4098301397
+  source: https://maarla.bandcamp.com/album/le-chant-des-ruines
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Maarla
+- label: Bandcamp
+  url: https://maarla.bandcamp.com
