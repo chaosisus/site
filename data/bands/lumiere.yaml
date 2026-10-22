@@ -1,0 +1,85 @@
+name: Lumière
+slug: lumiere
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Bologna
+region: null
+geo:
+  lat: 44.4938
+  lon: 11.3387
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: extravagant emoviolence from Bologna IT.
+description_source:
+  label: Bandcamp
+  url: https://lumiereagainstfashion.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0046075786_10.jpg
+  width: 900
+  height: 1200
+  page: https://lumiereagainstfashion.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lumiereagainstfashion.bandcamp.com
+releases:
+- title: Promo '26
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0726317906_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lumiereagainstfashion.bandcamp.com/album/promo-26
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1570212536
+      track: 2605705216
+  source: https://lumiereagainstfashion.bandcamp.com/album/promo-26
+  with_links: []
+live: []
+members:
+- name: Fede
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Martino
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Caino
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Cri
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://lumiereagainstfashion.bandcamp.com

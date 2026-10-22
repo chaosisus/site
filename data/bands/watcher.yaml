@@ -1,0 +1,112 @@
+name: Watcher
+slug: watcher
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Victoria
+region: British Columbia
+geo:
+  lat: 48.4359
+  lon: -123.3516
+formed: 2021
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: 1 Anguished and impassioned emotional hardcore in the vein of Pg. Watcher carry on Victoria BC's legacy of great emo hardcore.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Watcher/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://watcherbc.bandcamp.com
+releases:
+- title: Between Signs and Suns
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2865355833_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://watcherbc.bandcamp.com/album/between-signs-and-suns
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3280252928
+      track: 20227127
+  source: https://watcherbc.bandcamp.com/album/between-signs-and-suns
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Mahria
+  cover:
+    url: https://f4.bcbits.com/img/a2019584699_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://watcherbc.bandcamp.com/album/split-with-mahria
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 929739430
+      track: 4198631763
+  source: https://watcherbc.bandcamp.com/album/split-with-mahria
+  with_links:
+  - name: Mahria
+    slug: mahria
+live: []
+members:
+- name: Nick
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Paul
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tyler
+  id: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Richard
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Kris
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Rayleigh
+  slug: rayleigh
+  via:
+  - Paul Maas
+sources:
+- label: Bandcamp
+  url: https://watcherbc.bandcamp.com

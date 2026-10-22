@@ -1,0 +1,81 @@
+name: Mountain Peaks
+slug: mountain-peaks
+aka:
+- mountain peaks
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+country: United Kingdom
+country_code: GB
+city: Norwich
+region: null
+geo:
+  lat: 52.6278
+  lon: 1.2983
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: three piece skramz/post hardcore trio based in Norwich, integrating a variety of styles, from midwest emo style twinkly guitars to skramz vocals and elements. our Influences include the likes of algae bloom and Suis La Lune, alongside Touche Amore and La Dispute.
+description_source:
+  label: Bandcamp
+  url: https://mountainpeaksbanduk.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0041470070_10.jpg
+  width: 800
+  height: 1200
+  page: https://mountainpeaksbanduk.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mountainpeaksbanduk.bandcamp.com
+releases:
+- title: what could have been (i could have been more)
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3107014079_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mountainpeaksbanduk.bandcamp.com/album/what-could-have-been-i-could-have-been-more
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1741295476
+      track: 3237955272
+  source: https://mountainpeaksbanduk.bandcamp.com/album/what-could-have-been-i-could-have-been-more
+  with_links: []
+live:
+- title: Mountain Peaks - Full Performance (live at Paradiddles, Worcester - 16th February 24)
+  url: https://www.youtube.com/watch?v=Gjkjgh7hoDU
+  channel: The Front Lines of the Discotheque
+  kind: full_set
+  year: 2024
+  seconds: 1480
+  views: 245
+  embed:
+    type: youtube
+    video: Gjkjgh7hoDU
+- title: mountain peaks - stargazers live (at Voodoo Daddy's Showroom)
+  url: https://www.youtube.com/watch?v=uJzrlB4E1d0
+  channel: mountain peaks
+  kind: live_song
+  year: 2024
+  seconds: 224
+  views: 136
+  embed:
+    type: youtube
+    video: uJzrlB4E1d0
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mountain+Peaks
+- label: Bandcamp
+  url: https://mountainpeaksbanduk.bandcamp.com

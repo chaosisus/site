@@ -1,0 +1,70 @@
+name: Woundsthatneverheal
+slug: woundsthatneverheal
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Linköping
+region: null
+geo:
+  lat: 58.4109
+  lon: 15.6216
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 2 person screamo/second wave emo from Linköping, Sweden.
+description_source:
+  label: Bandcamp
+  url: https://woundsthatneverheal.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://woundsthatneverheal.bandcamp.com
+releases:
+- title: Mio Min Mio
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3933616524_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://woundsthatneverheal.bandcamp.com/album/mio-min-mio
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 267839693
+      track: 212078351
+  source: https://woundsthatneverheal.bandcamp.com/album/mio-min-mio
+  with_links: []
+live: []
+members:
+- name: Devin
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Linus
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Woundsthatneverheal
+- label: Bandcamp
+  url: https://woundsthatneverheal.bandcamp.com
