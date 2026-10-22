@@ -20,15 +20,6 @@
 .atlas-map .leaflet-tile-pane { filter: sepia(.12); }
 .atlas-map .leaflet-labels-pane { pointer-events: none; opacity: .8; }
 
-.pin {
-  border: 1px solid var(--soot);
-  background: var(--muted);
-  box-shadow: 0 0 0 1px rgba(237, 233, 224, .25);
-}
-.pin.active { background: var(--green); }
-.pin.inactive { background: var(--red); }
-.pin:hover, .pin:focus-visible { border-color: var(--ink); }
-.pin:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 
 .cluster {
   display: grid;
@@ -40,11 +31,50 @@
   font-size: 12px;
   font-weight: 700;
   line-height: 1;
+  cursor: pointer;
 }
 .cluster span { color: var(--count); }
 .cluster:hover { background: var(--ink); }
 .cluster:hover span { color: var(--bg); }
 .cluster:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.atlas-map .tag-photo img { display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: cover; }
+.tag-photo i {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background: var(--line);
+  color: var(--muted);
+  font: 700 18px/1 var(--mono);
+  text-transform: uppercase;
+}
+
+.tag { display: flex; flex-direction: column; align-items: center; gap: 3px; background: none; border: 0; cursor: pointer; }
+.tag-photo {
+  width: 48px;
+  height: 48px;
+  flex: none;
+  border: 2px solid var(--ink);
+  background: #000;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, .55);
+  overflow: hidden;
+}
+.tag-name {
+  max-width: 104px;
+  padding: 2px 4px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+  background: rgba(0, 0, 0, .82);
+  color: var(--ink);
+  font: 11px/1.2 var(--mono);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.tag.bare .tag-name { padding: 4px 6px; border: 1px solid var(--line-strong); }
+.tag:hover .tag-photo, .tag:focus-visible .tag-photo { border-color: var(--green); }
+.tag:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 
 .leaflet-cluster-anim .leaflet-marker-icon { transition: transform .3s ease-out, opacity .3s ease-in; }
 .leaflet-cluster-spider-leg { transition: stroke-dashoffset .3s ease-out, stroke-opacity .3s ease-in; }
@@ -91,3 +121,4 @@
   .atlas-map { height: clamp(360px, 68dvh, 640px); margin: 0 calc(-1 * var(--gutter)); border-left: 0; border-right: 0; }
   .js .filters:not(.open) + .vh + .bands + .atlas { margin-top: 14px; }
 }
+
