@@ -48,6 +48,10 @@
     {{ block "scripts" . }}{{ end }}
     <script src="{{ partialCached "asset.html" "saved.js" "saved.js" }}" defer></script>
     <script src="{{ partialCached "asset.html" "profile.js" "profile.js" }}" defer></script>
-    <script src="{{ partialCached "asset.html" "player/player.js" "player/player.js" }}" data-bands="{{ with .Params.player_bands }}{{ . | relURL }}{{ else }}{{ "search.json" | relURL }}{{ end }}" defer></script>
+    {{- $intakePlayer := or .Params.intake (eq .Layout "admin-bands") -}}
+    {{- $playerBands := "search.json" -}}
+    {{- if $intakePlayer }}{{ $playerBands = "admin/intake-search.json" }}{{ end -}}
+    {{- with .Params.player_bands }}{{ $playerBands = . }}{{ end -}}
+    <script src="{{ partialCached "asset.html" "player/player.js" "player/player.js" }}" data-bands="{{ $playerBands | relURL }}" data-profiles="{{ if $intakePlayer }}{{ "admin/intake/" | relURL }}{{ else }}{{ "bands/" | relURL }}{{ end }}" defer></script>
   </body>
 </html>

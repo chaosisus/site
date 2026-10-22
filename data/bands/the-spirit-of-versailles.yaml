@@ -52,6 +52,15 @@ releases:
     embed:
       type: youtube
       video: ynLTi4XqZtU
+    tracks:
+    - title: Today & Tomorrow
+      start: 0
+    - title: A borrowed light
+      start: 195
+    - title: Wasted time
+      start: 405
+    - title: Reverse
+      start: 555
   source: https://musicbrainz.org/release-group/195fae69-ed7e-4eaa-b468-a35a1a753b70
   with_links: []
 - title: The Confluence of All the Senses
@@ -68,6 +77,19 @@ releases:
     embed:
       type: youtube
       video: R4QvbybrjF4
+    tracks:
+    - title: A Day to end all days
+      start: 0
+    - title: The Followers
+      start: 224
+    - title: The Line between us
+      start: 440
+    - title: Yellow stained walls
+      start: 632
+    - title: Better left unsaid
+      start: 810
+    - title: Another Day
+      start: 1025
   source: https://musicbrainz.org/release-group/7c2954bd-c1bc-3aaa-b4c1-69aec7c8461c
   with_links: []
 - title: Split
@@ -85,6 +107,15 @@ releases:
     embed:
       type: youtube
       video: xLqv3YBv3Bs
+    tracks:
+    - title: Spirit – One
+      start: 0
+    - title: Spirit – Two
+      start: 134
+    - title: Saqqara – Song number one
+      start: 330
+    - title: Saqqara – Song number two
+      start: 489
   source: https://musicbrainz.org/release-group/e187f8f4-b406-4c47-8f38-89f241d4d5bd
   with_links:
   - name: Saqqara
@@ -104,6 +135,15 @@ releases:
     embed:
       type: youtube
       video: 8jAiM4rPNyk
+    tracks:
+    - title: Spirit of Versailles – Headlines
+      start: 0
+    - title: Spirit of Versailles – Untitled
+      start: 197
+    - title: Rise from Ruin – Jonathan Brisby
+      start: 371
+    - title: Rise from Ruin – Winter
+      start: 477
   source: https://musicbrainz.org/release-group/55e964a8-d068-4f84-9fd4-a83d7686af94
   with_links:
   - name: Rise From Ruin
@@ -142,6 +182,23 @@ releases:
     embed:
       type: youtube
       video: eINjp785y5A
+    tracks:
+    - title: The Object of your Desire
+      start: 0
+    - title: Recite this Dialogue
+      start: 116
+    - title: Drive Home, let it ring
+      start: 305
+    - title: A Form of closure
+      start: 474
+    - title: How to go to sleep
+      start: 644
+    - title: Everything else comes second
+      start: 760
+    - title: Because there aren't enough hours in the day
+      start: 951
+    - title: Pranks for the memories
+      start: 1190
   source: https://musicbrainz.org/release-group/d2ef2dfb-28ec-4873-96b0-a18d9180088f
   with_links: []
 - title: '...Is Dead'

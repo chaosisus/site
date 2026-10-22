@@ -761,3 +761,17 @@ main.about { max-width: calc(68ch + 64px); min-height: 70vh; margin: 24px auto 0
   .record-save { opacity: .65; }
 }
 
+
+.tracklist { margin-top: 8px; font-size: 12px; }
+.tracklist summary { cursor: pointer; color: var(--muted); list-style: none; }
+.tracklist summary::-webkit-details-marker { display: none; }
+.tracklist summary::before { content: "+ "; }
+.tracklist[open] summary::before { content: "\2212 "; }
+.tracklist summary .n { margin-left: 4px; color: var(--count); font-size: 11px; font-variant-numeric: tabular-nums; }
+.tracklist ol { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 1px; }
+.tracklist li.side { padding: 6px 0 2px; color: var(--dim); font-size: 11.5px; }
+.tracklist button { display: flex; width: 100%; justify-content: space-between; gap: 10px; padding: 3px 6px; border: 0; border-left: 2px solid transparent; background: none; color: var(--muted); font: inherit; text-align: left; cursor: pointer; }
+.tracklist button:hover { color: var(--ink); background: var(--card); }
+.tracklist button[aria-current] { border-left-color: var(--green); color: var(--ink); }
+.tracklist .tt { min-width: 0; overflow-wrap: anywhere; }
+.tracklist time { flex: none; color: var(--dim); font-variant-numeric: tabular-nums; }

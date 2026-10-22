@@ -107,6 +107,15 @@ releases:
       - 8QM0LPxso08
       - 8PvV8dmRKlU
       - 4TOBPshJt6M
+    tracks:
+    - title: XXXX
+      seconds: 555
+    - title: DEAD LIKE ME - Le fils du pire des prédateurs - Clair
+      seconds: 184
+    - title: DEAD LIKE ME - Le fils du pire des prédateurs - Obscur
+      seconds: 128
+    - title: DEAD LIKE ME - Chien de nuit
+      seconds: 260
   source: https://www.discogs.com/release/3715091-Gerda-3-Dead-Like-Me-Me-And-Gerda-Are-Both-Dead-Like-You
   with_links:
   - name: Dead Like Me
@@ -143,6 +152,11 @@ releases:
     embed:
       type: youtube
       video: auXh532NTFA
+    tracks:
+    - title: Gerda - Vipera
+      start: 0
+    - title: Lleroy - Siluro
+      start: 198
   source: https://www.discogs.com/release/10464051-Gerda-3-Lleroy-Vipera-Siluro
   with_links:
   - name: Lleroy

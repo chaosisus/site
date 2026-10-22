@@ -51,6 +51,11 @@ releases:
     embed:
       type: youtube
       video: WZLK1P15pgA
+    tracks:
+    - title: My point of you - Catapult
+      start: 0
+    - title: at first, at first - Ballista
+      start: 197
   source: https://musicbrainz.org/release-group/4fab5fa6-4592-4269-a0fb-8d9bcdf17886
   with_links:
   - name: my point of you

@@ -43,6 +43,17 @@ releases:
     embed:
       type: youtube
       video: 4QCWDiz-gAs
+    tracks:
+    - title: Bridge
+      start: 0
+    - title: Blow
+      start: 225
+    - title: Red In The Face
+      start: 520
+    - title: No Name
+      start: 621
+    - title: Behind The Truth
+      start: 1064
   source: https://musicbrainz.org/release-group/06a53d67-e34d-41fc-836d-1cad909d52c0
   with_links: []
 - title: 98 In Summer
@@ -75,6 +86,17 @@ releases:
     embed:
       type: youtube
       video: fbQFUCBQIOY
+    tracks:
+    - title: Two Suns Day
+      start: 0
+    - title: Your Own Gain
+      start: 325
+    - title: Fate
+      start: 604
+    - title: Machine And Me
+      start: 1016
+    - title: Human Pattern
+      start: 1202
   source: https://musicbrainz.org/release-group/dab5f273-5203-479c-980e-51877914a986
   with_links: []
 - title: A Naked Landscape
@@ -91,6 +113,11 @@ releases:
     embed:
       type: youtube
       video: b3SR11_6mg4
+    tracks:
+    - title: Brown Knife
+      start: 0
+    - title: The Belt of Sleep Freeze
+      start: 659
   source: https://musicbrainz.org/release-group/e0af0b25-1050-47b3-a302-6d7f76e116e4
   with_links: []
 - title: Kulara

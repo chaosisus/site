@@ -317,6 +317,13 @@ members:
     slug: null
   - name: Lowry
     slug: null
+- name: David Norman
+  id: person:david-norman
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected:
 - name: Coma Of Eris
   slug: coma-of-eris

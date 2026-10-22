@@ -65,6 +65,22 @@ releases:
     embed:
       type: youtube
       video: KXYqpHFSJNc
+    tracks:
+    - title: Neil Perry – Breathing With One Bad Lung
+      start: 0
+      side: A
+    - title: Neil Perry – There's A Fine Line Between Thrift Store And White Trash
+      start: 80
+      side: A
+    - title: Neil Perry – A Friend Is A Lesson To Be Learned
+      start: 139
+      side: A
+    - title: Kaospilot – 16.6.2000
+      start: 240
+      side: B
+    - title: Kaospilot – The Noise From The Bell Killed Me
+      start: 325
+      side: B
   source: https://musicbrainz.org/release-group/1aeaa725-a64d-4c95-83b3-954fb741df6f
   with_links:
   - name: Neil Perry
@@ -100,6 +116,11 @@ releases:
     embed:
       type: youtube
       video: 148IdexpluE
+    tracks:
+    - title: Van Johnson - Spabator
+      start: 0
+    - title: Kaospilot - Vivre Sa Vie
+      start: 253
   source: https://musicbrainz.org/release-group/5f2a99de-6598-4e93-97a2-5888c3bfbed5
   with_links:
   - name: Van Johnson
@@ -118,6 +139,31 @@ releases:
     embed:
       type: youtube
       video: lJ8et8oEz8k
+    tracks:
+    - title: Lunar
+      start: 0
+    - title: When The Wind Turns Her Hand
+      start: 88
+    - title: Shadows
+      start: 284
+    - title: The Indian Became A Thunderbird
+      start: 519
+    - title: Ad Infinitum
+      start: 720
+    - title: Colossus
+      start: 1114
+    - title: The Death Knell
+      start: 1262
+    - title: The Symphony Plays With Nature´s Crime
+      start: 1420
+    - title: Weak Hands May Equal Firm Valor
+      start: 1625
+    - title: Petroglyphs
+      start: 1737
+    - title: Foruten Tid
+      start: 1903
+    - title: Vivre Sa Vie
+      start: 2008
   source: https://musicbrainz.org/release-group/68217522-9db2-4dd2-af13-cf84a03c684e
   with_links: []
 live:

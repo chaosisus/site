@@ -106,6 +106,13 @@ releases:
     embed:
       type: youtube
       video: JxDwPn8F19o
+    tracks:
+    - title: L'antietam - "Brick Walls"
+      start: 0
+    - title: L'antietam - "Two Birds"
+      start: 87
+    - title: Furnace - "I Rest Easy Your Ship Has Sailed"
+      start: 227
   source: https://musicbrainz.org/release-group/f64fc3fe-242f-44c4-89b0-75ac36af2a6c
   with_links:
   - name: Furnace

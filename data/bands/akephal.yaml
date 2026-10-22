@@ -47,6 +47,19 @@ releases:
     embed:
       type: youtube
       video: Pb11VxCvLRA
+    tracks:
+    - title: Profilneurose
+      start: 0
+      side: A
+    - title: 08/15 Ausserordentlich
+      start: 188
+      side: A
+    - title: Imitation
+      start: 384
+      side: B
+    - title: Maschine
+      start: 523
+      side: B
   source: https://www.discogs.com/release/1795454-Akephal-Kopflos
   with_links: []
 - title: Akephal
@@ -63,6 +76,21 @@ releases:
     embed:
       type: youtube
       video: qa9a033Z4Ws
+    tracks:
+    - title: So lange
+      start: 0
+    - title: Rastlos
+      start: 226
+    - title: Zeitgefühl
+      start: 335
+    - title: Feuer und Flamme
+      start: 470
+    - title: Kaleidoskop
+      start: 584
+    - title: Schall und Rauch
+      start: 774
+    - title: Am Rande
+      start: 956
   source: https://www.discogs.com/release/2039373-Akephal-Akephal
   with_links: []
 live: []

@@ -49,6 +49,25 @@ releases:
     embed:
       type: youtube
       video: d0PeuLEsM-k
+    tracks:
+    - title: Head Cold
+      start: 0
+      side: A
+    - title: Undertaking
+      start: 198
+      side: A
+    - title: Indecision
+      start: 292
+      side: A
+    - title: This Time
+      start: 445
+      side: B
+    - title: Never Ever
+      start: 606
+      side: B
+    - title: Has Been
+      start: 692
+      side: B
   source: https://musicbrainz.org/release-group/869cc369-0485-30b7-abeb-eb06c2f97dbb
   with_links: []
 - title: Heroin
@@ -72,6 +91,19 @@ releases:
       - d2RUUtuMc8U
       - z4SqeVwvics
       - wolF6gz4Q2c
+    tracks:
+    - title: Meaning Less
+      seconds: 125
+    - title: A Portion
+      seconds: 74
+    - title: The Obvious
+      seconds: 122
+    - title: In General
+      seconds: 116
+    - title: Moving Parts
+      seconds: 69
+    - title: Another
+      seconds: 320
   source: https://musicbrainz.org/release-group/3d67a250-8626-314e-a869-4748c4c38c9f
   with_links: []
 live: []

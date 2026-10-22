@@ -57,6 +57,17 @@ releases:
     embed:
       type: youtube
       video: 76gcXv5IZiI
+    tracks:
+    - title: Disease
+      start: 0
+    - title: 'Line #1'
+      start: 168
+    - title: Clean shade of dirty
+      start: 267
+    - title: Warsaw
+      start: 340
+    - title: Blue note
+      start: 470
   source: https://musicbrainz.org/release-group/5db35e7e-7bb9-4b41-8ad5-039059ffcde4
   with_links: []
 - title: Split

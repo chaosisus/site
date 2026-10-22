@@ -50,6 +50,15 @@ releases:
     embed:
       type: youtube
       video: MeFoXUwahh4
+    tracks:
+    - title: Memoria Grigia
+      start: 0
+    - title: Aussitôt Mort, Aussitôt Mort
+      start: 208
+    - title: Une Once De Courage
+      start: 413
+    - title: Le Desespoir Des Singes
+      start: 711
   source: https://musicbrainz.org/release-group/ed0a7df2-65a4-31b8-962f-8d3175890e7b
   with_links: []
 - title: Split
@@ -70,6 +79,11 @@ releases:
       videos:
       - onh9RIBfB-Q
       - SixLSH_SIr0
+    tracks:
+    - title: Balboa - The north.wmv
+      seconds: 158
+    - title: Dur Comme La Banalité
+      seconds: 231
   source: https://musicbrainz.org/release-group/e0604601-5e68-418f-a4ee-26e86e9f80fb
   with_links:
   - name: Balboa
@@ -95,6 +109,19 @@ releases:
       - -ehZt6kEXkY
       - SixLSH_SIr0
       - bk8Bayd3VWo
+    tracks:
+    - title: Memoria Grigia
+      seconds: 208
+    - title: Aussitot Dort, Aussitot Mort
+      seconds: 203
+    - title: Une Once De Courage
+      seconds: 296
+    - title: Le Desespoir Des Singes
+      seconds: 224
+    - title: Dur Comme La Banalité
+      seconds: 231
+    - title: Percute
+      seconds: 387
   source: https://musicbrainz.org/release-group/743e46c4-b47a-33c0-98f1-d3676edc111b
   with_links: []
 - title: Montuenga
@@ -128,6 +155,15 @@ releases:
     embed:
       type: youtube
       playlist: OLAK5uy_nYvPaFKaDmM7Z1SlASmfWtnkwMwRpxPlg
+    tracks:
+    - title: Lost Title
+      seconds: 167
+    - title: Inversion Operation
+      seconds: 332
+    - title: Une defaite a la piaule
+      seconds: 382
+    - title: Supraliminaire
+      seconds: 364
   source: https://musicbrainz.org/release-group/7a5cd5b7-9ba4-473d-b14c-5c3f7363b9bb
   with_links:
   - name: heaven in her arms
@@ -168,6 +204,11 @@ releases:
       videos:
       - jeW2BNnzsrk
       - yVs-ElkfTIg
+    tracks:
+    - title: La Ride Du Lion
+      seconds: 503
+    - title: Sur Un Radeau, Des Cannibales
+      seconds: 501
   source: https://musicbrainz.org/release-group/adcacf0d-04d1-4de7-a000-947f683948bb
   with_links: []
 live:

@@ -49,6 +49,13 @@ releases:
     embed:
       type: youtube
       video: 8xsl5zWhL7I
+    tracks:
+    - title: Gameboy
+      start: 0
+    - title: I am befreit
+      start: 210
+    - title: Zeitlos
+      start: 377
   source: https://www.discogs.com/master/1766284-Kontrapunkt-Kontrapunkt
   with_links: []
 - title: Split
@@ -66,6 +73,13 @@ releases:
     embed:
       type: youtube
       video: rpPCZj_ObPE
+    tracks:
+    - title: Single State Of Man - We Are Humans And Not Cyborgs
+      start: 0
+    - title: Kontrapunkt - Spiegelkabinett
+      start: 246
+    - title: Kontrapunkt - Viel Rauch Um Nichts
+      start: 370
   source: https://www.discogs.com/release/7073925-Kontrapunkt-Single-State-Of-Man-Split-Cassette
   with_links:
   - name: Single State Of Man
@@ -84,6 +98,19 @@ releases:
     embed:
       type: youtube
       video: 0Bx1B2SqIc8
+    tracks:
+    - title: Still Schweigen
+      start: 0
+    - title: Endeffekt
+      start: 193
+    - title: Zier
+      start: 306
+    - title: Polaroid
+      start: 401
+    - title: Viel Rauch Um Nichts
+      start: 476
+    - title: Perspektive Negativ
+      start: 564
   source: https://www.discogs.com/master/1173882-Kontrapunkt-Du-Denkst-Du-Hoffst-Du-Fühlst
   with_links: []
 - title: Goodbye
@@ -100,6 +127,21 @@ releases:
     embed:
       type: youtube
       video: TiVMktaIwp8
+    tracks:
+    - title: Perspektive negativ
+      start: 0
+    - title: Spiegelkabinett
+      start: 158
+    - title: Zeitlos
+      start: 265
+    - title: Nordpol/Südpol
+      start: 510
+    - title: Du und Ich gegen den Rest der Welt? - Nein!
+      start: 700
+    - title: Polaroid
+      start: 941
+    - title: Alles wird besser
+      start: 1015
   source: https://www.discogs.com/release/7074680-Kontrapunkt-Goodbye-Tape
   with_links: []
 live: []

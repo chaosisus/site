@@ -69,6 +69,19 @@ releases:
     embed:
       type: youtube
       video: -kiWrXUwQ-g
+    tracks:
+    - title: Anomie – Soumission
+      start: 0
+      side: A
+    - title: Anomie – Seul Avec Mes Pensées
+      start: 268
+      side: A
+    - title: Peu Être – L'Étau De La Dette
+      start: 439
+      side: B
+    - title: Peu Être – Introduction À La Mémoire
+      start: 657
+      side: B
   source: https://musicbrainz.org/release-group/25f3733c-d66e-4cd4-96c8-37a63e73457d
   with_links:
   - name: Anomie
@@ -87,6 +100,15 @@ releases:
     embed:
       type: youtube
       video: k7_W9boreeQ
+    tracks:
+    - title: Les Deux Cents Familles
+      start: 0
+    - title: Le Coeur Révélateur
+      start: 215
+    - title: Zetkin
+      start: 412
+    - title: Eclipse
+      start: 652
   source: https://www.discogs.com/release/2823485-Peu-Être-Peu-Être
   with_links: []
 - title: Split
@@ -125,6 +147,23 @@ releases:
     embed:
       type: youtube
       video: mlYsG-Ek2rQ
+    tracks:
+    - title: Peu Etre - Tchen
+      start: 0
+    - title: Peu Etre - Le Partage Des Consequences
+      start: 156
+    - title: Peu Etre - Le Sous-Bois
+      start: 312
+    - title: Peu Etre - Choisir
+      start: 491
+    - title: Peu Etre - Ma Soeur Est Armee
+      start: 640
+    - title: Peu Etre - En Avant
+      start: 820
+    - title: Peu Etre - L'ivresse Des Sens
+      start: 970
+    - title: Peu Etre - Se Battre
+      start: 1162
   source: https://www.discogs.com/release/3231751-Peu-Être-Peu-Être
   with_links: []
 live: []

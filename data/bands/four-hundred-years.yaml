@@ -55,6 +55,15 @@ releases:
       - YC0s-NiMnhc
       - SIXU9hjQauo
       - 2YRJYh3-J88
+    tracks:
+    - title: Signal
+      seconds: 115
+    - title: Red Tape
+      seconds: 98
+    - title: Lock Up
+      seconds: 116
+    - title: Hoodwinked
+      seconds: 195
   source: https://musicbrainz.org/release-group/423c5962-5621-4070-a3fa-0fb5923ac393
   with_links:
   - name: Sleepytime Trio
@@ -73,6 +82,37 @@ releases:
     embed:
       type: youtube
       video: jq4Fk4nuMPI
+    tracks:
+    - title: Intro
+      start: 0
+      side: A
+    - title: Lifesupport
+      start: 36
+      side: A
+    - title: Suture
+      start: 132
+      side: A
+    - title: Steve'song
+      start: 257
+      side: A
+    - title: Level Playing Field
+      start: 469
+      side: A
+    - title: Nickel And Dime
+      start: 581
+      side: B
+    - title: Thicker Than Water
+      start: 683
+      side: B
+    - title: Architect
+      start: 850
+      side: B
+    - title: Untitled
+      start: 976
+      side: B
+    - title: Love Letter To The CIA
+      start: 1108
+      side: B
   source: https://musicbrainz.org/release-group/42245587-1e66-4a59-af38-b4ee29e9ad60
   with_links: []
 - title: Transmit Failure

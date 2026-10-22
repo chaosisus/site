@@ -45,6 +45,11 @@ releases:
     embed:
       type: youtube
       video: LCRD8AGz-z8
+    tracks:
+    - title: The Dirt That Clogs The Cosmos
+      start: 0
+    - title: I Wouldn't Be Caught Dead Here
+      start: 202
   source: https://www.youtube.com/watch?v=LCRD8AGz-z8
   with_links: []
 live: []

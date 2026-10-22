@@ -48,6 +48,21 @@ releases:
     embed:
       type: youtube
       video: HCT5vH9J3XE
+    tracks:
+    - title: Nothing
+      start: 0
+    - title: The Art of Conversation
+      start: 125
+    - title: Breathe
+      start: 290
+    - title: Binded
+      start: 376
+    - title: Past Life Regression
+      start: 499
+    - title: On Stars Our Dreams Are Born
+      start: 635
+    - title: A Twisted Path
+      start: 788
   source: https://www.discogs.com/release/6518367-Kite-Flying-Society-2-Kite-Flying-Society
   with_links: []
 - title: Jochem
@@ -216,6 +231,34 @@ members:
   roles:
   - guitar
   - violin
+  years: null
+  also: []
+- name: Cris Lankenau
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tic Bowen
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brian Ellis
+  id: null
+  status: former
+  roles:
+  - synthesizer
+  years: null
+  also: []
+- name: Mike Bumpouse
+  id: null
+  status: former
+  roles:
+  - guitar
   years: null
   also: []
 connected:

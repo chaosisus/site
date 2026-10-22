@@ -191,6 +191,11 @@ releases:
     embed:
       type: youtube
       video: KxDjNKwg-Hw
+    tracks:
+    - title: Love
+      start: 0
+    - title: Trilogy 0 (Debris)
+      start: 168
   source: https://www.discogs.com/release/7330057-Loma-Prieta-Love
   with_links: []
 - title: Self Portrait
@@ -227,6 +232,11 @@ releases:
       videos:
       - -m2173-KWAo
       - U7eBtap2ReM
+    tracks:
+    - title: Loma Prieta "Continuum"
+      seconds: 226
+    - title: Loma Prieta "Fate"
+      seconds: 127
   source: https://musicbrainz.org/release-group/4e295de8-8b62-470c-9198-176fed13a880
   with_links: []
 - title: Last

@@ -49,6 +49,17 @@ releases:
     embed:
       type: youtube
       video: XdORIg1AoYs
+    tracks:
+    - title: Catena - Hand to hand recessiation
+      start: 0
+    - title: Catena - Elektra boogie
+      start: 212
+    - title: La Quiete - Fiori Neri Per Ivan Illich
+      start: 375
+    - title: Instrumental
+      start: 502
+    - title: 'La Quiete - Musica Per Un Giardino Segreto #1'
+      start: 609
   source: https://musicbrainz.org/release-group/4b5bbe46-8132-39ec-8f77-2743e6e6d0ea
   with_links:
   - name: La Quiete
@@ -67,6 +78,25 @@ releases:
     embed:
       type: youtube
       video: gEynvuxMd5I
+    tracks:
+    - title: Murmurian (Intro)
+      start: 0
+      side: A
+    - title: Man, Concrete, Meifumado
+      start: 164
+      side: A
+    - title: Wolf Down
+      start: 359
+      side: A
+    - title: Roadite
+      start: 610
+      side: A
+    - title: Slow Clapping
+      start: 734
+      side: A
+    - title: Since Sliced Bread
+      start: 952
+      side: A
   source: https://musicbrainz.org/release-group/57af40f6-5f60-35be-baff-bdbf7d015d54
   with_links: []
 - title: Split
@@ -84,6 +114,11 @@ releases:
     embed:
       type: youtube
       video: Ucskm_gDPB0
+    tracks:
+    - title: A Sinaloa – Drawing In Dirt
+      start: 0
+    - title: B Catena Collapse – Maze Of Traits
+      start: 201
   source: https://musicbrainz.org/release-group/61132866-359b-38fc-a1cb-6b0ae9541356
   with_links:
   - name: Sinaloa
@@ -102,6 +137,15 @@ releases:
     embed:
       type: youtube
       playlist: OLAK5uy_ki4xzh98RFrsCWxXcetnkhAPwm0ygivo0
+    tracks:
+    - title: 'Untitled #1'
+      seconds: 256
+    - title: 'Untitled #2'
+      seconds: 200
+    - title: 'Untitled #3'
+      seconds: 185
+    - title: 'Untitled #4'
+      seconds: 616
   source: https://musicbrainz.org/release-group/5cafbec1-6579-42fe-baae-ce59af2f044b
   with_links: []
 live:

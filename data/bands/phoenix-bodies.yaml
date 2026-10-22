@@ -70,6 +70,21 @@ releases:
     embed:
       type: youtube
       video: EDFAR73FSsk
+    tracks:
+    - title: song 1
+      start: 0
+    - title: song 2
+      start: 68
+    - title: song 3
+      start: 150
+    - title: song 4
+      start: 265
+    - title: song 5
+      start: 338
+    - title: song 6
+      start: 411
+    - title: song 7
+      start: 494
   source: https://musicbrainz.org/release-group/cc9fd857-cfb8-40b0-aba9-cf08e3cd7488
   with_links: []
 - title: Split
@@ -107,6 +122,22 @@ releases:
     embed:
       type: youtube
       video: -Kk835Fuczw
+    tracks:
+    - title: 'Shikari – Nieuwe Politiek #1'
+      start: 0
+      side: A
+    - title: Shikari – Tijd Was Ons Niet Zo Goed Gezind
+      start: 113
+      side: A
+    - title: Phoenix Bodies – Old Balls
+      start: 244
+      side: B
+    - title: Phoenix Bodies – Pardon My Emoticon
+      start: 324
+      side: B
+    - title: Phoenix Bodies – Toxic Shock Value Meal
+      start: 405
+      side: B
   source: https://musicbrainz.org/release-group/fc599a30-d5ab-3177-8050-af563598536c
   with_links:
   - name: Shikari
@@ -129,6 +160,11 @@ releases:
       videos:
       - rhvkecMwNgI
       - oI-0mfZKl_M
+    tracks:
+    - title: Hard on for a Hummer
+      seconds: 93
+    - title: Striving for Autism
+      seconds: 81
   source: https://musicbrainz.org/release-group/6aebaf41-d091-436e-bbd2-d41c787ed88a
   with_links:
   - name: The Dream Is Dead
@@ -215,6 +251,11 @@ releases:
     embed:
       type: youtube
       video: spbuy4fr_lw
+    tracks:
+    - title: B  La Quiete - Animali Di Fede E Di Memoria
+      start: 0
+    - title: A  Phoenix Bodies - Get A Job
+      start: 110
   source: https://musicbrainz.org/release-group/678b2814-e14d-4707-8d3f-9c32c60a1789
   with_links:
   - name: La Quiete

@@ -7,7 +7,13 @@
   {{- range $p.releases }}{{ if not (reflect.IsMap .) }}{{ $releases = $releases | append dict }}{{ else -}}
     {{- $r := dict "key" (partial "record-key.html" (dict "slug" $p.slug "release" .)) "title" .title "type" .type "year" .year "with" (.with | default slice) -}}
     {{- with .cover }}{{ if reflect.IsMap . }}{{ $r = merge $r (dict "cover" (dict "url" (partial "image.html" (dict "url" .url "width" .width)).src)) }}{{ end }}{{ end -}}
-    {{- with .listen }}{{ if reflect.IsMap . }}{{ $r = merge $r (dict "listen" (dict "url" .url "platform" .platform "embed" .embed)) }}{{ end }}{{ end -}}
+    {{- with .listen }}{{ if reflect.IsMap . }}
+      {{- $l := dict "url" .url "platform" .platform "embed" .embed -}}
+      {{- $t := slice -}}
+      {{- range .tracks }}{{ if reflect.IsMap . }}{{ $row := dict "t" .title }}{{ if isset . "start" }}{{ $row = merge $row (dict "s" .start) }}{{ end }}{{ if isset . "seconds" }}{{ $row = merge $row (dict "n" .seconds) }}{{ end }}{{ with .side }}{{ $row = merge $row (dict "d" .) }}{{ end }}{{ $t = $t | append $row }}{{ end }}{{ end -}}
+      {{- with $t }}{{ $l = merge $l (dict "tracks" .) }}{{ end -}}
+      {{- $r = merge $r (dict "listen" $l) -}}
+    {{ end }}{{ end -}}
     {{- $releases = $releases | append $r -}}
   {{- end }}{{ end -}}
   {{- $band := dict "name" $p.name "slug" $p.slug "city" $p.city "region" $p.region "country" $p.country "releases" $releases "description" (truncate 600 "" ($p.description | default "")) -}}

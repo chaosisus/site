@@ -98,7 +98,7 @@ members:
   - name: Mahria
     slug: mahria
   - name: Watcher
-    slug: null
+    slug: watcher
 - name: Cory Lewis
   id: discogs:4618237
   status: current
@@ -162,6 +162,10 @@ connected:
   slug: obroa-skai
   via:
   - Cory Lewis
+- name: Watcher
+  slug: watcher
+  via:
+  - Paul Maas
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Rayleigh

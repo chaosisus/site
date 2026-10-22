@@ -4,6 +4,7 @@
 
   var script = document.currentScript;
   var SRC = new URL((script && script.getAttribute("data-bands")) || "/search.json", location.href).href;
+  var PROFILES = new URL((script && script.getAttribute("data-profiles")) || "bands/", new URL(".", SRC)).href;
   var KEY = "screamo-player";
   var KEY_OPEN = "screamo-player-open";
   var YT_FAIL = { 2: 1, 5: 1, 100: 1, 101: 1, 150: 1, 153: 1 };
@@ -46,9 +47,11 @@
     } catch (e) {}
   }
   var files = {};
-  function index(url) {
+  function index(url, fresh) {
+    if (fresh) delete files[url];
     if (!files[url]) {
-      files[url] = fetch(url, { credentials: "same-origin" }).then(function (r) {
+      // "no-cache": ask the server whether the list changed, so a copy the browser kept is never played from after new bands were added.
+      files[url] = fetch(url, { credentials: "same-origin", cache: fresh ? "reload" : "no-cache" }).then(function (r) {
         if (!r.ok) throw new Error("bands " + r.status);
         return r.json();
       });
@@ -56,6 +59,8 @@
     }
     return files[url];
   }
+
+  var readBands = index;   // play() has a parameter called index
 
   function load() {
     if (loading) return loading;
@@ -163,7 +168,7 @@
     return null;
   }
   function profileUrl(slug) {
-    return SRC.replace(/[^\/]*$/, "") + "bands/" + encodeURIComponent(slug) + "/";
+    return PROFILES + encodeURIComponent(slug) + "/";
   }
 
   function openProfile(event) {
@@ -243,6 +248,13 @@
     main.appendChild(bc);
     main.appendChild(meta);
     main.appendChild(seek);
+    var list = el("ol", "sxp-list");
+    list.hidden = true;
+    list.addEventListener("click", function (ev) {
+      var n = ev.target && ev.target.closest ? ev.target.closest("[data-row]") : null;
+      if (n) rowGo(Number(n.getAttribute("data-row")));
+    });
+    main.appendChild(list);
 
     var side = el("div", "sxp-side");
     var sub = el("p", "sxp-sub");
@@ -326,7 +338,7 @@
 
     ui = { bar: bar, embed: embed, frame: frame, bc: bc, msg: msg, name: name, title: title, info: info, hint: hint, out: out,
       prev: prev, name2: side2, toggle: toggle, next: next, more: more, close: close, resume: resume, rplay: rplay,
-      seek: seek, range: range, cur: cur, dur: dur, track: track, tprev: tprev, tnext: tnext };
+      seek: seek, list: list, rows: [], range: range, cur: cur, dur: dur, track: track, tprev: tprev, tnext: tnext };
     return ui;
   }
 
@@ -365,9 +377,9 @@
     return [m[1], m[2], m[3]].map(function (v) { return ("0" + Number(v).toString(16)).slice(-2); }).join("");
   }
 
-  function setExpanded(v) {
+  function setExpanded(v, quiet) {
     expanded = !!v;
-    write(KEY_OPEN, expanded ? "1" : null);
+    if (!quiet) write(KEY_OPEN, expanded ? "1" : null);
     if (!ui) return;
     ui.bar.classList.toggle("sxp-open", expanded);
     ui.more.setAttribute("aria-expanded", String(expanded));
@@ -378,8 +390,9 @@
   function labelMore() {
     var item = queue[pos];
     var bc = item && item.e.type === "bandcamp";
-    ui.more.textContent = expanded ? "less" : bc ? "tracks" : "video";
-    ui.more.setAttribute("aria-label", expanded ? (bc ? "hide tracklist" : "smaller video") : (bc ? "show tracklist" : "larger video"));
+    var list = bc || !!rowsOf(item);
+    ui.more.textContent = expanded ? "less" : list ? "tracks" : "video";
+    ui.more.setAttribute("aria-label", expanded ? (list ? "hide tracklist" : "smaller video") : (list ? "show tracklist" : "larger video"));
   }
 
   function setState(s) {
@@ -436,9 +449,128 @@
     showTime(t, d);
   }
 
+  // The list of a YouTube stream: one row per track, {t: title, s: start in seconds (one video), n: length in seconds (a playlist), d: side}.
+  function rowsOf(item) {
+    var l = item && item.e.type === "youtube" && item.r.listen;
+    var t = l && l.tracks;
+    if (!t || t.length < 2) return null;
+    if (!l.rows) l.rows = t.map(function (x) { return { t: x.t, s: x.s == null ? null : x.s, n: x.n == null ? null : x.n, d: x.d || "" }; });
+    return l.rows;
+  }
+
+  function byTime(rows) {
+    return rows[0].s != null;
+  }
+
+  function rowAt(rows, t) {
+    if (!byTime(rows)) {
+      var i = -1;
+      try { i = yt.getPlaylistIndex(); } catch (e) {}
+      return i > -1 && i < rows.length ? i : 0;
+    }
+    var at = 0;
+    for (var k = 0; k < rows.length; k++) if (rows[k].s <= t + 0.5) at = k;
+    return at;
+  }
+
+  function rowSpan(rows, i, total) {
+    var r = rows[i];
+    if (!byTime(rows)) return r.n || 0;
+    var end = rows[i + 1] ? rows[i + 1].s : total;
+    return end > r.s ? end - r.s : 0;
+  }
+
+  // The list under the controls, as Bandcamp lists a record: number, title, length; the playing row shows 0:17 / 0:42.
+  function renderList(item) {
+    var rows = rowsOf(item);
+    ui.list.textContent = "";
+    ui.rows = [];
+    ui.bar.classList.toggle("sxp-rows", !!rows);
+    ui.list.hidden = !rows;
+    markedRow = "";
+    if (!rows) return;
+    var heads = rows.filter(function (r, i) { return r.d && (i === 0 || rows[i - 1].d !== r.d); }).length;
+    ui.bar.style.setProperty("--sxp-list-h", (112 + rows.length * 35 + heads * 28) + "px");
+    var side = "";
+    rows.forEach(function (r, i) {
+      if (r.d && r.d !== side) {
+        side = r.d;
+        ui.list.appendChild(el("li", "sxp-sideh", side.length === 1 ? "side " + side : side));
+      }
+      var li = el("li", "sxp-row");
+      var b = el("button", "sxp-rowbtn");
+      b.type = "button";
+      b.setAttribute("data-row", String(i));
+      var no = el("span", "sxp-no", (i + 1) + ".");
+      var nm = el("span", "sxp-nm", r.t);
+      var tm = el("span", "sxp-rt", byTime(rows) ? "" : clock(r.n));
+      [no, nm, tm].forEach(function (n) { b.appendChild(n); });
+      li.appendChild(b);
+      ui.list.appendChild(li);
+      ui.rows.push({ li: li, time: tm });
+    });
+    filled = false;
+  }
+
+  var markedRow = "";
+  var filled = false;
+
+  function fillLengths(rows, total) {
+    if (filled || !total || !byTime(rows)) return;
+    filled = true;
+    rows.forEach(function (r, i) { ui.rows[i].time.textContent = clock(rowSpan(rows, i, total)); ui.rows[i].len = rowSpan(rows, i, total); });
+  }
+
+  function markRow(item, rows, i, within, span) {
+    ui.rows.forEach(function (r, k) {
+      var on = k === i;
+      if (r.li.classList.contains("sxp-on") !== on) r.li.classList.toggle("sxp-on", on);
+      if (!on && r.shown) { r.time.textContent = r.rest || ""; r.shown = false; }
+    });
+    var cur = ui.rows[i];
+    if (cur) {
+      if (cur.rest === undefined) cur.rest = cur.time.textContent;
+      cur.time.textContent = clock(within) + " / " + clock(span);
+      cur.shown = true;
+    }
+    var key = band.slug + ":" + item.i + ":" + i;
+    if (key === markedRow) return;
+    markedRow = key;
+    document.querySelectorAll("[data-play-band][data-start], [data-play-band][data-track]").forEach(function (n) {
+      var same = n.getAttribute("data-play-band") === band.slug && Number(n.getAttribute("data-play-release")) === item.i;
+      var on = same && (n.hasAttribute("data-start") ? Number(n.getAttribute("data-start")) === rows[i].s : Number(n.getAttribute("data-track")) === i);
+      if (on) n.setAttribute("aria-current", "true"); else n.removeAttribute("aria-current");
+    });
+  }
+
+  function rowGo(i) {
+    var item = queue[pos];
+    var rows = rowsOf(item);
+    if (!rows || !rows[i]) return;
+    if (!yt || !ytOk) { wantRow = i; return; }
+    try {
+      if (byTime(rows)) { seekTo(rows[i].s); yt.playVideo(); }
+      else yt.playVideoAt(i);
+    } catch (e) {}
+  }
+
+  var wantRow = null;   // a row picked before the player was ready
+
   function trackStep(dir) {
     var btnEl = dir < 0 ? ui.tprev : ui.tnext;
     if (!yt || !ytOk || btnEl.getAttribute("aria-disabled") === "true") return;
+    var rows = rowsOf(queue[pos]);
+    if (rows) {
+      var now = 0;
+      try { now = yt.getCurrentTime() || 0; } catch (e) {}
+      var i = rowAt(rows, now);
+      var within = byTime(rows) ? now - rows[i].s : now;
+      if (dir < 0) {
+        if (within > 3 || i === 0) { if (byTime(rows)) { seekTo(rows[i].s); } else { try { yt.seekTo(0, true); } catch (e) {} } try { yt.playVideo(); } catch (e) {} }
+        else rowGo(i - 1);
+      } else if (i < rows.length - 1) rowGo(i + 1);
+      return;
+    }
     try { if (dir < 0) yt.previousVideo(); else yt.nextVideo(); } catch (e) {}
   }
 
@@ -453,7 +585,20 @@
       ui.range.value = String(Math.min(t, d));
       showTime(t, d);
     }
-    if (item.e.playlist || item.e.videos) {
+    var rows = rowsOf(item);
+    if (rows) {
+      var at = rowAt(rows, t);
+      var timed = byTime(rows);
+      fillLengths(rows, d);
+      var within = timed ? t - rows[at].s : t;
+      var span = timed ? rowSpan(rows, at, d) : (rows[at].n || d);
+      ui.track.textContent = (at + 1) + "/" + rows.length + " " + rows[at].t;
+      ui.track.title = rows[at].t;
+      ui.tprev.hidden = ui.tnext.hidden = false;
+      ui.tprev.setAttribute("aria-disabled", String(!(within > 1 || at > 0)));
+      ui.tnext.setAttribute("aria-disabled", String(at >= rows.length - 1));
+      markRow(item, rows, at, within, span);
+    } else if (item.e.playlist || item.e.videos) {
       var list = null, i = -1;
       try { list = yt.getPlaylist(); i = yt.getPlaylistIndex(); } catch (e) {}
       var n = list ? list.length : 0;
@@ -497,14 +642,26 @@
     ytOk = false;
   }
 
+  var startAt = 0;   // seconds into the video the next play starts at (a track picked from a tracklist)
+  var startRow = null;   // the row of a list the next play starts at
+
   function mountYouTube(item) {
     var e = item.e;
+    var from = startAt;
+    var row = startRow;
+    var rows = rowsOf(item);
+    startAt = 0;
+    startRow = null;
+    if (row != null && rows && byTime(rows)) from = rows[row].s;
+    if (row == null && wantRow != null) { row = wantRow; if (rows && byTime(rows)) from = rows[row].s; }
+    wantRow = null;
+    var listRow = row != null && rows && !byTime(rows) ? row : null;
     if (yt && ytOk) {
       seq++;
       try {
-        if (e.videos) yt.loadPlaylist(e.videos, 0);
-        else if (e.video) yt.loadVideoById(e.video);
-        else yt.loadPlaylist({ list: e.playlist, listType: "playlist", index: 0 });
+        if (e.videos) yt.loadPlaylist(e.videos, listRow != null ? listRow : 0);
+        else if (e.video) yt.loadVideoById(from ? { videoId: e.video, startSeconds: from } : e.video);
+        else yt.loadPlaylist({ list: e.playlist, listType: "playlist", index: listRow != null ? listRow : 0 });
         return;
       } catch (err) {}
     }
@@ -515,6 +672,7 @@
     var host = el("div", "sxp-yt");
     ui.frame.appendChild(host);
     var vars = { autoplay: 1, playsinline: 1, rel: 0, iv_load_policy: 3 };
+    if (from) vars.start = Math.floor(from);
     if (location.origin && location.origin !== "null") vars.origin = location.origin;
     if (e.playlist) { vars.listType = "playlist"; vars.list = e.playlist; }
     else if (e.videos) vars.playlist = e.videos.slice(1).join(",");
@@ -532,6 +690,7 @@
             var f = ev.target.getIframe && ev.target.getIframe();
             if (f) f.setAttribute("title", "youtube player");
             try { ev.target.playVideo(); } catch (err) {}
+            if (listRow != null) { try { ev.target.playVideoAt(listRow); } catch (err) {} }
           },
           onStateChange: onYTState,
           onError: function (ev) {
@@ -649,6 +808,7 @@
     ui.next.setAttribute("aria-label", item.live ? "next video" : "next release");
     ui.prev.setAttribute("aria-disabled", String(pos <= 0));
     ui.next.setAttribute("aria-disabled", String(pos >= queue.length - 1));
+    renderList(item);
     labelMore();
     setState("loading");
     resetSeek();
@@ -752,10 +912,24 @@
     if (silent !== true) pad();
   }
 
-  function play(slug, index, live) {
+  function play(slug, index, live, at, row) {
     return load().then(function () {
       var hit = locate(slug, index, live);
+      if (hit) return hit;
+      // Not in the list: it may be a band added since the list was read. Read it again once.
+      loading = null;
+      bySlug = null;
+      return readBands(SRC, true).then(function () { return load(); }).then(function () { return locate(slug, index, live); });
+    }).then(function (hit) {
       if (!hit) return false;
+      var same = band && band.slug === hit.band.slug && queue[pos] && hit.queue[hit.pos] && queue[pos].i === hit.queue[hit.pos].i && !!queue[pos].live === !!live;
+      if (same && (at != null || row != null) && yt && ytOk && queue[pos].e.type === "youtube") {
+        if (row != null) rowGo(Number(row));
+        else { seekTo(at); try { yt.playVideo(); } catch (e) {} }
+        return true;
+      }
+      startAt = at != null ? Number(at) : 0;
+      startRow = row != null ? Number(row) : null;
       band = hit.band;
       queue = hit.queue;
       pos = hit.pos;
@@ -765,8 +939,11 @@
   }
 
   var api = {
-    play: function (slug, index, live) {
-      return play(slug, index, live).catch(function () { return false; });
+    expand: function (on) {
+      if (ui) setExpanded(on, true);   // for a page that wants the larger player now, without changing what the visitor chose
+    },
+    play: function (slug, index, live, at, row) {
+      return play(slug, index, live, at, row).catch(function () { return false; });
     },
     next: function () {
       if (pos < 0 || pos >= queue.length - 1) return false;
@@ -826,10 +1003,14 @@
     var live = lv !== null && lv !== "";
     var rel = live ? lv : n.getAttribute("data-play-release");
     var index = rel === null || rel === "" ? null : Number(rel);
+    var begin = n.getAttribute("data-start");
+    var at = begin === null || begin === "" ? null : Number(begin);
+    var track = n.getAttribute("data-track");
+    var row = track === null || track === "" ? null : Number(track);
     if (bySlug) {
       if (locate(slug, index, live)) {
         ev.preventDefault();
-        play(slug, index, live);
+        play(slug, index, live, at, row);
       } else if (!link) {
         ev.preventDefault();
         openOut(slug, index, live);
@@ -837,7 +1018,7 @@
       return;
     }
     ev.preventDefault();
-    play(slug, index, live).then(function (ok) {
+    play(slug, index, live, at, row).then(function (ok) {
       if (ok) return;
       if (link) follow(n);
       else openOut(slug, index, live);

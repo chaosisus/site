@@ -46,6 +46,15 @@ releases:
     embed:
       type: youtube
       video: qtqlH2cyALw
+    tracks:
+    - title: Lost
+      start: 0
+    - title: Verify
+      start: 200
+    - title: Prowl
+      start: 381
+    - title: Lack Of
+      start: 503
   source: https://www.discogs.com/release/3475968-Sixpence-Abreact
   with_links: []
 - title: Split
@@ -63,6 +72,15 @@ releases:
     embed:
       type: youtube
       video: nUr3uob_gns
+    tracks:
+    - title: A Sixpence – Prophecy
+      start: 0
+    - title: Envy – Guilt
+      start: 305
+      side: B
+    - title: Envy – Castle Of Lies
+      start: 491
+      side: B
   source: https://www.discogs.com/release/1458794-Envy-2-Sixpence-Envy-Sixpence
   with_links:
   - name: Envy

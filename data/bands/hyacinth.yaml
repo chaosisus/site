@@ -68,6 +68,13 @@ members:
   - drums
   years: null
   also: []
+- name: Ben Kim
+  id: person:hyacinth-ben-kim
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected:
 - name: It's Always Better Late Than Never
   slug: it-s-always-better-late-than-never

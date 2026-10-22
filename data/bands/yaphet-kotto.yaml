@@ -49,6 +49,25 @@ releases:
     embed:
       type: youtube
       video: i3TDbB-9Vck
+    tracks:
+    - title: First Meetings Agreement
+      start: 0
+    - title: Torn Pictures
+      start: 258
+    - title: Reserved For Speaker
+      start: 453
+    - title: Driving Through Natchez
+      start: 665
+    - title: Are You Still Working At That Café
+      start: 863
+    - title: B and C
+      start: 1092
+    - title: A Symbol
+      start: 1320
+    - title: The KIllers
+      start: 1578
+    - title: Suffocate
+      start: 1698
   source: https://musicbrainz.org/release-group/7f9a458e-289e-30f5-a1f5-a2c6c7b5d7fd
   with_links: []
 - title: Split
@@ -66,6 +85,11 @@ releases:
     embed:
       type: youtube
       video: m5QY2JRMBg4
+    tracks:
+    - title: Yaphet Kotto - Critical response
+      start: 0
+    - title: Suicide Nation - Collapse & Die
+      start: 220
   source: https://musicbrainz.org/release-group/7b7c598e-b5ed-4045-8b73-0c4db9120d88
   with_links:
   - name: Suicide Nation
@@ -103,6 +127,11 @@ releases:
       videos:
       - pXvR4roOMTw
       - Vbr-jDc6Mho
+    tracks:
+    - title: Usual Suspects
+      seconds: 273
+    - title: According to History
+      seconds: 240
   source: https://musicbrainz.org/release-group/19978eda-c73e-4ea4-998e-2a09a61989a9
   with_links: []
 - title: Split
@@ -142,6 +171,25 @@ releases:
     embed:
       type: youtube
       video: kOeKmtIUg7Y
+    tracks:
+    - title: Untitled
+      start: 0
+    - title: We bury our dead alive
+      start: 174
+    - title: The heavy burdon
+      start: 488
+    - title: Past on the stairs
+      start: 645
+    - title: Chime the day
+      start: 866
+    - title: Paths
+      start: 1050
+    - title: The constant ringing
+      start: 1297
+    - title: The lurker
+      start: 1490
+    - title: Chime the night
+      start: 1981
   source: https://musicbrainz.org/release-group/238ef72c-44b3-3581-8df2-5b166ae8cf9c
   with_links: []
 live:

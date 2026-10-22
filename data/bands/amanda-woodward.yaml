@@ -47,6 +47,23 @@ releases:
     embed:
       type: youtube
       video: DA8sGSbQT_Y
+    tracks:
+    - title: L'assaut (02:07)
+      start: 0
+    - title: Sans vie.com (03:16)
+      start: 127
+    - title: On les aura bien plombé les yéyés (02:59)
+      start: 324
+    - title: La prospérité (02:37)
+      start: 502
+    - title: Amanda Woodward (02:34)
+      start: 660
+    - title: Bomber le show-bizz (03:34)
+      start: 814
+    - title: Un autre con (03:13)
+      start: 1028
+    - title: Trop de gens qu'ont mal à mon crâne (02:51)
+      start: 1222
   source: https://musicbrainz.org/release-group/ec79323b-b4c1-3982-a08e-ef0eae6030d8
   with_links: []
 - title: Ultramort
@@ -127,6 +144,11 @@ releases:
     embed:
       type: youtube
       video: anOgR5e4ZpE
+    tracks:
+    - title: A  Meurt La Soif
+      start: 0
+    - title: B  Un Peu D'etoffe
+      start: 241
   source: https://musicbrainz.org/release-group/8b2f183e-e655-3d56-9f3d-47289fb90e87
   with_links: []
 - title: LP 1

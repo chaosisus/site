@@ -80,7 +80,7 @@
   let index = null;
   let indexing = null;
   let custom = null;
-  const fetchIndex = (url) => fetch(url).then((response) => {
+  const fetchIndex = (url) => fetch(url, { cache: "no-cache" }).then((response) => {
     if (!response.ok) throw new Error(response.status);
     return response.json();
   });

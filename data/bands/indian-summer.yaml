@@ -51,6 +51,11 @@ releases:
     embed:
       type: youtube
       video: _ceLWNa9w1w
+    tracks:
+    - title: Current - Key
+      start: 0
+    - title: Indian Summer - Orchard
+      start: 224
   source: https://musicbrainz.org/release-group/c91b5991-09ca-4387-9369-fbc6a3a0c903
   with_links:
   - name: Current
@@ -69,6 +74,13 @@ releases:
     embed:
       type: youtube
       video: JUhqoI-U0v4
+    tracks:
+    - title: Aren't You An Angel
+      start: 0
+    - title: Millimeter
+      start: 282
+    - title: Angry Son
+      start: 435
   source: https://musicbrainz.org/release-group/84fc60cf-c7f0-47b2-b278-7164b8738485
   with_links: []
 - title: Split
@@ -86,6 +98,15 @@ releases:
     embed:
       type: youtube
       video: BSC9MsK7l2M
+    tracks:
+    - title: A Indian Summer – I Think Your Train Is Leaving
+      start: 0
+    - title: Embassy – Stepping By
+      start: 277
+      side: B
+    - title: Embassy – Said
+      start: 428
+      side: B
   source: https://musicbrainz.org/release-group/2c53e080-ac4a-41f4-8315-b28b1e8e424e
   with_links:
   - name: Embassy
@@ -105,6 +126,15 @@ releases:
     embed:
       type: youtube
       video: 9jMlUTodszQ
+    tracks:
+    - title: A Ordination Of Aaron – Battle Of Tippecanoe
+      start: 0
+    - title: Indian Summer – Touch The Wings Of An Angel... Doesn't Mean You Can Fly
+      start: 178
+      side: B
+    - title: Indian Summer – Truman
+      start: 379
+      side: B
   source: https://musicbrainz.org/release-group/b9dbf765-9d67-4420-9348-0d004f8153d8
   with_links:
   - name: Ordination of Aaron

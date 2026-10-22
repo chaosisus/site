@@ -38,6 +38,15 @@ releases:
     embed:
       type: youtube
       video: C-ug8y1ouEw
+    tracks:
+    - title: Song 1
+      start: 0
+    - title: Song 2
+      start: 162
+    - title: Aircraft
+      start: 270
+    - title: Song 4
+      start: 473
   source: https://www.discogs.com/release/11107762-It-Kills-Me-It-Kills-Me
   with_links: []
 live: []

@@ -43,7 +43,7 @@ The decade filter uses the formation year in `formed`.
 | `type` | `lp`, `ep`, `split`, or `comp` (compilation or discography). |
 | `with` | Other bands on a split. `with_links` contains their `name` and a `slug` for bands with a page here. |
 | `cover` | The cover's `url`, `width`, and `height`, or `null`. |
-| `listen` | A stream of the full release, or `null` if none is available. Fields: `url`, `platform` (`bandcamp` or `youtube`), and `embed`. Embed formats: `{type: bandcamp, album, track}`, `{type: youtube, video}`, or `{playlist}`. |
+| `listen` | A stream of the full release, or `null` if none is available. Fields: `url`, `platform` (`bandcamp` or `youtube`), and `embed`. Embed formats: `{type: bandcamp, album, track}`, `{type: youtube, video}`, or `{playlist}`. A YouTube video whose description lists its tracks also has `tracks`: each one a `title`, a `start` in seconds and, on a split, a `side` (`A`, `B`). The page lists them and the player jumps to the track you pick. |
 | `source` | The source page for the release. |
 
 ## Ranking

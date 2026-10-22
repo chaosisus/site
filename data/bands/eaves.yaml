@@ -63,6 +63,13 @@ releases:
     embed:
       type: youtube
       video: DkPQnMH3ssI
+    tracks:
+    - title: Francis Brady – November und wir fliehen
+      start: 0
+    - title: Eaves – Gestern ist nicht morgen
+      start: 260
+    - title: Eaves – Versatzstück
+      start: 467
   source: https://www.discogs.com/release/1934317-Eaves-Francis-Brady-MeyouiRevoltMankind
   with_links:
   - name: Francis Brady
@@ -81,6 +88,25 @@ releases:
     embed:
       type: youtube
       playlist: OLAK5uy_nJSP81nnYnooedzjCOMV8jW4RMpEBvuwY
+    tracks:
+    - title: Nachts
+      seconds: 129
+    - title: Höhenangst
+      seconds: 181
+    - title: 2 Liter Salzwasser
+      seconds: 194
+    - title: Glanzparade
+      seconds: 202
+    - title: Gestern ist nicht Morgen
+      seconds: 209
+    - title: Momentaufnahme
+      seconds: 84
+    - title: Versatzstück
+      seconds: 210
+    - title: Problemkind auf der Piste
+      seconds: 165
+    - title: Blockwart
+      seconds: 243
   source: https://www.discogs.com/master/276898-Eaves-Höhenangst
   with_links: []
 live: []

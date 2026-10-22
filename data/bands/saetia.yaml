@@ -55,6 +55,25 @@ releases:
     embed:
       type: youtube
       video: WCQepi4ZUEs
+    tracks:
+    - title: Notres langues nous trompes
+      start: 0
+    - title: The Sweetness and the light
+      start: 157
+    - title: An open letter
+      start: 326
+    - title: Woodwell
+      start: 475
+    - title: Corporeal
+      start: 612
+    - title: Ariadne's thread
+      start: 870
+    - title: From the firmament
+      start: 1028
+    - title: Postlapsaria
+      start: 1166
+    - title: Endymion
+      start: 1451
   source: https://musicbrainz.org/release-group/444f44f3-be55-3e51-acf0-1e041df85c90
   with_links: []
 - title: Eronel
@@ -71,6 +90,13 @@ releases:
     embed:
       type: youtube
       video: 7HnH2etuGHY
+    tracks:
+    - title: Roquentin
+      start: 0
+    - title: The poet you never were
+      start: 167
+    - title: Some natures catch no plagues
+      start: 386
   source: https://musicbrainz.org/release-group/78378253-d1fd-4696-8b67-bfe6745d52ec
   with_links: []
 - title: Tendrils
@@ -87,6 +113,13 @@ releases:
     embed:
       type: youtube
       video: h05w_g8SKow
+    tracks:
+    - title: Tendrils
+      start: 0
+    - title: Three Faces Past
+      start: 247
+    - title: Corkscrew Spine
+      start: 403
   source: https://musicbrainz.org/release-group/fe9a467b-38bc-4eb4-a81d-bb28da59fd32
   with_links: []
 - title: Split
@@ -104,6 +137,16 @@ releases:
     embed:
       type: youtube
       video: q2qxhYoKTfo
+    tracks:
+    - title: Portraits Of Past – For Want Of (Rites Of Spring)
+      start: 0
+      side: A
+    - title: Saetia – Impressions (Rorschach)
+      start: 203
+      side: B
+    - title: Saetia – Mary And Child (Born Against)
+      start: 278
+      side: B
   source: https://musicbrainz.org/release-group/7eb7c568-1104-473d-86fa-a0a2d4ba03b3
   with_links:
   - name: Portraits of Past

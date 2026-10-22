@@ -70,6 +70,19 @@ releases:
     embed:
       type: youtube
       video: WB9tlRmkGEQ
+    tracks:
+    - title: 08
+      start: 0
+      side: A
+    - title: '33'
+      start: 124
+      side: A
+    - title: '14'
+      start: 270
+      side: B
+    - title: '52'
+      start: 401
+      side: B
   source: https://musicbrainz.org/release-group/e621d15b-4d36-45f5-ab97-f79ffb9393c8
   with_links: []
 - title: Split
@@ -129,6 +142,29 @@ releases:
     embed:
       type: youtube
       video: excyKKDnRx8
+    tracks:
+    - title: Flashbulb Memory – Not Some Phony Symphony
+      start: 0
+    - title: Flashbulb Memory – All Them Crazies
+      start: 208
+    - title: Flashbulb Memory – No Particular Reason
+      start: 363
+    - title: Flashbulb Memory – Live Like This
+      start: 510
+    - title: Flashbulb Memory – Raise Your Hand
+      start: 740
+    - title: Flashbulb Memory – Fist Through The Looking Glass
+      start: 942
+    - title: Joshua Fit for battle – Soldiers Of Psychological Warfare
+      start: 1133
+    - title: Joshua Fit for battle – Dreams
+      start: 1316
+    - title: Joshua Fit for battle – Sleepwalkers Guide
+      start: 1545
+    - title: Joshua Fit for battle – Slowly Eating You From The Inside Out (Kind Of Like Cancer)
+      start: 1779
+    - title: Joshua Fit for battle – Ode To Jack Kevorkian
+      start: 1909
   source: https://musicbrainz.org/release-group/3bc3e609-84a9-3ecf-bf67-90c2293ca937
   with_links:
   - name: Flashbulb Memory
@@ -166,6 +202,29 @@ releases:
     embed:
       type: youtube
       video: VNmXcshDJ-o
+    tracks:
+    - title: Oppurtunist
+      start: 0
+    - title: Dreams
+      start: 94
+    - title: Twelve Years of Catholic Skool And This Is What I Learned
+      start: 193
+    - title: Blood Money
+      start: 269
+    - title: To Bring Our Own End
+      start: 367
+    - title: Destroying from The Inside Out Kinda Like Cancer
+      start: 600
+    - title: Oh Good Its One Of Those Reality Shows
+      start: 723
+    - title: This Is Me Getting Stronger
+      start: 890
+    - title: Fuck The Men In Her Life
+      start: 1076
+    - title: Sleepwalkers Guide
+      start: 1220
+    - title: Contents Of An American History Class
+      start: 1505
   source: https://musicbrainz.org/release-group/45132d1f-56db-37d2-a8d2-580cf40ee178
   with_links: []
 live:

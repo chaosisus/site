@@ -187,6 +187,11 @@ releases:
     embed:
       type: youtube
       video: TcyW87sjDJQ
+    tracks:
+    - title: Maroma
+      start: 0
+    - title: Dibuk
+      start: 170
   source: https://www.discogs.com/release/22243693-Ostende-Maroma
   with_links: []
 live:

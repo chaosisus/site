@@ -48,6 +48,19 @@ releases:
     embed:
       type: youtube
       playlist: PLVepQnElugUogeemkvlhpRyQeSnlefwAW
+    tracks:
+    - title: Friday The Thirteenth
+      seconds: 238
+    - title: Confessions To An Early Summer Nightmare
+      seconds: 174
+    - title: Dissolving Substance
+      seconds: 199
+    - title: Sleepwalker
+      seconds: 255
+    - title: Ending Time
+      seconds: 206
+    - title: Goodbye Again
+      seconds: 126
   source: https://musicbrainz.org/release-group/a151c0b3-e208-4ed2-8ab7-d5095d083662
   with_links: []
 - title: The End
@@ -64,6 +77,13 @@ releases:
     embed:
       type: youtube
       video: mpRvW3NIfAk
+    tracks:
+    - title: Charmed I'm Sure
+      start: 0
+    - title: Eyes Like Sticks
+      start: 209
+    - title: Asleep-Awake
+      start: 350
   source: https://musicbrainz.org/release-group/0c6bc250-9071-496f-9285-fecd211347d1
   with_links: []
 live:

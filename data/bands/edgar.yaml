@@ -51,6 +51,15 @@ releases:
     embed:
       type: youtube
       video: EugSOs10Puk
+    tracks:
+    - title: Tetsuo - Doomed Megalopolis
+      start: 0
+    - title: Tetsuo - Grave of the Fireflies
+      start: 124
+    - title: Edgar - Everyday
+      start: 386
+    - title: Edgar - Let It Die
+      start: 550
   source: https://www.discogs.com/release/3712918-Edgar-17-Tetsuo-17-Edgar-Tetsuo
   with_links:
   - name: Tetsuo

@@ -47,6 +47,25 @@ releases:
     embed:
       type: youtube
       video: Ii49DFmXf3Q
+    tracks:
+    - title: Les enfants
+      start: 0
+    - title: La pluie
+      start: 13
+    - title: Et pourtant
+      start: 139
+    - title: L'unsans l'autre
+      start: 336
+    - title: Les mémoires
+      start: 588
+    - title: Conflit
+      start: 717
+    - title: A demi-mots
+      start: 1005
+    - title: Je l'appelai
+      start: 1257
+    - title: Les arbres
+      start: 1595
   source: https://musicbrainz.org/release-group/06d3819c-8733-313a-88b2-9dd93572c1d1
   with_links: []
 - title: Un jour sans lendemain

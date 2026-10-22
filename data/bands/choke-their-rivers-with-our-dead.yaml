@@ -83,6 +83,17 @@ releases:
     embed:
       type: youtube
       video: BTDfYndLX_0
+    tracks:
+    - title: Track 1
+      start: 0
+    - title: Track 2
+      start: 154
+    - title: Track 3
+      start: 295
+    - title: Track 4
+      start: 394
+    - title: Track 5
+      start: 514
   source: https://www.discogs.com/release/8439150-Choke-Their-Rivers-With-Our-Dead-Choke-Their-Rivers-With-Our-Dead
   with_links: []
 - title: unreleased

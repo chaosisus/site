@@ -112,6 +112,19 @@ releases:
     embed:
       type: youtube
       video: FLV6wYnmhso
+    tracks:
+    - title: Untitled
+      start: 0
+      side: A
+    - title: Guardian
+      start: 51
+      side: A
+    - title: Saddle Up
+      start: 107
+      side: B
+    - title: Chasing Sunsets
+      start: 165
+      side: B
   source: https://www.discogs.com/release/15782579-iwontstopwonderinguntilyoustopbreathing-New-Horizons-EP
   with_links: []
 live: []

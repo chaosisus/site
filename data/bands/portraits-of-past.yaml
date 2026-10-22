@@ -58,6 +58,15 @@ releases:
     embed:
       type: youtube
       video: NmjmzutZo0c
+    tracks:
+    - title: Portraits of past - Journeyman
+      start: 0
+    - title: Portraits of past - A known place
+      start: 152
+    - title: Bleed - Mr. Eliot
+      start: 254
+    - title: Bleed - Past-tense hero
+      start: 383
   source: https://musicbrainz.org/release-group/13687eb5-01cf-4435-bb66-213072aec777
   with_links:
   - name: Bleed
@@ -76,6 +85,21 @@ releases:
     embed:
       type: youtube
       playlist: OLAK5uy_kvSib3PBYs9EkrfUVgfgTT1BJwbzk7Ulk
+    tracks:
+    - title: Kqed Equals Volvo
+      seconds: 101
+    - title: Bang Yer Head
+      seconds: 442
+    - title: The Control Freak
+      seconds: 279
+    - title: Implications Of A Sinkhole Personality
+      seconds: 288
+    - title: The Outlook Is Bleak
+      seconds: 184
+    - title: Snicker Snicker
+      seconds: 490
+    - title: Something Less Than Intended
+      seconds: 380
   source: https://musicbrainz.org/release-group/bdc12f78-179a-3ba2-8ec0-8397f140ae60
   with_links: []
 - title: Cypress Dust Witch
@@ -127,6 +151,16 @@ releases:
     embed:
       type: youtube
       video: q2qxhYoKTfo
+    tracks:
+    - title: Portraits Of Past – For Want Of (Rites Of Spring)
+      start: 0
+      side: A
+    - title: Saetia – Impressions (Rorschach)
+      start: 203
+      side: B
+    - title: Saetia – Mary And Child (Born Against)
+      start: 278
+      side: B
   source: https://musicbrainz.org/release-group/7eb7c568-1104-473d-86fa-a0a2d4ba03b3
   with_links:
   - name: Saetia

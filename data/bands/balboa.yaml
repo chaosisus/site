@@ -61,6 +61,21 @@ releases:
     embed:
       type: youtube
       playlist: OLAK5uy_kgkU8aPhKN55g2kmfXjpFmHbs2c5MT5IQ
+    tracks:
+    - title: Skeleton Bay
+      seconds: 136
+    - title: Curare
+      seconds: 122
+    - title: Renga
+      seconds: 220
+    - title: Rotgut
+      seconds: 270
+    - title: Article 9
+      seconds: 271
+    - title: Filter
+      seconds: 425
+    - title: Heikousen
+      seconds: 347
   source: https://www.discogs.com/master/1216733-Balboa-5-Nitro-Mega-Prayer-Balboa-Nitro-Mega-Prayer
   with_links:
   - name: Nitro Mega Prayer
@@ -100,6 +115,11 @@ releases:
       videos:
       - onh9RIBfB-Q
       - SixLSH_SIr0
+    tracks:
+    - title: The north.wmv
+      seconds: 158
+    - title: Dur Comme La Banalité
+      seconds: 231
   source: https://www.discogs.com/master/769741-Balboa-5-Aussitôt-Mort-Balboa-Aussitôt-Mort
   with_links:
   - name: Aussitôt Mort
@@ -119,6 +139,19 @@ releases:
     embed:
       type: youtube
       video: 4EIkQiYlzBc
+    tracks:
+    - title: '"Primitive Accumulation"'
+      start: 0
+    - title: '"Kaddish"'
+      start: 172
+    - title: '"Planet of Slums"'
+      start: 764
+    - title: '"TMA-1"'
+      start: 960
+    - title: '"Clavius"'
+      start: 1578
+    - title: '"Project Mercury"'
+      start: 2316
   source: https://www.discogs.com/master/260723-Rosetta-2-Balboa-5-Project-Mercury
   with_links:
   - name: Rosetta

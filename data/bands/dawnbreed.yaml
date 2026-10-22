@@ -60,6 +60,17 @@ releases:
     embed:
       type: youtube
       video: BMWSMebSJMk
+    tracks:
+    - title: Schattenfragment
+      start: 0
+    - title: Kriegsgrab
+      start: 148
+    - title: Abbild Langer Leidensjahre
+      start: 200
+    - title: Innenraumverkleidung
+      start: 348
+    - title: Phrasendrescher
+      start: 489
   source: https://musicbrainz.org/release-group/05e251e2-6671-4543-a701-1680fe0ed252
   with_links: []
 - title: Kiosk
@@ -76,6 +87,25 @@ releases:
     embed:
       type: youtube
       video: I6hZNAMB3Pk
+    tracks:
+    - title: Rezessions Chic
+      start: 0
+    - title: Blumentod
+      start: 326
+    - title: Ein Mundvoll Schweigen
+      start: 494
+    - title: Profilgrotesk
+      start: 630
+    - title: Liebesnacht In Rimini
+      start: 829
+    - title: Katsura Rikyn
+      start: 1215
+    - title: Easy Listening
+      start: 1381
+    - title: Dieses Lied Ist
+      start: 1684
+    - title: Heimatfilm
+      start: 1972
   source: https://musicbrainz.org/release-group/b58201c7-9e8f-4f54-93a1-78ce7626049f
   with_links: []
 - title: Split
@@ -93,6 +123,15 @@ releases:
     embed:
       type: youtube
       video: ckK66FAPTMw
+    tracks:
+    - title: Mine – Thrive
+      start: 0
+    - title: Mine – For Those With Fear
+      start: 116
+    - title: Dawnbreed – Berührpunkt
+      start: 228
+    - title: Dawnbreed – Profilgrotesk
+      start: 356
   source: https://musicbrainz.org/release-group/c0586505-9fb5-4d80-9fce-755c2863fc50
   with_links:
   - name: Mine
@@ -111,6 +150,21 @@ releases:
     embed:
       type: youtube
       video: yCuxXF9ey9E
+    tracks:
+    - title: Mondo Topless
+      start: 0
+    - title: Volvoteen
+      start: 195
+    - title: Aroma
+      start: 477
+    - title: Disasteradio Modell B-1
+      start: 891
+    - title: (Je Ne) Regrette Rien
+      start: 1057
+    - title: El Cadillac Coffin
+      start: 1334
+    - title: Sodastereo
+      start: 1647
   source: https://musicbrainz.org/release-group/f2335222-72b2-34c9-886e-2d9ec3d89ed5
   with_links: []
 live:

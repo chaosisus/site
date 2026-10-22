@@ -57,6 +57,33 @@ releases:
     embed:
       type: youtube
       video: QHTnnuQcxtE
+    tracks:
+    - title: one
+      start: 0
+    - title: two
+      start: 176
+    - title: three
+      start: 323
+    - title: four
+      start: 381
+    - title: five
+      start: 552
+    - title: six
+      start: 613
+    - title: seven
+      start: 722
+    - title: eight
+      start: 948
+    - title: nine
+      start: 1006
+    - title: ten
+      start: 1276
+    - title: eleven
+      start: 1443
+    - title: twelve
+      start: 1587
+    - title: thirteen
+      start: 1701
   source: https://musicbrainz.org/release-group/e69bba46-bea5-4aa7-886a-7ef2bd94e53b
   with_links: []
 - title: discography

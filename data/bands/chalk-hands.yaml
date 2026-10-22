@@ -48,6 +48,11 @@ releases:
     embed:
       type: youtube
       video: k--bZacYsGA
+    tracks:
+    - title: Burrows
+      start: 0
+    - title: Arms
+      start: 251
   source: https://musicbrainz.org/release-group/9fa5a42c-7737-4b42-b0f8-2fba503e2e6c
   with_links: []
 - title: Split

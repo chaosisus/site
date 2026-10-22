@@ -46,6 +46,17 @@ releases:
     embed:
       type: youtube
       video: nWLcaG7FAW0
+    tracks:
+    - title: Elements Of Need – On 7
+      start: 0
+    - title: Elements Of Need – Industry Falls
+      start: 85
+    - title: Elements Of Need – I Bet You'd Look Good In Silicon
+      start: 257
+    - title: Jasemine – Heritage
+      start: 370
+    - title: Jasemine – Silence
+      start: 562
   source: https://www.discogs.com/master/3496815-Elements-Of-Need-Jasmine-Elements-Of-Need-Jasmine
   with_links:
   - name: Elements Of Need
@@ -65,6 +76,15 @@ releases:
     embed:
       type: youtube
       video: Kgv5QS2X0xw
+    tracks:
+    - title: A Ivich – H.I.V
+      start: 0
+    - title: Jasemine – Restiction
+      start: 352
+      side: B
+    - title: Jasemine – Choix
+      start: 561
+      side: B
   source: https://www.discogs.com/master/91084-Ivich-Jasemine-Ivich-Jasemine
   with_links:
   - name: Ivich

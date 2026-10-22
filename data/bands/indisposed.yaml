@@ -89,6 +89,23 @@ releases:
     embed:
       type: youtube
       video: PNQWaW05CR0
+    tracks:
+    - title: 소나기 - 070587 (blue ticket)
+      start: 0
+    - title: 소나기 - endless waltz
+      start: 174
+    - title: obroa-skai - opportunistic activism
+      start: 420
+    - title: obroa-skai - diminution of environmental policy
+      start: 552
+    - title: indisposed - support
+      start: 663
+    - title: coma regalia - reach
+      start: 998
+    - title: coma regalia - pause
+      start: 1166
+    - title: coma regalia - break
+      start: 1205
   source: https://musicbrainz.org/release-group/e732d947-6888-452b-af59-f04cc203d78e
   with_links:
   - name: 소나기

@@ -65,6 +65,17 @@ releases:
     embed:
       type: youtube
       video: 0pOJvBivP4A
+    tracks:
+    - title: Scowler – Break (2'30")
+      start: 0
+    - title: Scowler – Interlude (0'38")
+      start: 150
+    - title: Scowler – Maybe If I Sit Here Long Enough I'll Disappear (3'16")
+      start: 188
+    - title: Youth Funeral – How the Dark Presses (1'50")
+      start: 383
+    - title: Youth Funeral – Stolen Poems (1'02")
+      start: 494
   source: https://musicbrainz.org/release-group/7fde6b01-cd81-4c34-a902-e67781c64609
   with_links:
   - name: Scowler
@@ -117,6 +128,11 @@ releases:
     embed:
       type: youtube
       playlist: OLAK5uy_mSy-ofeSxwZgJAZX1NKGLU-Su4IRW_1N4
+    tracks:
+    - title: Eyes
+      seconds: 23
+    - title: I Would Do It All Again
+      seconds: 101
   source: https://www.discogs.com/release/8977208-Youth-Funeral-I-Would-Do-It-All-Again
   with_links: []
 live: []

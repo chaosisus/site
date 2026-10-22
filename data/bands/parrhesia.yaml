@@ -70,6 +70,15 @@ releases:
     embed:
       type: youtube
       video: 3mhB5ZHlzmM
+    tracks:
+    - title: VI
+      start: 0
+    - title: IX
+      start: 146
+    - title: VIII
+      start: 194
+    - title: VII
+      start: 250
   source: https://www.youtube.com/watch?v=3mhB5ZHlzmM
   with_links: []
 - title: Split
@@ -122,6 +131,11 @@ releases:
     embed:
       type: youtube
       video: f1c7uGrLRgw
+    tracks:
+    - title: XVIII
+      start: 0
+    - title: XII
+      start: 133
   source: https://www.youtube.com/watch?v=f1c7uGrLRgw
   with_links: []
 live: []
