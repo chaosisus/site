@@ -1,0 +1,72 @@
+name: todlowski
+slug: todlowski
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Nuremberg
+region: null
+geo: null
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: s/t #2 (2017)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0010657808_10.jpg
+  width: 616
+  height: 885
+  page: https://todlowski.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://todlowski.bandcamp.com
+releases:
+- title: s/t
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1095904120_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todlowski.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2818923675
+  source: https://todlowski.bandcamp.com/album/s-t
+- title: 's/t #2'
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1115821053_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todlowski.bandcamp.com/album/s-t-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1516100258
+  source: https://todlowski.bandcamp.com/album/s-t-2
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/78642b4a-7e0c-4603-9aad-284ad3a4c2fa
+- label: Last.fm
+  url: https://www.last.fm/music/todlowski
+- label: Discogs
+  url: https://www.discogs.com/artist/5439354-Todlowski
+- label: Bandcamp
+  url: https://todlowski.bandcamp.com

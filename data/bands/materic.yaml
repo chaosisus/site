@@ -1,0 +1,78 @@
+name: Materic
+slug: materic
+aka: []
+genres:
+- screamo
+tags:
+- noise
+- emo
+country: Russia
+country_code: RU
+city: Petrozavodsk
+region: null
+geo: null
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Materic are a Russian noise rock band formed in Petrozavodsk, Russian Federation in 2011.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Materic/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/159a6ab25d3b466cc6e01baa74648ba9.jpg
+  width: 800
+  height: 530
+  page: https://www.last.fm/music/Materic
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://materic.bandcamp.com
+releases:
+- title: меж каменных плит
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0312874849_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://materic.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1748777255
+  source: https://materic.bandcamp.com/album/-
+- title: поле
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0631634440_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://materic.bandcamp.com/album/--3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 557624410
+  source: https://materic.bandcamp.com/album/--3
+live: []
+members:
+- name: artem
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Materic
+- label: Bandcamp
+  url: https://materic.bandcamp.com

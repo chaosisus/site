@@ -32,6 +32,8 @@ photo:
 links:
 - label: discogs
   url: https://www.discogs.com/artist/3887506-An-Arrow-In-Flight
+- label: bandcamp
+  url: https://anarrowinflight.bandcamp.com
 releases:
 - title: Various Movements And Methods
   type: ep
@@ -58,11 +60,11 @@ releases:
     width: 600
     height: 539
   listen:
-    url: https://www.youtube.com/watch?v=lpjvNSRXt8U
-    platform: youtube
+    url: https://anarrowinflight.bandcamp.com/album/filling-the-sky
+    platform: bandcamp
     embed:
-      type: youtube
-      video: lpjvNSRXt8U
+      type: bandcamp
+      album: 3604357884
   source: https://www.discogs.com/release/5825829-An-Arrow-In-Flight-Filling-The-Sky
   with_links: []
 live: []

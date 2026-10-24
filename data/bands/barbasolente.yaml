@@ -1,0 +1,56 @@
+name: Barbasolente
+slug: barbasolente
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Komodo (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0031494011_10.jpg
+  width: 900
+  height: 1200
+  page: https://barbasolente.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://barbasolente.bandcamp.com
+releases:
+- title: Komodo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3088767482_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://barbasolente.bandcamp.com/album/komodo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3361821961
+  source: https://barbasolente.bandcamp.com/album/komodo
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/cf2fdc02-3e67-4e05-9b29-0bda14ec745a
+- label: Last.fm
+  url: https://www.last.fm/music/Barbasolente
+- label: Bandcamp
+  url: https://barbasolente.bandcamp.com

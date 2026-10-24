@@ -1,0 +1,79 @@
+name: Capeweather
+slug: capeweather
+aka: []
+genres:
+- screamo
+tags: []
+country: Australia
+country_code: AU
+city: Brisbane
+region: null
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: EP (2011)'
+periods: null
+description: A Brisbane band formed in 2010 featuring members from local acts as varied as Light Sleeper, Ryu Vs Ken and Stabbedintheguts, the four piece plays dynamic post-hardcore that dives to and from blast-beating chaos and luscious, genuinely Australian melodies.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Capeweather/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f23528540f1d0f30adb15afe9f3bed17.jpg
+  width: 500
+  height: 334
+  page: https://www.last.fm/music/Capeweather
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://capeweather.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3346864118_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://monolithmonolith.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 807358239
+  source: https://monolithmonolith.bandcamp.com/album/ep
+live: []
+members:
+- name: Connor Hallam
+  id: discogs:2799620
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Idylls
+    slug: null
+- name: Tobias Young
+  id: discogs:14103628
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Seahorse Divorce
+    slug: null
+  - name: Jazz Tiger
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d7ff1c0f-b2c9-4a07-a62e-7510d9a3ddca
+- label: Last.fm
+  url: https://www.last.fm/music/Capeweather
+- label: Discogs
+  url: https://www.discogs.com/artist/2368303-Capeweather
+- label: Bandcamp
+  url: https://capeweather.bandcamp.com

@@ -1,0 +1,130 @@
+name: Life Moves
+slug: life-moves
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Florida
+geo: null
+formed: 2012
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Portions (2012)'
+periods: null
+description: Screamo/emo-tive punk band from South Florida.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Life+Moves/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/99e40fdb8d3b41db8cf2e33035ad232a.jpg
+  width: 960
+  height: 614
+  page: https://www.last.fm/music/Life+Moves
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lifemoves.bandcamp.com
+releases:
+- title: Portions
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3009035017_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lifemoves.bandcamp.com/album/portions
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3584060144
+  source: https://lifemoves.bandcamp.com/album/portions
+live: []
+members:
+- name: Jesse Feinman
+  id: discogs:4860105
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Gross
+    slug: null
+  - name: Kontaminate
+    slug: null
+- name: Mick Ford
+  id: discogs:6739727
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: You'll Live
+    slug: null
+  - name: Gouge Away
+    slug: null
+  - name: The Blonde Tongues
+    slug: null
+  - name: The Dead Legs
+    slug: null
+  - name: Everyone's Fault
+    slug: null
+  - name: Smelter
+    slug: null
+- name: Dylan Parisi
+  id: discogs:7909583
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Rhino
+    slug: null
+  - name: The Dead Legs
+    slug: null
+  - name: Palomino Blond
+    slug: null
+  - name: Domain
+    slug: null
+  - name: Everyone's Fault
+    slug: null
+  - name: Smelter
+    slug: null
+  - name: Silent Authority
+    slug: null
+  - name: I Love You This Much
+    slug: null
+- name: Josiah Lamerson
+  id: discogs:7909584
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
+- name: Aaron Green
+  id: discogs:8665215
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also:
+  - name: The Dead Legs
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Life+Moves
+- label: Discogs
+  url: https://www.discogs.com/artist/7909528-Life-Moves
+- label: Bandcamp
+  url: https://lifemoves.bandcamp.com

@@ -1,0 +1,131 @@
+name: bev.clone
+slug: bev-clone
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Bay City
+region: Michigan
+geo: null
+formed: 1995
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Bev. Clone (1995)'
+periods: null
+description: Mid-'90s emo/hardcore band from Grand Rapids, Michigan. Formerly known as Gage.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/920991-Bev-Clone
+photo:
+  url: https://f4.bcbits.com/img/0028024484_10.jpg
+  width: 1200
+  height: 1200
+  page: https://bevclone.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bevclone.bandcamp.com
+releases:
+- title: Bev. Clone
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/YY4DgcXUz4k/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=YY4DgcXUz4k
+    platform: youtube
+    embed:
+      type: youtube
+      video: YY4DgcXUz4k
+  source: https://www.youtube.com/watch?v=YY4DgcXUz4k
+- title: Split
+  type: split
+  year: 1995
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=RFmZbs61whQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: RFmZbs61whQ
+    tracks:
+    - title: Bev. Clone - No Reason
+      start: 0
+    - title: Bev. Clone - Camp
+      start: 202
+    - title: Constantine Sankathi - Esoteric
+      start: 375
+    - title: Constantine Sankathi - Canoe
+      start: 511
+  source: https://www.youtube.com/watch?v=RFmZbs61whQ
+live: []
+members:
+- name: Jimmy Lehner
+  id: discogs:570211
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Tristeza
+    slug: null
+  - name: Mainspring
+    slug: null
+- name: Scott Aviles
+  id: discogs:719339
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Karl Ericson
+  id: discogs:2694661
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Bombs Lullabye
+    slug: null
+  - name: Agna Moraine's Autobiography
+    slug: agna-moraine-s-autobiography
+  - name: My Own Pine Box
+    slug: null
+- name: Benjamin Padget
+  id: discogs:2694665
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Bombs Lullabye
+    slug: null
+  - name: Agna Moraine's Autobiography
+    slug: agna-moraine-s-autobiography
+  - name: My Own Pine Box
+    slug: null
+- name: Tom Jenkins
+  id: discogs:7943629
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: The Sea, The Sea
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/920991-Bev-Clone
+- label: Bandcamp
+  url: https://bevclone.bandcamp.com
