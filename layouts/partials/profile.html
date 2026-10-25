@@ -145,20 +145,6 @@
           {{- if and $listen.url $listen.embed (in (slice "bandcamp" "youtube") $platform) }}
           <span class="pwrap"><button class="play-btn" type="button" data-play-band="{{ $slug }}" data-play-release="{{ .i }}" aria-label="play {{ $r.title }}">▶ play</button></span>
           {{- end }}
-          {{- $index := .i }}
-          {{- with $listen.tracks }}
-          <details class="tracklist">
-            <summary>tracklist <span class="n">{{ len . }}</span></summary>
-            <ol>
-              {{- $side := "" }}
-              {{- range $ti, $t := . }}
-              {{- if and $t.side (ne $t.side $side) }}{{ $side = $t.side }}<li class="side">{{ if eq (len $t.side) 1 }}side {{ end }}{{ $t.side }}</li>{{ end }}
-              {{- $sec := cond (isset $t "start") $t.start ($t.seconds | default 0) }}
-              <li><button type="button" data-play-band="{{ $slug }}" data-play-release="{{ $index }}" {{ if isset $t "start" }}data-start="{{ $t.start }}"{{ else }}data-track="{{ $ti }}"{{ end }}><span class="tt">{{ $t.title }}</span> <time>{{ if ge $sec 3600 }}{{ printf "%d:%02d:%02d" (div $sec 3600) (mod (div $sec 60) 60) (mod $sec 60) }}{{ else }}{{ printf "%d:%02d" (div $sec 60) (mod $sec 60) }}{{ end }}</time></button></li>
-              {{- end }}
-            </ol>
-          </details>
-          {{- end }}
         </li>
         {{- end }}
       </ul>
