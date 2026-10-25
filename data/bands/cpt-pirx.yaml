@@ -1,0 +1,59 @@
+name: cpt.pirx
+slug: cpt-pirx
+aka: []
+genres:
+- screamo
+tags:
+- noise
+- mathy
+country: Hungary
+country_code: HU
+city: Budapest
+region: null
+geo: null
+formed: 2018
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 1 (2019)'
+periods: null
+description: cpt.PiRx is a mathcore band from Budapest, Hungary.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/cpt.pirx/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/31171ffd3c02a873503b1126d4bb6476.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/cpt.pirx
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://cptpirx.bandcamp.com
+releases:
+- title: '1'
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4273322147_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cptpirx.bandcamp.com/album/1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4129883609
+  source: https://cptpirx.bandcamp.com/album/1
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/bc3cae1c-64c4-4e16-bbd8-e51e76725a9f
+- label: Last.fm
+  url: https://www.last.fm/music/cpt.pirx
+- label: Bandcamp
+  url: https://cptpirx.bandcamp.com

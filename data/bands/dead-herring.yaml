@@ -1,0 +1,129 @@
+name: Dead Herring
+slug: dead-herring
+aka: []
+genres:
+- screamo
+tags:
+- powerviolence
+- grind
+country: Iceland
+country_code: IS
+city: Reykjavík
+region: null
+geo: null
+formed: 2016
+formed_basis: source
+ended: 2022
+status: inactive
+status_basis: source
+periods:
+- - 2016
+  - 2022
+description: Dead Herring was an Icelandic powerviolence / sludge punk band, active from 2016-2022. Their first release, Tuna in Trouble, came out on cassette in early 2017. Their first LP, Drowned in Rock, came out in December 2017, a split 7" with Grit Teeth was released in August of 2019 and their second and final LP, Moodeater, was released in November 2022. Dead Herring is a DIY show-space/loft in Williamsburg, NY on the north-side of the Williamsburg Bridge.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/dead+herring/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6e196e33f4845b2be7297bc4d2fedf76.jpg
+  width: 2048
+  height: 1058
+  page: https://www.last.fm/music/dead+herring
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://deadherring.bandcamp.com
+releases:
+- title: Tuna in Trouble
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0976774628_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=XdAaTtkan5c
+    platform: youtube
+    embed:
+      type: youtube
+      video: XdAaTtkan5c
+  source: https://deadherring.bandcamp.com/album/tuna-in-trouble
+- title: Drowned in Rock
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0964959179_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deadherring.bandcamp.com/album/drowned-in-rock
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1946966773
+  source: https://deadherring.bandcamp.com/album/drowned-in-rock
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Grit Teeth
+  cover:
+    url: https://f4.bcbits.com/img/a1604195325_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deadherring.bandcamp.com/album/dead-herring-grit-teeth-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 976124786
+  source: https://deadherring.bandcamp.com/album/dead-herring-grit-teeth-split-7
+- title: Moodeater
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3734762057_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deadherring.bandcamp.com/album/moodeater
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1942043516
+  source: https://deadherring.bandcamp.com/album/moodeater
+live: []
+members:
+- name: Ylfa
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Kristján
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ægir
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/86695cec-d037-4df5-b6b9-7ab55397d227
+- label: Last.fm
+  url: https://www.last.fm/music/dead+herring
+- label: Discogs
+  url: https://www.discogs.com/artist/5619177-Dead-Herring
+- label: Bandcamp
+  url: https://deadherring.bandcamp.com

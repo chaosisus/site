@@ -1,0 +1,82 @@
+name: Eliza Battle
+slug: eliza-battle
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Like Leaves (2020)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0016760408_10.jpg
+  width: 720
+  height: 480
+  page: https://elizabattleva.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://elizabattleva.bandcamp.com
+releases:
+- title: Like Leaves
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3479881506_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elizabattleva.bandcamp.com/album/like-leaves
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3293678381
+  source: https://elizabattleva.bandcamp.com/album/like-leaves
+live: []
+members:
+- name: Brendan Artz
+  id: discogs:3177880
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Blue Letter
+    slug: null
+  - name: Dark Waters (RVA)
+    slug: null
+- name: Dean Datre
+  id: discogs:6396888
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Venomspitter
+    slug: null
+  - name: Night Business
+    slug: null
+  - name: Dark Waters (RVA)
+    slug: null
+  - name: Old Gods Defied
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/eliza+battle
+- label: Discogs
+  url: https://www.discogs.com/artist/12097033-Eliza-Battle-2
+- label: Bandcamp
+  url: https://elizabattleva.bandcamp.com

@@ -1,0 +1,232 @@
+name: King Slender
+slug: king-slender
+aka:
+- KING SLENDER
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo: null
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2016
+  - null
+description: Four-piece hardcore band from Philadelphia, Pennsylvania that formed in 2016. Members used to play in Carved Up, The Minor Times, Five Stars For Failure, The Sea The Sea, Hostages, The Ideamen, and Fighter Hayabusa. The band released its debut ep in August 2016, and played its first show the following January.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/King+Slender/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042453586_10.jpg
+  width: 1200
+  height: 809
+  page: https://kingslenderpa.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kingslenderpa.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3095735582_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://parkinglotrecords.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3505959937
+  source: https://parkinglotrecords.bandcamp.com/album/demo-2
+- title: King Slender
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0286705274_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/king-slender
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3458564328
+  source: https://zegemabeachrecords.bandcamp.com/album/king-slender
+- title: Brian Dailey's Olympic Karate
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1807729096_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kingslenderpa.bandcamp.com/album/brian-daileys-olympic-karate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 514046503
+  source: https://kingslenderpa.bandcamp.com/album/brian-daileys-olympic-karate
+- title: Gold Days
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2980750534_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://torjohnsonrecords.bandcamp.com/album/gold-days
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 321285290
+  source: https://torjohnsonrecords.bandcamp.com/album/gold-days
+- title: Notes From The Northeast
+  type: split
+  year: 2026
+  with:
+  - Not Gorgeous
+  - The Cable Car Theory
+  - Grey C.E.L.L.
+  cover:
+    url: https://i.discogs.com/7uBhaNVPZdllPyLVZB8uy1k8m27TJeHijLriwxTkhX8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MjA0/NTM4LTE3NjgzMjYz/MTEtMzQ5My5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/36204538-Not-GorgeousCable-Car-Theory-Grey-CELL-King-Slender-Notes-From-The-Northeast
+- title: There Is Your Image In Light
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0204733233_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dancingrabbitrecords.bandcamp.com/album/drr021-there-is-your-image-in-light
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2715908363
+  source: https://dancingrabbitrecords.bandcamp.com/album/drr021-there-is-your-image-in-light
+live:
+- title: '[hate5six] King Slender - August 13, 2024'
+  url: https://www.youtube.com/watch?v=NSD7KYJqAf4
+  channel: hate5six
+  kind: full_set
+  year: 2024
+  seconds: 1284
+  views: 1127
+  embed:
+    type: youtube
+    video: NSD7KYJqAf4
+- title: '[hate5six] King Slender - October 22, 2018'
+  url: https://www.youtube.com/watch?v=wxR16TKXS-E
+  channel: hate5six
+  kind: full_set
+  year: 2018
+  seconds: 1024
+  views: 1178
+  embed:
+    type: youtube
+    video: wxR16TKXS-E
+- title: King Slender Live
+  url: https://www.youtube.com/watch?v=zZLy7cnkUBA
+  channel: benjaminjames57
+  kind: full_set
+  year: 2017
+  seconds: 924
+  views: 100
+  embed:
+    type: youtube
+    video: zZLy7cnkUBA
+- title: King Slender  Live @ The Broken Goblet 10.17.25
+  url: https://www.youtube.com/watch?v=x9tTt1KfjXk
+  channel: N34 Media
+  kind: full_set
+  year: 2025
+  seconds: 1375
+  views: 24
+  embed:
+    type: youtube
+    video: x9tTt1KfjXk
+members:
+- name: Justin LaBarge
+  id: discogs:1544500
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: I Bleed For This?
+    slug: null
+  - name: The Minor Times
+    slug: null
+  - name: Five Stars For Failure
+    slug: five-stars-for-failure
+  - name: Fighter Hayabusa
+    slug: null
+  - name: The Micronauts
+    slug: null
+- name: Matthew Reilly
+  id: discogs:1544498
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Five Stars For Failure
+    slug: five-stars-for-failure
+  - name: Fighter Hayabusa
+    slug: null
+  - name: NATIONALE
+    slug: nationale
+- name: T.J Schilling
+  id: discogs:4773493
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Carved Up
+    slug: null
+  - name: Bardus
+    slug: null
+  - name: Hiroe
+    slug: null
+- name: Jeremy Gourneau
+  id: discogs:6945066
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - keyboards
+  years: null
+  also:
+  - name: The Sea, The Sea
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/61aab197-b076-4ec4-8917-e8bf67004e4b
+- label: Last.fm
+  url: https://www.last.fm/music/King+Slender
+- label: Discogs
+  url: https://www.discogs.com/artist/5976795-King-Slender
+- label: Bandcamp
+  url: https://kingslenderpa.bandcamp.com

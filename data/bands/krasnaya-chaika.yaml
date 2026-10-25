@@ -1,0 +1,82 @@
+name: Krasnaya Chaika
+slug: krasnaya-chaika
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Saratov
+region: null
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Радость (2015)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d1b80f20bdc63cc9a84737edfffb58ef.jpg
+  width: 2560
+  height: 1707
+  page: https://www.last.fm/music/Krasnaya+Chaika
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://krasnayachaika.bandcamp.com
+releases:
+- title: Радость
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0604496994_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://krasnayachaika.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2116729321
+  source: https://krasnayachaika.bandcamp.com/album/-
+live: []
+members:
+- name: Виталий
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Андрей
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Валентин
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Санчо
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Krasnaya+Chaika
+- label: Bandcamp
+  url: https://krasnayachaika.bandcamp.com

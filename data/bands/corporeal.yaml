@@ -1,0 +1,131 @@
+name: Corporeal
+slug: corporeal
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- blackened
+country: Mexico
+country_code: MX
+city: Tampico
+region: null
+geo: null
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Romper La Calma (2020)'
+periods: null
+description: Corporeal is a post-hardcore band from Tampico, Mexico.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Corporeal/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0020624240_10.jpg
+  width: 1085
+  height: 1085
+  page: https://corporealmex.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://corporealmex.bandcamp.com
+releases:
+- title: Balance
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4019221262_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://corporealmex.bandcamp.com/album/balance
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3404321712
+  source: https://corporealmex.bandcamp.com/album/balance
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - En Círculos
+  cover:
+    url: https://f4.bcbits.com/img/a2401545650_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://corporealmex.bandcamp.com/album/corporeal-en-c-rculos-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3510417628
+  source: https://corporealmex.bandcamp.com/album/corporeal-en-c-rculos-split
+- title: Sobre Versar La Abruma
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1462268446_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://corporealmex.bandcamp.com/album/sobre-versar-la-abruma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1574054184
+  source: https://corporealmex.bandcamp.com/album/sobre-versar-la-abruma
+- title: Romper La Calma
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3728894782_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://corporealmex.bandcamp.com/album/romper-la-calma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2010771193
+  source: https://corporealmex.bandcamp.com/album/romper-la-calma
+live: []
+members:
+- name: Jorge Delgado
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mario Coronado
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Javier Avendaño
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ever Gutiérrez
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://corporealmex.bandcamp.com

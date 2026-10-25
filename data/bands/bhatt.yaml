@@ -1,0 +1,145 @@
+name: Bhatt
+slug: bhatt
+aka: []
+genres:
+- screamo
+tags:
+- blackened
+country: Canada
+country_code: CA
+city: Québec City
+region: Québec
+geo: null
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Vous êtes pas écoeurés de vivre, bande de caves (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0033822838_10.jpg
+  width: 900
+  height: 900
+  page: https://bhattqc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bhattqc.bandcamp.com
+releases:
+- title: Suicide
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3554872745_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bhattqc.bandcamp.com/album/suicide-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 100638197
+  source: https://bhattqc.bandcamp.com/album/suicide-ep
+- title: BHATT
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2551110624_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bhattqc.bandcamp.com/album/bhatt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 408065752
+  source: https://bhattqc.bandcamp.com/album/bhatt
+- title: II
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2882271071_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bhattqc.bandcamp.com/album/ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 676957770
+  source: https://bhattqc.bandcamp.com/album/ii
+- title: Vous êtes pas écoeurés de vivre, bande de caves
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3163432139_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bhattqc.bandcamp.com/album/vous-tes-pas-coeur-s-de-vivre-bande-de-caves
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 837561238
+  source: https://bhattqc.bandcamp.com/album/vous-tes-pas-coeur-s-de-vivre-bande-de-caves
+live: []
+members:
+- name: Christian Pacaud
+  id: discogs:5632937
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Contemplator
+    slug: null
+  - name: From Dying Suns
+    slug: null
+- name: Philip Roy-Longval
+  id: discogs:11170670
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Scare
+    slug: null
+  - name: Bad Crow
+    slug: null
+- name: Jérôme Cordeau
+  id: discogs:11170721
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Bad Crow
+    slug: null
+- name: Jules Gagnon
+  id: discogs:11170724
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Bad Crow
+    slug: null
+  - name: La Purge
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Bhatt
+- label: Discogs
+  url: https://www.discogs.com/artist/7903202-Bhatt
+- label: Bandcamp
+  url: https://bhattqc.bandcamp.com

@@ -1,0 +1,123 @@
+name: Akallabêth
+slug: akallabeth
+aka:
+- Akallabeth
+genres:
+- screamo
+tags:
+- emo
+country: null
+country_code: null
+city: null
+region: null
+geo: null
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: A Tolkien-inspired screamo band from UK.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4294868-Akallabêth
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e67846d112a948b77eb8fb4ef3cf8d22.jpg
+  width: 1840
+  height: 1232
+  page: https://www.last.fm/music/Akallab%C3%AAth/+images/e67846d112a948b77eb8fb4ef3cf8d22
+  credit: Last.fm user 143jcm
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4294868-Akallabêth
+releases:
+- title: Demo
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://i.discogs.com/AU1LS_3mhg-XUPloWMlrHVpJBp0XB5S6tFT6Hg0oJtU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNDgw/MzItMTQ1NzkwNTYz/NC02MjY5LmpwZWc.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/watch?v=aPHEZBp0jC0
+    platform: youtube
+    embed:
+      type: youtube
+      video: aPHEZBp0jC0
+  source: https://www.discogs.com/release/8248032-Akallabêth-Demo
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Asthenia
+  cover:
+    url: https://i.discogs.com/WQ9sF4abA4CAmS1wQyyzP8bNIiwlk0nG3kUDA_kbYUk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDkz/ODAtMTQ3MTI3MTQz/Ni0yMDc3LmpwZWc.jpeg
+    width: 600
+    height: 598
+  listen:
+    url: https://www.youtube.com/watch?v=R1ZqBwy_49k
+    platform: youtube
+    embed:
+      type: youtube
+      video: R1ZqBwy_49k
+  source: https://www.discogs.com/release/8909380-Akallabeth-Asthenia-2-Akallabeth-Asthenia
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Healing Powers
+  - Trueth
+  - Asthenia Full Digitized
+  cover:
+    url: https://f4.bcbits.com/img/a2646300942_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=R1ZqBwy_49k
+    platform: youtube
+    embed:
+      type: youtube
+      video: R1ZqBwy_49k
+  source: https://wolftowndiy.bandcamp.com/album/split-12
+live: []
+members:
+- name: Rory Butterworth
+  id: discogs:3771010
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Thisismenotthinkingofyou
+    slug: thisismenotthinkingofyou
+- name: Gareth Davies
+  id: discogs:5624533
+  status: current
+  roles:
+  - drums
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Richard Sadler
+  id: discogs:5624535
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Wrestling
+    slug: null
+  - name: The Blue Period
+    slug: null
+  - name: Champions League
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4294868-Akallabêth

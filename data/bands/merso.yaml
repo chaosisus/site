@@ -1,0 +1,109 @@
+name: mersō
+slug: merso
+aka:
+- Merso
+- Mersō
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Mersō are an emoviolence-mathcore band from Richmond, VA. Sharing members with Hynoki.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16805374-Mersō
+photo:
+  url: https://f4.bcbits.com/img/0041578070_10.jpg
+  width: 1179
+  height: 786
+  page: https://merso1.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://merso1.bandcamp.com
+releases:
+- title: for me to feel less alone
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1839976823_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://merso1.bandcamp.com/album/for-me-to-feel-less-alone
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2997063703
+  source: https://merso1.bandcamp.com/album/for-me-to-feel-less-alone
+live:
+- title: 2025-06.29 Merso @ The Warehouse (Richmond, VA) | [FULL SET]
+  url: https://www.youtube.com/watch?v=TrWBseKFjdI
+  channel: The iPhone Archivist
+  kind: full_set
+  year: 2025
+  seconds: 970
+  views: 130
+  embed:
+    type: youtube
+    video: TrWBseKFjdI
+- title: Mersō -  Live at The Hole, 7/30/25
+  url: https://www.youtube.com/watch?v=BIJFTdZPEFY
+  channel: bhf camcorder
+  kind: full_set
+  year: 2025
+  seconds: 1175
+  views: 67
+  embed:
+    type: youtube
+    video: BIJFTdZPEFY
+members:
+- name: Wesley
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Clementine
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jon
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ethan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Thurston
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/mers%C5%8D
+- label: Discogs
+  url: https://www.discogs.com/artist/16805374-Mersō
+- label: Bandcamp
+  url: https://merso1.bandcamp.com

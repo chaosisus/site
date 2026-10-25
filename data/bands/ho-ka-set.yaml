@@ -1,0 +1,65 @@
+name: Ho Ka'Set
+slug: ho-ka-set
+aka: []
+genres:
+- screamo
+tags: []
+country: null
+country_code: null
+city: null
+region: null
+geo: null
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 2 various songs (2005)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4d9a720b8a56403f96a6dcedbb829554.jpg
+  width: 800
+  height: 531
+  page: https://www.last.fm/music/Ho+Ka%27Set
+  credit: Last.fm
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - With Love
+  cover:
+    url: https://f4.bcbits.com/img/a3505213517_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coalsessions.bandcamp.com/album/split-w-with-love
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3494636774
+  source: https://coalsessions.bandcamp.com/album/split-w-with-love
+- title: 2 various songs
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/x1_ARbkI5DQ/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=x1_ARbkI5DQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: x1_ARbkI5DQ
+  source: https://www.youtube.com/watch?v=x1_ARbkI5DQ
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ho+Ka%27Set

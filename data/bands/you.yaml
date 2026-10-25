@@ -1,0 +1,119 @@
+name: YÖU
+slug: you
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: North Macedonia
+country_code: MK
+city: Skopje
+region: null
+geo: null
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: River of Sadness (2024)'
+periods: null
+description: Emo/Post-Hardcore band from Skopje.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Y%C3%96U/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a689312914b9fe5e92611951c5e9f4b7.jpg
+  width: 1062
+  height: 1070
+  page: https://www.last.fm/music/Y%C3%96U
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://youtheband.bandcamp.com
+releases:
+- title: We Sing The Blues...
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4030312573_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://denyrecords.bandcamp.com/album/we-sing-the-blues
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 545665043
+  source: https://denyrecords.bandcamp.com/album/we-sing-the-blues
+- title: River of Sadness
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3057258545_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youtheband.bandcamp.com/album/river-of-sadness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2009781387
+  source: https://youtheband.bandcamp.com/album/river-of-sadness
+live:
+- title: YÖU - 2026-05-24 - Tübingen, Germany - [Epplehaus] - Full Live Set - Complete Show
+  url: https://www.youtube.com/watch?v=A2mHSa8QHf4
+  channel: ad acta
+  kind: full_set
+  year: 2026
+  seconds: 2908
+  views: 82
+  embed:
+    type: youtube
+    video: A2mHSa8QHf4
+members:
+- name: Marko Krstevski
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Bojan Stanic
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Erik Omeragic
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tejka Vasiljevic
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Martin Mitevski
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Y%C3%96U
+- label: Bandcamp
+  url: https://youtheband.bandcamp.com

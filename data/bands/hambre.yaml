@@ -1,0 +1,77 @@
+name: hambre
+slug: hambre
+aka: []
+genres:
+- emo-crust
+tags:
+- crust
+country: Chile
+country_code: CL
+city: Santiago
+region: null
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: hambre (2023)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0034376616_10.jpg
+  width: 900
+  height: 1200
+  page: https://hambreband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hambreband.bandcamp.com
+releases:
+- title: hambre
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4006731006_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hambreband.bandcamp.com/album/hambre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2080453875
+  source: https://hambreband.bandcamp.com/album/hambre
+live: []
+members:
+- name: Fragmento Solar
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Jorge Quinteros
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Orti
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Hambre
+- label: Bandcamp
+  url: https://hambreband.bandcamp.com

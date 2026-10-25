@@ -1,0 +1,114 @@
+name: PORTIA
+slug: portia
+aka:
+- PORTIA
+genres:
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: New Orleans
+region: Louisiana
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0042678330_10.jpg
+  width: 886
+  height: 591
+  page: https://portiatheband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://portiatheband.bandcamp.com
+releases:
+- title: WANING EMPIRE
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2490050150_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://portiatheband.bandcamp.com/album/waning-empire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3960654979
+  source: https://portiatheband.bandcamp.com/album/waning-empire
+- title: 4 Track Recordings Oct.6th
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2340488442_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://portiatheband.bandcamp.com/album/4-track-recordings-oct-6th-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4221360551
+  source: https://portiatheband.bandcamp.com/album/4-track-recordings-oct-6th-2025
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Jamais Vu
+  - Razones para el olvido
+  - Löri
+  - Ümit
+  cover:
+    url: https://f4.bcbits.com/img/a2421611179_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/5-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2343365160
+  source: https://mcdla.bandcamp.com/album/5-way-split-2
+live: []
+members:
+- name: Margot Bibby
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gwen DeBell
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jason Rolotony
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Caleb Breaux
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://portiatheband.bandcamp.com

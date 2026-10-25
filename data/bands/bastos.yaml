@@ -1,0 +1,185 @@
+name: Bastos
+slug: bastos
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Romania
+country_code: RO
+city: Bucharest
+region: null
+geo: null
+formed: 2014
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emo from Bucarest, Romania.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Bastos/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0039093623_10.jpg
+  width: 1200
+  height: 884
+  page: https://bastosmove.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bastosmove.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Pandrea
+  cover:
+    url: https://f4.bcbits.com/img/a1888614514_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bastosmove.bandcamp.com/album/split-7-w-pandrea
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1068330148
+  source: https://bastosmove.bandcamp.com/album/split-7-w-pandrea
+- title: Second Favourite Person
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0378459099_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hardcoreforthelosers.bandcamp.com/album/hc4l029-bastos-second-favourite-person-lp-12-2018
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2203218237
+  source: https://hardcoreforthelosers.bandcamp.com/album/hc4l029-bastos-second-favourite-person-lp-12-2018
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Chaviré
+  cover:
+    url: https://f4.bcbits.com/img/a0497901028_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bastosmove.bandcamp.com/album/split-7-w-chavir
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1236120494
+  source: https://bastosmove.bandcamp.com/album/split-7-w-chavir
+- title: The Breaks
+  type: split
+  year: 2020
+  with:
+  - Ria
+  - Piet Onthel
+  - Scenes We Have Missed
+  - Children of Boredom
+  cover:
+    url: https://f4.bcbits.com/img/a0879116003_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lesdisquesrabat-joie.bandcamp.com/album/rj033-the-breaks-5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1199942531
+  source: https://lesdisquesrabat-joie.bandcamp.com/album/rj033-the-breaks-5-way-split
+- title: Demos
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3340134630_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bastosmove.bandcamp.com/album/demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3095236050
+  source: https://bastosmove.bandcamp.com/album/demos
+live:
+- title: Bastos live in Brașov @ La Ciolan 2021
+  url: https://www.youtube.com/watch?v=IFpmwypWeUo
+  channel: Bastos Move
+  kind: full_set
+  year: 2021
+  seconds: 1669
+  views: 1167
+  embed:
+    type: youtube
+    video: IFpmwypWeUo
+- title: Bastos live @ Question Mark (Full Set)
+  url: https://www.youtube.com/watch?v=yGuWuwctzmU
+  channel: Bastos Move
+  kind: full_set
+  year: 2014
+  seconds: 1809
+  views: 758
+  embed:
+    type: youtube
+    video: yGuWuwctzmU
+members:
+- name: Mihnea Manu
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Laurențiu Coțac
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alin Cincă
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Șerban Ilicevici
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Cătălin Lungu
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Volodea Biri
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Bastos
+- label: Discogs
+  url: https://www.discogs.com/artist/412183-Bastos-2
+- label: Bandcamp
+  url: https://bastosmove.bandcamp.com

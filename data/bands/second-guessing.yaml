@@ -1,0 +1,136 @@
+name: Second Guessing
+slug: second-guessing
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Netherlands
+country_code: NL
+city: Utrecht
+region: null
+geo: null
+formed: 2013
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2013
+  - null
+description: Second Guessing is a 4-piece screamo / post-hardcore band based in Utrecht, The Netherlands formed in 2013.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Second+Guessing/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031822136_10.jpg
+  width: 1080
+  height: 720
+  page: https://secondguessing.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://secondguessing.bandcamp.com
+releases:
+- title: Cycles of Disappointment
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0949365725_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://secondguessing.bandcamp.com/album/cycles-of-disappointment
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 623354414
+  source: https://secondguessing.bandcamp.com/album/cycles-of-disappointment
+- title: Tijd Verdringt
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4101178942_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://secondguessing.bandcamp.com/album/tijd-verdringt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4222586087
+  source: https://secondguessing.bandcamp.com/album/tijd-verdringt
+- title: Zonder
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2583463207_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freshoutbreak.bandcamp.com/album/zonder
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 126037261
+  source: https://freshoutbreak.bandcamp.com/album/zonder
+live: []
+members:
+- name: Rutger van Aken
+  id: discogs:5807252
+  status: current
+  roles:
+  - vocals
+  years: 2013–present
+  also:
+  - name: I am sorry (for the decline of civilisation)
+    slug: i-am-sorry-for-the-decline-of-civilisation
+- name: Vincent Shore
+  id: discogs:5807244
+  status: current
+  roles:
+  - guitar
+  years: 2013–present
+  also:
+  - name: GOLD
+    slug: null
+  - name: GGGOLDDD
+    slug: null
+  - name: Karnabahar
+    slug: karnabahar
+- name: Robert Constant
+  id: discogs:5807246
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jeffrey Plaggenburg
+  id: discogs:7122839
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tunç Atalan
+  id: discogs:11752844
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Karnabahar
+    slug: karnabahar
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d4e5037b-aa13-451b-907a-a7bc5b32b73b
+- label: Last.fm
+  url: https://www.last.fm/music/Second+Guessing
+- label: Discogs
+  url: https://www.discogs.com/artist/4284261-Second-Guessing
+- label: Bandcamp
+  url: https://secondguessing.bandcamp.com

@@ -1,0 +1,131 @@
+name: kiowa
+slug: kiowa
+aka:
+- kiowa
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Socal
+geo: null
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/985ae5d395116d6ce9a506bce60c304d.jpg
+  width: 1080
+  height: 810
+  page: https://www.last.fm/music/Kiowa
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kiowaband.bandcamp.com
+releases:
+- title: Forever ends today
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0589795047_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kiowaband.bandcamp.com/album/forever-ends-today
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 719921374
+  source: https://kiowaband.bandcamp.com/album/forever-ends-today
+- title: The Snowball Effect
+  type: split
+  year: 2025
+  with:
+  - onewaymirror
+  - I Promised the World
+  cover:
+    url: https://i.ytimg.com/vi/5MEratTOa7g/maxresdefault.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_lkJ5HLm4igvhLl8fqKXvTbs_yO3BJcpAM
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_lkJ5HLm4igvhLl8fqKXvTbs_yO3BJcpAM
+    tracks:
+    - title: An Ocean Forms
+      seconds: 132
+    - title: Untitled Number 1
+      seconds: 188
+    - title: From Me To You, Always
+      seconds: 180
+    - title: What's The Message Sent
+      seconds: 198
+    - title: Lost At Sea
+      seconds: 232
+    - title: Future Worth Dying For
+      seconds: 260
+  source: https://musicbrainz.org/release-group/d1babbec-e0b2-4249-9ad2-c2f523d3e0d9
+live:
+- title: kiowa live @ hometoheart fest 6/28/24
+  url: https://www.youtube.com/watch?v=-2--w0jM8k8
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1087
+  views: 8926
+  embed:
+    type: youtube
+    video: -2--w0jM8k8
+- title: kiowa live @ the constellation room 12/21/24
+  url: https://www.youtube.com/watch?v=UCSOyYJbwEA
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1294
+  views: 3030
+  embed:
+    type: youtube
+    video: UCSOyYJbwEA
+- title: kiowa - full set live at rapid skate shop in simi valley california 02/16/25
+  url: https://www.youtube.com/watch?v=7HvfNV95k68
+  channel: matti
+  kind: full_set
+  year: 2025
+  seconds: 1430
+  views: 2601
+  embed:
+    type: youtube
+    video: 7HvfNV95k68
+members:
+- name: Jack Von Bloeker
+  id: discogs:13062717
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Clay Birds
+    slug: clay-birds
+  - name: Alyvia
+    slug: alyvia
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/8badea0a-edfe-4302-8cf7-8e893168c56e
+- label: Last.fm
+  url: https://www.last.fm/music/Kiowa
+- label: Discogs
+  url: https://www.discogs.com/artist/14899885-Kiowa-3
+- label: Bandcamp
+  url: https://kiowaband.bandcamp.com

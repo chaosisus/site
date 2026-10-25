@@ -1,0 +1,136 @@
+name: Puke Wolf
+slug: puke-wolf
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Denmark
+country_code: DK
+city: Aarhus
+region: null
+geo: null
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2014
+  - null
+description: Puke Wolf is a post-hardcore band from Aarhus, Denmark.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/PUKE+WOLF/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0041636915_10.jpg
+  width: 1200
+  height: 800
+  page: https://pukewolf.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://pukewolf.bandcamp.com
+releases:
+- title: Everything from Nothing
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2447113282_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pukewolf.bandcamp.com/album/everything-from-nothing
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 848306819
+  source: https://pukewolf.bandcamp.com/album/everything-from-nothing
+- title: Interstice
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0732496361_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jeanscenecreamers.bandcamp.com/album/puke-wolf-interstice
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3979827271
+  source: https://jeanscenecreamers.bandcamp.com/album/puke-wolf-interstice
+- title: Descend
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0485270389_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pukewolf.bandcamp.com/album/descend
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2275114230
+  source: https://pukewolf.bandcamp.com/album/descend
+live:
+- title: 'Puke Wolf: Dynaudio Unheard at Smukfest 2018'
+  url: https://www.youtube.com/watch?v=a6iopmgR_Rs
+  channel: Dynaudio
+  kind: full_set
+  year: 2018
+  seconds: 1424
+  views: 1079
+  embed:
+    type: youtube
+    video: a6iopmgR_Rs
+- title: Puke Wolf Live at Sekten, March 28 2026
+  url: https://www.youtube.com/watch?v=mMn-PCw-nfs
+  channel: Sektengbg
+  kind: full_set
+  year: 2026
+  seconds: 1411
+  views: 58
+  embed:
+    type: youtube
+    video: mMn-PCw-nfs
+members:
+- name: Emil Vegeberg
+  id: discogs:3793802
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - programming
+  years: null
+  also: []
+- name: Andrew Davidson
+  id: discogs:7161213
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Lasse Højgaard
+  id: discogs:7161215
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e4d76faf-c326-4729-99f7-18802f83f5eb
+- label: Last.fm
+  url: https://www.last.fm/music/PUKE+WOLF
+- label: Discogs
+  url: https://www.discogs.com/artist/7161214-Puke-Wolf
+- label: Bandcamp
+  url: https://pukewolf.bandcamp.com

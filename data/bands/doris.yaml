@@ -1,0 +1,175 @@
+name: doris
+slug: doris
+aka:
+- doris
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Sydney
+region: null
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2025)'
+periods: null
+description: Screamo / slowcore / post-hardcore band from Newcastle, Australia.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/14380169-Doris-58
+photo:
+  url: https://f4.bcbits.com/img/0038996004_10.jpg
+  width: 1200
+  height: 926
+  page: https://dorisbestfriends4ever.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dorisbestfriends4ever.bandcamp.com
+releases:
+- title: Birthday Cards
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://i.discogs.com/Wcd_DBdnfTf8KqhAEPH1pHnmYNOnnPteRH4ibOqHvUk/rs:fit/g:sm/q:90/h:407/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTMw/OTEwLTE3Mzc2NjYx/MTEtNTc5Mi5wbmc.jpeg
+    width: 462
+    height: 407
+  listen: null
+  source: https://www.discogs.com/master/3728910-Doris-58-Birthday-Cards
+- title: demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1414924932_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/doris-demo2023
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2053146626
+  source: https://bsdj.bandcamp.com/album/doris-demo2023
+- title: Four Trees
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2634736924_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://honeysucklerecords.bandcamp.com/album/four-trees
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 338541298
+  source: https://honeysucklerecords.bandcamp.com/album/four-trees
+- title: To Be Folded And Guided
+  type: split
+  year: 2024
+  with:
+  - Freezer
+  cover:
+    url: https://i.discogs.com/4UaS2f47WNyXcwTJ-7-XrTczrqQGZpzxznweqOwlQpo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDcx/MDc0LTE3MTM3NzU0/MjQtODc1Ni5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kls47Fe05xGwr38pqeKUkbdMFeXf2yHb4
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kls47Fe05xGwr38pqeKUkbdMFeXf2yHb4
+    tracks:
+    - title: cutter
+      seconds: 179
+    - title: bookshop
+      seconds: 309
+  source: https://www.discogs.com/master/3542503-Freezer-4-Doris-58-To-Be-Folded-And-Guided
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Es Muss Sein
+  cover:
+    url: https://i.discogs.com/XZK7SkTbAg-M2xYNGXnnRwq3w7rB0Jwsuoqtf6qgMhY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDI1/OTM3LTE3NTE0NjIw/NjAtODAwOC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_k-HMRSSUvd6GPvL9r0meOePB5yZPqCQtQ
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_k-HMRSSUvd6GPvL9r0meOePB5yZPqCQtQ
+    tracks:
+    - title: Every Bird
+      seconds: 250
+    - title: Every Hound
+      seconds: 204
+    - title: Parting Shot
+      seconds: 233
+    - title: Day One
+      seconds: 283
+  source: https://www.discogs.com/release/34425937-Doris-58-Es-Muss-Sein-Split-CD
+live:
+- title: doris live @ coyote studios 6/22/25
+  url: https://www.youtube.com/watch?v=z_StIONmUIM
+  channel: hotstuff productions
+  kind: full_set
+  year: 2025
+  seconds: 817
+  views: 4762
+  embed:
+    type: youtube
+    video: z_StIONmUIM
+members:
+- name: bronte
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: ziek
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: cullen
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: myles
+  id: null
+  status: current
+  roles:
+  - piano
+  years: null
+  also: []
+- name: charlie
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/14380169-Doris-58
+- label: Bandcamp
+  url: https://dorisbestfriends4ever.bandcamp.com

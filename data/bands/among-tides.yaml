@@ -1,0 +1,93 @@
+name: Among Tides
+slug: among-tides
+aka:
+- AMONG TIDES
+genres:
+- screamo
+tags:
+- post-rock
+- emo
+country: France
+country_code: FR
+city: Le Mans
+region: null
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: bleubonheur (2022)'
+periods: null
+description: Screamo / Post Hardcore from Le Mans, Fr.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/9118288-Among-Tides
+photo:
+  url: https://f4.bcbits.com/img/0041559140_10.jpg
+  width: 800
+  height: 1200
+  page: https://weareamongtides.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://weareamongtides.bandcamp.com
+releases:
+- title: What Doesn't Reach The Surface
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4108785637_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jeanscenecreamers.bandcamp.com/album/among-tides-what-doesnt-reach-the-surface
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3959184137
+  source: https://jeanscenecreamers.bandcamp.com/album/among-tides-what-doesnt-reach-the-surface
+- title: bleubonheur
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2180363526_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/bleubonheur
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2857021473
+  source: https://shoverec.bandcamp.com/album/bleubonheur
+live: []
+members:
+- name: Benjamin Beauvilain
+  id: discogs:9118294
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Cyclamen
+    slug: cyclamen
+- name: Clément Mémin
+  id: discogs:9118297
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Cyclamen
+    slug: cyclamen
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/eb0d8bbb-1f8f-4d73-84d4-de6ebf08f4c3
+- label: Last.fm
+  url: https://www.last.fm/music/Among+Tides
+- label: Discogs
+  url: https://www.discogs.com/artist/9118288-Among-Tides
+- label: Bandcamp
+  url: https://weareamongtides.bandcamp.com

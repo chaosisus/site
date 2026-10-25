@@ -1,0 +1,105 @@
+name: la.nuit
+slug: la-nuit
+aka:
+- La Nuit
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Sassari
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Hardcore band from Sassari, Italy.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/17227297-lanuit
+photo:
+  url: https://f4.bcbits.com/img/0038647713_10.jpg
+  width: 1200
+  height: 1192
+  page: https://lanuit000.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lanuit000.bandcamp.com
+releases:
+- title: la.nuit
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3737794237_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lanuit000.bandcamp.com/album/la-nuit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 383243200
+  source: https://lanuit000.bandcamp.com/album/la-nuit
+- title: На краю света
+  type: split
+  year: 2026
+  with:
+  - Rusali
+  - Black Foliage
+  cover:
+    url: https://f4.bcbits.com/img/a3274664827_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rusali.bandcamp.com/album/--5
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 848451565
+  source: https://rusali.bandcamp.com/album/--5
+live: []
+members:
+- name: Anto
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Manu
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Lore
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Fabri
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/la.nuit
+- label: Discogs
+  url: https://www.discogs.com/artist/17227297-lanuit
+- label: Bandcamp
+  url: https://lanuit000.bandcamp.com

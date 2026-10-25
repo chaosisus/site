@@ -1,0 +1,90 @@
+name: forever
+slug: forever
+aka:
+- FOREVER
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Paradise Lost (2014)'
+periods: null
+description: Forever is a band from Portland, Oregon. Their first Self-titled EP was released on Happy Happy Birthday to Me Records.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Forever/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042278279_10.jpg
+  width: 1200
+  height: 800
+  page: https://iwantedforever.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://iwantedforever.bandcamp.com
+releases:
+- title: Paradise Lost
+  type: split
+  year: 2014
+  with:
+  - ALWAYS
+  cover:
+    url: https://f4.bcbits.com/img/a1402560976_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sailboatrecords.bandcamp.com/album/paradise-lost-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4042104511
+  source: https://sailboatrecords.bandcamp.com/album/paradise-lost-ep
+- title: demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2518197843_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iwantedforever.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1282539411
+  source: https://iwantedforever.bandcamp.com/album/demo
+live: []
+members:
+- name: Aeryn
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Will
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Christian
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://iwantedforever.bandcamp.com

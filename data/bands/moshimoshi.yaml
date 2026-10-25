@@ -1,0 +1,115 @@
+name: moshimoshi
+slug: moshimoshi
+aka:
+- MoshiMoshi
+genres:
+- screamo
+tags:
+- emo
+country: Finland
+country_code: FI
+city: Helsinki
+region: null
+geo: null
+formed: 2020
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2024)'
+periods: null
+description: moshimoshi is a new Helsinki-based band that strongly draws from the emo scene. The band’s music combines melodic indie pop, mathematically precise jazz elements and punk-inspired raw emotion.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/MoshiMoshi/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0037085346_10.jpg
+  width: 1200
+  height: 675
+  page: https://moshimoshihelsinki.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://moshimoshihelsinki.bandcamp.com
+releases:
+- title: moshimoshi I
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://i.discogs.com/mvLs5RqY83F4vKWoLDA48VfOSF1KqUmoxZwXQcy-ktE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTI0/ODg3LTE2MTk3NzUx/ODctMzg0Ni5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=HzM-9p-zlLY
+    platform: youtube
+  source: https://www.discogs.com/master/2808956-moshimoshi-moshimoshi-I
+- title: GREEN
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4044313482_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/moshimoshi-green-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 399895017
+  source: https://bsdj.bandcamp.com/album/moshimoshi-green-lp
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Alas
+  cover:
+    url: https://f4.bcbits.com/img/a3446201929_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moshimoshihelsinki.bandcamp.com/album/moshimoshi-alas-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4024259563
+  source: https://moshimoshihelsinki.bandcamp.com/album/moshimoshi-alas-split-ep
+live: []
+members:
+- name: Aatu Kovanen
+  id: discogs:7820048
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Eetu Tuominen
+  id: discogs:7820050
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kalle Kauranen
+  id: discogs:7820051
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Janne Ahtiainen
+  id: discogs:9244330
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/MoshiMoshi
+- label: Discogs
+  url: https://www.discogs.com/artist/9244306-moshimoshi
+- label: Bandcamp
+  url: https://moshimoshihelsinki.bandcamp.com

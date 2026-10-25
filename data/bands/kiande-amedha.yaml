@@ -1,0 +1,100 @@
+name: Kiande Amedha
+slug: kiande-amedha
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Recurrent Collapse (2023)'
+periods: null
+description: Post-hardcore / skramz from Philadelphia, USA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/13872853-Kiande-Amedha
+photo:
+  url: https://f4.bcbits.com/img/0034547674_10.jpg
+  width: 1200
+  height: 800
+  page: https://kiandeamedha.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://kiandeamedha.bandcamp.com
+releases:
+- title: Recurrent Collapse
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1118415564_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kiandeamedha.bandcamp.com/album/recurrent-collapse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3583004395
+  source: https://kiandeamedha.bandcamp.com/album/recurrent-collapse
+live:
+- title: '[hate5six] Kiande Amedha - December 01, 2023'
+  url: https://www.youtube.com/watch?v=b9cuTbDn6is
+  channel: hate5six
+  kind: full_set
+  year: 2023
+  seconds: 1123
+  views: 1278
+  embed:
+    type: youtube
+    video: b9cuTbDn6is
+members:
+- name: Hannah
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Matt
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Mark
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Phylix
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/56d982e7-c6e5-49bd-a4ec-888ab7fcaf04
+- label: Last.fm
+  url: https://www.last.fm/music/Kiande+Amedha
+- label: Discogs
+  url: https://www.discogs.com/artist/13872853-Kiande-Amedha
+- label: Bandcamp
+  url: https://kiandeamedha.bandcamp.com

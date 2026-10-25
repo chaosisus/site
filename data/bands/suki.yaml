@@ -1,0 +1,111 @@
+name: süki
+slug: suki
+aka:
+- Süki
+genres:
+- screamo
+tags:
+- emo
+country: Latvia
+country_code: LV
+city: Riga
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: skramz from riga, latvia
+description_source:
+  label: Bandcamp
+  url: https://sukib4nd.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/41cf57747c398caf05e36a3a85fccb18.jpg
+  width: 2816
+  height: 1880
+  page: https://www.last.fm/music/s%C3%BCki
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sukib4nd.bandcamp.com
+releases:
+- title: pasaulē mīļākais klusums
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1071214946_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sukib4nd.bandcamp.com/album/pasaul-m-kais-klusums
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2392857988
+  source: https://sukib4nd.bandcamp.com/album/pasaul-m-kais-klusums
+live: []
+members:
+- name: Nikita Shveps
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Egor Shmaltsev
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kolyan Zæbal
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Vlad Burger
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Edd Jah
+  id: null
+  status: current
+  roles:
+  - vocals
+  - electronics
+  - noise
+  - percussion
+  years: null
+  also: []
+- name: Enija
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Maya
+  id: null
+  status: current
+  roles:
+  - violin
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/s%C3%BCki
+- label: Discogs
+  url: https://www.discogs.com/artist/17355817-Süki
+- label: Bandcamp
+  url: https://sukib4nd.bandcamp.com

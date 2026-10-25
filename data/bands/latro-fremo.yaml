@@ -1,0 +1,78 @@
+name: Latro! Fremo!
+slug: latro-fremo
+aka: []
+genres:
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: Norwich
+region: null
+geo: null
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: No History (2011)'
+periods: null
+description: L!F! are a band of brothers playing a furious blend of screamo/thrash/post-punk from Norwich, UK. It's all about good times, and being angry at the times that aren't. Formed over the summer of 2007, the initial idea was to just play over the duration of that summer. This was because 3/4 of the band were leaving for university later that year. After a handful of practices and shows the band decided to try and keep things going despite being located in different cities around the UK.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Latro%21+Fremo%21/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/47a4fd1fd02b46a2b0c5c1cffa7af2a8.jpg
+  width: 600
+  height: 400
+  page: https://www.last.fm/music/Latro!+Fremo!/+images/47a4fd1fd02b46a2b0c5c1cffa7af2a8
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://latrofremouk.bandcamp.com
+releases:
+- title: No History
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2937956853_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://latrofremouk.bandcamp.com/album/no-history
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1823772584
+  source: https://latrofremouk.bandcamp.com/album/no-history
+live: []
+members:
+- name: Victor
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Leighton
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Pete
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Latro%21+Fremo%21
+- label: Bandcamp
+  url: https://latrofremouk.bandcamp.com
