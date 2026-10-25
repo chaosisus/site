@@ -109,7 +109,8 @@ releases:
 - title: Split
   type: split
   year: 2012
-  with: []
+  with:
+  - '1849'
   cover:
     url: https://f4.bcbits.com/img/a3536044650_10.jpg
     width: 1200
@@ -182,47 +183,6 @@ releases:
   with_links:
   - name: Namatjira
     slug: null
-- title: Split
-  type: split
-  year: 2013
-  with:
-  - '1849'
-  cover:
-    url: https://i.discogs.com/5d5rTl5QxJGjFyHTRC_G-s1lyQ_ZA6gr5a-WbU8mZWE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjQ0/OTYtMTM3OTU4OTcy/My0xOTMzLmpwZWc.jpeg
-    width: 600
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=mtVKIZiI3hg
-    platform: youtube
-    embed:
-      type: youtube
-      video: mtVKIZiI3hg
-    tracks:
-    - title: Aspergers – I've Cut My Hair Because Fuck You
-      start: 0
-      side: A
-    - title: Aspergers – Red Sheets After Red Flags
-      start: 67
-      side: A
-    - title: Aspergers – Arrow Pillow Cry Yourself To Sleep
-      start: 157
-      side: A
-    - title: Aspergers – To Your Hostility
-      start: 279
-      side: A
-    - title: 1849 – 13
-      start: 375
-      side: B
-    - title: 1849 – 12
-      start: 506
-      side: B
-    - title: 1849 – 15
-      start: 677
-      side: B
-  source: https://www.discogs.com/master/598912-Aspergers-1849-Aspergers-1849
-  with_links:
-  - name: '1849'
-    slug: '1849'
 live: []
 members:
 - name: anton

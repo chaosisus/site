@@ -56,7 +56,9 @@ releases:
 - title: Split
   type: split
   year: 2025
-  with: []
+  with:
+  - Agile
+  - fingerswoventogether
   cover:
     url: https://f4.bcbits.com/img/a0745446311_10.jpg
     width: 1200
@@ -70,28 +72,6 @@ releases:
       track: 3835980975
   source: https://oppositiondolls.bandcamp.com/album/3-way-split-opposition-dolls-side
   with_links: []
-- title: Split
-  type: split
-  year: 2025
-  with:
-  - Agile
-  - fingerswoventogether
-  cover:
-    url: https://i.discogs.com/xpbAVcfHa_9pjQ54mpnQtNJqEhjCuOFGJFw5Yb4cE_s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzE0/MjEyLTE3ODgzMjA2/OTctODgxMy5qcGVn.jpeg
-    width: 600
-    height: 598
-  listen:
-    url: https://www.youtube.com/watch?v=ZLwKqcEnpdA
-    platform: youtube
-    embed:
-      type: youtube
-      video: ZLwKqcEnpdA
-  source: https://www.discogs.com/master/4332642-agile-6-fingerswoventogether-Opposition-Dolls-3-way-split-
-  with_links:
-  - name: Agile
-    slug: agile
-  - name: fingerswoventogether
-    slug: fingerswoventogether
 live:
 - title: Opposition Dolls Live at American Legion Post 92 in Hollywood, FL (9/7/24)
   url: https://www.youtube.com/watch?v=zJ1aI9wML2g

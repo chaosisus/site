@@ -61,6 +61,7 @@ releases:
   - a paramount
   - a love supreme
   - wild heart
+  - APALS
   cover:
     url: https://f4.bcbits.com/img/a1949119098_10.jpg
     width: 1200
@@ -154,31 +155,6 @@ releases:
     slug: amitie
   - name: Chivala
     slug: chivala
-- title: Split
-  type: split
-  year: 2020
-  with:
-  - ABDML
-  - APALS
-  - Wild Heart
-  cover:
-    url: https://f4.bcbits.com/img/a4215674501_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://pique420.bandcamp.com/album/abdml-pique-apals-wild-heart
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 2473514024
-  source: https://pique420.bandcamp.com/album/abdml-pique-apals-wild-heart
-  with_links:
-  - name: ABDML
-    slug: null
-  - name: APALS
-    slug: null
-  - name: Wild Heart
-    slug: wild-heart
 - title: Split
   type: split
   year: 2020

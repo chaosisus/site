@@ -93,22 +93,6 @@ releases:
   with_links:
   - name: Daïtro
     slug: daitro
-- title: Sed Non Satiata
-  type: lp
-  year: 2009
-  with: []
-  cover:
-    url: https://coverartarchive.org/release/55b64eb2-ef54-4777-88ad-f7568e19a640/16309927258-500.jpg
-    width: 500
-    height: 500
-  listen:
-    url: https://www.youtube.com/watch?v=wiQdIZgtd0E
-    platform: youtube
-    embed:
-      type: youtube
-      video: wiQdIZgtd0E
-  source: https://musicbrainz.org/release-group/9182d4d8-0e57-495c-ab63-4f3ba1057d3b
-  with_links: []
 - title: Self titled
   type: lp
   year: 2009
