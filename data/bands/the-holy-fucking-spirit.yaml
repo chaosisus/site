@@ -41,11 +41,12 @@ releases:
     width: 280
     height: 267
   listen:
-    url: https://www.youtube.com/watch?v=ToMbRVxRnvQ
-    platform: youtube
+    url: https://holyfuckingspirit.bandcamp.com/album/exodus
+    platform: bandcamp
     embed:
-      type: youtube
-      video: ToMbRVxRnvQ
+      type: bandcamp
+      album: 4277281210
+    source: editor
   source: https://www.discogs.com/master/3972233-The-Holy-Fucking-Spirit-Exodus
   with_links: []
 live: []

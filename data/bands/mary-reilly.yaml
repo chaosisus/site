@@ -42,24 +42,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=XtrsXSU7PAs
-    platform: youtube
+    url: https://maryreilly.bandcamp.com/album/mary-reilly
+    platform: bandcamp
     embed:
-      type: youtube
-      video: XtrsXSU7PAs
-    tracks:
-    - title: Your Hair, My Defeat
-      start: 0
-    - title: Desires A Mass Destruction
-      start: 219
-    - title: Our Last Picture Over The Bridge
-      start: 506
-    - title: A Bullet For Vladimir Orlov
-      start: 863
-    - title: Three Ohs About Anne
-      start: 1006
-    - title: Hot Charm Blackout
-      start: 1235
+      type: bandcamp
+      album: 2908045290
+    source: editor
   source: https://www.discogs.com/release/13901284-Mary-Reilly-2-Mary-Reilly
   with_links: []
 live: []

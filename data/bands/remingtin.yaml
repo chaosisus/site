@@ -39,7 +39,10 @@ releases:
   year: 1997
   with:
   - Balm in Gilead
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/XHSdP8YcW78/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=XHSdP8YcW78
     platform: youtube

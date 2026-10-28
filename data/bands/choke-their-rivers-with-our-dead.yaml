@@ -100,7 +100,10 @@ releases:
   type: lp
   year: 2004
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/zLd9_LJrXFs/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=zLd9_LJrXFs
     platform: youtube
@@ -113,7 +116,10 @@ releases:
   type: ep
   year: 2021
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/eK4puOMiTKk/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=eK4puOMiTKk
     platform: youtube

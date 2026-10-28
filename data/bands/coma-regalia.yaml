@@ -106,12 +106,12 @@ releases:
     url: https://coverartarchive.org/release/0e2183a1-e040-47e7-8033-8449fb82a8c9/41290354639-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=VNFIdL0GCtw
-    platform: youtube
+  listen: &id001
+    url: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: VNFIdL0GCtw
+      type: bandcamp
+      album: 329806278
   source: https://musicbrainz.org/release-group/4e3bbbfc-8da2-4ce8-9822-b0a6cd01eea0
   with_links:
   - name: Laeirs
@@ -125,12 +125,7 @@ releases:
     url: https://coverartarchive.org/release/4aa8fa05-9756-4ae4-b4f8-c665f8fe2a86/41595619438-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=Se6l-jo8HA8
-    platform: youtube
-    embed:
-      type: youtube
-      video: Se6l-jo8HA8
+  listen: *id001
   source: https://musicbrainz.org/release-group/156efd4b-b05e-4a3a-89c8-521d1911446e
   with_links:
   - name: Marital Roles
@@ -144,12 +139,7 @@ releases:
     url: https://coverartarchive.org/release/0772e2cc-b3fe-423a-9b4e-5ae88d71dd60/41595601997-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=C-ATF84uXKQ
-    platform: youtube
-    embed:
-      type: youtube
-      video: C-ATF84uXKQ
+  listen: *id001
   source: https://musicbrainz.org/release-group/90428354-502c-43af-a921-c08733c44034
   with_links:
   - name: VOWEL
@@ -356,12 +346,13 @@ releases:
     url: https://coverartarchive.org/release/a111f7bb-b5a2-4f76-a59e-53243e228c5f/41595707851-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=1LFEzmIGwAQ
-    platform: youtube
+  listen: &id002
+    url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 1LFEzmIGwAQ
+      type: bandcamp
+      album: 428409662
+    source: editor
   source: https://musicbrainz.org/release-group/4edd7649-eb1b-4a4c-98a6-a3b5b4cb3772
   with_links:
   - name: We Had a Deal
@@ -375,12 +366,7 @@ releases:
     url: https://coverartarchive.org/release/3d29637a-9c72-4629-84c7-604f4b56f5db/43766189756-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=K7niKZgEStg
-    platform: youtube
-    embed:
-      type: youtube
-      video: K7niKZgEStg
+  listen: *id002
   source: https://musicbrainz.org/release-group/036b5fa3-6aba-4bfd-ab12-7dda548fc360
   with_links:
   - name: Foxmoulder
@@ -559,12 +545,13 @@ releases:
     url: https://coverartarchive.org/release/1e10a243-25ac-4db5-a5a0-226003a9ba03/41399355102-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=_dkYlWIW0Ww
-    platform: youtube
+  listen: &id003
+    url: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
+    platform: bandcamp
     embed:
-      type: youtube
-      video: _dkYlWIW0Ww
+      type: bandcamp
+      album: 837322586
+    source: editor
   source: https://musicbrainz.org/release-group/768468fb-0e73-4d9b-83e5-7b7cc044b6f8
   with_links:
   - name: Det är därför vi bygger städer
@@ -578,12 +565,7 @@ releases:
     url: https://coverartarchive.org/release/50f47e8f-d867-4460-b5e3-3641fc2f151b/41936042086-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=TqS8u-vz4Iw
-    platform: youtube
-    embed:
-      type: youtube
-      video: TqS8u-vz4Iw
+  listen: *id003
   source: https://musicbrainz.org/release-group/bf3996d6-9c46-4d83-bc7f-8762f74c336f
   with_links:
   - name: Gillian Carter

@@ -78,16 +78,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_l6Yi26aanKJsGG0T6KSTcYcLKlLkvQ0Gw
-    platform: youtube
+    url: https://innerout.bandcamp.com/album/sandcastles
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_l6Yi26aanKJsGG0T6KSTcYcLKlLkvQ0Gw
-    tracks:
-    - title: Repeat
-      seconds: 221
-    - title: Daggers
-      seconds: 107
+      type: bandcamp
+      album: 4055975437
   source: https://www.discogs.com/master/1990480-Innerout-Sandcastles
   with_links: []
 live:

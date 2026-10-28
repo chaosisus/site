@@ -119,11 +119,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=sDGN1mYbRlE
-    platform: youtube
+    url: https://karatekidsrnhc.bandcamp.com/album/split-w-inquiry-last-scenery
+    platform: bandcamp
     embed:
-      type: youtube
-      video: sDGN1mYbRlE
+      type: bandcamp
+      album: 839190605
+    source: editor
   source: https://www.discogs.com/release/5685484-Inquiry-Last-Scenery-Sete-Star-Sept-Inquiry-Last-Scenery-Sete-Star-Sept
   with_links:
   - name: Sete Star Sept

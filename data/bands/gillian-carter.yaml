@@ -340,19 +340,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=5SRG5RgfLHk,LNpQwJA1d8I
-    platform: youtube
+    url: https://gilliancarter.bandcamp.com/album/songs-of-summer
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 5SRG5RgfLHk
-      videos:
-      - 5SRG5RgfLHk
-      - LNpQwJA1d8I
-    tracks:
-    - title: Terminal Brain
-      seconds: 82
-    - title: Quit trying. You failed.
-      seconds: 126
+      type: bandcamp
+      album: 2437943600
   source: https://www.discogs.com/release/23589293-Gillian-Carter-Songs-Of-Summer
   with_links: []
 - title: Saigne! Saigne! Saigne!
@@ -360,7 +352,10 @@ releases:
   year: 2025
   with:
   - Gros Enfant Mort
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/Qw_x02I0-Xw/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=Qw_x02I0-Xw
     platform: youtube

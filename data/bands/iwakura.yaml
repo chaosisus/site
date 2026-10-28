@@ -1,0 +1,105 @@
+name: Iwakura
+slug: iwakura
+aka:
+- Iwakura
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Denver
+region: Colorado
+geo: null
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2015)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/ggTzyy3zNAq53yEEv4ypRPwUvI1iWJTzBPSva8JQxd4/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUwNjMw/ODMtMTQ2Mzk0NjM0/NS0yMDg3LmpwZWc.jpeg
+  width: 599
+  height: 400
+  page: https://www.discogs.com/artist/5063083-Iwakura-2
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/5063083-Iwakura-2
+releases:
+- title: DEMOS
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://i.discogs.com/L7xM4t7L11OvIM0a5oSxFPieriOsqfPEN0EQ39Znbf0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjEz/Mzc5LTE1MDA5NTA5/ODEtNTM2NC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=qynfQRdibwE
+    platform: youtube
+    embed:
+      type: youtube
+      video: qynfQRdibwE
+    tracks:
+    - title: North
+      start: 0
+    - title: Amber Teeth, Splintered
+      start: 158
+    - title: A Paper Mantis
+      start: 263
+    - title: Without Reflecting, Shooting Glances Out the Window
+      start: 429
+    - title: Crooked Feathers
+      start: 514
+    - title: Rain Dance
+      start: 557
+  source: https://www.discogs.com/release/10613379-Iwakura-2-DEMOS
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Gas Up Yr Hearse!
+  cover:
+    url: https://i.ytimg.com/vi/2ZZZ72jKmdg/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=2ZZZ72jKmdg
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2ZZZ72jKmdg
+  source: https://www.youtube.com/watch?v=2ZZZ72jKmdg
+live: []
+members:
+- name: Rio Juniper Wolf
+  id: discogs:5443428
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: American Haiku
+    slug: null
+  - name: Destiny Bond
+    slug: null
+- name: Kat Plank
+  id: discogs:7093820
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Product Lust
+    slug: null
+  - name: Horseboy
+    slug: null
+  - name: Joust
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5063083-Iwakura-2

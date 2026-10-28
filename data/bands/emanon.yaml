@@ -33,13 +33,39 @@ releases:
   type: lp
   year: 2006
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/snkgfTMzpls/sddefault.jpg
+    width: 640
+    height: 480
   listen:
     url: https://www.youtube.com/watch?v=snkgfTMzpls
     platform: youtube
     embed:
       type: youtube
       video: snkgfTMzpls
+    tracks:
+    - title: Intro
+      start: 0
+    - title: Pienem Tagadni Par Nakotni / Zaude Iluziju Par Nakotni
+      start: 16
+    - title: Special One
+      start: 164
+    - title: Dare To Forgive
+      start: 310
+    - title: Silence Never Lies
+      start: 440
+    - title: Light Is Just An Illusion
+      start: 575
+    - title: The Challenge
+      start: 757
+    - title: Mess Of Recognition
+      start: 900
+    - title: Viltus Naids
+      start: 1044
+    - title: Vain Promise
+      start: 1209
+    - title: Undone
+      start: 1541
   source: https://musicbrainz.org/release-group/bf7f75e3-b35d-4002-8ed4-086bd8ce8857
   with_links: []
 live: []

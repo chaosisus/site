@@ -128,11 +128,12 @@ releases:
     width: 293
     height: 291
   listen:
-    url: https://www.youtube.com/watch?v=tUbhRQ5yf4U
-    platform: youtube
+    url: https://coalsessions.bandcamp.com/album/split-w-with-love
+    platform: bandcamp
     embed:
-      type: youtube
-      video: tUbhRQ5yf4U
+      type: bandcamp
+      album: 3494636774
+    source: editor
   source: https://www.discogs.com/release/2625813-With-Love-Climatizado-Split-LP
   with_links:
   - name: Climatizado

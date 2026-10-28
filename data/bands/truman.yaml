@@ -77,11 +77,11 @@ releases:
     width: 600
     height: 450
   listen:
-    url: https://www.youtube.com/watch?v=JQgTNGRxFSU
-    platform: youtube
+    url: https://trumanrva.bandcamp.com/album/exponential-decay
+    platform: bandcamp
     embed:
-      type: youtube
-      video: JQgTNGRxFSU
+      type: bandcamp
+      album: 844132154
   source: https://www.discogs.com/release/28732006-Truman-5-exponential-decay
   with_links: []
 - title: ma doi

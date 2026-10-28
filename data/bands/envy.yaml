@@ -359,11 +359,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=1nMTduEjtjU
-    platform: youtube
+    url: https://envy.bandcamp.com/album/split-thursday-envy
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 1nMTduEjtjU
+      type: bandcamp
+      album: 3427178845
   source: https://musicbrainz.org/release-group/285cb8d4-2939-4aa0-8466-12ca9c9e5746
   with_links:
   - name: Jesu

@@ -40,24 +40,12 @@ releases:
     width: 600
     height: 393
   listen:
-    url: https://www.youtube.com/watch?v=aKSWn1m8vFE
-    platform: youtube
+    url: https://asatellitecrash.bandcamp.com/album/project-mercury
+    platform: bandcamp
     embed:
-      type: youtube
-      video: aKSWn1m8vFE
-    tracks:
-    - title: I Renounce My Citizenship
-      start: 0
-    - title: Native Son
-      start: 70
-    - title: Chinese Fingercuffs
-      start: 162
-    - title: The Love Song Of J Alfred Prufrock
-      start: 284
-    - title: I Keep It Cause It's Fashionable
-      start: 458
-    - title: Turn It Off
-      start: 604
+      type: bandcamp
+      album: 1548634066
+    source: editor
   source: https://www.discogs.com/master/3337276-A-Satellite-Crash-Project-Mercury
   with_links: []
 - title: Split

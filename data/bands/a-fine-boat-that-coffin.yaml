@@ -102,7 +102,10 @@ releases:
   type: ep
   year: null
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/mD4K0g1Uuvk/sddefault.jpg
+    width: 640
+    height: 480
   listen:
     url: https://www.youtube.com/watch?v=mD4K0g1Uuvk
     platform: youtube

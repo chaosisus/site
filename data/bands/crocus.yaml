@@ -40,11 +40,12 @@ releases:
     width: 600
     height: 594
   listen:
-    url: https://www.youtube.com/watch?v=NMMsEkTj2n4
-    platform: youtube
+    url: https://crocus.bandcamp.com/album/the-worst-kind-of-joy-is-hope
+    platform: bandcamp
     embed:
-      type: youtube
-      video: NMMsEkTj2n4
+      type: bandcamp
+      album: 2739327495
+    source: editor
   source: https://www.discogs.com/release/7429799-Crocus-The-Worst-Kind-Of-Joy-Is-Hope
   with_links: []
 - title: Split
@@ -62,6 +63,19 @@ releases:
     embed:
       type: youtube
       video: viE4vMGj2xI
+    tracks:
+    - title: Lavotchkin - You Were Dawn
+      start: 0
+    - title: Lavotchkin - Abandon/Introspection
+      start: 192
+    - title: Lavotchkin - Clouds
+      start: 493
+    - title: Crocus - A Spiritual Polemic
+      start: 632
+    - title: Crocus - Ignorance We Swallow
+      start: 813
+    - title: Crocus - Fear Of Water
+      start: 959
   source: https://www.discogs.com/master/2547962-Lavotchkin-Crocus-Lavotchkin-Crocus
   with_links:
   - name: Lavotchkin
@@ -75,11 +89,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=hxLiiop5GuI
-    platform: youtube
+    url: https://crocus.bandcamp.com/album/our-memories-dress-me-in-a-dead-lust
+    platform: bandcamp
     embed:
-      type: youtube
-      video: hxLiiop5GuI
+      type: bandcamp
+      album: 3865951728
+    source: editor
   source: https://www.discogs.com/master/1855899-Crocus-Our-Memories-Dress-Me-In-A-Dead-Lust
   with_links: []
 live: []

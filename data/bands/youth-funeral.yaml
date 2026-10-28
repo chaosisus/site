@@ -123,16 +123,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_mSy-ofeSxwZgJAZX1NKGLU-Su4IRW_1N4
-    platform: youtube
+    url: https://skeletallightning.bandcamp.com/album/i-would-do-it-all-again-2
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_mSy-ofeSxwZgJAZX1NKGLU-Su4IRW_1N4
-    tracks:
-    - title: Eyes
-      seconds: 23
-    - title: I Would Do It All Again
-      seconds: 101
+      type: bandcamp
+      album: 2592799404
   source: https://www.discogs.com/release/8977208-Youth-Funeral-I-Would-Do-It-All-Again
   with_links: []
 live: []

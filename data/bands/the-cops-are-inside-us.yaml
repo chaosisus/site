@@ -39,7 +39,10 @@ releases:
   year: 2007
   with:
   - Unripe
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/QJPS3ZOJQyA/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=QJPS3ZOJQyA
     platform: youtube

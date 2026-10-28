@@ -47,19 +47,11 @@ releases:
     width: 500
     height: 500
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=bDUSRrpeCaM,kmx2Q1qIklA
-    platform: youtube
+    url: https://visomalskadevarandrasamycket.bandcamp.com/album/livet-k-rleken-och-den-f-rbannade-ngesten-du-och-jag-och-tiden
+    platform: bandcamp
     embed:
-      type: youtube
-      video: bDUSRrpeCaM
-      videos:
-      - bDUSRrpeCaM
-      - kmx2Q1qIklA
-    tracks:
-    - title: Livet, kärleken och den förbannade ångesten
-      seconds: 230
-    - title: Du och jag och tiden
-      seconds: 234
+      type: bandcamp
+      album: 2087198866
   source: https://musicbrainz.org/release-group/237386af-491b-475a-807a-4edf0f62a15c
   with_links: []
 - title: Träd dör stående
@@ -130,18 +122,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_mx8zc3vKL7clRhYThxg2g43j6Wk8sXCBg
-    platform: youtube
+    url: https://zegemabeachrecords.bandcamp.com/album/split-2
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_mx8zc3vKL7clRhYThxg2g43j6Wk8sXCBg
-    tracks:
-    - title: Alla Vägar Leder Både Bort Och Hem
-      seconds: 124
-    - title: Jag Vet Att Det Gör Ont, Men Varför Gör Det Så Jävla Ont?
-      seconds: 227
-    - title: And The Curtain Falls
-      seconds: 390
+      type: bandcamp
+      album: 2260656399
   source: https://www.discogs.com/release/8322978-Vi-Som-Älskade-Varandra-Så-Mycket-They-Sleep-We-Live-A-Split-7-Inch
   with_links:
   - name: They Sleep We Live

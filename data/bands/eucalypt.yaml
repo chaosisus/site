@@ -88,7 +88,10 @@ releases:
   type: split
   year: 2008
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/WJyFaC6wCSA/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=WJyFaC6wCSA
     platform: youtube

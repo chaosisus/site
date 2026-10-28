@@ -50,7 +50,8 @@ releases:
 - title: TOLD NOT TO BLOUSE
   type: ep
   year: 2025
-  with: []
+  with:
+  - Told Not To Worry
   cover:
     url: https://f4.bcbits.com/img/a0825572091_10.jpg
     width: 1200
@@ -64,26 +65,6 @@ releases:
       track: 3060947974
   source: https://blouse.bandcamp.com/album/told-not-to-blouse
   with_links: []
-- title: Told Not To BLOUSE
-  type: split
-  year: 2025
-  with:
-  - Told Not To Worry
-  cover:
-    url: https://f4.bcbits.com/img/a2813630197_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://toldnottoworry.bandcamp.com/album/told-not-to-blouse
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3074272831
-      track: 1802859667
-  source: https://toldnottoworry.bandcamp.com/album/told-not-to-blouse
-  with_links:
-  - name: Told Not To Worry
-    slug: told-not-to-worry
 live:
 - title: blouse live @ trash bridge 3/29/24
   url: https://www.youtube.com/watch?v=GpdpNB43ops

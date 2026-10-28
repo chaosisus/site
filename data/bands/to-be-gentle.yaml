@@ -315,21 +315,16 @@ releases:
   type: ep
   year: 2021
   with: []
-  cover: null
+  cover:
+    url: https://f4.bcbits.com/img/a3565811452_10.jpg
+    width: 1200
+    height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=bty8CVLyQQA,QRVxw_jV7wU
-    platform: youtube
+    url: https://tobegentle.bandcamp.com/album/lessons-in-self-acceptance
+    platform: bandcamp
     embed:
-      type: youtube
-      video: bty8CVLyQQA
-      videos:
-      - bty8CVLyQQA
-      - QRVxw_jV7wU
-    tracks:
-    - title: A Thousand Words
-      seconds: 179
-    - title: Anesthetize
-      seconds: 214
+      type: bandcamp
+      album: 2307408520
   source: https://musicbrainz.org/release-group/48ff3dbe-0043-425e-b424-effc20f98d5b
   with_links: []
 - title: let us go then, you and i
@@ -358,19 +353,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=t3QgGz2aHhw,rYdGvyQRD-Y
-    platform: youtube
+    url: https://tobegentle.bandcamp.com/album/the-sound-of-the-muse
+    platform: bandcamp
     embed:
-      type: youtube
-      video: t3QgGz2aHhw
-      videos:
-      - t3QgGz2aHhw
-      - rYdGvyQRD-Y
-    tracks:
-    - title: In the Middle of Everything
-      seconds: 108
-    - title: '143'
-      seconds: 120
+      type: bandcamp
+      album: 3609999446
   source: https://musicbrainz.org/release-group/ea59b21f-3544-46d1-b61d-39c5bca3e2ad
   with_links: []
 - title: Trauma Responses
@@ -504,19 +491,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=cdpZaJG1Jew,WyLM2yVHYf4
-    platform: youtube
+    url: https://tobegentle.bandcamp.com/album/every-time
+    platform: bandcamp
     embed:
-      type: youtube
-      video: cdpZaJG1Jew
-      videos:
-      - cdpZaJG1Jew
-      - WyLM2yVHYf4
-    tracks:
-    - title: peace be still
-      seconds: 183
-    - title: every time
-      seconds: 160
+      type: bandcamp
+      album: 3413718641
   source: https://musicbrainz.org/release-group/071b9b12-e7e2-45e0-bfec-d87dc5a7e070
   with_links: []
 - title: it always hurts and one day it will win

@@ -37,7 +37,10 @@ releases:
   type: ep
   year: 2000
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/H7gYE-czR0k/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=H7gYE-czR0k
     platform: youtube

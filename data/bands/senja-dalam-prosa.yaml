@@ -42,16 +42,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_ndqZSTmczzeEgrPUeqZlIT2LGDQ_Saclg
-    platform: youtube
+    url: https://sailboatrecords.bandcamp.com/album/kala
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_ndqZSTmczzeEgrPUeqZlIT2LGDQ_Saclg
-    tracks:
-    - title: Niskala
-      seconds: 226
-    - title: Rona Jingga Murka
-      seconds: 308
+      type: bandcamp
+      album: 4249372683
   source: https://www.discogs.com/release/6860149-Senja-Dalam-Prosa-Kala
   with_links: []
 - title: Fana

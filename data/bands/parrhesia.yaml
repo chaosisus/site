@@ -33,7 +33,10 @@ releases:
   type: ep
   year: 2008
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/lDCleYtnV74/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=lDCleYtnV74
     platform: youtube
@@ -63,7 +66,10 @@ releases:
   type: ep
   year: 2009
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/3mhB5ZHlzmM/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=3mhB5ZHlzmM
     platform: youtube
@@ -124,7 +130,10 @@ releases:
   type: ep
   year: 2010
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/f1c7uGrLRgw/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=f1c7uGrLRgw
     platform: youtube

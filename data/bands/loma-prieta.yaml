@@ -224,19 +224,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=-m2173-KWAo,U7eBtap2ReM
-    platform: youtube
+    url: https://lomaprietaband.bandcamp.com/album/continuum-b-w-fate
+    platform: bandcamp
     embed:
-      type: youtube
-      video: -m2173-KWAo
-      videos:
-      - -m2173-KWAo
-      - U7eBtap2ReM
-    tracks:
-    - title: Loma Prieta "Continuum"
-      seconds: 226
-    - title: Loma Prieta "Fate"
-      seconds: 127
+      type: bandcamp
+      album: 3983469720
   source: https://musicbrainz.org/release-group/4e295de8-8b62-470c-9198-176fed13a880
   with_links: []
 - title: Last

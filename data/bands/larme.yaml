@@ -1,0 +1,72 @@
+name: Larme
+slug: larme
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Switzerland
+country_code: CH
+city: Lugano
+region: null
+geo: null
+formed: 2019
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Dopo di te l’inverno (2019)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0018010712_10.jpg
+  width: 1200
+  height: 854
+  page: https://larme.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://larme.bandcamp.com
+releases:
+- title: Dopo di te l’inverno
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0169772489_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larme.bandcamp.com/album/dopo-di-te-l-inverno
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3689215223
+  source: https://larme.bandcamp.com/album/dopo-di-te-l-inverno
+live: []
+members:
+- name: Luca
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Mario
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Nico
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Larme
+- label: Bandcamp
+  url: https://larme.bandcamp.com

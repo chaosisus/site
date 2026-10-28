@@ -44,30 +44,12 @@ releases:
     width: 600
     height: 586
   listen:
-    url: https://www.youtube.com/watch?v=hEJRUTBbBlI
-    platform: youtube
+    url: https://brnhrlttrs.bandcamp.com/album/diffusion
+    platform: bandcamp
     embed:
-      type: youtube
-      video: hEJRUTBbBlI
-    tracks:
-    - title: ​ 1. Prelude
-      start: 0
-    - title: Electric Bulbs Reflect Nothing
-      start: 56
-    - title: Naboo
-      start: 204
-    - title: ​ 4. Aspect
-      start: 411
-    - title: ​ 5. Interlude
-      start: 609
-    - title: ​ 6. Fridge
-      start: 814
-    - title: ​ 7. Bakim
-      start: 1042
-    - title: Poe
-      start: 1115
-    - title: Nurse with Peanuts
-      start: 1410
+      type: bandcamp
+      album: 669066926
+    source: editor
   source: https://www.discogs.com/release/8554753-Burn-Her-Letters-Diffusion
   with_links: []
 - title: Path
@@ -79,11 +61,12 @@ releases:
     width: 555
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=7RrNTiYRc9I
-    platform: youtube
+    url: https://brnhrlttrs.bandcamp.com/album/path
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 7RrNTiYRc9I
+      type: bandcamp
+      album: 3892841793
+    source: editor
   source: https://www.discogs.com/release/18205636-Burn-Her-Letters-Path
   with_links: []
 - title: Gravity
@@ -95,11 +78,12 @@ releases:
     width: 396
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=n-2CoHrO8Q0
-    platform: youtube
+    url: https://brnhrlttrs.bandcamp.com/album/gravity
+    platform: bandcamp
     embed:
-      type: youtube
-      video: n-2CoHrO8Q0
+      type: bandcamp
+      album: 1637113206
+    source: editor
   source: https://www.discogs.com/release/18216181-Burn-Her-Letters-Gravity
   with_links: []
 live: []

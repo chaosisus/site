@@ -1,0 +1,94 @@
+name: Sea Sons
+slug: sea-sons
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: La Habra
+region: California
+geo: null
+formed: 2005
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: SeaSons (2023)'
+periods: null
+description: SeaSons is an ambient improvisational project between Austin Madert (Honey Pot Canoe) and Steven Rubin (Jackie and The Treehorns).
+description_source:
+  label: Bandcamp
+  url: https://sea-sons.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/cd9736ea05c040719f73201158f3c41b.jpg
+  width: 384
+  height: 512
+  page: https://www.last.fm/music/sea+sons
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://sea-sons.bandcamp.com
+releases:
+- title: something demo
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/4bCzqq6SuEQ/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=4bCzqq6SuEQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4bCzqq6SuEQ
+  source: https://www.youtube.com/watch?v=4bCzqq6SuEQ
+- title: SeaSons
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1674091703_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sea-sons.bandcamp.com/album/seasons
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3320858365
+  source: https://sea-sons.bandcamp.com/album/seasons
+live: []
+members:
+- name: Alan Hunter
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Andreas Desjardins
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Nick Shannon
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Taylor McAmmond
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/sea+sons
+- label: Bandcamp
+  url: https://sea-sons.bandcamp.com

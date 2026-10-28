@@ -46,7 +46,10 @@ releases:
   year: 2000
   with:
   - System2600
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/mzf4MZS-PrM/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=mzf4MZS-PrM
     platform: youtube

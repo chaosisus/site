@@ -1,0 +1,99 @@
+name: Hemiptera
+slug: hemiptera
+aka:
+- HEMIPTERA
+genres:
+- screamo
+tags:
+- crust
+country: United Kingdom
+country_code: GB
+city: Brighton
+region: null
+geo: null
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/fXbGcSAHX8JzBcw6tk9LmZQwX9QwV-maf0wH1Sr8g8M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1MTM0/OTkwLTE3Mjc2ODE5/MzUtMTU2Mi5qcGVn.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/15134990-Hemiptera-2
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://hemiptera.bandcamp.com
+releases:
+- title: Demo MMXXIV
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0652912235_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hemiptera.bandcamp.com/album/demo-mmxxiv
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1852004047
+  source: https://hemiptera.bandcamp.com/album/demo-mmxxiv
+- title: until every flag is burned
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0469590831_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/until-every-flag-is-burned
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1102724628
+  source: https://shoverec.bandcamp.com/album/until-every-flag-is-burned
+live: []
+members:
+- name: Chris
+  id: discogs:1912297
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Phil
+  id: discogs:6385925
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Maxim
+  id: discogs:11981804
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Francesca
+  id: discogs:17480329
+  status: current
+  roles:
+  - vocals
+  - cello
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15134990-Hemiptera-2
+- label: Bandcamp
+  url: https://hemiptera.bandcamp.com

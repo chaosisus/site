@@ -1,0 +1,78 @@
+name: Aiko
+slug: aiko
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Beaumont
+region: California
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0041924284_10.jpg
+  width: 1200
+  height: 857
+  page: https://a1k0.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://a1k0.bandcamp.com
+releases:
+- title: '@scream.aiko'
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1790682790_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://a1k0.bandcamp.com/album/scream-aiko
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1255933232
+  source: https://a1k0.bandcamp.com/album/scream-aiko
+live: []
+members:
+- name: Ricky Wells
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alex Valdivia
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mason Gaskin
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ashton Amezqua
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://a1k0.bandcamp.com

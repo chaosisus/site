@@ -60,11 +60,12 @@ releases:
     width: 600
     height: 535
   listen:
-    url: https://www.youtube.com/watch?v=L7cu6SJMP9M
-    platform: youtube
+    url: https://thesonsofsaturn.bandcamp.com/album/pure
+    platform: bandcamp
     embed:
-      type: youtube
-      video: L7cu6SJMP9M
+      type: bandcamp
+      album: 4256862328
+    source: editor
   source: https://www.discogs.com/master/3006092-The-Sons-Of-Saturn-Pure
   with_links: []
 - title: You'll Never Want To Do Anything Else Ever Again
@@ -76,32 +77,12 @@ releases:
     width: 600
     height: 541
   listen:
-    url: https://www.youtube.com/watch?v=HcHvvN3EiJE
-    platform: youtube
+    url: https://thesonsofsaturn.bandcamp.com/album/youll-never-want-to-do-anything-else-ever-again
+    platform: bandcamp
     embed:
-      type: youtube
-      video: HcHvvN3EiJE
-    tracks:
-    - title: Even Seventh Heaven
-      start: 0
-    - title: On The Pavement
-      start: 171
-    - title: Dog Tired
-      start: 281
-    - title: Toro Stereo
-      start: 486
-    - title: So Ran And Still
-      start: 521
-    - title: Objects In Mirror Closer Than They Appear
-      start: 788
-    - title: One Time For All
-      start: 933
-    - title: Austin
-      start: 1058
-    - title: Mimic Behavior
-      start: 1136
-    - title: For Eternity
-      start: 1241
+      type: bandcamp
+      album: 2036305526
+    source: editor
   source: https://www.discogs.com/release/3807722-The-Sons-Of-Saturn-Youll-Never-Want-To-Do-Anything-Else-Ever-Again
   with_links: []
 live: []

@@ -87,28 +87,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_l36uKJqY3CEQUYn-uCSVbDtT2uJPdW_rc
-    platform: youtube
+    url: https://nosotroslamiseria.bandcamp.com/album/contrabando-de-ideas-muertas
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_l36uKJqY3CEQUYn-uCSVbDtT2uJPdW_rc
-    tracks:
-    - title: Imperfecto Equilibrio
-      seconds: 173
-    - title: De Ansiedad y Pánico
-      seconds: 208
-    - title: Despierto a la Confusa Imagen de mi en la Nada
-      seconds: 176
-    - title: Contrabando de Ideas Muertas
-      seconds: 196
-    - title: Tan Tarde Para Salir Muy Solo Para Quedarse
-      seconds: 176
-    - title: Céfiro en Llamas
-      seconds: 204
-    - title: Lejos
-      seconds: 28
-    - title: Cuando Nos Convertimos en Carne
-      seconds: 344
+      type: bandcamp
+      album: 2133991522
+    source: editor
   source: https://www.discogs.com/release/35459692-Nosotros-La-Miseria-Contrabando-de-Ideas-Muertas
   with_links: []
 - title: Cárdeno
@@ -120,32 +104,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=lp32zFp4PWE
-    platform: youtube
+    url: https://nosotroslamiseria.bandcamp.com/album/c-rdeno
+    platform: bandcamp
     embed:
-      type: youtube
-      video: lp32zFp4PWE
-    tracks:
-    - title: Fauna
-      start: 0
-    - title: Nostalgia Violeta
-      start: 215
-    - title: Encadenado a ti
-      start: 494
-    - title: Vueltas
-      start: 736
-    - title: Cárdeno
-      start: 942
-    - title: Tú
-      start: 1290
-    - title: Contando los Días
-      start: 1466
-    - title: Amor Fati
-      start: 1674
-    - title: Acuario
-      start: 1946
-    - title: Más
-      start: 2294
+      type: bandcamp
+      album: 1397759877
+    source: editor
   source: https://www.discogs.com/release/13080601-Nosotros-La-Miseria-Cárdeno
   with_links: []
 live:

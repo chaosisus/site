@@ -1,0 +1,74 @@
+name: Absolūtais Maksimums
+slug: absolutais-maksimums
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Latvia
+country_code: LV
+city: Riga
+region: null
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: demo (2026)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0047617943_10.jpg
+  width: 1200
+  height: 837
+  page: https://absolutaismaksimums.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://absolutaismaksimums.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2875291721_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://absolutaismaksimums.bandcamp.com/album/demo-2026
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4074298921
+  source: https://absolutaismaksimums.bandcamp.com/album/demo-2026
+live: []
+members:
+- name: lauma
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: miķelis
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: vents
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Absol%C5%ABtais+Maksimums
+- label: Bandcamp
+  url: https://absolutaismaksimums.bandcamp.com

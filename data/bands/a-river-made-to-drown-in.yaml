@@ -4,10 +4,10 @@ aka: []
 genres:
 - screamo
 tags: []
-country: null
-country_code: null
+country: United States
+country_code: US
 city: null
-region: null
+region: Virginia
 geo: null
 formed: 2003
 formed_basis: source
@@ -26,24 +26,25 @@ photo:
   height: 452
   page: https://www.last.fm/music/A+River+Made+To+Drown+In
   credit: Last.fm
-links: []
+links:
+- label: bandcamp
+  url: https://arivermadetodrownin.bandcamp.com
 releases:
 - title: reflections of emptiness
   type: ep
   year: 2003
   with: []
   cover:
-    url: https://i.ytimg.com/vi/OuuwQ3r9q2I/maxresdefault.jpg
-    width: 1280
-    height: 720
+    url: https://f4.bcbits.com/img/a2005790394_10.jpg
+    width: 1200
+    height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=OuuwQ3r9q2I
-    platform: youtube
+    url: https://arivermadetodrownin.bandcamp.com/album/reflections-of-emptiness
+    platform: bandcamp
     embed:
-      type: youtube
-      video: OuuwQ3r9q2I
-  source: https://www.youtube.com/watch?v=OuuwQ3r9q2I
-  with_links: []
+      type: bandcamp
+      album: 1241403114
+  source: https://arivermadetodrownin.bandcamp.com/album/reflections-of-emptiness
 live:
 - title: A River Made To Drown In Live at Hoopla's
   url: https://www.youtube.com/watch?v=OBFqXEb2BrA
@@ -96,3 +97,5 @@ connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/A+River+Made+To+Drown+In
+- label: Bandcamp
+  url: https://arivermadetodrownin.bandcamp.com

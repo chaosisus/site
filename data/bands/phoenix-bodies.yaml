@@ -116,28 +116,12 @@ releases:
     url: https://coverartarchive.org/release/f5fc601e-06c6-4ed6-8b07-8827bcdb3c10/13176004990-500.jpg
     width: 500
     height: 500
-  listen:
-    url: https://www.youtube.com/watch?v=-Kk835Fuczw
-    platform: youtube
+  listen: &id001
+    url: https://initrecords.bandcamp.com/album/phoenix-bodies-tyranny-of-shaw-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: -Kk835Fuczw
-    tracks:
-    - title: 'Shikari – Nieuwe Politiek #1'
-      start: 0
-      side: A
-    - title: Shikari – Tijd Was Ons Niet Zo Goed Gezind
-      start: 113
-      side: A
-    - title: Phoenix Bodies – Old Balls
-      start: 244
-      side: B
-    - title: Phoenix Bodies – Pardon My Emoticon
-      start: 324
-      side: B
-    - title: Phoenix Bodies – Toxic Shock Value Meal
-      start: 405
-      side: B
+      type: bandcamp
+      album: 1415846728
   source: https://musicbrainz.org/release-group/fc599a30-d5ab-3177-8050-af563598536c
   with_links:
   - name: Shikari
@@ -151,20 +135,7 @@ releases:
     url: https://coverartarchive.org/release/6ec79078-1606-47f8-9a11-ca6fd0ed139a/42488986464-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch_videos?video_ids=rhvkecMwNgI,oI-0mfZKl_M
-    platform: youtube
-    embed:
-      type: youtube
-      video: rhvkecMwNgI
-      videos:
-      - rhvkecMwNgI
-      - oI-0mfZKl_M
-    tracks:
-    - title: Hard on for a Hummer
-      seconds: 93
-    - title: Striving for Autism
-      seconds: 81
+  listen: *id001
   source: https://musicbrainz.org/release-group/6aebaf41-d091-436e-bbd2-d41c787ed88a
   with_links:
   - name: The Dream Is Dead
@@ -220,6 +191,15 @@ releases:
     embed:
       type: youtube
       video: 4pabhmKEBj4
+    tracks:
+    - title: Apathy is Chemistry
+      start: 0
+    - title: White People Do This
+      start: 82
+    - title: Cobra Commander 2008
+      start: 173
+    - title: No Need For Earplugs
+      start: 232
   source: https://musicbrainz.org/release-group/c5ad1206-7f5e-4392-b8bf-311a885bf597
   with_links: []
 - title: '2009'

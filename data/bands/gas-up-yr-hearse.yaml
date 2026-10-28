@@ -142,26 +142,6 @@ releases:
   with_links:
   - name: Iwakura
     slug: null
-- title: Split
-  type: split
-  year: 2015
-  with:
-  - Untold Want
-  cover:
-    url: https://f4.bcbits.com/img/a1971668199_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://untoldwant.bandcamp.com/album/split-with-gas-up-yr-hearse
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1227249832
-      track: 2810338602
-  source: https://untoldwant.bandcamp.com/album/split-with-gas-up-yr-hearse
-  with_links:
-  - name: Untold Want
-    slug: untold-want
 live:
 - title: Gas Up Yr Hearse @ Wayne Manor, KZOO, MI 7/13/13
   url: https://www.youtube.com/watch?v=vFQOq63vlsI

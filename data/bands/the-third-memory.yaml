@@ -143,6 +143,19 @@ releases:
     embed:
       type: youtube
       video: -GKwAS1BYa8
+    tracks:
+    - title: The Third Memory - L'age des toits de brique
+      start: 0
+      side: A
+    - title: The Third Memory - Les ardoises impersonnelles aux coins des balcons de nuit
+      start: 48
+      side: A
+    - title: Only for the Sake of Aching - Not Longer My Riddle
+      start: 380
+      side: B
+    - title: Only for the Sake of Aching - Focus the Fact
+      start: 632
+      side: B
   source: https://musicbrainz.org/release-group/9e0b86c7-78ed-45bc-a83c-9c410b1d9ab1
   with_links:
   - name: Only for the Sake of Aching

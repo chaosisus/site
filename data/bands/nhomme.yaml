@@ -61,25 +61,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=96ukCKioaTA,291mUiwSpP4,70E_FWmGw3U,tf1GW0X3_yU
-    platform: youtube
+    url: https://nhomme.bandcamp.com/album/two
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 96ukCKioaTA
-      videos:
-      - 96ukCKioaTA
-      - 291mUiwSpP4
-      - 70E_FWmGw3U
-      - tf1GW0X3_yU
-    tracks:
-    - title: Pale - Dakhme
-      seconds: 344
-    - title: 淋檎の謳(Apple Poetry)
-      seconds: 170
-    - title: Tochu-Kaso - Toy
-      seconds: 159
-    - title: Asunojokei - Dear Coldness
-      seconds: 276
+      type: bandcamp
+      album: 1473617493
   source: https://musicbrainz.org/release-group/9697d40c-89c8-4305-8aa0-a5a1c0b1559c
 live: []
 members: []

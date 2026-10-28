@@ -40,7 +40,10 @@ releases:
   type: lp
   year: 2001
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/ofKvBTDOidI/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=ofKvBTDOidI
     platform: youtube

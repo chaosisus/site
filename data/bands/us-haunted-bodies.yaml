@@ -1,4 +1,4 @@
-name: 'Us, Haunted Bodies'
+name: Us, Haunted Bodies
 slug: us-haunted-bodies
 aka:
 - Us, Haunted Bodies
@@ -6,8 +6,8 @@ genres:
 - screamo
 - emoviolence
 tags: []
-country: null
-country_code: null
+country: United States
+country_code: US
 city: null
 region: null
 geo: null
@@ -31,7 +31,10 @@ releases:
   type: ep
   year: 2008
   with: []
-  cover: null
+  cover:
+    url: https://i.discogs.com/PzBq78lBIcwgChxyX5qdaO2FBGTVHRAYVIVsLr4ej9E/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTk1/MTUtMTI5MDQzNDMz/NC5qcGVn.jpeg
+    width: 300
+    height: 300
   listen:
     url: https://www.youtube.com/watch?v=vC0_RQH1v-0
     platform: youtube

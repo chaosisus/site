@@ -322,26 +322,6 @@ releases:
   with_links:
   - name: Claire Voyancé
     slug: null
-- title: Split
-  type: split
-  year: 2025
-  with:
-  - LÖRI
-  cover:
-    url: https://f4.bcbits.com/img/a2663351975_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://letterbombs.bandcamp.com/album/split-with-l-ri
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 4260369039
-      track: 3355625803
-  source: https://letterbombs.bandcamp.com/album/split-with-l-ri
-  with_links:
-  - name: LÖRI
-    slug: lori
 - title: PALLA
   type: split
   year: 2026

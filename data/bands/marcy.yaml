@@ -44,11 +44,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=NFIFfktgM68
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+    platform: bandcamp
     embed:
-      type: youtube
-      video: NFIFfktgM68
+      type: bandcamp
+      album: 428409662
+    source: editor
   source: https://www.discogs.com/master/1084221-Father-Figure-Marcy-3-Father-Figure-Marcy
   with_links:
   - name: Father Figure

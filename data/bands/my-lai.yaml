@@ -38,7 +38,10 @@ releases:
   type: ep
   year: 1996
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/mnv0sxkp-GU/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=mnv0sxkp-GU
     platform: youtube

@@ -42,11 +42,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=MbV6gvt0CpY
-    platform: youtube
+    url: https://commuovere.bandcamp.com/album/to-love-to-touch-to-lose-to-tears
+    platform: bandcamp
     embed:
-      type: youtube
-      video: MbV6gvt0CpY
+      type: bandcamp
+      album: 2135657105
   source: https://www.discogs.com/master/1143068-Commuovere-To-Love-To-Touch-To-Lose-To-Tears
   with_links: []
 - title: Enjoy life to this

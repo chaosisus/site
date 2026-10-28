@@ -87,48 +87,6 @@ releases:
       track: 1834349470
   source: https://americanmemories.bandcamp.com/album/home
   with_links: []
-- title: Split
-  type: split
-  year: 2013
-  with:
-  - Flowers Taped To Pens
-  - Nevasca
-  - Daycare
-  cover:
-    url: https://i.discogs.com/1ObHcIiNAHdaNs4MOp-78SWH1GhicnwpCaUVio-PD5o/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzM0/NzgtMTUxNTcyMDgx/NC0xNzU4LmpwZWc.jpeg
-    width: 595
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch_videos?video_ids=qr4-S8_qJ_s,kUxzkeMXI7c,_KYTuv3hm7o,ZOQDlM5-HZo,1SG5y4IHZLs
-    platform: youtube
-    embed:
-      type: youtube
-      video: qr4-S8_qJ_s
-      videos:
-      - qr4-S8_qJ_s
-      - kUxzkeMXI7c
-      - _KYTuv3hm7o
-      - ZOQDlM5-HZo
-      - 1SG5y4IHZLs
-    tracks:
-    - title: Flowers Taped To Pens - That Same Street
-      seconds: 259
-    - title: Leaving (This Northern) Town
-      seconds: 171
-    - title: '[My] Memory (Always) Fails Me'
-      seconds: 400
-    - title: Grave
-      seconds: 191
-    - title: I Don't Wanna Come Home
-      seconds: 140
-  source: https://www.discogs.com/master/1380997-Flowers-Taped-To-Pens-Nevasca-American-Memories-Daycare-Split
-  with_links:
-  - name: Flowers Taped To Pens
-    slug: flowers-taped-to-pens
-  - name: Nevasca
-    slug: null
-  - name: Daycare
-    slug: null
 - title: Dreadful Night
   type: ep
   year: 2014

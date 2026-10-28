@@ -107,6 +107,15 @@ releases:
     embed:
       type: youtube
       video: t0yw0tyJTFM
+    tracks:
+    - title: cautiverio
+      start: 0
+    - title: nadie bendice tus manos
+      start: 125
+    - title: en pie de lucha
+      start: 354
+    - title: disfrazando la piel del miedo y la aflicción
+      start: 542
   source: https://musicbrainz.org/release-group/9373b499-685f-37fd-8bbc-fa9164db798f
   with_links: []
 - title: Demasiado tarde para pedir perdón

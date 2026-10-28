@@ -60,11 +60,12 @@ releases:
     width: 600
     height: 548
   listen:
-    url: https://www.youtube.com/watch?v=h4rn-YlhMeU
-    platform: youtube
+    url: https://merhankarimi.bandcamp.com/album/coda
+    platform: bandcamp
     embed:
-      type: youtube
-      video: h4rn-YlhMeU
+      type: bandcamp
+      album: 2311529719
+    source: editor
   source: https://www.discogs.com/release/34703676-Merhan-Karimi-Coda
   with_links: []
 live:

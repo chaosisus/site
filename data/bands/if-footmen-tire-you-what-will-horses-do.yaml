@@ -88,11 +88,12 @@ releases:
     width: 600
     height: 589
   listen:
-    url: https://www.youtube.com/watch?v=-SKytb2dFcM
-    platform: youtube
+    url: https://iffootmentireyouwhatwillhorsesdo.bandcamp.com/album/viskningar-och-rop
+    platform: bandcamp
     embed:
-      type: youtube
-      video: -SKytb2dFcM
+      type: bandcamp
+      album: 1815954854
+    source: editor
   source: https://www.discogs.com/release/3069981-If-Footmen-Tire-You-What-Will-Horses-Do-Viskningar-Och-Rop
   with_links: []
 - title: A Spilt Record Between

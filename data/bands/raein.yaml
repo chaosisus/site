@@ -83,21 +83,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=a1OQyuxYj4Q
-    platform: youtube
+    url: https://raeinband.bandcamp.com/album/raein-daitro-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: a1OQyuxYj4Q
-    tracks:
-    - title: Raein – This Life My Cage
-      start: 0
-      side: A
-    - title: Raein – On Air
-      start: 139
-      side: A
-    - title: Funeral Diner – Welcome To My Book Collection
-      start: 339
-      side: B
+      type: bandcamp
+      album: 2681064496
   source: https://musicbrainz.org/release-group/ba23873e-65b0-4bd3-ae71-93bbc777286e
   with_links:
   - name: Funeral Diner

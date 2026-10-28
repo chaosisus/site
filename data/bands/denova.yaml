@@ -1,0 +1,75 @@
+name: Denova
+slug: denova
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: null
+region: null
+geo: null
+formed: 2004
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Turtles+ (2004)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a5549b72103d4ad7b2a3d4d428a9c44d.jpg
+  width: 800
+  height: 600
+  page: https://www.last.fm/music/Denova
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/8631102-Denova-2
+releases:
+- title: Turtles+
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/kpmuO7ohi-OyzWbzRCEbJn7PLNiaigo19ipcBoyQtM0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDQ2/OTE1LTE2MTEzMjYx/MDMtODQzOC5qcGVn.jpeg
+    width: 600
+    height: 586
+  listen:
+    url: https://www.youtube.com/watch?v=RLbEds1XBCI
+    platform: youtube
+    embed:
+      type: youtube
+      video: RLbEds1XBCI
+    tracks:
+    - title: Death Comes to Town
+      start: 0
+    - title: be born again
+      start: 174
+    - title: To be better
+      start: 213
+    - title: It didn't happen
+      start: 405
+    - title: Diary/Last Page
+      start: 508
+  source: https://www.discogs.com/release/17046915-Denova-2-Turtles
+live: []
+members:
+- name: Никита Кузнецов
+  id: discogs:1844422
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Flu Gi
+    slug: null
+  - name: Гидра.Токамак
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Denova
+- label: Discogs
+  url: https://www.discogs.com/artist/8631102-Denova-2

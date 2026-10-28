@@ -1,0 +1,53 @@
+name: Finger Guns
+slug: finger-guns
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: St. John's
+region: Newfoundland and Labrador
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: An emo band based in Newfoundland, Canada.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Finger+Guns/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0042890421_10.jpg
+  width: 975
+  height: 180
+  page: https://fingergunspewpew.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fingergunspewpew.bandcamp.com
+releases:
+- title: we can't go on like this!
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0218939025_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fingergunspewpew.bandcamp.com/album/we-cant-go-on-like-this
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2811169798
+  source: https://fingergunspewpew.bandcamp.com/album/we-cant-go-on-like-this
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://fingergunspewpew.bandcamp.com

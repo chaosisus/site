@@ -1,0 +1,54 @@
+name: Adorned
+slug: adorned
+aka:
+- adorned
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Brisbane
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0044923655_10.jpg
+  width: 1200
+  height: 796
+  page: https://adornedemo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://adornedemo.bandcamp.com
+releases:
+- title: Nocturnal Ruin
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2566828927_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/nocturnal-ruin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4211904770
+  source: https://bsdj.bandcamp.com/album/nocturnal-ruin
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/18080550-Adorned
+- label: Bandcamp
+  url: https://adornedemo.bandcamp.com

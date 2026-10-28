@@ -75,29 +75,6 @@ releases:
       track: 2980888242
   source: https://shoverec.bandcamp.com/album/i
   with_links: []
-- title: Split
-  type: split
-  year: 2024
-  with:
-  - Barabbas, du förtappade
-  - Entes Anomicos
-  cover:
-    url: https://f4.bcbits.com/img/a3648591548_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://only-bln.bandcamp.com/album/only-barabbas-du-f-rtappade
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 4175474706
-      track: 3902832750
-  source: https://only-bln.bandcamp.com/album/only-barabbas-du-f-rtappade
-  with_links:
-  - name: Barabbas, du förtappade
-    slug: barabbas-du-fortappade
-  - name: Entes Anomicos
-    slug: null
 - title: Eyes Wide Open
   type: lp
   year: 2025

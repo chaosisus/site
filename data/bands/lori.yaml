@@ -177,26 +177,6 @@ releases:
     slug: null
   - name: Ümit
     slug: umit
-- title: Split
-  type: split
-  year: 2025
-  with:
-  - Letterbombs
-  cover:
-    url: https://f4.bcbits.com/img/a1032965328_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://loritheband.bandcamp.com/album/l-ri-letterbombs
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 586785404
-      track: 3200374931
-  source: https://loritheband.bandcamp.com/album/l-ri-letterbombs
-  with_links:
-  - name: Letterbombs
-    slug: letterbombs
 live: []
 members:
 - name: Hugo

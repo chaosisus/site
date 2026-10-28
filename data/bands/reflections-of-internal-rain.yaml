@@ -42,11 +42,12 @@ releases:
     width: 414
     height: 414
   listen:
-    url: https://www.youtube.com/watch?v=d_Xi3xngw3I
-    platform: youtube
+    url: https://roirpunk.bandcamp.com/album/last-flood
+    platform: bandcamp
     embed:
-      type: youtube
-      video: d_Xi3xngw3I
+      type: bandcamp
+      album: 1681923813
+    source: editor
   source: https://www.discogs.com/release/1712334-Reflections-Of-Internal-Rain-Last-Flood
   with_links: []
 - title: Split
@@ -113,26 +114,12 @@ releases:
     width: 571
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=cEaZ_7NLaZg
-    platform: youtube
+    url: https://roirpunk.bandcamp.com/album/answers
+    platform: bandcamp
     embed:
-      type: youtube
-      video: cEaZ_7NLaZg
-    tracks:
-    - title: Imagined Glow
-      start: 0
-    - title: Commited To Silence
-      start: 241
-    - title: With One Eye Opened
-      start: 374
-    - title: Flashes Of Ease
-      start: 499
-    - title: Answers
-      start: 667
-    - title: Previous Year
-      start: 971
-    - title: ROIR Army Barmy
-      start: 1138
+      type: bandcamp
+      album: 3518155792
+    source: editor
   source: https://www.discogs.com/master/970824-Reflections-Of-Internal-Rain-Answers
   with_links: []
 - title: Eight
@@ -144,11 +131,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=NTuO6ulmE6s
-    platform: youtube
+    url: https://roirpunk.bandcamp.com/album/eight
+    platform: bandcamp
     embed:
-      type: youtube
-      video: NTuO6ulmE6s
+      type: bandcamp
+      album: 1331749340
+    source: editor
   source: https://www.discogs.com/release/29104948-Reflections-Of-Internal-Rain-Eight
   with_links: []
 live:

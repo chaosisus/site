@@ -38,7 +38,10 @@ releases:
   type: ep
   year: 1997
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/RhEavbPwWTM/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=RhEavbPwWTM
     platform: youtube

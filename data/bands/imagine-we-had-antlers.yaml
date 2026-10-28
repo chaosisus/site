@@ -43,27 +43,12 @@ releases:
     width: 587
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=RxcK2IkksSc
-    platform: youtube
+    url: https://imaginewehadantlers.bandcamp.com/album/imagine-we-had-antlers
+    platform: bandcamp
     embed:
-      type: youtube
-      video: RxcK2IkksSc
-    tracks:
-    - title: Open Season
-      start: 0
-      side: A
-    - title: Mount Wrightson
-      start: 95
-      side: A
-    - title: Moose
-      start: 229
-      side: A
-    - title: Let The Kids Have Their Say
-      start: 367
-      side: B
-    - title: Before I Can Fly
-      start: 509
-      side: B
+      type: bandcamp
+      album: 1217802766
+    source: editor
   source: https://www.discogs.com/master/4293162-imagine-we-had-antlers-Imagine-We-Had-Antlers
   with_links: []
 live:

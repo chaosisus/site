@@ -42,11 +42,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=XdAaTtkan5c
-    platform: youtube
+    url: https://deadherring.bandcamp.com/album/tuna-in-trouble
+    platform: bandcamp
     embed:
-      type: youtube
-      video: XdAaTtkan5c
+      type: bandcamp
+      album: 1733279946
   source: https://deadherring.bandcamp.com/album/tuna-in-trouble
 - title: Drowned in Rock
   type: lp

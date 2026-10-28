@@ -1,0 +1,79 @@
+name: '...and I found a way'
+slug: and-i-found-a-way
+aka:
+- '...and i found a way'
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2bc6a2773fa0d11b69541c2622fc605e.jpg
+  width: 2048
+  height: 1365
+  page: https://www.last.fm/music/...and+i+found+a+way
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://andifoundaway.bandcamp.com
+releases:
+- title: clover bloom
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1665329900_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://andifoundaway.bandcamp.com/album/clover-bloom
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 430583625
+  source: https://andifoundaway.bandcamp.com/album/clover-bloom
+live: []
+members:
+- name: nick
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: gordy
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: noah
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/777de6f9-14d2-4cc0-a129-c53e49c1a8ec
+- label: Last.fm
+  url: https://www.last.fm/music/...and+i+found+a+way
+- label: Bandcamp
+  url: https://andifoundaway.bandcamp.com

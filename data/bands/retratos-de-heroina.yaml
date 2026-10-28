@@ -67,16 +67,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=g51D49aOp8I
-    platform: youtube
+    url: https://retratosdeheroina.bandcamp.com/album/tutu-ep
+    platform: bandcamp
     embed:
-      type: youtube
-      video: g51D49aOp8I
-    tracks:
-    - title: Arima Ahiru
-      start: 0
-    - title: Kuroha Rue
-      start: 131
+      type: bandcamp
+      album: 1576698459
   source: https://musicbrainz.org/release-group/a9376f2c-f501-467d-894a-ff0f38b759c8
   with_links: []
 - title: Wonder Egg
@@ -126,67 +121,6 @@ releases:
   type: split
   year: 2025
   with:
-  - 吶喊 (TOKKAN)
-  cover: null
-  listen:
-    url: https://www.youtube.com/watch?v=OYCShg76fOM
-    platform: youtube
-    embed:
-      type: youtube
-      video: OYCShg76fOM
-    tracks:
-    - title: Retratos de heroína – Tsuchimikado Kuon
-      start: 0
-    - title: Retratos de heroína – Yamamoto Naoko
-      start: 54
-    - title: Retratos de heroína – Akemi Homura
-      start: 156
-    - title: 吶喊 (Tokkan) – 6
-      start: 240
-    - title: 吶喊 (Tokkan) – 7
-      start: 341
-    - title: 吶喊 (Tokkan) – 8
-      start: 535
-  source: https://www.youtube.com/watch?v=OYCShg76fOM
-  with_links:
-  - name: 吶喊 (TOKKAN)
-    slug: null
-- title: Split
-  type: split
-  year: 2025
-  with:
-  - 吶喊
-  cover:
-    url: https://coverartarchive.org/release/9073e149-ed39-419e-8b29-b90a094a3616/41743289137-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_mSq811s5B9htPZmRBriZq6rfZXaKrdhqo
-    platform: youtube
-    embed:
-      type: youtube
-      playlist: OLAK5uy_mSq811s5B9htPZmRBriZq6rfZXaKrdhqo
-    tracks:
-    - title: Tsuchimikado Kuon
-      seconds: 57
-    - title: Yamamoto Naoko
-      seconds: 104
-    - title: Akemi Homura
-      seconds: 87
-    - title: '6'
-      seconds: 102
-    - title: '7'
-      seconds: 194
-    - title: '8'
-      seconds: 70
-  source: https://musicbrainz.org/release-group/bb99eb48-cd7a-4205-89c0-b372dbf6d730
-  with_links:
-  - name: 吶喊
-    slug: null
-- title: Split
-  type: split
-  year: 2025
-  with:
   - tokkan
   cover:
     url: https://f4.bcbits.com/img/a0723147727_10.jpg
@@ -207,18 +141,16 @@ releases:
   type: ep
   year: 2026
   with: []
-  cover: null
+  cover:
+    url: https://f4.bcbits.com/img/a3212787955_10.jpg
+    width: 1200
+    height: 1200
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_nF5gwaGAsh08dSGqge9YRGn8HmWZjaSM8
-    platform: youtube
+    url: https://retratosdeheroina.bandcamp.com/album/kamihama-girls
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_nF5gwaGAsh08dSGqge9YRGn8HmWZjaSM8
-    tracks:
-    - title: Nanami Yachiyo
-      seconds: 110
-    - title: Azusa Mifuyu
-      seconds: 87
+      type: bandcamp
+      album: 3018108360
   source: https://musicbrainz.org/release-group/16dce3ac-efe1-40cc-9c7d-e79ac95ac4b6
   with_links: []
 live:

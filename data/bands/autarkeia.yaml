@@ -46,28 +46,12 @@ releases:
     width: 336
     height: 336
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_kVnDBoXGNU-55hwtdA86rK8mSJVGj6l5k
-    platform: youtube
+    url: https://autarkeia.bandcamp.com/album/autarkeia
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_kVnDBoXGNU-55hwtdA86rK8mSJVGj6l5k
-    tracks:
-    - title: Chapter I
-      seconds: 297
-    - title: Chapter II
-      seconds: 354
-    - title: Chapter III
-      seconds: 268
-    - title: Chapter IV
-      seconds: 386
-    - title: Chapter V
-      seconds: 295
-    - title: Chapter VI
-      seconds: 303
-    - title: Chapter VII
-      seconds: 412
-    - title: Chapter VIII
-      seconds: 351
+      type: bandcamp
+      album: 1799101146
+    source: editor
   source: https://www.discogs.com/master/696382-Autarkeia-Autarkeia
   with_links: []
 - title: Split
@@ -99,11 +83,11 @@ releases:
     width: 350
     height: 350
   listen:
-    url: https://www.youtube.com/watch?v=mkR2xv-STQk
-    platform: youtube
+    url: https://ifbrecords.bandcamp.com/album/split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: mkR2xv-STQk
+      type: bandcamp
+      album: 3938925791
   source: https://www.discogs.com/release/6057729-Autarkeia-Me-And-Goliath-Autarkeia-Me-And-Goliath
   with_links:
   - name: Me And Goliath

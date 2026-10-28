@@ -64,19 +64,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=CkSvyQK7biA,zJUuTtL6Kus
-    platform: youtube
+    url: https://ilmarediross.bandcamp.com/album/hydra
+    platform: bandcamp
     embed:
-      type: youtube
-      video: CkSvyQK7biA
-      videos:
-      - CkSvyQK7biA
-      - zJUuTtL6Kus
-    tracks:
-    - title: Aperture - Black Waves
-      seconds: 211
-    - title: L'ultima melodia di Chopin (sogni e realtà non coincidono mai)
-      seconds: 308
+      type: bandcamp
+      album: 2169318906
   source: https://www.discogs.com/release/6531234-Aperture-5-Il-Mare-di-Ross-Riten-Hydra
   with_links:
   - name: Aperture

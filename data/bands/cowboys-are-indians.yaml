@@ -76,7 +76,10 @@ releases:
   type: lp
   year: 2011
   with: []
-  cover: null
+  cover:
+    url: https://i.discogs.com/V61jiknXNZMWmaqauQa9wOzfEQqIHHlHy8_A5jpwO2E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDgw/OTgtMTUxNDExODY5/MC0yNjcwLmpwZWc.jpeg
+    width: 600
+    height: 600
   listen:
     url: https://www.youtube.com/watch?v=fF275ynrSQc
     platform: youtube

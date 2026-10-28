@@ -62,11 +62,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=_c65E6oz3vk
-    platform: youtube
+    url: https://lora-band.bandcamp.com/album/lora-the-ultimate-screamo-band-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: _c65E6oz3vk
+      type: bandcamp
+      album: 1751812473
   source: https://www.discogs.com/release/8311129-Pepi-Rössler-Lora-Unable-To-Fully-Embrace-This-Happiness-3-way-Split
   with_links:
   - name: Pepi Rössler

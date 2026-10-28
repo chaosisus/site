@@ -71,19 +71,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=mxwCMP3jh_w,YWDphgNud4o
-    platform: youtube
+    url: https://lachehc.bandcamp.com/album/two-songs
+    platform: bandcamp
     embed:
-      type: youtube
-      video: mxwCMP3jh_w
-      videos:
-      - mxwCMP3jh_w
-      - YWDphgNud4o
-    tracks:
-    - title: Åpenbaringen
-      seconds: 126
-    - title: Cope
-      seconds: 228
+      type: bandcamp
+      album: 2954946685
   source: https://www.discogs.com/master/2968117-Lâche-2-Two-Songs
 - title: HELL
   type: ep

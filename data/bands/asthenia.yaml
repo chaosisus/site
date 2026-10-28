@@ -41,11 +41,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=lkhFjR0ab-I
-    platform: youtube
+    url: https://astheniatokyo.bandcamp.com/album/four-songs-10
+    platform: bandcamp
     embed:
-      type: youtube
-      video: lkhFjR0ab-I
+      type: bandcamp
+      album: 1157159529
   source: https://musicbrainz.org/release-group/d0aa6640-70ae-43bd-b293-1215426e8df3
 - title: My Heart In Your Hand
   type: split

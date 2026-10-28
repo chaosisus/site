@@ -1,0 +1,83 @@
+name: I am John Spartan
+slug: i-am-john-spartan
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 2009
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2009)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6fcb369a7eec4a9e91c23c20edbc1734.jpg
+  width: 518
+  height: 690
+  page: https://www.last.fm/music/I+am+John+Spartan
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3397217-I-Am-John-Spartan
+releases:
+- title: Demo
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/WuqHQJ0zcdlXRAM9pcdRSaQWkABIUQGWHn9nRBu__nc/rs:fit/g:sm/q:90/h:565/w:565/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0OTI1/MTEtMTM5NDc5NzY0/MS0xODExLmpwZWc.jpeg
+    width: 565
+    height: 565
+  listen:
+    url: https://www.youtube.com/watch?v=_wr-zMUeBjc
+    platform: youtube
+    embed:
+      type: youtube
+      video: _wr-zMUeBjc
+    tracks:
+    - title: Intro - Ce Sont Ceux Qui Restent Qui Pleurent
+      start: 0
+    - title: Etre Ce Que Je Crois
+      start: 148
+    - title: L'histoire d'Une Nouvelle Défaite
+      start: 288
+    - title: Tête à Tête
+      start: 440
+    - title: Ces Bons Soldats
+      start: 503
+    - title: Prédestiné(es) à Être Dirigé(es)
+      start: 632
+  source: https://www.discogs.com/release/5492511-I-Am-John-Spartan-Demo
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - The Boring
+  cover:
+    url: https://i.discogs.com/rF7Uu19ySjfpYVBgn1hnSonJv4GcZlc_rv5qC38tJKI/rs:fit/g:sm/q:90/h:273/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjQy/ODMtMTQ2NDMzNDA4/OC01NjY2LmpwZWc.jpeg
+    width: 300
+    height: 273
+  listen:
+    url: https://www.youtube.com/watch?v=MkeEOXd9Vcs
+    platform: youtube
+    embed:
+      type: youtube
+      video: MkeEOXd9Vcs
+  source: https://www.discogs.com/release/8564283-I-Am-John-SpartanBoring-split
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/I+am+John+Spartan
+- label: Discogs
+  url: https://www.discogs.com/artist/3397217-I-Am-John-Spartan

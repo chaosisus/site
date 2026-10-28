@@ -80,7 +80,10 @@ releases:
   type: ep
   year: 2005
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/S6uRJSMXM14/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=S6uRJSMXM14
     platform: youtube

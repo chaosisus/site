@@ -176,11 +176,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=4uhoO5Z2bU4
-    platform: youtube
+    url: https://thisismenotthinkingofyou.bandcamp.com/album/swollen-tongues
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 4uhoO5Z2bU4
+      type: bandcamp
+      album: 172155772
   source: https://www.discogs.com/master/1308656-Thisismenotthinkingofyou-Swollen-Tongues
   with_links: []
 - title: Thalamic Incongruity

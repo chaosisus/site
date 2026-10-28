@@ -58,7 +58,10 @@ releases:
   - Dying In Motion
   - Heads And Heads
   - The Plague Sermon
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/Ki0R8HwLl08/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=Ki0R8HwLl08
     platform: youtube

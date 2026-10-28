@@ -90,11 +90,12 @@ releases:
     width: 320
     height: 318
   listen:
-    url: https://www.youtube.com/watch?v=1Ika5gVgzmQ
-    platform: youtube
+    url: https://the244gl.bandcamp.com/album/today-we-become-the-enemy
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 1Ika5gVgzmQ
+      type: bandcamp
+      album: 3431861724
+    source: editor
   source: https://www.discogs.com/master/1252539-The-244GL-Today-We-Become-The-Enemy
   with_links: []
 live: []

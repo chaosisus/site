@@ -5,9 +5,9 @@ genres:
 - screamo
 tags:
 - emo
-country: null
-country_code: null
-city: null
+country: Australia
+country_code: AU
+city: Melbourne
 region: null
 geo: null
 formed: 2015
@@ -38,11 +38,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=l0C92yjrmjc
-    platform: youtube
+    url: https://enduthochhech1.bandcamp.com/album/spring-demo
+    platform: bandcamp
     embed:
-      type: youtube
-      video: l0C92yjrmjc
+      type: bandcamp
+      album: 1852296978
+    source: editor
   source: https://www.discogs.com/release/8589348-Endut-Hoch-Hech-Spring-Demo
   with_links: []
 live: []

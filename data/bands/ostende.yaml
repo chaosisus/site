@@ -182,16 +182,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=TcyW87sjDJQ
-    platform: youtube
+    url: https://ostende.bandcamp.com/album/maroma
+    platform: bandcamp
     embed:
-      type: youtube
-      video: TcyW87sjDJQ
-    tracks:
-    - title: Maroma
-      start: 0
-    - title: Dibuk
-      start: 170
+      type: bandcamp
+      album: 1223205933
   source: https://www.discogs.com/release/22243693-Ostende-Maroma
   with_links: []
 live:

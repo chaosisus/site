@@ -41,40 +41,11 @@ releases:
     width: 350
     height: 350
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_l60jmJQ6YhzkHXF6Fm71snQGsW4L0kfJU
-    platform: youtube
+    url: https://violentbullshit.bandcamp.com/album/adult-problems
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_l60jmJQ6YhzkHXF6Fm71snQGsW4L0kfJU
-    tracks:
-    - title: Theme Song
-      seconds: 68
-    - title: '1982'
-      seconds: 69
-    - title: Getaway
-      seconds: 81
-    - title: Toshi Brains
-      seconds: 59
-    - title: Insanity
-      seconds: 29
-    - title: We Don't Like You
-      seconds: 41
-    - title: Read & Write
-      seconds: 76
-    - title: Theater Sports
-      seconds: 67
-    - title: Pot Friend
-      seconds: 34
-    - title: Seattle Fuck Off
-      seconds: 54
-    - title: Hip Replacement
-      seconds: 62
-    - title: My Band Just Doesn't Understand Me
-      seconds: 70
-    - title: Stupid
-      seconds: 42
-    - title: Super Party
-      seconds: 96
+      type: bandcamp
+      album: 1565400776
   source: https://www.discogs.com/master/731304-Violent-Bullshit-Adult-Problems
   with_links: []
 - title: Age Of Quarrel II By Amon Duul III
@@ -86,24 +57,11 @@ releases:
     width: 596
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_kENq2vkeeFsMEFk_YZEdCvGmEe-cn9heE
-    platform: youtube
+    url: https://violentbullshit.bandcamp.com/album/age-of-quarrel-ii-by-amon-d-l-iii
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_kENq2vkeeFsMEFk_YZEdCvGmEe-cn9heE
-    tracks:
-    - title: Stain of Length
-      seconds: 57
-    - title: Memorial Day
-      seconds: 82
-    - title: Sol Moscot's Brass Knuckles
-      seconds: 75
-    - title: D.C. Intellectual
-      seconds: 50
-    - title: It's Complicated
-      seconds: 49
-    - title: Drunk Boys
-      seconds: 114
+      type: bandcamp
+      album: 781567245
   source: https://www.discogs.com/master/2199013-Violent-Bullshit-Age-Of-Quarrel-II-By-Amon-Duul-III
   with_links: []
 - title: Split

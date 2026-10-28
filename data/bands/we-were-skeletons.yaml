@@ -41,19 +41,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=NBK1vHkLQwc,r7FLjgr9cBA
-    platform: youtube
+    url: https://wewereskeletons.bandcamp.com/album/summers-unmastered
+    platform: bandcamp
     embed:
-      type: youtube
-      video: NBK1vHkLQwc
-      videos:
-      - NBK1vHkLQwc
-      - r7FLjgr9cBA
-    tracks:
-    - title: Sewers
-      seconds: 232
-    - title: Chemistries
-      seconds: 314
+      type: bandcamp
+      album: 170144504
   source: https://musicbrainz.org/release-group/e7f6b1d7-e992-4e72-9184-ab462b7c22bd
 - title: We Were Skeletons
   type: lp
@@ -130,18 +122,6 @@ releases:
     height: 1200
   listen: null
   source: https://wewereskeletons.bandcamp.com/album/4-way-split
-- title: Split
-  type: split
-  year: 2011
-  with: []
-  cover: null
-  listen:
-    url: https://www.youtube.com/watch?v=R_28gwHcVtA
-    platform: youtube
-    embed:
-      type: youtube
-      video: R_28gwHcVtA
-  source: https://www.youtube.com/watch?v=R_28gwHcVtA
 - title: Split
   type: split
   year: 2011

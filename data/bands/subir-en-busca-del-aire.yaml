@@ -64,7 +64,10 @@ releases:
   type: ep
   year: 2005
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/1XJhdWJDhAM/sddefault.jpg
+    width: 640
+    height: 480
   listen:
     url: https://www.youtube.com/watch?v=1XJhdWJDhAM
     platform: youtube

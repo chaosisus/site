@@ -97,13 +97,35 @@ releases:
     embed:
       type: youtube
       video: Z4CI1pMuEgo
+    tracks:
+    - title: Kotaldelic Cytex
+      start: 0
+    - title: Genius
+      start: 368
+    - title: Magdalen
+      start: 447
+    - title: Super (Queemie)
+      start: 517
+    - title: Centripkle Seppuku
+      start: 556
+    - title: Scatter'd
+      start: 637
+    - title: Inhalants
+      start: 769
+    - title: Careful With That Axe, Eugene
+      start: 892
+    - title: Marshal Allen
+      start: 1244
   source: https://www.discogs.com/master/291490-Volume-Eleven-Kotadelic-Cytex-And-Stardust-Escapes
   with_links: []
 - title: completed discography:1996 to 2003
   type: lp
   year: 2022
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/sBfWHIwrRT0/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=sBfWHIwrRT0
     platform: youtube

@@ -63,16 +63,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=mBpC5sAuO5Q
-    platform: youtube
+    url: https://ennui631.bandcamp.com/album/two-songs
+    platform: bandcamp
     embed:
-      type: youtube
-      video: mBpC5sAuO5Q
-    tracks:
-    - title: Apex Homunculus
-      start: 0
-    - title: Burial Gift
-      start: 168
+      type: bandcamp
+      album: 1172923588
   source: https://www.discogs.com/release/23535671-Ennui-14-Two-Songs
   with_links: []
 - title: Split

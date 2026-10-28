@@ -37,7 +37,10 @@ releases:
   type: ep
   year: 2009
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/O0RtksyBvOo/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch?v=O0RtksyBvOo
     platform: youtube

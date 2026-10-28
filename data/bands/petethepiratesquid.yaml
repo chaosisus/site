@@ -126,32 +126,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=2KocpxSEioo
-    platform: youtube
+    url: https://petethepiratesquid.bandcamp.com/album/dont-correct-me-if-im-wrong-2
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 2KocpxSEioo
-    tracks:
-    - title: Strangers With Candy
-      start: 0
-    - title: All The Way From Your Bed To The Door
-      start: 143
-    - title: Mixed Motives And Social Dilemma
-      start: 284
-    - title: Let's Go To The Opera, It'll Be Fun Once We Are There
-      start: 475
-    - title: All Girl Freak Show
-      start: 508
-    - title: Sharpshooter
-      start: 695
-    - title: Sure It Was Fun While It Lasted
-      start: 854
-    - title: Drinking Song
-      start: 1145
-    - title: Burn In Hell, Employee Of The Month
-      start: 1278
-    - title: All My Friends Put Records Out
-      start: 1436
+      type: bandcamp
+      album: 1676423206
+    source: editor
   source: https://www.discogs.com/master/595005-Petethepiratesquid-Dont-Correct-Me-If-Im-Wrong
   with_links: []
 - title: Split

@@ -139,7 +139,10 @@ releases:
   type: ep
   year: null
   with: []
-  cover: null
+  cover:
+    url: https://i.ytimg.com/vi/Ul6bzNrbwuY/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
     url: https://www.youtube.com/watch_videos?video_ids=Ul6bzNrbwuY,Al9pN6qr9pg,d6fjNmI5H9M,vBiOsttsgZs
     platform: youtube

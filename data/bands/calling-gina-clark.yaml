@@ -82,11 +82,12 @@ releases:
     width: 600
     height: 597
   listen:
-    url: https://www.youtube.com/watch?v=A8G16QuoYrY
-    platform: youtube
+    url: https://callingginaclark.bandcamp.com/album/break-glass-in-case-of-emergency
+    platform: bandcamp
     embed:
-      type: youtube
-      video: A8G16QuoYrY
+      type: bandcamp
+      album: 3995744419
+    source: editor
   source: https://www.discogs.com/master/1218828-Calling-Gina-Clark-Break-Glass-in-Case-of-Emergency
   with_links: []
 - title: Split

@@ -71,28 +71,12 @@ releases:
     width: 365
     height: 371
   listen:
-    url: https://www.youtube.com/watch?v=K2wZ5ziveZc
-    platform: youtube
+    url: https://lostinbazaar.bandcamp.com/album/here-we-are-dropping-our-anchor-in-fertile-ground
+    platform: bandcamp
     embed:
-      type: youtube
-      video: K2wZ5ziveZc
-    tracks:
-    - title: Prologue
-      start: 0
-    - title: This Ship Will Navigate The Stream
-      start: 109
-    - title: Monologues Of The Solipsist
-      start: 243
-    - title: Fuzzy Logic
-      start: 342
-    - title: Disposing Meanings
-      start: 510
-    - title: Room For The Callous
-      start: 607
-    - title: Gloating Over
-      start: 898
-    - title: Notes From The Crime Scene
-      start: 979
+      type: bandcamp
+      album: 615393107
+    source: editor
   source: https://www.discogs.com/release/8218020-Lost-in-Bazaar-Here-We-Are-Dropping-Our-Anchor-In-Fertile-Ground
   with_links: []
 - title: Self Titled

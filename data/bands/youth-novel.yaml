@@ -74,11 +74,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=LdRxydQ_Mjk
-    platform: youtube
+    url: https://youthnovel.bandcamp.com/album/the-gentle-harm-of-tradition
+    platform: bandcamp
     embed:
-      type: youtube
-      video: LdRxydQ_Mjk
+      type: bandcamp
+      album: 2372733316
   source: https://musicbrainz.org/release-group/330e2949-93f2-433e-858f-f1311a7ff1b5
   with_links:
   - name: Coma Regalia
