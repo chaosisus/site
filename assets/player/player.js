@@ -29,6 +29,8 @@
   var observer = null;
   var ticker = null;
   var dragging = false;
+  var trackBase = 0;   // a video with a timed list: the slider and the clock follow the playing track, not the whole video
+  var trackSpan = 0;
 
   var ICON = {
     prev: '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 2h2v12H3zM14 2v12L6 8z"/></svg>',
@@ -309,7 +311,7 @@
     });
     range.addEventListener("change", function () {
       dragging = false;
-      seekTo(Number(range.value));
+      seekSlider(Number(range.value));
     });
     range.addEventListener("blur", function () { dragging = false; });
     range.addEventListener("keydown", function (ev) {
@@ -321,7 +323,7 @@
       else if (ev.key === "End") t = d;
       else return;
       ev.preventDefault();
-      seekTo(t);
+      seekSlider(t);
     });
     tprev.addEventListener("click", function () { trackStep(-1); });
     tnext.addEventListener("click", function () { trackStep(1); });
@@ -432,6 +434,7 @@
 
   function resetSeek() {
     dragging = false;
+    trackBase = trackSpan = 0;
     ui.range.max = "0";
     ui.range.value = "0";
     ui.range.disabled = true;
@@ -440,13 +443,27 @@
     showTime(0, 0);
   }
 
+  // Absolute time in the video (a row, the saved position).
   function seekTo(t) {
     if (!yt || !ytOk) return;
-    var d = Number(ui.range.max) || 0;
-    t = Math.max(0, Math.min(d, t));
+    var d = 0;
+    try { d = yt.getDuration() || 0; } catch (e) {}
+    t = Math.max(0, d ? Math.min(d, t) : t);
     try { yt.seekTo(t, true); } catch (e) { return; }
-    ui.range.value = String(t);
-    showTime(t, d);
+    if (trackSpan) {
+      ui.range.value = String(Math.max(0, Math.min(trackSpan, t - trackBase)));
+      showTime(Number(ui.range.value), trackSpan);
+    } else {
+      ui.range.value = String(t);
+      showTime(t, Number(ui.range.max) || 0);
+    }
+  }
+
+  // A position on the slider: inside the playing track when the video has a timed list, else in the video.
+  function seekSlider(t) {
+    var max = Number(ui.range.max) || 0;
+    t = Math.max(0, Math.min(max, t));
+    seekTo(trackSpan ? trackBase + t : t);
   }
 
   // The list of a YouTube stream: one row per track, {t: title, s: start in seconds (one video), n: length in seconds (a playlist), d: side}.
@@ -580,10 +597,24 @@
     var d = 0, t = 0;
     try { d = yt.getDuration() || 0; t = yt.getCurrentTime() || 0; } catch (e) { return; }
     ui.range.disabled = !(d > 0);
+    var rows0 = rowsOf(item);
+    var timed0 = rows0 && byTime(rows0);
+    if (timed0) fillLengths(rows0, d);
+    var at0 = timed0 ? rowAt(rows0, t) : 0;
+    var span0 = timed0 ? rowSpan(rows0, at0, d) : 0;
+    trackBase = span0 > 0 ? rows0[at0].s : 0;
+    trackSpan = span0 > 0 ? span0 : 0;
     if (!dragging) {
-      ui.range.max = String(Math.floor(d));
-      ui.range.value = String(Math.min(t, d));
-      showTime(t, d);
+      if (trackSpan) {
+        var rel = Math.max(0, Math.min(trackSpan, t - trackBase));
+        ui.range.max = String(Math.floor(trackSpan));
+        ui.range.value = String(rel);
+        showTime(rel, trackSpan);
+      } else {
+        ui.range.max = String(Math.floor(d));
+        ui.range.value = String(Math.min(t, d));
+        showTime(t, d);
+      }
     }
     var rows = rowsOf(item);
     if (rows) {
