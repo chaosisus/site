@@ -13,7 +13,7 @@ region: null
 geo:
   lat: 49.591
   lon: 11.0078
-formed: 1999
+formed: 2013
 formed_basis: source
 ended: null
 status: active
@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://masadapunx.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2906329702_10.jpg
+    width: 960
+    height: 800
+  listen:
+    url: https://masadapunx.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2131890116
+      track: 3498380060
+  source: https://masadapunx.bandcamp.com/album/demo
+  with_links: []
 - title: Masada
   type: lp
   year: 2016
