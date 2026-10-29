@@ -23,7 +23,14 @@ description: Emoviolence band from Québec City, Canada.
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/17605212-Mourir-Demain
-photo: null
+photo:
+  url: https://ecoutedonc.ca/wp-content/uploads/2026/08/006-2026-07-26-mourir-demain-maxime-beaulieu.jpg
+  width: 1200
+  height: 800
+  page: https://ecoutedonc.ca/une-ceremonie-de-sudation-au-sous-sol-du-knock-out-avec-mourir-demain-bhatt-gros-enfant-mort-et-apple-of-basilisk/
+  credit: 'écouteDonc (photo: Maxime Beaulieu)'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://mourirdemain.bandcamp.com

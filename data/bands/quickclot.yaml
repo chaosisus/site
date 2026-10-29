@@ -1,0 +1,115 @@
+name: QUICKCLOT
+slug: quickclot
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: NEW BRUNSWICK
+region: New Jersey
+geo: null
+formed: 2023
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://quickclot.bandcamp.com
+releases:
+- title: december 2023 demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3622294114_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://quickclot.bandcamp.com/album/december-2023-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 99729333
+  source: https://quickclot.bandcamp.com/album/december-2023-demo
+- title: Lacy's Song
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2810296902_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://quickclot.bandcamp.com/album/lacys-song
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2426671975
+  source: https://quickclot.bandcamp.com/album/lacys-song
+live:
+- title: quickclot live @ the laundromat 1/12/24
+  url: https://www.youtube.com/watch?v=fT7AeYBaZ0A
+  channel: hotstuff productions
+  kind: full_set
+  year: 2024
+  seconds: 1238
+  views: 348
+  embed:
+    type: youtube
+    video: fT7AeYBaZ0A
+members:
+- name: HENRY RICATTO
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: DAVID RAMOS
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: BRANDON PLATT
+  id: null
+  status: current
+  roles:
+  - noise
+  years: null
+  also: []
+- name: GEORGE FORD
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: ANTHONY ROMANUSHKO
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bored Science Ltd
+  id: null
+  status: former
+  roles:
+  - electronics
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/QUICKCLOT
+- label: Bandcamp
+  url: https://quickclot.bandcamp.com

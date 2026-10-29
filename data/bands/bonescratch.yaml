@@ -23,7 +23,12 @@ description: Hardcore-punk band from Sapporo, Hokkaido, Japan.
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/1231791-Bonescratch
-photo: null
+photo:
+  url: https://i.discogs.com/5ESDcM2NKimcay2OsGxRMyPjdKbZRbRFHlNrDjugeXY/rs:fit/g:sm/q:90/h:264/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMzE3/OTEtMTcyNjEwNDMx/NS00NzA5LmpwZWc.jpeg
+  width: 600
+  height: 264
+  page: https://www.discogs.com/artist/1231791-Bonescratch
+  credit: Discogs
 links:
 - label: discogs
   url: https://www.discogs.com/artist/1231791-Bonescratch

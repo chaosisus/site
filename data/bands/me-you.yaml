@@ -28,7 +28,14 @@ description: Screamo band from Redondo Beach, California.
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/1424370-MeYou
-photo: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b61b2a772367c67a3cc688b5251afa62.jpg
+  width: 320
+  height: 180
+  page: https://www.last.fm/music/me%252Byou
+  credit: Last.fm gallery
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://meplusyou.bandcamp.com

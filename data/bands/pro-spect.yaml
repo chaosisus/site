@@ -24,7 +24,14 @@ description: PRO'spect is a russian emo \ screamo band from St. Petersburg, Russ
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/Pro%27Spect/+wiki
-photo: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/dc77346421dd44c7907440b8cfc06cf3.jpg
+  width: 300
+  height: 225
+  page: https://www.last.fm/music/Pro%27Spect
+  credit: Last.fm
+  license: null
+  reviewed: true
 links:
 - label: discogs
   url: https://www.discogs.com/artist/13370676-ProSpect
@@ -53,42 +60,6 @@ releases:
     - title: Svetom Solnca
       start: 545
   source: https://www.discogs.com/release/27932841-ProSpect-07EP
-  with_links: []
-- title: Pro'Spect
-  type: ep
-  year: 2007
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/8HQQL5XS4kw/sddefault.jpg
-    width: 640
-    height: 480
-  listen:
-    url: https://www.youtube.com/watch?v=8HQQL5XS4kw
-    platform: youtube
-    embed:
-      type: youtube
-      video: 8HQQL5XS4kw
-    tracks:
-    - title: Ill Fate
-      start: 0
-    - title: Zakrivaya Glaza
-      start: 202
-    - title: Song
-      start: 392
-    - title: Svetom Solnca
-      start: 539
-  source: https://musicbrainz.org/release-group/622a7688-2bb5-414e-b5ad-18b346aaba17
-  with_links: []
-- title: 07. ƐP not for sɑle
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://i.discogs.com/5Q-419XfPdyXTp0qIfGXOSZXTkm1bnV7g--z4LrEqVc/rs:fit/g:sm/q:90/h:415/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTY3/MjQ3LTE3NzE2NjEy/OTItOTgwNS5qcGVn.jpeg
-    width: 412
-    height: 415
-  listen: null
-  source: https://www.discogs.com/release/36567247-ProSpect-07-ƐP-not-for-sɑle
   with_links: []
 live: []
 members:

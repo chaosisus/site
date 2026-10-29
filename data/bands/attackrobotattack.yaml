@@ -23,7 +23,14 @@ description: The bass players of Brito and Grinding Halt settled for creating mu
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/AttackRobotAttack/+wiki
-photo: null
+photo:
+  url: https://www.bacteria.nl/wp-content/uploads/2019/07/AttackRobotAttack-5.jpg
+  width: 700
+  height: 525
+  page: http://www.bacteria.nl/attackrobotattack/
+  credit: bacteria.nl
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://attackrobotattack.bandcamp.com

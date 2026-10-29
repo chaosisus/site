@@ -23,7 +23,14 @@ description: Belgian screamo/postrock/hardcore band based in Brussels.
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/3587484-Mont-Doré
-photo: null
+photo:
+  url: https://synthbucket.s3.eu-west-1.amazonaws.com/wp-content/uploads/2017/05/17202258/Monte.jpg
+  width: 911
+  height: 607
+  page: https://punktastic.com/radar/watch-mont-dores-new-video-for-show-me-where-it-hurts/
+  credit: punktastic.com
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://montdore.bandcamp.com
