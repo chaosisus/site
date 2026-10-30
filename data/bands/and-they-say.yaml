@@ -1,0 +1,111 @@
+name: And They Say
+slug: and-they-say
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- noise
+country: Sweden
+country_code: SE
+city: Vänersborg
+region: null
+geo: null
+formed: 2010
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2010
+  - 2010
+description: And they say was a musical/art project created by Rickard Markström and Peter Lundgren in 2009. The sound transformed from noise to ambient and at the time of their end something close to screamo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/And+They+Say/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/664be1364bc744e6b6fdb14426a5a258.jpg
+  width: 3456
+  height: 2304
+  page: https://www.last.fm/music/And+They+Say
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3200900-And-They-Say
+releases:
+- title: demo
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/OujeSP-nZCc/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=OujeSP-nZCc
+    platform: youtube
+    embed:
+      type: youtube
+      video: OujeSP-nZCc
+    tracks:
+    - title: We Received an Invalid Response From a Landscape Sequence
+      start: 0
+    - title: I'm Sorry I Ended Up Acting Like an Idiot
+      start: 291
+    - title: 3782-83
+      start: 513
+  source: https://www.youtube.com/watch?v=OujeSP-nZCc
+- title: Ju Förr Desto Bättre
+  type: split
+  year: 2010
+  with:
+  - Echo, Echo, Landscape!
+  cover:
+    url: https://i.discogs.com/icKbmg8RLPnZIOkVNNP_m_CFhb9w0NoIP3M-xOYdPQ8/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzODYx/MDAtMTQ4MjE3OTIx/MS05OTU3LmpwZWc.jpeg
+    width: 600
+    height: 450
+  listen: null
+  source: https://www.discogs.com/release/4386100-And-They-Say-Echo-Echo-Landscape-Ju-Förr-Desto-Bättre
+live: []
+members:
+- name: Peter Lundgren
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  - clarinet
+  - percussion
+  years: null
+  also: []
+- name: Johan Blixt
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Oskar Duberg
+  id: null
+  status: current
+  roles:
+  - drums
+  - percussion
+  years: null
+  also: []
+- name: Rickard Markström
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/And+They+Say
+- label: Discogs
+  url: https://www.discogs.com/artist/3200900-And-They-Say

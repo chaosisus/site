@@ -1,0 +1,95 @@
+name: Junesu
+slug: junesu
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: null
+geo: null
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0045697061_10.jpg
+  width: 1136
+  height: 753
+  page: https://juneauisaband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://juneauisaband.bandcamp.com
+releases:
+- title: Juneau
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1031965244_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://juneauisaband.bandcamp.com/album/juneau
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4063590180
+  source: https://juneauisaband.bandcamp.com/album/juneau
+- title: Sing! Louder!
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1072667389_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://juneauisaband.bandcamp.com/album/sing-louder
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3208510409
+  source: https://juneauisaband.bandcamp.com/album/sing-louder
+live: []
+members:
+- name: Charles
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: JP
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Lukas
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Aj
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://juneauisaband.bandcamp.com

@@ -1,0 +1,154 @@
+name: Eldstad
+slug: eldstad
+aka: []
+genres:
+- screamo
+tags: []
+country: Sweden
+country_code: SE
+city: Gothenburg
+region: null
+geo: null
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Emo-hardcore from Göteborg, Sweden
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4261976-Eldstad
+photo:
+  url: https://f4.bcbits.com/img/0027142004_10.jpg
+  width: 1200
+  height: 811
+  page: https://eldstad.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://eldstad.bandcamp.com
+releases:
+- title: Dagar av krig, Nätter av kärlek
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1550394272_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eldstad.bandcamp.com/album/dagar-av-krig-n-tter-av-k-rlek
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2387538705
+  source: https://eldstad.bandcamp.com/album/dagar-av-krig-n-tter-av-k-rlek
+- title: Prolog
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4212833672_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eldstad.bandcamp.com/album/prolog
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 559377707
+  source: https://eldstad.bandcamp.com/album/prolog
+- title: Att hata livet men älska att leva
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1347309790_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://snappingfingers.bandcamp.com/album/att-hata-livet-men-lska-att-leva
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1624312707
+  source: https://snappingfingers.bandcamp.com/album/att-hata-livet-men-lska-att-leva
+- title: hamnstad, hemstad
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0895273985_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eldstad.bandcamp.com/album/hamnstad-hemstad
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1405248256
+  source: https://throughloverec.bandcamp.com/album/hamnstad-hemstad
+- title: Sorg City
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1138674001_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eldstad.bandcamp.com/album/sorg-city
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3744411479
+  source: https://eldstad.bandcamp.com/album/sorg-city
+live: []
+members:
+- name: Simon Bredenberg
+  id: discogs:4261978
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Inkvisitionen
+    slug: null
+  - name: Blodad Tand
+    slug: null
+  - name: Gun Control
+    slug: null
+  - name: Bleachdrinker
+    slug: null
+  - name: Cool's Eternal
+    slug: null
+- name: Johan Hildingson
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Viktor Eriksson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jens Sellén
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Eldstad
+- label: Discogs
+  url: https://www.discogs.com/artist/4261976-Eldstad
+- label: Bandcamp
+  url: https://eldstad.bandcamp.com

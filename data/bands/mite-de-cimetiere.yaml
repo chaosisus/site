@@ -1,0 +1,106 @@
+name: mite de cimetière
+slug: mite-de-cimetiere
+aka:
+- Mite de Cimetiére
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Hungary
+country_code: HU
+city: Eger
+region: null
+geo: null
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/76d647b86ebf49aac9aff671181d0652.jpg
+  width: 768
+  height: 1024
+  page: https://www.last.fm/music/mite+de+cimeti%C3%A8re
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mitedecimetiere.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Öt Percünk Maradt
+  cover:
+    url: https://f4.bcbits.com/img/a2263067124_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mitedecimetiere.bandcamp.com/album/split-with-t-perc-nk-maradt
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 247366568
+  source: https://mitedecimetiere.bandcamp.com/album/split-with-t-perc-nk-maradt
+live:
+- title: mite de cimetière
+  url: https://www.youtube.com/watch?v=biSyLb6PHVY
+  channel: Péter
+  kind: full_set
+  year: 2014
+  seconds: 627
+  views: 705
+  embed:
+    type: youtube
+    video: biSyLb6PHVY
+- title: Mite de Cimetière - live fullset @ AURÓRA
+  url: https://www.youtube.com/watch?v=4VGTzYpFzbE
+  channel: necPDVA
+  kind: full_set
+  year: 2022
+  seconds: 2249
+  views: 346
+  embed:
+    type: youtube
+    video: 4VGTzYpFzbE
+- title: Mite de cimetiére @ Zöld Pecsét
+  url: https://www.youtube.com/watch?v=NCr7tm4l9xc
+  channel: hiperol
+  kind: live_song
+  year: 2018
+  seconds: 136
+  views: 289
+  embed:
+    type: youtube
+    video: NCr7tm4l9xc
+- title: mite de cimetiére@Glo:B (2012.07.25) part01
+  url: https://www.youtube.com/watch?v=twp4572kggQ
+  channel: Glob Eger
+  kind: live_song
+  year: 2012
+  seconds: 224
+  views: 453
+  embed:
+    type: youtube
+    video: twp4572kggQ
+- title: mite de cimetiére@Glo:B (2012.07.25) part02
+  url: https://www.youtube.com/watch?v=0qjZlI6LUEo
+  channel: Glob Eger
+  kind: live_song
+  year: 2012
+  seconds: 327
+  views: 347
+  embed:
+    type: youtube
+    video: 0qjZlI6LUEo
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/mite+de+cimeti%C3%A8re
+- label: Bandcamp
+  url: https://mitedecimetiere.bandcamp.com

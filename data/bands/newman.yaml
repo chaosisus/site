@@ -1,0 +1,89 @@
+name: Newman
+slug: newman
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Sweden
+country_code: SE
+city: Stockholm
+region: null
+geo: null
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/250e343d4eb1482cb0c79a8845512aed.jpg
+  width: 1479
+  height: 1375
+  page: https://www.last.fm/music/Newman/+images/250e343d4eb1482cb0c79a8845512aed
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://newman.bandcamp.com
+releases:
+- title: Pilot
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2328438718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://newman.bandcamp.com/album/pilot
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 999476100
+  source: https://newman.bandcamp.com/album/pilot
+- title: Season One - The Gang Gets Over It
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1793942184_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://newman.bandcamp.com/album/season-one-the-gang-gets-over-it
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2147437438
+  source: https://confusionspecialistrecords.bandcamp.com/album/season-one-the-gang-gets-over-it
+live: []
+members:
+- name: Hedda
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Vile
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tobias
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Newman
+- label: Bandcamp
+  url: https://newman.bandcamp.com

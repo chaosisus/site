@@ -1,0 +1,163 @@
+name: rosacade
+slug: rosacade
+aka:
+- Rosacade
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo: null
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo from Chicago, Illinois.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/rosacade/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/92757cb6ee3afb970926e57e3dc370cf.jpg
+  width: 1080
+  height: 722
+  page: https://www.last.fm/music/rosacade
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://rosacade.bandcamp.com
+releases:
+- title: 3months demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0391936499_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rosacade.bandcamp.com/album/3months-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1147388972
+  source: https://rosacade.bandcamp.com/album/3months-demo
+- title: untilwefallasleepdemo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0227567607_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rosacade.bandcamp.com/album/untilwefallasleepdemo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2575596199
+  source: https://rosacade.bandcamp.com/album/untilwefallasleepdemo
+- title: 2X4 Split
+  type: split
+  year: 2025
+  with:
+  - Norfair
+  - Silven
+  - Snowbirds
+  cover:
+    url: https://f4.bcbits.com/img/a1048000748_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rosacade.bandcamp.com/album/2x4-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 758113200
+  source: https://blackdicerecords.bandcamp.com/album/2x4-split
+- title: a horse wouldn't have to deal with this
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0001669633_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rosacade.bandcamp.com/album/a-horse-wouldnt-have-to-deal-with-this
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2729665559
+  source: https://rosacade.bandcamp.com/album/a-horse-wouldnt-have-to-deal-with-this
+- title: we're all going to tear each other apart, Lovingly
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3732414153_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rosacade.bandcamp.com/album/were-all-going-to-tear-each-other-apart-lovingly
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2610516636
+  source: https://rosacade.bandcamp.com/album/were-all-going-to-tear-each-other-apart-lovingly
+live: []
+members:
+- name: Roland
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Abel
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Isaac
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Malcolm
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Glorp
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Felix
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/rosacade
+- label: Discogs
+  url: https://www.discogs.com/artist/15669108-Rosacade
+- label: Bandcamp
+  url: https://rosacade.bandcamp.com

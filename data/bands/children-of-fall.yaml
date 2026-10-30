@@ -1,0 +1,211 @@
+name: Children of Fall
+slug: children-of-fall
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Malmö
+region: null
+geo: null
+formed: 1998
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 1998
+  - 2007
+description: Children Of Fall was formed out of the ashes of many now since long defunct bands from the 90's era.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Children+of+Fall/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c5bea9cf81ca494abdbd8ac967a4d3d8.jpg
+  width: 910
+  height: 688
+  page: https://www.last.fm/music/Children+of+Fall
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://childrenoffall.bandcamp.com
+releases:
+- title: A Love That Never Dies
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/JEPY8Cj8oTJ6Nn9MU6DgvOSpeWRgiOlV_4cjzU2IXUY/rs:fit/g:sm/q:90/h:600/w:377/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNDQx/NTItMTQzNzAwNzQ0/OC03OTE3LnBuZw.jpeg
+    width: 377
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=gVfRklbjl3k
+    platform: youtube
+    embed:
+      type: youtube
+      video: gVfRklbjl3k
+  source: https://www.discogs.com/release/7244152-Children-Of-Fall-A-Love-That-Never-Dies
+- title: Riding a Broken Vehicle
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2239001443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childrenoffall.bandcamp.com/album/riding-a-broken-vehicle
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4224985608
+  source: https://musicbrainz.org/release-group/e6dbb215-f489-3bb9-a42f-d65e810b8cba
+- title: Four Symptomatic Poems Of A World Gone Insane
+  type: split
+  year: 2002
+  with:
+  - Nikad
+  cover:
+    url: https://f4.bcbits.com/img/a0545781995_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childrenoffall.bandcamp.com/album/four-symptomatic-poems-of-a-world-gone-insane
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 582317341
+  source: https://www.discogs.com/release/2561834-Children-Of-Fall-Nikad-Four-Symptomatic-Poems-Of-A-World-Gone-Insane
+- title: Ignition for Poor Hearts
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0618046056_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childrenoffall.bandcamp.com/album/ignition-for-poor-hearts
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3637813140
+  source: https://musicbrainz.org/release-group/562e88f6-20a4-3b6a-90d6-f2ad35c309bf
+- title: Bonjour Tristesse
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0015392689_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childrenoffall.bandcamp.com/album/bonjour-tristesse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3860463416
+  source: https://www.discogs.com/master/550805-Children-Of-Fall-Bonjour-Tristesse
+live:
+- title: children of fall @ Live Szczytno
+  url: https://www.youtube.com/watch?v=Vad_pnZfBNI
+  channel: x jaromir
+  kind: full_set
+  year: 2013
+  seconds: 753
+  views: 270
+  embed:
+    type: youtube
+    video: Vad_pnZfBNI
+- title: Children Of Fall - 20/3/2005 @ 007 - Praha, CZ (FULL SET)
+  url: https://www.youtube.com/watch?v=ZHqk3rhzvus
+  channel: Lakme666
+  kind: full_set
+  year: 2005
+  seconds: 2607
+  views: 150
+  embed:
+    type: youtube
+    video: ZHqk3rhzvus
+members:
+- name: Emil Björkander
+  id: discogs:3202821
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The John Doe Band
+    slug: null
+- name: Morten Clausen
+  id: mb:54701ac9-6638-4711-bbb7-96982a52b27a
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Obstacles
+    slug: null
+- name: Thomas Feltheim
+  id: mb:75a3fde5-392b-46ce-b883-80fff717384a
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Obstacles
+    slug: null
+- name: Olle Hård
+  id: mb:dd64c812-be39-4bd8-9931-65013b2bd2e7
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Serene
+    slug: serene
+- name: Peter Holm
+  id: mb:a765f0ee-dcae-434d-ac6b-286d4655ce29
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Petter Karlsson
+  id: mb:b9127a0f-7b6d-457c-97d9-af23d85a0727
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Serene
+    slug: serene
+- name: Anders Näslund
+  id: mb:eb0b00d2-6716-4a44-91e1-e8f2814551b5
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Serene
+    slug: serene
+- name: Linus Rösell
+  id: mb:25a1545c-671a-4d7e-ba7c-ef94566b791c
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/6eef76dc-5215-433b-bb29-a07121637602
+- label: Last.fm
+  url: https://www.last.fm/music/Children+of+Fall
+- label: Discogs
+  url: https://www.discogs.com/artist/1087185-Children-Of-Fall
+- label: Bandcamp
+  url: https://childrenoffall.bandcamp.com

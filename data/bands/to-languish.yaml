@@ -1,0 +1,71 @@
+name: To Languish
+slug: to-languish
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Sweden
+country_code: SE
+city: Gothenburg
+region: null
+geo: null
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Screamo from Stockholm, Sweden, featuring former members of Vivre Sa Vie.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/To+Languish/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d1200a56fa702ac2f03c90eab907dc43.jpg
+  width: 750
+  height: 556
+  page: https://www.last.fm/music/To+Languish
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://tolanguish.bandcamp.com
+releases:
+- title: Sawn
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3475788337_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tolanguish.bandcamp.com/album/sown
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2967045722
+  source: https://hardcoreforthelosers.bandcamp.com/album/hc4l034-to-languish-sawn-lp-12-2020
+live: []
+members:
+- name: Jonna Wiberg
+  id: null
+  status: current
+  roles:
+  - everything
+  years: null
+  also:
+  - name: Vivre Sa Vie
+    slug: vivre-sa-vie
+  - name: totem skin
+    slug: totem-skin
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b904f5cb-5cc9-44cc-af16-c540399843fc
+- label: Last.fm
+  url: https://www.last.fm/music/To+Languish
+- label: Discogs
+  url: https://www.discogs.com/artist/6210878-To-Languish
+- label: Bandcamp
+  url: https://tolanguish.bandcamp.com

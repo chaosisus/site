@@ -1,0 +1,125 @@
+name: Hint
+slug: hint
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: Sweden
+country_code: SE
+city: Linköping
+region: null
+geo: null
+formed: 1996
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/jirrDxZiS2jHwaRl5eoLj3n0XIWjLCvLJDrw2m6zvG8/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0NjE0/NTQtMTYwNjgwNTIy/NS01NzcxLmpwZWc.jpeg
+  width: 596
+  height: 600
+  page: https://www.discogs.com/artist/2461454-Hint-6
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2461454-Hint-6
+releases:
+- title: Hint
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/7VD22PBICqFIoh_6GNs2wzZX-3TbkmW8ZOhChm1yN4k/rs:fit/g:sm/q:90/h:600/w:471/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTUy/OTYyLTE2NTg0MDIx/NTQtMjY4NS5qcGVn.jpeg
+    width: 471
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=o1sXQmJIFms
+    platform: youtube
+    embed:
+      type: youtube
+      video: o1sXQmJIFms
+  source: https://www.discogs.com/release/23952962-Hint-6-Hint
+- title: Follow...
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/y_j-FqlT9dxk9k-NOPOYdc0krgb6S3KmVB_NK0gvTL4/rs:fit/g:sm/q:90/h:370/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjIw/NTc0LTE2MTM5OTg3/OTAtOTQ2Mi5qcGVn.jpeg
+    width: 600
+    height: 370
+  listen:
+    url: https://www.youtube.com/watch?v=AhUkd9ssjlA
+    platform: youtube
+    embed:
+      type: youtube
+      video: AhUkd9ssjlA
+  source: https://www.discogs.com/release/15620574-Hint-6-Follow
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Now Or Never
+  cover:
+    url: https://i.discogs.com/LE8YJejNrfH0eCJ_9m0NBbI48r-Y3WsSsI_egScPFMs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzMz/MTItMTMxOTA1MjI2/MC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=RaUtCgVgG00
+    platform: youtube
+    embed:
+      type: youtube
+      video: RaUtCgVgG00
+    tracks:
+    - title: Hint - Ladder
+      start: 0
+    - title: Hint - Race Of Unfair
+      start: 127
+    - title: Hint - Neglected
+      start: 258
+    - title: Now Or Never - Drug-liberal My Ass
+      start: 457
+    - title: Now Or Never - It's Not A Reason
+      start: 553
+    - title: Now Or Never - Designed Love
+      start: 670
+    - title: Now Or Never - Question It
+      start: 779
+  source: https://www.discogs.com/release/3173312-Hint-6-Now-Or-Never-9-Hint-Now-Or-Never
+live: []
+members:
+- name: joa
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: per
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: gabriel
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: linus
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2461454-Hint-6

@@ -1,0 +1,89 @@
+name: Echo, Echo, Landscape!
+slug: echo-echo-landscape
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- chaotic
+country: Sweden
+country_code: SE
+city: Karlstad
+region: null
+geo: null
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Screamo act from Karlstad, Sweden. Formed in 2007. Started as a whole band in 2009. Jon started it all as a side project but soon after his other band stopped playing Echo, Echo, Landscape! grew bigger and became something more than a side project. Jon and Kim recorded an demo in the autumn of 2008 and in late 2008 Jonas Åsman joined as the bass player. Alexander joined as the drummer in 2009. In march -09 Alex and Jonas called it quits.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Echo%2C+Echo%2C+Landscape%21/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5afbfecbd5364ae9884288718591f9ea.jpg
+  width: 3456
+  height: 2304
+  page: https://www.last.fm/music/Echo%2C+Echo%2C+Landscape%21
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://echolandscape.bandcamp.com
+releases:
+- title: Den Dagen, Den Sorgen
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0483129244_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echolandscape.bandcamp.com/album/den-dagen-den-sorgen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2700840400
+  source: https://echolandscape.bandcamp.com/album/den-dagen-den-sorgen
+live: []
+members:
+- name: Kim
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jon Danielsson
+  id: null
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: null
+  also:
+  - name: ØØØ
+    slug: ooo
+- name: Marcus
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Oskar Andersson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Echo%2C+Echo%2C+Landscape%21
+- label: Bandcamp
+  url: https://echolandscape.bandcamp.com

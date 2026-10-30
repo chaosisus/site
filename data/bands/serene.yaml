@@ -1,0 +1,144 @@
+name: Serene
+slug: serene
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: Sweden
+country_code: SE
+city: Gävle
+region: null
+geo: null
+formed: 1996
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Serene is a swedish screamo band. They released a fullength on Genet Records and a split with Separation.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Serene/+wiki
+photo:
+  url: https://i.discogs.com/tneq6A_CB5gJgApD7-SgADlrtRTNOEVg62epJxWj484/rs:fit/g:sm/q:90/h:374/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNDQz/MDMtMTY2Njk2ODIx/Mi01OTEyLnBuZw.jpeg
+  width: 599
+  height: 374
+  page: https://www.discogs.com/artist/1244303-Serene-7
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://inwardflowering.bandcamp.com
+releases:
+- title: Demo ´96
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2525844066_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://inwardflowering.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1439575783
+  source: https://www.discogs.com/master/1384464-Serene-7-Demo-96
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Separation
+  - Genet Records - 1997
+  cover:
+    url: https://f4.bcbits.com/img/a3458551176_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://inwardflowering.bandcamp.com/album/serene-separation-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1271560248
+  source: https://www.discogs.com/master/458739-Separation-2-Serene-7-Separation-Serene
+- title: Inward Flowering
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3336549596_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://inwardflowering.bandcamp.com/album/inward-flowering
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3539743632
+  source: https://www.discogs.com/master/383677-Serene-7-Inward-Flowering
+live: []
+members:
+- name: Fredrik Nygren
+  id: discogs:757081
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sorcery
+    slug: null
+  - name: Gadget
+    slug: null
+  - name: Dross
+    slug: null
+  - name: Ashram
+    slug: null
+- name: Olle Johansson
+  id: discogs:1265306
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Petter Karlsson
+  id: discogs:1559516
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Children of Fall
+    slug: null
+- name: Anders Näslund
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Children of Fall
+    slug: null
+- name: Joakim Eriksson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Olle Hård
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Children of Fall
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1244303-Serene-7
+- label: Bandcamp
+  url: https://inwardflowering.bandcamp.com

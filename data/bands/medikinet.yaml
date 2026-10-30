@@ -1,0 +1,80 @@
+name: medikinet
+slug: medikinet
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Mainz
+region: null
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://medikinet.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1816261901_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://medikinet.bandcamp.com/album/demo-2026
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2028053717
+  source: https://medikinet.bandcamp.com/album/demo-2026
+live: []
+members:
+- name: Yannic
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Luca
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Adi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: lou
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: finn
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://medikinet.bandcamp.com
