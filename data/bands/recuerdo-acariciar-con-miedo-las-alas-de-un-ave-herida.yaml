@@ -269,6 +269,7 @@ members:
   status: current
   roles:
   - drums
+  - vocals
   years: null
   also: []
 - name: grisa
@@ -276,14 +277,6 @@ members:
   status: former
   roles:
   - guitar
-  years: null
-  also: []
-- name: kev
-  id: null
-  status: former
-  roles:
-  - drums
-  - vocals
   years: null
   also: []
 - name: deitsu

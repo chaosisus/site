@@ -61,7 +61,7 @@ members:
   also: []
 - name: Bobby
   id: null
-  status: current
+  status: former
   roles:
   - vocals
   years: null
@@ -71,7 +71,6 @@ members:
   status: current
   roles:
   - vocals
-  - guitar
   years: null
   also: []
 - name: Evan
@@ -89,6 +88,15 @@ members:
   - drums
   years: null
   also: []
+- name: Zay
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: One Thousand Voices
+    slug: null
 connected: []
 sources:
 - label: MusicBrainz

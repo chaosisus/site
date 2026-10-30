@@ -12,10 +12,10 @@ region: Pennsylvania
 geo:
   lat: 39.9524
   lon: -75.1636
-formed: 2026
-formed_basis: first_release
+formed: 2025
+formed_basis: source
 ended: null
-status: active
+status: inactive
 status_basis: source
 periods: null
 description: null
@@ -51,3 +51,4 @@ connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/It+Never+Entered+My+Mind
+status_note: null

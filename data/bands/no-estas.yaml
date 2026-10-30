@@ -197,19 +197,6 @@ releases:
     slug: null
 live: []
 members:
-- name: Antu
-  id: null
-  status: current
-  roles: []
-  years: null
-  also: []
-- name: Maxi
-  id: null
-  status: current
-  roles:
-  - guitar
-  years: null
-  also: []
 - name: Antonia
   id: null
   status: former
@@ -219,7 +206,7 @@ members:
   also: []
 - name: Antuel
   id: null
-  status: former
+  status: current
   roles:
   - drums
   years: null
@@ -233,21 +220,9 @@ members:
   also: []
 - name: Máximo
   id: null
-  status: former
+  status: current
   roles:
   - guitar
-  years: null
-  also: []
-- name: Anto
-  id: null
-  status: former
-  roles: []
-  years: null
-  also: []
-- name: ensayo
-  id: null
-  status: former
-  roles: []
   years: null
   also: []
 connected: []

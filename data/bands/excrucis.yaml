@@ -15,11 +15,13 @@ geo:
   lon: -87.65
 formed: 2023
 formed_basis: first_release
-ended: null
-status: active
-status_basis: last_release
-status_note: 'latest record: There are Collectivities that Devour Souls (2024)'
-periods: null
+ended: 2024
+status: inactive
+status_basis: source
+status_note: null
+periods:
+- - 2023
+  - 2024
 description: null
 description_source: null
 photo:

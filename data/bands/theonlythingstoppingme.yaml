@@ -15,12 +15,12 @@ geo:
   lon: -98.4936
 formed: 2022
 formed_basis: source
-ended: null
-status: active
+ended: 2026
+status: inactive
 status_basis: source
 periods:
 - - 2022
-  - null
+  - 2026
 description: null
 description_source: null
 photo:
@@ -105,3 +105,4 @@ sources:
   url: https://www.last.fm/music/theonlythingstoppingme
 - label: Bandcamp
   url: https://theonlythingstoppingme.bandcamp.com
+status_note: null

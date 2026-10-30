@@ -163,6 +163,7 @@ members:
   status: current
   roles:
   - guitar
+  - vocals
   years: null
   also: []
 - name: Nadia
@@ -186,14 +187,6 @@ members:
   status: former
   roles:
   - bass
-  years: null
-  also: []
-- name: emi
-  id: null
-  status: former
-  roles:
-  - vocals
-  - guitar
   years: null
   also: []
 - name: kat

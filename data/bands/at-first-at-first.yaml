@@ -18,8 +18,8 @@ geo:
   lon: -98.4936
 formed: 2025
 formed_basis: first_release
-ended: null
-status: active
+ended: 2026
+status: inactive
 status_basis: source
 periods: null
 description: post-hardcore/screamo 5-piece band from Texas.
@@ -195,3 +195,4 @@ sources:
   url: https://www.discogs.com/artist/15992673-at-first-at-first
 - label: Bandcamp
   url: https://atfirstatfirst.bandcamp.com
+status_note: null

@@ -88,15 +88,6 @@ members:
   - saxophone
   years: null
   also: []
-- name: Juno Sugi
-  id: null
-  status: current
-  roles:
-  - piano
-  - synthesizer
-  - trumpet
-  years: null
-  also: []
 - name: Ben Linietsky
   id: null
   status: current
@@ -148,6 +139,8 @@ members:
   status: current
   roles:
   - piano
+  - synthesizer
+  - trumpet
   years: null
   also: []
 connected: []

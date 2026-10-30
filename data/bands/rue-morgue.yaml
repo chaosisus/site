@@ -61,7 +61,67 @@ releases:
       video: yseTkRp2VsE
   source: https://www.youtube.com/watch?v=yseTkRp2VsE
 live: []
-members: []
+members:
+- name: Scott Fogelbach
+  id: discogs:849201
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Love Lost But Not Forgotten
+    slug: null
+  - name: The Lion's Daughter
+    slug: null
+  - name: Bastard
+    slug: null
+- name: Joe Ross
+  id: discogs:3386503
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Swing By Seven
+    slug: null
+  - name: The Tanks
+    slug: null
+  - name: These Needles
+    slug: null
+  - name: Eclipse Of Eden
+    slug: null
+  - name: Supersonic Piss
+    slug: null
+- name: Chris Davis
+  id: discogs:4299279
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dameon Parker
+  id: discogs:4299280
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Spencer Williams
+  id: discogs:4299281
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: In Loving Memory
+    slug: null
+- name: Tasha Parker
+  id: discogs:4299282
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs
