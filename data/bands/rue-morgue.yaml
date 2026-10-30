@@ -1,0 +1,68 @@
+name: Rue Morgue
+slug: rue-morgue
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Des Moines
+region: Iowa
+geo: null
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: American emo-hardcore band from Des Moines, Iowa.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3326249-Rue-Morgue-5
+photo:
+  url: https://i.discogs.com/yPFXdlr-Z1Z34Xs1fZt5J-9lqERDipdlJI-foHGm55o/rs:fit/g:sm/q:90/h:600/w:403/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzMjYy/NDktMTU4MDc1NjM0/NC0zNzY5LmpwZWc.jpeg
+  width: 403
+  height: 599
+  page: https://www.discogs.com/artist/3326249-Rue-Morgue-5
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3326249-Rue-Morgue-5
+releases:
+- title: Demo
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3538972572_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iowabasementtapes.bandcamp.com/album/demo-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 766499947
+  source: https://iowabasementtapes.bandcamp.com/album/demo-4
+- title: Rue Morgue
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/yseTkRp2VsE/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=yseTkRp2VsE
+    platform: youtube
+    embed:
+      type: youtube
+      video: yseTkRp2VsE
+  source: https://www.youtube.com/watch?v=yseTkRp2VsE
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3326249-Rue-Morgue-5
