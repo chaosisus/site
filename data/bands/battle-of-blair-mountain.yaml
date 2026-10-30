@@ -33,6 +33,23 @@ links:
 - label: bandcamp
   url: https://battleofblairmountain1921.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Cableknit
+  cover:
+    url: https://f4.bcbits.com/img/a0002448999_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://battleofblairmountain1921.bandcamp.com/album/a-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 310182279
+  source: https://battleofblairmountain1921.bandcamp.com/album/a-split
+  with_links: []
 - title: Self-Titled
   type: lp
   year: 2026

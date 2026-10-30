@@ -303,6 +303,8 @@ members:
   also:
   - name: GHOLA
     slug: ghola
+  - name: iwan
+    slug: iwan
 - name: James Robert
   id: discogs:11538665
   status: current
@@ -337,6 +339,10 @@ connected:
   slug: frail-body
   via:
   - Lowell Shaffer
+- name: iwan
+  slug: iwan
+  via:
+  - Justin Orr
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Crowning

@@ -175,6 +175,8 @@ members:
   also:
   - name: Gravess
     slug: gravess
+  - name: iwan
+    slug: iwan
 - name: Oscar Rodriguez
   id: discogs:12407956
   status: current
@@ -192,6 +194,10 @@ members:
 connected:
 - name: Gravess
   slug: gravess
+  via:
+  - Franky Reyes
+- name: iwan
+  slug: iwan
   via:
   - Franky Reyes
 sources:

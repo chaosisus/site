@@ -70,22 +70,14 @@ releases:
     slug: letterbombs
 live: []
 members:
-- name: nico
+- name: Nico
   id: null
   status: current
   roles:
   - vocals
   years: null
   also: []
-- name: emi
-  id: null
-  status: current
-  roles:
-  - guitar
-  - vocals
-  years: null
-  also: []
-- name: jonny
+- name: Emi
   id: null
   status: current
   roles:
@@ -93,7 +85,15 @@ members:
   - vocals
   years: null
   also: []
-- name: pea
+- name: Jonny
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Pea
   id: null
   status: current
   roles:

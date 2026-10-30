@@ -65,15 +65,33 @@ members:
   - vocals
   years: null
   also: []
-- name: Justin
+- name: Justin Orr
   id: null
   status: current
   roles:
   - drums
   - vocals
   years: null
-  also: []
-connected: []
+  also:
+  - name: Crowning
+    slug: crowning
+- name: Franky Reyes
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Bloom Dream
+    slug: bloom-dream
+connected:
+- name: Crowning
+  slug: crowning
+  via:
+  - Justin Orr
+- name: Bloom Dream
+  slug: bloom-dream
+  via:
+  - Franky Reyes
 sources:
 - label: Bandcamp
   url: https://iwan.bandcamp.com

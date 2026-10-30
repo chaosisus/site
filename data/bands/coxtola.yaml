@@ -84,7 +84,7 @@ releases:
   with_links: []
 live: []
 members:
-- name: schweps
+- name: Schweps
   id: discogs:7083522
   status: current
   roles:
@@ -100,7 +100,7 @@ members:
     slug: null
   - name: Anubis (VxHC)
     slug: null
-- name: gaspare
+- name: Gaspare
   id: discogs:8004802
   status: current
   roles:
@@ -122,7 +122,7 @@ members:
     slug: null
   - name: Potere Negativo
     slug: null
-- name: tux
+- name: Tux
   id: discogs:15584862
   status: current
   roles:
@@ -132,7 +132,7 @@ members:
   also:
   - name: Anubis (VxHC)
     slug: null
-- name: tiax
+- name: Tiax
   id: null
   status: current
   roles:
