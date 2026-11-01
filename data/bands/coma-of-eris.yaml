@@ -94,6 +94,8 @@ members:
     slug: majorel
   - name: Our Future Is An Absolute Shadow
     slug: our-future-is-an-absolute-shadow
+  - name: Biological Fathers
+    slug: biological-fathers
 - name: Tom Schlatter
   id: discogs:294017
   status: current
@@ -142,6 +144,10 @@ connected:
   - Edie Quinn
 - name: Apostles Of Eris
   slug: apostles-of-eris
+  via:
+  - Jesse Mowery
+- name: Biological Fathers
+  slug: biological-fathers
   via:
   - Jesse Mowery
 - name: birthsite

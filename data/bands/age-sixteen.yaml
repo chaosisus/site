@@ -199,10 +199,6 @@ members:
   - name: SWEETHEARTS
     slug: sweethearts
 connected:
-- name: SWEETHEARTS
-  slug: sweethearts
-  via:
-  - Colin Campbell
 - name: .gif from god
   slug: gif-from-god
   via:
@@ -215,6 +211,10 @@ connected:
   slug: ostraca
   via:
   - John Crogan
+- name: SWEETHEARTS
+  slug: sweethearts
+  via:
+  - Colin Campbell
 - name: Tigerscout
   slug: tigerscout
   via:

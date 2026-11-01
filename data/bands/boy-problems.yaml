@@ -97,9 +97,13 @@ members:
   roles: []
   years: null
   also:
-  - name: Storm The Bastille
-    slug: null
-connected: []
+  - name: Storm the Bastille
+    slug: storm-the-bastille
+connected:
+- name: Storm the Bastille
+  slug: storm-the-bastille
+  via:
+  - Matthew Christopher Wirick
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/79db1552-9f1b-42fe-94a0-4b1c131e0fbb

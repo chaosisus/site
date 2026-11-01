@@ -455,7 +455,7 @@ members:
   - name: Qwälen
     slug: null
   - name: Piot.
-    slug: null
+    slug: piot
 - name: Christopher Livingstone
   id: discogs:7932531
   status: current
@@ -467,14 +467,16 @@ members:
   - name: Mustasuo
     slug: null
   - name: Piot.
-    slug: null
+    slug: piot
 - name: Juuso Suomela
   id: null
   status: current
   roles:
   - drums
   years: 2023–present
-  also: []
+  also:
+  - name: Claire Voyancé
+    slug: claire-voyance
 - name: Jussi Pohjanen
   id: discogs:2611943
   status: former
@@ -496,6 +498,10 @@ connected:
   via:
   - Eetu Viita
   - Christopher Livingstone
+- name: Claire Voyancé
+  slug: claire-voyance
+  via:
+  - Juuso Suomela
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Letterbombs

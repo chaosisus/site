@@ -308,12 +308,12 @@ members:
   years: null
   also: []
 connected:
-- name: '...Who Calls So Loud'
-  slug: who-calls-so-loud
-  via:
-  - Matthew Martin Bajda
 - name: Funeral Diner
   slug: funeral-diner
+  via:
+  - Matthew Martin Bajda
+- name: '...Who Calls So Loud'
+  slug: who-calls-so-loud
   via:
   - Matthew Martin Bajda
 sources:

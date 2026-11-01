@@ -92,6 +92,8 @@ members:
     slug: null
   - name: Skywriting
     slug: null
+  - name: Pilot Episode
+    slug: pilot-episode
 connected:
 - name: bluebird
   slug: bluebird
@@ -100,6 +102,10 @@ connected:
   - dylan chew
 - name: FRAIL HANDS
   slug: frail-hands
+  via:
+  - Dylan Chew
+- name: Pilot Episode
+  slug: pilot-episode
   via:
   - Dylan Chew
 sources:

@@ -251,8 +251,12 @@ members:
   years: null
   also:
   - name: Akallabêth
-    slug: null
-connected: []
+    slug: akallabeth
+connected:
+- name: Akallabêth
+  slug: akallabeth
+  via:
+  - Rory Butterworth
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Thisismenotthinkingofyou

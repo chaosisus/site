@@ -200,8 +200,8 @@ members:
   also:
   - name: Alyvia
     slug: alyvia
-  - name: Kiowa
-    slug: null
+  - name: kiowa
+    slug: kiowa
 - name: Sam Slater
   id: discogs:13062720
   status: current
@@ -211,10 +211,6 @@ members:
   years: null
   also: []
 connected:
-- name: Today We Fly!
-  slug: today-we-fly
-  via:
-  - Aron Farkas
 - name: Alyvia
   slug: alyvia
   via:
@@ -223,6 +219,14 @@ connected:
   slug: febuary
   via:
   - Italy Jones
+- name: kiowa
+  slug: kiowa
+  via:
+  - Jack Von Bloeker
+- name: Today We Fly!
+  slug: today-we-fly
+  via:
+  - Aron Farkas
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/927a741c-5bc5-401e-adf8-aa8926d33d4a

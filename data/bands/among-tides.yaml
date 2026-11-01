@@ -81,7 +81,12 @@ members:
   also:
   - name: Cyclamen
     slug: cyclamen
-connected: []
+connected:
+- name: Cyclamen
+  slug: cyclamen
+  via:
+  - Benjamin Beauvilain
+  - Clément Mémin
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/eb0d8bbb-1f8f-4d73-84d4-de6ebf08f4c3

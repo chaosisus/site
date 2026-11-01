@@ -220,7 +220,16 @@ members:
   also:
   - name: The Sea, The Sea
     slug: null
-connected: []
+connected:
+- name: Five Stars For Failure
+  slug: five-stars-for-failure
+  via:
+  - Justin LaBarge
+  - Matthew Reilly
+- name: NATIONALE
+  slug: nationale
+  via:
+  - Matthew Reilly
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/61aab197-b076-4ec4-8917-e8bf67004e4b

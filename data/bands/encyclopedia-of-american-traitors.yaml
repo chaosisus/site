@@ -162,11 +162,11 @@ members:
   - name: Tiny Hawks
     slug: null
   - name: Fields Lay Fallow
-    slug: null
+    slug: fields-lay-fallow
   - name: Rainy Day Regatta
     slug: null
   - name: Spirit Assembly
-    slug: null
+    slug: spirit-assembly
   - name: New Granada
     slug: null
   - name: Arcing
@@ -180,7 +180,7 @@ members:
   years: null
   also:
   - name: Spirit Assembly
-    slug: null
+    slug: spirit-assembly
   - name: Young Livers
     slug: null
   - name: Fiya
@@ -204,6 +204,15 @@ members:
   - name: Cairo Capone
     slug: null
 connected:
+- name: Spirit Assembly
+  slug: spirit-assembly
+  via:
+  - Gus Martin
+  - Dru Martin
+- name: Fields Lay Fallow
+  slug: fields-lay-fallow
+  via:
+  - Gus Martin
 - name: Yaphet Kotto
   slug: yaphet-kotto
   via:

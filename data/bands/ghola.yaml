@@ -62,7 +62,7 @@ members:
   - name: Crowning
     slug: crowning
 - name: Erik Anderson
-  id: null
+  id: discogs:8229940
   status: current
   roles:
   - drums
@@ -70,6 +70,12 @@ members:
   also:
   - name: Lord Snow
     slug: lord-snow
+  - name: inosuke
+    slug: inosuke
+  - name: Stormlight
+    slug: stormlight
+  - name: Suffix
+    slug: suffix
 - name: Issey Suzuki
   id: person:issey-suzuki
   status: current
@@ -104,6 +110,8 @@ members:
   also:
   - name: Crowning
     slug: crowning
+  - name: iwan
+    slug: iwan
 connected:
 - name: Crowning
   slug: crowning
@@ -114,6 +122,14 @@ connected:
   slug: frail-body
   via:
   - Nic Kuczynski
+- name: inosuke
+  slug: inosuke
+  via:
+  - Erik Anderson
+- name: iwan
+  slug: iwan
+  via:
+  - Justin Orr
 - name: Lord Snow
   slug: lord-snow
   via:
@@ -122,6 +138,14 @@ connected:
   slug: oaktails
   via:
   - Issey Suzuki
+- name: Stormlight
+  slug: stormlight
+  via:
+  - Erik Anderson
+- name: Suffix
+  slug: suffix
+  via:
+  - Erik Anderson
 sources:
 - label: Bandcamp
   url: https://gholaviolencechicago.bandcamp.com

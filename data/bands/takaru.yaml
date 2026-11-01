@@ -202,7 +202,9 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Kwakiutl Cannibal Society
+    slug: kwakiutl-cannibal-society
 - name: Brandon Fonst
   id: discogs:2201913
   status: current
@@ -219,6 +221,10 @@ connected:
   slug: funeral-diner
   via:
   - Seth Baab
+- name: Kwakiutl Cannibal Society
+  slug: kwakiutl-cannibal-society
+  via:
+  - Josh Stein
 - name: lorrrel
   slug: lorrrel
   via:

@@ -104,7 +104,11 @@ members:
   also:
   - name: Skycamefalling
     slug: null
-connected: []
+connected:
+- name: Gospel
+  slug: gospel
+  via:
+  - Adam Dooling
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Knives+and+Greenwater

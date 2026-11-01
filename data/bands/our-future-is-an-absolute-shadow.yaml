@@ -160,6 +160,8 @@ members:
     slug: null
   - name: Lowry
     slug: null
+  - name: Biological Fathers
+    slug: biological-fathers
 - name: Adrian Lee Manges
   id: discogs:2914472
   status: current
@@ -190,6 +192,10 @@ connected:
   - David Norman
 - name: Apostles Of Eris
   slug: apostles-of-eris
+  via:
+  - Jesse
+- name: Biological Fathers
+  slug: biological-fathers
   via:
   - Jesse
 - name: In Wolves Clothing

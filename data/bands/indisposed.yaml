@@ -144,13 +144,15 @@ live:
     video: 1iWcT1vtzng
 members:
 - name: Nina Palumbo
-  id: null
+  id: person:nina-palumbo
   status: current
   roles:
   - vocals
   - guitar
   years: null
-  also: []
+  also:
+  - name: '...and no one knew'
+    slug: and-no-one-knew
 - name: George Bach
   id: null
   status: current
@@ -166,7 +168,11 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: '...and no one knew'
+  slug: and-no-one-knew
+  via:
+  - Nina Palumbo
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8d87a8dc-d11c-4038-b347-eb267148acd8

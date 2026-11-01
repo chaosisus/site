@@ -170,7 +170,7 @@ members:
   years: null
   also:
   - name: Among Tides
-    slug: null
+    slug: among-tides
 - name: Clément Mémin
   id: discogs:9118297
   status: current
@@ -178,8 +178,13 @@ members:
   years: null
   also:
   - name: Among Tides
-    slug: null
-connected: []
+    slug: among-tides
+connected:
+- name: Among Tides
+  slug: among-tides
+  via:
+  - Benjamin Beauvilain
+  - Clément Mémin
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/4556697-Cyclamen-2

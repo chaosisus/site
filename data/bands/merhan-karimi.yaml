@@ -90,7 +90,7 @@ members:
   - name: Baudelaire
     slug: baudelaire
   - name: Cienfuegos
-    slug: null
+    slug: cienfuegos
 - name: Álvaro Silva
   id: discogs:16469460
   status: current
@@ -132,6 +132,10 @@ members:
 connected:
 - name: Baudelaire
   slug: baudelaire
+  via:
+  - Francisco Ogrodnik
+- name: Cienfuegos
+  slug: cienfuegos
   via:
   - Francisco Ogrodnik
 sources:

@@ -130,6 +130,11 @@ members:
   - name: Lee Majors
     slug: null
 connected:
+- name: Soar
+  slug: soar
+  via:
+  - sandro cargnelli
+  - Sandro Cargnelli
 - name: Amanda Woodward
   slug: amanda-woodward
   via:
@@ -138,10 +143,6 @@ connected:
   slug: aussitot-mort
   via:
   - Pierre Goubard
-- name: Soar
-  slug: soar
-  via:
-  - sandro cargnelli
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1202346-Season-4

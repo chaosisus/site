@@ -173,10 +173,6 @@ members:
   years: null
   also: []
 connected:
-- name: '...Who Calls So Loud'
-  slug: who-calls-so-loud
-  via:
-  - Freddie Ruiz
 - name: Beau Navire
   slug: beau-navire
   via:
@@ -185,6 +181,10 @@ connected:
   slug: elle
   via:
   - Trei Campbell
+- name: '...Who Calls So Loud'
+  slug: who-calls-so-loud
+  via:
+  - Freddie Ruiz
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/f338f570-0568-48cb-8ab5-d52c54fa2221

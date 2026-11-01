@@ -92,14 +92,26 @@ members:
   years: null
   also: []
 - name: Erik Anderson
-  id: null
+  id: discogs:8229940
   status: current
   roles:
   - drums
   - piano
   years: null
-  also: []
+  also:
+  - name: Lord Snow
+    slug: lord-snow
+  - name: Stormlight
+    slug: stormlight
+  - name: Suffix
+    slug: suffix
+  - name: GHOLA
+    slug: ghola
 connected:
+- name: GHOLA
+  slug: ghola
+  via:
+  - Erik Anderson
 - name: Lord Snow
   slug: lord-snow
   via:

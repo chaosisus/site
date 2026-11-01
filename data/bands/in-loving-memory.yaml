@@ -306,7 +306,7 @@ members:
   years: null
   also:
   - name: Rue Morgue
-    slug: null
+    slug: rue-morgue
 - name: Jordan Peterson
   id: discogs:11005340
   status: current
@@ -330,6 +330,10 @@ connected:
   slug: examination-of-the
   via:
   - T.G. Olson
+- name: Rue Morgue
+  slug: rue-morgue
+  via:
+  - Spencer Williams
 - name: The Spirit of Versailles
   slug: the-spirit-of-versailles
   via:

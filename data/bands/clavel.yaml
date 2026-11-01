@@ -87,13 +87,17 @@ live:
     video: 7Luie-x1ifQ
 members:
 - name: Rosa Delgado
-  id: null
+  id: discogs:8227148
   status: current
   roles:
   - guitar
   - vocals
   years: 2017–present
-  also: []
+  also:
+  - name: flowersforpersephone
+    slug: flowersforpersephone
+  - name: For Your Health
+    slug: for-your-health
 - name: Edward
   id: null
   status: former
@@ -132,6 +136,10 @@ members:
   years: 2020–2022
   also: []
 connected:
+- name: flowersforpersephone
+  slug: flowersforpersephone
+  via:
+  - Rosa Delgado
 - name: For Your Health
   slug: for-your-health
   via:

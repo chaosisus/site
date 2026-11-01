@@ -314,6 +314,8 @@ members:
     slug: null
   - name: Lowry
     slug: null
+  - name: Biological Fathers
+    slug: biological-fathers
 - name: David Norman
   id: person:david-norman
   status: current
@@ -322,6 +324,10 @@ members:
   years: null
   also: []
 connected:
+- name: Biological Fathers
+  slug: biological-fathers
+  via:
+  - Jesse Mowery
 - name: Coma Of Eris
   slug: coma-of-eris
   via:

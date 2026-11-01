@@ -90,11 +90,8 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=9_fErkQ3iQg
+    url: https://www.youtube.com/watch?v=ZRwMLMy2VVI
     platform: youtube
-    embed:
-      type: youtube
-      video: 9_fErkQ3iQg
   source: https://www.discogs.com/master/1244876-Celeste-4-Infidèles
   with_links: []
 - title: Assassine(s)

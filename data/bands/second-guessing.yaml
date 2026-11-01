@@ -124,7 +124,16 @@ members:
   also:
   - name: Karnabahar
     slug: karnabahar
-connected: []
+connected:
+- name: Karnabahar
+  slug: karnabahar
+  via:
+  - Vincent Shore
+  - Tunç Atalan
+- name: I am sorry (for the decline of civilisation)
+  slug: i-am-sorry-for-the-decline-of-civilisation
+  via:
+  - Rutger van Aken
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/d4e5037b-aa13-451b-907a-a7bc5b32b73b

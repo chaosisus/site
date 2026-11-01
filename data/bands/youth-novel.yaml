@@ -147,7 +147,7 @@ members:
   - name: Heavenly Blue
     slug: heavenly-blue
   - name: It Happened One Night
-    slug: null
+    slug: it-happened-one-night
 - name: John Dickinson
   id: discogs:14446097
   status: current
@@ -185,6 +185,10 @@ connected:
   - Jon Riley
   - Andrew Coughlin
   - Maya Chun
+- name: It Happened One Night
+  slug: it-happened-one-night
+  via:
+  - Andrew Coughlin
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/39ccb41b-5396-4edd-ad8f-43f8f44e22f6

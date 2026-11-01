@@ -125,14 +125,18 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: Shizune
+    slug: shizune
 - name: Tommaso Rey
   id: discogs:5149654
   status: current
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Shizune
+    slug: shizune
 - name: Andrea Gino Pezzi
   id: discogs:5149655
   status: current
@@ -141,7 +145,12 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Shizune
+  slug: shizune
+  via:
+  - Alessandro Andriolo
+  - Tommaso Rey
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/c38fe16b-a09c-435b-90b3-6dfd1bd7599e

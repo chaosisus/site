@@ -169,7 +169,11 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: Followed By 37 Seconds of Happiness
+  slug: followed-by-37-seconds-of-happiness
+  via:
+  - Gabriel Bergman Lahovary
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Heart+on+My+Sleeve

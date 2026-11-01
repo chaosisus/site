@@ -168,15 +168,15 @@ members:
   - name: Art Star
     slug: null
 connected:
-- name: Sear
-  slug: sear
-  via:
-  - Nate McKinley
 - name: To Forget
   slug: to-forget
   via:
   - Nate McKinley
   - Joe Suthers
+- name: Sear
+  slug: sear
+  via:
+  - Nate McKinley
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Innerout

@@ -145,6 +145,8 @@ members:
     slug: null
   - name: Seeing Means More
     slug: null
+  - name: Tower of Silence
+    slug: tower-of-silence
 - name: Nikolas Soelter
   id: discogs:4623643
   status: current
@@ -213,6 +215,10 @@ connected:
   slug: the-new-yorker
   via:
   - Niko Zaglaras
+- name: Tower of Silence
+  slug: tower-of-silence
+  via:
+  - Alex Bigman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Ghost+Spirit

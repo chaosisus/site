@@ -95,7 +95,7 @@ members:
   - name: Fighter Hayabusa
     slug: null
   - name: King Slender
-    slug: null
+    slug: king-slender
 - name: Justin Labarge
   id: discogs:1544500
   status: current
@@ -113,8 +113,13 @@ members:
   - name: The Micronauts
     slug: null
   - name: King Slender
-    slug: null
+    slug: king-slender
 connected:
+- name: King Slender
+  slug: king-slender
+  via:
+  - Matthew Reilly
+  - Justin Labarge
 - name: NATIONALE
   slug: nationale
   via:

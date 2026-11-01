@@ -79,8 +79,8 @@ members:
   also:
   - name: Clay Birds
     slug: clay-birds
-  - name: Kiowa
-    slug: null
+  - name: kiowa
+    slug: kiowa
 - name: George Jimenez
   id: discogs:14449094
   status: current
@@ -112,6 +112,10 @@ connected:
   - George Jimenez
 - name: Clay Birds
   slug: clay-birds
+  via:
+  - Jack Von Bloeker
+- name: kiowa
+  slug: kiowa
   via:
   - Jack Von Bloeker
 sources:

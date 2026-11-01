@@ -124,6 +124,8 @@ members:
     slug: null
   - name: Lowry
     slug: null
+  - name: Biological Fathers
+    slug: biological-fathers
 - name: Thomas Carney
   id: discogs:5503506
   status: current
@@ -175,6 +177,10 @@ connected:
   - Thomas Carney
 - name: Apostles Of Eris
   slug: apostles-of-eris
+  via:
+  - Jesse
+- name: Biological Fathers
+  slug: biological-fathers
   via:
   - Jesse
 - name: Coma Of Eris

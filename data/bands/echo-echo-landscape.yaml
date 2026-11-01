@@ -81,7 +81,11 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: ØØØ
+  slug: ooo
+  via:
+  - Jon Danielsson
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Echo%2C+Echo%2C+Landscape%21

@@ -288,15 +288,15 @@ members:
   - name: .gif from god
     slug: gif-from-god
 connected:
-- name: .gif from god
-  slug: gif-from-god
-  via:
-  - John Crogan
-  - Brian Russo
 - name: Caust
   slug: caust
   via:
   - Gus Caldwell
+  - Brian Russo
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - John Crogan
   - Brian Russo
 - name: Age Sixteen
   slug: age-sixteen

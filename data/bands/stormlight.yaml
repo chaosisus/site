@@ -129,6 +129,8 @@ members:
     slug: inosuke
   - name: Lautrec
     slug: null
+  - name: GHOLA
+    slug: ghola
 connected:
 - name: Beau Navire
   slug: beau-navire
@@ -138,6 +140,10 @@ connected:
   slug: elle
   via:
   - Sean Leary
+- name: GHOLA
+  slug: ghola
+  via:
+  - Erik Anderson
 - name: inosuke
   slug: inosuke
   via:

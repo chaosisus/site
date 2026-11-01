@@ -51,12 +51,14 @@ releases:
 live: []
 members:
 - name: Alex Bigman
-  id: null
+  id: discogs:2313551
   status: current
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Ghost Spirit
+    slug: ghost-spirit
 - name: Adam Furukawa
   id: null
   status: current
@@ -65,7 +67,7 @@ members:
   years: null
   also: []
 - name: Rohan Lilauwala
-  id: null
+  id: discogs:5497486
   status: current
   roles:
   - bass
@@ -77,6 +79,8 @@ members:
     slug: foxmoulder
   - name: Respire
     slug: respire
+  - name: Votive
+    slug: votive
 - name: Aaron McLoughlan
   id: null
   status: current
@@ -89,8 +93,16 @@ connected:
   slug: foxmoulder
   via:
   - Rohan Lilauwala
+- name: Ghost Spirit
+  slug: ghost-spirit
+  via:
+  - Alex Bigman
 - name: Respire
   slug: respire
+  via:
+  - Rohan Lilauwala
+- name: Votive
+  slug: votive
   via:
   - Rohan Lilauwala
 sources:

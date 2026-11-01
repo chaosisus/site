@@ -65,12 +65,14 @@ releases:
 live: []
 members:
 - name: Josh Stein
-  id: null
+  id: discogs:2201912
   status: former
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Takaru
+    slug: takaru
 - name: Jeremy Moule
   id: null
   status: former
@@ -99,7 +101,11 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Takaru
+  slug: takaru
+  via:
+  - Josh Stein
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Kwakiutl+Cannibal+Society

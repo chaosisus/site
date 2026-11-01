@@ -250,7 +250,7 @@ members:
   years: null
   also:
   - name: Snöras
-    slug: null
+    slug: snoras
 - name: Øystein Rånes
   id: discogs:5484426
   status: current
@@ -259,7 +259,11 @@ members:
   also:
   - name: Abolish
     slug: null
-connected: []
+connected:
+- name: Snöras
+  slug: snoras
+  via:
+  - Mads Hornsletten
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/e704fb35-7823-47bf-9519-3e94a4d204c7

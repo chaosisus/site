@@ -136,7 +136,11 @@ members:
   also:
   - name: Kaospilot
     slug: kaospilot
-connected: []
+connected:
+- name: Kaospilot
+  slug: kaospilot
+  via:
+  - Mads Hornsletten
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Sn%C3%B6ras

@@ -67,15 +67,21 @@ members:
   - name: Damioriezol
     slug: damioriezol
 - name: Matthew Christopher Wirick
-  id: null
+  id: discogs:2349957
   status: current
   roles:
   - guitar
   - bass
   - vocals
   years: null
-  also: []
+  also:
+  - name: Boy Problems
+    slug: boy-problems
 connected:
+- name: Boy Problems
+  slug: boy-problems
+  via:
+  - Matthew Christopher Wirick
 - name: Damioriezol
   slug: damioriezol
   via:

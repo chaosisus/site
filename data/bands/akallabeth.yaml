@@ -117,7 +117,11 @@ members:
     slug: null
   - name: Champions League
     slug: null
-connected: []
+connected:
+- name: Thisismenotthinkingofyou
+  slug: thisismenotthinkingofyou
+  via:
+  - Rory Butterworth
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/4294868-Akallabêth

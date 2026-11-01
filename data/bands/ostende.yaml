@@ -211,26 +211,66 @@ live:
     type: youtube
     video: x_deI4-4ycc
 members:
-- name: Nicolás Puig
+- name: Erni
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nico Puig
   id: discogs:5714108
   status: current
   roles:
   - drums
+  - piano
   years: null
   also:
+  - name: Ruona Neida
+    slug: ruona-neida
   - name: antiklesis
     slug: antiklesis
   - name: Karnabahar
     slug: karnabahar
+- name: Marki
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nahuel
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Diego Garay
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Beatrice Kaleth
+    slug: beatrice-kaleth
 connected:
 - name: antiklesis
   slug: antiklesis
   via:
-  - Nicolás Puig
+  - Nico Puig
+- name: Beatrice Kaleth
+  slug: beatrice-kaleth
+  via:
+  - Diego Garay
 - name: Karnabahar
   slug: karnabahar
   via:
-  - Nicolás Puig
+  - Nico Puig
+- name: Ruona Neida
+  slug: ruona-neida
+  via:
+  - Nico Puig
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/OSTENde

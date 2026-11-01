@@ -134,6 +134,8 @@ members:
     slug: null
   - name: Skywriting
     slug: null
+  - name: Pilot Episode
+    slug: pilot-episode
 - name: Alex Moore
   id: discogs:6647032
   status: current
@@ -185,16 +187,20 @@ connected:
   via:
   - Dylan Chew
   - dylan chew
-- name: NEW RUINS
-  slug: new-ruins
-  via:
-  - Alex Moore
 - name: heiße
   slug: heisse
   via:
   - Alex Moore
 - name: King's Girls
   slug: king-s-girls
+  via:
+  - Dylan Chew
+- name: NEW RUINS
+  slug: new-ruins
+  via:
+  - Alex Moore
+- name: Pilot Episode
+  slug: pilot-episode
   via:
   - Dylan Chew
 sources:

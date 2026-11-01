@@ -149,14 +149,14 @@ members:
   years: null
   also: []
 connected:
-- name: '[This is not for you.]'
-  slug: this-is-not-for-you
-  via:
-  - Ian Gillin
 - name: Summons To Yomi
   slug: summons-to-yomi
   via:
   - Avery Mallon
+- name: '[This is not for you.]'
+  slug: this-is-not-for-you
+  via:
+  - Ian Gillin
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Waller

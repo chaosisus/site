@@ -120,6 +120,8 @@ members:
     slug: respire
   - name: Quone
     slug: null
+  - name: Tower of Silence
+    slug: tower-of-silence
 - name: Blake Given
   id: discogs:5776785
   status: current
@@ -157,10 +159,6 @@ members:
   - name: Dregs
     slug: null
 connected:
-- name: Statuette
-  slug: statuette
-  via:
-  - Blake Given
 - name: Foxmoulder
   slug: foxmoulder
   via:
@@ -175,6 +173,14 @@ connected:
   - Blake Given
 - name: Respire
   slug: respire
+  via:
+  - Rohan Lilauwala
+- name: Statuette
+  slug: statuette
+  via:
+  - Blake Given
+- name: Tower of Silence
+  slug: tower-of-silence
   via:
   - Rohan Lilauwala
 sources:

@@ -105,13 +105,19 @@ members:
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Encyclopedia of American Traitors
+    slug: encyclopedia-of-american-traitors
 - name: Gus Martin
   id: null
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Encyclopedia of American Traitors
+    slug: encyclopedia-of-american-traitors
+  - name: Fields Lay Fallow
+    slug: fields-lay-fallow
 - name: Larry Martin
   id: null
   status: current
@@ -124,7 +130,16 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Encyclopedia of American Traitors
+  slug: encyclopedia-of-american-traitors
+  via:
+  - Dru Martin
+  - Gus Martin
+- name: Fields Lay Fallow
+  slug: fields-lay-fallow
+  via:
+  - Gus Martin
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/f07e09a9-df45-4d8d-ae51-ea943542904a

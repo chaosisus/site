@@ -96,7 +96,11 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Massa Nera
+  slug: massa-nera
+  via:
+  - Mark Boulanger
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/54b1fad3-403d-4a83-a3e1-194d3f51b790

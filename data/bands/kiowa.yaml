@@ -119,7 +119,15 @@ members:
     slug: clay-birds
   - name: Alyvia
     slug: alyvia
-connected: []
+connected:
+- name: Alyvia
+  slug: alyvia
+  via:
+  - Jack Von Bloeker
+- name: Clay Birds
+  slug: clay-birds
+  via:
+  - Jack Von Bloeker
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8badea0a-edfe-4302-8cf7-8e893168c56e

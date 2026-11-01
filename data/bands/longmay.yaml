@@ -134,16 +134,16 @@ members:
   years: 2025–present
   also: []
 connected:
-- name: Kuronuma
-  slug: kuronuma
-  via:
-  - Jack Heneghan
-  - Damon Dooley
 - name: Gossamer
   slug: gossamer
   via:
   - Damon Dooley
   - Jack Heneghan
+- name: Kuronuma
+  slug: kuronuma
+  via:
+  - Jack Heneghan
+  - Damon Dooley
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/09bd0b13-0acd-4e7c-be33-6a1f24f3f0b6

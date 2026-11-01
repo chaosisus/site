@@ -110,7 +110,7 @@ members:
   years: null
   also:
   - name: Children of Fall
-    slug: null
+    slug: children-of-fall
 - name: Anders Näslund
   id: null
   status: current
@@ -119,7 +119,7 @@ members:
   years: null
   also:
   - name: Children of Fall
-    slug: null
+    slug: children-of-fall
 - name: Joakim Eriksson
   id: null
   status: current
@@ -135,8 +135,14 @@ members:
   years: null
   also:
   - name: Children of Fall
-    slug: null
-connected: []
+    slug: children-of-fall
+connected:
+- name: Children of Fall
+  slug: children-of-fall
+  via:
+  - Petter Karlsson
+  - Anders Näslund
+  - Olle Hård
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1244303-Serene-7

@@ -156,13 +156,17 @@ members:
   roles: []
   years: null
   also:
-  - name: How To Beat A Dead Horse
-    slug: null
+  - name: How to Beat A Dead Horse
+    slug: how-to-beat-a-dead-horse
 connected:
 - name: Ampere
   slug: ampere
   via:
   - Stephen Pierce
+- name: How to Beat A Dead Horse
+  slug: how-to-beat-a-dead-horse
+  via:
+  - Robbie Rose
 - name: The Last Forty Seconds
   slug: the-last-forty-seconds
   via:

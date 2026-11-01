@@ -120,8 +120,8 @@ members:
   roles: []
   years: null
   also:
-  - name: Allmylifeneededwasasenseofsomeplacetogo
-    slug: null
+  - name: allmylifeneededwasasenseofsomeplacetogo.
+    slug: allmylifeneededwasasenseofsomeplacetogo
 - name: West McGuire
   id: discogs:15377934
   status: current
@@ -142,7 +142,11 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: allmylifeneededwasasenseofsomeplacetogo.
+  slug: allmylifeneededwasasenseofsomeplacetogo
+  via:
+  - Nathaniel Lue
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/f81dff6b-1db6-4dbc-8866-e2bf9a312347

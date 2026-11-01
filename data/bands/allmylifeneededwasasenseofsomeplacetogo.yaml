@@ -159,7 +159,16 @@ members:
     slug: null
   - name: Kniveschau
     slug: kniveschau
-connected: []
+connected:
+- name: Kniveschau
+  slug: kniveschau
+  via:
+  - Andrew Hart
+  - Matthew Tonner
+- name: Bearhug
+  slug: bearhug
+  via:
+  - Nathaniel Lue
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/allmylifeneededwasasenseofsomeplacetogo.

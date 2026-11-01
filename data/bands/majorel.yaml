@@ -110,6 +110,8 @@ members:
     slug: null
   - name: Lowry
     slug: null
+  - name: Biological Fathers
+    slug: biological-fathers
 - name: Christian Marchant
   id: discogs:4220352
   status: current
@@ -169,6 +171,10 @@ connected:
   - Thomas Carney
 - name: Apostles Of Eris
   slug: apostles-of-eris
+  via:
+  - Jesse
+- name: Biological Fathers
+  slug: biological-fathers
   via:
   - Jesse
 - name: Caust

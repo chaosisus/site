@@ -70,7 +70,7 @@ members:
   years: null
   also:
   - name: Love Lost But Not Forgotten
-    slug: null
+    slug: love-lost-but-not-forgotten
   - name: The Lion's Daughter
     slug: null
   - name: Bastard
@@ -88,8 +88,8 @@ members:
     slug: null
   - name: These Needles
     slug: null
-  - name: Eclipse Of Eden
-    slug: null
+  - name: Eclipse of Eden
+    slug: eclipse-of-eden
   - name: Supersonic Piss
     slug: null
 - name: Chris Davis
@@ -114,7 +114,7 @@ members:
   years: null
   also:
   - name: In Loving Memory
-    slug: null
+    slug: in-loving-memory
 - name: Tasha Parker
   id: discogs:4299282
   status: current
@@ -122,7 +122,19 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Eclipse of Eden
+  slug: eclipse-of-eden
+  via:
+  - Joe Ross
+- name: In Loving Memory
+  slug: in-loving-memory
+  via:
+  - Spencer Williams
+- name: Love Lost But Not Forgotten
+  slug: love-lost-but-not-forgotten
+  via:
+  - Scott Fogelbach
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/3326249-Rue-Morgue-5

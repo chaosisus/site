@@ -104,7 +104,7 @@ members:
   - name: Lio
     slug: null
   - name: Cienfuegos
-    slug: null
+    slug: cienfuegos
 - name: Cristian G
   id: discogs:6512131
   status: current
@@ -128,7 +128,7 @@ members:
   - name: Merhan Karimi
     slug: merhan-karimi
   - name: Cienfuegos
-    slug: null
+    slug: cienfuegos
 - name: Alexander Rivas
   id: discogs:7672683
   status: current
@@ -137,8 +137,14 @@ members:
   years: null
   also:
   - name: Cienfuegos
-    slug: null
+    slug: cienfuegos
 connected:
+- name: Cienfuegos
+  slug: cienfuegos
+  via:
+  - Felipe Castillo
+  - Francisco Ogrodnik
+  - Alexander Rivas
 - name: Merhan Karimi
   slug: merhan-karimi
   via:

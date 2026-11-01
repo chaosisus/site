@@ -55,7 +55,11 @@ members:
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Encyclopedia of American Traitors
+    slug: encyclopedia-of-american-traitors
+  - name: Spirit Assembly
+    slug: spirit-assembly
 - name: Tim Nichols
   id: null
   status: current
@@ -68,7 +72,15 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Encyclopedia of American Traitors
+  slug: encyclopedia-of-american-traitors
+  via:
+  - Gus Martin
+- name: Spirit Assembly
+  slug: spirit-assembly
+  via:
+  - Gus Martin
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Fields+Lay+Fallow

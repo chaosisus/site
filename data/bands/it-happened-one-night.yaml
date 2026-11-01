@@ -78,7 +78,15 @@ members:
     slug: youth-novel
   - name: Heavenly Blue
     slug: heavenly-blue
-connected: []
+connected:
+- name: Heavenly Blue
+  slug: heavenly-blue
+  via:
+  - Andrew Coughlin
+- name: Youth Novel
+  slug: youth-novel
+  via:
+  - Andrew Coughlin
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/d46285a1-8d38-453f-a72f-07219548007f

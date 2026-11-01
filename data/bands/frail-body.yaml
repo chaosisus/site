@@ -236,14 +236,14 @@ connected:
   slug: biological-fathers
   via:
   - Lowell Shaffer
-- name: GHOLA
-  slug: ghola
-  via:
-  - Nic Kuczynski
 - name: Crowning
   slug: crowning
   via:
   - Lowell Shaffer
+- name: GHOLA
+  slug: ghola
+  via:
+  - Nic Kuczynski
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/4de7df66-b805-4183-87af-ac38477b624a

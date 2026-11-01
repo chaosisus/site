@@ -67,7 +67,7 @@ live:
     type: youtube
     video: LsoYuw8wCII
 members:
-- name: Nicolás Puig
+- name: Nico Puig
   id: discogs:5714108
   status: current
   roles:
@@ -76,6 +76,8 @@ members:
   also:
   - name: Ostende
     slug: ostende
+  - name: Ruona Neida
+    slug: ruona-neida
   - name: antiklesis
     slug: antiklesis
 - name: Vincent Shore
@@ -87,7 +89,7 @@ members:
   - name: GOLD
     slug: null
   - name: Second Guessing
-    slug: null
+    slug: second-guessing
   - name: GGGOLDDD
     slug: null
 - name: Tunç Atalan
@@ -97,7 +99,7 @@ members:
   years: null
   also:
   - name: Second Guessing
-    slug: null
+    slug: second-guessing
 - name: Marcus Wood
   id: discogs:14132353
   status: current
@@ -105,14 +107,23 @@ members:
   years: null
   also: []
 connected:
+- name: Second Guessing
+  slug: second-guessing
+  via:
+  - Vincent Shore
+  - Tunç Atalan
 - name: antiklesis
   slug: antiklesis
   via:
-  - Nicolás Puig
+  - Nico Puig
 - name: Ostende
   slug: ostende
   via:
-  - Nicolás Puig
+  - Nico Puig
+- name: Ruona Neida
+  slug: ruona-neida
+  via:
+  - Nico Puig
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Karnabahar

@@ -63,12 +63,22 @@ members:
   years: null
   also: []
 - name: Jesse Mowery
-  id: null
+  id: discogs:2153092
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: Majorel
+    slug: majorel
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
 - name: Lucio Oquendo
   id: null
   status: current
@@ -93,10 +103,30 @@ connected:
   via:
   - Lowell Shaffer
   - Dave Cullen
+- name: Apostles Of Eris
+  slug: apostles-of-eris
+  via:
+  - Jesse Mowery
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Jesse Mowery
 - name: Frail Body
   slug: frail-body
   via:
   - Lowell Shaffer
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Jesse Mowery
+- name: Majorel
+  slug: majorel
+  via:
+  - Jesse Mowery
+- name: Our Future Is An Absolute Shadow
+  slug: our-future-is-an-absolute-shadow
+  via:
+  - Jesse Mowery
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Biological+Fathers

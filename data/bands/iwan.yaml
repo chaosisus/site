@@ -75,6 +75,8 @@ members:
   also:
   - name: Crowning
     slug: crowning
+  - name: GHOLA
+    slug: ghola
 - name: Franky Reyes
   id: null
   status: current
@@ -84,14 +86,18 @@ members:
   - name: Bloom Dream
     slug: bloom-dream
 connected:
-- name: Crowning
-  slug: crowning
-  via:
-  - Justin Orr
 - name: Bloom Dream
   slug: bloom-dream
   via:
   - Franky Reyes
+- name: Crowning
+  slug: crowning
+  via:
+  - Justin Orr
+- name: GHOLA
+  slug: ghola
+  via:
+  - Justin Orr
 sources:
 - label: Bandcamp
   url: https://iwan.bandcamp.com

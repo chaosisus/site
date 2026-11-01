@@ -60,12 +60,18 @@ members:
   years: null
   also: []
 - name: Dylan Chew
-  id: null
+  id: discogs:4744441
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: bluebird
+    slug: bluebird
+  - name: FRAIL HANDS
+    slug: frail-hands
+  - name: King's Girls
+    slug: king-s-girls
 - name: Calvin Monaghan
   id: null
   status: current
@@ -80,7 +86,19 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: bluebird
+  slug: bluebird
+  via:
+  - Dylan Chew
+- name: FRAIL HANDS
+  slug: frail-hands
+  via:
+  - Dylan Chew
+- name: King's Girls
+  slug: king-s-girls
+  via:
+  - Dylan Chew
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Pilot+Episode

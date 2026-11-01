@@ -73,7 +73,13 @@ members:
   also:
   - name: The Chase, The Hunt, The Kill
     slug: null
-connected: []
+  - name: Echo, Echo, Landscape!
+    slug: echo-echo-landscape
+connected:
+- name: Echo, Echo, Landscape!
+  slug: echo-echo-landscape
+  via:
+  - Jon Danielsson
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8181db40-4cc9-4321-9bda-3ea056cd818a

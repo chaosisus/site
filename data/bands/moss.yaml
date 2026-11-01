@@ -10,22 +10,17 @@ country_code: GB
 city: Glasgow
 region: Scotland
 geo: null
-formed: 2001
-formed_basis: source
-ended: 2015
+formed: 2024
+formed_basis: editor
+ended: 2026
 status: inactive
-status_basis: source
+status_basis: editor
 periods:
-- - 2001
-  - 2015
+- - 2024
+  - 2026
 description: null
 description_source: null
-photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/97df2d5cc559434930ebebd7534f963e.jpg
-  width: 710
-  height: 566
-  page: https://www.last.fm/music/Moss/+images/97df2d5cc559434930ebebd7534f963e
-  credit: Last.fm
+photo: null
 links:
 - label: bandcamp
   url: https://mossglasgow.bandcamp.com

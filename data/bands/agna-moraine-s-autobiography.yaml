@@ -111,23 +111,23 @@ releases:
     width: 599
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=2Ni0BWyZKCE
+    url: https://www.youtube.com/watch?v=O_BpdwACA3U
     platform: youtube
     embed:
       type: youtube
-      video: 2Ni0BWyZKCE
+      video: O_BpdwACA3U
     tracks:
-    - title: Agna Moraine – Harvest of breathe
+    - title: Agna Moraine – Harvest of breath
       start: 0
     - title: Agna Moraine – Uncharted waters
-      start: 95
+      start: 92
     - title: Agna Moraine – Choking in the rain
-      start: 280
+      start: 278
     - title: Rentamerica – A child dies
-      start: 368
+      start: 367
     - title: Rentamerica – Border control
       start: 493
-    - title: Rentamerica – Years
+    - title: Rentamerica – 19 years
       start: 609
   source: https://www.discogs.com/master/608770-Agna-Moraines-Autobiography-Rentamerica-This-Is-Love
   with_links:
@@ -196,6 +196,8 @@ members:
     slug: null
   - name: My Own Pine Box
     slug: null
+  - name: bev.clone
+    slug: bev-clone
 - name: Adam Kuthe
   id: discogs:2694662
   status: current
@@ -230,7 +232,14 @@ members:
     slug: null
   - name: My Own Pine Box
     slug: null
+  - name: bev.clone
+    slug: bev-clone
 connected:
+- name: bev.clone
+  slug: bev-clone
+  via:
+  - Karl Ericson
+  - Benjamin Padget
 - name: Constatine Sankathi
   slug: constatine-sankathi
   via:

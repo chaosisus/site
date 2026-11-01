@@ -116,7 +116,13 @@ members:
     slug: null
   - name: Gallows (Fin)
     slug: null
-connected: []
+  - name: Letterbombs
+    slug: letterbombs
+connected:
+- name: Letterbombs
+  slug: letterbombs
+  via:
+  - Juuso Suomela
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Claire+Voyanc%C3%A9

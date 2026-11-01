@@ -116,8 +116,8 @@ members:
     slug: null
   - name: Wreaking Joy
     slug: null
-  - name: Allmylifeneededwasasenseofsomeplacetogo
-    slug: null
+  - name: allmylifeneededwasasenseofsomeplacetogo.
+    slug: allmylifeneededwasasenseofsomeplacetogo
 - name: Andrew Hart
   id: discogs:12158971
   status: current
@@ -128,8 +128,8 @@ members:
   also:
   - name: Knives Chau Fan Club
     slug: null
-  - name: Allmylifeneededwasasenseofsomeplacetogo
-    slug: null
+  - name: allmylifeneededwasasenseofsomeplacetogo.
+    slug: allmylifeneededwasasenseofsomeplacetogo
 - name: Rohan Keir
   id: discogs:15018472
   status: current
@@ -137,6 +137,11 @@ members:
   years: null
   also: []
 connected:
+- name: allmylifeneededwasasenseofsomeplacetogo.
+  slug: allmylifeneededwasasenseofsomeplacetogo
+  via:
+  - Matthew Tonner
+  - Andrew Hart
 - name: igetbulliedbytheghostinmyattic
   slug: igetbulliedbytheghostinmyattic
   via:

@@ -93,7 +93,15 @@ members:
     slug: null
   - name: Big Time Sniper
     slug: null
-connected: []
+connected:
+- name: Clavel
+  slug: clavel
+  via:
+  - Rosa Delgado
+- name: For Your Health
+  slug: for-your-health
+  via:
+  - Rosa Delgado
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/6b10d7c1-5174-4305-8ec6-52fef3ad0c3e

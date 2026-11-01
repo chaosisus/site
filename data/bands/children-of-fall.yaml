@@ -199,7 +199,13 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Serene
+  slug: serene
+  via:
+  - Olle Hård
+  - Petter Karlsson
+  - Anders Näslund
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/6eef76dc-5215-433b-bb29-a07121637602

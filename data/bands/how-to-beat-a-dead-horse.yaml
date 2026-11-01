@@ -109,7 +109,11 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Montcalm
+  slug: montcalm
+  via:
+  - Robbie Rose
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/How+to+Beat+a+Dead+Horse

@@ -61,8 +61,12 @@ members:
   years: null
   also:
   - name: Second Guessing
-    slug: null
-connected: []
+    slug: second-guessing
+connected:
+- name: Second Guessing
+  slug: second-guessing
+  via:
+  - Rutger van Aken
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/I+am+sorry+(for+the+decline+of+civilisation)

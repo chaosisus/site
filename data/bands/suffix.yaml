@@ -126,6 +126,8 @@ members:
     slug: inosuke
   - name: Lautrec
     slug: null
+  - name: GHOLA
+    slug: ghola
 - name: Reese Dueringer
   id: discogs:8258319
   status: current
@@ -135,6 +137,10 @@ members:
   - name: Coping
     slug: null
 connected:
+- name: GHOLA
+  slug: ghola
+  via:
+  - Erik Anderson
 - name: inosuke
   slug: inosuke
   via:

@@ -81,10 +81,14 @@ members:
   - name: Ephemera
     slug: ephemera
   - name: Heart On My Sleeve
-    slug: null
+    slug: heart-on-my-sleeve
 connected:
 - name: Ephemera
   slug: ephemera
+  via:
+  - Gabriel Bergman Lahovary
+- name: Heart On My Sleeve
+  slug: heart-on-my-sleeve
   via:
   - Gabriel Bergman Lahovary
 sources:

@@ -410,6 +410,11 @@ connected:
   via:
   - Pierre Goubard
   - Antoine Grezel
+- name: Soar
+  slug: soar
+  via:
+  - bastien jouvin
+  - Bastien Jouvin
 - name: Carther Matha
   slug: carther-matha
   via:
@@ -422,10 +427,6 @@ connected:
   slug: season
   via:
   - Pierre Goubard
-- name: Soar
-  slug: soar
-  via:
-  - bastien jouvin
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/628612d6-c622-4af8-977b-4c03ac883dcc

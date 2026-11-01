@@ -68,19 +68,23 @@ members:
   years: null
   also: []
 - name: Aeryn Santillan
-  id: null
+  id: person:aeryn-jade-santillan
   status: current
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Massa Nera
+    slug: massa-nera
 - name: Nina Palumbo
-  id: null
+  id: person:nina-palumbo
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Indisposed
+    slug: indisposed
 - name: Edie Quinn
   id: person:edie-quinn
   status: current
@@ -115,10 +119,18 @@ connected:
   slug: deracine
   via:
   - Edie Quinn
+- name: Indisposed
+  slug: indisposed
+  via:
+  - Nina Palumbo
 - name: It's All Quiet Here
   slug: it-s-all-quiet-here
   via:
   - Edie Quinn
+- name: Massa Nera
+  slug: massa-nera
+  via:
+  - Aeryn Santillan
 - name: Metastatic
   slug: metastatic
   via:

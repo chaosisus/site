@@ -103,7 +103,7 @@ members:
   - name: Supersonic Piss
     slug: null
   - name: Rue Morgue
-    slug: null
+    slug: rue-morgue
 - name: Rusty Steele
   id: discogs:4299205
   status: current
@@ -150,6 +150,10 @@ connected:
   slug: in-loving-memory
   via:
   - Tanner Olson
+- name: Rue Morgue
+  slug: rue-morgue
+  via:
+  - Joe Ross
 - name: The Spirit of Versailles
   slug: the-spirit-of-versailles
   via:

@@ -227,8 +227,8 @@ members:
     slug: null
   - name: Big Time Sniper
     slug: null
-  - name: Flowersforpersephone
-    slug: null
+  - name: flowersforpersephone
+    slug: flowersforpersephone
 - name: Nicholas Marzluf
   id: discogs:4888447
   status: current
@@ -283,6 +283,10 @@ members:
 connected:
 - name: Clavel
   slug: clavel
+  via:
+  - Rosa Delgado
+- name: flowersforpersephone
+  slug: flowersforpersephone
   via:
   - Rosa Delgado
 - name: Senza

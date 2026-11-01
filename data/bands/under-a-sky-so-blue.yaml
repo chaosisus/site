@@ -155,14 +155,14 @@ members:
   years: null
   also: []
 connected:
-- name: Nakusa
-  slug: nakusa
-  via:
-  - Joseph Turner
 - name: hokkyokusaiken
   slug: hokkyokusaiken
   via:
   - Oliver Vitale
+- name: Nakusa
+  slug: nakusa
+  via:
+  - Joseph Turner
 - name: Thesamedeepwaterasyou
   slug: thesamedeepwaterasyou
   via:

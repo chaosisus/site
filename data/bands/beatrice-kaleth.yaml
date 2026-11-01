@@ -62,33 +62,149 @@ releases:
       type: bandcamp
       album: 2357656195
   source: https://maresnegros.bandcamp.com/album/split
-live: []
+- title: Subsidiando el ocaso
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4182380085_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://beatricekaleth.bandcamp.com/album/subsidiando-el-ocaso
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 376147936
+  source: https://beatricekaleth.bandcamp.com/album/subsidiando-el-ocaso
+  with_links: []
+live:
+- title: Beatrice Kaleth & Revolte Gira 2013
+  url: https://www.youtube.com/watch?v=mFYSSyVY3lQ
+  channel: yura901
+  kind: full_set
+  year: 2015
+  seconds: 3053
+  views: 387
+  embed:
+    type: youtube
+    video: mFYSSyVY3lQ
+- title: Beatrice Kaleth @ Melonio
+  url: https://www.youtube.com/watch?v=4Om3EO_ST9Q
+  channel: pablofadu1
+  kind: full_set
+  year: 2013
+  seconds: 967
+  views: 243
+  embed:
+    type: youtube
+    video: 4Om3EO_ST9Q
+- title: Beatrice Kaleth - Subsidiando el ocaso - 13/4/2014 - Tortuguitas
+  url: https://www.youtube.com/watch?v=lao-X-Y98JM
+  channel: yura901
+  kind: live_song
+  year: 2014
+  seconds: 89
+  views: 172
+  embed:
+    type: youtube
+    video: lao-X-Y98JM
+- title: Beatrice Kaleth 27/04/2013
+  url: https://www.youtube.com/watch?v=uVQWDsRJS_s
+  channel: Lospies Enlatierra
+  kind: live_song
+  year: 2013
+  seconds: 101
+  views: 338
+  embed:
+    type: youtube
+    video: uVQWDsRJS_s
+- title: Beatrice Kaleth @ Noches de Fauna Lunar 25/04/2014
+  url: https://www.youtube.com/watch?v=lbYTQ_9Yw8Y
+  channel: Fauna TV
+  kind: live_song
+  year: 2014
+  seconds: 165
+  views: 39
+  embed:
+    type: youtube
+    video: lbYTQ_9Yw8Y
+- title: Beatrice Kaleth @ Noches de Fauna Lunar 25/04/2014
+  url: https://www.youtube.com/watch?v=kNmkdQRGWvw
+  channel: Fauna TV
+  kind: live_song
+  year: 2014
+  seconds: 168
+  views: 71
+  embed:
+    type: youtube
+    video: kNmkdQRGWvw
+- title: Beatrice Kaleth en F.Varela 2
+  url: https://www.youtube.com/watch?v=8FJ8R2o3qE4
+  channel: Lospies Enlatierra
+  kind: live_song
+  year: 2013
+  seconds: 67
+  views: 83
+  embed:
+    type: youtube
+    video: 8FJ8R2o3qE4
+- title: Beatrice Kaleth - Raices / XX Constitv
+  url: https://www.youtube.com/watch?v=pwkpJE4AIDQ
+  channel: yura901
+  kind: live_song
+  year: 2013
+  seconds: 222
+  views: 97
+  embed:
+    type: youtube
+    video: pwkpJE4AIDQ
 members:
-- name: Diego
+- name: Diego Garay
   id: null
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: Ostende
+    slug: ostende
 - name: Facundo
   id: null
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: Escupen Serpientes
+    slug: null
+  - name: Taia
+    slug: null
 - name: Emanuel
   id: null
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: Mvrallas
+    slug: null
 - name: Lucas
   id: null
   status: former
   roles: []
   years: null
-  also: []
-connected: []
+  also:
+  - name: Desphogve
+    slug: desphogve
+  - name: Les Hommes Sans Visage
+    slug: null
+connected:
+- name: Desphogve
+  slug: desphogve
+  via:
+  - Lucas
+- name: Ostende
+  slug: ostende
+  via:
+  - Diego Garay
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Beatrice+Kaleth

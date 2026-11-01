@@ -165,14 +165,20 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: Baudelaire
+    slug: baudelaire
 - name: Francisco Ogrodnik
   id: null
   status: current
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Baudelaire
+    slug: baudelaire
+  - name: Merhan Karimi
+    slug: merhan-karimi
 - name: Cristián Lora
   id: null
   status: current
@@ -187,8 +193,20 @@ members:
   roles:
   - bass
   years: null
-  also: []
-connected: []
+  also:
+  - name: Baudelaire
+    slug: baudelaire
+connected:
+- name: Baudelaire
+  slug: baudelaire
+  via:
+  - Felipe Castillo
+  - Francisco Ogrodnik
+  - Alexander Rivas
+- name: Merhan Karimi
+  slug: merhan-karimi
+  via:
+  - Francisco Ogrodnik
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/7672682-Cienfuegos-6

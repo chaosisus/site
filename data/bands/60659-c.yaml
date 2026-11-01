@@ -86,10 +86,6 @@ members:
   - name: I'm Dead To Me
     slug: null
 connected:
-- name: .gif from god
-  slug: gif-from-god
-  via:
-  - Christopher Morgan
 - name: Caust
   slug: caust
   via:
@@ -98,6 +94,10 @@ connected:
   slug: gas-up-yr-hearse
   via:
   - Thomas Carney
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - Christopher Morgan
 - name: GOTHLIGHT
   slug: gothlight
   via:

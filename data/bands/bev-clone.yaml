@@ -126,7 +126,12 @@ members:
   also:
   - name: The Sea, The Sea
     slug: null
-connected: []
+connected:
+- name: Agna Moraine's Autobiography
+  slug: agna-moraine-s-autobiography
+  via:
+  - Karl Ericson
+  - Benjamin Padget
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/920991-Bev-Clone

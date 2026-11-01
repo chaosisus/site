@@ -100,12 +100,12 @@ members:
   - name: For Her I Can Be A Hero
     slug: null
 connected:
-- name: SWEETHEARTS
-  slug: sweethearts
-  via:
-  - Colin Campbell
 - name: Age Sixteen
   slug: age-sixteen
+  via:
+  - Colin Campbell
+- name: SWEETHEARTS
+  slug: sweethearts
   via:
   - Colin Campbell
 sources:

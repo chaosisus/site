@@ -255,14 +255,16 @@ live:
     video: Jtk1NRSsr0I
 members:
 - name: Aeryn Jade Santillan
-  id: null
+  id: person:aeryn-jade-santillan
   status: former
   roles:
   - bass
   - synthesizer
   - vocals
   years: null
-  also: []
+  also:
+  - name: '...and no one knew'
+    slug: and-no-one-knew
 - name: Allen Núñez
   id: null
   status: current
@@ -290,7 +292,9 @@ members:
   - keyboards
   - vocals
   years: null
-  also: []
+  also:
+  - name: Our Wits
+    slug: our-wits
 - name: Dave Moncada
   id: null
   status: former
@@ -335,6 +339,14 @@ connected:
   via:
   - Allen Núñez
   - Allen Nunez
+- name: '...and no one knew'
+  slug: and-no-one-knew
+  via:
+  - Aeryn Jade Santillan
+- name: Our Wits
+  slug: our-wits
+  via:
+  - Mark Boulanger
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Massa+Nera

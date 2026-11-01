@@ -78,7 +78,7 @@ members:
   years: null
   also:
   - name: We Were Skeletons
-    slug: null
+    slug: we-were-skeletons
 - name: Josh Watson
   id: discogs:8452443
   status: current
@@ -95,8 +95,13 @@ members:
   years: null
   also:
   - name: We Were Skeletons
-    slug: null
-connected: []
+    slug: we-were-skeletons
+connected:
+- name: We Were Skeletons
+  slug: we-were-skeletons
+  via:
+  - Justin Pallas
+  - Matt Nissley
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/chalmers

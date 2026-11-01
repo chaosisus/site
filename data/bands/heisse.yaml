@@ -112,12 +112,12 @@ members:
   - name: heavenscoldhands
     slug: null
 connected:
-- name: NEW RUINS
-  slug: new-ruins
-  via:
-  - Alex Moore
 - name: FRAIL HANDS
   slug: frail-hands
+  via:
+  - Alex Moore
+- name: NEW RUINS
+  slug: new-ruins
   via:
   - Alex Moore
 sources:

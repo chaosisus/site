@@ -298,17 +298,21 @@ members:
   years: null
   also: []
 - name: Tommaso Rey
-  id: null
+  id: discogs:5149654
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: '[''selvə]'
+    slug: selv
 - name: Alessandro Andriolo
-  id: null
+  id: discogs:5149645
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: '[''selvə]'
+    slug: selv
 - name: Luca Danieli
   id: discogs:4222327
   status: current
@@ -327,7 +331,12 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: '[''selvə]'
+  slug: selv
+  via:
+  - Tommaso Rey
+  - Alessandro Andriolo
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/7694a384-27ae-45f1-863a-d223b3b73ac2

@@ -168,7 +168,7 @@ members:
   - name: Youth Novel
     slug: youth-novel
   - name: It Happened One Night
-    slug: null
+    slug: it-happened-one-night
 - name: Juno Parsons
   id: discogs:14446100
   status: current
@@ -184,6 +184,10 @@ connected:
   - Jon Riley
   - Andrew Coughlin
   - Maya Chun
+- name: It Happened One Night
+  slug: it-happened-one-night
+  via:
+  - Andrew Coughlin
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/13383231-Heavenly-Blue-2

@@ -208,10 +208,6 @@ members:
   - name: Back When
     slug: null
 connected:
-- name: Edict of Milan
-  slug: edict-of-milan
-  via:
-  - Dan Nissen
 - name: The Spirit of Versailles
   slug: the-spirit-of-versailles
   via:
@@ -221,6 +217,10 @@ connected:
   slug: eclipse-of-eden
   via:
   - Tanner Olson
+- name: Edict of Milan
+  slug: edict-of-milan
+  via:
+  - Dan Nissen
 - name: In Loving Memory
   slug: in-loving-memory
   via:

@@ -76,14 +76,14 @@ members:
   years: null
   also: []
 connected:
-- name: Someplace to Hide
-  slug: someplace-to-hide
-  via:
-  - James Hammontree
 - name: Steeples
   slug: steeples
   via:
   - Alex Barnard
+  - James Hammontree
+- name: Someplace to Hide
+  slug: someplace-to-hide
+  via:
   - James Hammontree
 sources:
 - label: Bandcamp

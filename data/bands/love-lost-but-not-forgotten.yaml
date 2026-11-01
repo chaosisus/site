@@ -169,7 +169,7 @@ members:
   - name: The Lion's Daughter
     slug: null
   - name: Rue Morgue
-    slug: null
+    slug: rue-morgue
   - name: Bastard
     slug: null
 - name: Jason Emerick
@@ -212,7 +212,11 @@ members:
   - guitar
   years: 2000–2001
   also: []
-connected: []
+connected:
+- name: Rue Morgue
+  slug: rue-morgue
+  via:
+  - Scott Fogelbach
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/07e14618-6f01-422e-a3ab-26a98cd12fc0

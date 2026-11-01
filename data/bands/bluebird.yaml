@@ -59,7 +59,7 @@ members:
   years: null
   also: []
 - name: Dylan Chew
-  id: null
+  id: discogs:4744441
   status: current
   roles:
   - bass
@@ -69,6 +69,8 @@ members:
     slug: frail-hands
   - name: King's Girls
     slug: king-s-girls
+  - name: Pilot Episode
+    slug: pilot-episode
 - name: Zach Taheri
   id: null
   status: current
@@ -87,6 +89,10 @@ connected:
   via:
   - Dylan Chew
   - dylan chew
+- name: Pilot Episode
+  slug: pilot-episode
+  via:
+  - Dylan Chew
 sources:
 - label: Bandcamp
   url: https://bluebirdhfx.bandcamp.com

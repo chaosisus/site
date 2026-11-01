@@ -83,19 +83,37 @@ members:
   roles: []
   years: null
   also: []
-- name: Nico
-  id: null
+- name: Nico Puig
+  id: discogs:5714108
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Ostende
+    slug: ostende
+  - name: antiklesis
+    slug: antiklesis
+  - name: Karnabahar
+    slug: karnabahar
 - name: Vadim
   id: null
   status: current
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: antiklesis
+  slug: antiklesis
+  via:
+  - Nico Puig
+- name: Karnabahar
+  slug: karnabahar
+  via:
+  - Nico Puig
+- name: Ostende
+  slug: ostende
+  via:
+  - Nico Puig
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Ruona+Neida

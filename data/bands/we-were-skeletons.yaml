@@ -228,7 +228,12 @@ members:
   also:
   - name: Chalmers
     slug: chalmers
-connected: []
+connected:
+- name: Chalmers
+  slug: chalmers
+  via:
+  - Matt Nissley
+  - Justin Pallas
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/43615171-afdd-45da-b886-3a6793a0cfc0

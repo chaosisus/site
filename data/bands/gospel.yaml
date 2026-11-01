@@ -170,8 +170,8 @@ members:
     slug: null
   - name: I Am The Resurrection
     slug: null
-  - name: Knives And Greenwater
-    slug: null
+  - name: Knives and Greenwater
+    slug: knives-and-greenwater
 - name: Sean Edward Miller
   id: discogs:1484695
   status: current
@@ -210,6 +210,10 @@ connected:
   via:
   - Sean Edward Miller
   - Vincent Walter Roseboom
+- name: Knives and Greenwater
+  slug: knives-and-greenwater
+  via:
+  - Adam Edward Dooling
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/1de8f38b-ed8a-4c33-a921-3cdb9fa777a7

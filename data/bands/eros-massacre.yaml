@@ -166,14 +166,14 @@ members:
   - name: Crossed
     slug: crossed
 connected:
-- name: Desidia
-  slug: desidia
-  via:
-  - Lois Anta
 - name: Crossed
   slug: crossed
   via:
   - Miguel Pardo
+- name: Desidia
+  slug: desidia
+  via:
+  - Lois Anta
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Eros+%252B+Massacre

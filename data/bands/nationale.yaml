@@ -97,7 +97,7 @@ members:
   - name: Fighter Hayabusa
     slug: null
   - name: King Slender
-    slug: null
+    slug: king-slender
 - name: Daniel Shroyer
   id: discogs:3504635
   status: current
@@ -140,6 +140,10 @@ members:
 connected:
 - name: Five Stars For Failure
   slug: five-stars-for-failure
+  via:
+  - Matthew Reilly
+- name: King Slender
+  slug: king-slender
   via:
   - Matthew Reilly
 - name: Life Is A Fight

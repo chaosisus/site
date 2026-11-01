@@ -67,14 +67,20 @@ members:
   - bass
   years: null
   also: []
-- name: Luca
+- name: Lucas
   id: null
   status: former
   roles:
   - vocals
   years: null
-  also: []
-connected: []
+  also:
+  - name: Beatrice Kaleth
+    slug: beatrice-kaleth
+connected:
+- name: Beatrice Kaleth
+  slug: beatrice-kaleth
+  via:
+  - Lucas
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Desphogve
