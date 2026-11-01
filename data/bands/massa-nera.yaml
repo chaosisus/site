@@ -256,7 +256,7 @@ live:
 members:
 - name: Aeryn Jade Santillan
   id: null
-  status: current
+  status: former
   roles:
   - bass
   - synthesizer
@@ -320,6 +320,13 @@ members:
   roles:
   - vocals
   - piano
+  years: null
+  also: []
+- name: Taimir Gore
+  id: null
+  status: current
+  roles:
+  - bass
   years: null
   also: []
 connected:

@@ -17,11 +17,13 @@ geo:
   lon: -73.9496
 formed: 2018
 formed_basis: first_release
-ended: null
-status: active
-status_basis: last_release
-status_note: 'latest record: thanks a million (2022)'
-periods: null
+ended: 2023
+status: inactive
+status_basis: source
+status_note: null
+periods:
+- - 2018
+  - 2023
 description: Post-hardcore band from New York.
 description_source:
   label: Last.fm

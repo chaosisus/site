@@ -16,12 +16,10 @@ geo:
   lon: -117.1647
 formed: 2013
 formed_basis: source
-ended: 2016
-status: inactive
+ended: null
+status: active
 status_basis: source
-periods:
-- - 2013
-  - 2016
+periods: null
 description: Flowers Taped To Pens is a noisey screamo band playing and recording songs in a garage in San Diego, started in 2013. FTTP plays a lo-fi brand of Screamo with a prominent emo sound in terms of instrumentals that ranges from dreamy to chaotic, with clean vocals to strained screams and high pitched shrieks.
 description_source:
   label: Last.fm
@@ -231,3 +229,4 @@ sources:
   url: https://www.discogs.com/artist/4059376-Flowers-Taped-To-Pens
 - label: Bandcamp
   url: https://flowerstapedtopens.bandcamp.com
+status_note: null

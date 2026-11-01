@@ -15,9 +15,9 @@ geo: null
 formed: 2017
 formed_basis: first_release
 ended: null
-status: inactive
-status_basis: last_release
-status_note: 'latest record: Split (2018)'
+status: active
+status_basis: source
+status_note: Active again since 2025
 periods: null
 description: emoviolence band from Singapore
 description_source:
@@ -79,18 +79,40 @@ releases:
 live: []
 members:
 - name: Seelan Palay
-  id: discogs:8714053
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mimi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tim
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dylan
+  id: null
   status: current
   roles:
   - guitar
   years: null
-  also:
-  - name: Fallen World
-    slug: null
-  - name: Yogyakarta
-    slug: null
-  - name: Ila Mitra
-    slug: null
+  also: []
+- name: Hadhri
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

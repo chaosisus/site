@@ -14,12 +14,14 @@ region: null
 geo:
   lat: 51.4552
   lon: -2.5966
-formed: 2023
-formed_basis: first_release
+formed: 2022
+formed_basis: editor
 ended: null
 status: active
 status_basis: source
-periods: null
+periods:
+- - 2022
+  - null
 description: UK Screamo/Hardcore
 description_source:
   label: MusicBrainz
@@ -67,6 +69,22 @@ releases:
       album: 960174474
       track: 4047638359
   source: https://cainhurstswv.bandcamp.com/album/a-sacrifice
+  with_links: []
+- title: The Final Steps of Faith
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2378610058_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cainhurstswv.bandcamp.com/album/the-final-steps-of-faith
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 216462370
+  source: https://cainhurstswv.bandcamp.com/album/the-final-steps-of-faith
   with_links: []
 live:
 - title: '[EYES OF MALICE] CAINHURST - 25TH MARCH 2023'

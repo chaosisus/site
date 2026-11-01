@@ -68,7 +68,13 @@ releases:
   source: https://lesfleurs.bandcamp.com/album/orquidea
   with_links: []
 live: []
-members: []
+members:
+- name: Oliver Lopez
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

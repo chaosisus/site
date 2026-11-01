@@ -68,27 +68,7 @@ releases:
       track: 992967998
   source: https://musicisreallydumb.bandcamp.com/album/world-of-harm-2
   with_links: []
-live:
-- title: Blue Noise - Prime Time Blues (live session)
-  url: https://www.youtube.com/watch?v=KHHAZNf3buE
-  channel: Blue Noise
-  kind: live_song
-  year: 2023
-  seconds: 210
-  views: 981
-  embed:
-    type: youtube
-    video: KHHAZNf3buE
-- title: Blue Noise - Gemiler Giresune (live session)
-  url: https://www.youtube.com/watch?v=XMIdAlegh5o
-  channel: Blue Noise
-  kind: live_song
-  year: 2023
-  seconds: 179
-  views: 741
-  embed:
-    type: youtube
-    video: XMIdAlegh5o
+live: []
 members: []
 connected: []
 sources:

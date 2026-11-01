@@ -308,13 +308,20 @@ members:
   also: []
 - name: Gabriel Mendoza
   id: null
-  status: current
+  status: former
   roles:
   - drums
   years: null
   also:
   - name: Le·Mat
     slug: le-mat
+- name: Matías Acuña
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected:
 - name: Le·Mat
   slug: le-mat

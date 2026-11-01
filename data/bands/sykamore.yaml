@@ -12,8 +12,8 @@ region: Ohio
 geo:
   lat: 39.9612
   lon: -82.9988
-formed: 2026
-formed_basis: first_release
+formed: 2025
+formed_basis: source
 ended: null
 status: active
 status_basis: source
@@ -32,6 +32,21 @@ links:
 - label: bandcamp
   url: https://sykamore.bandcamp.com
 releases:
+- title: Demo '25
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2828196243_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tciithrecords.bandcamp.com/album/demo-25
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2196516037
+  source: https://tciithrecords.bandcamp.com/album/demo-25
 - title: Split
   type: split
   year: 2026
@@ -101,7 +116,7 @@ members:
   also: []
 - name: Kenny
   id: null
-  status: current
+  status: former
   roles:
   - drums
   years: null
@@ -112,6 +127,13 @@ members:
   roles:
   - bass
   - vocals
+  years: null
+  also: []
+- name: Nolan Evan’s
+  id: null
+  status: current
+  roles:
+  - drums
   years: null
   also: []
 connected: []
