@@ -1,0 +1,169 @@
+name: Merel
+slug: merel
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: null
+region: New Jersey
+geo: null
+formed: 1991
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Merel (1994)'
+periods: null
+description: Featuring a rhythm section who went on to help form New Jersey's brilliant Rye Coalition, Merel played chaotic, abrasive, and quite loud experimental hardcore that separated itself from the norm with its unlikely musical creativity. Fierce vocals lead the way, and they are actually relatively understandable while still being quite aggressively screamed. The band toys with both straight-ahead hardcore and a much more explosive style comparable to a completely untamed Rye Coalition.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Merel/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3a658527ce819b4fd846d0c98e57fd83.jpg
+  width: 599
+  height: 393
+  page: https://www.last.fm/music/Merel
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/262396
+releases:
+- title: The Castle & Pies Demo
+  type: ep
+  year: 1991
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/dTT0QU2h7i8/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=dTT0QU2h7i8
+    platform: youtube
+    embed:
+      type: youtube
+      video: dTT0QU2h7i8
+    tracks:
+    - title: Troops
+      start: 0
+    - title: Vigil
+      start: 180
+    - title: Under the Gun
+      start: 309
+    - title: Bring to Pass
+      start: 395
+    - title: The Give and Take
+      start: 529
+    - title: Fountain Wishing
+      start: 665
+    - title: The Give and the Take
+      start: 824
+    - title: Play Dead
+      start: 958
+  source: https://www.youtube.com/watch?v=dTT0QU2h7i8
+  with_links: []
+- title: Split
+  type: split
+  year: 1992
+  with:
+  - ICONOCLAST
+  - Old Glory Records (1992) [US hardcore
+  - 90s emo]
+  cover:
+    url: https://i.ytimg.com/vi/G7sdeGirnv8/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=G7sdeGirnv8
+    platform: youtube
+    embed:
+      type: youtube
+      video: G7sdeGirnv8
+  source: https://www.youtube.com/watch?v=G7sdeGirnv8
+  with_links:
+  - name: ICONOCLAST
+    slug: iconoclast
+  - name: Old Glory Records (1992) [US hardcore
+    slug: null
+  - name: 90s emo]
+    slug: null
+- title: Merel
+  type: lp
+  year: 1994
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/b299f87d-4c5c-4f0b-856f-46ed9ed3b644/20655254004-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=2vYGqUBE2XQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2vYGqUBE2XQ
+  source: https://musicbrainz.org/release-group/0533631d-3d0c-30f3-ad6b-373a4a59d739
+  with_links: []
+live:
+- title: Merel - Live at the Grand Victory, 2013
+  url: https://www.youtube.com/watch?v=6tbYw8PKJIQ
+  channel: Dan Rumain
+  kind: full_set
+  year: 2013
+  seconds: 1534
+  views: 2515
+  embed:
+    type: youtube
+    video: 6tbYw8PKJIQ
+members:
+- name: David Leto
+  id: discogs:1353710
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Rye Coalition
+    slug: null
+  - name: Cold Fur
+    slug: null
+- name: Gregg Leto
+  id: discogs:1353855
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Rye Coalition
+    slug: null
+- name: Mike Solski
+  id: discogs:3618498
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jon Ariz
+  id: discogs:3618499
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jose Juan Ruiz
+  id: discogs:3618500
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/618e277a-1d3d-4a7a-959b-cc9c0dd72e10
+- label: Last.fm
+  url: https://www.last.fm/music/Merel
+- label: Discogs
+  url: https://www.discogs.com/artist/262396-Merel

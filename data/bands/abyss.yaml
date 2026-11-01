@@ -1,0 +1,143 @@
+name: Abyss
+slug: abyss
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Rastede
+region: null
+geo: null
+formed: 1993
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1995)'
+periods: null
+description: Emo-hardcore band from Rastede, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/192687-Abyss-6
+photo:
+  url: https://i.discogs.com/ZOWp68x1uDYftaPcvbV6CPICoMfng54IFY20efCQ1MU/rs:fit/g:sm/q:90/h:415/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5MjY4/Ny0xNzE0MDU0NTgy/LTgzNDQucG5n.jpeg
+  width: 600
+  height: 415
+  page: https://www.discogs.com/artist/192687-Abyss-6
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/192687-Abyss-6
+releases:
+- title: Abyss
+  type: ep
+  year: 1993
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/r1prkPzxCXY/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=r1prkPzxCXY
+    platform: youtube
+    embed:
+      type: youtube
+      video: r1prkPzxCXY
+    tracks:
+    - title: In The End
+      start: 0
+      side: A
+    - title: Not
+      start: 140
+      side: A
+    - title: How
+      start: 305
+      side: B
+    - title: Confession
+      start: 454
+      side: B
+  source: https://www.youtube.com/watch?v=r1prkPzxCXY
+  with_links: []
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Iconoclast
+  cover:
+    url: https://i.ytimg.com/vi/m0JWCeYKWHU/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=m0JWCeYKWHU
+    platform: youtube
+    embed:
+      type: youtube
+      video: m0JWCeYKWHU
+    tracks:
+    - title: Iconoclast – He Do The Police In Different Voices
+      start: 0
+    - title: Iconoclast – Tales Of Vicious Rabbit
+      start: 152
+    - title: Iconoclast – Ernie (White Noise)
+      start: 277
+    - title: Abyss – Untitled 1
+      start: 567
+    - title: Abyss – Untitled 2
+      start: 779
+    - title: Abyss – Untitled 3
+      start: 908
+    - title: Abyss – Untitled 4
+      start: 1083
+  source: https://www.youtube.com/watch?v=m0JWCeYKWHU
+  with_links:
+  - name: Iconoclast
+    slug: iconoclast
+live: []
+members:
+- name: Willi Wahnbeck
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ralf Kerncke
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Maurice Grassau
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Niklas Hinsch
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sven von Thülen
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jörg
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/192687-Abyss-6

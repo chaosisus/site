@@ -143,7 +143,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Jovem Werther
+    slug: jovem-werther
 - name: Guilherme Xavier
   id: null
   status: current
@@ -157,7 +159,9 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Jovem Werther
+    slug: jovem-werther
 - name: Dan Carelli
   id: null
   status: former
@@ -172,7 +176,12 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Jovem Werther
+  slug: jovem-werther
+  via:
+  - André Jordão
+  - Bruno Araújo
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0a2cd206-ab55-42ac-8870-597caaa57e11

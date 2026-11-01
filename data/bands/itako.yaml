@@ -1,0 +1,79 @@
+name: ITAKO
+slug: itako
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Israel
+country_code: IL
+city: Jerusalem
+region: null
+geo: null
+formed: 2022
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0032980675_10.jpg
+  width: 1200
+  height: 798
+  page: https://itako666.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://itako666.bandcamp.com
+releases:
+- title: In the Water
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3920890520_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://itako666.bandcamp.com/album/in-the-water
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2819367024
+  source: https://itako666.bandcamp.com/album/in-the-water
+live: []
+members:
+- name: Eden Chen
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Amit Buium
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dana Decktor
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ron Sheskin
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://itako666.bandcamp.com

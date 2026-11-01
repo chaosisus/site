@@ -1,0 +1,142 @@
+name: Rentamerica
+slug: rentamerica
+aka:
+- rentamerica
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Goldsboro
+region: North Carolina
+geo: null
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Screamy grimy hardcore from Goldsboro, known in Greenville for crying at a show and getting into political arguements with drunks in the audience. They featured members of FaceDownInShit, UWHARRIA, Feces For Warpaint, etc. They released a couple of demo cassettes, a split 7" with polestar on Fall Records in 1996, and a split 7" with Agna Moraine's Autiobiography on Mis En Place in 2000. RentAmerica are responsible for the most absurd performance I saw of this era.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Rentamerica/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e03b0719dd6744f0c4c7bb0e47c7096e.jpg
+  width: 805
+  height: 569
+  page: https://www.last.fm/music/Rentamerica
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2024644-Rentamerica
+releases:
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Polestar
+  cover:
+    url: https://i.ytimg.com/vi/-yWkrFbGJAQ/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=-yWkrFbGJAQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: -yWkrFbGJAQ
+  source: https://www.youtube.com/watch?v=-yWkrFbGJAQ
+  with_links:
+  - name: Polestar
+    slug: null
+- title: This Is Love
+  type: split
+  year: 2000
+  with:
+  - Agna Moraine's Autobiography
+  cover:
+    url: https://i.ytimg.com/vi/O_BpdwACA3U/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=O_BpdwACA3U
+    platform: youtube
+    embed:
+      type: youtube
+      video: O_BpdwACA3U
+    tracks:
+    - title: Agna Moraine's Autobiography – Harvest Of Breath
+      start: 0
+      side: A
+    - title: Agna Moraine's Autobiography – Uncharted Waters
+      start: 92
+      side: A
+    - title: Agna Moraine's Autobiography – Choking In The Rain
+      start: 278
+      side: A
+    - title: Rentamerica – A Child Dies
+      start: 367
+      side: B
+    - title: Rentamerica – Border Control
+      start: 493
+      side: B
+    - title: Rentamerica – 19 Years
+      start: 609
+      side: B
+  source: https://www.youtube.com/watch?v=O_BpdwACA3U
+  with_links:
+  - name: Agna Moraine's Autobiography
+    slug: agna-moraine-s-autobiography
+live: []
+members:
+- name: Ryan Wolfe
+  id: discogs:757059
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Facedowninshit
+    slug: null
+  - name: Attitude Problem
+    slug: null
+  - name: Windhand
+    slug: null
+  - name: The Might Could
+    slug: null
+- name: Waylon Riffs
+  id: discogs:757062
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Facedowninshit
+    slug: null
+  - name: Uwharria
+    slug: null
+  - name: Attitude Problem
+    slug: null
+  - name: Feces For Warpaint
+    slug: null
+- name: Chris Newsom
+  id: discogs:3053254
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Facedowninshit
+    slug: null
+  - name: Uwharria
+    slug: null
+  - name: Futur Skullz
+    slug: null
+  - name: Feces For Warpaint
+    slug: null
+  - name: Cosmic Toilet
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Rentamerica
+- label: Discogs
+  url: https://www.discogs.com/artist/2024644-Rentamerica

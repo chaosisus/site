@@ -1,0 +1,58 @@
+name: Neve
+slug: neve
+aka: []
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Parma
+region: null
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0047701734_10.jpg
+  width: 1200
+  height: 1200
+  page: https://nevescreamo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nevescreamo.bandcamp.com
+releases:
+- title: Lillà e uva spina-Coltre
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1864547667_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nevescreamo.bandcamp.com/album/lill-e-uva-spina-coltre
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3218216272
+  source: https://nevescreamo.bandcamp.com/album/lill-e-uva-spina-coltre
+live: []
+members:
+- name: Giammaria Conti
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://nevescreamo.bandcamp.com

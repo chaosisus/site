@@ -1,0 +1,102 @@
+name: Jovem Werther
+slug: jovem-werther
+aka: []
+genres:
+- screamo
+tags:
+- shoegaze
+- emo
+country: Brazil
+country_code: BR
+city: São Paulo
+region: null
+geo: null
+formed: 2014
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0013220948_10.jpg
+  width: 960
+  height: 720
+  page: https://jovemwerther.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://jovemwerther.bandcamp.com
+releases:
+- title: EP
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0880651090_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jovemwerther.bandcamp.com/album/ep-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3013466932
+  source: https://selopreto.bandcamp.com/album/ep
+live: []
+members:
+- name: Guimo
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: FT
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Diego
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: João
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: André Jordão
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: De Carne e Flor
+    slug: de-carne-e-flor
+- name: Bruno Araujo
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: De Carne e Flor
+    slug: de-carne-e-flor
+connected:
+- name: De Carne e Flor
+  slug: de-carne-e-flor
+  via:
+  - André Jordão
+  - Bruno Araujo
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Jovem+Werther
+- label: Bandcamp
+  url: https://jovemwerther.bandcamp.com
