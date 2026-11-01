@@ -100,9 +100,6 @@ releases:
   listen:
     url: https://www.youtube.com/playlist?list=OLAK5uy_n_HYwelRXz47F6QtFVmBo3oXUP9f6mWns
     platform: youtube
-    embed:
-      type: youtube
-      playlist: OLAK5uy_n_HYwelRXz47F6QtFVmBo3oXUP9f6mWns
     tracks:
     - title: Fuck You, We're Dawn Treader
       seconds: 242

@@ -95,9 +95,6 @@ releases:
   listen:
     url: https://www.youtube.com/watch?v=FLV6wYnmhso
     platform: youtube
-    embed:
-      type: youtube
-      video: FLV6wYnmhso
     tracks:
     - title: Untitled
       start: 0
