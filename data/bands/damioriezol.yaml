@@ -1,0 +1,119 @@
+name: Damioriezol
+slug: damioriezol
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Pennsylvania
+geo: null
+formed: 2004
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: walnutport (2005)'
+periods: null
+description: Damioriezol was a progressive ambient-screamo band. Feb 05-Oct 05… 9 months 9 songs. A few members of Damioriezol survive in bands like Nostra Monte, Storm the Bastille, and Neveragainforyou.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Damioriezol/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d82a4882b4e14ad782a9a80f57322d29.jpg
+  width: 600
+  height: 451
+  page: https://www.last.fm/music/Damioriezol
+  credit: Last.fm
+links: []
+releases:
+- title: demo
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/sOpOCf_w-mM/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=sOpOCf_w-mM
+    platform: youtube
+    embed:
+      type: youtube
+      video: sOpOCf_w-mM
+    tracks:
+    - title: even death gets speeding tickets
+      start: 0
+    - title: Untitled
+      start: 34
+    - title: mishaps at the slaughterhouse
+      start: 133
+  source: https://www.youtube.com/watch?v=sOpOCf_w-mM
+- title: walnutport
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/7pyX1CKcIzs/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=7pyX1CKcIzs
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7pyX1CKcIzs
+  source: https://www.youtube.com/watch?v=7pyX1CKcIzs
+live: []
+members:
+- name: George Belaires
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Nostra Monte
+    slug: nostra-monte
+- name: Matteo Basiago
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Chris Pandolfo
+  id: null
+  status: former
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also:
+  - name: Nostra Monte
+    slug: nostra-monte
+- name: Joey Iacona
+  id: null
+  status: former
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Storm the Bastille
+    slug: storm-the-bastille
+connected:
+- name: Nostra Monte
+  slug: nostra-monte
+  via:
+  - George Belaires
+  - Chris Pandolfo
+- name: Storm the Bastille
+  slug: storm-the-bastille
+  via:
+  - Joey Iacona
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Damioriezol

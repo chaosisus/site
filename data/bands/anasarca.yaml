@@ -1,0 +1,201 @@
+name: Anasarca
+slug: anasarca
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo: null
+formed: 1994
+formed_basis: source
+ended: 1997
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 1997
+description: Anasarca was an American emo band from Baltimore, Maryland, later based in Washington, D.C., active from 1994 to 1997. The band released a total of seven songs spanning two 7-inch records and a demo tape, all of which were compiled into a full discography release by Second Nature Recordings in 2001.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Anasarca_%28band%29
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Anasarca.jpg/1280px-Anasarca.jpg
+  width: 1200
+  height: 1600
+  page: https://commons.wikimedia.org/wiki/File:Anasarca.jpg
+  credit: RevolutionSummer142
+  license: CC BY 4.0
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1890010
+releases:
+- title: Anasarca
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/812C6uP11ANwlHaV_CbuKncWAI7G1Efvrs0rq1ZEln4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0ODIx/MTAtMTY0MzU3MjM0/MC00NDUwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/5482110
+- title: East Bunk Hill / Eugene Debs
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/qTURy9aR8TUTQbO8PZ5soKzaalmouj_8WUZpLYsvuzA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjkz/NjQtMTY4MDA1NDg0/OS02MDIzLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/2369364
+- title: Anonymous V. Anasarca
+  type: split
+  year: 1996
+  with:
+  - Anonymous
+  cover:
+    url: https://i.discogs.com/tSjzUGLdFCeXijaGfmSf4epXLCs-rdL3CodllWG-aoc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjk0/MjktMTQxOTI4ODM3/Ny0xMjM2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/2369429
+- title: Discography 1994–1997
+  type: comp
+  year: 2001
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/sVck_kSxx8w/maxresdefault.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_k4ehhNyMIGCNTzmykDhAlCYbaQuXTxog0
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_k4ehhNyMIGCNTzmykDhAlCYbaQuXTxog0
+    tracks:
+    - title: East Bunk Hill
+      seconds: 344
+    - title: Eugene Debs
+      seconds: 317
+    - title: Everything Was Beautiful And Nothing Hurt
+      seconds: 300
+    - title: Stationary People
+      seconds: 233
+    - title: Enginize
+      seconds: 291
+    - title: You Know
+      seconds: 230
+    - title: So Tell Me
+      seconds: 219
+  source: https://musicbrainz.org/release-group/892b1591-f325-3bb5-920d-57de558a6739
+live:
+- title: Anasarca - DC - 9/30/95
+  url: https://www.youtube.com/watch?v=HJYY_DypvXg
+  channel: Washed Up Emo
+  kind: full_set
+  year: 1995
+  seconds: 1016
+  views: 2208
+  embed:
+    type: youtube
+    video: HJYY_DypvXg
+- title: Anasarca -Live 8/11/95 Cleveland, Ohio
+  url: https://www.youtube.com/watch?v=gjCB8KHL8sg
+  channel: aouoon
+  kind: full_set
+  year: 1995
+  seconds: 679
+  views: 3156
+  embed:
+    type: youtube
+    video: gjCB8KHL8sg
+- title: Anasarca, Greenville NC Feb./Mar. 1996
+  url: https://www.youtube.com/watch?v=lR48gcw6yrM
+  channel: ikatowi
+  kind: full_set
+  year: 1996
+  seconds: 1505
+  views: 52
+  embed:
+    type: youtube
+    video: lR48gcw6yrM
+- title: anasarca - everything was beautiful and nothing hurt (live)
+  url: https://www.youtube.com/watch?v=HbaIxnL-ZYc
+  channel: zombiesaredudes
+  kind: live_song
+  year: 2007
+  seconds: 292
+  views: 7805
+  embed:
+    type: youtube
+    video: HbaIxnL-ZYc
+- title: ANA SARCA
+  url: https://www.youtube.com/watch?v=_p5J6dFhWSs
+  channel: Naoki Ando
+  kind: live_song
+  year: 2006
+  seconds: 335
+  views: 5300
+  embed:
+    type: youtube
+    video: _p5J6dFhWSs
+members:
+- name: Nick Pimentel
+  id: discogs:573125
+  status: current
+  roles:
+  - vocals
+  years: 1994–1997
+  also: []
+- name: Chris Afzal
+  id: discogs:2123172
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 1994–1997
+  also: []
+- name: Carl Riddle
+  id: discogs:2123173
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 1994–1997
+  also: []
+- name: Jim Sajor
+  id: discogs:2123174
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: 1994–1997
+  also: []
+- name: Jon Wilson
+  id: discogs:4159964
+  status: current
+  roles:
+  - drums
+  years: 1996–1997
+  also: []
+- name: Mike Weltz
+  id: discogs:2123175
+  status: current
+  roles:
+  - drums
+  years: 1994–1996
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/1de1db1c-c50d-4199-9453-6dff7d4b7931
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Anasarca_%28band%29
+- label: Discogs
+  url: https://www.discogs.com/artist/1890010-Anasarca-2

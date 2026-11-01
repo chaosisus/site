@@ -1,0 +1,76 @@
+name: Ten and Two
+slug: ten-and-two
+aka:
+- Ten And Two
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Philadelphia
+geo: null
+formed: 2004
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2006)'
+periods: null
+description: Formed in 2004, Ten and Two is a hardcore band based out of Southern New Jersey and Philadelphia. They have released two demos, a split 7" with The Critic and a song on The Emo Apocalypse compilation.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ten+and+Two/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d7d324a19c8543b8833cb29be6286926.png
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Ten+and+Two
+  credit: Last.fm
+links: []
+releases:
+- title: No Fate
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/Pg47pxCZEVU/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=Pg47pxCZEVU
+    platform: youtube
+    embed:
+      type: youtube
+      video: Pg47pxCZEVU
+    tracks:
+    - title: Fight Skynet
+      start: 0
+    - title: John Connor
+      start: 85
+    - title: August 29th, 1997
+      start: 219
+  source: https://www.youtube.com/watch?v=Pg47pxCZEVU
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - The Critic
+  cover:
+    url: https://i.ytimg.com/vi/yPnKHvT6rP0/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=yPnKHvT6rP0
+    platform: youtube
+    embed:
+      type: youtube
+      video: yPnKHvT6rP0
+  source: https://www.youtube.com/watch?v=yPnKHvT6rP0
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ten+and+Two

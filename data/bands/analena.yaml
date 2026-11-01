@@ -1,0 +1,183 @@
+name: Analena
+slug: analena
+aka:
+- ANALENA
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+- noise
+country: Croatia
+country_code: HR
+city: Zagreb
+region: null
+geo: null
+formed: 1997
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1997
+  - null
+description: Analena is a Croatian-Slovenian post-hardcore band, founded in 1997 in Zagreb, Croatia. The name of the band comes from the ancient Sanskrit language, meaning "like/by the fire".
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Analena
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Analena_2008.jpg/1280px-Analena_2008.jpg
+  width: 1200
+  height: 900
+  page: https://commons.wikimedia.org/wiki/File:Analena_2008.jpg
+  credit: maerzbow
+  license: CC BY-SA 2.0
+links:
+- label: bandcamp
+  url: https://analena.bandcamp.com
+releases:
+- title: Arhythmetics
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1846181750_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://analena.bandcamp.com/album/arhythmetics-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 686090920
+  source: https://analena.bandcamp.com/album/arhythmetics-7
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Unison
+  cover:
+    url: https://f4.bcbits.com/img/a0602199411_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://analena.bandcamp.com/album/split-7-w-unison
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3064684352
+  source: https://analena.bandcamp.com/album/split-7-w-unison
+- title: It's Never Too Late to
+  type: split
+  year: 2002
+  with:
+  - Sensual Love
+  cover:
+    url: https://f4.bcbits.com/img/a0094539890_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://analena.bandcamp.com/album/its-never-too-late-to-split-up
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1609603411
+  source: https://analena.bandcamp.com/album/its-never-too-late-to-split-up
+- title: Carbon Based
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4174014441_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moonleerecords.bandcamp.com/album/carbon-based
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1343652965
+  source: https://moonleerecords.bandcamp.com/album/carbon-based
+- title: Inconstantinopolis
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3892318461_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moonleerecords.bandcamp.com/album/inconstantinopolis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2486006295
+  source: https://moonleerecords.bandcamp.com/album/inconstantinopolis
+live: []
+members:
+- name: Miodrag Gladović
+  id: discogs:1324666
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Lunar
+    slug: null
+  - name: Inconsolable Ghost
+    slug: null
+  - name: MRM Trio
+    slug: null
+- name: Dubravko Dragojević
+  id: discogs:1454141
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ha Det Bra
+    slug: null
+- name: Ana Franjić
+  id: discogs:1656674
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: The Schizoid Wikler's
+    slug: null
+  - name: Schmrtz Teatar
+    slug: null
+  - name: The Moody Brooders
+    slug: null
+- name: Miran Rusjan
+  id: discogs:2109805
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Man In The Shadow
+    slug: null
+- name: Danijel Sikora
+  id: discogs:2109726
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Ha Det Bra
+    slug: null
+  - name: Kiper
+    slug: null
+connected: []
+sources:
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Analena
+- label: Last.fm
+  url: https://www.last.fm/music/Analena
+- label: Discogs
+  url: https://www.discogs.com/artist/415253-Analena
+- label: Bandcamp
+  url: https://analena.bandcamp.com

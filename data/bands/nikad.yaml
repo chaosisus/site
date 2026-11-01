@@ -1,0 +1,94 @@
+name: Nikad
+slug: nikad
+aka:
+- nikad
+genres:
+- emo
+- screamo
+tags: []
+country: Croatia
+country_code: HR
+city: Zagreb
+region: null
+geo: null
+formed: 2000
+formed_basis: source
+ended: 2002
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2002
+description: Hardcore / punk / emo / screamo band from Croatia (2000-2002)
+description_source:
+  label: Bandcamp
+  url: https://nikad.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0011204531_10.jpg
+  width: 512
+  height: 384
+  page: https://nikad.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nikad.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3288559657_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nikad.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1647023468
+  source: https://nikad.bandcamp.com/album/demo
+- title: s/t
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3943488153_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nikad.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 806937812
+  source: https://nikad.bandcamp.com/album/s-t
+live: []
+members:
+- name: Ivan Jakić
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Krešo Žerjav
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Neven Kamenski
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://nikad.bandcamp.com

@@ -1,0 +1,65 @@
+name: Wolverines
+slug: wolverines
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Raleigh
+region: North Carolina
+geo: null
+formed: 2005
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2006)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c6849f64152445ccb3e322391dbbd807.jpg
+  width: 640
+  height: 480
+  page: https://www.last.fm/music/Wolverines
+  credit: Last.fm
+links: []
+releases:
+- title: 3 demo songs
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/Wc16QswYp8c/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=Wc16QswYp8c
+    platform: youtube
+    embed:
+      type: youtube
+      video: Wc16QswYp8c
+  source: https://www.youtube.com/watch?v=Wc16QswYp8c
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - The Sibling Project
+  cover:
+    url: https://i.ytimg.com/vi/NUtyAONmBH4/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=NUtyAONmBH4
+    platform: youtube
+    embed:
+      type: youtube
+      video: NUtyAONmBH4
+  source: https://www.youtube.com/watch?v=NUtyAONmBH4
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Wolverines

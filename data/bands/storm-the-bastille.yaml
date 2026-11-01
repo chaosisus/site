@@ -1,0 +1,85 @@
+name: Storm the Bastille
+slug: storm-the-bastille
+aka:
+- Storm The Bastille
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Brooklyn
+region: New York
+geo: null
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: BEHOLD (2011)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/Hxb0Di4ZeIB8W4-YY9MlLiLCdS10KwVbJzMgnL4GIVQ/rs:fit/g:sm/q:90/h:401/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4Mjkx/MjItMTU4MjMzNTMw/Ni0xMjA4LmpwZWc.jpeg
+  width: 600
+  height: 401
+  page: https://www.discogs.com/artist/1829122-Storm-The-Bastille
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://stormthebastille.bandcamp.com
+releases:
+- title: BEHOLD
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4258303269_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stormthebastille.bandcamp.com/album/behold
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1515342573
+  source: https://stormthebastille.bandcamp.com/album/behold
+live: []
+members:
+- name: David Brandon Geeting
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Joseph Eduardo Iacona
+  id: person:joey-iacona
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Damioriezol
+    slug: damioriezol
+- name: Matthew Christopher Wirick
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Damioriezol
+  slug: damioriezol
+  via:
+  - Joseph Eduardo Iacona
+sources:
+- label: Bandcamp
+  url: https://stormthebastille.bandcamp.com
