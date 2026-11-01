@@ -110,6 +110,7 @@
     if (!l || !l.url) return null;
     var e = l.embed;
     if (e && e.type === "bandcamp" && /^\d+$/.test(String(e.album))) return { type: "bandcamp", album: String(e.album), track: String(e.track || "") };
+    if (e && e.type === "bandcamp" && !e.album && /^\d+$/.test(String(e.track))) return { type: "bandcamp", album: "", track: String(e.track) };   // a single: the track alone
     if (e && e.type === "youtube" && Array.isArray(e.videos)) {
       var ids = e.videos.filter(function (v) { return ID.test(v); });
       if (ids.length > 1) return { type: "youtube", video: ids[0], videos: ids };
@@ -762,9 +763,9 @@
     return !u || u.hasBeenActive;
   }
   function bandcampSrc(item, auto) {
-    var parts = ["album=" + item.e.album, "size=large", "artwork=none", "tracklist=true",
+    var parts = [item.e.album ? "album=" + item.e.album : "track=" + item.e.track, "size=large", "artwork=none", "tracklist=true",
       "bgcol=" + hex("--player-bg", "121211"), "linkcol=" + hex("--player-panel-fg", "ede9e0")];
-    if (/^\d+$/.test(String(item.e.track))) parts.push("track=" + item.e.track);
+    if (item.e.album && /^\d+$/.test(String(item.e.track))) parts.push("track=" + item.e.track);
     if (auto) parts.push("facebook.com=true");
     return "https://bandcamp.com/EmbeddedPlayer/" + parts.join("/") + "/";
   }
