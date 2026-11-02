@@ -691,7 +691,6 @@ a.tile-link:hover .rtitle { text-decoration: underline; }
 a.add-link { text-decoration: none; }
 .add-link:hover { border-color: var(--ink); }
 .add-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 0 0 8px; }
-.results-count { color: var(--muted); font-size: 13px; }
 .results-acts { display: flex; gap: 8px; margin-left: auto; }
 .js .filters:not(.open) ~ .add-row { margin-top: 14px; }
 .addband h2 { margin: 0 0 6px; font-family: var(--mono); font-size: 28px; font-weight: 400; }

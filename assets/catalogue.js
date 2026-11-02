@@ -13,7 +13,6 @@
   const topReset = filters && filters.querySelector(".reset");
   const empty = document.getElementById("empty");
   const count = document.getElementById("result-count");
-  const visibleCount = document.getElementById("results-count");
   const pills = [...document.querySelectorAll(".pill[data-filter]")];
   const sorts = [...document.querySelectorAll(".pill[data-sort]")];
   const head = list.querySelector(".list-head");
@@ -372,7 +371,6 @@
     moreResults.textContent = `show all ${placed} matches`;
     if (fittedFor !== state.country) { fittedFor = state.country; fitCountries(); }
     count.textContent = shown === 1 ? "1 band" : `${shown} bands`;
-    if (visibleCount) visibleCount.textContent = shown === 1 ? "1 band" : `${shown.toLocaleString("en-US")} bands`;
     const next = new URLSearchParams(location.search);
     for (const key of keys) {
       if (state[key]) next.set(key, state[key]);
