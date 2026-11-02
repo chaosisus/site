@@ -1,0 +1,215 @@
+name: Tenemos Explosivos
+slug: tenemos-explosivos
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Chile
+country_code: CL
+city: Santiago
+region: null
+geo: null
+formed: 2009
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Victoria (2022)'
+periods: null
+description: Post-hardcore / alt rock band from Santiago, Chile, founded in 2009. They've released four full-length albums and toured by Chile, Argentina, Colombia and Mexico.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2969636-Tenemos-Explosivos
+photo:
+  url: https://i.discogs.com/2ip0Eg7ANK9DpO6kRocD8u2LcS6_1Rvk3eaBaGCRRt8/rs:fit/g:sm/q:90/h:396/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5Njk2/MzYtMTQxMzIwMjYz/OC02OTU5LmpwZWc.jpeg
+  width: 599
+  height: 396
+  page: https://www.discogs.com/artist/2969636-Tenemos-Explosivos
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2969636-Tenemos-Explosivos
+releases:
+- title: Intervención Enérgica En Los Asuntos De La Nación
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/zxgF7YfPUmw/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=zxgF7YfPUmw
+    platform: youtube
+    embed:
+      type: youtube
+      video: zxgF7YfPUmw
+  source: https://www.youtube.com/watch?v=zxgF7YfPUmw
+- title: Derrumbe Y Celebración
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/A_R_klHN2tI/maxresdefault.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_n34oWGYQSKaAsaArxIS0JeLlzAk6pC3Ts
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_n34oWGYQSKaAsaArxIS0JeLlzAk6pC3Ts
+    tracks:
+    - title: El Mejor Jugador Del Fuego
+      seconds: 230
+    - title: El Misterio de Kosovo
+      seconds: 212
+    - title: Mosaico de Pella
+      seconds: 218
+    - title: Cuerpo Al Aire
+      seconds: 249
+    - title: '"La Renuncia del Hermeneuta" Tenemos Explosivos'
+      seconds: 222
+    - title: Piratas y Emperadores
+      seconds: 208
+    - title: Termodinamica
+      seconds: 246
+    - title: Todas Las Barricadas Del Mundo
+      seconds: 236
+    - title: La Democracia Segun Neron
+      seconds: 224
+    - title: La Matanza de Corpus Christi
+      seconds: 257
+    - title: La Viuda de Namir
+      seconds: 203
+    - title: Antigona 404
+      seconds: 287
+    - title: Un Banquete Para Tiestes
+      seconds: 348
+  source: https://www.youtube.com/playlist?list=OLAK5uy_n34oWGYQSKaAsaArxIS0JeLlzAk6pC3Ts
+- title: La Vírgen De Los Mataderos
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/R5wd_wLEF-o/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=R5wd_wLEF-o
+    platform: youtube
+    embed:
+      type: youtube
+      video: R5wd_wLEF-o
+    tracks:
+    - title: Violencia y jerarquía
+      start: 0
+    - title: Regreso a casa
+      start: 61
+    - title: Rey de Creta
+      start: 248
+    - title: El ciervo de Santa Margarita
+      start: 448
+    - title: Monte Estepar
+      start: 654
+    - title: Santos de Lisboa
+      start: 834
+    - title: Montreal, 400 negativos
+      start: 1062
+    - title: Autarquía (Diotima llora por Manuel)
+      start: 1253
+    - title: Fuego en la isla de Piteas
+      start: 1510
+    - title: Uróboros
+      start: 1706
+    - title: Opúsculo de Tennessee
+      start: 1932
+    - title: Joan desteje de noche
+      start: 2177
+  source: https://www.youtube.com/watch?v=R5wd_wLEF-o
+- title: Victoria
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/NFhoHopHL-8/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=NFhoHopHL-8
+    platform: youtube
+    embed:
+      type: youtube
+      video: NFhoHopHL-8
+  source: https://www.youtube.com/watch?v=NFhoHopHL-8
+live: []
+members:
+- name: Juan José Sánchez
+  id: discogs:3260360
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Criacuervos
+    slug: null
+  - name: Asamblea Internacional Del Fuego
+    slug: asamblea-internacional-del-fuego
+  - name: La Mosca Travesti
+    slug: null
+  - name: Illuminati
+    slug: null
+  - name: El Baile del Penúltimo Día
+    slug: null
+- name: René Sánchez
+  id: discogs:3300293
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Criacuervos
+    slug: null
+- name: Alvaro Urrea
+  id: discogs:7051008
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Eduardo Pavez
+  id: discogs:9045526
+  status: current
+  roles:
+  - vocals
+  - piano
+  - electronics
+  - trumpet
+  years: null
+  also: []
+- name: Matias Acuña
+  id: discogs:7688780
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Chances
+    slug: null
+  - name: Föllakzoid
+    slug: null
+  - name: Contra Todos Mis Miedos
+    slug: null
+  - name: Joliette
+    slug: joliette
+  - name: Schwenke y Nilo
+    slug: null
+  - name: Slowkiss
+    slug: null
+  - name: Juan Autista
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2969636-Tenemos-Explosivos

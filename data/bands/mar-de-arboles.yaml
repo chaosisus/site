@@ -1,0 +1,132 @@
+name: Mar De Árboles
+slug: mar-de-arboles
+aka:
+- Mar de Árboles
+- Mar de árboles
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Mexico
+country_code: MX
+city: Puebla
+region: null
+geo: null
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0041079843_10.jpg
+  width: 1200
+  height: 800
+  page: https://mardearboles.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mardearboles.bandcamp.com
+releases:
+- title: Ausencia
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2896132077_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mardearboles.bandcamp.com/album/ausencia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3793517913
+  source: https://mardearboles.bandcamp.com/album/ausencia
+- title: El camino del no volver
+  type: split
+  year: 2026
+  with:
+  - Un viejo arcoíris
+  - El estado de las cosas
+  - Busco trabajo
+  cover:
+    url: https://f4.bcbits.com/img/a1415249824_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/4-way-split-el-camino-del-no-volver
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 86104003
+  source: https://mcdla.bandcamp.com/album/4-way-split-el-camino-del-no-volver
+- title: Los Últimos Días Del Mar
+  type: split
+  year: 2026
+  with:
+  - Días de Nada
+  cover:
+    url: https://f4.bcbits.com/img/a3787142208_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mardearboles.bandcamp.com/album/los-ltimos-d-as-del-mar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 612716615
+  source: https://mardearboles.bandcamp.com/album/los-ltimos-d-as-del-mar
+live:
+- title: Mar de Árboles - El Sonido Del Caudal (Live 14/02/2025 @ Calor Trópico)
+  url: https://www.youtube.com/watch?v=oaMt7JqCnaI
+  channel: Mar de Árboles
+  kind: live_song
+  year: 2025
+  seconds: 315
+  views: 494
+  embed:
+    type: youtube
+    video: oaMt7JqCnaI
+- title: Mar de Árboles - Del Luminar (Live 14/02/2025 @ Calor Trópico)
+  url: https://www.youtube.com/watch?v=J4o7T7zkdqM
+  channel: Mar de Árboles
+  kind: live_song
+  year: 2025
+  seconds: 247
+  views: 238
+  embed:
+    type: youtube
+    video: J4o7T7zkdqM
+members:
+- name: Alfredo Garnica
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mauricio Guerra
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Oscar Ramos
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mar+De+%C3%81rboles
+- label: Bandcamp
+  url: https://mardearboles.bandcamp.com

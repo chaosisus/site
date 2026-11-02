@@ -1,0 +1,79 @@
+name: Luna Sedata
+slug: luna-sedata
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Mexico
+country_code: MX
+city: Merida
+region: null
+geo: null
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Luna Sedata es una banda de screamo/post-hardcore de Mérida, México, fundada en el 2023.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Luna+Sedata/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c476d0ec254c6d61074c2737e6973013.jpg
+  width: 2100
+  height: 1400
+  page: https://www.last.fm/music/Luna+Sedata
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://lunasedata.bandcamp.com
+releases:
+- title: Las Cuatro Revueltas
+  type: split
+  year: 2026
+  with:
+  - no hay futuro
+  cover:
+    url: https://f4.bcbits.com/img/a3030389006_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lunasedata.bandcamp.com/album/4-way-split-las-cuatro-revueltas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 821315073
+  source: https://lunasedata.bandcamp.com/album/4-way-split-las-cuatro-revueltas
+- title: Las 4 Revueltas Split 4/way LATAM
+  type: split
+  year: 2026
+  with:
+  - Malplena
+  - Kenopsia
+  - hanakotoba
+  - no hay futuro
+  cover:
+    url: https://f4.bcbits.com/img/a0811252467_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://imperecederodiscos.bandcamp.com/album/las-4-revueltas-split-4-way-latam-edici-n-local-k7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3183449005
+  source: https://imperecederodiscos.bandcamp.com/album/las-4-revueltas-split-4-way-latam-edici-n-local-k7
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Luna+Sedata
+- label: Discogs
+  url: https://www.discogs.com/artist/18082401-Luna-Sedata
+- label: Bandcamp
+  url: https://lunasedata.bandcamp.com

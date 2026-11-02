@@ -1,0 +1,104 @@
+name: Acróbata
+slug: acrobata
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Mexico
+country_code: MX
+city: Puebla
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0039342081_10.jpg
+  width: 1200
+  height: 787
+  page: https://acrobatamx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://acrobatamx.bandcamp.com
+releases:
+- title: Demo MMXXV
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4094888239_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://acrobatamx.bandcamp.com/album/demo-mmxxv
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 549653249
+  source: https://acrobatamx.bandcamp.com/album/demo-mmxxv
+- title: tèlesma
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2041270598_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://acrobatamx.bandcamp.com/album/t-lesma
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3395053064
+  source: https://acrobatamx.bandcamp.com/album/t-lesma
+live: []
+members:
+- name: Herman Araujo
+  id: null
+  status: current
+  roles:
+  - keyboards
+  years: null
+  also: []
+- name: Alfonso Corte
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Esteban Cárdenas
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Fernando Obregón
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Rodrigo Palma
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Acr%C3%B3bata
+- label: Bandcamp
+  url: https://acrobatamx.bandcamp.com
