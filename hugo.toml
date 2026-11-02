@@ -6,7 +6,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 [params]
   formzeroEndpoint = "https://chaos-submissions.chaos-is-us.workers.dev/api/forms/9f0e98f7-ee69-48ae-8b8b-ce05285dfefe/submissions"
   tabTitle = "chaos is"
-  description = "A catalogue of the screamo, emoviolence and emo-crust scene."
+  description = "A catalogue of the screamo, emoviolence, emo-hardcore and emo-crust scene."
 
 [outputFormats.searchjson]
   mediaType = "application/json"

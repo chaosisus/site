@@ -3,7 +3,7 @@ title: "about"
 layout: "about"
 description: "What chaos is...us is, where its data comes from, the open source code and the licence."
 ---
-chaos is\.\.\.us is a catalogue of screamo, emoviolence and emo-crust bands and their discographies.
+chaos is\.\.\.us is a catalogue of screamo, emoviolence, emo-hardcore and emo-crust bands and their discographies.
 
 Data comes from a variety of sources: Bandcamp, Discogs, Last.fm, MusicBrainz, ListenBrainz, Wikipedia, YouTube, Reddit, and scene blogs and record labels. Each band page links its own sources, and descriptions are quoted from the source named under them.
 

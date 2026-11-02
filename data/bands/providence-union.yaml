@@ -1,0 +1,110 @@
+name: Providence Union
+slug: providence-union
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Jacksonville
+region: Florida
+geo: null
+formed: 2000
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Die Me Infinity + 4 (2001)'
+periods: null
+description: null
+description_source: null
+photo: null
+links: []
+releases:
+- title: 5 songs
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/royFVpOwu0k/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=royFVpOwu0k
+    platform: youtube
+    embed:
+      type: youtube
+      video: royFVpOwu0k
+  source: https://www.youtube.com/watch?v=royFVpOwu0k
+- title: Die Me Infinity + 4
+  type: lp
+  year: 2001
+  with:
+  - Die Me Infinity
+  cover:
+    url: https://i.ytimg.com/vi/mWVOiFejmFk/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=mWVOiFejmFk
+    platform: youtube
+    embed:
+      type: youtube
+      video: mWVOiFejmFk
+    tracks:
+    - title: An Isometric Exercise
+      start: 0
+    - title: Ghost Town Diaries
+      start: 164
+    - title: Man vs. Duality
+      start: 398
+    - title: Dustmite
+      start: 731
+    - title: Vitamin Deficiency
+      start: 853
+    - title: A Sleepness Testimony to America
+      start: 1072
+    - title: The Theory of Numbers
+      start: 1592
+    - title: Plastic Ceilings
+      start: 1879
+    - title: Conscious Division
+      start: 2212
+    - title: Priority of Direction
+      start: 2463
+    - title: Lame Horse
+      start: 2649
+    - title: Radio Flyer
+      start: 2809
+    - title: Red Ribbons
+      start: 3114
+  source: https://www.youtube.com/watch?v=mWVOiFejmFk
+- title: Reach / Conceit
+  type: ep
+  year: 2023
+  with:
+  - Reach
+  - Conceit
+  cover:
+    url: https://i.ytimg.com/vi/FhHS1TGOwkI/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=FhHS1TGOwkI
+    platform: youtube
+    embed:
+      type: youtube
+      video: FhHS1TGOwkI
+    tracks:
+    - title: Reach
+      start: 0
+    - title: Conceit
+      start: 319
+  source: https://www.youtube.com/watch?v=FhHS1TGOwkI
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Providence+Union

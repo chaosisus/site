@@ -1,0 +1,208 @@
+name: Embassy
+slug: embassy
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Santa Barbara
+region: California
+geo: null
+formed: 1994
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Eight Songs (1995)'
+periods: null
+description: Embassy was a hardcore band from Santa Barbara, California.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/04/embassy-discography-1993-1996.html
+photo:
+  url: https://i.discogs.com/tdIKImwWNJnTBhJF-jP-2szJv0Z2RFhgVVvrdRdKJ5o/rs:fit/g:sm/q:90/h:418/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg4NDE2/OS0xNjY2NTEwMDMy/LTcxODQucG5n.jpeg
+  width: 600
+  height: 418
+  page: https://www.discogs.com/artist/884169-Embassy-3
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/884169-Embassy-3
+releases:
+- title: Embassy
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/Ts0F_2ctako/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=Ts0F_2ctako
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ts0F_2ctako
+    tracks:
+    - title: Whispers Of No Small Intent
+      start: 0
+      side: A
+    - title: The Many Faces Of
+      start: 143
+      side: A
+    - title: B  Rachael Pomea
+      start: 291
+  source: https://www.youtube.com/watch?v=Ts0F_2ctako
+- title: Split
+  type: split
+  year: 1994
+  with:
+  - Indian Summer
+  cover:
+    url: https://i.ytimg.com/vi/BSC9MsK7l2M/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=BSC9MsK7l2M
+    platform: youtube
+    embed:
+      type: youtube
+      video: BSC9MsK7l2M
+    tracks:
+    - title: A Indian Summer – I Think Your Train Is Leaving
+      start: 0
+    - title: Embassy – Stepping By
+      start: 277
+      side: B
+    - title: Embassy – Said
+      start: 428
+      side: B
+  source: https://www.youtube.com/watch?v=BSC9MsK7l2M
+- title: Eight Songs
+  type: lp
+  year: 1995
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/EUJVBUeZPjo/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=EUJVBUeZPjo
+    platform: youtube
+    embed:
+      type: youtube
+      video: EUJVBUeZPjo
+    tracks:
+    - title: Beyond Bridges
+      start: 0
+    - title: Baby Blue Day Dream
+      start: 346
+    - title: Whispers Of No Small Intent
+      start: 494
+    - title: Behind Closed Doors
+      start: 630
+    - title: Beauty In The Sky
+      start: 791
+    - title: Departure
+      start: 1122
+    - title: Training Wheels
+      start: 1332
+    - title: Flowers Bloom
+      start: 1532
+  source: https://www.youtube.com/watch?v=EUJVBUeZPjo
+live: []
+members:
+- name: Brian Tamborello
+  id: discogs:513856
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Psychic Ills
+    slug: null
+  - name: Incurable Complaint
+    slug: null
+  - name: Strictly Ballroom
+    slug: null
+  - name: Ochre
+    slug: null
+  - name: Jeberrekenelle
+    slug: null
+  - name: Song Sketches
+    slug: null
+- name: Mike Schumann
+  id: discogs:686369
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jeff Capra
+  id: discogs:757063
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Uphill Battle
+    slug: null
+  - name: Manumission
+    slug: null
+  - name: Holier Than Thou?
+    slug: null
+  - name: Broken Needle
+    slug: null
+  - name: Ochre
+    slug: null
+  - name: A Sometimes Promise
+    slug: null
+  - name: Blasting Concept
+    slug: null
+  - name: Staring Back
+    slug: null
+  - name: Become
+    slug: null
+- name: Daniel Saxon Judd
+  id: discogs:793249
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Call And Response
+    slug: null
+  - name: Windsurf
+    slug: null
+  - name: Sparker
+    slug: null
+  - name: Shock
+    slug: null
+  - name: The Switchblades
+    slug: null
+- name: Jeffrey Wapner
+  id: discogs:1480148
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Cabe Fletcher
+  id: discogs:3394364
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Incurable Complaint
+    slug: null
+  - name: Ochre
+    slug: null
+  - name: A Sometimes Promise
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/884169-Embassy-3

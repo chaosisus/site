@@ -1,0 +1,72 @@
+name: Jonah
+slug: jonah
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Les Saules
+region: Quebec
+geo: null
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Jonah (2015)'
+periods: null
+description: Jonah was a hardcore band from Les Saules, Quebec.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/06/jonah-discography-1995-1997.html
+photo: null
+links:
+- label: bandcamp
+  url: https://jonahbandpa.bandcamp.com
+releases:
+- title: Now That Much Has Been Said, Much Must Be Done
+  type: split
+  year: 1996
+  with:
+  - Drift
+  cover:
+    url: https://i.ytimg.com/vi/k0MPO6vgr7E/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=k0MPO6vgr7E
+    platform: youtube
+    embed:
+      type: youtube
+      video: k0MPO6vgr7E
+    tracks:
+    - title: Jonah – Fire.Love
+      start: 0
+    - title: Jonah – Rest Easy
+      start: 143
+    - title: Drift – Life Goes On
+      start: 345
+  source: https://www.youtube.com/watch?v=k0MPO6vgr7E
+- title: Jonah
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4218526451_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jonahbandpa.bandcamp.com/album/jonah
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1541451998
+  source: https://jonahbandpa.bandcamp.com/album/jonah
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://jonahbandpa.bandcamp.com

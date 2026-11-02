@@ -1,0 +1,207 @@
+name: Thumbnail
+slug: thumbnail
+aka: []
+genres:
+- screamo
+tags:
+- emo-hardcore
+country: United States
+country_code: US
+city: Knoxville
+region: Tennessee
+geo: null
+formed: 1994
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Red! Dead! (2024)'
+periods: null
+description: Thumbnail was an emo-hardcore band from Knoxville, Tennessee who were active through most of the 90s, leaving a distinct mark on the DIY hardcore scene. Thumbnail had members of Chino Horde, Generation Of Vipers and New Action Of Four. They released a number of 7"s and three 12" albums while active, many of which were released on File 13 Records.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2024/05/thumbnail-discography-1993-2001.html
+photo:
+  url: https://i.discogs.com/87mAtQv5KlyfHkl3kHsyuJev0sNM-3fwG8hl2QYljDM/rs:fit/g:sm/q:90/h:310/w:487/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwODc1/MzgtMTQ3NDk4ODk2/MC04MTQzLmpwZWc.jpeg
+  width: 487
+  height: 310
+  page: https://www.discogs.com/artist/1087538-Thumbnail
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://thumbnail.bandcamp.com
+releases:
+- title: Thumbnail
+  type: lp
+  year: 1994
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/1TQaSz0u9UY/maxresdefault.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kl8aWJieFgni9RHQbSgWEWpPmmBcFI12Q
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kl8aWJieFgni9RHQbSgWEWpPmmBcFI12Q
+    tracks:
+    - title: Straight To Zero
+      seconds: 203
+    - title: This Isn't Working
+      seconds: 136
+    - title: Looker
+      seconds: 207
+    - title: Too Comfortable
+      seconds: 253
+    - title: Foreign Language Class
+      seconds: 282
+    - title: Flat Broke
+      seconds: 185
+    - title: Risk and Return
+      seconds: 325
+    - title: Pretend
+      seconds: 238
+    - title: A Hopeless Recovery
+      seconds: 303
+    - title: Hajj
+      seconds: 335
+    - title: Hajj (Alternate Version)
+      seconds: 196
+  source: https://www.youtube.com/playlist?list=OLAK5uy_kl8aWJieFgni9RHQbSgWEWpPmmBcFI12Q
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Harriet The Spy
+  cover:
+    url: https://i.ytimg.com/vi/-3XJCRPppL8/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=-3XJCRPppL8
+    platform: youtube
+    embed:
+      type: youtube
+      video: -3XJCRPppL8
+  source: https://www.youtube.com/watch?v=-3XJCRPppL8
+- title: That Static
+  type: lp
+  year: 2001
+  with:
+  - That Static
+  cover:
+    url: https://i.ytimg.com/vi/QQsKdReD6qw/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=QQsKdReD6qw
+    platform: youtube
+    embed:
+      type: youtube
+      video: QQsKdReD6qw
+    tracks:
+    - title: Lesson In Mind Control
+      start: 0
+    - title: Ride The Wave
+      start: 219
+    - title: Fate Thrills
+      start: 564
+    - title: Shape Up And Wake Up
+      start: 734
+    - title: '*.* [Chasm Of Doom]'
+      start: 1027
+    - title: Superhero's Trick
+      start: 1329
+    - title: Pretty Pretty Locust
+      start: 1596
+    - title: Dumb Luck
+      start: 1856
+    - title: I Think I Fell
+      start: 2214
+    - title: No Nightmare
+      start: 2759
+    - title: Station No. Last
+      start: 3267
+    - title: Soundproof
+      start: 3456
+  source: https://www.youtube.com/watch?v=QQsKdReD6qw
+- title: Red! Dead!
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3982622502_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thumbnail.bandcamp.com/album/red-dead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 927085097
+  source: https://thumbnail.bandcamp.com/album/red-dead
+live: []
+members:
+- name: Justin Sinkovich
+  id: discogs:871676
+  status: current
+  roles:
+  - bass
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: The Poison Arrows
+    slug: null
+  - name: Atombombpocketknife
+    slug: null
+  - name: Acquaintances
+    slug: null
+  - name: New Action Four
+    slug: null
+- name: David Burns
+  id: discogs:881849
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Chino Horde
+    slug: null
+  - name: 12 Ft. 6
+    slug: null
+  - name: Atombombpocketknife
+    slug: null
+  - name: Hātful Day
+    slug: null
+- name: Jason Morris
+  id: discogs:2182671
+  status: current
+  roles:
+  - bass
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: New Action Four
+    slug: null
+- name: Steve Schmidt
+  id: discogs:2282858
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Chino Horde
+    slug: null
+  - name: Acquaintances
+    slug: null
+  - name: Generation Of Vipers
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1087538-Thumbnail
+- label: Bandcamp
+  url: https://thumbnail.bandcamp.com

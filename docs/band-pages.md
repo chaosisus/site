@@ -11,7 +11,7 @@ Hugo reads these files and builds a page for each band with `content/bands/_cont
 | `slug` | The file name and URL (`/bands/<slug>/`). Uses lowercase letters and dashes. |
 | `aka` | Other names for the same band. Search includes these names. |
 | `genres` | Up to two accepted scene labels: `screamo`, `emoviolence`, `emo-crust`, or the 90s `emo` lineage. |
-| `tags` | Up to three more specific styles, such as `post-metal`, `mathy`, `post-hardcore`, `crust`, `powerviolence`, or `noise`. |
+| `tags` | Up to three more specific styles, such as `post-metal`, `mathy`, `post-hardcore`, `emo-hardcore`, `crust`, `powerviolence`, or `noise`. |
 | `country`, `country_code` | The country name and ISO 3166-1 alpha-2 code. Used for the flag and country filter. |
 | `city`, `region` | The band's home city and state or province. |
 | `geo` | The city's `lat` and `lon` for the map. GeoNames must match the city and country to one place. A country alone has no map pin. |

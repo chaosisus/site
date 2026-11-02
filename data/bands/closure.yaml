@@ -1,0 +1,150 @@
+name: Closure
+slug: closure
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Rockville Centre
+region: New York
+geo: null
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Closure was a hardcore band from Rockville Centre, New York.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/03/closure-discography-1996-1997.html
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/88d3e8e8e9a49311bff87547b94301f9.jpg
+  width: 489
+  height: 489
+  page: https://www.last.fm/music/Closure/+images/88d3e8e8e9a49311bff87547b94301f9
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1086096
+releases:
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Breakwater
+  cover:
+    url: https://coverartarchive.org/release/658881b7-2c4b-4137-875a-cf7d7a92b4e2/36177409280-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=02P88DScEEg
+    platform: youtube
+    embed:
+      type: youtube
+      video: 02P88DScEEg
+    tracks:
+    - title: Breakwater - Eleven
+      start: 0
+    - title: Closure - Servant to silence
+      start: 444
+    - title: Closure - The children's crusade
+      start: 652
+  source: https://musicbrainz.org/release-group/134e4a60-f4d4-453f-a30f-5653793e6f02
+- title: Split
+  type: split
+  year: 1996
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/baH0NKgX5cw/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=baH0NKgX5cw
+    platform: youtube
+    embed:
+      type: youtube
+      video: baH0NKgX5cw
+    tracks:
+    - title: Servant Of Silence
+      start: 0
+    - title: The Children's Crusade
+      start: 201
+    - title: Eleven
+      start: 401
+  source: https://www.youtube.com/watch?v=baH0NKgX5cw
+- title: Closure
+  type: lp
+  year: 1997
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/lY33uHrlOA0/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=lY33uHrlOA0
+    platform: youtube
+    embed:
+      type: youtube
+      video: lY33uHrlOA0
+    tracks:
+    - title: KM
+      start: 0
+    - title: Sebastian
+      start: 314
+    - title: Silhouetted
+      start: 650
+    - title: Inferno
+      start: 944
+    - title: Time Off
+      start: 1261
+    - title: Untitled
+      start: 1567
+  source: https://musicbrainz.org/release-group/141ee6e5-6237-402f-a9c4-b568fa3b3def
+live: []
+members:
+- name: Mike Treff
+  id: discogs:4418772
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mark Spelbur
+  id: discogs:5423855
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Adam Gutwein
+  id: discogs:5423858
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Trevor Perry
+  id: discogs:5423859
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dave Spelbur
+  id: discogs:5423860
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/54f2eb66-1e95-4dae-99b2-95eed4888b14
+- label: Discogs
+  url: https://www.discogs.com/artist/1086096-Closure-2
