@@ -81,17 +81,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=m5QY2JRMBg4
-    platform: youtube
+    url: https://councilrecords.com/album/split-ep
+    platform: bandcamp
     embed:
-      type: youtube
-      video: m5QY2JRMBg4
-    tracks:
-    - title: Yaphet Kotto - Critical response
-      start: 0
-    - title: Suicide Nation - Collapse & Die
-      start: 220
-  source: https://musicbrainz.org/release-group/7b7c598e-b5ed-4045-8b73-0c4db9120d88
+      type: bandcamp
+      album: 3870648955
+  source: https://councilrecords.com/album/split-ep
   with_links:
   - name: Suicide Nation
     slug: null
@@ -120,20 +115,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=pXvR4roOMTw,Vbr-jDc6Mho
-    platform: youtube
+    url: https://councilrecords.com/album/usual-suspects
+    platform: bandcamp
     embed:
-      type: youtube
-      video: pXvR4roOMTw
-      videos:
-      - pXvR4roOMTw
-      - Vbr-jDc6Mho
-    tracks:
-    - title: Usual Suspects
-      seconds: 273
-    - title: According to History
-      seconds: 240
-  source: https://musicbrainz.org/release-group/19978eda-c73e-4ea4-998e-2a09a61989a9
+      type: bandcamp
+      album: 3504770361
+  source: https://councilrecords.com/album/usual-suspects
   with_links: []
 - title: Split
   type: split

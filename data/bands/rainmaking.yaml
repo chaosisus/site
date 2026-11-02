@@ -62,19 +62,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=sL3FcFPeUhk
-    platform: youtube
+    url: https://senza-sordino.bandcamp.com/album/senza-rainmaking-2026
+    platform: bandcamp
     embed:
-      type: youtube
-      video: sL3FcFPeUhk
-    tracks:
-    - title: rainmaking - Gush
-      start: 0
-    - title: Senza - Purging Stone
-      start: 407
-    - title: Senza - Spare Not the Flock
-      start: 572
-  source: https://www.discogs.com/release/38389920-rainmaking-Senza-3-Split
+      type: bandcamp
+      album: 6468069
+  source: https://senza-sordino.bandcamp.com/album/senza-rainmaking-2026
   with_links:
   - name: Senza
     slug: senza

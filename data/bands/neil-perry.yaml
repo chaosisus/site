@@ -208,25 +208,12 @@ releases:
     width: 600
     height: 510
   listen:
-    url: https://www.youtube.com/watch?v=qdJN8aQR9xs
-    platform: youtube
+    url: https://roboticempire.bandcamp.com/album/a-days-refrain-neil-perry-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: qdJN8aQR9xs
-    tracks:
-    - title: A Days Refrain – Force of habit
-      start: 0
-    - title: A Days Refrain – District eleven
-      start: 76
-    - title: A Days Refrain – Don't fake the funk
-      start: 218
-    - title: Neil Perry – Looking Back At The Way You Want To Be In The Future
-      start: 350
-    - title: Neil Perry – Fading Away Like The Rest Of Them
-      start: 408
-    - title: Neil Perry – Sorry For The Misunderstanding Mr. Watts...It Won't Happen Again
-      start: 580
-  source: https://www.discogs.com/master/1719608-A-Days-Refrain-Neil-Perry-2-Split
+      type: bandcamp
+      album: 2439459469
+  source: https://roboticempire.bandcamp.com/album/a-days-refrain-neil-perry-split
   with_links:
   - name: A Days Refrain
     slug: a-days-refrain

@@ -44,25 +44,12 @@ releases:
     width: 350
     height: 350
   listen:
-    url: https://www.youtube.com/watch?v=-kHesbeod0A
-    platform: youtube
+    url: https://innards.bandcamp.com/album/cool-out-mthrfkr
+    platform: bandcamp
     embed:
-      type: youtube
-      video: -kHesbeod0A
-    tracks:
-    - title: The Fight to Stay Awake // Phone Doc
-      start: 0
-    - title: Pitching Pennies
-      start: 145
-    - title: Still Smoldering
-      start: 241
-    - title: Guess What? You're Dead
-      start: 362
-    - title: Hey What's Up with That Basket of Crinkle Fries Behind Your Ear?
-      start: 455
-    - title: Memories Imploding // Accidents Bring Expletives
-      start: 679
-  source: https://www.discogs.com/release/3460827-Innards-Cool-Out-Mthrfkr
+      type: bandcamp
+      album: 864997629
+  source: https://innards.bandcamp.com/album/cool-out-mthrfkr
   with_links: []
 - title: No Scum Allowed
   type: split
@@ -115,12 +102,12 @@ releases:
     width: 350
     height: 350
   listen:
-    url: https://www.youtube.com/watch?v=iJHW7QUf3RY
-    platform: youtube
+    url: https://innards.bandcamp.com/album/tracing
+    platform: bandcamp
     embed:
-      type: youtube
-      video: iJHW7QUf3RY
-  source: https://www.discogs.com/master/1514141-Innards-Tracing
+      type: bandcamp
+      album: 3992873663
+  source: https://innards.bandcamp.com/album/tracing
   with_links: []
 - title: '4247'
   type: split

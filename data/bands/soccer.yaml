@@ -46,21 +46,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=QHYsCxICZX4
-    platform: youtube
+    url: https://ungulatestokyo.bandcamp.com/album/ungl-013-soccer-sonic-grandmother-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: QHYsCxICZX4
-    tracks:
-    - title: Soccer. - I'm Looking To Change My Future
-      start: 0
-    - title: Soccer. - The Summer Will Be Here Soon
-      start: 194
-    - title: Sonic Grandmother - Youth
-      start: 581
-    - title: Sonic Grandmother - Cats Around The Dog
-      start: 811
-  source: https://www.discogs.com/master/3473860-Soccer-Sonic-Grandmother-Split
+      type: bandcamp
+      album: 3613258711
+  source: https://ungulatestokyo.bandcamp.com/album/ungl-013-soccer-sonic-grandmother-split
   with_links:
   - name: Sonic Grandmother
     slug: null
@@ -108,12 +99,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=NMtP4c-Ukio
-    platform: youtube
+    url: https://bsdj.bandcamp.com/album/vs-self-soccer
+    platform: bandcamp
     embed:
-      type: youtube
-      video: NMtP4c-Ukio
-  source: https://www.discogs.com/master/4302489-Vs-Self-Soccer-Vs-Self-Soccer
+      type: bandcamp
+      album: 4134207347
+  source: https://bsdj.bandcamp.com/album/vs-self-soccer
   with_links:
   - name: Vs Self
     slug: vs-self

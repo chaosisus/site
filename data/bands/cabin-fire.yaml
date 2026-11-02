@@ -94,17 +94,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=kb2gH2x3iEM
-    platform: youtube
+    url: https://cabinfire.bandcamp.com/album/things-are-worse-than-ever
+    platform: bandcamp
     embed:
-      type: youtube
-      video: kb2gH2x3iEM
-    tracks:
-    - title: The Slow Death
-      start: 0
-    - title: Heavy Steps
-      start: 92
-  source: https://www.discogs.com/release/19177582-Cabin-Fire-Things-Are-Worse-Than-Ever
+      type: bandcamp
+      album: 999513165
+  source: https://cabinfire.bandcamp.com/album/things-are-worse-than-ever
   with_links: []
 - title: Split
   type: split

@@ -96,12 +96,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=X3aNPmT3xLQ
-    platform: youtube
+    url: https://emergencerecords.bandcamp.com/album/agresse-gueule
+    platform: bandcamp
     embed:
-      type: youtube
-      video: X3aNPmT3xLQ
-  source: https://www.discogs.com/master/401418-Brume-Retina-Agresse-Gueule
+      type: bandcamp
+      album: 1938254116
+  source: https://emergencerecords.bandcamp.com/album/agresse-gueule
   with_links: []
 live: []
 members:

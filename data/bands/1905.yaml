@@ -41,41 +41,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/playlist?list=PLA_qS9MO8WdeSE1Ev9Cj2bKbj8m7NDm_p
-    platform: youtube
+    url: https://exoticfever.bandcamp.com/album/voice
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: PLA_qS9MO8WdeSE1Ev9Cj2bKbj8m7NDm_p
-    tracks:
-    - title: 01 Introduction - 1905 (voice.)
-      seconds: 57
-    - title: 02 Control - 1905 (voice.)
-      seconds: 105
-    - title: 03 Fall - 1905 (voice.)
-      seconds: 163
-    - title: 04 Quote - 1905(voice.)
-      seconds: 199
-    - title: 05 Voice - 1905 (voice.)
-      seconds: 115
-    - title: 06 can't change everything
-      seconds: 175
-    - title: 07 Side By Side - 1905 (voice.)
-      seconds: 144
-    - title: 08 Missing - 1905 (voice.)
-      seconds: 219
-    - title: 09 Go - 1905 (voice.)
-      seconds: 403
-    - title: 10 Throw - 1905 (voice.)
-      seconds: 93
-    - title: 11 You're Wrong - 1905 (voice.)
-      seconds: 129
-    - title: 12 Silhouette - 1905 (voice.)
-      seconds: 138
-    - title: 13 A Conversation - 1905 (voice.)
-      seconds: 81
-    - title: 14 For Sale - 1905 (voice.)
-      seconds: 252
-  source: https://musicbrainz.org/release-group/3e4d415a-19fd-3563-914a-660b4186d7aa
+      type: bandcamp
+      album: 405055192
+  source: https://exoticfever.bandcamp.com/album/voice
   with_links: []
 - title: Split
   type: split
@@ -87,12 +58,12 @@ releases:
     width: 500
     height: 500
   listen:
-    url: https://www.youtube.com/watch?v=hM_LTyH1F7M
-    platform: youtube
+    url: https://stonehengerecords.bandcamp.com/album/split-4
+    platform: bandcamp
     embed:
-      type: youtube
-      video: hM_LTyH1F7M
-  source: https://musicbrainz.org/release-group/ce032506-eeda-3df7-a074-7cdd00c9699c
+      type: bandcamp
+      album: 1091424818
+  source: https://stonehengerecords.bandcamp.com/album/split-4
   with_links:
   - name: Amanda Woodward
     slug: amanda-woodward

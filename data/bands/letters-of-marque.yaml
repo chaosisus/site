@@ -61,8 +61,13 @@ releases:
     url: https://coverartarchive.org/release/6bdcd54e-fa3b-4992-b203-94a67f1af48d/46255609436-1200.jpg
     width: 1200
     height: 1200
-  listen: null
-  source: https://musicbrainz.org/release-group/cd98880e-770b-4156-badc-a0f8c9399a3c
+  listen:
+    url: https://diskusa.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4056248910
+  source: https://diskusa.bandcamp.com/album/four-way-split
   with_links:
   - name: snowfall
     slug: null

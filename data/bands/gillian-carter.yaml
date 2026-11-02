@@ -165,12 +165,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=62YejKBEzek
-    platform: youtube
+    url: https://moths.bandcamp.com/album/split-w-gillian-carter
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 62YejKBEzek
-  source: https://musicbrainz.org/release-group/712a2fe6-2bcc-41cc-9d4a-d60015755965
+      type: bandcamp
+      album: 2912038018
+  source: https://moths.bandcamp.com/album/split-w-gillian-carter
   with_links:
   - name: Moths
     slug: moths

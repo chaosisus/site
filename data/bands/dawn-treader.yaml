@@ -43,12 +43,12 @@ releases:
     width: 567
     height: 503
   listen:
-    url: https://www.youtube.com/watch?v=U-wqiHMVeyw
-    platform: youtube
+    url: https://dawntreader.bandcamp.com/album/dawn-treader
+    platform: bandcamp
     embed:
-      type: youtube
-      video: U-wqiHMVeyw
-  source: https://www.discogs.com/master/1396839-Dawn-Treader-Dawn-Treader
+      type: bandcamp
+      album: 3727356640
+  source: https://dawntreader.bandcamp.com/album/dawn-treader
   with_links: []
 - title: Split
   type: split
@@ -98,26 +98,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_n_HYwelRXz47F6QtFVmBo3oXUP9f6mWns
-    platform: youtube
-    tracks:
-    - title: Fuck You, We're Dawn Treader
-      seconds: 242
-    - title: Message In A Bottle
-      seconds: 379
-    - title: Friends (intro)
-      seconds: 186
-    - title: With A Little Help From My Friends
-      seconds: 275
-    - title: Road Warriors
-      seconds: 314
-    - title: Rain On Funeral Day
-      seconds: 335
-    - title: Gasp (intro)
-      seconds: 210
-    - title: Gasp
-      seconds: 420
-  source: https://www.discogs.com/release/37703307-Dawn-Treader-Deconstructing-The-Coffin
+    url: https://dawntreader.bandcamp.com/album/deconstructing-the-coffin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1593732789
+  source: https://dawntreader.bandcamp.com/album/deconstructing-the-coffin
   with_links: []
 live:
 - title: Dawn Treader - 08/08/2010 - Tournament of Warriors - Allston, MA (live, full set)

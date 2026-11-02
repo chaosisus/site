@@ -46,12 +46,12 @@ releases:
     width: 582
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=rPEtIJ8edu8
-    platform: youtube
+    url: https://ninosymbolohhh.bandcamp.com/album/split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: rPEtIJ8edu8
-  source: https://www.discogs.com/master/4219119-Niño-Symbol-Ohhh-Teoría-De-Un-Sueño-Muerto-Niño-Symbol-Ohhh-Teoría-De-Un-Sueño-Muerto
+      type: bandcamp
+      album: 3614804508
+  source: https://ninosymbolohhh.bandcamp.com/album/split
   with_links:
   - name: Niño Symbol Ohhh!
     slug: nino-symbol-ohhh

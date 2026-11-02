@@ -47,12 +47,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=IMUazxzUC1k
-    platform: youtube
+    url: https://suislalune.bandcamp.com/album/suis-la-lune
+    platform: bandcamp
     embed:
-      type: youtube
-      video: IMUazxzUC1k
-  source: https://musicbrainz.org/release-group/8b94ca59-493a-4900-9fdc-be7c1faacc66
+      type: bandcamp
+      album: 4160172762
+  source: https://suislalune.bandcamp.com/album/suis-la-lune
   with_links: []
 - title: Quiet, Pull The Strings!
   type: lp

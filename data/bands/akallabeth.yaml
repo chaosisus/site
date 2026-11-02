@@ -59,12 +59,12 @@ releases:
     width: 600
     height: 598
   listen:
-    url: https://www.youtube.com/watch?v=R1ZqBwy_49k
-    platform: youtube
+    url: https://astheniatokyo.bandcamp.com/album/split-7-with-akallabeth
+    platform: bandcamp
     embed:
-      type: youtube
-      video: R1ZqBwy_49k
-  source: https://www.discogs.com/release/8909380-Akallabeth-Asthenia-2-Akallabeth-Asthenia
+      type: bandcamp
+      album: 520351524
+  source: https://astheniatokyo.bandcamp.com/album/split-7-with-akallabeth
 - title: Split
   type: split
   year: 2016

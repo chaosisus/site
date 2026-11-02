@@ -103,29 +103,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_mgNVZamRs_5YRzkAnNJlmWtfR7bkexQ1s
-    platform: youtube
+    url: https://celesteband.bandcamp.com/album/assassine-s
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_mgNVZamRs_5YRzkAnNJlmWtfR7bkexQ1s
-    tracks:
-    - title: Des torrents de coups
-      seconds: 297
-    - title: De tes yeux bleus perlés
-      seconds: 324
-    - title: Nonchalantes de beauté
-      seconds: 330
-    - title: Draguée tout au fond
-      seconds: 219
-    - title: (A)
-      seconds: 280
-    - title: Il a tant rêvé d'elles
-      seconds: 337
-    - title: Elle se répète froidement
-      seconds: 249
-    - title: Le cœur noir charbon
-      seconds: 439
-  source: https://www.discogs.com/master/2483503-Celeste-4-Assassines
+      type: bandcamp
+      album: 2444273222
+  source: https://celesteband.bandcamp.com/album/assassine-s
   with_links: []
 - title: Epilogue(s)
   type: ep
@@ -136,19 +119,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=6cSjGjUZYD0
-    platform: youtube
+    url: https://celesteband.bandcamp.com/album/epilogue-s
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 6cSjGjUZYD0
-    tracks:
-    - title: Il se vide lentement
-      start: 0
-    - title: Plisse les yeux jusqu'au sang
-      start: 260
-    - title: With idle hands
-      start: 581
-  source: https://www.discogs.com/master/3309289-Celeste-4-Epilogues
+      type: bandcamp
+      album: 2943477279
+  source: https://celesteband.bandcamp.com/album/epilogue-s
   with_links: []
 live:
 - title: Celeste on Audiotree Live (Full Session)

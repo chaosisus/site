@@ -56,27 +56,12 @@ releases:
     width: 544
     height: 544
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_kgkU8aPhKN55g2kmfXjpFmHbs2c5MT5IQ
-    platform: youtube
+    url: https://forgeagainrecords.bandcamp.com/album/balboa-nitro-mega-prayer
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_kgkU8aPhKN55g2kmfXjpFmHbs2c5MT5IQ
-    tracks:
-    - title: Skeleton Bay
-      seconds: 136
-    - title: Curare
-      seconds: 122
-    - title: Renga
-      seconds: 220
-    - title: Rotgut
-      seconds: 270
-    - title: Article 9
-      seconds: 271
-    - title: Filter
-      seconds: 425
-    - title: Heikousen
-      seconds: 347
-  source: https://www.discogs.com/master/1216733-Balboa-5-Nitro-Mega-Prayer-Balboa-Nitro-Mega-Prayer
+      type: bandcamp
+      album: 1935519175
+  source: https://forgeagainrecords.bandcamp.com/album/balboa-nitro-mega-prayer
   with_links:
   - name: Nitro Mega Prayer
     slug: nitro-mega-prayer

@@ -56,52 +56,12 @@ releases:
     width: 590
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=kF91JTvkaT0
-    platform: youtube
+    url: https://shoverec.bandcamp.com/album/split-11
+    platform: bandcamp
     embed:
-      type: youtube
-      video: kF91JTvkaT0
-    tracks:
-    - title: Grinding Halt – Einde Voorstelling
-      start: 0
-      side: A
-    - title: Grinding Halt – Belang En Rijk
-      start: 155
-      side: A
-    - title: Grinding Halt – Stoelendans
-      start: 283
-      side: A
-    - title: Grinding Halt – Voor Het Slapen Gaan
-      start: 342
-      side: A
-    - title: Grinding Halt – Weer(zin)werk
-      start: 478
-      side: A
-    - title: Grinding Halt – Folklore
-      start: 648
-      side: A
-    - title: Vuur – Stigma
-      start: 772
-      side: B
-    - title: Vuur – No Way Out
-      start: 896
-      side: B
-    - title: Vuur – Halt...Hammerzeit!
-      start: 931
-      side: B
-    - title: Vuur – Island
-      start: 943
-      side: B
-    - title: Vuur – Sharia
-      start: 1028
-      side: B
-    - title: Vuur – Memorial
-      start: 1224
-      side: B
-    - title: Vuur – Happy Few
-      start: 1279
-      side: B
-  source: https://www.discogs.com/release/2608599-Grinding-Halt-2-Vuur-Vuur-Grinding-Halt
+      type: bandcamp
+      album: 2934375232
+  source: https://shoverec.bandcamp.com/album/split-11
   with_links:
   - name: Vuur
     slug: null
@@ -150,17 +110,12 @@ releases:
     width: 336
     height: 336
   listen:
-    url: https://www.youtube.com/watch?v=vObZFsp0XXM
-    platform: youtube
+    url: https://sprookjeshof.bandcamp.com/album/split-w-diet-pills-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: vObZFsp0XXM
-    tracks:
-    - title: A Grinding Halt - Galg & Rad
-      start: 0
-    - title: B Diet Pills - Butcher
-      start: 251
-  source: https://www.discogs.com/release/3172871-Grinding-Halt-2-Diet-Pills-Grinding-Halt-Diet-Pills
+      type: bandcamp
+      album: 256907564
+  source: https://sprookjeshof.bandcamp.com/album/split-w-diet-pills-7
   with_links:
   - name: Diet Pills
     slug: null
@@ -174,17 +129,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=yBcVmsozb1M
-    platform: youtube
+    url: https://daighila.bandcamp.com/album/split-w-grinding-halt
+    platform: bandcamp
     embed:
-      type: youtube
-      video: yBcVmsozb1M
-    tracks:
-    - title: Daighila - Malicious Idol / Pretence
-      start: 0
-    - title: Grinding Halt - Vaudeville
-      start: 334
-  source: https://www.discogs.com/release/5842560-Daighila-Grinding-Halt-2-Daighila-Grinding-Halt-Split-7
+      type: bandcamp
+      album: 2408031965
+  source: https://daighila.bandcamp.com/album/split-w-grinding-halt
   with_links:
   - name: Daighila
     slug: daighila

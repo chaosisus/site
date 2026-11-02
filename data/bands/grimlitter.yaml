@@ -51,17 +51,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_nMW4pGA6uYjezon5UO0vjpJV3cxLjwx4w
-    platform: youtube
+    url: https://grimlitter.bandcamp.com/album/follicle
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_nMW4pGA6uYjezon5UO0vjpJV3cxLjwx4w
-    tracks:
-    - title: Glass
-      seconds: 152
-    - title: She Views Her Canvas
-      seconds: 182
-  source: https://www.discogs.com/master/3550121-Grimlitter-Follicle
+      type: bandcamp
+      album: 3155716283
+  source: https://grimlitter.bandcamp.com/album/follicle
 live: []
 members: []
 connected: []

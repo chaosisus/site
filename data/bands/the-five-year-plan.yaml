@@ -54,25 +54,12 @@ releases:
     width: 1280
     height: 720
   listen:
-    url: https://www.youtube.com/watch?v=WFNfPTLHCmc
-    platform: youtube
+    url: https://jamesmarch.bandcamp.com/album/split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: WFNfPTLHCmc
-    tracks:
-    - title: The Five Year Plan! – Another Family Moment
-      start: 0
-    - title: The Five Year Plan! – The Means Of Production
-      start: 128
-    - title: The Five Year Plan! – Everyone Has Their Own Side Of The Story
-      start: 182
-    - title: The Five Year Plan! – Swan Song
-      start: 249
-    - title: Greta Garbo – Night Of The Wolf
-      start: 362
-    - title: Greta Garbo – Rally The Troops
-      start: 565
-  source: https://www.youtube.com/watch?v=WFNfPTLHCmc
+      type: bandcamp
+      album: 3224997277
+  source: https://jamesmarch.bandcamp.com/album/split
 live: []
 members: []
 connected: []

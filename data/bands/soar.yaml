@@ -58,12 +58,12 @@ releases:
     width: 598
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=PK4luHFuj3E
-    platform: youtube
+    url: https://stonehengerecords.bandcamp.com/album/split-5
+    platform: bandcamp
     embed:
-      type: youtube
-      video: PK4luHFuj3E
-  source: https://www.discogs.com/master/170765-Soar-Grievance-Split-EP
+      type: bandcamp
+      album: 3569607490
+  source: https://stonehengerecords.bandcamp.com/album/split-5
   with_links:
   - name: Grievance
     slug: null

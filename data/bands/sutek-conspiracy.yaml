@@ -99,12 +99,12 @@ releases:
     width: 600
     height: 591
   listen:
-    url: https://www.youtube.com/watch?v=iVsTE8eurr4
-    platform: youtube
+    url: https://murdockbastards.bandcamp.com/album/murdock-sutek-conspiracy-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: iVsTE8eurr4
-  source: https://www.discogs.com/release/749958-Murdock-6-Sutek-Conspiracy-Murdock-Sutek-Conspiracy
+      type: bandcamp
+      album: 2260376165
+  source: https://murdockbastards.bandcamp.com/album/murdock-sutek-conspiracy-split
   with_links:
   - name: Murdock
     slug: null

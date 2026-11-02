@@ -34,12 +34,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=0YLgN5LvehY
-    platform: youtube
+    url: https://bowlingrecords.bandcamp.com/album/marzo-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 0YLgN5LvehY
-  source: https://www.discogs.com/release/34271608-Club-De-Pesca-Estar-Roto-Nos-Hace-Invencibles-Marzo-Split
+      type: bandcamp
+      album: 1455976025
+  source: https://bowlingrecords.bandcamp.com/album/marzo-split
 live: []
 members: []
 connected: []

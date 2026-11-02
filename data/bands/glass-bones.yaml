@@ -93,12 +93,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=bLnpCOVMuc0
-    platform: youtube
+    url: https://smallmammal.bandcamp.com/album/the-same-stories-that-never-get-old
+    platform: bandcamp
     embed:
-      type: youtube
-      video: bLnpCOVMuc0
-  source: https://glassbonestheband.bandcamp.com/album/the-same-stories-that-never-get-old
+      type: bandcamp
+      album: 1564530224
+  source: https://smallmammal.bandcamp.com/album/the-same-stories-that-never-get-old
   with_links: []
 - title: Nesh
   type: ep

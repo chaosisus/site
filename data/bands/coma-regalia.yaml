@@ -68,12 +68,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=2F-RI-Iewb8
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/quantis-coma-regalia-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 2F-RI-Iewb8
-  source: https://musicbrainz.org/release-group/f3947e8f-1dce-4cb2-8dd8-58faeabf2040
+      type: bandcamp
+      album: 289536672
+  source: https://middlemanrecords.bandcamp.com/album/quantis-coma-regalia-split-7
   with_links:
   - name: Quantis
     slug: quantis
@@ -106,7 +106,7 @@ releases:
     url: https://coverartarchive.org/release/0e2183a1-e040-47e7-8033-8449fb82a8c9/41290354639-1200.jpg
     width: 1200
     height: 1200
-  listen: &id001
+  listen:
     url: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
     platform: bandcamp
     embed:
@@ -125,7 +125,12 @@ releases:
     url: https://coverartarchive.org/release/4aa8fa05-9756-4ae4-b4f8-c665f8fe2a86/41595619438-1200.jpg
     width: 1200
     height: 1200
-  listen: *id001
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 329806278
   source: https://musicbrainz.org/release-group/156efd4b-b05e-4a3a-89c8-521d1911446e
   with_links:
   - name: Marital Roles
@@ -139,7 +144,12 @@ releases:
     url: https://coverartarchive.org/release/0772e2cc-b3fe-423a-9b4e-5ae88d71dd60/41595601997-1200.jpg
     width: 1200
     height: 1200
-  listen: *id001
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 329806278
   source: https://musicbrainz.org/release-group/90428354-502c-43af-a921-c08733c44034
   with_links:
   - name: VOWEL
@@ -224,25 +234,12 @@ releases:
     width: 500
     height: 500
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_lAsqp49V736tDBPLv_nDmuO5G_tLgW2Jo
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/cavalcades-coma-regalia-heart-on-my-sleeve-split-10
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_lAsqp49V736tDBPLv_nDmuO5G_tLgW2Jo
-    tracks:
-    - title: Distort
-      seconds: 162
-    - title: Morning Eyes
-      seconds: 192
-    - title: What It Costs
-      seconds: 171
-    - title: What It's Worth
-      seconds: 159
-    - title: A Fabrication Of Life
-      seconds: 261
-    - title: Petticoat In Ashes
-      seconds: 242
-  source: https://musicbrainz.org/release-group/1572cff9-ae51-4da0-b24e-eb496eda277a
+      type: bandcamp
+      album: 2820245504
+  source: https://middlemanrecords.bandcamp.com/album/cavalcades-coma-regalia-heart-on-my-sleeve-split-10
   with_links:
   - name: Cavalcades
     slug: null
@@ -258,12 +255,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=cnJjCnLl1KI
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-book-of-caverns-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: cnJjCnLl1KI
-  source: https://musicbrainz.org/release-group/92d8d650-0612-42ba-83aa-69a2c8ac9049
+      type: bandcamp
+      album: 1298749459
+  source: https://middlemanrecords.bandcamp.com/album/coma-regalia-book-of-caverns-split-7
   with_links:
   - name: Book of Caverns
     slug: book-of-caverns
@@ -277,12 +274,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=afsdp_3wJSM
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-gas-up-yr-hearse-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: afsdp_3wJSM
-  source: https://musicbrainz.org/release-group/35cb9a3e-c764-4f3c-bb85-9a5685233c1f
+      type: bandcamp
+      album: 3497716584
+  source: https://middlemanrecords.bandcamp.com/album/coma-regalia-gas-up-yr-hearse-split-7
   with_links:
   - name: Gas Up Yr Hearse!
     slug: gas-up-yr-hearse
@@ -346,7 +343,7 @@ releases:
     url: https://coverartarchive.org/release/a111f7bb-b5a2-4f76-a59e-53243e228c5f/41595707851-1200.jpg
     width: 1200
     height: 1200
-  listen: &id002
+  listen:
     url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
     platform: bandcamp
     embed:
@@ -366,7 +363,13 @@ releases:
     url: https://coverartarchive.org/release/3d29637a-9c72-4629-84c7-604f4b56f5db/43766189756-1200.jpg
     width: 1200
     height: 1200
-  listen: *id002
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 428409662
+    source: editor
   source: https://musicbrainz.org/release-group/036b5fa3-6aba-4bfd-ab12-7dda548fc360
   with_links:
   - name: Foxmoulder
@@ -429,27 +432,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=Yy1KrXChAFU
-    platform: youtube
+    url: https://erosmassacreband.bandcamp.com/album/eros-massacre-coma-regalia-split-8
+    platform: bandcamp
     embed:
-      type: youtube
-      video: Yy1KrXChAFU
-    tracks:
-    - title: Past Mistakes/Future Wisdom Pt 1
-      start: 0
-    - title: You're Nothing
-      start: 62
-    - title: Two Clicks To Be An Ignorant
-      start: 238
-    - title: Between The Mask And The Livid
-      start: 265
-    - title: Guilt
-      start: 384
-    - title: Regret
-      start: 494
-    - title: Amnesty
-      start: 647
-  source: https://musicbrainz.org/release-group/1529529f-9c60-48af-8d6f-e272c04ef58b
+      type: bandcamp
+      album: 863963255
+  source: https://erosmassacreband.bandcamp.com/album/eros-massacre-coma-regalia-split-8
   with_links:
   - name: Eros + Massacre
     slug: eros-massacre
@@ -463,17 +451,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=Hd63HmEE5Yo
-    platform: youtube
+    url: https://kaorunagisa.bandcamp.com/album/kaoru-nagisa-coma-regalia-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: Hd63HmEE5Yo
-    tracks:
-    - title: Kaoru Nagisa - Daionaea Municipalis
-      start: 0
-    - title: Coma Regalia - MQWC
-      start: 113
-  source: https://musicbrainz.org/release-group/81347462-ac66-4eaf-8956-d126cda17403
+      type: bandcamp
+      album: 3145686173
+  source: https://kaorunagisa.bandcamp.com/album/kaoru-nagisa-coma-regalia-split
   with_links:
   - name: Kaoru Nagisa
     slug: kaoru-nagisa
@@ -545,7 +528,7 @@ releases:
     url: https://coverartarchive.org/release/1e10a243-25ac-4db5-a5a0-226003a9ba03/41399355102-1200.jpg
     width: 1200
     height: 1200
-  listen: &id003
+  listen:
     url: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
     platform: bandcamp
     embed:
@@ -565,7 +548,13 @@ releases:
     url: https://coverartarchive.org/release/50f47e8f-d867-4460-b5e3-3641fc2f151b/41936042086-1200.jpg
     width: 1200
     height: 1200
-  listen: *id003
+  listen:
+    url: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 837322586
+    source: editor
   source: https://musicbrainz.org/release-group/bf3996d6-9c46-4d83-bc7f-8762f74c336f
   with_links:
   - name: Gillian Carter
@@ -658,12 +647,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=zu6DBiwn_CM
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/yarrow
+    platform: bandcamp
     embed:
-      type: youtube
-      video: zu6DBiwn_CM
-  source: https://musicbrainz.org/release-group/3f51bf89-edaf-43fc-b4ec-52431c5803e7
+      type: bandcamp
+      album: 1209467098
+  source: https://middlemanrecords.bandcamp.com/album/yarrow
   with_links:
   - name: Untold Want
     slug: untold-want
@@ -681,12 +670,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=h0a2AOtt2XQ
-    platform: youtube
+    url: https://adornorecords.bandcamp.com/album/split-2
+    platform: bandcamp
     embed:
-      type: youtube
-      video: h0a2AOtt2XQ
-  source: https://musicbrainz.org/release-group/c4c5b4cd-8680-47de-8f1f-9b8a6c5fe5db
+      type: bandcamp
+      album: 2713081839
+  source: https://adornorecords.bandcamp.com/album/split-2
   with_links:
   - name: Drei Affen
     slug: drei-affen

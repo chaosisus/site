@@ -112,25 +112,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_l87YQS3oSPDMD9Yc1ABnG6hDuIEdtkY-E
-    platform: youtube
+    url: https://momentofcollapserecords.bandcamp.com/album/le-pr-o-je-suis-mort-dolcim-men-as-trees-dying-in-motion
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_l87YQS3oSPDMD9Yc1ABnG6hDuIEdtkY-E
-    tracks:
-    - title: L'avenir Nous Appartiendra
-      seconds: 693
-    - title: Claire, Advertising, 31
-      seconds: 242
-    - title: Discovery
-      seconds: 709
-    - title: In Meiner Welt
-      seconds: 186
-    - title: Fürchtet Unsere Sanftmut
-      seconds: 184
-    - title: Komet
-      seconds: 205
-  source: https://www.discogs.com/release/2430430-Men-As-Trees-Dying-In-Motion-Le-Pre-Ou-Je-Suis-Mort-Dolcim-Men-As-Trees-Dying-In-Motion-Le-Pre-Ou-Je
+      type: bandcamp
+      album: 3036555155
+  source: https://momentofcollapserecords.bandcamp.com/album/le-pr-o-je-suis-mort-dolcim-men-as-trees-dying-in-motion
   with_links:
   - name: Men As Trees
     slug: null

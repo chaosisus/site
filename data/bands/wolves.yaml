@@ -58,37 +58,12 @@ releases:
     width: 320
     height: 320
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_nMSRZm_WLE08YAsFIuape1IH02jgAef44
-    platform: youtube
+    url: https://wolveshc.bandcamp.com/album/art-culture-work
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_nMSRZm_WLE08YAsFIuape1IH02jgAef44
-    tracks:
-    - title: '9'
-      seconds: 96
-    - title: Untitled 1
-      seconds: 9
-    - title: '2'
-      seconds: 84
-    - title: Untitled 2
-      seconds: 77
-    - title: '1'
-      seconds: 112
-    - title: '6'
-      seconds: 208
-    - title: Untitled 3
-      seconds: 51
-    - title: '7'
-      seconds: 221
-    - title: '3'
-      seconds: 150
-    - title: '8'
-      seconds: 220
-    - title: Untitled 4
-      seconds: 75
-    - title: '4'
-      seconds: 217
-  source: https://www.discogs.com/master/337035-Wolves-ArtCultureWork
+      type: bandcamp
+      album: 270296942
+  source: https://wolveshc.bandcamp.com/album/art-culture-work
   with_links: []
 - title: Simulation.Transparency.Alienation
   type: ep
@@ -99,21 +74,12 @@ releases:
     width: 600
     height: 593
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_lpWQH6npdvQ6X9pwPm3iQfdCuEScWDJvo
-    platform: youtube
+    url: https://wolveshc.bandcamp.com/album/simulation-transparency-alienation
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_lpWQH6npdvQ6X9pwPm3iQfdCuEScWDJvo
-    tracks:
-    - title: '14'
-      seconds: 317
-    - title: '15'
-      seconds: 156
-    - title: '12'
-      seconds: 208
-    - title: '13'
-      seconds: 479
-  source: https://www.discogs.com/master/350240-Wolves-SimulationTransparencyAlienation
+      type: bandcamp
+      album: 1255256212
+  source: https://wolveshc.bandcamp.com/album/simulation-transparency-alienation
   with_links: []
 - title: Split
   type: split

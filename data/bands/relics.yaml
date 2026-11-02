@@ -62,12 +62,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=AZWg51kxYkY
-    platform: youtube
+    url: https://relicshc.bandcamp.com/album/we-owe-ourselves-this
+    platform: bandcamp
     embed:
-      type: youtube
-      video: AZWg51kxYkY
-  source: https://www.discogs.com/master/616660-Relics-2-We-Owe-Ourselves-This
+      type: bandcamp
+      album: 1691930605
+  source: https://relicshc.bandcamp.com/album/we-owe-ourselves-this
   with_links: []
 live: []
 members:

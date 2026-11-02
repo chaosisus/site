@@ -172,7 +172,12 @@ releases:
     url: https://f4.bcbits.com/img/a1655353908_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://tarkovsky.bandcamp.com/album/tarkovsky-rape-tape-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3121641199
   source: https://tarkovsky.bandcamp.com/album/tarkovsky-rape-tape-split
   with_links:
   - name: Rape
@@ -186,8 +191,13 @@ releases:
     url: https://i.discogs.com/L2W5tC4xRb7ataywHYiU_WxlmOqkj87c6mYj_7ehVsQ/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MTc5/ODMtMTY4MjUxNjY2/NS0xMjExLmpwZWc.jpeg
     width: 600
     height: 566
-  listen: null
-  source: https://www.discogs.com/release/7617983-YСПЕХ-Tarkovsky-YСПЕХ-Tarkovsky
+  listen:
+    url: https://uspeh.bandcamp.com/album/split-w-tarkovsky
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2865680870
+  source: https://uspeh.bandcamp.com/album/split-w-tarkovsky
   with_links:
   - name: YСПЕХ!
     slug: null

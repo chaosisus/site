@@ -87,12 +87,12 @@ releases:
     width: 590
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=VNFIdL0GCtw
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-laeirs-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: VNFIdL0GCtw
-  source: https://www.discogs.com/master/558264-Coma-Regalia-Laeirs-Coma-Regalia-Laeirs-Split
+      type: bandcamp
+      album: 158256315
+  source: https://middlemanrecords.bandcamp.com/album/coma-regalia-laeirs-split-7
   with_links:
   - name: Coma Regalia
     slug: coma-regalia
@@ -104,8 +104,13 @@ releases:
     url: https://i.discogs.com/uinr2J7wajYEhrhiM7g3dpydLihb61MO36hsF0bBxo4/rs:fit/g:sm/q:90/h:454/w:457/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MzE3/NjktMTM2NDcxMDUy/MS0yNDU1LmpwZWc.jpeg
     width: 457
     height: 454
-  listen: null
-  source: https://www.discogs.com/release/4431769-Laeirs-Emotional-Blackmail
+  listen:
+    url: https://laeirsnoise.bandcamp.com/album/emotional-blackmail
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4266390515
+  source: https://laeirsnoise.bandcamp.com/album/emotional-blackmail
   with_links: []
 - title: Split
   type: split

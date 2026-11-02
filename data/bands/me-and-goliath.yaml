@@ -87,12 +87,12 @@ releases:
     width: 350
     height: 350
   listen:
-    url: https://www.youtube.com/watch?v=mkR2xv-STQk
-    platform: youtube
+    url: https://city17records.bandcamp.com/album/autarkeia-me-and-goliath-split-12
+    platform: bandcamp
     embed:
-      type: youtube
-      video: mkR2xv-STQk
-  source: https://www.discogs.com/release/6057729-Autarkeia-Me-And-Goliath-Autarkeia-Me-And-Goliath
+      type: bandcamp
+      album: 1220370090
+  source: https://city17records.bandcamp.com/album/autarkeia-me-and-goliath-split-12
   with_links:
   - name: Autarkeia
     slug: autarkeia

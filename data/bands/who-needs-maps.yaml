@@ -58,12 +58,12 @@ releases:
     width: 597
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=LTchEKwHY1k
-    platform: youtube
+    url: https://emergencerecords.bandcamp.com/album/hiro-who-needs-maps
+    platform: bandcamp
     embed:
-      type: youtube
-      video: LTchEKwHY1k
-  source: https://www.discogs.com/master/3910327-Hiro-17-Who-Needs-Maps-Hiro-Who-Needs-Maps
+      type: bandcamp
+      album: 1118326702
+  source: https://emergencerecords.bandcamp.com/album/hiro-who-needs-maps
   with_links:
   - name: Hiro
     slug: null

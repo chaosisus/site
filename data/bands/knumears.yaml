@@ -108,12 +108,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=8XIqBFt7Wqo
-    platform: youtube
+    url: https://larry187.bandcamp.com/album/4-way-super-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 8XIqBFt7Wqo
-  source: https://musicbrainz.org/release-group/ecb3f1bd-c538-44b5-aca8-e279f0cc270e
+      type: bandcamp
+      album: 944037993
+  source: https://larry187.bandcamp.com/album/4-way-super-split
   with_links:
   - name: Catalyst...
     slug: catalyst

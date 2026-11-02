@@ -282,12 +282,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=SEunWZsGND4
-    platform: youtube
+    url: https://noidearecords.bandcamp.com/album/ampere-raein-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: SEunWZsGND4
-  source: https://musicbrainz.org/release-group/23b6fa50-7317-40ae-a3de-032c057b4474
+      type: bandcamp
+      album: 3727480974
+  source: https://noidearecords.bandcamp.com/album/ampere-raein-split
   with_links:
   - name: Raein
     slug: raein

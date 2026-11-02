@@ -42,11 +42,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=YbMMM3b72os
-    platform: youtube
+    url: https://thevaultrecordstore.bandcamp.com/album/for-the-good-sleep
+    platform: bandcamp
     embed:
-      type: youtube
-      video: YbMMM3b72os
+      type: bandcamp
+      album: 2696033900
   source: https://thevaultrecordstore.bandcamp.com/album/for-the-good-sleep
   with_links: []
 live: []

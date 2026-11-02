@@ -134,12 +134,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=02fXqH3k0Zw
-    platform: youtube
+    url: https://massanera.bandcamp.com/album/quatro-vientos-cinco-soles
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 02fXqH3k0Zw
-  source: https://www.discogs.com/master/3385063-massa-nera-Quiet-Fear-Quatro-Vientos--Cinco-Soles
+      type: bandcamp
+      album: 352827344
+  source: https://massanera.bandcamp.com/album/quatro-vientos-cinco-soles
   with_links:
   - name: massa nera
     slug: massa-nera

@@ -44,12 +44,12 @@ releases:
     width: 336
     height: 336
   listen:
-    url: https://www.youtube.com/watch?v=Gg7rrfM4Pjs
-    platform: youtube
+    url: https://gantz-officiel.bandcamp.com/album/our-vision
+    platform: bandcamp
     embed:
-      type: youtube
-      video: Gg7rrfM4Pjs
-  source: https://www.discogs.com/release/5627774-Gantz-Our-Vision
+      type: bandcamp
+      album: 1101184306
+  source: https://gantz-officiel.bandcamp.com/album/our-vision
   with_links: []
 - title: 318 366 .2.
   type: ep
@@ -60,8 +60,13 @@ releases:
     url: https://f4.bcbits.com/img/a0916411365_10.jpg
     width: 1200
     height: 1200
-  listen: null
-  source: https://www.discogs.com/release/2981957-Gantz-318-366-2
+  listen:
+    url: https://gantz-officiel.bandcamp.com/album/3183662
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 729291883
+  source: https://gantz-officiel.bandcamp.com/album/3183662
   with_links:
   - name: 318 366 .2. [Album]
     slug: null
@@ -116,25 +121,12 @@ releases:
     width: 364
     height: 364
   listen:
-    url: https://www.youtube.com/watch?v=e8fQhBXF9E8
-    platform: youtube
+    url: https://gantz-officiel.bandcamp.com/album/gantz-cleaner
+    platform: bandcamp
     embed:
-      type: youtube
-      video: e8fQhBXF9E8
-    tracks:
-    - title: CLEANER – Soshite Wakakusa No Ironisomari
-      start: 0
-    - title: CLEANER – Murasaki
-      start: 480
-    - title: CLEANER – Kou No Shitade
-      start: 665
-    - title: GANTZ – Il fit un temps
-      start: 1053
-    - title: GANTZ – Des millions de façons de vivre, des millions de façons de mourir
-      start: 1491
-    - title: GANTZ – Une lueur
-      start: 1683
-  source: https://www.discogs.com/master/401356-Gantz-Cleaner-2-Gantz-Cleaner
+      type: bandcamp
+      album: 1099925054
+  source: https://gantz-officiel.bandcamp.com/album/gantz-cleaner
   with_links:
   - name: Cleaner
     slug: null
@@ -147,12 +139,12 @@ releases:
     width: 350
     height: 307
   listen:
-    url: https://www.youtube.com/watch?v=vQ-l1qjgFPY
-    platform: youtube
+    url: https://gantz-officiel.bandcamp.com/album/la-chambre-des-morts
+    platform: bandcamp
     embed:
-      type: youtube
-      video: vQ-l1qjgFPY
-  source: https://www.discogs.com/master/231331-Gantz-La-Chambre-Des-Morts
+      type: bandcamp
+      album: 545100279
+  source: https://gantz-officiel.bandcamp.com/album/la-chambre-des-morts
   with_links: []
 live:
 - title: Gantz - Last Show 2006

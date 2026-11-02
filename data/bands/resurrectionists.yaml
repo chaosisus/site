@@ -99,12 +99,12 @@ releases:
     width: 600
     height: 599
   listen:
-    url: https://www.youtube.com/watch?v=MsL1FtvoL04
-    platform: youtube
+    url: https://momentofcollapserecords.bandcamp.com/album/resurrectionists-arse-moreira
+    platform: bandcamp
     embed:
-      type: youtube
-      video: MsL1FtvoL04
-  source: https://www.discogs.com/master/1388804-Resurrectionists-Arse-Moreira-Resurrectionists-Arse-Moreira
+      type: bandcamp
+      album: 2574399965
+  source: https://momentofcollapserecords.bandcamp.com/album/resurrectionists-arse-moreira
   with_links:
   - name: Arse Moreira
     slug: arse-moreira
@@ -118,12 +118,12 @@ releases:
     width: 596
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=pfT2WyOxaPg
-    platform: youtube
+    url: https://asymmetrie.bandcamp.com/album/resurrectionists-battle-of-wolf-359
+    platform: bandcamp
     embed:
-      type: youtube
-      video: pfT2WyOxaPg
-  source: https://www.discogs.com/master/1191454-Resurrectionists-Battle-Of-Wolf-359-Resurrectionists-Battle-Of-Wolf-359
+      type: bandcamp
+      album: 408170513
+  source: https://asymmetrie.bandcamp.com/album/resurrectionists-battle-of-wolf-359
   with_links:
   - name: Battle Of Wolf 359
     slug: battle-of-wolf-359

@@ -38,27 +38,12 @@ releases:
     width: 201
     height: 320
   listen:
-    url: https://www.youtube.com/watch?v=P6eW5nO368w
-    platform: youtube
+    url: https://suffix.bandcamp.com/album/no-matter-how-fast-we-run
+    platform: bandcamp
     embed:
-      type: youtube
-      video: P6eW5nO368w
-    tracks:
-    - title: bannon's fucking dead
-      start: 0
-    - title: dude, so your like Hebrew?
-      start: 173
-    - title: brutal knowledge
-      start: 298
-    - title: we're nothing without our hats
-      start: 472
-    - title: nazi zombies
-      start: 703
-    - title: oh hey der margie
-      start: 892
-    - title: the suit you live in (skip to 22:00 to skip the pause)
-      start: 1093
-  source: https://www.discogs.com/master/4182645-Suffix-3-No-Matter-How-Fast-We-Run
+      type: bandcamp
+      album: 4260262158
+  source: https://suffix.bandcamp.com/album/no-matter-how-fast-we-run
   with_links: []
 - title: Split
   type: split

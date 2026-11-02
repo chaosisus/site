@@ -97,32 +97,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=tFRiCksi5Qs,DUvz0kvZneA,3_2jV3sf9Zs,-ehZt6kEXkY,SixLSH_SIr0,bk8Bayd3VWo
-    platform: youtube
+    url: https://aussitotmort.bandcamp.com/album/6-songs
+    platform: bandcamp
     embed:
-      type: youtube
-      video: tFRiCksi5Qs
-      videos:
-      - tFRiCksi5Qs
-      - DUvz0kvZneA
-      - 3_2jV3sf9Zs
-      - -ehZt6kEXkY
-      - SixLSH_SIr0
-      - bk8Bayd3VWo
-    tracks:
-    - title: Memoria Grigia
-      seconds: 208
-    - title: Aussitot Dort, Aussitot Mort
-      seconds: 203
-    - title: Une Once De Courage
-      seconds: 296
-    - title: Le Desespoir Des Singes
-      seconds: 224
-    - title: Dur Comme La Banalité
-      seconds: 231
-    - title: Percute
-      seconds: 387
-  source: https://musicbrainz.org/release-group/743e46c4-b47a-33c0-98f1-d3676edc111b
+      type: bandcamp
+      album: 3081112969
+  source: https://aussitotmort.bandcamp.com/album/6-songs
   with_links: []
 - title: Montuenga
   type: lp
@@ -133,29 +113,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=bQRcN0-O1ig
-    platform: youtube
+    url: https://aussitotmort.bandcamp.com/album/montuenga
+    platform: bandcamp
     embed:
-      type: youtube
-      video: bQRcN0-O1ig
-    tracks:
-    - title: Mort! Mort! Mort!
-      start: 0
-    - title: Une heure plus tard
-      start: 386
-    - title: Que le veilleur gagne
-      start: 700
-    - title: Huit (Part 1)
-      start: 854
-    - title: Huit (Part 2)
-      start: 962
-    - title: Le kid de la plage
-      start: 1153
-    - title: On a qu'à se dire que l'on s'en fout
-      start: 1511
-    - title: Le prophète de malheur
-      start: 1742
-  source: https://musicbrainz.org/release-group/88beed28-9bb7-409f-8f6b-c8e1f01acaa8
+      type: bandcamp
+      album: 3006146251
+  source: https://aussitotmort.bandcamp.com/album/montuenga
   with_links: []
 - title: Split
   type: split

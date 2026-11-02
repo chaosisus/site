@@ -97,12 +97,12 @@ releases:
     width: 300
     height: 480
   listen:
-    url: https://www.youtube.com/watch?v=tEFtQ6Tky1s
-    platform: youtube
+    url: https://iceagerecords.bandcamp.com/album/split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: tEFtQ6Tky1s
-  source: https://www.discogs.com/release/3232846-Torrential-Downpour-2-Parrhesia-Torrential-Downpour-Parrhesia
+      type: bandcamp
+      album: 639334355
+  source: https://iceagerecords.bandcamp.com/album/split
   with_links:
   - name: Torrential Downpour
     slug: null

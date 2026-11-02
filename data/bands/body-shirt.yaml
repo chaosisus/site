@@ -79,21 +79,12 @@ releases:
     width: 600
     height: 597
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_nWm_fFCCZ_HlEJIxQFq9Iz-442r9Q-Vgg
-    platform: youtube
+    url: https://life9.bandcamp.com/album/body-shirt-life
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_nWm_fFCCZ_HlEJIxQFq9Iz-442r9Q-Vgg
-    tracks:
-    - title: these open wounds
-      seconds: 256
-    - title: knives to my waist
-      seconds: 226
-    - title: gaze like autumn
-      seconds: 484
-    - title: first kiss in autumn
-      seconds: 363
-  source: https://www.discogs.com/release/37927185-Life-69-Body-Shirt-Life-Body-Shirt
+      type: bandcamp
+      album: 1798103189
+  source: https://life9.bandcamp.com/album/body-shirt-life
   with_links:
   - name: Life
     slug: life

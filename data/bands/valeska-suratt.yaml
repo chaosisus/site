@@ -60,26 +60,12 @@ releases:
     width: 600
     height: 599
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=hLvlfl_pQHQ,71fcm4Bpkz8,qsvmFh9cAvo,fiGExtQ3Xqk
-    platform: youtube
+    url: https://nofuneralsound.bandcamp.com/album/valeska-suratt-fishing-with-explosives
+    platform: bandcamp
     embed:
-      type: youtube
-      video: hLvlfl_pQHQ
-      videos:
-      - hLvlfl_pQHQ
-      - 71fcm4Bpkz8
-      - qsvmFh9cAvo
-      - fiGExtQ3Xqk
-    tracks:
-    - title: Toil
-      seconds: 55
-    - title: Architect
-      seconds: 106
-    - title: Imaginary Spider / Real Parkour
-      seconds: 176
-    - title: In The Sense Of Everything
-      seconds: 171
-  source: https://www.discogs.com/release/30972859-Valeska-Suratt-Fishing-With-Explosives-Valeska-Suratt-Fishing-With-Explosives-Split
+      type: bandcamp
+      album: 1479411124
+  source: https://nofuneralsound.bandcamp.com/album/valeska-suratt-fishing-with-explosives
   with_links:
   - name: Fishing With Explosives
     slug: fishing-with-explosives

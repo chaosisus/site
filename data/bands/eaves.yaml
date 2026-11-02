@@ -83,31 +83,12 @@ releases:
     width: 597
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_nJSP81nnYnooedzjCOMV8jW4RMpEBvuwY
-    platform: youtube
+    url: https://eaves.bandcamp.com/album/h-henangst
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_nJSP81nnYnooedzjCOMV8jW4RMpEBvuwY
-    tracks:
-    - title: Nachts
-      seconds: 129
-    - title: Höhenangst
-      seconds: 181
-    - title: 2 Liter Salzwasser
-      seconds: 194
-    - title: Glanzparade
-      seconds: 202
-    - title: Gestern ist nicht Morgen
-      seconds: 209
-    - title: Momentaufnahme
-      seconds: 84
-    - title: Versatzstück
-      seconds: 210
-    - title: Problemkind auf der Piste
-      seconds: 165
-    - title: Blockwart
-      seconds: 243
-  source: https://www.discogs.com/master/276898-Eaves-Höhenangst
+      type: bandcamp
+      album: 927699572
+  source: https://eaves.bandcamp.com/album/h-henangst
   with_links: []
 live: []
 members:

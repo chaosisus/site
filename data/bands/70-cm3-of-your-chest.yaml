@@ -63,8 +63,13 @@ releases:
     url: https://i.discogs.com/dkdnWneAg_ciEgVi9UrMcCYP4HQBXqRDZZLVTO03Gk0/rs:fit/g:sm/q:90/h:326/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NDY3/NTMtMTQ0NzkzOTc3/MC01ODA4LmpwZWc.jpeg
     width: 600
     height: 326
-  listen: null
-  source: https://www.discogs.com/release/7746753-70-cm³-Of-Your-Chest-Red-Water-Split
+  listen:
+    url: https://deadmikkerecords.bandcamp.com/album/70-cm-of-your-chest-red-water-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1784990232
+  source: https://deadmikkerecords.bandcamp.com/album/70-cm-of-your-chest-red-water-split
   with_links:
   - name: Red Water
     slug: red-water

@@ -69,25 +69,12 @@ releases:
     width: 593
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=TGlHSOxUXbE
-    platform: youtube
+    url: https://ataristocosicosi.bandcamp.com/album/secret-agreement-under-the-city-lights
+    platform: bandcamp
     embed:
-      type: youtube
-      video: TGlHSOxUXbE
-    tracks:
-    - title: ATARI – Cluster
-      start: 0
-    - title: ATARI – Stay alive
-      start: 149
-    - title: ATARI – HOS
-      start: 236
-    - title: Sto Cosi Cosi – Evils
-      start: 335
-    - title: Sto Cosi Cosi – 青の時代
-      start: 424
-    - title: Sto Cosi Cosi – 忘却論
-      start: 506
-  source: https://www.discogs.com/release/7384367-Sto-Cosi-Cosi-Atari-8-Secret-Agreement-Under-The-City-Lights
+      type: bandcamp
+      album: 4232237337
+  source: https://ataristocosicosi.bandcamp.com/album/secret-agreement-under-the-city-lights
   with_links:
   - name: Atari
     slug: null

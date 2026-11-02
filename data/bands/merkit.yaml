@@ -140,29 +140,12 @@ releases:
     width: 591
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=obWAAnlwbew
-    platform: youtube
+    url: https://reactwithprotest.bandcamp.com/album/merkit-resurrectionists-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: obWAAnlwbew
-    tracks:
-    - title: Side A [MERKIT] – 23 - 1. Clean Hands
-      start: 0
-    - title: Side A [MERKIT] – 22 - 2. Avoidance
-      start: 83
-    - title: Side A [MERKIT] – 53 - 3. Nightmarish Life
-      start: 202
-    - title: Side A [MERKIT] – 27 - 4. See The Atrophy
-      start: 293
-    - title: Side B [RESURRECTIONISTS] – 38 - 1. Untergang
-      start: 387
-    - title: Side B [RESURRECTIONISTS] – 19 - 2. Punkuniform
-      start: 458
-    - title: Side B [RESURRECTIONISTS] – 29 - 3. 10 Dioptrien
-      start: 559
-    - title: Side B [RESURRECTIONISTS] – 55 - 4. Die Kehrseite Der Medaille
-      start: 569
-  source: https://www.discogs.com/master/1387946-Merkit-Resurrectionists-Merkit-Resurrectionists
+      type: bandcamp
+      album: 1647597352
+  source: https://reactwithprotest.bandcamp.com/album/merkit-resurrectionists-split-7
   with_links:
   - name: Resurrectionists
     slug: resurrectionists

@@ -43,12 +43,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=h2k6xjw4Mu0
-    platform: youtube
+    url: https://youthfuneral.bandcamp.com/album/symptom-of-time
+    platform: bandcamp
     embed:
-      type: youtube
-      video: h2k6xjw4Mu0
-  source: https://musicbrainz.org/release-group/991de738-bf71-440f-aed8-e75d456682fa
+      type: bandcamp
+      album: 3226965002
+  source: https://youthfuneral.bandcamp.com/album/symptom-of-time
   with_links: []
 - title: Split
   type: split

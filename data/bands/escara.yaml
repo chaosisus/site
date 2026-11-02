@@ -46,23 +46,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=CwloTug-1oQ
-    platform: youtube
+    url: https://escarapocalypse.bandcamp.com/album/muro-de-dio
+    platform: bandcamp
     embed:
-      type: youtube
-      video: CwloTug-1oQ
-    tracks:
-    - title: Miséria e Caos // Nada a Perder
-      start: 0
-    - title: Muro de Ódio
-      start: 234
-    - title: Mellakka
-      start: 327
-    - title: Náusea Náusea
-      start: 407
-    - title: Tormento Momento
-      start: 492
-  source: https://www.discogs.com/release/16115311-Escara-2-Muro-de-Ódio-
+      type: bandcamp
+      album: 2834103433
+  source: https://escarapocalypse.bandcamp.com/album/muro-de-dio
   with_links: []
 - title: Otredad
   type: ep

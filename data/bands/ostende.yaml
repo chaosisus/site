@@ -117,8 +117,13 @@ releases:
     url: https://i.discogs.com/O_mVOuJFNhfVv6KDhaT0ksEEO_0xf-VyYavQ534DMYI/rs:fit/g:sm/q:90/h:268/w:266/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTQ1/MjItMTQ0MDU2MTM4/Mi05MDMzLmpwZWc.jpeg
     width: 266
     height: 268
-  listen: null
-  source: https://www.discogs.com/release/7394522-Ostende-Hazlo-Tu-Mismx-Ostende-Hazlo-Tu-Mismx
+  listen:
+    url: https://eldesquitedistro.bandcamp.com/album/split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1243300569
+  source: https://eldesquitedistro.bandcamp.com/album/split-2
   with_links:
   - name: Hazlo Tu Mismx
     slug: null

@@ -79,17 +79,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=_CbFQDcch1A
-    platform: youtube
+    url: https://reka.bandcamp.com/album/split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: _CbFQDcch1A
-    tracks:
-    - title: REKA - Envy Always Has A Lobby (Neid Hat Immer Eine Lobby)
-      start: 0
-    - title: BLACK EVEREST - Flooded Lazaretto (Затопленный Лазаретто)
-      start: 355
-  source: https://www.discogs.com/master/667480-Reka-Black-Everest-Reka-Black-Everest
+      type: bandcamp
+      album: 2954061787
+  source: https://reka.bandcamp.com/album/split
   with_links:
   - name: Reka
     slug: null

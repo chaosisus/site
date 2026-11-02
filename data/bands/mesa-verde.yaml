@@ -102,25 +102,12 @@ releases:
     width: 600
     height: 585
   listen:
-    url: https://www.youtube.com/watch?v=nvm90SWffbw
-    platform: youtube
+    url: https://artforblind.bandcamp.com/album/the-old-road
+    platform: bandcamp
     embed:
-      type: youtube
-      video: nvm90SWffbw
-    tracks:
-    - title: A Deep Sleep Without Dreams
-      start: 0
-    - title: For The Tree That Fell
-      start: 378
-    - title: When The Canary Dies Run Like Fuck
-      start: 596
-    - title: Return To Victories
-      start: 773
-    - title: No More Bad Future
-      start: 1076
-    - title: Post-Youth
-      start: 1277
-  source: https://www.discogs.com/release/4158520-Mesa-Verde-The-Old-Road
+      type: bandcamp
+      album: 24042266
+  source: https://artforblind.bandcamp.com/album/the-old-road
   with_links: []
 live: []
 members:

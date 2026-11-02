@@ -88,12 +88,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=JcligCJQfZA
-    platform: youtube
+    url: https://laflorrecords.bandcamp.com/album/te-llorar-a-un-puto-r-o
+    platform: bandcamp
     embed:
-      type: youtube
-      video: JcligCJQfZA
-  source: https://www.discogs.com/master/1656268-мища-Te-Lloraría-Un-Puto-Río-мища-Te-Lloraría-Un-Puto-Río
+      type: bandcamp
+      album: 3551200049
+  source: https://laflorrecords.bandcamp.com/album/te-llorar-a-un-puto-r-o
   with_links:
   - name: мища
     slug: null

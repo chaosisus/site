@@ -47,26 +47,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=JbdMlpFrX5o,sm91tPvMBsw,wrOn4LUqhFE,DH_yhTN7Dm4
-    platform: youtube
+    url: https://iforusrecords.bandcamp.com/album/rise-of-the-phoenix
+    platform: bandcamp
     embed:
-      type: youtube
-      video: JbdMlpFrX5o
-      videos:
-      - JbdMlpFrX5o
-      - sm91tPvMBsw
-      - wrOn4LUqhFE
-      - DH_yhTN7Dm4
-    tracks:
-    - title: The Letter
-      seconds: 131
-    - title: Die Testosterone, Die
-      seconds: 166
-    - title: Orange Disease
-      seconds: 131
-    - title: Actus Fidei
-      seconds: 227
-  source: https://musicbrainz.org/release-group/d87a0618-1a52-4723-8b72-0fd4bd5c5148
+      type: bandcamp
+      album: 905178385
+  source: https://iforusrecords.bandcamp.com/album/rise-of-the-phoenix
   with_links: []
 - title: Cottbus
   type: ep
@@ -197,12 +183,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=8VEXnVfNccE
-    platform: youtube
+    url: https://coilguns.bandcamp.com/album/you-and-i-in-the-gap
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 8VEXnVfNccE
-  source: https://musicbrainz.org/release-group/f79e0912-ade2-4f9b-a9f4-f1287665d82c
+      type: bandcamp
+      album: 4059029321
+  source: https://coilguns.bandcamp.com/album/you-and-i-in-the-gap
   with_links:
   - name: Coilguns
     slug: null

@@ -58,8 +58,13 @@ releases:
     url: https://i.discogs.com/F4OE90WtBl_rnTEfGwJ-zf0JTENPanksflXn7fSuj7U/rs:fit/g:sm/q:90/h:600/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTE2/OTE1LTE1MjgxNzQw/MDAtMjMzNC5qcGVn.jpeg
     width: 430
     height: 600
-  listen: null
-  source: https://www.discogs.com/master/1381389-Mycop-2-Säkkikangas-Mycop--Säkkikangas
+  listen:
+    url: https://korobushka.bandcamp.com/album/split-tape-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2023954328
+  source: https://korobushka.bandcamp.com/album/split-tape-4
   with_links:
   - name: Säkkikangas
     slug: null

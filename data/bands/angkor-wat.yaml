@@ -43,8 +43,13 @@ releases:
     url: https://coverartarchive.org/release/4fc7129a-2181-42a2-b83e-d1bad0d6d9e4/23710909824-1200.jpg
     width: 1200
     height: 1200
-  listen: null
-  source: https://musicbrainz.org/release-group/b648b8be-2aee-4425-8a9c-eaa883553668
+  listen:
+    url: https://laflorrecords.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 20178812
+  source: https://laflorrecords.bandcamp.com/album/4-way-split
   with_links:
   - name: Procrastinación 1 Yo 0
     slug: null

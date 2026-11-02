@@ -296,8 +296,13 @@ releases:
     url: https://i.discogs.com/UlsIjNOe6xVzASYFx0IW_4JRDzSHgh_Mi1BaxGD7_t4/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NzYw/NjctMTQzMTQyNDY3/Mi0xMTcyLmpwZWc.jpeg
     width: 600
     height: 527
-  listen: null
-  source: https://www.discogs.com/master/851052-Broken-Rust-Endzweck-For-Life-2-Make-Mention-Of-Sight-For-Our-Same-Will-4way-Split-EP
+  listen:
+    url: https://soulagerecords.bandcamp.com/album/for-our-same-will
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1746010699
+  source: https://soulagerecords.bandcamp.com/album/for-our-same-will
 - title: Tender Is The Night
   type: lp
   year: 2015

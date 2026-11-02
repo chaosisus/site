@@ -74,20 +74,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=v-IzqhYMApo,tGxsShRV2mg
-    platform: youtube
+    url: https://peterwalkeerecords.bandcamp.com/album/chron-turbine-violent-bullshit-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: v-IzqhYMApo
-      videos:
-      - v-IzqhYMApo
-      - tGxsShRV2mg
-    tracks:
-    - title: 'Chron Turbine - Dave Leto: The Bayonne Baller'
-      seconds: 280
-    - title: They Give You (What You Want)
-      seconds: 170
-  source: https://www.discogs.com/release/12861529-Chrons-Turbines-Violent-Bullshit-Chron-Turbine-Violent-Bullshit
+      type: bandcamp
+      album: 111481684
+  source: https://peterwalkeerecords.bandcamp.com/album/chron-turbine-violent-bullshit-split
   with_links:
   - name: Chron Turbine
     slug: null

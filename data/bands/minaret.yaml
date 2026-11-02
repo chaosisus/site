@@ -44,8 +44,13 @@ releases:
     url: https://i.discogs.com/NDYqRgqLP13h6lDDV4HaXHdtjsHXQkoEq-WAMcJ3n5A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMzI0/NjctMTM4ODI2MDQ5/OC0zMjYyLmpwZWc.jpeg
     width: 600
     height: 600
-  listen: null
-  source: https://www.discogs.com/master/876227-Minaret-2-Laeirs-Minaret-Laeirs
+  listen:
+    url: https://sadexratrecords.bandcamp.com/album/split-ep-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2918629241
+  source: https://sadexratrecords.bandcamp.com/album/split-ep-2
   with_links:
   - name: Laeirs
     slug: laeirs

@@ -36,23 +36,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_mrmM6rAYoz3Xt1wIQjdxfS0SQsVXDXuZk
-    platform: youtube
+    url: https://widowdusk.bandcamp.com/album/widowdusk-ihuntmonsters-split
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_mrmM6rAYoz3Xt1wIQjdxfS0SQsVXDXuZk
-    tracks:
-    - title: I'm sitting, watching all of my dreams die in front of me
-      seconds: 133
-    - title: I'm standing, completely vulnerable
-      seconds: 219
-    - title: Cue the Burning Sensations (ihuntmonsters)
-      seconds: 29
-    - title: Oh No! My Package "Did Not Arrive" (ihuntmonsters)
-      seconds: 30
-    - title: Do You Remember The Time We Ran Across The Freeway? (ihuntmonsters)
-      seconds: 112
-  source: https://www.discogs.com/master/3219415-widowdusk-ihuntmonsters-widowduskihuntmonsters-Split
+      type: bandcamp
+      album: 438744973
+  source: https://widowdusk.bandcamp.com/album/widowdusk-ihuntmonsters-split
   with_links:
   - name: widowdusk
     slug: widowdusk

@@ -74,12 +74,12 @@ releases:
     width: 400
     height: 402
   listen:
-    url: https://www.youtube.com/watch?v=S7uv-z0wlNc
-    platform: youtube
+    url: https://acidefolikrecords.bandcamp.com/album/split-ep-2
+    platform: bandcamp
     embed:
-      type: youtube
-      video: S7uv-z0wlNc
-  source: https://www.discogs.com/master/477929-Dead-For-A-Minute-Submerge-3-Dead-For-A-Minute-Submerge
+      type: bandcamp
+      album: 2230048251
+  source: https://acidefolikrecords.bandcamp.com/album/split-ep-2
   with_links:
   - name: Submerge
     slug: null

@@ -42,12 +42,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=Se6l-jo8HA8
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-marital-roles-split-cassette
+    platform: bandcamp
     embed:
-      type: youtube
-      video: Se6l-jo8HA8
-  source: https://musicbrainz.org/release-group/156efd4b-b05e-4a3a-89c8-521d1911446e
+      type: bandcamp
+      album: 1235803401
+  source: https://middlemanrecords.bandcamp.com/album/coma-regalia-marital-roles-split-cassette
   with_links:
   - name: Coma Regalia
     slug: coma-regalia

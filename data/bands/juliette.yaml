@@ -72,12 +72,12 @@ releases:
     width: 600
     height: 551
   listen:
-    url: https://www.youtube.com/watch?v=oYo2JpaMYjg
-    platform: youtube
+    url: https://refuserecords.bandcamp.com/album/from-somewhere-in-the-east
+    platform: bandcamp
     embed:
-      type: youtube
-      video: oYo2JpaMYjg
-  source: https://www.discogs.com/release/4793526-Juliette-12-From-Somewhere-In-The-East
+      type: bandcamp
+      album: 1901202808
+  source: https://refuserecords.bandcamp.com/album/from-somewhere-in-the-east
   with_links: []
 live: []
 members: []

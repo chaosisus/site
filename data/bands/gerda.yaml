@@ -96,26 +96,12 @@ releases:
     width: 400
     height: 400
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=C9PNAa5W0as,8QM0LPxso08,8PvV8dmRKlU,4TOBPshJt6M
-    platform: youtube
+    url: https://prototyperecords.bandcamp.com/album/me-and-gerda-are-both-dead-like-you
+    platform: bandcamp
     embed:
-      type: youtube
-      video: C9PNAa5W0as
-      videos:
-      - C9PNAa5W0as
-      - 8QM0LPxso08
-      - 8PvV8dmRKlU
-      - 4TOBPshJt6M
-    tracks:
-    - title: XXXX
-      seconds: 555
-    - title: DEAD LIKE ME - Le fils du pire des prédateurs - Clair
-      seconds: 184
-    - title: DEAD LIKE ME - Le fils du pire des prédateurs - Obscur
-      seconds: 128
-    - title: DEAD LIKE ME - Chien de nuit
-      seconds: 260
-  source: https://www.discogs.com/release/3715091-Gerda-3-Dead-Like-Me-Me-And-Gerda-Are-Both-Dead-Like-You
+      type: bandcamp
+      album: 1974823045
+  source: https://prototyperecords.bandcamp.com/album/me-and-gerda-are-both-dead-like-you
   with_links:
   - name: Dead Like Me
     slug: null

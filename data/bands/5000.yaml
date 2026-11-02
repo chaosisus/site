@@ -86,25 +86,12 @@ releases:
     width: 600
     height: 511
   listen:
-    url: https://www.youtube.com/watch?v=d0wr6jsffNk
-    platform: youtube
+    url: https://adabana.bandcamp.com/album/5000-cape-light-split-casette
+    platform: bandcamp
     embed:
-      type: youtube
-      video: d0wr6jsffNk
-    tracks:
-    - title: 5000 - HELPLESS
-      start: 0
-    - title: 5000 - BASTARD
-      start: 79
-    - title: 5000 - MY PROMISE
-      start: 152
-    - title: cape light - chigai
-      start: 242
-    - title: cape light - yowatari
-      start: 310
-    - title: cape light - mukishitsu
-      start: 442
-  source: https://www.discogs.com/release/10556456-5000-4-Cape-Light-5000-Cape-Light
+      type: bandcamp
+      album: 447744340
+  source: https://adabana.bandcamp.com/album/5000-cape-light-split-casette
   with_links:
   - name: Cape Light
     slug: cape-light

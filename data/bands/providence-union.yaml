@@ -47,39 +47,12 @@ releases:
     width: 1280
     height: 720
   listen:
-    url: https://www.youtube.com/watch?v=mWVOiFejmFk
-    platform: youtube
+    url: https://stickfigurerecordings.bandcamp.com/album/die-me-infinity-4
+    platform: bandcamp
     embed:
-      type: youtube
-      video: mWVOiFejmFk
-    tracks:
-    - title: An Isometric Exercise
-      start: 0
-    - title: Ghost Town Diaries
-      start: 164
-    - title: Man vs. Duality
-      start: 398
-    - title: Dustmite
-      start: 731
-    - title: Vitamin Deficiency
-      start: 853
-    - title: A Sleepness Testimony to America
-      start: 1072
-    - title: The Theory of Numbers
-      start: 1592
-    - title: Plastic Ceilings
-      start: 1879
-    - title: Conscious Division
-      start: 2212
-    - title: Priority of Direction
-      start: 2463
-    - title: Lame Horse
-      start: 2649
-    - title: Radio Flyer
-      start: 2809
-    - title: Red Ribbons
-      start: 3114
-  source: https://www.youtube.com/watch?v=mWVOiFejmFk
+      type: bandcamp
+      album: 3688598942
+  source: https://stickfigurerecordings.bandcamp.com/album/die-me-infinity-4
 - title: Reach / Conceit
   type: ep
   year: 2023

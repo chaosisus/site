@@ -82,17 +82,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_kls47Fe05xGwr38pqeKUkbdMFeXf2yHb4
-    platform: youtube
+    url: https://tactic666.bandcamp.com/album/to-be-folded-and-guided
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_kls47Fe05xGwr38pqeKUkbdMFeXf2yHb4
-    tracks:
-    - title: cutter
-      seconds: 179
-    - title: bookshop
-      seconds: 309
-  source: https://www.discogs.com/master/3542503-Freezer-4-Doris-58-To-Be-Folded-And-Guided
+      type: bandcamp
+      album: 407607106
+  source: https://tactic666.bandcamp.com/album/to-be-folded-and-guided
 - title: Split
   type: split
   year: 2025

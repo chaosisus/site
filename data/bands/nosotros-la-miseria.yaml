@@ -60,21 +60,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=uEuWnDA5fkI
-    platform: youtube
+    url: https://nosotroslamiseria.bandcamp.com/album/split-ep
+    platform: bandcamp
     embed:
-      type: youtube
-      video: uEuWnDA5fkI
-    tracks:
-    - title: Nosotros, La Miseria - Epitafio de las Animas sin Piel
-      start: 0
-    - title: Nosotros, La Miseria - Barco de Papel (Mis Ojos ya no Lloran)
-      start: 177
-    - title: Twin Tusks - Polaris
-      start: 452
-    - title: Twin Tusks - Misfortune
-      start: 609
-  source: https://www.discogs.com/release/35459749-Nosotros-La-Miseria-Twin-Tusks-Split-EP
+      type: bandcamp
+      album: 3297216444
+  source: https://nosotroslamiseria.bandcamp.com/album/split-ep
   with_links:
   - name: Twin Tusks
     slug: null

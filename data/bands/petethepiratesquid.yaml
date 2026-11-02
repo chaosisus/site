@@ -188,26 +188,12 @@ releases:
     width: 585
     height: 600
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=67X29rGvSAg,EjkoeMsDLkI,GDNV-_F_lrg,0dh0yAr_3-4
-    platform: youtube
+    url: https://petethepiratesquid.bandcamp.com/album/split-w-grave-shovel-lets-go-2
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 67X29rGvSAg
-      videos:
-      - 67X29rGvSAg
-      - EjkoeMsDLkI
-      - GDNV-_F_lrg
-      - 0dh0yAr_3-4
-    tracks:
-    - title: Kafka Fanshirt
-      seconds: 136
-    - title: The Black Part
-      seconds: 209
-    - title: Grave, Shovel...Let's Go! - Last Train To Chessie Chain
-      seconds: 231
-    - title: Grave, Shovel..Let's Go! - Mountaineer
-      seconds: 238
-  source: https://www.discogs.com/release/2561140-Petethepiratesquid-Grave-Shovel-Lets-Go-Petethepiratesquid-Grave-Shovel-Lets-Go
+      type: bandcamp
+      album: 790768979
+  source: https://petethepiratesquid.bandcamp.com/album/split-w-grave-shovel-lets-go-2
   with_links:
   - name: Grave, Shovel... Let's Go!
     slug: null

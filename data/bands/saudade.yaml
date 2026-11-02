@@ -46,25 +46,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=QUqQ56tzQ9c
-    platform: youtube
+    url: https://nohaysaudade.bandcamp.com/album/a-long-lifetime-of-dying-slowly
+    platform: bandcamp
     embed:
-      type: youtube
-      video: QUqQ56tzQ9c
-    tracks:
-    - title: unripe
-      start: 0
-    - title: alone
-      start: 325
-    - title: drone distance
-      start: 479
-    - title: echoes
-      start: 759
-    - title: old parks
-      start: 960
-    - title: new purposes
-      start: 1115
-  source: https://www.discogs.com/release/9057558-Saudade-7-A-Long-Lifetime-Of-Dying-Slowly
+      type: bandcamp
+      album: 1426153494
+  source: https://nohaysaudade.bandcamp.com/album/a-long-lifetime-of-dying-slowly
   with_links: []
 - title: Split
   type: split

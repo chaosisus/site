@@ -43,12 +43,12 @@ releases:
     width: 483
     height: 485
   listen:
-    url: https://www.youtube.com/watch?v=2F-RI-Iewb8
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/quantis-coma-regalia-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 2F-RI-Iewb8
-  source: https://www.discogs.com/master/863993-Quantis-Coma-Regalia-Quantis-Coma-Regalia
+      type: bandcamp
+      album: 289536672
+  source: https://middlemanrecords.bandcamp.com/album/quantis-coma-regalia-split-7
   with_links:
   - name: Coma Regalia
     slug: coma-regalia

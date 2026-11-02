@@ -57,17 +57,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=OymmhHRvz6k
-    platform: youtube
+    url: https://heavyweatherband.bandcamp.com/album/split-7-w-the-hope-and-the-failure
+    platform: bandcamp
     embed:
-      type: youtube
-      video: OymmhHRvz6k
-    tracks:
-    - title: Side A – Heavy Weather - A Slow Rant About Distance
-      start: 0
-    - title: Side B – The Hope And The Failure - I Lost Myself In The Hours That I Wasted On You
-      start: 269
-  source: https://lifeisafunnything.bandcamp.com/album/split-6
+      type: bandcamp
+      album: 19501759
+  source: https://heavyweatherband.bandcamp.com/album/split-7-w-the-hope-and-the-failure
 live: []
 members:
 - name: Ina

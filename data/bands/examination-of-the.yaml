@@ -44,21 +44,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=bsswtgAlZ0c
-    platform: youtube
+    url: https://iowabasementtapes.bandcamp.com/album/in-loving-memory-examination-of-the-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: bsswtgAlZ0c
-    tracks:
-    - title: In loving memory – This Closely Resembles The Knife In Your Hand And In My Back
-      start: 0
-    - title: In loving memory – Yeah I Burned All Our Old Pictures
-      start: 88
-    - title: Examination od the... – She's no stitch
-      start: 177
-    - title: Examination od the... – The Cubist
-      start: 294
-  source: https://www.discogs.com/release/1910634-Examination-Of-The-In-Loving-Memory-Examination-Of-The-In-Loving-Memory
+      type: bandcamp
+      album: 355664143
+  source: https://iowabasementtapes.bandcamp.com/album/in-loving-memory-examination-of-the-split-7
   with_links:
   - name: In Loving Memory
     slug: in-loving-memory

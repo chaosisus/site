@@ -133,12 +133,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=TXl-XT3iG3Y
-    platform: youtube
+    url: https://stonehengerecords.bandcamp.com/album/split-12
+    platform: bandcamp
     embed:
-      type: youtube
-      video: TXl-XT3iG3Y
-  source: https://www.discogs.com/release/29702620-Esconder-Micara-Ezinegon-Yarostan-Adelfa-Neriüm-Split
+      type: bandcamp
+      album: 1399830039
+  source: https://stonehengerecords.bandcamp.com/album/split-12
   with_links:
   - name: Ezinegon
     slug: ezinegon

@@ -192,12 +192,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=noAFnD9RRfs
-    platform: youtube
+    url: https://adornorecords.bandcamp.com/album/thalamic-incongruity
+    platform: bandcamp
     embed:
-      type: youtube
-      video: noAFnD9RRfs
-  source: https://www.discogs.com/release/9763646-Thisismenotthinkingofyou-Thalamic-Incongruity
+      type: bandcamp
+      album: 3585671439
+  source: https://adornorecords.bandcamp.com/album/thalamic-incongruity
   with_links: []
 - title: Split
   type: split

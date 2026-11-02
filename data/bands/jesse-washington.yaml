@@ -45,25 +45,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=KdgAkZ_l7ik
-    platform: youtube
+    url: https://brevardgraveyard.bandcamp.com/album/one-hot-night-with-jesse-washington
+    platform: bandcamp
     embed:
-      type: youtube
-      video: KdgAkZ_l7ik
-    tracks:
-    - title: if this were my spaceship
-      start: 0
-    - title: bedroom eyes
-      start: 88
-    - title: the last waltz
-      start: 200
-    - title: while at the party
-      start: 317
-    - title: in my limousine
-      start: 423
-    - title: implicit differentiation
-      start: 552
-  source: https://musicbrainz.org/release-group/66cb5e48-9247-47b9-8b9b-9aab20242901
+      type: bandcamp
+      album: 2421642619
+  source: https://brevardgraveyard.bandcamp.com/album/one-hot-night-with-jesse-washington
   with_links: []
 live: []
 members:

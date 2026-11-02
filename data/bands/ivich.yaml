@@ -148,21 +148,12 @@ releases:
     width: 591
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=Kgv5QS2X0xw
-    platform: youtube
+    url: https://stonehengerecords.bandcamp.com/album/split-ep
+    platform: bandcamp
     embed:
-      type: youtube
-      video: Kgv5QS2X0xw
-    tracks:
-    - title: A Ivich – H.I.V
-      start: 0
-    - title: Jasemine – Restiction
-      start: 352
-      side: B
-    - title: Jasemine – Choix
-      start: 561
-      side: B
-  source: https://www.discogs.com/master/91084-Ivich-Jasemine-Ivich-Jasemine
+      type: bandcamp
+      album: 2397679155
+  source: https://stonehengerecords.bandcamp.com/album/split-ep
   with_links:
   - name: Jasemine
     slug: jasemine

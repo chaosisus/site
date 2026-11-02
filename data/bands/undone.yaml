@@ -59,25 +59,12 @@ releases:
     width: 598
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=J291-VwNN2o
-    platform: youtube
+    url: https://shatterthemyth.bandcamp.com/album/split-with-undone
+    platform: bandcamp
     embed:
-      type: youtube
-      video: J291-VwNN2o
-    tracks:
-    - title: Shatter The Myth – Non Additif
-      start: 0
-      side: A
-    - title: Shatter The Myth – Liens
-      start: 175
-      side: A
-    - title: Undone – My Nothingness
-      start: 446
-      side: B
-    - title: Undone – Oppressed
-      start: 635
-      side: B
-  source: https://www.discogs.com/release/1363809-Shatter-The-Myth-Undone-Shatter-The-Myth-Undone
+      type: bandcamp
+      album: 3655816600
+  source: https://shatterthemyth.bandcamp.com/album/split-with-undone
   with_links:
   - name: Shatter The Myth
     slug: null
@@ -152,25 +139,12 @@ releases:
     width: 596
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=emzDx2NEOus
-    platform: youtube
+    url: https://stonehengerecords.bandcamp.com/album/the-other-side
+    platform: bandcamp
     embed:
-      type: youtube
-      video: emzDx2NEOus
-    tracks:
-    - title: I Would Do Much More
-      start: 0
-      side: A
-    - title: Our Silence Kills
-      start: 152
-      side: A
-    - title: I'm Happy You're Dead
-      start: 315
-      side: B
-    - title: The Other Side
-      start: 490
-      side: B
-  source: https://www.discogs.com/release/1532895-Undone-The-Other-Side
+      type: bandcamp
+      album: 1248558487
+  source: https://stonehengerecords.bandcamp.com/album/the-other-side
   with_links: []
 live: []
 members:

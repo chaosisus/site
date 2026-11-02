@@ -88,12 +88,12 @@ releases:
     width: 600
     height: 404
   listen:
-    url: https://www.youtube.com/watch?v=Oy-nuQ3PLxs
-    platform: youtube
+    url: https://deadbergeron.bandcamp.com/album/dead-bergeron
+    platform: bandcamp
     embed:
-      type: youtube
-      video: Oy-nuQ3PLxs
-  source: https://www.discogs.com/release/29345725-Harrison-Bergeron-2-Dead-Bergeron
+      type: bandcamp
+      album: 1401961635
+  source: https://deadbergeron.bandcamp.com/album/dead-bergeron
 live: []
 members: []
 connected: []

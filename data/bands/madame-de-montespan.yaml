@@ -81,8 +81,13 @@ releases:
     url: https://coverartarchive.org/release/e34df116-b700-428b-9fbb-9a66448b1129/44719364345-1200.jpg
     width: 1200
     height: 1200
-  listen: null
-  source: https://musicbrainz.org/release-group/106f32a5-c4f3-407d-bbc2-c69aa6c003b0
+  listen:
+    url: https://hviv.bandcamp.com/album/split-hviv10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2583340263
+  source: https://hviv.bandcamp.com/album/split-hviv10
   with_links:
   - name: Tonight, We Dance!
     slug: null

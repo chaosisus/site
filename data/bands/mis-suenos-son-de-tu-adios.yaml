@@ -47,33 +47,12 @@ releases:
     width: 600
     height: 450
   listen:
-    url: https://www.youtube.com/watch?v=63EIYQGSCaI
-    platform: youtube
+    url: https://larry187.bandcamp.com/album/p-ginas-muertas
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 63EIYQGSCaI
-    tracks:
-    - title: me_ahogo
-      start: 0
-    - title: lo_que_ya_se_olvidó
-      start: 72
-    - title: todos_los_días
-      start: 95
-    - title: demasiadas_ideas
-      start: 190
-    - title: carta_anónima
-      start: 317
-    - title: resurrección
-      start: 376
-    - title: una_vez_más
-      start: 457
-    - title: información_demasiado_familiar
-      start: 515
-    - title: pronto_nuestros_corazones_van_a_florecer
-      start: 574
-    - title: no_puedo_vivir
-      start: 664
-  source: https://www.discogs.com/master/1913265-Mis-Sueños-Son-de-Tu-Adiós-páginas_muertas
+      type: bandcamp
+      album: 2236361553
+  source: https://larry187.bandcamp.com/album/p-ginas-muertas
   with_links: []
 - title: Split
   type: split
@@ -174,21 +153,12 @@ releases:
     width: 450
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=Nl4FPA6aIWY
-    platform: youtube
+    url: https://launch-point.bandcamp.com/album/mis-sue-os-son-de-tu-adi-s-the-civil-war-in-france
+    platform: bandcamp
     embed:
-      type: youtube
-      video: Nl4FPA6aIWY
-    tracks:
-    - title: mssdta - chicos digitales
-      start: 0
-    - title: mssdta - the pit III
-      start: 80
-    - title: The Civil War in France - Homer (Simpson's) Oddysey
-      start: 162
-    - title: The Civil War in France - Hey, could you be a little nicer?
-      start: 322
-  source: https://www.discogs.com/release/22574954-Mis-Sueños-Son-de-Tu-AdiósCivil-War-In-France-Mis-Sueños-Son-de-Tu-Adiós-The-Civil-War-In-France
+      type: bandcamp
+      album: 3117945213
+  source: https://launch-point.bandcamp.com/album/mis-sue-os-son-de-tu-adi-s-the-civil-war-in-france
   with_links:
   - name: The Civil War In France
     slug: the-civil-war-in-france

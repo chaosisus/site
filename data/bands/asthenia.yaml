@@ -146,8 +146,13 @@ releases:
     url: https://i.discogs.com/gxTfZg8Y4w493UexJAfvaiU_-ZRIPMxisfpbfw9w8iI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjI4/MDU0LTE3NzIxOTcy/NjAtNzUzNS5qcGVn.jpeg
     width: 600
     height: 595
-  listen: null
-  source: https://www.discogs.com/release/36628054-Asthenia-2-The-City-Fun
+  listen:
+    url: https://astheniatokyo.bandcamp.com/album/the-city-fun
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2048943737
+  source: https://astheniatokyo.bandcamp.com/album/the-city-fun
 - title: Split
   type: split
   year: 2020

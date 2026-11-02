@@ -43,25 +43,12 @@ releases:
     width: 590
     height: 587
   listen:
-    url: https://www.youtube.com/watch?v=JOdid6BD9KM
-    platform: youtube
+    url: https://319dude.bandcamp.com/album/eclipse-of-eden
+    platform: bandcamp
     embed:
-      type: youtube
-      video: JOdid6BD9KM
-    tracks:
-    - title: Eden's Eclipse
-      start: 0
-    - title: One Strong Victim
-      start: 112
-    - title: Dispride
-      start: 310
-    - title: Those Final Mishaps
-      start: 436
-    - title: Lies
-      start: 554
-    - title: Junior High
-      start: 682
-  source: https://www.discogs.com/release/2661520-Eclipse-Of-Eden-Eclipse-Of-Eden
+      type: bandcamp
+      album: 767702654
+  source: https://319dude.bandcamp.com/album/eclipse-of-eden
   with_links: []
 live: []
 members:

@@ -135,27 +135,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_kOL9ZEIBlHLJV3TxfzWv7m-gLVmdt9dII
-    platform: youtube
+    url: https://majorityrule.bandcamp.com/album/interviews-with-david-frost
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_kOL9ZEIBlHLJV3TxfzWv7m-gLVmdt9dII
-    tracks:
-    - title: The Sin in Grey
-      seconds: 283
-    - title: At 3 Am
-      seconds: 247
-    - title: Burial Suit
-      seconds: 143
-    - title: Xoxo
-      seconds: 318
-    - title: Progress of Elimination
-      seconds: 237
-    - title: Endings
-      seconds: 281
-    - title: Kill the Cheat
-      seconds: 270
-  source: https://musicbrainz.org/release-group/8cf64cde-fe41-312a-a95b-89a6515d9e63
+      type: bandcamp
+      album: 1655189062
+  source: https://majorityrule.bandcamp.com/album/interviews-with-david-frost
   with_links: []
 - title: 'Document #12'
   type: split
@@ -185,25 +170,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=IHtY-aO6-Zw
-    platform: youtube
+    url: https://majorityrule.bandcamp.com/album/emergency-numbers
+    platform: bandcamp
     embed:
-      type: youtube
-      video: IHtY-aO6-Zw
-    tracks:
-    - title: A Prescription
-      start: 0
-    - title: Too Late
-      start: 248
-    - title: American Feature
-      start: 687
-    - title: Are Forever (Instrumental)
-      start: 907
-    - title: 49 Words
-      start: 1225
-    - title: Boeing
-      start: 1442
-  source: https://musicbrainz.org/release-group/eea7c6ef-09c1-3336-b33d-1b0673a237ee
+      type: bandcamp
+      album: 2085084565
+  source: https://majorityrule.bandcamp.com/album/emergency-numbers
   with_links: []
 live:
 - title: MAJORITY RULE live at Saint Vitus Bar, Sept. 25th, 2017 (FULL SET)

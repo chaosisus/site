@@ -66,12 +66,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=mG9kfqgAOag
-    platform: youtube
+    url: https://thetruthaboutdreaming.bandcamp.com/album/split-5-w-under-a-sky-so-blue
+    platform: bandcamp
     embed:
-      type: youtube
-      video: mG9kfqgAOag
-  source: https://www.discogs.com/release/8440094-Thetruthaboutdreaming-Underaskysoblue-The-Truth-About-Dreaming-Under-A-Sky-So-Blue
+      type: bandcamp
+      album: 785672850
+  source: https://thetruthaboutdreaming.bandcamp.com/album/split-5-w-under-a-sky-so-blue
   with_links:
   - name: The Truth About Dreaming
     slug: the-truth-about-dreaming

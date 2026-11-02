@@ -210,23 +210,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_m2dCwx_pF47-F5QZEZ208jyZ99Fpx8E48
-    platform: youtube
+    url: https://pureheartrecords.bandcamp.com/album/beau-navire-republic-of-dreams-split
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_m2dCwx_pF47-F5QZEZ208jyZ99Fpx8E48
-    tracks:
-    - title: Phalanx of Lenses
-      seconds: 117
-    - title: Ghostlike
-      seconds: 214
-    - title: Golden Parachutes
-      seconds: 71
-    - title: It's Still Fucking
-      seconds: 92
-    - title: A Refugee
-      seconds: 72
-  source: https://musicbrainz.org/release-group/2febabb0-dc3e-40ec-a946-9506f0169a58
+      type: bandcamp
+      album: 3356000018
+  source: https://pureheartrecords.bandcamp.com/album/beau-navire-republic-of-dreams-split
   with_links:
   - name: Republic of Dreams
     slug: republic-of-dreams

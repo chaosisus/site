@@ -43,21 +43,12 @@ releases:
     width: 582
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=HQuRNP6FGXo
-    platform: youtube
+    url: https://kidsistereverything.bandcamp.com/album/the-compass-calls
+    platform: bandcamp
     embed:
-      type: youtube
-      video: HQuRNP6FGXo
-    tracks:
-    - title: Ghost Stories
-      start: 0
-    - title: Point Me To Providence
-      start: 162
-    - title: I Am Orion
-      start: 375
-    - title: There's Always Next Year
-      start: 509
-  source: https://www.discogs.com/master/1667337-Lion-Of-The-North-The-Compass-Calls
+      type: bandcamp
+      album: 435976826
+  source: https://kidsistereverything.bandcamp.com/album/the-compass-calls
   with_links: []
 - title: Split
   type: split

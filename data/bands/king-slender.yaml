@@ -105,8 +105,13 @@ releases:
     url: https://i.discogs.com/7uBhaNVPZdllPyLVZB8uy1k8m27TJeHijLriwxTkhX8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MjA0/NTM4LTE3NjgzMjYz/MTEtMzQ5My5qcGVn.jpeg
     width: 600
     height: 600
-  listen: null
-  source: https://www.discogs.com/release/36204538-Not-GorgeousCable-Car-Theory-Grey-CELL-King-Slender-Notes-From-The-Northeast
+  listen:
+    url: https://immigrantsunrecords.bandcamp.com/album/notes-from-the-northeast
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3540309536
+  source: https://immigrantsunrecords.bandcamp.com/album/notes-from-the-northeast
 - title: There Is Your Image In Light
   type: lp
   year: 2026

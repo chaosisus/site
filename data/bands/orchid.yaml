@@ -257,33 +257,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_lbocRUHB-xHRqTlROHEVpQnBsU1Z8OIUU
-    platform: youtube
+    url: https://chaosisorchid.bandcamp.com/album/dance-tonight-revolution-tomorrow
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_lbocRUHB-xHRqTlROHEVpQnBsU1Z8OIUU
-    tracks:
-    - title: 'Destination: Blood!'
-      seconds: 68
-    - title: To Praise Prosthesis
-      seconds: 33
-    - title: Lights Out
-      seconds: 132
-    - title: Anna Karina
-      seconds: 15
-    - title: I Am Nietzche
-      seconds: 159
-    - title: Victory Is Ours
-      seconds: 57
-    - title: Don't Rat Out Your Friends
-      seconds: 52
-    - title: Black Hills
-      seconds: 45
-    - title: Snow Delay at the Frankfurt School
-      seconds: 67
-    - title: '... And the Cat Turned to Smoke'
-      seconds: 317
-  source: https://musicbrainz.org/release-group/69a9530b-f662-3c77-bb74-1118f972cff3
+      type: bandcamp
+      album: 2581285985
+  source: https://chaosisorchid.bandcamp.com/album/dance-tonight-revolution-tomorrow
   with_links: []
 - title: Split
   type: split

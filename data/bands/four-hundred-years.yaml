@@ -124,12 +124,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=xgedhhSDkAA
-    platform: youtube
+    url: https://fourhundredyears.bandcamp.com/album/transmit-failure
+    platform: bandcamp
     embed:
-      type: youtube
-      video: xgedhhSDkAA
-  source: https://musicbrainz.org/release-group/5efb6759-53b6-339b-8c2f-9d1ff797f6fe
+      type: bandcamp
+      album: 303083882
+  source: https://fourhundredyears.bandcamp.com/album/transmit-failure
   with_links: []
 - title: The New Imperialism
   type: lp

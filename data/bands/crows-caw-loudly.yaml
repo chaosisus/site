@@ -55,8 +55,13 @@ releases:
     url: https://i.discogs.com/SYYZE63NhRU27gfptW-Q7RoD-0ANhEkEIVZQgl1Co60/rs:fit/g:sm/q:90/h:511/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDM4/NDcwLTE2MTM0NzYx/NTktNjUzMi5qcGVn.jpeg
     width: 500
     height: 511
-  listen: null
-  source: https://www.discogs.com/release/17438470-Crows-Caw-Loudly-Lasik-3-Split
+  listen:
+    url: https://longsloperecords.bandcamp.com/album/lasik-crows-caw-loudly-split-ls-003
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1110158875
+  source: https://longsloperecords.bandcamp.com/album/lasik-crows-caw-loudly-split-ls-003
 live: []
 members:
 - name: Ryohei Nagasaka

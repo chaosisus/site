@@ -94,12 +94,12 @@ releases:
     width: 600
     height: 580
   listen:
-    url: https://www.youtube.com/watch?v=6BD4cRKODh0
-    platform: youtube
+    url: https://ktcdomesticproductions.bandcamp.com/album/kban-ictus-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 6BD4cRKODh0
-  source: https://www.discogs.com/release/3118945-Ictus-7-Okban-Ictus-Okban
+      type: bandcamp
+      album: 4111348379
+  source: https://ktcdomesticproductions.bandcamp.com/album/kban-ictus-split
   with_links:
   - name: Ictus
     slug: null

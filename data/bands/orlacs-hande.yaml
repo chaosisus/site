@@ -40,11 +40,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=4VPm4NPMMlA
-    platform: youtube
+    url: https://tenzenmen.bandcamp.com/album/orlacs-h-nde
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 4VPm4NPMMlA
+      type: bandcamp
+      album: 2386051969
   source: https://tenzenmen.bandcamp.com/album/orlacs-h-nde
   with_links: []
 live: []

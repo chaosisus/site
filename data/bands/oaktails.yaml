@@ -87,21 +87,12 @@ releases:
     width: 600
     height: 598
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_m9pF1oRPyfDs2m3MOXgP6H_jtS32Zni-s
-    platform: youtube
+    url: https://crowningpool.bandcamp.com/album/oaktails-split
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_m9pF1oRPyfDs2m3MOXgP6H_jtS32Zni-s
-    tracks:
-    - title: Luxor Surrealism
-      seconds: 190
-    - title: Jung Money, Freud Problems
-      seconds: 208
-    - title: Dazzling Dress
-      seconds: 228
-    - title: Winter Call
-      seconds: 214
-  source: https://www.discogs.com/release/34128181-Crowning-Oaktails-Split-EP
+      type: bandcamp
+      album: 2221778912
+  source: https://crowningpool.bandcamp.com/album/oaktails-split
   with_links:
   - name: Crowning
     slug: crowning
