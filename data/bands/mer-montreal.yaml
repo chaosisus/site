@@ -1,0 +1,97 @@
+name: Mer Montreal
+slug: mer-montreal
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Argentina
+country_code: AR
+city: null
+region: null
+geo: null
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/92951dbf335042f3a71adef3a42ea83c.jpg
+  width: 960
+  height: 640
+  page: https://www.last.fm/music/Mer+Montreal
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mermontreal.bandcamp.com
+releases:
+- title: Contemplación (Demo)
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2789523775_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mermontreal.bandcamp.com/album/contemplaci-n-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4067182952
+  source: https://mermontreal.bandcamp.com/album/contemplaci-n-demo
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Beatrice Kaleth
+  cover:
+    url: https://f4.bcbits.com/img/a0666292700_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mermontreal.bandcamp.com/album/split-beatrice-kaleth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1258082987
+  source: https://mermontreal.bandcamp.com/album/split-beatrice-kaleth
+live: []
+members:
+- name: Lucas Quirino
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: José Padrón
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Lucas Palavecino
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Agustín Lefebvre
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mer+Montreal
+- label: Bandcamp
+  url: https://mermontreal.bandcamp.com
