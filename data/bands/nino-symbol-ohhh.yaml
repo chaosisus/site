@@ -16,12 +16,10 @@ geo:
   lon: -70.6483
 formed: 2005
 formed_basis: source
-ended: 2009
-status: inactive
+ended: null
+status: active
 status_basis: source
-periods:
-- - 2005
-  - 2009
+periods: null
 description: Screamo/punk band from Santiago, Chile. Formed in 2005 and disbanded in 2009.
 description_source:
   label: Discogs

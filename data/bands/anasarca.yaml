@@ -52,7 +52,12 @@ releases:
     url: https://i.discogs.com/qTURy9aR8TUTQbO8PZ5soKzaalmouj_8WUZpLYsvuzA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjkz/NjQtMTY4MDA1NDg0/OS02MDIzLmpwZWc.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=5o8aikIqSr8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5o8aikIqSr8
   source: https://www.discogs.com/release/2369364
 - title: Anonymous V. Anasarca
   type: split
@@ -63,7 +68,12 @@ releases:
     url: https://i.discogs.com/tSjzUGLdFCeXijaGfmSf4epXLCs-rdL3CodllWG-aoc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjk0/MjktMTQxOTI4ODM3/Ny0xMjM2LmpwZWc.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=UrVpfNp104Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: UrVpfNp104Y
   source: https://www.discogs.com/release/2369429
 - title: Discography 1994–1997
   type: comp
