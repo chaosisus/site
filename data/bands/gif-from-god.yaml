@@ -79,26 +79,6 @@ releases:
   with_links:
   - name: Vein.fm
     slug: null
-- title: Split
-  type: split
-  year: 2017
-  with:
-  - vein
-  cover:
-    url: https://f4.bcbits.com/img/a1719428678_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://giffromgod.bandcamp.com/album/split-w-vein
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 4128508480
-      track: 1443060174
-  source: https://giffromgod.bandcamp.com/album/split-w-vein
-  with_links:
-  - name: vein
-    slug: null
 - title: approximation_of_a_human
   type: lp
   year: 2019

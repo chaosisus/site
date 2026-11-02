@@ -161,23 +161,6 @@ releases:
   with_links:
   - name: onewaymirror
     slug: onewaymirror
-- title: A Tale Of Two Cities / onewaymirror
-  type: ep
-  year: 2023
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a0447101781_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://burialetiquette.bandcamp.com/album/a-tale-of-two-cities-onewaymirror
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 565738572
-      track: 3631644237
-  source: https://burialetiquette.bandcamp.com/album/a-tale-of-two-cities-onewaymirror
-  with_links: []
 - title: Split
   type: split
   year: 2023

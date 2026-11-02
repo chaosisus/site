@@ -70,22 +70,6 @@ releases:
       seconds: 139
   source: https://musicbrainz.org/release-group/d79a9b8c-f7d4-39dc-a936-39a2f1d2d9fb
   with_links: []
-- title: Moss Icon
-  type: ep
-  year: 1988
-  with: []
-  cover:
-    url: https://coverartarchive.org/release/240a6e79-6a56-42e8-84e5-1e1485030f70/38083568563-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=Kgqd3mwlXrY
-    platform: youtube
-    embed:
-      type: youtube
-      video: Kgqd3mwlXrY
-  source: https://musicbrainz.org/release-group/f2edf7cb-a13a-453c-8838-39cf280efe14
-  with_links: []
 - title: Split
   type: split
   year: 1991

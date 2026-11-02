@@ -10,7 +10,7 @@ country_code: AR
 city: null
 region: null
 geo: null
-formed: 2013
+formed: 2012
 formed_basis: source
 ended: null
 status: inactive
@@ -59,6 +59,9 @@ releases:
       type: bandcamp
       album: 1258082987
   source: https://mermontreal.bandcamp.com/album/split-beatrice-kaleth
+  with_links:
+  - name: Beatrice Kaleth
+    slug: beatrice-kaleth
 live: []
 members:
 - name: Lucas Quirino

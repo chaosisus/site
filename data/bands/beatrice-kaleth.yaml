@@ -62,6 +62,9 @@ releases:
       type: bandcamp
       album: 2357656195
   source: https://maresnegros.bandcamp.com/album/split
+  with_links:
+  - name: Mer Montreal
+    slug: mer-montreal
 - title: Subsidiando el ocaso
   type: ep
   year: 2013

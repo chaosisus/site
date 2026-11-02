@@ -79,36 +79,6 @@ releases:
       type: youtube
       video: ESgrqxxRdwQ
   source: https://musicbrainz.org/release-group/fbccacf8-aecb-46d7-8f8d-284193b9a509
-- title: We Were Skeletons & MNWA
-  type: split
-  year: 2010
-  with:
-  - мища
-  cover:
-    url: https://coverartarchive.org/release/6044dbe3-5161-4c7c-91f2-7f7bca926456/38999043360-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/watch_videos?video_ids=3BOFVnGCoCY,0QOaeIjkMg8,JxxgL1fR22o,VXc4vcrPwrw
-    platform: youtube
-    embed:
-      type: youtube
-      video: 3BOFVnGCoCY
-      videos:
-      - 3BOFVnGCoCY
-      - 0QOaeIjkMg8
-      - JxxgL1fR22o
-      - VXc4vcrPwrw
-    tracks:
-    - title: Wolves
-      seconds: 252
-    - title: The Ghost Of Jean Glam
-      seconds: 54
-    - title: мища A Midwinter Night's Dream
-      seconds: 164
-    - title: мища - "...At Least We Got Capri Suns"
-      seconds: 110
-  source: https://musicbrainz.org/release-group/f831472f-6a44-4710-a8c4-b97a16f97a2a
 - title: Split
   type: split
   year: 2011

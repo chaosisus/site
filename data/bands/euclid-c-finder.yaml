@@ -71,26 +71,6 @@ releases:
       track: 990477249
   source: https://euclidcfinder.com/album/euclid-c-finder
   with_links: []
-- title: Split
-  type: split
-  year: 2018
-  with:
-  - A Standard Basis
-  cover:
-    url: https://f4.bcbits.com/img/a1096709034_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://zegemabeachrecords.bandcamp.com/album/euclid-c-finder-a-standard-basis
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 919404934
-      track: 3458054739
-  source: https://zegemabeachrecords.bandcamp.com/album/euclid-c-finder-a-standard-basis
-  with_links:
-  - name: A Standard Basis
-    slug: null
 - title: The Mirror, My Weapon, I Love You
   type: lp
   year: 2023

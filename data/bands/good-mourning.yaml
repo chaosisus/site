@@ -54,23 +54,6 @@ releases:
   type: split
   year: 2015
   with:
-  - EIRGA
-  - Ревность
-  cover:
-    url: https://i.discogs.com/vrOjMr11DRwOyiZDnXgAgTIYibimwwkXVQYN_Xp2ndI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODk3/NDctMTQzODEwNTI2/OC0zNDYxLmpwZWc.jpeg
-    width: 600
-    height: 600
-  listen: null
-  source: https://www.discogs.com/release/7289747-EIRGA-Ревность-Good-Mourning-Eirga-Ревность-Good-Mourning
-  with_links:
-  - name: EIRGA
-    slug: eirga
-  - name: Ревность
-    slug: null
-- title: Split
-  type: split
-  year: 2015
-  with:
   - EIRGA \ Good Mourning! \ Ревность
   cover:
     url: https://f4.bcbits.com/img/a4058376498_10.jpg
