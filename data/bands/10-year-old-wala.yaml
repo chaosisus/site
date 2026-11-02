@@ -63,37 +63,6 @@ releases:
       start: 1798
   source: https://www.discogs.com/release/25875259-10-Year-Old-Wala-Reminiscence-1-6
   with_links: []
-- title: Reminiscence 1-6 demo
-  type: ep
-  year: 2005
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/A_U39IkSD1s/maxresdefault.jpg
-    width: 1280
-    height: 720
-  listen:
-    url: https://www.youtube.com/watch?v=A_U39IkSD1s
-    platform: youtube
-    embed:
-      type: youtube
-      video: A_U39IkSD1s
-    tracks:
-    - title: Geunine Mono Sound
-      start: 0
-    - title: Animality
-      start: 45
-    - title: Autumn Beauty
-      start: 278
-    - title: Buzzing
-      start: 706
-    - title: World's Biggest Crime
-      start: 1020
-    - title: Wala
-      start: 1398
-    - title: Crimson
-      start: 1798
-  source: https://www.youtube.com/watch?v=A_U39IkSD1s
-  with_links: []
 live: []
 members: []
 connected: []

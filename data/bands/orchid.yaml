@@ -40,37 +40,6 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/686010
 releases:
-- title: We Hate You
-  type: lp
-  year: 1997
-  with: []
-  cover:
-    url: https://i.discogs.com/IokbbWbViPUqRuqC2Gofz9U6okJGt_JQ0d_Yb6bp4Rc/rs:fit/g:sm/q:90/h:374/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjky/NjUtMTQxMDMyNTA4/OS0xNjQ4LmpwZWc.jpeg
-    width: 600
-    height: 374
-  listen:
-    url: https://www.youtube.com/watch?v=WmyIXUgdrfE
-    platform: youtube
-    embed:
-      type: youtube
-      video: WmyIXUgdrfE
-    tracks:
-    - title: Consumed
-      start: 0
-    - title: 36 Day Syndrome
-      start: 143
-    - title: Angel
-      start: 245
-    - title: Stagnant
-      start: 360
-    - title: A Written Apology
-      start: 522
-    - title: Pledge
-      start: 645
-    - title: Whole Lotta Love (Led Zeppelin cover)
-      start: 740
-  source: https://www.discogs.com/release/2729265-Orchid-We-Hate-You
-  with_links: []
 - title: Orchid
   type: ep
   year: 1998

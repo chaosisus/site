@@ -69,37 +69,6 @@ releases:
   with_links:
   - name: Deadseraphim
     slug: deadseraphim
-- title: Montcalm.
-  type: ep
-  year: 2002
-  with: []
-  cover:
-    url: https://i.discogs.com/iYP1mr1xo4ZjSX3edlsM1j_f1pHp8Fs3-tS1RRkfCA4/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODMz/NDAwLTE2NTM2ODUx/MzktNDkxMy5qcGVn.jpeg
-    width: 600
-    height: 538
-  listen:
-    url: https://www.youtube.com/watch?v=R3JtdojQUsc
-    platform: youtube
-    embed:
-      type: youtube
-      video: R3JtdojQUsc
-    tracks:
-    - title: I Stopped Believing In Existence
-      start: 0
-    - title: Six
-      start: 216
-    - title: Four
-      start: 441
-    - title: One
-      start: 713
-    - title: Two
-      start: 886
-    - title: Sacrifice (Rudimentary Peni)
-      start: 1033
-    - title: Untitled
-      start: 1088
-  source: https://www.discogs.com/master/3493785-Montcalm-Montcalm
-  with_links: []
 - title: Split
   type: split
   year: 2003

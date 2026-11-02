@@ -54,28 +54,6 @@ releases:
     - title: Closure - The children's crusade
       start: 652
   source: https://musicbrainz.org/release-group/134e4a60-f4d4-453f-a30f-5653793e6f02
-- title: Split
-  type: split
-  year: 1996
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/baH0NKgX5cw/maxresdefault.jpg
-    width: 1280
-    height: 720
-  listen:
-    url: https://www.youtube.com/watch?v=baH0NKgX5cw
-    platform: youtube
-    embed:
-      type: youtube
-      video: baH0NKgX5cw
-    tracks:
-    - title: Servant Of Silence
-      start: 0
-    - title: The Children's Crusade
-      start: 201
-    - title: Eleven
-      start: 401
-  source: https://www.youtube.com/watch?v=baH0NKgX5cw
 - title: Closure
   type: lp
   year: 1997

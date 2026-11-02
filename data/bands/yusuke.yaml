@@ -89,26 +89,6 @@ releases:
   with_links:
   - name: Lori Berenson
     slug: lori
-- title: Split
-  type: split
-  year: 2014
-  with:
-  - LÖRI
-  cover:
-    url: https://f4.bcbits.com/img/a2329169582_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://loritheband.bandcamp.com/album/split-12-with-yusuke
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1785763738
-      track: 3442756006
-  source: https://loritheband.bandcamp.com/album/split-12-with-yusuke
-  with_links:
-  - name: LÖRI
-    slug: lori
 live:
 - title: Yusuke - First Show (FULL SET 5/31/13)
   url: https://www.youtube.com/watch?v=QGrgahCZrG8

@@ -66,60 +66,6 @@ releases:
       start: 693
   source: https://musicbrainz.org/release-group/762a6947-965a-3e09-86a8-e6b4567115aa
   with_links: []
-- title: Split
-  type: split
-  year: 2001
-  with:
-  - I Am the Resurrection
-  cover:
-    url: https://coverartarchive.org/release/3296bc3e-eb0f-4dde-a768-957b24e11229/11973424630-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/watch_videos?video_ids=rxCj9ebNz5k,TYu-5jNNa2Q,znO9ozGZc1U,PFoCOdgCdmY,JI4T4uL1Mv4,3yMGTD_V1Zg,RvPGYptkHgY,fWl68b-SwIE,WYUD5_56xkk,dBYO3YHP7K4,umKIv_kCnTA
-    platform: youtube
-    embed:
-      type: youtube
-      video: rxCj9ebNz5k
-      videos:
-      - rxCj9ebNz5k
-      - TYu-5jNNa2Q
-      - znO9ozGZc1U
-      - PFoCOdgCdmY
-      - JI4T4uL1Mv4
-      - 3yMGTD_V1Zg
-      - RvPGYptkHgY
-      - fWl68b-SwIE
-      - WYUD5_56xkk
-      - dBYO3YHP7K4
-      - umKIv_kCnTA
-    tracks:
-    - title: Problematic Courtship
-      seconds: 123
-    - title: My Recovery
-      seconds: 160
-    - title: '- Farewell Ne''er do Well'
-      seconds: 173
-    - title: Willow weep for me
-      seconds: 111
-    - title: Remainder
-      seconds: 130
-    - title: Perfect Strangers
-      seconds: 198
-    - title: I Am The Resurrection - Gauges
-      seconds: 96
-    - title: I Am The Resurrection - Spliced Film Smiles
-      seconds: 155
-    - title: I Am The Resurrection - This New Broom Sweeps Clean
-      seconds: 139
-    - title: I Am The Resurrection - Came Home Pushed And Full Of Pins
-      seconds: 117
-    - title: I Am The Resurrection - The Rise And Fall Of Cameron Hodge
-      seconds: 466
-  source: https://musicbrainz.org/release-group/594eb120-4289-41e2-b665-62e943708b81
-  with_links:
-  - name: I Am the Resurrection
-    slug: null
 - title: The Heat Death of the Universe
   type: lp
   year: 2002
@@ -227,12 +173,7 @@ releases:
     url: https://coverartarchive.org/release/aff9a97e-0ed2-41d7-9e8e-b18ea895a835/40500756623-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=RQ6n_74ThnU
-    platform: youtube
-    embed:
-      type: youtube
-      video: RQ6n_74ThnU
+  listen: null
   source: https://www.discogs.com/master/1122814-Off-Minor-My-Disco-Some-Clown-Troubled-Receiver
   with_links:
   - name: My Disco

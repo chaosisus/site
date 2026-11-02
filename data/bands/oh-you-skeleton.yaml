@@ -36,22 +36,6 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/16906045-Oh-You-Skeleton!
 releases:
-- title: Demo
-  type: ep
-  year: 2002
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/3jxCt_JK-1U/maxresdefault.jpg
-    width: 1280
-    height: 720
-  listen:
-    url: https://www.youtube.com/watch?v=3jxCt_JK-1U
-    platform: youtube
-    embed:
-      type: youtube
-      video: 3jxCt_JK-1U
-  source: https://www.youtube.com/watch?v=3jxCt_JK-1U
-  with_links: []
 - title: Oh, You Skeleton!
   type: ep
   year: 2003

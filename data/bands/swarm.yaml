@@ -18,7 +18,7 @@ formed_basis: first_release
 ended: null
 status: active
 status_basis: last_release
-status_note: 'latest record: Menyerbak Asap (2022)'
+status_note: 'latest record: Amayadori (2026)'
 periods: null
 description: Skramz/Powerviolence band from Bandung, Indonesia. Swarm's early release is EP titled "Menyerbak Asap" in May 2022 by Husted Records. SWARM is the most recent project from Gauth / GLARE, Aillis & Grief members. Delivering angst with a unique language (in Bahasa and in Sundanese sometimes…) and modern skramz sound. Promising one, when there are no similar band like they do in Indonesia, especially in Bandung hardcore punk scene.
 description_source:
@@ -51,6 +51,14 @@ releases:
       track: 1971615533
   source: https://hustedrecords.bandcamp.com/album/menyerbak-asap-ep
   with_links: []
+- title: Amayadori
+  type: single
+  year: 2026
+  with: []
+  cover: null
+  listen: null
+  source: https://music.apple.com/us/album/amayadori-single/6774375905
+  with_links: []
 live:
 - title: Swarm - "Pagi Ini Sewarna Dengan Api" (FULL CONCERT)
   url: https://www.youtube.com/watch?v=TZxV5_cp7tU
@@ -79,7 +87,7 @@ members:
   also: []
 - name: Muhammad Fikri Suryatama
   id: null
-  status: current
+  status: former
   roles:
   - guitar
   years: null
@@ -88,7 +96,7 @@ members:
   id: null
   status: current
   roles:
-  - bass
+  - guitar
   years: null
   also:
   - name: Gauth
@@ -100,6 +108,13 @@ members:
   status: current
   roles:
   - drums
+  years: null
+  also: []
+- name: Yudha Rizkia
+  id: null
+  status: current
+  roles:
+  - bass
   years: null
   also: []
 connected:

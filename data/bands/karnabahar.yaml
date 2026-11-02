@@ -46,6 +46,10 @@ releases:
   listen:
     url: https://karnabahar.bandcamp.com/album/insurrecci-n-de-los-incontentables
     platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1015527051
+      track: 141989441
   source: https://karnabahar.bandcamp.com/album/insurrecci-n-de-los-incontentables
   with_links: []
 - title: Split
