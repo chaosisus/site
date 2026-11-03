@@ -1,0 +1,178 @@
+name: Polina
+slug: polina
+aka:
+- POLINA
+genres:
+- screamo
+tags:
+- crust
+country: Canada
+country_code: CA
+city: null
+region: null
+geo: null
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: Screamo band from St John's, Newfoundland and Labrador, Canada.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2632179-Polina-5
+photo:
+  url: https://i.discogs.com/M46GiqbYZL1EkJX0KwlzIkH94PWmvmiMzz1KOhwtQhk/rs:fit/g:sm/q:90/h:406/w:398/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2MzIx/NzktMTMzMzY3Mzcw/OC5qcGVn.jpeg
+  width: 398
+  height: 406
+  page: https://www.discogs.com/artist/2632179-Polina-5
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2632179-Polina-5
+releases:
+- title: demo
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/A-uBUQVYOjE/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=A-uBUQVYOjE
+    platform: youtube
+    embed:
+      type: youtube
+      video: A-uBUQVYOjE
+    tracks:
+    - title: Diy Jux
+      start: 0
+      side: A
+    - title: Mountain Theory
+      start: 191
+      side: A
+    - title: Mathnxiety
+      start: 354
+      side: A
+    - title: Ghostvids
+      start: 536
+      side: B
+    - title: NJB
+      start: 696
+      side: B
+  source: https://www.youtube.com/watch?v=A-uBUQVYOjE
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Well Wisher
+  cover:
+    url: https://i.ytimg.com/vi/4A_FF8_7ymg/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=4A_FF8_7ymg
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4A_FF8_7ymg
+    tracks:
+    - title: Well Wisher–Babe Issues
+      start: 0
+    - title: Well Wisher–Montel
+      start: 121
+    - title: Polina – You're Dreamy Like Lynch
+      start: 263
+    - title: Polina – Stasis Sword!
+      start: 392
+  source: https://www.youtube.com/watch?v=4A_FF8_7ymg
+- title: Tour
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/GW7gq1PAsyM/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=GW7gq1PAsyM
+    platform: youtube
+    embed:
+      type: youtube
+      video: GW7gq1PAsyM
+    tracks:
+    - title: Cassette Graveyard
+      start: 0
+      side: A
+    - title: Secret Rooms
+      start: 276
+      side: A
+  source: https://www.youtube.com/watch?v=GW7gq1PAsyM
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Kaddish
+  - Bonehouse
+  - Todos Caeran
+  cover:
+    url: https://f4.bcbits.com/img/a1354670491_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://winhteinrecords.bandcamp.com/album/kaddish-polina-bonehouse-todos-caeran
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 679095772
+  source: https://winhteinrecords.bandcamp.com/album/kaddish-polina-bonehouse-todos-caeran
+live: []
+members:
+- name: Jordan Kelly
+  id: discogs:2726228
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Weak Link
+    slug: null
+  - name: New Flesh
+    slug: null
+  - name: Spectral Wound
+    slug: null
+  - name: Taggarik
+    slug: null
+  - name: Profane Order
+    slug: null
+  - name: Tied Down
+    slug: null
+- name: Chris Scott
+  id: discogs:4268627
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: New Flesh
+    slug: null
+- name: Aaron
+  id: discogs:4717467
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Peter
+  id: discogs:4717470
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: New Flesh
+    slug: null
+  - name: Border
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2632179-Polina-5
