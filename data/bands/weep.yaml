@@ -1,0 +1,119 @@
+name: Weep
+slug: weep
+aka:
+- WEEP
+genres:
+- emo
+- screamo
+tags:
+- blackened
+country: France
+country_code: FR
+city: Bordeaux
+region: null
+geo: null
+formed: 1994
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: The Constant Strain of Life (2024)'
+periods: null
+description: An all female rock band from Minnesota, formed in 1994.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Weep/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/85fb5740640c7ffb8fe45ac78c27c414.jpg
+  width: 1200
+  height: 1200
+  page: https://www.last.fm/music/Weep/+images/85fb5740640c7ffb8fe45ac78c27c414
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://weep.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/WdUHfjIutaM/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=WdUHfjIutaM
+    platform: youtube
+    embed:
+      type: youtube
+      video: WdUHfjIutaM
+    tracks:
+    - title: I'm Not
+      start: 0
+    - title: Nothing To Understand
+      start: 240
+    - title: Inside My Head
+      start: 412
+    - title: Something Else
+      start: 694
+  source: https://www.youtube.com/watch?v=WdUHfjIutaM
+- title: Weep
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/NdXF6ikuHI0/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=NdXF6ikuHI0
+    platform: youtube
+    embed:
+      type: youtube
+      video: NdXF6ikuHI0
+    tracks:
+    - title: Presomption
+      start: 0
+    - title: Him
+      start: 138
+    - title: Waste
+      start: 349
+    - title: Funambule
+      start: 597
+  source: https://www.youtube.com/watch?v=NdXF6ikuHI0
+- title: Life in Shades of Grey
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0563568546_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://weep.bandcamp.com/album/life-in-shades-of-grey
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1625085180
+  source: https://weep.bandcamp.com/album/life-in-shades-of-grey
+- title: The Constant Strain of Life
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4270190963_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://weep.bandcamp.com/album/the-constant-strain-of-life
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3096707949
+  source: https://weep.bandcamp.com/album/the-constant-strain-of-life
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://weep.bandcamp.com

@@ -1,0 +1,196 @@
+name: Tidal
+slug: tidal
+aka:
+- TIDAL
+genres:
+- screamo
+- emo
+tags:
+- emo-hardcore
+- post-hardcore
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 1999
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2005
+description: Tidal was a German post hardcore/screamo band that was active between 1999 and 2005. Words fail in describing that Tidal was about much more than the music. Somehow having stumbled upon sort of a parallel dimension (for lack of a better term), they set out like a travelling circus to show it to the world, and the few who cared to look saw it, too, and they remember to this day.
+description_source:
+  label: Bandcamp
+  url: https://tidal5.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0027441949_10.jpg
+  width: 1200
+  height: 800
+  page: https://tidal5.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://tidal5.bandcamp.com
+releases:
+- title: self-titled
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3648044351_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tidal5.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1223026864
+  source: https://tidal5.bandcamp.com/album/self-titled
+- title: moment
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2737402339_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tidal5.bandcamp.com/album/moment-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3082512561
+  source: https://perkororecords.bandcamp.com/album/moment
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Acabah Rot
+  cover:
+    url: https://i.ytimg.com/vi/VptN0euB4Jo/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=VptN0euB4Jo
+    platform: youtube
+    embed:
+      type: youtube
+      video: VptN0euB4Jo
+    tracks:
+    - title: Tidal - Warten auf Godot
+      start: 0
+    - title: Tidal - Das Sein und das Nichts Teil 1
+      start: 246
+    - title: Acabah Rot - Welt im Kopf
+      start: 538
+    - title: Acabah Rot - Erkenntnis
+      start: 780
+  source: https://www.youtube.com/watch?v=VptN0euB4Jo
+- title: Abraxas
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3299704072_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tidal5.bandcamp.com/album/abraxas-2020-remaster
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1653938207
+  source: https://tidal5.bandcamp.com/album/abraxas-2020-remaster
+- title: A Fistful Of Rock
+  type: split
+  year: 2005
+  with:
+  - Hablan Por La Espalda
+  cover:
+    url: https://i.ytimg.com/vi/KbtgiboeO_w/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=KbtgiboeO_w
+    platform: youtube
+    embed:
+      type: youtube
+      video: KbtgiboeO_w
+    tracks:
+    - title: Tidal – Huncover Hearts
+      start: 0
+    - title: Tidal – Bodhisattvas
+      start: 210
+    - title: Tidal – L'Ecureuil
+      start: 432
+    - title: Hablan Por La Espalda – El Pecado
+      start: 662
+    - title: Hablan Por La Espalda – El Gran Traidor
+      start: 944
+    - title: Hablan Por La Espalda – Vivos Muertos
+      start: 1085
+    - title: Hablan Por La Espalda – Electrico
+      start: 1261
+  source: https://www.youtube.com/watch?v=KbtgiboeO_w
+live: []
+members:
+- name: Boris Mauch
+  id: discogs:2247179
+  status: current
+  roles:
+  - vocals
+  - saxophone
+  years: null
+  also:
+  - name: Mindsofconfusion
+    slug: null
+- name: Christian Späth
+  id: discogs:2247180
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Mindsofconfusion
+    slug: null
+- name: Fabian Schaller
+  id: discogs:2247183
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: The Renderings
+    slug: null
+  - name: Eat//Read//Sleep
+    slug: null
+  - name: Glad We Met
+    slug: null
+- name: Patrick Hespelt
+  id: discogs:2247184
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Julian Breuling
+  id: discogs:2247187
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Mindsofconfusion
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1841930-Tidal-5
+- label: Bandcamp
+  url: https://tidal5.bandcamp.com
