@@ -76,6 +76,11 @@ releases:
     - title: Future Worth Dying For
       seconds: 260
   source: https://musicbrainz.org/release-group/d1babbec-e0b2-4249-9ad2-c2f523d3e0d9
+  with_links:
+  - name: onewaymirror
+    slug: onewaymirror
+  - name: I Promised the World
+    slug: null
 live:
 - title: kiowa live @ hometoheart fest 6/28/24
   url: https://www.youtube.com/watch?v=-2--w0jM8k8

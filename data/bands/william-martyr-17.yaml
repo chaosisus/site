@@ -47,6 +47,9 @@ releases:
       type: youtube
       video: WAsaTw2MyrQ
   source: https://www.youtube.com/watch?v=WAsaTw2MyrQ
+  with_links:
+  - name: Crown of Glory
+    slug: null
 - title: The Golden Rule Of Silence
   type: split
   year: 1995
@@ -70,6 +73,9 @@ releases:
     - title: Plunger – Reticence
       start: 444
   source: https://www.youtube.com/watch?v=_7MgsM6-_PY
+  with_links:
+  - name: Plunger
+    slug: null
 live: []
 members: []
 connected: []

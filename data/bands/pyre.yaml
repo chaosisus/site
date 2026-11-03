@@ -80,7 +80,13 @@ releases:
     url: https://i.discogs.com/MeCWfJjIaKrb3MQ_sj_NpRydO7igr6-Y9rhe8_6t1cc/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDI1/NzEwLTE3MzI4NDkw/MTktODc2NC5qcGVn.jpeg
     width: 600
     height: 578
-  listen: null
+  listen:
+    url: https://stressspells.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3967144816
+      track: 2366397131
   source: https://www.discogs.com/master/3917290-Who-Put-Bella-In-The-Witch-Elm-Final-Resting-Pose-Stress-Spells-Pyre-10-Split
   with_links:
   - name: Who Put Bella In The Witch Elm

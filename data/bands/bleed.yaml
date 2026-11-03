@@ -47,6 +47,9 @@ releases:
     - title: Chain To Thread - Swollen 3x Over
       start: 298
   source: https://www.youtube.com/watch?v=fkWnWUSFDso
+  with_links:
+  - name: Chain To Thread
+    slug: null
 - title: Split
   type: split
   year: 1994
@@ -72,6 +75,9 @@ releases:
     - title: Bleed - Past-tense hero
       start: 383
   source: https://www.youtube.com/watch?v=NmjmzutZo0c
+  with_links:
+  - name: Portraits Of Past
+    slug: portraits-of-past
 - title: Bully Complex
   type: lp
   year: 1995

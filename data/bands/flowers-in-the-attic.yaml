@@ -43,6 +43,9 @@ releases:
       type: bandcamp
       album: 1626650253
   source: https://reptilianrecords.bandcamp.com/album/flowers-in-the-attic
+  with_links:
+  - name: Roma Delenda Est
+    slug: null
 - title: Flowers in the Attic
   type: ep
   year: 2004
@@ -89,6 +92,9 @@ releases:
       type: bandcamp
       album: 3254437503
   source: https://theresflowersintheattic.bandcamp.com/album/die-lokomotiv
+  with_links:
+  - name: Ugly Cuts
+    slug: ugly-cuts
 - title: Self-Employed Hypnotist
   type: lp
   year: 2015

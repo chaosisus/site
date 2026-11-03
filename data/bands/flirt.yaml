@@ -48,6 +48,9 @@ releases:
       type: bandcamp
       album: 3662533749
   source: https://badhealthrecords.bandcamp.com/album/split-orbit-cinta-benjamin-flirt
+  with_links:
+  - name: Orbit Cinta Benjamin
+    slug: orbit-cinta-benjamin
 - title: Flirt
   type: ep
   year: 2025

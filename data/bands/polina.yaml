@@ -88,6 +88,9 @@ releases:
     - title: Polina – Stasis Sword!
       start: 392
   source: https://www.youtube.com/watch?v=4A_FF8_7ymg
+  with_links:
+  - name: Well Wisher
+    slug: null
 - title: Tour
   type: ep
   year: 2011
@@ -128,6 +131,13 @@ releases:
       type: bandcamp
       album: 679095772
   source: https://winhteinrecords.bandcamp.com/album/kaddish-polina-bonehouse-todos-caeran
+  with_links:
+  - name: Kaddish
+    slug: kaddish
+  - name: Bonehouse
+    slug: null
+  - name: Todos Caeran
+    slug: todos-caeran
 live: []
 members:
 - name: Jordan Kelly

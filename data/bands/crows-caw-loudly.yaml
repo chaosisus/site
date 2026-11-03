@@ -62,6 +62,9 @@ releases:
       type: bandcamp
       album: 1110158875
   source: https://longsloperecords.bandcamp.com/album/lasik-crows-caw-loudly-split-ls-003
+  with_links:
+  - name: Lasik
+    slug: null
 live: []
 members:
 - name: Ryohei Nagasaka

@@ -79,6 +79,9 @@ releases:
       type: bandcamp
       album: 582317341
   source: https://www.discogs.com/release/2561834-Children-Of-Fall-Nikad-Four-Symptomatic-Poems-Of-A-World-Gone-Insane
+  with_links:
+  - name: Nikad
+    slug: nikad
 - title: Ignition for Poor Hearts
   type: lp
   year: 2002

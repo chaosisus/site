@@ -47,6 +47,9 @@ releases:
       type: youtube
       video: gQ7n8KmeG20
   source: https://www.youtube.com/watch?v=OoTE39q7OF4
+  with_links:
+  - name: Render Useless
+    slug: render-useless
 - title: Old White Men / Buddy Bomb
   type: split
   year: 1996
@@ -85,6 +88,9 @@ releases:
       start: 634
       side: B
   source: https://www.youtube.com/watch?v=KTAObl6jqM0
+  with_links:
+  - name: Third World Planet
+    slug: null
 - title: Split
   type: split
   year: 1996
@@ -101,6 +107,9 @@ releases:
       type: youtube
       video: q0DqzZHQbCk
   source: https://www.youtube.com/watch?v=q0DqzZHQbCk
+  with_links:
+  - name: Twenty Seven Hours
+    slug: null
 - title: The Republic Of Freedom Fighters
   type: lp
   year: 1996

@@ -12,7 +12,7 @@ region: New York
 geo:
   lat: 43.0481
   lon: -76.1474
-formed: 2024
+formed: 2023
 formed_basis: first_release
 ended: null
 status: active
@@ -33,6 +33,20 @@ links:
 - label: bandcamp
   url: https://feastoflove.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2023
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a2800703109_10.jpg
+  listen:
+    url: https://feastoflove.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 309877408
+  source: https://feastoflove.bandcamp.com/album/demo
 - title: Feast of Love
   type: lp
   year: 2024

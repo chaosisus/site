@@ -38,6 +38,9 @@ releases:
       type: bandcamp
       album: 2267781465
   source: https://elsuenodealicia.bandcamp.com/album/sociedad-de-socorro-mutuo
+  with_links:
+  - name: El Sueño de Alicia
+    slug: null
 live: []
 members: []
 connected: []

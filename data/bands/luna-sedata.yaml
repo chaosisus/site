@@ -48,6 +48,9 @@ releases:
       type: bandcamp
       album: 821315073
   source: https://lunasedata.bandcamp.com/album/4-way-split-las-cuatro-revueltas
+  with_links:
+  - name: no hay futuro
+    slug: null
 - title: Las 4 Revueltas Split 4/way LATAM
   type: split
   year: 2026
@@ -67,6 +70,15 @@ releases:
       type: bandcamp
       album: 3183449005
   source: https://imperecederodiscos.bandcamp.com/album/las-4-revueltas-split-4-way-latam-edici-n-local-k7
+  with_links:
+  - name: Malplena
+    slug: malplena
+  - name: Kenopsia
+    slug: null
+  - name: hanakotoba
+    slug: null
+  - name: no hay futuro
+    slug: null
 live: []
 members: []
 connected: []

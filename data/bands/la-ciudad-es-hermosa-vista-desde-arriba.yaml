@@ -45,6 +45,9 @@ releases:
       type: bandcamp
       album: 1978123537
   source: https://laciudadeshermosavistadesdearriba.bandcamp.com/album/split
+  with_links:
+  - name: les fleures vaginales de la vierge marie
+    slug: null
 live: []
 members:
 - name: Maurizio

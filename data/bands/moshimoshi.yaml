@@ -75,6 +75,9 @@ releases:
       type: bandcamp
       album: 4024259563
   source: https://moshimoshihelsinki.bandcamp.com/album/moshimoshi-alas-split-ep
+  with_links:
+  - name: Alas
+    slug: alas
 live: []
 members:
 - name: Aatu Kovanen

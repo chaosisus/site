@@ -62,6 +62,11 @@ releases:
       type: bandcamp
       album: 848451565
   source: https://rusali.bandcamp.com/album/--5
+  with_links:
+  - name: Rusali
+    slug: null
+  - name: Black Foliage
+    slug: null
 live: []
 members:
 - name: Anto

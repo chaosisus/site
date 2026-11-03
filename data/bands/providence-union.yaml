@@ -22,6 +22,28 @@ description_source: null
 photo: null
 links: []
 releases:
+- title: Reach / Conceit
+  type: ep
+  year: 1999
+  with:
+  - Reach
+  - Conceit
+  cover:
+    url: https://i.ytimg.com/vi/FhHS1TGOwkI/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=FhHS1TGOwkI
+    platform: youtube
+    embed:
+      type: youtube
+      video: FhHS1TGOwkI
+    tracks:
+    - title: Reach
+      start: 0
+    - title: Conceit
+      start: 319
+  source: https://www.youtube.com/watch?v=FhHS1TGOwkI
 - title: 5 songs
   type: ep
   year: 2000
@@ -53,28 +75,6 @@ releases:
       type: bandcamp
       album: 3688598942
   source: https://stickfigurerecordings.bandcamp.com/album/die-me-infinity-4
-- title: Reach / Conceit
-  type: ep
-  year: 1999
-  with:
-  - Reach
-  - Conceit
-  cover:
-    url: https://i.ytimg.com/vi/FhHS1TGOwkI/maxresdefault.jpg
-    width: 1280
-    height: 720
-  listen:
-    url: https://www.youtube.com/watch?v=FhHS1TGOwkI
-    platform: youtube
-    embed:
-      type: youtube
-      video: FhHS1TGOwkI
-    tracks:
-    - title: Reach
-      start: 0
-    - title: Conceit
-      start: 319
-  source: https://www.youtube.com/watch?v=FhHS1TGOwkI
 live: []
 members: []
 connected: []

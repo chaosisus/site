@@ -88,7 +88,23 @@ releases:
     url: https://i.discogs.com/nq6fPQCP30lk_7cKvInQ6ynT9wQI78HkFz68OP8_CxQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzU0/MDYtMTMzMTg1Njk4/Ni5qcGVn.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=8bQxjmTpTg4,Lz0kdIok5c4,UHTqyWXfaZ4
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8bQxjmTpTg4
+      videos:
+      - 8bQxjmTpTg4
+      - Lz0kdIok5c4
+      - UHTqyWXfaZ4
+    tracks:
+    - title: Away From The Bright Lights
+      seconds: 50
+    - title: Your Still Life
+      seconds: 30
+    - title: Welcome The Plague Year - You Are My Economic Rival, And I Hate You
+      seconds: 137
   source: https://www.discogs.com/master/419033-Ampere-3-Welcome-The-Plague-Year-Ampere-Welcome-The-Plague-Year
   with_links:
   - name: Ampere

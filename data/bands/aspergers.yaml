@@ -64,7 +64,12 @@ releases:
     url: https://i.discogs.com/ilFfSdHbMOXsBwzslCrRA6vqutxrBYo-VFvHL7Ezljo/rs:fit/g:sm/q:90/h:402/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjY4/NTEtMTQ1NDI2NTMy/MC04MDc1LmpwZWc.jpeg
     width: 600
     height: 402
-  listen: null
+  listen:
+    url: https://sleepingcatsrec.bandcamp.com/album/aspergers-my-aprils-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1930340902
   source: https://www.discogs.com/master/599161-My-Aprils-Aspergers-My-Aprils-Aspergers
   with_links:
   - name: My Aprils
@@ -123,7 +128,9 @@ releases:
       album: 1463836723
       track: 731676720
   source: https://twentytwo.bandcamp.com/album/aspergers-1849-split
-  with_links: []
+  with_links:
+  - name: '1849'
+    slug: '1849'
 - title: Split
   type: split
   year: 2013

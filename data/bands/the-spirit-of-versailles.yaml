@@ -201,23 +201,6 @@ releases:
       start: 1190
   source: https://musicbrainz.org/release-group/d2ef2dfb-28ec-4873-96b0-a18d9180088f
   with_links: []
-- title: '...Is Dead'
-  type: lp
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a3166750463_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://offcloudnine-label.bandcamp.com/album/is-dead
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 11470383
-      track: 2451940193
-  source: https://offcloudnine-label.bandcamp.com/album/is-dead
-  with_links: []
 - title: X Summer 1999 X
   type: ep
   year: 2020
@@ -234,6 +217,23 @@ releases:
       album: 83946122
       track: 3358263638
   source: https://larry187.bandcamp.com/album/x-summer-1999-x
+  with_links: []
+- title: '...Is Dead'
+  type: lp
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3166750463_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://offcloudnine-label.bandcamp.com/album/is-dead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 11470383
+      track: 2451940193
+  source: https://offcloudnine-label.bandcamp.com/album/is-dead
   with_links: []
 live:
 - title: the spirit of versailles live @ yr renaissance fest 5/24/25

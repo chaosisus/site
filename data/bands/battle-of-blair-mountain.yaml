@@ -49,7 +49,9 @@ releases:
       type: bandcamp
       album: 310182279
   source: https://battleofblairmountain1921.bandcamp.com/album/a-split
-  with_links: []
+  with_links:
+  - name: Cableknit
+    slug: null
 - title: Self-Titled
   type: lp
   year: 2026

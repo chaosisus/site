@@ -65,6 +65,9 @@ releases:
       type: bandcamp
       album: 3505117769
   source: https://floralpatterns.bandcamp.com/album/split
+  with_links:
+  - name: California Cousins
+    slug: null
 - title: The Battle at Kiganjima Island
   type: split
   year: 2021
@@ -83,6 +86,13 @@ releases:
       type: bandcamp
       album: 2785881385
   source: https://lightsstrunglikestars.bandcamp.com/album/the-battle-at-kiganjima-island
+  with_links:
+  - name: Pictures of June
+    slug: null
+  - name: Your Arms Are My Cocoon
+    slug: your-arms-are-my-cocoon
+  - name: Lights Strung Like Stars
+    slug: lights-strung-like-stars
 live:
 - title: Floral Patterns - Full Live Set - House Show (Cat Castle) - 1/25/2020
   url: https://www.youtube.com/watch?v=8q6DA5Q9Irg

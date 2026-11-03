@@ -45,6 +45,9 @@ releases:
       type: youtube
       video: gQ7n8KmeG20
   source: https://www.youtube.com/watch?v=OoTE39q7OF4
+  with_links:
+  - name: Republic of Freedom Fighters
+    slug: the-republic-of-freedom-fighters
 - title: The Relationship Between A 1/4 Note And A 1/8 Note
   type: ep
   year: 1997
@@ -89,6 +92,9 @@ releases:
       type: youtube
       video: BD2fxYY42Mw
   source: https://www.youtube.com/watch?v=BD2fxYY42Mw
+  with_links:
+  - name: Miracle Of 86
+    slug: null
 live: []
 members: []
 connected: []

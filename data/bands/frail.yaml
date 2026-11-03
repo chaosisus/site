@@ -131,6 +131,9 @@ releases:
       start: 345
       side: B
   source: https://www.youtube.com/watch?v=1TaJf8Q-Jj4
+  with_links:
+  - name: Elements Of Need
+    slug: elements-of-need
 - title: New Harmony
   type: ep
   year: null

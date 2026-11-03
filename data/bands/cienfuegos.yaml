@@ -66,6 +66,9 @@ releases:
       type: bandcamp
       album: 1991491379
   source: https://cienfuegos1.bandcamp.com/album/cienfuegos-de-carne-e-flor-split
+  with_links:
+  - name: De Carne e Flor
+    slug: de-carne-e-flor
 - title: Derrotero/Devenir
   type: ep
   year: 2022

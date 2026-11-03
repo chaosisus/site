@@ -65,6 +65,9 @@ releases:
       type: bandcamp
       album: 520351524
   source: https://astheniatokyo.bandcamp.com/album/split-7-with-akallabeth
+  with_links:
+  - name: Asthenia
+    slug: asthenia
 - title: Split
   type: split
   year: 2016
@@ -83,6 +86,13 @@ releases:
       type: youtube
       video: R1ZqBwy_49k
   source: https://wolftowndiy.bandcamp.com/album/split-12
+  with_links:
+  - name: Healing Powers
+    slug: healing-powers
+  - name: Trueth
+    slug: trueth
+  - name: Asthenia Full Digitized
+    slug: null
 live: []
 members:
 - name: Rory Butterworth

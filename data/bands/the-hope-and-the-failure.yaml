@@ -63,6 +63,9 @@ releases:
       type: bandcamp
       album: 19501759
   source: https://heavyweatherband.bandcamp.com/album/split-7-w-the-hope-and-the-failure
+  with_links:
+  - name: Heavy Weather
+    slug: null
 live: []
 members:
 - name: Ina

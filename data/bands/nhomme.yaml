@@ -67,6 +67,13 @@ releases:
       type: bandcamp
       album: 1473617493
   source: https://musicbrainz.org/release-group/9697d40c-89c8-4305-8aa0-a5a1c0b1559c
+  with_links:
+  - name: pale
+    slug: null
+  - name: 冬蟲夏草
+    slug: null
+  - name: 明日の叙景
+    slug: null
 live: []
 members: []
 connected: []

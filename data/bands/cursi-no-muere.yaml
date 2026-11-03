@@ -31,6 +31,38 @@ links:
 - label: bandcamp
   url: https://cursinomuere.bandcamp.com
 releases:
+- title: Cosas Claras
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/TPZYn1ghR0w/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=TPZYn1ghR0w
+    platform: youtube
+    embed:
+      type: youtube
+      video: TPZYn1ghR0w
+    tracks:
+    - title: Petróleo
+      start: 0
+    - title: Epoca de Novios (NerdKids)
+      start: 165
+    - title: Ya no es un Secreto
+      start: 187
+    - title: Eleonora
+      start: 336
+    - title: Cursi no Muere
+      start: 445
+    - title: La Muerte del Principito
+      start: 564
+    - title: A Los Ciegos
+      start: 665
+    - title: Bajo
+      start: 796
+  source: https://www.youtube.com/watch?v=TPZYn1ghR0w
 - title: Robar flores del cementerio
   type: ep
   year: 2015
@@ -91,38 +123,6 @@ releases:
       type: bandcamp
       album: 2717080926
   source: https://cursinomuere.bandcamp.com/album/de-canciones-tristes
-- title: Cosas Claras
-  type: lp
-  year: 2013
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/TPZYn1ghR0w/maxresdefault.jpg
-    width: 1280
-    height: 720
-  listen:
-    url: https://www.youtube.com/watch?v=TPZYn1ghR0w
-    platform: youtube
-    embed:
-      type: youtube
-      video: TPZYn1ghR0w
-    tracks:
-    - title: Petróleo
-      start: 0
-    - title: Epoca de Novios (NerdKids)
-      start: 165
-    - title: Ya no es un Secreto
-      start: 187
-    - title: Eleonora
-      start: 336
-    - title: Cursi no Muere
-      start: 445
-    - title: La Muerte del Principito
-      start: 564
-    - title: A Los Ciegos
-      start: 665
-    - title: Bajo
-      start: 796
-  source: https://www.youtube.com/watch?v=TPZYn1ghR0w
 live: []
 members:
 - name: Luca Daniele

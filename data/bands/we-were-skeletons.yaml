@@ -92,6 +92,13 @@ releases:
     height: 1200
   listen: null
   source: https://wewereskeletons.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Florence & Libby
+    slug: null
+  - name: Kids
+    slug: null
+  - name: Paxton
+    slug: null
 - title: Split
   type: split
   year: 2011
@@ -108,6 +115,9 @@ releases:
       type: bandcamp
       album: 2411419640
   source: https://wewereskeletons.bandcamp.com/album/split-ep
+  with_links:
+  - name: MNWA
+    slug: null
 - title: Split
   type: split
   year: 2011
@@ -124,6 +134,9 @@ releases:
       type: youtube
       video: R_28gwHcVtA
   source: https://musicbrainz.org/release-group/a55d37be-a55b-4658-8db7-8a6e7cb2bdfe
+  with_links:
+  - name: The Saddest Landscape
+    slug: null
 - title: Blame & Aging
   type: lp
   year: 2012

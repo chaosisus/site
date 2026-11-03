@@ -62,6 +62,9 @@ releases:
       type: bandcamp
       album: 3886794929
   source: https://libidowins.bandcamp.com/album/the-split-of-solitude-split-with-nothing
+  with_links:
+  - name: Nothing
+    slug: null
 - title: The Outcasts Of Outcasts
   type: lp
   year: 2010

@@ -63,6 +63,9 @@ releases:
       type: youtube
       video: D7YspoVYZD0
   source: https://musicbrainz.org/release-group/45690b67-03d0-4dac-b7d2-87d284d5dfb9
+  with_links:
+  - name: Car vs. Driver
+    slug: null
 - title: Welcome to Lancaster County
   type: lp
   year: 1996

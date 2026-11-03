@@ -77,6 +77,9 @@ releases:
       type: youtube
       video: 7OUkPMxPwBE
   source: https://www.discogs.com/master/2941417-How-To-Beat-A-Dead-Horse-Pretty-Faces-Pretty-Faces-How-To-Beat-A-Dead-Horse
+  with_links:
+  - name: Pretty Faces
+    slug: pretty-faces
 live: []
 members:
 - name: Eric Lee

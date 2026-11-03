@@ -44,6 +44,9 @@ releases:
       type: bandcamp
       album: 1281123366
   source: https://kindread.bandcamp.com/album/kindread-split-with-tabaraka
+  with_links:
+  - name: Tabaraka
+    slug: null
 live: []
 members:
 - name: Wan Stoink

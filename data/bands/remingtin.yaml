@@ -34,25 +34,6 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/1006641-Remingtin
 releases:
-- title: Remingtin
-  type: split
-  year: 1997
-  with:
-  - Balm in Gilead
-  cover:
-    url: https://i.ytimg.com/vi/XHSdP8YcW78/maxresdefault.jpg
-    width: 1280
-    height: 720
-  listen:
-    url: https://www.youtube.com/watch?v=XHSdP8YcW78
-    platform: youtube
-    embed:
-      type: youtube
-      video: XHSdP8YcW78
-  source: https://www.discogs.com/release/31117835-Remingtin-Remingtin
-  with_links:
-  - name: Balm in Gilead
-    slug: null
 - title: Split
   type: split
   year: 1997
@@ -86,7 +67,7 @@ releases:
   source: https://www.discogs.com/release/3039569-Remingtin-Balm-In-Gilead-Split-7-Inch
   with_links:
   - name: Balm In Gilead
-    slug: null
+    slug: balm-in-gilead
 - title: West Fucking Triad
   type: split
   year: 1999

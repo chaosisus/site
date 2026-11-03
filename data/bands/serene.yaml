@@ -63,6 +63,11 @@ releases:
       type: bandcamp
       album: 1271560248
   source: https://www.discogs.com/master/458739-Separation-2-Serene-7-Separation-Serene
+  with_links:
+  - name: Separation
+    slug: null
+  - name: Genet Records - 1997
+    slug: null
 - title: Inward Flowering
   type: lp
   year: 1998

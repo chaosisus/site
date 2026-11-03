@@ -67,6 +67,11 @@ releases:
       type: bandcamp
       album: 1229483158
   source: https://sifulan.bandcamp.com/album/eclipse
+  with_links:
+  - name: Inquiry Last Scenery
+    slug: inquiry-last-scenery
+  - name: The Verlived Orchestra
+    slug: the-verlived-orchestra
 - title: Sifulan
   type: lp
   year: 2015

@@ -46,6 +46,9 @@ releases:
       type: bandcamp
       album: 1068330148
   source: https://bastosmove.bandcamp.com/album/split-7-w-pandrea
+  with_links:
+  - name: Pandrea
+    slug: null
 - title: Second Favourite Person
   type: lp
   year: 2017
@@ -77,6 +80,9 @@ releases:
       type: bandcamp
       album: 1236120494
   source: https://bastosmove.bandcamp.com/album/split-7-w-chavir
+  with_links:
+  - name: Chaviré
+    slug: null
 - title: The Breaks
   type: split
   year: 2020
@@ -96,6 +102,15 @@ releases:
       type: bandcamp
       album: 1199942531
   source: https://lesdisquesrabat-joie.bandcamp.com/album/rj033-the-breaks-5-way-split
+  with_links:
+  - name: Ria
+    slug: ria
+  - name: Piet Onthel
+    slug: piet-onthel
+  - name: Scenes We Have Missed
+    slug: null
+  - name: Children of Boredom
+    slug: null
 - title: Demos
   type: ep
   year: 2025

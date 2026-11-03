@@ -78,6 +78,15 @@ releases:
       type: bandcamp
       album: 2343365160
   source: https://mcdla.bandcamp.com/album/5-way-split-2
+  with_links:
+  - name: Jamais Vu
+    slug: jamais-vu
+  - name: Razones para el olvido
+    slug: razones-para-el-olvido
+  - name: Löri
+    slug: lori
+  - name: Ümit
+    slug: umit
 live: []
 members:
 - name: Margot Bibby

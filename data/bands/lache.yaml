@@ -47,6 +47,9 @@ releases:
       type: bandcamp
       album: 854950847
   source: https://lachehc.bandcamp.com/album/split-seven
+  with_links:
+  - name: Copper & Stars
+    slug: null
 - title: SANS
   type: ep
   year: 2020

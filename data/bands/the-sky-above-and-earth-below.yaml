@@ -77,7 +77,12 @@ releases:
     url: https://i.discogs.com/Ya-8Vl5jZVpC1jmz14hge3gtqPet979P87_wTnltmVc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODA5/MjUtMTQ4MTMyODI1/MC04OTE4LmpwZWc.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://theskyaboveandearthbelow.bandcamp.com/track/sing-it-to-me
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 3641499818
   source: https://www.discogs.com/release/9480925-The-Sky-Above-And-Earth-Below-Carrion-Spring-Ready-to-Die-Tour-Split
   with_links:
   - name: Carrion Spring

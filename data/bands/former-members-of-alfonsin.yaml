@@ -59,6 +59,9 @@ releases:
       start: 434
       side: B
   source: https://www.youtube.com/watch?v=gaw7DNCP9eg
+  with_links:
+  - name: Sawpit
+    slug: sawpit
 - title: Split
   type: split
   year: 2003
@@ -76,6 +79,11 @@ releases:
       type: youtube
       video: 2HICNZeDcnI
   source: https://www.youtube.com/watch?v=cboX5aURfy0
+  with_links:
+  - name: Project Hate
+    slug: null
+  - name: Bread And Circuits
+    slug: null
 live: []
 members: []
 connected: []

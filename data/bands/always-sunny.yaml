@@ -19,12 +19,7 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1ca6632bf9714d03b3823c2a8b9f215d.jpg
-  width: 745
-  height: 504
-  page: https://www.last.fm/music/Always+Sunny/+images/1ca6632bf9714d03b3823c2a8b9f215d
-  credit: Last.fm
+photo: null
 links:
 - label: bandcamp
   url: https://alwayssunnyband.bandcamp.com

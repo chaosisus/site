@@ -42,6 +42,9 @@ releases:
       type: bandcamp
       album: 3494636774
   source: https://coalsessions.bandcamp.com/album/split-w-with-love
+  with_links:
+  - name: With Love
+    slug: with-love
 - title: 2 various songs
   type: ep
   year: 2005

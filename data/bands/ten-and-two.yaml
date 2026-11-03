@@ -68,6 +68,9 @@ releases:
       type: youtube
       video: yPnKHvT6rP0
   source: https://www.youtube.com/watch?v=yPnKHvT6rP0
+  with_links:
+  - name: The Critic
+    slug: the-critic
 live: []
 members: []
 connected: []

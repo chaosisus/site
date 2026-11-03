@@ -67,6 +67,9 @@ releases:
       type: bandcamp
       album: 3064684352
   source: https://analena.bandcamp.com/album/split-7-w-unison
+  with_links:
+  - name: Unison
+    slug: null
 - title: It's Never Too Late to
   type: split
   year: 2002
@@ -83,6 +86,9 @@ releases:
       type: bandcamp
       album: 1609603411
   source: https://analena.bandcamp.com/album/its-never-too-late-to-split-up
+  with_links:
+  - name: Sensual Love
+    slug: sensual-love
 - title: Carbon Based
   type: lp
   year: 2004

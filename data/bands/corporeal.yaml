@@ -63,6 +63,9 @@ releases:
       type: bandcamp
       album: 3510417628
   source: https://corporealmex.bandcamp.com/album/corporeal-en-c-rculos-split
+  with_links:
+  - name: En Círculos
+    slug: null
 - title: Sobre Versar La Abruma
   type: lp
   year: 2014

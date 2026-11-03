@@ -75,6 +75,9 @@ releases:
       type: youtube
       video: 2ZZZ72jKmdg
   source: https://www.youtube.com/watch?v=2ZZZ72jKmdg
+  with_links:
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
 live: []
 members:
 - name: Rio Juniper Wolf

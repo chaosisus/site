@@ -79,6 +79,9 @@ releases:
       start: 428
       side: B
   source: https://www.youtube.com/watch?v=BSC9MsK7l2M
+  with_links:
+  - name: Indian Summer
+    slug: indian-summer
 - title: Eight Songs
   type: lp
   year: 1995

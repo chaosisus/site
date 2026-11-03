@@ -91,6 +91,11 @@ releases:
       type: youtube
       video: QV6AFGNTl6M
   source: https://www.discogs.com/release/13386354-Box-The-Compass-Under-A-Dying-Sun-Endzweck-Japan-Tour-2002
+  with_links:
+  - name: Box The Compass
+    slug: null
+  - name: Under A Dying Sun
+    slug: null
 - title: A Collective Property
   type: split
   year: 2003
@@ -112,6 +117,9 @@ releases:
     - title: That's Enough - Endzweck (SNUFF cover)
       start: 151
   source: https://musicbrainz.org/release-group/0658f5d9-08c8-4981-8f1f-46b3eaa22247
+  with_links:
+  - name: Fordirelifesake
+    slug: null
 - title: 'Strange Love or: How Those Learned To Stop Worrying And Love Bombs'
   type: lp
   year: 2004
@@ -138,6 +146,9 @@ releases:
     height: 600
   listen: null
   source: https://www.discogs.com/release/12448040-Birthplace-Endzweck-The-Serenade-Is-Yours
+  with_links:
+  - name: Birthplace
+    slug: null
 - title: Split
   type: split
   year: 2005
@@ -165,6 +176,9 @@ releases:
     - title: Isolated will
       seconds: 169
   source: https://www.discogs.com/release/2945747-Box-The-Compass-Endzweck-Box-The-Compass-Endzweck
+  with_links:
+  - name: Box The Compass
+    slug: null
 - title: Split
   type: split
   year: 2006
@@ -194,6 +208,9 @@ releases:
     - title: Straightout - Butterfly Kisses in the Autumn Dance
       start: 900
   source: https://www.discogs.com/release/13383103-Endzweck-Straightout-Split
+  with_links:
+  - name: Straightout
+    slug: null
 - title: The Grapes Of Wrath
   type: lp
   year: 2006
@@ -240,6 +257,9 @@ releases:
       type: youtube
       video: Tf8TPJ2LL7E
   source: https://www.discogs.com/release/20057566-Endzweck-Last-Alliance-Endzweck-x-Last-Alliance
+  with_links:
+  - name: Last Alliance
+    slug: null
 - title: Ulysses
   type: lp
   year: 2009
@@ -303,6 +323,13 @@ releases:
       type: bandcamp
       album: 1746010699
   source: https://soulagerecords.bandcamp.com/album/for-our-same-will
+  with_links:
+  - name: Broken Rust
+    slug: null
+  - name: For Life
+    slug: null
+  - name: Make Mention Of Sight
+    slug: null
 - title: Tender Is The Night
   type: lp
   year: 2015
@@ -329,6 +356,9 @@ releases:
     height: 598
   listen: null
   source: https://www.discogs.com/release/8943358-Malegoat-Endzweck-split
+  with_links:
+  - name: Malegoat
+    slug: null
 - title: Demo
   type: ep
   year: null

@@ -45,6 +45,9 @@ releases:
       type: youtube
       video: ZjlP9cik4vE
   source: https://www.discogs.com/master/105538-Knives-And-Greenwater-Racebannon-Knives-And-Greenwater-Racebannon
+  with_links:
+  - name: Racebannon
+    slug: racebannon
 - title: Split
   type: split
   year: 2002
@@ -61,6 +64,9 @@ releases:
       type: youtube
       video: jMyjv3akmuw
   source: https://www.discogs.com/master/988674-Knives-And-Greenwater-Suicide-Note-Knives-And-Greenwater-Suicide-Note
+  with_links:
+  - name: Suicide Note
+    slug: null
 live: []
 members:
 - name: Adam Dooling

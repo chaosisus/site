@@ -90,6 +90,9 @@ releases:
     - title: Acabah Rot - Erkenntnis
       start: 780
   source: https://www.youtube.com/watch?v=VptN0euB4Jo
+  with_links:
+  - name: Acabah Rot
+    slug: null
 - title: Abraxas
   type: lp
   year: 2004
@@ -136,6 +139,9 @@ releases:
     - title: Hablan Por La Espalda – Electrico
       start: 1261
   source: https://www.youtube.com/watch?v=KbtgiboeO_w
+  with_links:
+  - name: Hablan Por La Espalda
+    slug: null
 live: []
 members:
 - name: Boris Mauch

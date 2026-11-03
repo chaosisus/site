@@ -72,7 +72,13 @@ releases:
       album: 3151026347
       track: 3211613265
   source: https://marjorystewartbaxter.bandcamp.com/album/4-way-split
-  with_links: []
+  with_links:
+  - name: kusto.
+    slug: kusto
+  - name: Escapism
+    slug: escapism
+  - name: Fennec The Fox
+    slug: null
 live:
 - title: Marjory Stewart-Baxter @ Studio Wieloślad 25-10-2k17 Warszawa FULL SHOW
   url: https://www.youtube.com/watch?v=9oumomiiaIM

@@ -76,6 +76,9 @@ releases:
     - title: Swarrrm - Irritate
       start: 566
   source: https://www.youtube.com/watch?v=j8PmULAUhak
+  with_links:
+  - name: Force
+    slug: null
 - title: Xtreme Brutal 7Trax
   type: split
   year: 1999
@@ -107,6 +110,9 @@ releases:
     - title: 冨嶽 – Asyl
       start: 1049
   source: https://www.youtube.com/watch?v=m9-rMAupJ8c
+  with_links:
+  - name: 冨嶽 (Fugaku)
+    slug: null
 - title: Against Again
   type: lp
   year: 2000
@@ -162,6 +168,11 @@ releases:
       type: bandcamp
       album: 894759693
   source: https://lefthandlabel.bandcamp.com/album/lhl022-swarrrm-i-dreamed
+  with_links:
+  - name: I Dreamed
+    slug: null
+  - name: ゆめをみたの
+    slug: null
 - title: Split
   type: split
   year: 2003
@@ -201,6 +212,17 @@ releases:
       start: 484
       side: B
   source: https://www.youtube.com/watch?v=QaU2MwtLjZ0
+  with_links:
+  - name: BLOODRED BACTERIA
+    slug: null
+  - name: Narcosis
+    slug: null
+  - name: Full
+    slug: null
+  - name: Grindcore
+    slug: null
+  - name: Hardcore
+    slug: null
 - title: 偽救世主共 (Nise Kyûseishu Domo -Thee Imitation Messiahs-)
   type: lp
   year: 2003
@@ -286,6 +308,15 @@ releases:
     - title: MUGA "因縁生起" [Cause and Consequence]
       start: 1636
   source: https://www.youtube.com/watch?v=JL9O8Er_q0o
+  with_links:
+  - name: IMMORTALITY
+    slug: null
+  - name: Crowpath
+    slug: null
+  - name: MUGA (無我) (2007) FULL ALBUM
+    slug: null
+  - name: chaotic hardcore, grindcore
+    slug: null
 - title: Split
   type: split
   year: 2011
@@ -319,6 +350,9 @@ releases:
     - title: 思う心 - Swarrrm
       start: 947
   source: https://www.youtube.com/watch?v=SSTpLzCHEp8
+  with_links:
+  - name: Pastafasta
+    slug: null
 - title: Flower
   type: lp
   year: 2014
@@ -352,6 +386,9 @@ releases:
       type: bandcamp
       album: 4088941541
   source: https://swarrrm.bandcamp.com/album/20year-chaos-swarrrm
+  with_links:
+  - name: 20year chaos
+    slug: null
 - title: Skylab Hurricane
   type: split
   year: 2016
@@ -381,6 +418,9 @@ releases:
       start: 537
       side: B
   source: https://www.youtube.com/watch?v=s-9VYB-k37A
+  with_links:
+  - name: DISGUNDER
+    slug: null
 - title: 耐え忍び霞を喰らう
   type: ep
   year: 2017

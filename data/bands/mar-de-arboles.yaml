@@ -65,6 +65,13 @@ releases:
       type: bandcamp
       album: 86104003
   source: https://mcdla.bandcamp.com/album/4-way-split-el-camino-del-no-volver
+  with_links:
+  - name: Un viejo arcoíris
+    slug: null
+  - name: El estado de las cosas
+    slug: el-estado-de-las-cosas
+  - name: Busco trabajo
+    slug: null
 - title: Los Últimos Días Del Mar
   type: split
   year: 2026
@@ -81,6 +88,9 @@ releases:
       type: bandcamp
       album: 612716615
   source: https://mardearboles.bandcamp.com/album/los-ltimos-d-as-del-mar
+  with_links:
+  - name: Días de Nada
+    slug: dias-de-nada
 live:
 - title: Mar de Árboles - El Sonido Del Caudal (Live 14/02/2025 @ Calor Trópico)
   url: https://www.youtube.com/watch?v=oaMt7JqCnaI

@@ -9,8 +9,8 @@ country_code: JP
 city: null
 region: null
 geo: null
-formed: 2014
-formed_basis: first_release
+formed: 2011
+formed_basis: source
 ended: null
 status: inactive
 status_basis: last_release
@@ -167,3 +167,5 @@ connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Blue+Friend
+- label: Interview with Sho
+  url: https://sanitizedjapan.blogspot.com/2012/04/interview-blue-friend-042012.html

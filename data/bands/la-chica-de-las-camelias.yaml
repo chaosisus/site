@@ -99,6 +99,13 @@ releases:
       type: bandcamp
       album: 2213130701
   source: https://lachicadelascamelias.bandcamp.com/album/humboldt-4-way-split
+  with_links:
+  - name: Derain
+    slug: derain
+  - name: Eris I Disnomia
+    slug: eris-i-disnomia
+  - name: Niño Symbol Ohhh!
+    slug: nino-symbol-ohhh
 - title: Biomecánica del Crecer
   type: split
   year: 2025
@@ -117,6 +124,13 @@ releases:
       type: bandcamp
       album: 297638229
   source: https://virgiliocollective.bandcamp.com/album/biomec-nica-del-crecer-4-way-split
+  with_links:
+  - name: Sunkel
+    slug: null
+  - name: Retratos de Heroína
+    slug: retratos-de-heroina
+  - name: Los Puentes del Maule
+    slug: null
 live:
 - title: La Chica de las Camelias - Screamo Sessions Vol.3 [27/07/2025]
   url: https://www.youtube.com/watch?v=tIuMuDZdWDo

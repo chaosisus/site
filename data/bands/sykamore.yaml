@@ -66,7 +66,13 @@ releases:
       album: 304001879
       track: 1112036227
   source: https://sykamore.bandcamp.com/album/four-way-split
-  with_links: []
+  with_links:
+  - name: Mindfull
+    slug: mindfull
+  - name: Edward Abbey
+    slug: edward-abbey
+  - name: septumswordfight
+    slug: null
 - title: this forest hates you.
   type: ep
   year: 2026

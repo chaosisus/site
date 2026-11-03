@@ -60,6 +60,9 @@ releases:
       type: bandcamp
       album: 3224997277
   source: https://jamesmarch.bandcamp.com/album/split
+  with_links:
+  - name: Greta Garbo
+    slug: null
 live: []
 members: []
 connected: []

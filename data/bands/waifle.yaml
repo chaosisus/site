@@ -86,6 +86,9 @@ releases:
       type: youtube
       video: azc13V-B6YI
   source: https://www.youtube.com/watch?v=azc13V-B6YI
+  with_links:
+  - name: The Anasazi–This Is A Party As Much As It Is A Funeral
+    slug: null
 - title: And The Blood Will Come Down Like A Curtain
   type: ep
   year: 2000
@@ -146,6 +149,9 @@ releases:
     - title: Pg.99 – Your face is a rape scene
       start: 2057
   source: https://www.youtube.com/watch?v=shkbfIg6D3g
+  with_links:
+  - name: Pg.99
+    slug: pg-99
 - title: Split
   type: split
   year: 2001
@@ -167,6 +173,9 @@ releases:
     - title: Hearts Divide
       start: 44
   source: https://www.youtube.com/watch?v=tFqLep0CVs8
+  with_links:
+  - name: Death Is Your Language
+    slug: null
 - title: Split
   type: split
   year: 2001
@@ -183,6 +192,9 @@ releases:
       type: bandcamp
       album: 3418009681
   source: https://waifle.bandcamp.com/album/waifle-crestfallen-split
+  with_links:
+  - name: Crestfallen
+    slug: null
 live:
 - title: WAIFLE live at Go! Studios 10.13.00 Carrboro, NC
   url: https://www.youtube.com/watch?v=xW8sy83I04s

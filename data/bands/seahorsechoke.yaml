@@ -69,7 +69,9 @@ releases:
       album: 1484531029
       track: 1445542818
   source: https://seahorsechoke.bandcamp.com/album/split
-  with_links: []
+  with_links:
+  - name: journal
+    slug: journal
 live:
 - title: Seahorsechoke opening for vs self in phx 9/15/23
   url: https://www.youtube.com/watch?v=AR8c6TvACn4

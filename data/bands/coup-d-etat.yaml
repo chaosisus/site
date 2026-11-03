@@ -77,6 +77,9 @@ releases:
       type: bandcamp
       album: 589162371
   source: https://lakesideamusementpark.bandcamp.com/album/split
+  with_links:
+  - name: Lakeside Amusement Park
+    slug: null
 live:
 - title: coup d'état - full set (new westminster - march 22, 2026)
   url: https://www.youtube.com/watch?v=LKMf8S0Ay00

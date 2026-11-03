@@ -73,6 +73,9 @@ releases:
       type: youtube
       video: MkeEOXd9Vcs
   source: https://www.discogs.com/release/8564283-I-Am-John-SpartanBoring-split
+  with_links:
+  - name: The Boring
+    slug: null
 live: []
 members: []
 connected: []

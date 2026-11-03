@@ -48,6 +48,9 @@ releases:
       type: bandcamp
       album: 538705778
   source: https://adaje.bandcamp.com/album/close-to-me-adaje-split-cd
+  with_links:
+  - name: Close to Me
+    slug: null
 - title: Drone Empire
   type: lp
   year: 2010
@@ -79,6 +82,9 @@ releases:
       type: bandcamp
       album: 1759207368
   source: https://adaje.bandcamp.com/album/adaje-shark-bait-cassette-tape
+  with_links:
+  - name: Shark Bait
+    slug: null
 - title: Split
   type: split
   year: 2012
@@ -95,6 +101,9 @@ releases:
       type: bandcamp
       album: 2842542028
   source: https://adaje.bandcamp.com/album/lizards-have-personalities-adaje-split-7
+  with_links:
+  - name: Lizards Have Personalities
+    slug: lizards-have-personalities
 - title: Yore Veils
   type: lp
   year: 2012

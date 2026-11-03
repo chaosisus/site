@@ -47,6 +47,9 @@ releases:
       type: bandcamp
       album: 2966585438
   source: https://unisonorecords.bandcamp.com/album/el-hambre-y-las-ganas-de-comer
+  with_links:
+  - name: La Estrategia del Caracol
+    slug: null
 live: []
 members: []
 connected: []

@@ -79,6 +79,9 @@ releases:
       type: bandcamp
       album: 976124786
   source: https://deadherring.bandcamp.com/album/dead-herring-grit-teeth-split-7
+  with_links:
+  - name: Grit Teeth
+    slug: null
 - title: Moodeater
   type: lp
   year: 2022

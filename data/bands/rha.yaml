@@ -85,6 +85,9 @@ releases:
     height: 570
   listen: null
   source: https://www.discogs.com/master/597160-rha-Always-Wanted-War-plus-minus
+  with_links:
+  - name: Always Wanted War
+    slug: null
 - title: refugium
   type: ep
   year: 2013
@@ -118,6 +121,13 @@ releases:
       type: bandcamp
       album: 2992522673
   source: https://paan.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Paan
+    slug: null
+  - name: Kratzer
+    slug: null
+  - name: Leviathan
+    slug: null
 - title: Split
   type: split
   year: 2015
@@ -134,6 +144,9 @@ releases:
       type: bandcamp
       album: 2313831360
   source: https://rhamusic.bandcamp.com/album/rha-always-wanted-war-split
+  with_links:
+  - name: Always Wanted War
+    slug: null
 - title: leben.lassen
   type: lp
   year: 2019

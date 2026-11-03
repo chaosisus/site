@@ -68,7 +68,15 @@ releases:
       type: bandcamp
       album: 2606397447
   source: https://commuovere.bandcamp.com/album/enjoy-life-to-this-5-way-split
-  with_links: []
+  with_links:
+  - name: The Echelons
+    slug: the-echelons
+  - name: Te Lloraría Un Puto Río
+    slug: te-lloraria-un-puto-rio
+  - name: Fei Lung
+    slug: fei-lung
+  - name: Eva Ras
+    slug: eva-ras
 - title: Du besoin de disparaître de soi
   type: ep
   year: 2017

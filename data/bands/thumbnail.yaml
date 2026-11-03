@@ -85,6 +85,9 @@ releases:
       type: youtube
       video: -3XJCRPppL8
   source: https://www.youtube.com/watch?v=-3XJCRPppL8
+  with_links:
+  - name: Harriet The Spy
+    slug: null
 - title: That Static
   type: lp
   year: 2001

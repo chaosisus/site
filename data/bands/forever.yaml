@@ -49,6 +49,9 @@ releases:
       type: bandcamp
       album: 4042104511
   source: https://sailboatrecords.bandcamp.com/album/paradise-lost-ep
+  with_links:
+  - name: ALWAYS
+    slug: null
 - title: demo
   type: ep
   year: 2026

@@ -70,23 +70,6 @@ releases:
 - title: Split
   type: split
   year: 2008
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a0082923957_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://reactionreaction.bandcamp.com/album/three-way-split
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 2191604066
-      track: 3978349365
-  source: https://reactionreaction.bandcamp.com/album/three-way-split
-  with_links: []
-- title: Split
-  type: split
-  year: 2008
   with:
   - Gone With the Pain
   - Under The Waves
@@ -94,7 +77,12 @@ releases:
     url: https://i.discogs.com/jjidd04VwA5x9bk3LCO54BHkhQAZdRZDFpiUW20MbwI/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzQ5/ODUtMTM5NTIwOTcz/Mi0zMzgwLmpwZWc.jpeg
     width: 600
     height: 450
-  listen: null
+  listen:
+    url: https://reactionreaction.bandcamp.com/album/three-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2191604066
   source: https://www.discogs.com/release/3474985-Reaction-Reaction-Gone-With-The-Pain-Under-The-Waves-3-Way-Split-Ep
   with_links:
   - name: Gone With the Pain

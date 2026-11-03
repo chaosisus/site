@@ -92,6 +92,15 @@ releases:
       type: bandcamp
       album: 4074314336
   source: https://stevenhouserecords.bandcamp.com/album/passage-to-the-east
+  with_links:
+  - name: Farah Rud
+    slug: farah-rud
+  - name: Nothing Else
+    slug: nothing-else
+  - name: Repressed
+    slug: null
+  - name: Plaintive
+    slug: null
 live: []
 members:
 - name: Zonda

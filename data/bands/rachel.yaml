@@ -34,21 +34,6 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/1444876-Rachel-32
 releases:
-- title: '...Last Songs'
-  type: ep
-  year: 1997
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/MHVH4oxnZVg/hqdefault.jpg
-    width: 480
-    height: 360
-  listen:
-    url: https://www.youtube.com/watch?v=MHVH4oxnZVg
-    platform: youtube
-    embed:
-      type: youtube
-      video: MHVH4oxnZVg
-  source: https://www.youtube.com/watch?v=MHVH4oxnZVg
 - title: demo
   type: ep
   year: 1996
@@ -64,6 +49,21 @@ releases:
       type: youtube
       video: y_Zpi5ekPbM
   source: https://www.youtube.com/watch?v=y_Zpi5ekPbM
+- title: '...Last Songs'
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/MHVH4oxnZVg/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=MHVH4oxnZVg
+    platform: youtube
+    embed:
+      type: youtube
+      video: MHVH4oxnZVg
+  source: https://www.youtube.com/watch?v=MHVH4oxnZVg
 live: []
 members: []
 connected: []

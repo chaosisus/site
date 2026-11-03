@@ -79,6 +79,13 @@ releases:
       type: bandcamp
       album: 758113200
   source: https://blackdicerecords.bandcamp.com/album/2x4-split
+  with_links:
+  - name: Norfair
+    slug: norfair
+  - name: Silven
+    slug: silven
+  - name: Snowbirds
+    slug: null
 - title: a horse wouldn't have to deal with this
   type: ep
   year: 2025

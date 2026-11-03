@@ -40,6 +40,9 @@ releases:
       type: bandcamp
       album: 1455976025
   source: https://bowlingrecords.bandcamp.com/album/marzo-split
+  with_links:
+  - name: Club De Pesca
+    slug: null
 live: []
 members: []
 connected: []

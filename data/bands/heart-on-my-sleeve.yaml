@@ -63,6 +63,9 @@ releases:
       type: bandcamp
       album: 4257736418
   source: https://heartonmysleeve.bandcamp.com/album/split-with
+  with_links:
+  - name: состояние птиц
+    slug: null
 - title: Stand-by, We're Going In For Life
   type: ep
   year: 2012
@@ -95,6 +98,11 @@ releases:
       type: bandcamp
       album: 1266422389
   source: https://heartonmysleeve.bandcamp.com/album/split-with-cavalcades-coma-regalia
+  with_links:
+  - name: Cavalcades
+    slug: null
+  - name: Coma Regalia
+    slug: coma-regalia
 - title: Split
   type: split
   year: 2014
@@ -111,6 +119,9 @@ releases:
       type: bandcamp
       album: 4294606239
   source: https://heartonmysleeve.bandcamp.com/album/split-with-totem-skin
+  with_links:
+  - name: Totem Skin
+    slug: totem-skin
 - title: In The Midst Of Hope And Nothingness
   type: lp
   year: 2015

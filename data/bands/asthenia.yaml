@@ -66,6 +66,15 @@ releases:
       type: bandcamp
       album: 1205518795
   source: https://astheniatokyo.bandcamp.com/album/my-heart-in-your-hand-split-10-with-human-hands-nebraska-manku-kapak-duct-hearts
+  with_links:
+  - name: Human Hands
+    slug: null
+  - name: Nebraska
+    slug: null
+  - name: Manku Kapak
+    slug: null
+  - name: Duct Hearts
+    slug: null
 - title: Split
   type: split
   year: 2014
@@ -94,6 +103,11 @@ releases:
     - title: Blue Friend - Home
       start: 962
   source: https://musicbrainz.org/release-group/6b14d02f-5f08-47ea-88b8-425a13a67fb9
+  with_links:
+  - name: Blue Friend
+    slug: blue-friend
+  - name: Calculator
+    slug: null
 - title: Split
   type: split
   year: 2016
@@ -106,6 +120,11 @@ releases:
     height: 599
   listen: null
   source: https://www.discogs.com/release/8908647-Asthenia-2-Human-Hands-3-Arkless-3-Way-Split-
+  with_links:
+  - name: Human Hands
+    slug: null
+  - name: Arkless
+    slug: null
 - title: Split
   type: split
   year: 2016
@@ -122,6 +141,9 @@ releases:
       type: bandcamp
       album: 520351524
   source: https://astheniatokyo.bandcamp.com/album/split-7-with-akallabeth
+  with_links:
+  - name: Akallabeth
+    slug: akallabeth
 - title: Энсслин ⸱ Астения
   type: split
   year: 2018
@@ -138,6 +160,9 @@ releases:
       type: bandcamp
       album: 4036164781
   source: https://astheniatokyo.bandcamp.com/album/split-7-with-ensslin
+  with_links:
+  - name: Ensslin
+    slug: null
 - title: The City / Fun
   type: ep
   year: 2019
@@ -169,6 +194,9 @@ releases:
       type: bandcamp
       album: 541755684
   source: https://astheniatokyo.bandcamp.com/album/split-7-with-overo
+  with_links:
+  - name: Overo
+    slug: null
 - title: 9 Songs
   type: split
   year: 2023
@@ -185,6 +213,9 @@ releases:
       type: bandcamp
       album: 3719980252
   source: https://astheniatokyo.bandcamp.com/album/9-songs
+  with_links:
+  - name: Akallabeth
+    slug: akallabeth
 live:
 - title: asthenia - Live at Koiwa BushBash, 5/21/2022
   url: https://www.youtube.com/watch?v=PnDL1ejt6Eo
