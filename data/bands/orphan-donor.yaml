@@ -1,0 +1,233 @@
+name: Orphan Donor
+slug: orphan-donor
+aka:
+- ORPHAN DONOR
+genres:
+- screamo
+tags:
+- grind
+- noise
+- mathy
+country: United States
+country_code: US
+city: Allentown
+region: Pennsylvania
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Solo screamo / grind project from Allentown, Pennsylvania.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/5783267-Orphan-Donor
+photo:
+  url: https://www.noecho.net/uploads/wysiwyg/ORPHAN_DONOR_1_bw.jpeg
+  width: 650
+  height: 427
+  page: https://www.noecho.net/features/orphan-donor-band
+  credit: No Echo
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://orphandonor.bandcamp.com
+releases:
+- title: orphan donor
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2881022103_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orphandonor.bandcamp.com/album/orphan-donor-remaster
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1668692603
+  source: https://orphandonor.bandcamp.com/album/orphan-donor-remaster
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Get to the Chopper
+  cover:
+    url: https://f4.bcbits.com/img/a2534820176_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orphandonor.bandcamp.com/album/split-w-get-to-the-chopper
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4071407234
+  source: https://orphandonor.bandcamp.com/album/split-w-get-to-the-chopper
+  with_links:
+  - name: Get to the Chopper
+    slug: null
+- title: Empty
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1727211776_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orphandonor.bandcamp.com/album/empty
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2355381223
+  source: https://orphandonor.bandcamp.com/album/empty
+- title: Movements in C
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2870418009_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orphandonor.bandcamp.com/album/movements-in-c
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 819255876
+  source: https://orphandonor.bandcamp.com/album/movements-in-c
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Pretty Mouth
+  cover:
+    url: https://f4.bcbits.com/img/a2001212684_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orphandonor.bandcamp.com/album/split-w-pretty-mouth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 817486628
+  source: https://orphandonor.bandcamp.com/album/split-w-pretty-mouth
+  with_links:
+  - name: Pretty Mouth
+    slug: null
+- title: Songs For Schizophrenics
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3679915757_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orphandonor.bandcamp.com/album/songs-for-schizophrenics
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3729602767
+  source: https://orphandonor.bandcamp.com/album/songs-for-schizophrenics
+- title: Old Patterns
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1304842026_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orphandonor.bandcamp.com/album/old-patterns
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4533026
+  source: https://zegemabeachrecords.bandcamp.com/album/old-patterns
+- title: Unraveled
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1954475861_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://orphandonor.bandcamp.com/album/unraveled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3044070440
+  source: https://zegemabeachrecords.bandcamp.com/album/unraveled
+- title: Ailments
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0073930558_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/ailments
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1890948605
+  source: https://zegemabeachrecords.bandcamp.com/album/ailments
+live: []
+members:
+- name: TJ Schilling
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kevin Moris
+  id: null
+  status: current
+  roles:
+  - trumpet
+  - vocals
+  years: null
+  also: []
+- name: Nick Pokrivchak
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ed Lewis
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Chris Pandolfo
+  id: discogs:11115275
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jared Stimpfl
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/orphan+donor
+- label: Discogs
+  url: https://www.discogs.com/artist/5783267-Orphan-Donor
+- label: Bandcamp
+  url: https://orphandonor.bandcamp.com

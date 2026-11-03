@@ -1,0 +1,125 @@
+name: Sightblinder
+slug: sightblinder
+aka:
+- SightBlinder
+genres:
+- emoviolence
+- screamo
+tags:
+- blackened
+country: United States
+country_code: US
+city: Nashville
+region: Tennessee
+geo: null
+formed: 2013
+formed_basis: source
+ended: 2014
+status: inactive
+status_basis: source
+periods:
+- - 2013
+  - 2014
+description: Sightblinder were a band from Nashville, Tennessee, active from 2013 to 2014.
+description_source:
+  label: Bandcamp (summary)
+  url: https://sightblinder.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0042159327_10.jpg
+  width: 1200
+  height: 900
+  page: https://sightblinder.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://sightblinder.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1362742664_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sightblinder.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 356775995
+  source: https://sightblinder.bandcamp.com/album/demo
+live: []
+members:
+- name: Jesse Mowery
+  id: discogs:2153092
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Karoshi
+    slug: null
+  - name: Dawn
+    slug: null
+  - name: Meka
+    slug: null
+  - name: Altar Of Complaints
+    slug: null
+  - name: Van Hagar
+    slug: null
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
+  - name: Majorel
+    slug: majorel
+  - name: Marj!
+    slug: null
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: Lowry
+    slug: null
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+- name: Roy Batts
+  id: discogs:2177038
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Cease Upon The Capitol
+    slug: cease-upon-the-capitol
+  - name: Dolcim
+    slug: dolcim
+  - name: Altar Of Complaints
+    slug: null
+  - name: Subjects / Rulers
+    slug: subjects-rulers
+- name: Elias MacDonald
+  id: discogs:5216794
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Altar Of Complaints
+    slug: null
+- name: Jazzi Bennett
+  id: discogs:6278728
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Van Hagar
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/SightBlinder
+- label: Discogs
+  url: https://www.discogs.com/artist/6278730-Sightblinder
+- label: Bandcamp
+  url: https://sightblinder.bandcamp.com

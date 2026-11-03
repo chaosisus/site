@@ -1,0 +1,332 @@
+name: Diploid
+slug: diploid
+aka: []
+genres:
+- screamo
+tags:
+- grind
+- powerviolence
+country: Australia
+country_code: AU
+city: Melbourne
+region: Victoria
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: MANTRA (2024)'
+periods: null
+description: Diploid is a three-piece band hailing from Narm, Australia, known for their innovative blend of blackened noise and grindcore.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2295500-Diploid
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8916e858f1147bbbeb3c65c043ff7b51.jpg
+  width: 959
+  height: 959
+  page: https://www.last.fm/music/Diploid/+images/8916e858f1147bbbeb3c65c043ff7b51
+  credit: Last.fm
+  uploaded_at: '2019-02-24'
+links:
+- label: bandcamp
+  url: https://diploid.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Laeirs
+  cover:
+    url: https://coverartarchive.org/release/567960d9-0d73-4e63-bc12-55895d558dbe/42357285163-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/f505898d-5a1e-4b22-9f19-ba15b7334058
+  with_links:
+  - name: Laeirs
+    slug: laeirs
+- title: EP
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1212744295_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3178223295
+  source: https://diploid.bandcamp.com/album/ep
+- title: Human
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3175069660_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/human
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 16209396
+  source: https://diploid.bandcamp.com/album/human
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Canine
+  cover:
+    url: https://f4.bcbits.com/img/a3127224601_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/canine-diploid-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1984374276
+  source: https://diploid.bandcamp.com/album/canine-diploid-split
+  with_links:
+  - name: Canine
+    slug: null
+- title: Deterioration
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0370406567_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/deterioration-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3692667559
+  source: https://diploid.bandcamp.com/album/deterioration-ep
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a3774866480_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/diploid-coma-regalia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3908262590
+  source: https://diploid.bandcamp.com/album/diploid-coma-regalia-split
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: I Can No Longer Drag My Body Across This Earth
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1934106431_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/i-can-no-longer-drag-my-body-across-this-earth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1140797998
+  source: https://diploid.bandcamp.com/album/i-can-no-longer-drag-my-body-across-this-earth
+- title: Is God Up There?
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3658160373_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/is-god-up-there
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 676750450
+  source: https://lifelairregretrecords.bandcamp.com/album/is-god-up-there
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Lytta
+  cover:
+    url: https://f4.bcbits.com/img/a3015583218_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/lytta-diploid-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1758848549
+  source: https://diploid.bandcamp.com/album/lytta-diploid-split
+  with_links:
+  - name: Lytta
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Yung Nat$
+  cover:
+    url: https://f4.bcbits.com/img/a2285790169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/yung-nat-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3653263450
+  source: https://diploid.bandcamp.com/album/yung-nat-split
+  with_links:
+  - name: Yung Nat$
+    slug: null
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - BLIGHT WORMS
+  cover:
+    url: https://f4.bcbits.com/img/a0240997660_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/diploid-blight-worms-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 495823860
+  source: https://diploid.bandcamp.com/album/diploid-blight-worms-split
+  with_links:
+  - name: BLIGHT WORMS
+    slug: null
+- title: Everything Went Red
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4256743284_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/everything-went-red-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3059754239
+  source: https://artascatharsis.bandcamp.com/album/everything-went-red
+- title: Glorify
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1612596553_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/glorify
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2581892060
+  source: https://diploid.bandcamp.com/album/glorify
+- title: BLACK to COMM
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2858417016_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/black-to-comm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2814083269
+  source: https://diploid.bandcamp.com/album/black-to-comm
+- title: I AM YOURS. AND I AM HERE AGAIN.
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4021448016_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/i-am-yours-and-i-am-here-again-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2289696544
+  source: https://diploid.bandcamp.com/album/i-am-yours-and-i-am-here-again-3
+- title: YOU ARE IN PAIN. YOU ARE ALONE.
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1640908140_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/you-are-in-pain-you-are-alone
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3838770823
+  source: https://diploid.bandcamp.com/album/you-are-in-pain-you-are-alone
+- title: MANTRA
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3306299469_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diploid.bandcamp.com/album/mantra
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3716793347
+  source: https://diploid.bandcamp.com/album/mantra
+live: []
+members:
+- name: Scott McLatchie
+  id: discogs:2890644
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Idle Minds
+    slug: null
+  - name: The World At A Glance
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/03bcb12b-47ff-4814-8896-0b6049a1eb7b
+- label: Last.fm
+  url: https://www.last.fm/music/Diploid
+- label: Discogs
+  url: https://www.discogs.com/artist/2295500-Diploid
+- label: Bandcamp
+  url: https://diploid.bandcamp.com

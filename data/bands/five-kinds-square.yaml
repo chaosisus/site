@@ -1,0 +1,105 @@
+name: Five Kinds Square
+slug: five-kinds-square
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Japan
+country_code: JP
+city: Yokosuka
+region: Kanagawa
+geo: null
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2002)'
+periods: null
+description: Chaotic hardcore band from Yokosuka, Japan, with members who also played in Tiala and Cohol. Their music combines emotional hardcore, intricate rhythms and quieter passages.
+description_source:
+  label: Bandcamp / DIGDIG (summary)
+  url: https://www.digdig086.com/phone/product/1842
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2750321-Five-Kinds-Square
+releases:
+- title: Demo
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/OYeYBIC83MhWes5Q8ChpxowvmSIVcEwtuAV7YcfiIy8/rs:fit/g:sm/q:90/h:390/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDQ2/OTcyLTE1MjcyMjIz/NjUtNDU4Ni5qcGVn.jpeg
+    width: 600
+    height: 390
+  listen:
+    url: https://www.youtube.com/watch?v=xiZTLtNvAaA
+    platform: youtube
+    embed:
+      type: youtube
+      video: xiZTLtNvAaA
+    tracks:
+    - title: Koe
+      start: 0
+    - title: Place
+      start: 296
+    - title: Eleven Words And My Answer
+      start: 583
+  source: https://www.discogs.com/release/12046972-Five-Kinds-Square-Demo
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - The Ladderback
+  cover:
+    url: https://i.discogs.com/9d0LLOe9pbe1yNYrqKSS1ygaPmr_y_QGEV8TeQND2qk/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDI0/NjctMTM0MDA0MjM5/OS05NjEyLmpwZWc.jpeg
+    width: 200
+    height: 200
+  listen:
+    url: https://www.youtube.com/watch?v=klFCbi0EsQ4
+    platform: youtube
+    embed:
+      type: youtube
+      video: klFCbi0EsQ4
+  source: https://www.discogs.com/release/3602467-The-Ladderback-Five-Kinds-Square-The-Ladderback-Five-Kinds-Square
+  with_links:
+  - name: The Ladderback
+    slug: null
+live: []
+members:
+- name: Minoru Kakinuma
+  id: discogs:2750322
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Tiala
+    slug: null
+  - name: younGSounds
+    slug: null
+  - name: Fixed
+    slug: null
+  - name: SKI7
+    slug: null
+- name: Hiromasa Saitou
+  id: discogs:3299451
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Sagyo
+    slug: null
+  - name: Cohol
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Five+Kinds+Square
+- label: Discogs
+  url: https://www.discogs.com/artist/2750321-Five-Kinds-Square
+- label: Bandcamp / DIGDIG (summary)
+  url: https://www.digdig086.com/phone/product/1842

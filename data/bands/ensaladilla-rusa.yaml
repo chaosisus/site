@@ -1,0 +1,112 @@
+name: Ensaladilla Rusa
+slug: ensaladilla-rusa
+aka: []
+genres:
+- screamo
+tags:
+- noise
+- mathy
+country: Spain
+country_code: ES
+city: Madrid
+region: null
+geo: null
+formed: 2001
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2004
+description: Hardcore band from Madrid, Spain, active from 2001 to 2004. Members later formed Campamento Ñec Ñec and Bicicross.
+description_source:
+  label: Discogs (summary)
+  url: https://www.discogs.com/artist/1621027-Ensaladilla-Rusa
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7380b4bb62c54c2e8654dba4f904e4cd.jpg
+  width: 2304
+  height: 1728
+  page: https://www.last.fm/music/ensaladilla+rusa/+images/7380b4bb62c54c2e8654dba4f904e4cd
+  credit: Last.fm
+  uploaded_at: '2008-06-16'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1621027-Ensaladilla-Rusa
+releases:
+- title: Coleópteros
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2708077584_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://campamentonecnec.bandcamp.com/album/ensaladilla-rusa-cole-pteros
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1327504532
+  source: https://www.youtube.com/watch?v=VcGaym-ofwU
+- title: África
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2861962412_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://campamentonecnec.bandcamp.com/album/ensaladilla-rusa-frica-ensaladilla-menor-utensilios-para-el-almuerzo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3367254271
+  source: https://www.youtube.com/watch?v=m9a1J0qV1ps
+live: []
+members:
+- name: Jose
+  id: discogs:2025432
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Biko
+    slug: null
+  - name: Humor Vítreo
+    slug: null
+  - name: A Room With A View
+    slug: null
+  - name: Campamento Ñec Ñec
+    slug: null
+  - name: Extinción De Los Insectos
+    slug: null
+  - name: Bezoar
+    slug: null
+- name: Pablo Prisma
+  id: discogs:3038567
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Grosgoroth
+    slug: null
+  - name: Prisma En Llamas
+    slug: null
+  - name: Smoking Room
+    slug: null
+  - name: Bicicross
+    slug: null
+  - name: Silence In Music
+    slug: null
+  - name: Pablo Prisma Y Las Pirámides
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ensaladilla+rusa
+- label: Discogs
+  url: https://www.discogs.com/artist/1621027-Ensaladilla-Rusa

@@ -1,0 +1,93 @@
+name: Kinetic Crash Cooperation
+slug: kinetic-crash-cooperation
+aka:
+- The Kinetic Crash Cooperation
+- the kinetic crash cooperation
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: null
+region: null
+geo: null
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2001)'
+periods: null
+description: German chaotic hardcore band mixing grindcore, electronics and screamed vocals.
+description_source:
+  label: Stattbahnhof programme (summary)
+  url: https://archiv.stattbahnhof.de/programmheft?catid=26&id=235&m=0&task=download.send
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1684657-The-Kinetic-Crash-Cooperation
+releases:
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - the jam session
+  - The Apoplexy Twist Orchestra
+  cover:
+    url: https://i.ytimg.com/vi/cNRId9RrMv0/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=cNRId9RrMv0
+    platform: youtube
+    embed:
+      type: youtube
+      video: cNRId9RrMv0
+  source: https://www.youtube.com/watch?v=A4U_2tXzeCo
+  with_links:
+  - name: the jam session
+    slug: null
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+live: []
+members:
+- name: Oliver
+  id: discogs:1684667
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Frank Uelsberg
+  id: discogs:1684671
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Blckwvs
+    slug: null
+  - name: Sermon
+    slug: null
+- name: Manuel
+  id: discogs:1684674
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Thorsten Feldhege
+  id: discogs:2294789
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Sermon
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1684657-The-Kinetic-Crash-Cooperation
+- label: Stattbahnhof programme (summary)
+  url: https://archiv.stattbahnhof.de/programmheft?catid=26&id=235&m=0&task=download.send

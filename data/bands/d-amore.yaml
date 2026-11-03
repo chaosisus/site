@@ -1,0 +1,159 @@
+name: d'amore
+slug: d-amore
+aka:
+- D'Amore
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo: null
+formed: 2005
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2005)'
+periods: null
+description: Screamo band from Philadelphia, PA.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1435615-Damore
+photo:
+  url: https://i.discogs.com/tSfBQ8Pbhfc14xM7vhKni8vtRMeFc7G0jjKhwjQeyGE/rs:fit/g:sm/q:90/h:384/w:512/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0MzU2/MTUtMTY1NTI0NTYy/Mi0zMjY2LmpwZWc.jpeg
+  width: 512
+  height: 384
+  page: https://www.discogs.com/artist/1435615-Damore
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://damore.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - towers
+  - Adonis Battlefield
+  cover:
+    url: https://f4.bcbits.com/img/a2532816663_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://behappyrecords.bandcamp.com/album/split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3252521564
+  source: https://behappyrecords.bandcamp.com/album/split-7
+  with_links:
+  - name: towers
+    slug: null
+  - name: Adonis Battlefield
+    slug: adonis-battlefield
+live: []
+members:
+- name: Craig Woods
+  id: discogs:870451
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Towers
+    slug: null
+  - name: Kick Rocks
+    slug: null
+  - name: A Million Fucking Towers
+    slug: null
+  - name: Public Towers
+    slug: null
+  - name: Peter & Craig
+    slug: null
+  - name: Fall On Deaf Years
+    slug: fall-on-deaf-years
+  - name: Elder
+    slug: null
+  - name: The Combine
+    slug: null
+  - name: Pain Within
+    slug: null
+  - name: Ryerose
+    slug: null
+  - name: Hot Bagels
+    slug: null
+  - name: The Cats
+    slug: null
+- name: Matt Gibbs
+  id: discogs:1435614
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Towers
+    slug: null
+  - name: Within Arms Reach
+    slug: null
+  - name: Silence
+    slug: null
+  - name: Get Your Machete Ready
+    slug: null
+  - name: Prospectz 4 Success
+    slug: null
+  - name: Master Gunnery Sergeant Mulligan
+    slug: null
+  - name: No Allegiance
+    slug: null
+  - name: PC Medix
+    slug: null
+  - name: Espirit De L'Esclier
+    slug: null
+  - name: Freaksonit
+    slug: null
+- name: Peter Helmis
+  id: discogs:1435616
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Zolof The Rock & Roll Destroyer
+    slug: null
+  - name: Algernon Cadwallader
+    slug: null
+  - name: Kick Rocks
+    slug: null
+  - name: Peter & Craig
+    slug: null
+  - name: The Combine
+    slug: null
+  - name: Landlock'd
+    slug: null
+  - name: Mike Bell & The Movies
+    slug: null
+  - name: Business Models
+    slug: null
+  - name: Velouria
+    slug: null
+  - name: Dogs On Acid
+    slug: null
+  - name: Halfway To Holland
+    slug: null
+  - name: Yankee Bluff
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/D%27Amore
+- label: Discogs
+  url: https://www.discogs.com/artist/1435615-Damore
+- label: Bandcamp
+  url: https://damore.bandcamp.com

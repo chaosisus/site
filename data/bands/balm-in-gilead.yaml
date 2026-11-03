@@ -1,0 +1,121 @@
+name: Balm in Gilead
+slug: balm-in-gilead
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Columbus
+region: Ohio
+geo: null
+formed: 1997
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Remingtin (1997)'
+periods: null
+description: American hardcore band from Columbus, Ohio.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1433531-Balm-In-Gilead
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1433531-Balm-In-Gilead
+releases:
+- title: Remingtin
+  type: split
+  year: 1997
+  with:
+  - Remingtin
+  cover:
+    url: https://i.ytimg.com/vi/Q_meh1GPR0s/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=Q_meh1GPR0s
+    platform: youtube
+    embed:
+      type: youtube
+      video: Q_meh1GPR0s
+    tracks:
+    - title: Balm In Gilead – Red Light
+      start: 0
+    - title: Balm In Gilead – Owen
+      start: 107
+    - title: Balm In Gilead – The New American (R)evolution
+      start: 229
+    - title: Remingtin – Intelligence Gathering Operations
+      start: 416
+    - title: Remingtin – K Study
+      start: 554
+    - title: Remingtin – Liver Of Adder
+      start: 601
+    - title: Remingtin – The War With Russia According To The Bible
+      start: 724
+  source: https://www.youtube.com/watch?v=XHSdP8YcW78
+  with_links:
+  - name: Remingtin
+    slug: remingtin
+live: []
+members:
+- name: Matt Bailey
+  id: discogs:1398672
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Teeth Of The Hydra
+    slug: null
+  - name: EYE
+    slug: null
+  - name: Betaroric
+    slug: null
+- name: Andy Cameron
+  id: discogs:3150911
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Betaroric
+    slug: null
+- name: Chris Bailey
+  id: discogs:3150914
+  status: current
+  roles:
+  - drums
+  - bass
+  years: null
+  also: []
+- name: Bill Johnston
+  id: discogs:3150916
+  status: current
+  roles:
+  - keyboards
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Ian Rausch
+  id: discogs:3150917
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Balm+in+Gilead
+- label: Discogs
+  url: https://www.discogs.com/artist/1433531-Balm-In-Gilead

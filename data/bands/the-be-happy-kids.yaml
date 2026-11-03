@@ -1,0 +1,78 @@
+name: The Be Happy Kids
+slug: the-be-happy-kids
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Lakewood
+region: California
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 2 Songs (2014)'
+periods: null
+description: Emo and post-hardcore band from the Lakewood/Long Beach area of California.
+description_source:
+  label: Discogs (summary)
+  url: https://www.discogs.com/artist/2648169-The-Be-Happy-Kids
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2648169-The-Be-Happy-Kids
+releases:
+- title: Fall demo
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/bEm1lE5dY8A/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=bEm1lE5dY8A
+    platform: youtube
+    embed:
+      type: youtube
+      video: bEm1lE5dY8A
+  source: https://www.youtube.com/watch?v=bEm1lE5dY8A
+- title: 2 Songs
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/dN4SMciySeo/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=dN4SMciySeo
+    platform: youtube
+    embed:
+      type: youtube
+      video: dN4SMciySeo
+    tracks:
+    - title: Calyx
+      start: 0
+    - title: Paradox Song
+      start: 146
+  source: https://www.youtube.com/watch?v=dN4SMciySeo
+live: []
+members:
+- name: Orlando Ruiz
+  id: discogs:2648168
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Be+Happy+Kids
+- label: Discogs
+  url: https://www.discogs.com/artist/2648169-The-Be-Happy-Kids
