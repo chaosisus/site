@@ -1,0 +1,130 @@
+name: Küchenherd
+slug: kuchenherd
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+country: Japan
+country_code: JP
+city: Osaka
+region: null
+geo: null
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Küchenherd's four-song Demo was released by Sublime Eternal Recordings in 2023.
+description_source:
+  label: Bandcamp
+  url: https://sanoexmachina.bandcamp.com/album/demo
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/13353237-Küchenherd
+releases:
+- title: Demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2461012142_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sanoexmachina.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1172557053
+  source: https://sanoexmachina.bandcamp.com/album/demo
+- title: March's Küchen Drive
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://i.discogs.com/iN-blunmCBFsZ4KEQuIA8ZV2rE0NIICw8yTIw-M-izA/rs:fit/g:sm/q:90/h:574/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTQx/MTQyLTE3NDY4NzQy/OTQtMTgwNi5qcGVn.jpeg
+    width: 600
+    height: 574
+  listen: null
+  source: https://www.discogs.com/release/33941142-Küchenherd-Marchs-Küchen-Drive
+live: []
+members:
+- name: Kaito
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Sano Ex Machina
+    slug: sano-ex-machina
+- name: ガラモン
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sano Ex Machina
+    slug: sano-ex-machina
+- name: Taiyo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sano Ex Machina
+    slug: sano-ex-machina
+- name: 黒羽
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Angry Son
+    slug: angry-son
+  - name: Gensenkan
+    slug: gensenkan
+- name: Ryoma
+  id: discogs:13288941
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: cofun
+    slug: cofun
+  - name: none but air
+    slug: null
+connected:
+- name: Sano Ex Machina
+  slug: sano-ex-machina
+  via:
+  - Kaito
+  - ガラモン
+  - Taiyo
+- name: Angry Son
+  slug: angry-son
+  via:
+  - 黒羽
+- name: cofun
+  slug: cofun
+  via:
+  - Ryoma
+- name: Gensenkan
+  slug: gensenkan
+  via:
+  - 黒羽
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/K%C3%BCchenherd
+- label: Discogs
+  url: https://www.discogs.com/artist/13353237-Küchenherd
+- label: Bandcamp
+  url: https://sanoexmachina.bandcamp.com/album/demo

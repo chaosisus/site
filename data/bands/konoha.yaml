@@ -55,6 +55,31 @@ releases:
       track: 2231532154
   source: https://mevzurecords.bandcamp.com/album/komorebi-mr118
   with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - dim
+  - Underwater Basket Weaving
+  - Vientre
+  cover:
+    url: https://f4.bcbits.com/img/a0724247551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://konohaskramz.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 876933242
+  source: https://konohaskramz.bandcamp.com/album/four-way-split
+  with_links:
+  - name: dim
+    slug: dim
+  - name: Underwater Basket Weaving
+    slug: underwater-basket-weaving
+  - name: Vientre
+    slug: vientre
 live:
 - title: konoha 木ノ葉 - Live @ Neue Zukunft, Berlin, DE 28.03.2026 [FULL SET]
   url: https://www.youtube.com/watch?v=9DazXGEKZhI

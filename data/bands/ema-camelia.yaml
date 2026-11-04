@@ -1,0 +1,77 @@
+name: Ema Camelia
+slug: ema-camelia
+aka: []
+genres:
+- screamo
+tags: []
+country: Czechia
+country_code: CZ
+city: Kopřivnice
+region: null
+geo: null
+formed: 2006
+formed_basis: first_release
+ended: 2014
+status: inactive
+status_basis: source
+periods: null
+description: Ema Camelia is a dark emo core band from north-eastern Czech Republic well known for their whole-hearted shows.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ema+Camelia/+wiki
+photo:
+  url: https://i.discogs.com/vqPbrKA4UPNTxyJN-L5ApA6T1qxFnV1usuF3MFLESCs/rs:fit/g:sm/q:90/h:375/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM3Njk5/NTMtMTQzNzY3MDkw/Mi04NjQ3LmpwZWc.jpeg
+  width: 500
+  height: 375
+  page: https://www.discogs.com/artist/3769953-Ema-Camelia
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3769953-Ema-Camelia
+releases:
+- title: Ema Camelia
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3000844702_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emacamelia.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 939402905
+  source: https://www.discogs.com/release/6585749-Ema-Camelia-Ema-Camelia
+- title: Krakatoa
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0637608346_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emacamelia.bandcamp.com/album/krakatoa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2978079683
+  source: https://www.discogs.com/release/7270497-Ema-Camelia-Krakatoa
+live: []
+members:
+- name: Jekot
+  id: discogs:2334029
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Tummo
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ema+Camelia
+- label: Discogs
+  url: https://www.discogs.com/artist/3769953-Ema-Camelia

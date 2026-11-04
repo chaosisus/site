@@ -1,0 +1,103 @@
+name: Eight
+slug: eight
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-rock
+country: Finland
+country_code: FI
+city: Jyväskylä
+region: null
+geo: null
+formed: 2006
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2006
+  - null
+description: Emo band from Finland. Since 2006.
+description_source:
+  label: Bandcamp
+  url: https://eightband.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0040833523_10.jpg
+  width: 1200
+  height: 1200
+  page: https://eightband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://eightband.bandcamp.com
+releases:
+- title: ∞
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3450002465_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eightband.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2378619478
+  source: https://eightband.bandcamp.com/album/-
+- title: Näyt Kauas
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1037373925_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eightband.bandcamp.com/album/n-yt-kauas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3050797266
+  source: https://www.discogs.com/release/4159332--Eight-Näyt-Kauas
+- title: Emme Näe Elämää
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1353262859_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eightband.bandcamp.com/album/emme-n-e-el-m
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2977616619
+  source: https://www.discogs.com/release/7852354-_-Emme-Näe-Elämää
+- title: Kuinka Löydän Luoksesi
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2904332311_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eightband.bandcamp.com/album/kuinka-l-yd-n-luoksesi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 196120183
+  source: https://www.discogs.com/release/36902700--Eight-Kuinka-Löydän-Luoksesi
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4203588-Eight
+- label: Bandcamp
+  url: https://eightband.bandcamp.com

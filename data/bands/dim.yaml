@@ -102,6 +102,31 @@ releases:
       track: 2637556062
   source: https://nofuneralsound.bandcamp.com/album/planted-in-the-soil
   with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Konoha
+  - Underwater Basket Weaving
+  - Vientre
+  cover:
+    url: https://f4.bcbits.com/img/a0724247551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://konohaskramz.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 876933242
+  source: https://konohaskramz.bandcamp.com/album/four-way-split
+  with_links:
+  - name: Konoha
+    slug: konoha
+  - name: Underwater Basket Weaving
+    slug: underwater-basket-weaving
+  - name: Vientre
+    slug: vientre
 live:
 - title: '[hate5six] dim - August 13, 2024'
   url: https://www.youtube.com/watch?v=ayw_56ztM8s

@@ -47,6 +47,31 @@ releases:
       type: bandcamp
       album: 4023221436
   source: https://nofuneralsound.bandcamp.com/album/car-city
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Konoha
+  - dim
+  - Vientre
+  cover:
+    url: https://f4.bcbits.com/img/a0724247551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://konohaskramz.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 876933242
+  source: https://konohaskramz.bandcamp.com/album/four-way-split
+  with_links:
+  - name: Konoha
+    slug: konoha
+  - name: dim
+    slug: dim
+  - name: Vientre
+    slug: vientre
 live:
 - title: Underwater Basket Weaving - Live @ The Union (Kitchener, ON) - August 17 2024 *FIRST SHOW*
   url: https://www.youtube.com/watch?v=hgIjd6rN7GQ

@@ -74,7 +74,6 @@ releases:
   year: 2020
   with:
   - I Have Feelings
-  - Spain
   cover:
     url: https://f4.bcbits.com/img/a2750689394_10.jpg
     width: 1200
@@ -90,8 +89,6 @@ releases:
   with_links:
   - name: I Have Feelings
     slug: i-have-feelings
-  - name: Spain
-    slug: spain
 - title: Imperial Ceremony For The Propitiation
   type: ep
   year: 2020
@@ -244,8 +241,38 @@ releases:
   source: https://sanoexmachina.bandcamp.com/album/the-sun-over-the-celestial-zenith-to-decentralize-timezone-hierarchy
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Yuuki Yamane
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Küchenherd
+    slug: kuchenherd
+- name: Kaito Nakamura
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Küchenherd
+    slug: kuchenherd
+- name: Taiyo Shirai
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Küchenherd
+    slug: kuchenherd
+connected:
+- name: Küchenherd
+  slug: kuchenherd
+  via:
+  - Yuuki Yamane
+  - Kaito Nakamura
+  - Taiyo Shirai
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/eaea9701-9224-4c04-8523-aadfbac62a55

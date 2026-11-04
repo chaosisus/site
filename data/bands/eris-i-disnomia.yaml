@@ -138,14 +138,7 @@ members:
     slug: angkor-wat
   - name: LÖRI
     slug: lori
-  - name: tempdomain172
-    slug: tempdomain172
 connected:
-- name: tempdomain172
-  slug: tempdomain172
-  via:
-  - Jorge Murguía
-  - Jorge Murguia
 - name: Angkor Wat
   slug: angkor-wat
   via:

@@ -132,7 +132,11 @@ members:
   - drums
   - vocals
   years: null
-  also: []
+  also:
+  - name: Küchenherd
+    slug: kuchenherd
+  - name: none but air
+    slug: null
 - name: Shun
   id: discogs:13288944
   status: current
@@ -140,7 +144,11 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: Küchenherd
+  slug: kuchenherd
+  via:
+  - Ryoma
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/cofun

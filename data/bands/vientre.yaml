@@ -163,6 +163,23 @@ releases:
   with_links:
   - name: Tolls
     slug: null
+- title: Estado De Imago
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2013979995_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lefthandlabel.bandcamp.com/album/lhl024-vientre-estado-de-imago
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1756027383
+      track: 534549410
+  source: https://lefthandlabel.bandcamp.com/album/lhl024-vientre-estado-de-imago
+  with_links: []
 - title: Split
   type: split
   year: 2022
@@ -189,23 +206,6 @@ releases:
     slug: piet-onthel
   - name: Letterbombs
     slug: letterbombs
-- title: Estado De Imago
-  type: lp
-  year: 2022
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a2013979995_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://lefthandlabel.bandcamp.com/album/lhl024-vientre-estado-de-imago
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1756027383
-      track: 534549410
-  source: https://lefthandlabel.bandcamp.com/album/lhl024-vientre-estado-de-imago
-  with_links: []
 - title: Split
   type: split
   year: 2022
@@ -246,6 +246,31 @@ releases:
   with_links:
   - name: Naïveté
     slug: naivete
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Konoha
+  - dim
+  - Underwater Basket Weaving
+  cover:
+    url: https://f4.bcbits.com/img/a0724247551_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://konohaskramz.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 876933242
+  source: https://konohaskramz.bandcamp.com/album/four-way-split
+  with_links:
+  - name: Konoha
+    slug: konoha
+  - name: dim
+    slug: dim
+  - name: Underwater Basket Weaving
+    slug: underwater-basket-weaving
 live:
 - title: '[hate5six] Vientre - May 12, 2023'
   url: https://www.youtube.com/watch?v=P28fnUx27jk

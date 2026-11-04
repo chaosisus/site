@@ -15,7 +15,7 @@ geo: null
 formed: 2006
 formed_basis: source
 ended: null
-status: inactive
+status: active
 status_basis: source
 periods: null
 description: Roboteam is a post-hardcore screamo band from Santiago de Chile. They have recorded two EPs "Ruidosas Melodías Para El Corazón" and "de Máquinas y Seres Vivos"
@@ -47,6 +47,21 @@ releases:
       type: bandcamp
       album: 2777404237
   source: https://roboteam.bandcamp.com/album/ruidosas-melod-as-para-el-coraz-n
+- title: de máquinas y seres vivos
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0583209783_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://roboteam.bandcamp.com/album/de-m-quinas-y-seres-vivos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3438334574
+  source: https://roboteam.bandcamp.com/album/de-m-quinas-y-seres-vivos
 live:
 - title: Roboteam |  FULL SET EN VIVO | SALA RBX CL 24/01/2026
   url: https://www.youtube.com/watch?v=j1ztgBjRKoY

@@ -1,0 +1,86 @@
+name: Tossina
+slug: tossina
+aka:
+- tossina
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Bari
+region: null
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: DIY vinted Screamo
+description_source:
+  label: Bandcamp
+  url: https://tossina2709.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fe9bd9710e27cba536ea6636c4c637ac.jpg
+  width: 1440
+  height: 960
+  page: https://www.last.fm/music/Tossina/+images/fe9bd9710e27cba536ea6636c4c637ac
+  credit: Last.fm
+  uploaded_at: '2026-11-03'
+links:
+- label: bandcamp
+  url: https://tossina2709.bandcamp.com
+releases:
+- title: x Paura — Live Session
+  type: single
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0128440471_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tossina2709.bandcamp.com/track/x-paura-live-session
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 2411338095
+  source: https://tossina2709.bandcamp.com/track/x-paura-live-session
+live: []
+members:
+- name: Sofia
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Davide
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gabriele
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Biagio
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Tossina
+- label: Bandcamp
+  url: https://tossina2709.bandcamp.com
+- label: 'IDIOTEQ: Alle Foglie Fest, new Italian bands'
+  url: https://idioteq.com/alle-foglie-fest-screamo-multi-interview/

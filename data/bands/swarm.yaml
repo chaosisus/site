@@ -55,8 +55,16 @@ releases:
   type: single
   year: 2026
   with: []
-  cover: null
-  listen: null
+  cover:
+    url: https://i.ytimg.com/vi/53S0XyKvS34/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=53S0XyKvS34
+    platform: youtube
+    embed:
+      type: youtube
+      video: 53S0XyKvS34
   source: https://music.apple.com/us/album/amayadori-single/6774375905
   with_links: []
 live:

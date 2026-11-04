@@ -1,0 +1,114 @@
+name: sonia is dead
+slug: sonia-is-dead
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Denton
+region: Texas
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo / post-hardcore band from Denton, Texas.
+description_source:
+  label: Bandcamp
+  url: https://soniaisdead.bandcamp.com/album/like-figs-from-a-tree
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5b787ba67b716f421b2155f66b6d1d63.jpg
+  width: 928
+  height: 891
+  page: https://www.last.fm/music/Sonia+Is+Dead/+images/5b787ba67b716f421b2155f66b6d1d63
+  credit: Last.fm
+  uploaded_at: '2026-10-13'
+links:
+- label: bandcamp
+  url: https://soniaisdead.bandcamp.com
+releases:
+- title: like figs from a tree
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0056279944_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://soniaisdead.bandcamp.com/album/like-figs-from-a-tree
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1357289577
+  source: https://soniaisdead.bandcamp.com/album/like-figs-from-a-tree
+- title: Before Summer Rain
+  type: split
+  year: 2026
+  with:
+  - Junk Car Girls
+  cover:
+    url: https://f4.bcbits.com/img/a2692482547_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://soniaisdead.bandcamp.com/album/before-summer-rain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1524642292
+  source: https://soniaisdead.bandcamp.com/album/before-summer-rain
+  with_links:
+  - name: Junk Car Girls
+    slug: null
+live: []
+members:
+- name: Nolan Jones
+  id: mb:566a65f9-269c-4824-aed0-a35352369a70
+  status: current
+  roles:
+  - vocals
+  - bass
+  - guitar
+  - cello
+  years: 2025–present
+  also:
+  - name: bedtime stories
+    slug: null
+  - name: Part the Sky
+    slug: null
+- name: Carter Patzke
+  id: mb:088d1783-7adb-4d9b-99db-1d72b5b4cc89
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: 2025–present
+  also:
+  - name: bedtime stories
+    slug: null
+  - name: Part the Sky
+    slug: null
+- name: Ethan Corbett
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a9ae27a5-5431-417f-9321-1411817084f0
+- label: Last.fm
+  url: https://www.last.fm/music/Sonia+Is+Dead
+- label: Discogs
+  url: https://www.discogs.com/artist/18162465-sonia-is-dead
+- label: Bandcamp
+  url: https://soniaisdead.bandcamp.com
+- label: Bandcamp
+  url: https://soniaisdead.bandcamp.com/album/like-figs-from-a-tree

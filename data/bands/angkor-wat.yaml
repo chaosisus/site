@@ -10,14 +10,18 @@ country: Peru
 country_code: PE
 city: Lima
 region: null
-geo: null
+geo:
+  lat: -12.0432
+  lon: -77.0282
 formed: 2009
 formed_basis: source
 ended: null
 status: active
 status_basis: source
 status_note: null
-periods: null
+periods:
+- - 2009
+  - null
 description: 'Peruvian Screamo Band. (2009-Still Active) The base sounds are: Emo Violence, Hardcore, Punk and Post-Hardcore.'
 description_source:
   label: Discogs
@@ -29,9 +33,26 @@ photo:
   page: https://www.discogs.com/artist/3012621-Angkor-Wat-3
   credit: Discogs
 links:
-- label: discogs
-  url: https://www.discogs.com/artist/3012621-Angkor-Wat-3
+- label: bandcamp
+  url: https://tempdomain172.bandcamp.com
 releases:
+- title: S/T
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/1b8e9b8d-9eb2-4778-8d6d-5a8717dd8a28/23898606207-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tempdomain172.bandcamp.com/album/s-t-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 484490739
+      track: 1370508958
+  source: https://musicbrainz.org/release-group/09d3d211-a759-4993-bfa3-196d98f9f3ff
+  with_links: []
 - title: Split
   type: split
   year: 2011
@@ -57,36 +78,6 @@ releases:
     slug: null
   - name: Sparx
     slug: null
-- title: S/T
-  type: ep
-  year: 2011
-  with: []
-  cover:
-    url: https://coverartarchive.org/release/1b8e9b8d-9eb2-4778-8d6d-5a8717dd8a28/23898606207-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/watch_videos?video_ids=-d_0Atd7TiM,WFlWcZ7cfNg,XVdDGxOziAM,NAxlwWNrhyQ
-    platform: youtube
-    embed:
-      type: youtube
-      video: -d_0Atd7TiM
-      videos:
-      - -d_0Atd7TiM
-      - WFlWcZ7cfNg
-      - XVdDGxOziAM
-      - NAxlwWNrhyQ
-    tracks:
-    - title: En Política No Hay Ovejas
-      seconds: 121
-    - title: A la Torre, Derrótala
-      seconds: 86
-    - title: Así de Sencillo
-      seconds: 102
-    - title: Siempre hay una Excusa para un Traidor
-      seconds: 182
-  source: https://musicbrainz.org/release-group/09d3d211-a759-4993-bfa3-196d98f9f3ff
-  with_links: []
 - title: Split
   type: split
   year: 2013
@@ -106,6 +97,50 @@ releases:
   with_links:
   - name: Día Gris
     slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Mahria
+  - ¡Silencio, Ahora, Silencio!
+  - Ostende
+  - Gumilinski
+  cover:
+    url: https://f4.bcbits.com/img/a3342300905_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tempdomain172.bandcamp.com/album/5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3933879990
+      track: 1010521685
+  source: https://tempdomain172.bandcamp.com/album/5-way-split
+  with_links:
+  - name: Mahria
+    slug: mahria
+  - name: ¡Silencio, Ahora, Silencio!
+    slug: silencio-ahora-silencio
+  - name: Ostende
+    slug: ostende
+  - name: Gumilinski
+    slug: gumilinski
+- title: No Tiene Sentido Buscar En Lo Que Ya Está Extinto
+  type: comp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0515976725_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laflorrecords.bandcamp.com/album/no-tiene-sentido-buscar-en-lo-que-ya-est-extinto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1239801609
+  source: https://laflorrecords.bandcamp.com/album/no-tiene-sentido-buscar-en-lo-que-ya-est-extinto
 live: []
 members:
 - name: José Casalino
@@ -114,9 +149,7 @@ members:
   roles:
   - guitar
   years: null
-  also:
-  - name: tempdomain172
-    slug: tempdomain172
+  also: []
 - name: Sajid Ñopo
   id: discogs:6397171
   status: current
@@ -126,8 +159,6 @@ members:
   also:
   - name: LÖRI
     slug: lori
-  - name: tempdomain172
-    slug: tempdomain172
   - name: Procrastinación 1 Yo 0
     slug: null
   - name: Pacífico Expresso
@@ -144,27 +175,21 @@ members:
     slug: lori
   - name: Eris I Disnomia
     slug: eris-i-disnomia
-  - name: tempdomain172
-    slug: tempdomain172
 - name: Daniel Trancon
   id: discogs:6397173
   status: current
   roles:
   - drums
   years: null
-  also:
-  - name: tempdomain172
-    slug: tempdomain172
+  also: []
+- name: Dumas
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected:
-- name: tempdomain172
-  slug: tempdomain172
-  via:
-  - José Casalino
-  - Sajid Ñopo
-  - Jorge Murguía
-  - Daniel Trancon
-  - Jorge Murguia
-  - Jose Casalino
 - name: LÖRI
   slug: lori
   via:
@@ -179,3 +204,7 @@ sources:
   url: https://musicbrainz.org/artist/53547cc3-2c6f-4aff-a7dd-77231359deb2
 - label: Discogs
   url: https://www.discogs.com/artist/3012621-Angkor-Wat-3
+- label: Bandcamp
+  url: https://tempdomain172.bandcamp.com
+- label: LaFlor Records
+  url: https://laflorrecords.bandcamp.com/album/no-tiene-sentido-buscar-en-lo-que-ya-est-extinto

@@ -1,0 +1,144 @@
+name: Chispa
+slug: chispa
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Hamburg
+region: null
+geo: null
+formed: 1999
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1999)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/ErHhsSUFtDG-CiveJzwfYICdMCw25nHWDeRsSs1rdAc/rs:fit/g:sm/q:90/h:345/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg5MDY4/NC0xMzkyMDI3MjU4/LTEzMDcucG5n.jpeg
+  width: 500
+  height: 345
+  page: https://www.discogs.com/artist/890684-Chispa
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/890684-Chispa
+releases:
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Enfold
+  cover:
+    url: https://i.discogs.com/np7GCd-GKJy7N5cbZrySgPT2O3lhBgtlka8JRGzfb7A/rs:fit/g:sm/q:90/h:597/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDMy/NzctMTI5NzI1MjEy/NC5qcGVn.jpeg
+    width: 599
+    height: 597
+  listen: null
+  source: https://www.discogs.com/release/2703277-Enfold-Chispa-Enfold-Chispa
+  with_links:
+  - name: Enfold
+    slug: null
+- title: Obstinator
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/6MrXVYNXRqnfNI6ZSRQVP178Y6xXev3i429Ns7tnZ9g/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTI3/MjctMTI0NjY5NTY5/MC5qcGVn.jpeg
+    width: 594
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=NY1-OKMlAj4
+    platform: youtube
+    embed:
+      type: youtube
+      video: NY1-OKMlAj4
+    tracks:
+    - title: Alienation Aka K.Meine
+      start: 0
+    - title: Iskra
+      start: 103
+    - title: Es Gibt Keinen Neuschnee
+      start: 227
+    - title: Bradley
+      start: 353
+    - title: Glorification
+      start: 457
+  source: https://www.discogs.com/master/389903-Chispa-Obstinator
+live: []
+members:
+- name: Oliver Koch
+  id: discogs:482175
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Tomte
+    slug: null
+  - name: Marr
+    slug: null
+  - name: Enfold
+    slug: null
+  - name: Loxiran
+    slug: loxiran
+  - name: Linsay
+    slug: null
+- name: Dennis Becker
+  id: discogs:562438
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Tomte
+    slug: null
+  - name: Marr
+    slug: null
+  - name: Olli Schulz & Der Hund Marie
+    slug: null
+  - name: Dos Stilettos
+    slug: null
+  - name: Lebensreform
+    slug: null
+  - name: Loxiran
+    slug: loxiran
+- name: Norman Kolodziej
+  id: discogs:737177
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Bratze
+    slug: null
+  - name: Dos Stilettos
+    slug: null
+  - name: Loxiran
+    slug: loxiran
+  - name: Engrave
+    slug: null
+  - name: Mehrkorn 64
+    slug: null
+  - name: HipHop200
+    slug: null
+- name: Thomas Troeger
+  id: discogs:900834
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Loxiran
+    slug: loxiran
+  - name: Just Went Black
+    slug: null
+- name: Ulf Stolley
+  id: discogs:4741698
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/890684-Chispa

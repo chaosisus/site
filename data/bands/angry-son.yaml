@@ -85,8 +85,26 @@ releases:
   source: https://angry-son.bandcamp.com/album/pranks-for-the-memories
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: 黒羽
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Küchenherd
+    slug: kuchenherd
+  - name: Gensenkan
+    slug: gensenkan
+connected:
+- name: Küchenherd
+  slug: kuchenherd
+  via:
+  - 黒羽
+- name: Gensenkan
+  slug: gensenkan
+  via:
+  - 黒羽
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/ef3647e7-f8ff-451d-989f-8e67d4d0855c
