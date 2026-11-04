@@ -106,6 +106,30 @@ releases:
       start: 579
       side: B
   source: https://www.youtube.com/watch?v=fP9Fq_NA-cs
+- title: New Harmony
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/vNOgq-IGkFg/maxresdefault.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nMW988HaihIYglr0s99MJe05p6Ug9mJTY
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nMW988HaihIYglr0s99MJe05p6Ug9mJTY
+    tracks:
+    - title: Firecracker
+      seconds: 198
+    - title: Industry
+      seconds: 163
+    - title: Obscene Jigsaw Puzzle
+      seconds: 183
+    - title: Brothers And Sisters
+      seconds: 174
+  source: https://www.youtube.com/playlist?list=OLAK5uy_nMW988HaihIYglr0s99MJe05p6Ug9mJTY
 - title: Split
   type: split
   year: 1995
@@ -134,30 +158,6 @@ releases:
   with_links:
   - name: Elements Of Need
     slug: elements-of-need
-- title: New Harmony
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/vNOgq-IGkFg/maxresdefault.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_nMW988HaihIYglr0s99MJe05p6Ug9mJTY
-    platform: youtube
-    embed:
-      type: youtube
-      playlist: OLAK5uy_nMW988HaihIYglr0s99MJe05p6Ug9mJTY
-    tracks:
-    - title: Firecracker
-      seconds: 198
-    - title: Industry
-      seconds: 163
-    - title: Obscene Jigsaw Puzzle
-      seconds: 183
-    - title: Brothers And Sisters
-      seconds: 174
-  source: https://www.youtube.com/playlist?list=OLAK5uy_nMW988HaihIYglr0s99MJe05p6Ug9mJTY
 live: []
 members:
 - name: Don Devore

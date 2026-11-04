@@ -90,6 +90,22 @@ releases:
       track: 2847120636
   source: https://sykamore.bandcamp.com/album/this-forest-hates-you
   with_links: []
+- title: winter promo
+  type: ep
+  year: 2026
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a1453363195_10.jpg
+    width: 1200
+    height: 1200
+  source: https://sykamore.bandcamp.com/album/winter-promo
+  listen:
+    url: https://sykamore.bandcamp.com/album/winter-promo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2128860838
 live:
 - title: Sykamore live at Punk Porch Columbus, Ohio 7/16/26 (Full Set)
   url: https://www.youtube.com/watch?v=2ukVbeGWh60

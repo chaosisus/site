@@ -197,19 +197,14 @@ releases:
     slug: null
 - title: Split
   type: split
-  year: null
+  year: 2027
   with:
   - Baron Noir
   cover:
     url: https://f4.bcbits.com/img/a2564826012_10.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://aurevoirbaronnoir.bandcamp.com/album/aghast-baron-noir-split-release
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 4248696843
+  listen: null
   source: https://aurevoirbaronnoir.bandcamp.com/album/aghast-baron-noir-split-release
   with_links:
   - name: Baron Noir

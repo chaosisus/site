@@ -9,7 +9,7 @@ country_code: US
 city: null
 region: New York
 geo: null
-formed: 2025
+formed: 2023
 formed_basis: first_release
 ended: null
 status: active
@@ -27,6 +27,22 @@ links:
 - label: bandcamp
   url: https://blouse.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2023
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a0441032728_10.jpg
+    width: 1200
+    height: 1200
+  source: https://blouse.bandcamp.com/album/demo
+  listen:
+    url: https://blouse.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2144305068
 - title: Split
   type: split
   year: 2024

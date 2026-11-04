@@ -77,6 +77,22 @@ releases:
     slug: null
   - name: Osceola
     slug: null
+- title: Discography
+  type: comp
+  year: 2008
+  source: https://boyproblemsphilly.bandcamp.com/album/discography-2
+  cover:
+    url: https://f4.bcbits.com/img/a0238276047_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boyproblemsphilly.bandcamp.com/album/discography-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 15064881
+  with: []
+  with_links: []
 live: []
 members:
 - name: Hate Vacation

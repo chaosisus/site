@@ -37,20 +37,6 @@ links:
 - label: bandcamp
   url: https://gospel.bandcamp.com
 releases:
-- title: Split
-  type: split
-  year: 2004
-  with:
-  - The Kodan Armada
-  cover:
-    url: https://coverartarchive.org/release/579ac828-f554-449f-b4a8-7a5c7d3d61da/29908766422-1200.jpg
-    width: 1200
-    height: 1200
-  listen: null
-  source: https://musicbrainz.org/release-group/e365e517-4c33-354a-8670-d6bd69ef16eb
-  with_links:
-  - name: The Kodan Armada
-    slug: kodan-armada
 - title: Lived
   type: ep
   year: 2004
@@ -78,6 +64,20 @@ releases:
       start: 797
   source: https://musicbrainz.org/release-group/a68976bc-4123-452e-b0bd-2861bede7f1e
   with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - The Kodan Armada
+  cover:
+    url: https://coverartarchive.org/release/579ac828-f554-449f-b4a8-7a5c7d3d61da/29908766422-1200.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://musicbrainz.org/release-group/e365e517-4c33-354a-8670-d6bd69ef16eb
+  with_links:
+  - name: The Kodan Armada
+    slug: kodan-armada
 - title: the moon is a dead world
   type: lp
   year: 2005
@@ -138,22 +138,6 @@ releases:
       album: 653487916
       track: 561352850
   source: https://gospel.bandcamp.com/album/the-loser
-  with_links: []
-- title: The Magic Volume
-  type: ep
-  year: 2022
-  with: []
-  cover:
-    url: https://i.discogs.com/1Y9NL8UTeS3wWyWQUMOBOFe1rcnizakKEHEk1mNg1dc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTI1/ODIxLTE2NTgxNjgy/NTAtOTcyNC5qcGVn.jpeg
-    width: 600
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=1NyGsnPTCss
-    platform: youtube
-    embed:
-      type: youtube
-      video: 1NyGsnPTCss
-  source: https://www.discogs.com/master/2714711-Gospel-The-Magic-Volume
   with_links: []
 live: []
 members:

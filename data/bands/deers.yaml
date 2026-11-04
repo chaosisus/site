@@ -9,30 +9,26 @@ tags:
 - emo
 country: United States
 country_code: US
-city: Columbus
-region: Ohio
-geo:
-  lat: 39.9612
-  lon: -82.9988
+city: Sacramento
+region: California
+geo: null
 formed: 2008
 formed_basis: first_release
 ended: null
-status: active
-status_basis: source
+status: null
+status_basis: null
 periods: null
-description: deers from ohio
+description: Screamo band from Sacramento, California. Chris played drums, Jeff played guitar and Ryan played bass; all three shared vocals.
 description_source:
-  label: Bandcamp
-  url: https://deerscreamo.bandcamp.com
+  label: What Are Blood Wings?
+  url: https://whatarebloodwings.blogspot.com/2010/02/deers.html
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f4a9371cef74449ea9f52de442afe77a.jpg
   width: 500
   height: 334
   page: https://www.last.fm/music/Deers!/+images/f4a9371cef74449ea9f52de442afe77a
   credit: Last.fm
-links:
-- label: bandcamp
-  url: https://deerscreamo.bandcamp.com
+links: []
 releases:
 - title: Split
   type: split
@@ -53,43 +49,6 @@ releases:
   with_links:
   - name: Matsuri
     slug: matsuri
-- title: You Were So Nice
-  type: lp
-  year: 2025
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a2284813368_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://oliverglennrecords.bandcamp.com/album/you-were-so-nice
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1164609590
-      track: 2456611872
-  source: https://oliverglennrecords.bandcamp.com/album/you-were-so-nice
-  with_links: []
-- title: 'Laser Boys & Deers In: Heartbreak City'
-  type: split
-  year: 2026
-  with:
-  - Laser Boys
-  cover:
-    url: https://f4.bcbits.com/img/a2242006836_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://deerscreamo.bandcamp.com/album/laser-boys-deers-in-heartbreak-city
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3691298432
-      track: 3507689387
-  source: https://deerscreamo.bandcamp.com/album/laser-boys-deers-in-heartbreak-city
-  with_links:
-  - name: Laser Boys
-    slug: null
 live:
 - title: (PARTIAL SET) DEERS LIVE at DIRTY DUNGAREES (3/30/25)
   url: https://www.youtube.com/watch?v=t1x4wI6-BeY
@@ -132,3 +91,4 @@ sources:
   url: https://www.discogs.com/artist/2132204-Deers!
 - label: Bandcamp
   url: https://deerscreamo.bandcamp.com
+status_note: null

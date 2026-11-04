@@ -34,6 +34,23 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/3449387-1849
 releases:
+- title: No Titled
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3591371872_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://1849.bandcamp.com/album/no-titled-2012
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1732822697
+      track: 3842382982
+  source: https://www.discogs.com/release/27074655-1849-No-Titled
+  with_links: []
 - title: Split
   type: split
   year: 2013
@@ -75,23 +92,6 @@ releases:
   with_links:
   - name: Aspergers
     slug: aspergers
-- title: No Titled
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a3591371872_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://1849.bandcamp.com/album/no-titled-2012
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1732822697
-      track: 3842382982
-  source: https://www.discogs.com/release/27074655-1849-No-Titled
-  with_links: []
 live: []
 members:
 - name: Rodion

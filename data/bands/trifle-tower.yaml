@@ -97,7 +97,7 @@ releases:
     slug: antilles
 - title: Final
   type: ep
-  year: null
+  year: 2009
   with: []
   cover:
     url: https://f4.bcbits.com/img/a2778381134_10.jpg
@@ -112,6 +112,32 @@ releases:
       track: 247942700
   source: https://trifletower.bandcamp.com/album/final-ep
   with_links: []
+- title: Demo
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3488211284_10.jpg
+  listen:
+    url: https://trifletower.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2202282708
+  source: https://trifletower.bandcamp.com/album/demo-2
+- title: Tour
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1043252933_10.jpg
+  listen:
+    url: https://trifletower.bandcamp.com/album/tour
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 396506666
+  source: https://trifletower.bandcamp.com/album/tour
 live:
 - title: Trifle Tower - 07/23/2009 - Wadzilla Mansion - Allston, MA (live, full set)
   url: https://www.youtube.com/watch?v=6e5Bztpf3fA

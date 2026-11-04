@@ -97,6 +97,23 @@ releases:
       start: 188
   source: https://www.discogs.com/master/301854-Song-Of-Zarathustra-2-Song-EP
   with_links: []
+- title: bote des zorns
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0904913120_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vendetta-records.bandcamp.com/album/bote-des-zorns
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3166609467
+      track: 1993367602
+  source: https://vendetta-records.bandcamp.com/album/bote-des-zorns
+  with_links: []
 - title: The Birth Of Tragedy
   type: lp
   year: 2001
@@ -188,23 +205,6 @@ releases:
   with_links:
   - name: Racebannon
     slug: racebannon
-- title: bote des zorns
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a0904913120_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://vendetta-records.bandcamp.com/album/bote-des-zorns
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3166609467
-      track: 1993367602
-  source: https://vendetta-records.bandcamp.com/album/bote-des-zorns
-  with_links: []
 live:
 - title: Song Of Zarathustra live 24/3-2001 i Göteborg, Sweden
   url: https://www.youtube.com/watch?v=yGbqzocY_Qk

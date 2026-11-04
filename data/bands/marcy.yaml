@@ -44,12 +44,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+    url: https://marcymusic.bandcamp.com/track/father-figure-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 428409662
-    source: editor
+      track: 1324388370
   source: https://www.discogs.com/master/1084221-Father-Figure-Marcy-3-Father-Figure-Marcy
   with_links:
   - name: Father Figure

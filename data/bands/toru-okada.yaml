@@ -36,6 +36,25 @@ links:
 - label: bandcamp
   url: https://toruokada.bandcamp.com
 releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Die, Emperor! Die!
+  cover:
+    url: https://i.discogs.com/qSCkI00E5hbBoTjRGXOenEjv2Gz5DyskLDRSarIN_oA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQ0/MzMtMTUxMzg5NzM2/NC0yODc5LmpwZWc.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=CgXES8BmD_8
+    platform: youtube
+    embed:
+      type: youtube
+      video: CgXES8BmD_8
+  source: https://www.discogs.com/master/2166664-Toru-Okada-Die-Emperor-Die-Toru-Okada-Die-Emperor-Die
+  with_links:
+  - name: Die, Emperor! Die!
+    slug: null
 - title: Toru Okada
   type: lp
   year: 2003
@@ -67,25 +86,23 @@ releases:
       start: 1216
   source: https://musicbrainz.org/release-group/278a3d4b-0302-3028-b4b0-1cbaf8c46f1e
   with_links: []
-- title: Split
-  type: split
-  year: 2003
-  with:
-  - Die, Emperor! Die!
+- title: 8 songs
+  type: lp
+  year: 2004
+  with: []
   cover:
-    url: https://i.discogs.com/qSCkI00E5hbBoTjRGXOenEjv2Gz5DyskLDRSarIN_oA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQ0/MzMtMTUxMzg5NzM2/NC0yODc5LmpwZWc.jpeg
-    width: 600
-    height: 595
+    url: https://f4.bcbits.com/img/a2741560396_10.jpg
+    width: 1200
+    height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=CgXES8BmD_8
-    platform: youtube
+    url: https://larry187.bandcamp.com/album/8-songs
+    platform: bandcamp
     embed:
-      type: youtube
-      video: CgXES8BmD_8
-  source: https://www.discogs.com/master/2166664-Toru-Okada-Die-Emperor-Die-Toru-Okada-Die-Emperor-Die
-  with_links:
-  - name: Die, Emperor! Die!
-    slug: null
+      type: bandcamp
+      album: 3417561011
+      track: 1538801554
+  source: https://larry187.bandcamp.com/album/8-songs
+  with_links: []
 - title: Split
   type: split
   year: 2005
@@ -133,23 +150,6 @@ releases:
       type: youtube
       video: lfYZIxW66jw
   source: https://www.discogs.com/release/27788094-Toru-Okada-2-7-Songs
-  with_links: []
-- title: 8 songs
-  type: lp
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a2741560396_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://larry187.bandcamp.com/album/8-songs
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3417561011
-      track: 1538801554
-  source: https://larry187.bandcamp.com/album/8-songs
   with_links: []
 live:
 - title: Toru Okada - Live 06.20.05

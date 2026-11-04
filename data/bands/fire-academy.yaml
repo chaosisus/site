@@ -11,7 +11,7 @@ country_code: US
 city: null
 region: Iowa
 geo: null
-formed: 2013
+formed: 2012
 formed_basis: first_release
 ended: null
 status: inactive
@@ -25,6 +25,22 @@ links:
 - label: bandcamp
   url: https://fireacademy.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2012
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a3501754119_10.jpg
+    width: 576
+    height: 720
+  source: https://fireacademy.bandcamp.com/album/demo
+  listen:
+    url: https://fireacademy.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3272251584
 - title: Split
   type: split
   year: 2013

@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://mohinder.bandcamp.com
 releases:
+- title: O Nation, You Bleed From Many Wounds, 1896
+  type: lp
+  year: 1993
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2083874865_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mohinder.bandcamp.com/album/o-nation-you-bleed-from-many-wounds-1896
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3738585419
+      track: 206972542
+  source: https://mohinder.bandcamp.com/album/o-nation-you-bleed-from-many-wounds-1896
+  with_links: []
 - title: Nitwits
   type: ep
   year: 1994
@@ -83,23 +100,6 @@ releases:
       type: youtube
       video: g-8cvU-pAuw
   source: https://www.discogs.com/master/646077-Mohinder-Transient-Sequences
-  with_links: []
-- title: O Nation, You Bleed From Many Wounds, 1896
-  type: lp
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a2083874865_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://mohinder.bandcamp.com/album/o-nation-you-bleed-from-many-wounds-1896
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3738585419
-      track: 206972542
-  source: https://mohinder.bandcamp.com/album/o-nation-you-bleed-from-many-wounds-1896
   with_links: []
 live: []
 members:

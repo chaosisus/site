@@ -54,46 +54,9 @@ releases:
   with_links:
   - name: Teoría de un Sueño Muerto
     slug: teoria-de-un-sueno-muerto
-- title: Split
-  type: split
-  year: 2024
-  with:
-  - Conjunto Vacío
-  cover:
-    url: https://f4.bcbits.com/img/a0180072977_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://conjunto-vacio.bandcamp.com/album/split-ni-o-symbol-ohhh
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 432821244
-      track: 328845304
-  source: https://conjunto-vacio.bandcamp.com/album/split-ni-o-symbol-ohhh
-  with_links:
-  - name: Conjunto Vacío
-    slug: conjunto-vacio
-- title: Espacios vacíos
-  type: lp
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a1306735368_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://ninosymbolohhh.bandcamp.com/album/espacios-vac-os
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3871151313
-      track: 1420664879
-  source: https://ninosymbolohhh.bandcamp.com/album/espacios-vac-os
-  with_links: []
 - title: Humboldt
   type: split
-  year: null
+  year: 2023
   with:
   - Derain
   - La Chica de las Camelias
@@ -117,9 +80,29 @@ releases:
     slug: la-chica-de-las-camelias
   - name: Eris I Disnomia
     slug: eris-i-disnomia
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - Conjunto Vacío
+  cover:
+    url: https://f4.bcbits.com/img/a0180072977_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://conjunto-vacio.bandcamp.com/album/split-ni-o-symbol-ohhh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 432821244
+      track: 328845304
+  source: https://conjunto-vacio.bandcamp.com/album/split-ni-o-symbol-ohhh
+  with_links:
+  - name: Conjunto Vacío
+    slug: conjunto-vacio
 - title: Vacío Oscuro
   type: ep
-  year: null
+  year: 2024
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3357549726_10.jpg
@@ -133,6 +116,23 @@ releases:
       album: 2444508091
       track: 3360184434
   source: https://ninosymbolohhh.bandcamp.com/album/vac-o-oscuro-ep
+  with_links: []
+- title: Espacios vacíos
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1306735368_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ninosymbolohhh.bandcamp.com/album/espacios-vac-os
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3871151313
+      track: 1420664879
+  source: https://ninosymbolohhh.bandcamp.com/album/espacios-vac-os
   with_links: []
 live:
 - title: Niño Symbol Ohhh! - PGE Live Session

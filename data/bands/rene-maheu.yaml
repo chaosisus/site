@@ -142,65 +142,44 @@ live:
 members:
 - name: Valentine Fadieiev
   id: null
-  status: former
+  status: null
   roles:
   - vocals
   years: null
   also: []
-- name: Artem Lobachevskyi
-  id: null
-  status: former
+- name: Anton Varanytsya
   roles:
-  - keyboards
+  - violin
+  status: null
+  id: null
   years: null
   also: []
-- name: Alexander Shuripa
-  id: null
-  status: former
-  roles:
-  - guitar
-  years: null
-  also: []
-- name: Jaroslav Misyurenko
-  id: null
-  status: former
-  roles:
-  - drums
-  years: null
-  also: []
-- name: Oleh Tarasov
-  id: null
-  status: former
+- name: Andrew Fesenko
   roles:
   - bass
+  status: null
+  id: null
   years: null
   also: []
-- name: Valentine Terebelko
-  id: null
-  status: former
+- name: Vadim Kanchalaba
   roles:
-  - keyboards
+  - drums
+  status: null
+  id: null
   years: null
   also: []
 - name: Oleksandr Rozhkovskyi
   id: null
-  status: former
+  status: null
   roles:
   - guitar
   years: null
   also: []
-- name: Vitaliy Zatorzhynskiy
-  id: null
-  status: former
+- name: Vitaly Kaluzhskyi
   roles:
   - guitar
-  years: null
-  also: []
-- name: Vladislav Kryskov
+  status: null
   id: null
-  status: former
-  roles:
-  - bass
   years: null
   also: []
 connected: []

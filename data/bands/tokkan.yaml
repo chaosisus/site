@@ -2,6 +2,8 @@ name: Tokkan
 slug: tokkan
 aka:
 - tokkan
+- 吶喊 (TOKKAN)
+- 吶喊
 genres:
 - screamo
 tags: []
@@ -27,7 +29,6 @@ releases:
   year: 2025
   with:
   - Retratos de heroína
-  - 吶喊 (TOKKAN)
   cover:
     url: https://i.ytimg.com/vi/OYCShg76fOM/maxresdefault.jpg
     width: 1280
@@ -55,8 +56,6 @@ releases:
   with_links:
   - name: Retratos de heroína
     slug: retratos-de-heroina
-  - name: 吶喊 (TOKKAN)
-    slug: null
 live: []
 members: []
 connected: []

@@ -55,6 +55,23 @@ releases:
   with_links:
   - name: The End of the Century Party
     slug: the-end-of-the-century-party
+- title: Possessed to Skate
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2005968543_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://palatka.bandcamp.com/album/possessed-to-skate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1498880481
+      track: 1528556243
+  source: https://palatka.bandcamp.com/album/possessed-to-skate
+  with_links: []
 - title: Split
   type: split
   year: 1997
@@ -91,23 +108,6 @@ releases:
       album: 932491903
       track: 363627806
   source: https://palatka.bandcamp.com/album/end-of-irony
-  with_links: []
-- title: Possessed to Skate
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a2005968543_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://palatka.bandcamp.com/album/possessed-to-skate
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1498880481
-      track: 1528556243
-  source: https://palatka.bandcamp.com/album/possessed-to-skate
   with_links: []
 live: []
 members:

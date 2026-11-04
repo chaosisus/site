@@ -9,8 +9,8 @@ country_code: US
 city: Austin
 region: Texas
 geo: null
-formed: 1996
-formed_basis: first_release
+formed: 1995
+formed_basis: source
 ended: null
 status: inactive
 status_basis: source
@@ -37,13 +37,71 @@ releases:
       type: youtube
       video: 9uExptUYN5U
   source: https://www.youtube.com/watch?v=9uExptUYN5U
+- title: Extra Gothic
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/BBQZNGcO0zdoxVmNBpAatQ0CNuLryz_VOL7RnGYaQoQ/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDg4/MzEtMTY3NzIyMDI0/Ny03ODk1LmpwZWc.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=FY1hiba8YmQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: FY1hiba8YmQ
+  source: https://www.discogs.com/release/3708831-Kodiak-12-Extra-Gothic
+  with_links: []
 live: []
 members:
+- name: Adam Young
+  id: discogs:4377541
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Chad Holland
+  id: discogs:4377540
+  status: null
+  roles: []
+  years: null
+  also: []
 - name: Chris Pfeffer
-  id: null
+  id: discogs:423380
   status: current
   roles:
   - drums
+  years: null
+  also: []
+- name: James Delarenzie
+  id: discogs:4377542
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Jason Ladewig
+  id: discogs:1708388
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Shane Tison
+  id: discogs:4377543
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: John King
+  id: null
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Kip Savage
+  id: null
+  status: null
+  roles: []
   years: null
   also: []
 connected: []

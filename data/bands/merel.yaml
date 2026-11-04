@@ -32,6 +32,33 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/262396
 releases:
+- title: Merel
+  type: ep
+  year: 1991
+  with: []
+  with_links: []
+  cover:
+    url: https://i.discogs.com/DEuCXVsBSN_C2lfNd71UU6zbuVGgm0MdJtR8FoTTA3U/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjQ0/OC0xNTQyMTI1NDI0/LTExNTUuanBlZw.jpeg
+    width: 598
+    height: 600
+  source: https://www.discogs.com/release/382448-Merel-Merel
+  listen:
+    url: https://www.youtube.com/watch?v=IamCCg-yOp0
+    platform: youtube
+    embed:
+      type: youtube
+      video: IamCCg-yOp0
+    tracks:
+    - title: My Sweet Dull God
+      start: 0
+    - title: Shivers Through
+      start: 125
+    - title: The Weathering
+      start: 211
+    - title: Roadkill
+      start: 359
+    - title: Bile (The Golden Years)
+      start: 592
 - title: The Castle & Pies Demo
   type: ep
   year: 1991

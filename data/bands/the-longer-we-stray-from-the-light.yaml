@@ -65,12 +65,14 @@ members:
   status: current
   roles:
   - vocals
+  - lyrics
   years: null
   also: []
 - name: Shawn Decker
   id: discogs:3073793
   status: current
-  roles: []
+  roles:
+  - instruments
   years: null
   also:
   - name: Body Of Wasps

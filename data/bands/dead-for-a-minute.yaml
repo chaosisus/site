@@ -64,6 +64,23 @@ releases:
   with_links:
   - name: Desiderata
     slug: null
+- title: Diégèse
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3119964672_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://specific.bandcamp.com/album/di-g-se
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3650535977
+      track: 2799545402
+  source: https://specific.bandcamp.com/album/di-g-se
+  with_links: []
 - title: Split
   type: split
   year: 2003
@@ -97,23 +114,6 @@ releases:
   with_links:
   - name: Muckrackers
     slug: null
-- title: Diégèse
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a3119964672_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://specific.bandcamp.com/album/di-g-se
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3650535977
-      track: 2799545402
-  source: https://specific.bandcamp.com/album/di-g-se
-  with_links: []
 live: []
 members:
 - name: Geoffrey Lolli
