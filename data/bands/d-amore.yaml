@@ -12,12 +12,12 @@ country_code: US
 city: Philadelphia
 region: Pennsylvania
 geo: null
-formed: 2005
+formed: 2004
 formed_basis: first_release
 ended: null
 status: inactive
 status_basis: last_release
-status_note: 'latest record: Split (2005)'
+status_note: 'latest record: Split (2006)'
 periods: null
 description: Screamo band from Philadelphia, PA.
 description_source:
@@ -33,12 +33,134 @@ links:
 - label: bandcamp
   url: https://damore.bandcamp.com
 releases:
+- title: Fottere Merda Sù E Amore Ciascuno Diversi
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/f34pEBbiR4XYf8sDo0XSNjK5x8M5O2h_3CYpc-u7dhY/rs:fit/g:sm/q:90/h:247/w:255/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NzA2/OTUtMTQwNzcwNjcw/Ni0xOTUwLmpwZWc.jpeg
+    width: 255
+    height: 247
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=qH3wwpK3Hxo,ut7lfsgdXck,c7MSh2Qtxcw,YLFUOcWBWAI,StxzmUgh1_c,A-DP3OQkOKQ,VuqUwS7nQWk,4cZKIFqm0bo,XXHbaAIhDTU,dBJ14PUZg3A,Ex_vRBJBO4g,9dCen-fL48w
+    platform: youtube
+    embed:
+      type: youtube
+      video: qH3wwpK3Hxo
+      videos:
+      - qH3wwpK3Hxo
+      - ut7lfsgdXck
+      - c7MSh2Qtxcw
+      - YLFUOcWBWAI
+      - StxzmUgh1_c
+      - A-DP3OQkOKQ
+      - VuqUwS7nQWk
+      - 4cZKIFqm0bo
+      - XXHbaAIhDTU
+      - dBJ14PUZg3A
+      - Ex_vRBJBO4g
+      - 9dCen-fL48w
+    tracks:
+    - title: Tres Amigos
+      seconds: 72
+    - title: Novelty
+      seconds: 73
+    - title: Dustin Diamond
+      seconds: 68
+    - title: Gw ='s Global War in 2004
+      seconds: 177
+    - title: Big Buttons for Bush
+      seconds: 86
+    - title: Belial-Core
+      seconds: 103
+    - title: There Should Be a Surgeon General Warning on Job Applications
+      seconds: 170
+    - title: 'What Did You Say Mr. President: I Couldn''t Beer You'
+      seconds: 122
+    - title: They'll Find Us Dead for This
+      seconds: 84
+    - title: Batteries Never Included
+      seconds: 113
+    - title: I Get by with a Little Help from My Friends
+      seconds: 78
+    - title: Sianara
+      seconds: 266
+  source: https://www.discogs.com/release/5970695-Damore-Fottere-Merda-Sù-E-Amore-Ciascuno-Diversi
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Adonis Battlefield
+  cover:
+    url: https://i.discogs.com/z8VfqspTRUk0DHndB4szzz4VFlCrAVgsMG0dLtLDkZk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTY2/NjctMTc3NjA2OTU1/OS03NTQ0LmpwZWc.jpeg
+    width: 600
+    height: 598
+  listen:
+    url: https://www.youtube.com/watch?v=y6Gy1PQRZsY
+    platform: youtube
+    embed:
+      type: youtube
+      video: y6Gy1PQRZsY
+    tracks:
+    - title: DA - I Wish I Were a Superhero
+      start: 0
+    - title: DA - Time is Irrelevant
+      start: 131
+    - title: DA - Your Signature is Just a Poorly Written Name
+      start: 178
+    - title: DA - American Gladiators
+      start: 293
+    - title: DA - Allergy Season
+      start: 474
+    - title: DA - Boyz II Men Song
+      start: 614
+    - title: AB - Fruit of the Tomb
+      start: 1179
+    - title: AB - Earth
+      start: 1262
+    - title: AB - Ivory Coffin
+      start: 1358
+    - title: AB - Omnivore Holocaust Part I & II
+      start: 1444
+    - title: AB - Jesus May Win In The End, But We Should Still Give Seitan A Fighting Chance
+      start: 1630
+    - title: AB - Percussive Odyssey
+      start: 1685
+    - title: AB - Technology in Hand
+      start: 1775
+  source: https://www.discogs.com/release/1796667-Adonis-Battlefield-Damore-Adonis-Battlefield-Damore
+  with_links:
+  - name: Adonis Battlefield
+    slug: adonis-battlefield
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Dawn Treader
+  cover:
+    url: https://i.discogs.com/mWAew9Cm7_sJ2xEIKeTn158pUCNXay_vF-tTurVgleI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTQ2/MzctMTc2MTg2MDg5/OC0yOTIzLmpwZWc.jpeg
+    width: 600
+    height: 594
+  listen: null
+  source: https://www.discogs.com/release/6714637-Dawn-Treader-Damore-Dawn-Treader-Damore
+  with_links:
+  - name: Dawn Treader
+    slug: dawn-treader
+- title: Fuck The Patriot Act
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/3HVYqQ2c1tJrguAD8gNlrNHvyCJvd5-qNzPZPGLeRBo/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDE2/MDgyLTE2MjU3MTgz/MTEtNzg0OC5qcGVn.jpeg
+    width: 600
+    height: 581
+  listen: null
+  source: https://www.discogs.com/release/19416082-Damore-Fuck-The-Patriot-Act
 - title: Split
   type: split
   year: 2005
   with:
   - towers
-  - Adonis Battlefield
   cover:
     url: https://f4.bcbits.com/img/a2532816663_10.jpg
     width: 1200
@@ -53,8 +175,20 @@ releases:
   with_links:
   - name: towers
     slug: null
-  - name: Adonis Battlefield
-    slug: adonis-battlefield
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Marc Antony
+  cover:
+    url: https://i.discogs.com/clVRHCNqBKg-A8duSAQ6lg2NO-6CJq67IpIrf0b9ma8/rs:fit/g:sm/q:90/h:600/w:370/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzg2/NjM4LTE1MTUzODUx/NzMtMzU2Ny5qcGVn.jpeg
+    width: 370
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/11386638-Damore-Marc-Antony-Damore-Marc-Antony
+  with_links:
+  - name: Marc Antony
+    slug: null
 live: []
 members:
 - name: Craig Woods

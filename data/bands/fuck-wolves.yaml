@@ -34,6 +34,21 @@ links:
 - label: bandcamp
   url: https://fuckwolves.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0968302936_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=HN9oDlVHDnQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: HN9oDlVHDnQ
+  source: https://fuckwolves.bandcamp.com/album/demo
 - title: Split
   type: split
   year: 2008

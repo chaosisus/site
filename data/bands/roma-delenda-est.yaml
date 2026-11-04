@@ -1,0 +1,69 @@
+name: Roma Delenda Est
+slug: roma-delenda-est
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo: null
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2003)'
+periods: null
+description: Roma Delenda Est was a hardcore band from Baltimore, Maryland. They released a split with Flowers In The Attic.
+description_source:
+  label: www.imdb.com (summary)
+  url: https://www.imdb.com/name/nm3898066/bio/
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1472812-Roma-Delenda-Est
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Flowers In The Attic
+  cover:
+    url: https://i.discogs.com/WV87YiSpPiGxnWFyuz30Xjbw6KLRcNMMxg856DgbCAg/rs:fit/g:sm/q:90/h:516/w:512/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTM3/MDYtMTM0MTQwOTMw/NS0zMTEwLmpwZWc.jpeg
+    width: 512
+    height: 516
+  listen:
+    url: https://www.youtube.com/watch?v=VTYQJX9o4Rk
+    platform: youtube
+    embed:
+      type: youtube
+      video: VTYQJX9o4Rk
+  source: https://www.discogs.com/master/458716-Flowers-In-The-Attic-Roma-Delenda-Est-Flowers-In-The-Attic-Roma-Delenda-Est
+  with_links:
+  - name: Flowers In The Attic
+    slug: flowers-in-the-attic
+live: []
+members:
+- name: Rick Kelley
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Cole Krickenberger
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Roma+delenda+est
+- label: Discogs
+  url: https://www.discogs.com/artist/1472812-Roma-Delenda-Est
+- label: www.imdb.com (summary)
+  url: https://www.imdb.com/name/nm3898066/bio/
