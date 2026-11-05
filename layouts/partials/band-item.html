@@ -3,8 +3,9 @@
 {{- $decade := partial "band-formation-decade.html" . -}}
 {{- $names := slice $name -}}
 {{- with .Params.aka }}{{ range . }}{{ $names = $names | append . }}{{ end }}{{ end -}}
+{{- $added := index hugo.Data.added .Params.slug | default "" -}}
 {{- $rank := "" }}{{ with index hugo.Data.popularity .Params.slug }}{{ with .rank }}{{ $rank = . }}{{ end }}{{ end -}}
-<a class="band" href="{{ .RelPermalink }}" data-names="{{ delimit $names "|" }}" data-country="{{ lower (.Params.country | default "") }}" data-formed="{{ with $decade }}{{ . }}{{ end }}"{{ with .Params.formed }} data-year="{{ . }}"{{ end }} data-status="{{ $status }}"{{ with $rank }} data-rank="{{ . }}"{{ end }}{{ with .Params.geo }} data-geo="{{ .lat }},{{ .lon }}"{{ end }}{{ if not .Params.photo }} data-nophoto{{ end }}>
+<a class="band" href="{{ .RelPermalink }}" data-names="{{ delimit $names "|" }}" data-country="{{ lower (.Params.country | default "") }}" data-formed="{{ with $decade }}{{ . }}{{ end }}"{{ with .Params.formed }} data-year="{{ . }}"{{ end }} data-status="{{ $status }}"{{ with $added }} data-added="{{ . }}"{{ end }}{{ with $rank }} data-rank="{{ . }}"{{ end }}{{ with .Params.geo }} data-geo="{{ .lat }},{{ .lon }}"{{ end }}{{ if not .Params.photo }} data-nophoto{{ end }}>
   {{ partial "photo.html" (dict "photo" .Params.photo "name" $name) }}
   <span class="name" style="--nl:{{ partial "name-length.html" $name }}">{{ $name }}</span>
   <span class="from">{{ partial "place.html" . | default "—" }}</span>

@@ -50,6 +50,7 @@
     country: el.dataset.country,
     formed: el.dataset.formed,
     status: el.dataset.status,
+    added: el.dataset.added || "",
     rank: Number(el.dataset.rank) || Infinity,
     year: Number(el.dataset.year) || null,
     photoless: el.hasAttribute("data-nophoto") ? 1 : 0,
@@ -65,9 +66,9 @@
   const params = new URLSearchParams(location.search);
   for (const key of keys) state[key] = params.get(key) || "";
   if (state.sort === "newest") { state.sort = "formed"; state.dir = "desc"; }
-  if (!["az", "formed"].includes(state.sort)) state.sort = "";
+  if (!["az", "formed", "added"].includes(state.sort)) state.sort = "";
   if (!["asc", "desc"].includes(state.dir)) state.dir = "";
-  const descending = () => state.dir ? state.dir === "desc" : !state.sort;
+  const descending = () => state.dir ? state.dir === "desc" : !state.sort || state.sort === "added";
   const sortLabels = new Map(sorts.map((button) => [button, button.querySelector(".l").textContent]));
 
   const bySlug = new Map();
@@ -159,6 +160,10 @@
     if (a.year === null || b.year === null) return a.year === null ? 1 : -1;
     return descending() ? b.year - a.year : a.year - b.year;
   };
+  const byAdded = (a, b) => {
+    if (a.added === b.added) return a.rank === b.rank ? 0 : a.rank < b.rank ? -1 : 1;
+    return (a.added < b.added) === descending() ? 1 : -1;
+  };
   const byCustom = (a, b) => {
     const x = custom.get(a.slug) ?? Infinity, y = custom.get(b.slug) ?? Infinity;
     return x === y ? 0 : x < y ? -1 : 1;
@@ -171,7 +176,7 @@
     const ranked = fold(state.q).length > 0;
     const ordered = [...bands].sort((a, b) => (ranked ? a.tier - b.tier : 0)
       || (!ranked && !state.sort && !custom ? a.photoless - b.photoless : 0)
-      || (custom ? byCustom(a, b) : state.sort === "az" ? (descending() ? b.order - a.order : a.order - b.order) : state.sort ? byYear(a, b) : byPopularity(a, b))
+      || (custom ? byCustom(a, b) : state.sort === "az" ? (descending() ? b.order - a.order : a.order - b.order) : state.sort === "added" ? byAdded(a, b) : state.sort ? byYear(a, b) : byPopularity(a, b))
       || a.order - b.order);
     if (ranked) {
       const front = ordered.filter((b) => b.visible).slice(0, showAll || root.dataset.view === "map" ? Infinity : RESULT_CAP);
