@@ -1,0 +1,71 @@
+name: URA
+slug: ura
+aka: []
+genres:
+- emo-crust
+tags: []
+country: Spain
+country_code: ES
+city: Bilbao
+region: null
+geo:
+  lat: 43.2627
+  lon: -2.9253
+formed: 2013
+formed_basis: source
+ended: 2016
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0003236898_10.jpg
+  width: 960
+  height: 900
+  page: https://urapunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://urapunx.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2220292959_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://urapunx.bandcamp.com/album/demo-2013
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2645348121
+      track: 454311870
+  source: https://urapunx.bandcamp.com/album/demo-2013
+  with_links: []
+- title: s/t
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0785489073_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://urapunx.bandcamp.com/album/ura-s-t-2014
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2139577047
+      track: 3822503904
+  source: https://urapunx.bandcamp.com/album/ura-s-t-2014
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://urapunx.bandcamp.com

@@ -1,0 +1,72 @@
+name: Asfixia
+slug: asfixia
+aka: []
+genres:
+- emo-crust
+tags: []
+country: Spain
+country_code: ES
+city: Bilbao
+region: null
+geo:
+  lat: 43.2627
+  lon: -2.9253
+formed: 2005
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links: []
+releases:
+- title: s/t
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2601162012_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diyordie.bandcamp.com/album/asfixia-s-t-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2809218986
+      track: 4158826788
+  source: https://diyordie.bandcamp.com/album/asfixia-s-t-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - 'Contraszt #39'
+  - Annunaki Revenge
+  cover:
+    url: https://f4.bcbits.com/img/a1698848158_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diyordie.bandcamp.com/album/asfixia-annunaki-revenge-split-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4029476128
+      track: 2861155468
+  source: https://diyordie.bandcamp.com/album/asfixia-annunaki-revenge-split-lp
+  with_links:
+  - name: 'Contraszt #39'
+    slug: null
+  - name: Annunaki Revenge
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://diyordie.bandcamp.com/album/asfixia-s-t-ep
+- label: Bandcamp
+  url: https://diyordie.bandcamp.com/album/asfixia-annunaki-revenge-split-lp

@@ -1,0 +1,80 @@
+name: Agonia
+slug: agonia
+aka: []
+genres:
+- emo-crust
+tags:
+- blackened
+country: Mexico
+country_code: MX
+city: San Luis Potosi
+region: null
+geo:
+  lat: 22.1523
+  lon: -100.9714
+formed: 2005
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: No respiraremos el aire muerto. (2010)'
+periods: null
+description: Agonia was a melodic crust/hardcore/noise band from San Luis Potosi,México active during the beginning 00's.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Agonia/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://agoniamx.bandcamp.com
+releases:
+- title: En ruinas.
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1242152089_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://agoniamx.bandcamp.com/album/en-ruinas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1828249900
+      track: 1372534778
+  source: https://agoniamx.bandcamp.com/album/en-ruinas
+  with_links: []
+- title: No respiraremos el aire muerto.
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1317462418_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://agoniamx.bandcamp.com/album/no-respiraremos-el-aire-muerto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2237829145
+      track: 1759309200
+  source: https://agoniamx.bandcamp.com/album/no-respiraremos-el-aire-muerto
+  with_links: []
+live:
+- title: Agonia Full Set en Zorba Rock 01/07/2017
+  url: https://www.youtube.com/watch?v=tn4884kbp5U
+  channel: Zorba Rock Tv
+  kind: full_set
+  year: 2017
+  seconds: 2494
+  views: 399
+  embed:
+    type: youtube
+    video: tn4884kbp5U
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://agoniamx.bandcamp.com

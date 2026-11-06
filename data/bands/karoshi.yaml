@@ -1,0 +1,157 @@
+name: Karoshi
+slug: karoshi
+aka: []
+genres:
+- emo-crust
+tags: []
+country: United States
+country_code: US
+city: Nashville
+region: null
+geo:
+  lat: 36.1659
+  lon: -86.7844
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Karoshi existed in Nashville, TN from 2007-2011.
+description_source:
+  label: Bandcamp
+  url: https://karoshicrust.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0037006207_10.jpg
+  width: 720
+  height: 540
+  page: https://karoshicrust.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://karoshicrust.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0748202310_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://karoshicrust.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1588336075
+      track: 3940240304
+  source: https://karoshicrust.bandcamp.com/album/demo
+  with_links: []
+- title: Karoshi
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1002015060_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://karoshicrust.bandcamp.com/album/karoshi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2451579467
+      track: 92371687
+  source: https://karoshicrust.bandcamp.com/album/karoshi
+  with_links: []
+- title: Ichi
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0811023376_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://karoshicrust.bandcamp.com/album/ichi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3821597101
+      track: 4255044148
+  source: https://karoshicrust.bandcamp.com/album/ichi
+  with_links: []
+- title: Finale
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1592930992_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://karoshicrust.bandcamp.com/album/finale
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 912268263
+      track: 2990215209
+  source: https://karoshicrust.bandcamp.com/album/finale
+  with_links: []
+live:
+- title: Karoshi Live at Into the Music
+  url: https://www.youtube.com/watch?v=iT1qwWuNW4A
+  channel: Bartment
+  kind: full_set
+  year: 2019
+  seconds: 851
+  views: 244
+  embed:
+    type: youtube
+    video: iT1qwWuNW4A
+- title: Karoshi Live at Punk Club 248
+  url: https://www.youtube.com/watch?v=xsITIg1REUk
+  channel: Bartment
+  kind: full_set
+  year: 2016
+  seconds: 791
+  views: 391
+  embed:
+    type: youtube
+    video: xsITIg1REUk
+- title: Karoshi Live in Winnipeg, Canada 12/10/23
+  url: https://www.youtube.com/watch?v=Mzyv2kWpf2A
+  channel: Bartment
+  kind: full_set
+  year: 2023
+  seconds: 1272
+  views: 124
+  embed:
+    type: youtube
+    video: Mzyv2kWpf2A
+members: []
+connected:
+- name: Apostles Of Eris
+  slug: apostles-of-eris
+  via:
+  - Jesse Mowery
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Jesse
+- name: Majorel
+  slug: majorel
+  via:
+  - Jesse
+- name: Our Future Is An Absolute Shadow
+  slug: our-future-is-an-absolute-shadow
+  via:
+  - Jesse
+- name: Sightblinder
+  slug: sightblinder
+  via:
+  - Jesse Mowery
+sources:
+- label: Bandcamp
+  url: https://karoshicrust.bandcamp.com
