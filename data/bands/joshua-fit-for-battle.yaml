@@ -55,7 +55,7 @@ releases:
   source: https://musicbrainz.org/release-group/8ad40cd5-37b0-4d85-9156-72d74c89c0bc
   with_links:
   - name: All I Ask
-    slug: null
+    slug: all-i-ask
 - title: Joshua Fit for Battle
   type: ep
   year: 1999
@@ -126,7 +126,7 @@ releases:
   - name: Love Lost But Not Forgotten
     slug: love-lost-but-not-forgotten
   - name: All I Ask
-    slug: null
+    slug: all-i-ask
 - title: Split
   type: split
   year: 2000

@@ -1,0 +1,75 @@
+name: Dramacoma
+slug: dramacoma
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: null
+region: null
+geo: null
+formed: 2008
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b82b865a82b4435bb01159cf5d3d2015.png
+  width: 500
+  height: 333
+  page: https://www.last.fm/music/Dramacoma/+images/b82b865a82b4435bb01159cf5d3d2015
+  credit: Last.fm
+  uploaded_at: '2009-01-26'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/6284439-Dramacoma
+releases:
+- title: Demo
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/qhH_B6nXT5O4rL8qvyFSfbrzHykeu-p3oeAWJZ__LL0/rs:fit/g:sm/q:90/h:600/w:442/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDk4/MzE5LTE3MjM4NjA1/NTMtMjQ2NC5qcGVn.jpeg
+    width: 442
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/31498319-Dramacoma-Demo
+- title: Tin Kosong
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/jUehOsC9X54NSIvP3Yh8SFTtFaRW1n1Rv5s0OgfOpcY/rs:fit/g:sm/q:90/h:600/w:514/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTE1/MDM1LTE1MTc2OTg3/MTktOTIwOC5qcGVn.jpeg
+    width: 514
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=5M4cMsFPkFw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5M4cMsFPkFw
+  source: https://www.discogs.com/release/11515035-Dramacoma-Tin-Kosong
+live: []
+members:
+- name: Mohd Saffiuddin Bin Md Isa
+  id: discogs:9486349
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Virginia On Duty
+    slug: virginia-on-duty
+  - name: Collusion
+    slug: collusion
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Dramacoma
+- label: Discogs
+  url: https://www.discogs.com/artist/6284439-Dramacoma

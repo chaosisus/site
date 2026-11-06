@@ -1,0 +1,120 @@
+name: Jose Phine
+slug: jose-phine
+aka:
+- JOSEPHINE
+- Josephine
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: null
+region: Perak
+geo: null
+formed: 2003
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Jose Phine is a Malaysian band formed in 2003.
+description_source:
+  label: Bandcamp
+  url: https://josephinepunx.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0046210300_10.jpg
+  width: 770
+  height: 578
+  page: https://josephinepunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://josephinepunx.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/Szv1XD7qxm0/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=Szv1XD7qxm0
+    platform: youtube
+    embed:
+      type: youtube
+      video: Szv1XD7qxm0
+    tracks:
+    - title: Api! Api! Api!
+      start: 0
+    - title: Bulanbintang
+      start: 100
+    - title: Angkasa Raya
+      start: 233
+    - title: Catastrophic at 00:23
+      start: 312
+    - title: Rosyam Noor!
+      start: 378
+  source: https://www.youtube.com/watch?v=Szv1XD7qxm0
+- title: Self-Titled Demo
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1942217472_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://josephinepunx.bandcamp.com/album/self-titled-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3299093397
+  source: https://josephinepunx.bandcamp.com/album/self-titled-demo
+live: []
+members:
+- name: Hakimin
+  id: discogs:1474115
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Helmi
+  id: discogs:1474117
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Fasli
+  id: discogs:1474119
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Azmi
+  id: discogs:1474120
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Hilmee
+  id: discogs:1474121
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Jose+Phine
+- label: Discogs
+  url: https://www.discogs.com/artist/1474118-Jose-Phine
+- label: Bandcamp
+  url: https://josephinepunx.bandcamp.com

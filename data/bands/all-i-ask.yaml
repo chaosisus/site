@@ -1,0 +1,139 @@
+name: All I Ask
+slug: all-i-ask
+aka:
+- All I Ask...
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Amherst
+region: Massachusetts
+geo: null
+formed: 1997
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4e702a1b7d4045b8bd63bf193bea1a3e.jpg
+  width: 389
+  height: 480
+  page: https://www.last.fm/music/All+I+Ask.../+images/4e702a1b7d4045b8bd63bf193bea1a3e
+  credit: Last.fm
+  uploaded_at: '2013-04-18'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1466798-All-I-Ask
+releases:
+- title: 7 Inches Of Piss And Vinegar
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/E7s6qydBGjQeNZHPKvTjn4tNaXp-_An3nt32Yk7wejY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5OTU5/ODAtMTc0MTQ3MTUw/MS01NjM0LmpwZWc.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=b55ysDGhONQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: b55ysDGhONQ
+    tracks:
+    - title: Choking on Destiny
+      start: 0
+    - title: Never Understood
+      start: 182
+    - title: Debocle
+      start: 359
+  source: https://www.discogs.com/master/834400-All-I-Ask-7-Inches-Of-Piss-And-Vinegar
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Joshua Fit For Battle
+  cover:
+    url: https://i.discogs.com/D2Mkey3xYqd9XkdlvU4DIc2y5S6va1RTWhvtcVmKxvE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODk1/MjMtMTQzMTMwNDc4/Ny00OTU1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=BMJY27c-dQ0
+    platform: youtube
+    embed:
+      type: youtube
+      video: BMJY27c-dQ0
+  source: https://www.discogs.com/master/196737-Joshua-Fit-For-Battle-All-I-Ask-All-I-Ask-Joshua-Fit-For-Battle
+  with_links:
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+live: []
+members:
+- name: Geoff Garlock
+  id: discogs:751214
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Panthers
+    slug: null
+  - name: Orchid
+    slug: orchid
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Low Estate
+    slug: null
+- name: Jayson Green
+  id: discogs:751217
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Panthers
+    slug: null
+  - name: Cheeseburger
+    slug: null
+  - name: Orchid
+    slug: orchid
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Violent Bullshit
+    slug: violent-bullshit
+- name: Nick Santore
+  id: discogs:4399932
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: First Aid Kit
+    slug: null
+  - name: Eurisko
+    slug: null
+- name: Eric Vikmanis
+  id: discogs:4399933
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jesse Angelo
+  id: discogs:4399934
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/All+I+Ask...
+- label: Discogs
+  url: https://www.discogs.com/artist/1466798-All-I-Ask
