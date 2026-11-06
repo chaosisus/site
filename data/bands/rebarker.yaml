@@ -1,0 +1,163 @@
+name: Rebarker
+slug: rebarker
+aka:
+- REBARKER
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Magdeburg
+region: null
+geo:
+  lat: 52.1313
+  lon: 11.6319
+formed: 2008
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d2a8791aa5174aefb56ad73c39f04579.jpg
+  width: 600
+  height: 399
+  page: https://www.last.fm/music/Rebarker/+images/d2a8791aa5174aefb56ad73c39f04579
+  credit: Last.fm
+  uploaded_at: '2010-02-20'
+links:
+- label: bandcamp
+  url: https://rebarker.bandcamp.com
+releases:
+- title: Krähen
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2286938707_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rebarker.bandcamp.com/album/kr-hen-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1274705619
+      track: 2021217506
+  source: https://rebarker.bandcamp.com/album/kr-hen-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Unrestrained
+  cover:
+    url: https://f4.bcbits.com/img/a4164062080_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rebarker.bandcamp.com/album/split-w-unrestrained
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 839297345
+      track: 1819178905
+  source: https://rebarker.bandcamp.com/album/split-w-unrestrained
+  with_links:
+  - name: Unrestrained
+    slug: null
+- title: rebarker
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0532255144_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://perkororecords.bandcamp.com/album/rebarker
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3120458231
+      track: 4248258456
+  source: https://perkororecords.bandcamp.com/album/rebarker
+  with_links: []
+- title: Demo
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4140116066_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rebarker.bandcamp.com/album/demo-2021
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2056084536
+      track: 3604509876
+  source: https://rebarker.bandcamp.com/album/demo-2021
+  with_links: []
+live:
+- title: Rebarker (live in Gera 2013)
+  url: https://www.youtube.com/watch?v=P0PWDLIGsK4
+  channel: Aclys
+  kind: full_set
+  year: 2013
+  seconds: 1072
+  views: 663
+  embed:
+    type: youtube
+    video: P0PWDLIGsK4
+- title: REBARKER @ CAFE CENTRAL MAGDEBURG 20140607
+  url: https://www.youtube.com/watch?v=R0zr66q97Rk
+  channel: SPRFLS
+  kind: full_set
+  year: 2014
+  seconds: 1228
+  views: 464
+  embed:
+    type: youtube
+    video: R0zr66q97Rk
+- title: REBARKER @ CRY ME A RIVER FEST 20140627
+  url: https://www.youtube.com/watch?v=ugQdsLvrjTg
+  channel: SPRFLS
+  kind: full_set
+  year: 2014
+  seconds: 1206
+  views: 390
+  embed:
+    type: youtube
+    video: ugQdsLvrjTg
+- title: Rebarker (live in Erfurt 2019)
+  url: https://www.youtube.com/watch?v=tS2IY5GVrSA
+  channel: Aclys
+  kind: full_set
+  year: 2019
+  seconds: 1429
+  views: 125
+  embed:
+    type: youtube
+    video: tS2IY5GVrSA
+- title: Rebarker (live in Jena 2012)
+  url: https://www.youtube.com/watch?v=8QIe66yypOw
+  channel: Aclys
+  kind: full_set
+  year: 2012
+  seconds: 1363
+  views: 76
+  embed:
+    type: youtube
+    video: 8QIe66yypOw
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Rebarker
+- label: Bandcamp
+  url: https://rebarker.bandcamp.com
