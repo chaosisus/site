@@ -40,6 +40,37 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/686010
 releases:
+- title: We Hate You
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/8eb66027-c937-49b0-99f3-039eb32945cb/42471982493-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=WmyIXUgdrfE
+    platform: youtube
+    embed:
+      type: youtube
+      video: WmyIXUgdrfE
+    tracks:
+    - title: Consumed
+      start: 0
+    - title: 36 Day Syndrome
+      start: 143
+    - title: Angel
+      start: 245
+    - title: Stagnant
+      start: 360
+    - title: A Written Apology
+      start: 522
+    - title: Pledge
+      start: 645
+    - title: Whole Lotta Love (Led Zeppelin cover)
+      start: 740
+  source: https://musicbrainz.org/release-group/73397024-9600-49db-bc1e-f2e2e69f62b0
+  with_links: []
 - title: Orchid
   type: ep
   year: 1998

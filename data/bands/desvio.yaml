@@ -71,7 +71,8 @@ releases:
 - title: Split
   type: split
   year: 2024
-  with: []
+  with:
+  - Falsa Propaganda Satanista
   cover:
     url: https://f4.bcbits.com/img/a1692647313_10.jpg
     width: 1200
@@ -84,7 +85,9 @@ releases:
       album: 1140119907
       track: 434922838
   source: https://desvionoise.bandcamp.com/album/3-way-split
-  with_links: []
+  with_links:
+  - name: Falsa Propaganda Satanista
+    slug: falsa-propaganda-satanista
 - title: Split
   type: split
   year: 2024

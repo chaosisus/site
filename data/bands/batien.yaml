@@ -99,6 +99,41 @@ members:
   also:
   - name: Self Isolation Family
     slug: null
+- name: Frank
+  id: person:frank-batien
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matteo
+  id: person:matteo-batien
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Filips
+  id: person:filips-batien
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dalf
+  id: person:dalf-batien
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bordo
+  id: person:bordo-batien
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

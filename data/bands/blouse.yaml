@@ -80,7 +80,9 @@ releases:
       album: 361808445
       track: 3060947974
   source: https://blouse.bandcamp.com/album/told-not-to-blouse
-  with_links: []
+  with_links:
+  - name: Told Not To Worry
+    slug: told-not-to-worry
 live:
 - title: blouse live @ trash bridge 3/29/24
   url: https://www.youtube.com/watch?v=GpdpNB43ops

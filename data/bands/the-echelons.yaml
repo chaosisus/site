@@ -17,16 +17,16 @@ region: null
 geo:
   lat: 46.6247
   lon: 14.3053
-formed: 2015
+formed: 2016
 formed_basis: source
 ended: null
 status: inactive
 status_basis: source
 periods: null
-description: Unable to fully embrace this happiness is an emotive hardcore/skramz band from Austria, now known as Echelons.
+description: Emotive hardcore band from Klagenfurt, Austria, formerly known as Unable to Fully Embrace This Happiness.
 description_source:
-  label: Last.fm
-  url: https://www.last.fm/music/Unable+To+Fully+Embrace+This+Happiness/+wiki
+  label: Bandcamp
+  url: https://echelons.bandcamp.com
 photo:
   url: https://f4.bcbits.com/img/0008841940_10.jpg
   width: 1200
@@ -46,11 +46,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=HSABBmWJOw8
-    platform: youtube
+    url: https://echelons.bandcamp.com/album/two-songs
+    platform: bandcamp
     embed:
-      type: youtube
-      video: HSABBmWJOw8
+      type: bandcamp
+      album: 2634596917
+      track: 249124690
   source: https://www.discogs.com/master/1055504-Unable-To-Fully-Embrace-This-Happiness-2-Songs
   with_links: []
 - title: 7 Songs

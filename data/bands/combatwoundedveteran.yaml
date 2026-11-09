@@ -222,11 +222,9 @@ releases:
   - name: Reversal of Man
     slug: reversal-of-man
 - title: This Is Not An Erect, All-Red Neon Body
-  type: split
+  type: compilation
   year: 2005
-  with:
-  - Orchid
-  - SCROTUM GRINDER
+  with: []
   cover:
     url: https://f4.bcbits.com/img/a2543909597_10.jpg
     width: 1200
@@ -239,11 +237,7 @@ releases:
       album: 1856007305
       track: 3749341602
   source: https://combatwoundedveteran.bandcamp.com/album/this-is-not-an-erect-all-red-neon-body
-  with_links:
-  - name: Orchid
-    slug: orchid
-  - name: SCROTUM GRINDER
-    slug: null
+  with_links: []
 live: []
 members:
 - name: Jason Hamacher

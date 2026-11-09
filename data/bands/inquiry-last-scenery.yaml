@@ -50,14 +50,17 @@ releases:
 - title: Split
   type: split
   year: 2011
-  with: []
+  with:
+  - El Eje Del MÄl
   cover:
     url: https://f4.bcbits.com/img/a2305823533_10.jpg
     width: 1200
     height: 1200
   listen: null
   source: https://inquirylastscenery.bandcamp.com/album/international-4-way-split-cd
-  with_links: []
+  with_links:
+  - name: El Eje Del MÄl
+    slug: el-eje-del-mal
 - title: Split
   type: split
   year: 2012

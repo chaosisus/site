@@ -971,6 +971,11 @@
   }
 
   var api = {
+    refresh: function () {
+      loading = null;
+      bySlug = null;
+      return readBands(SRC, true).then(function () { return load(); });
+    },
     expand: function (on) {
       if (ui) setExpanded(on, true);   // for a page that wants the larger player now, without changing what the visitor chose
     },

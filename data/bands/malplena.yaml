@@ -34,7 +34,8 @@ releases:
 - title: Las cuatro revueltas
   type: split
   year: 2026
-  with: []
+  with:
+  - Luna Sedata
   cover:
     url: https://f4.bcbits.com/img/a3315591414_10.jpg
     width: 1200
@@ -47,7 +48,9 @@ releases:
       album: 3055399727
       track: 2979851952
   source: https://malplena.bandcamp.com/album/4-way-split-las-cuatro-revueltas
-  with_links: []
+  with_links:
+  - name: Luna Sedata
+    slug: luna-sedata
 - title: Las 4 Revueltas Split 4/way LATAM
   type: split
   year: 2026

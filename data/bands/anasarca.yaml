@@ -10,7 +10,9 @@ country: United States
 country_code: US
 city: Baltimore
 region: Maryland
-geo: null
+geo:
+  lat: 39.2904
+  lon: -76.6122
 formed: 1994
 formed_basis: source
 ended: 1997
@@ -39,75 +41,54 @@ releases:
   year: 1994
   with: []
   cover:
-    url: https://i.discogs.com/812C6uP11ANwlHaV_CbuKncWAI7G1Efvrs0rq1ZEln4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0ODIx/MTAtMTY0MzU3MjM0/MC00NDUwLmpwZWc.jpeg
-    width: 600
-    height: 600
-  listen: null
-  source: https://www.discogs.com/release/5482110
+    url: https://f4.bcbits.com/img/a0122046397_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anasarcadc.bandcamp.com/album/demo-1994
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3172256438
+      track: 14082774
+  source: https://musicbrainz.org/release-group/3984e8c7-69eb-442c-976d-bd53793c62e0
+  with_links: []
 - title: East Bunk Hill / Eugene Debs
   type: ep
   year: 1995
   with: []
   cover:
-    url: https://i.discogs.com/qTURy9aR8TUTQbO8PZ5soKzaalmouj_8WUZpLYsvuzA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjkz/NjQtMTY4MDA1NDg0/OS02MDIzLmpwZWc.jpeg
-    width: 600
-    height: 600
+    url: https://f4.bcbits.com/img/a2926194104_10.jpg
+    width: 1200
+    height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=5o8aikIqSr8
-    platform: youtube
+    url: https://anasarcadc.bandcamp.com/album/east-bunk-hill-b-w-eugene-debs
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 5o8aikIqSr8
-  source: https://www.discogs.com/release/2369364
+      type: bandcamp
+      album: 3230697397
+      track: 3748938143
+  source: https://www.youtube.com/watch?v=5o8aikIqSr8
+  with_links: []
 - title: Anonymous V. Anasarca
   type: split
   year: 1996
   with:
   - Anonymous
   cover:
-    url: https://i.discogs.com/tSjzUGLdFCeXijaGfmSf4epXLCs-rdL3CodllWG-aoc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjk0/MjktMTQxOTI4ODM3/Ny0xMjM2LmpwZWc.jpeg
-    width: 600
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=UrVpfNp104Y
-    platform: youtube
-    embed:
-      type: youtube
-      video: UrVpfNp104Y
-  source: https://www.discogs.com/release/2369429
-  with_links:
-  - name: Anonymous
-    slug: null
-- title: Discography 1994–1997
-  type: comp
-  year: 2001
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/sVck_kSxx8w/maxresdefault.jpg
+    url: https://f4.bcbits.com/img/a3212365210_10.jpg
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_k4ehhNyMIGCNTzmykDhAlCYbaQuXTxog0
-    platform: youtube
+    url: https://anasarcadc.bandcamp.com/album/split-with-anonymous
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_k4ehhNyMIGCNTzmykDhAlCYbaQuXTxog0
-    tracks:
-    - title: East Bunk Hill
-      seconds: 344
-    - title: Eugene Debs
-      seconds: 317
-    - title: Everything Was Beautiful And Nothing Hurt
-      seconds: 300
-    - title: Stationary People
-      seconds: 233
-    - title: Enginize
-      seconds: 291
-    - title: You Know
-      seconds: 230
-    - title: So Tell Me
-      seconds: 219
-  source: https://musicbrainz.org/release-group/892b1591-f325-3bb5-920d-57de558a6739
+      type: bandcamp
+      album: 1875528734
+  source: https://www.youtube.com/watch?v=UrVpfNp104Y
+  with_links:
+  - name: Anonymous
+    slug: null
 live:
 - title: Anasarca - DC - 9/30/95
   url: https://www.youtube.com/watch?v=HJYY_DypvXg
@@ -165,7 +146,7 @@ members:
   status: current
   roles:
   - vocals
-  years: 1994–1997
+  years: null
   also: []
 - name: Chris Afzal
   id: discogs:2123172
@@ -173,7 +154,7 @@ members:
   roles:
   - guitar
   - vocals
-  years: 1994–1997
+  years: null
   also: []
 - name: Carl Riddle
   id: discogs:2123173
@@ -181,7 +162,7 @@ members:
   roles:
   - guitar
   - vocals
-  years: 1994–1997
+  years: null
   also: []
 - name: Jim Sajor
   id: discogs:2123174
@@ -189,21 +170,21 @@ members:
   roles:
   - bass
   - vocals
-  years: 1994–1997
+  years: null
   also: []
 - name: Jon Wilson
   id: discogs:4159964
   status: current
   roles:
   - drums
-  years: 1996–1997
+  years: null
   also: []
 - name: Mike Weltz
   id: discogs:2123175
-  status: current
+  status: former
   roles:
   - drums
-  years: 1994–1996
+  years: null
   also: []
 connected: []
 sources:
@@ -213,3 +194,5 @@ sources:
   url: https://en.wikipedia.org/wiki/Anasarca_%28band%29
 - label: Discogs
   url: https://www.discogs.com/artist/1890010-Anasarca-2
+- label: Bandcamp
+  url: https://anasarcadc.bandcamp.com/album/demo-1994

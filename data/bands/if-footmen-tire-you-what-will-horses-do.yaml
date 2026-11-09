@@ -47,7 +47,8 @@ releases:
 - title: Split
   type: split
   year: 2010
-  with: []
+  with:
+  - The Saddest Landscape
   cover:
     url: https://i.ytimg.com/vi/LX3OSKpJFSs/maxresdefault.jpg
     width: 1280
@@ -59,7 +60,9 @@ releases:
       type: youtube
       video: LX3OSKpJFSs
   source: https://www.youtube.com/watch?v=LX3OSKpJFSs
-  with_links: []
+  with_links:
+  - name: The Saddest Landscape
+    slug: the-saddest-landscape
 - title: Split
   type: split
   year: 2010
@@ -78,7 +81,7 @@ releases:
   source: https://www.discogs.com/release/3069836-The-Saddest-Landscape-If-Footmen-Tire-You-What-Will-Horses-Do-The-Saddest-Landscape-If-Footmen-Tire-
   with_links:
   - name: The Saddest Landscape
-    slug: null
+    slug: the-saddest-landscape
 - title: Viskningar Och Rop
   type: ep
   year: 2010

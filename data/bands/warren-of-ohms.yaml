@@ -108,7 +108,8 @@ releases:
 - title: Alone/Together
   type: split
   year: 2023
-  with: []
+  with:
+  - Apostles Of Eris
   cover:
     url: https://f4.bcbits.com/img/a2737910785_10.jpg
     width: 1200
@@ -120,7 +121,9 @@ releases:
       type: bandcamp
       album: 851177829
   source: https://warrenofohms.bandcamp.com/album/alone-together-4-way-split
-  with_links: []
+  with_links:
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
 live: []
 members: []
 connected: []

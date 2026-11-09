@@ -102,7 +102,8 @@ releases:
 - title: Amanda Woodward / 1905
   type: split
   year: 2004
-  with: []
+  with:
+  - '1905'
   cover:
     url: https://coverartarchive.org/release/0fcccc66-5073-437e-ab4d-ce09ff9470d1/6359115098-500.jpg
     width: 500
@@ -114,7 +115,9 @@ releases:
       type: youtube
       video: hM_LTyH1F7M
   source: https://musicbrainz.org/release-group/ce032506-eeda-3df7-a074-7cdd00c9699c
-  with_links: []
+  with_links:
+  - name: '1905'
+    slug: '1905'
 - title: La Décadence de la décadence
   type: lp
   year: 2004

@@ -73,7 +73,8 @@ releases:
 - title: SLP SPLIT
   type: split
   year: 2023
-  with: []
+  with:
+  - Morning Dew
   cover:
     url: https://f4.bcbits.com/img/a2856099587_10.jpg
     width: 1200
@@ -86,7 +87,9 @@ releases:
       album: 2479299826
       track: 1617222347
   source: https://middling.bandcamp.com/album/slp-split
-  with_links: []
+  with_links:
+  - name: Morning Dew
+    slug: morning-dew
 - title: Split
   type: split
   year: 2023
