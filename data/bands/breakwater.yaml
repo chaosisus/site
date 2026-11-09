@@ -1,0 +1,189 @@
+name: Breakwater
+slug: breakwater
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: Canada
+country_code: CA
+city: Victoria
+region: British Columbia
+geo:
+  lat: 48.4359
+  lon: -123.3516
+formed: 1994
+formed_basis: source
+ended: 1996
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 1996
+description: Canadian Emo hardcore band from Victoria, British Columbia, active between 1994 - 1996.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1053399-Breakwater-3
+photo:
+  url: https://i.discogs.com/6pR6HtJ1MvFfWqa8hPd1zBuuYcyioCE0D0jiCIjTZ8Q/rs:fit/g:sm/q:90/h:419/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNTMz/OTktMTc3NTg3ODU5/Ni03OTA0LmpwZWc.jpeg
+  width: 600
+  height: 419
+  page: https://www.discogs.com/artist/1053399-Breakwater-3
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1053399
+releases:
+- title: Breakwater
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/1rhy_yjH6tWOv4bBEAZb2OgLnqCzbwiEWu6TrfygsO0/rs:fit/g:sm/q:90/h:497/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NjYw/MjctMTU5OTg4MTk2/MC02MDA3LmpwZWc.jpeg
+    width: 600
+    height: 497
+  listen:
+    url: https://www.youtube.com/watch?v=Y0H60y5ZkbU
+    platform: youtube
+    embed:
+      type: youtube
+      video: Y0H60y5ZkbU
+    tracks:
+    - title: Two
+      start: 0
+    - title: Four
+      start: 223
+    - title: One
+      start: 411
+    - title: Five
+      start: 721
+    - title: Seven
+      start: 1094
+  source: https://www.discogs.com/master/3743298-Breakwater-3-Breakwater
+  with_links: []
+- title: Five
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/d21b8ce3-2589-4932-8f91-c456e9ab1e11/29592561341-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=NF7LvbM44TM
+    platform: youtube
+    embed:
+      type: youtube
+      video: NF7LvbM44TM
+    tracks:
+    - title: A  Five
+      start: 0
+    - title: B  Seven
+      start: 383
+  source: https://musicbrainz.org/release-group/1189ac1d-487c-4e8a-8ed0-394971ccbb7c
+  with_links: []
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Closure
+  cover:
+    url: https://coverartarchive.org/release/658881b7-2c4b-4137-875a-cf7d7a92b4e2/36177409280-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=02P88DScEEg
+    platform: youtube
+    embed:
+      type: youtube
+      video: 02P88DScEEg
+    tracks:
+    - title: Breakwater - Eleven
+      start: 0
+    - title: Closure - Servant to silence
+      start: 444
+    - title: Closure - The children's crusade
+      start: 652
+  source: https://musicbrainz.org/release-group/134e4a60-f4d4-453f-a30f-5653793e6f02
+  with_links:
+  - name: Closure
+    slug: closure
+live: []
+members:
+- name: Jode Shortreed
+  id: discogs:1361783
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Republic Of Freedom Fighters
+    slug: the-republic-of-freedom-fighters
+  - name: Honeysuckle Serontina
+    slug: null
+  - name: Letters To The Lord Himself
+    slug: null
+- name: Steve Simard
+  id: discogs:1177481
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Republic Of Freedom Fighters
+    slug: the-republic-of-freedom-fighters
+  - name: Atlas Strategic
+    slug: null
+- name: Dave Truscott
+  id: discogs:4209289
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Honeysuckle Serontina
+    slug: null
+  - name: Letters To The Lord Himself
+    slug: null
+- name: Dave Wenger
+  id: discogs:3680983
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Daddy's Hands
+    slug: null
+  - name: M Blanket
+    slug: null
+  - name: Ache Hour Credo
+    slug: null
+  - name: Moral Decay
+    slug: null
+- name: Carey Mercer
+  id: discogs:605694
+  status: former
+  roles: []
+  years: 1995–1996
+  also:
+  - name: The Republic Of Freedom Fighters
+    slug: the-republic-of-freedom-fighters
+  - name: Swan Lake
+    slug: null
+  - name: Frog Eyes
+    slug: null
+  - name: Blackout Beach
+    slug: null
+  - name: Blue Pine
+    slug: null
+  - name: Soft Plastics
+    slug: null
+connected:
+- name: The Republic Of Freedom Fighters
+  slug: the-republic-of-freedom-fighters
+  via:
+  - Jode Shortreed
+  - Steve Simard
+  - Carey Mercer
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e71a814c-4489-42c6-ad09-263d37cb0ec3
+- label: Discogs
+  url: https://www.discogs.com/artist/1053399-Breakwater-3
