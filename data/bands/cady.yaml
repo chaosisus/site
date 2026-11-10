@@ -174,11 +174,28 @@ members:
   also:
   - name: Komarov
     slug: komarov
+  - name: For This World Is Hollow and These Hands Have Touched the Sky
+    slug: for-this-world-is-hollow-and-these-hands-have-touched-the-sky
+- name: Tom Burkett
+  id: discogs:11544701
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: For This World Is Hollow and These Hands Have Touched the Sky
+    slug: for-this-world-is-hollow-and-these-hands-have-touched-the-sky
 connected:
 - name: Komarov
   slug: komarov
   via:
   - Loz
+- name: For This World Is Hollow and These Hands Have Touched the Sky
+  slug: for-this-world-is-hollow-and-these-hands-have-touched-the-sky
+  via:
+  - Loz
+  - Tom Burkett
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Cady

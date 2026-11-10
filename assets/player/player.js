@@ -391,11 +391,8 @@
   }
 
   function labelMore() {
-    var item = queue[pos];
-    var bc = item && item.e.type === "bandcamp";
-    var list = bc || !!rowsOf(item);
-    ui.more.textContent = expanded ? "less" : list ? "tracks" : "video";
-    ui.more.setAttribute("aria-label", expanded ? (list ? "hide tracklist" : "smaller video") : (list ? "show tracklist" : "larger video"));
+    ui.more.textContent = expanded ? "collapse" : "expand";
+    ui.more.setAttribute("aria-label", expanded ? "Collapse player" : "Expand player");
   }
 
   function setState(s) {

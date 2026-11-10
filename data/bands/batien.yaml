@@ -105,7 +105,9 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Noverte
+    slug: noverte
 - name: Matteo
   id: person:matteo-batien
   status: former
@@ -134,7 +136,11 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Noverte
+  slug: noverte
+  via:
+  - Frank
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/ae60685b-f9f9-4953-a1e8-6a1656b06cab

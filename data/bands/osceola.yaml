@@ -1,0 +1,96 @@
+name: Osceola
+slug: osceola
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo: null
+formed: 2008
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2009)'
+periods: null
+description: Osceola is a hardcore band based out of Baltimore, Maryland and Washington DC, Osceola started as a couple old friends coming together from great distances to create music with other like minded individuals, and has so far been a successful endeavor, as Osceola has toured the east Coast four times and has toured in japan once. touring with Army of Kashyyyk, full chin, suis la lune, curve.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Osceola/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5c721cd7589a443690497169df9563fa.jpg
+  width: 768
+  height: 1024
+  page: https://www.last.fm/music/Osceola/+images/5c721cd7589a443690497169df9563fa
+  credit: Last.fm
+  uploaded_at: '2009-03-27'
+links: []
+releases:
+- title: Ananujin
+  type: split
+  year: 2008
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/bKj08iGExPM/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=bKj08iGExPM
+    platform: youtube
+    embed:
+      type: youtube
+      video: bKj08iGExPM
+    tracks:
+    - title: Lautrec - Taylor's Tent
+      start: 0
+    - title: The Reptilian - The One Thing I Could Never Stomach About Santa Carla Was All the Damn Vampires
+      start: 144
+    - title: Boy Problems - I Swallowed a Bug
+      start: 412
+    - title: Osceola - Don't Tase Me Bro
+      start: 644
+    - title: Lautrec - Pushin' for the Cushion
+      start: 753
+    - title: The Reptilian - Neptune or Mars...Or Neptune
+      start: 968
+    - title: Boy Problems - Good Grief
+      start: 1159
+    - title: Osceola - Malax
+      start: 1388
+  source: https://www.youtube.com/watch?v=bKj08iGExPM
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Suis La Lune
+  cover:
+    url: https://i.ytimg.com/vi/QL_-RSMhl60/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=QL_-RSMhl60
+    platform: youtube
+    embed:
+      type: youtube
+      video: QL_-RSMhl60
+    tracks:
+    - title: Suis La Lune - Friends
+      start: 0
+    - title: Osceola - Don't Tase Me, Bro
+      start: 288
+    - title: Osceola - Malax
+      start: 399
+  source: https://www.youtube.com/watch?v=QL_-RSMhl60
+  with_links:
+  - name: Suis La Lune
+    slug: suis-la-lune
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Osceola

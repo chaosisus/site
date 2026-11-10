@@ -1,0 +1,92 @@
+name: SAQQARA
+slug: saqqara
+aka:
+- Saqqara
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Sioux Falls
+region: South Dakota
+geo: null
+formed: 1999
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1999)'
+periods: null
+description: Saqqara was a short-lived three-piece screamo band from Sioux Falls, South Dakota. It was a side project for members of Caligari and The Spirit Of Versailles; only active for around a year and releasing just one half of a split 7" with The Spirit Of Versailles.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1551409-Saqqara
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1551409-Saqqara
+releases:
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - The Spirit of Versailles
+  cover:
+    url: https://i.ytimg.com/vi/xLqv3YBv3Bs/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=xLqv3YBv3Bs
+    platform: youtube
+    embed:
+      type: youtube
+      video: xLqv3YBv3Bs
+    tracks:
+    - title: Spirit – One
+      start: 0
+    - title: Spirit – Two
+      start: 134
+    - title: Saqqara – Song number one
+      start: 330
+    - title: Saqqara – Song number two
+      start: 489
+  source: https://www.youtube.com/watch?v=xLqv3YBv3Bs
+  with_links:
+  - name: The Spirit of Versailles
+    slug: the-spirit-of-versailles
+live: []
+members:
+- name: Tim Jewell
+  id: discogs:1550114
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Examination Of The...
+    slug: examination-of-the
+- name: Matt Buol
+  id: discogs:1551408
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Caligari
+    slug: caligari
+- name: Adam Jones
+  id: discogs:1551410
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Caligari
+    slug: caligari
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1551409-Saqqara

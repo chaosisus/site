@@ -1,0 +1,132 @@
+name: System 2600
+slug: system-2600
+aka:
+- System2600
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Gainesville
+region: Florida
+geo: null
+formed: 2000
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2000)'
+periods: null
+description: American emo-hardcore band from Gainesville, Florida.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2617065-System-2600
+photo:
+  url: https://i.discogs.com/qTmniEe1Ott0WomzStfx40X2DY0l4MsIYv9PrEgrq6U/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2MTcw/NjUtMTQ2MzI2MjUz/Mi0xOTI5LmpwZWc.jpeg
+  width: 450
+  height: 450
+  page: https://www.discogs.com/artist/2617065-System-2600
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2617065-System-2600
+releases:
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - City of Caterpillar
+  cover:
+    url: https://i.ytimg.com/vi/mzf4MZS-PrM/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=mzf4MZS-PrM
+    platform: youtube
+    embed:
+      type: youtube
+      video: mzf4MZS-PrM
+    tracks:
+    - title: System 2600 - Untitled
+      start: 0
+    - title: System 2600 - Untitled
+      start: 56
+    - title: City of Caterpillar - Untitled
+      start: 133
+    - title: City of Caterpillar - Untitled
+      start: 386
+  source: https://www.youtube.com/watch?v=mzf4MZS-PrM
+  with_links:
+  - name: City of Caterpillar
+    slug: city-of-caterpillar
+- title: Split Recording
+  type: split
+  year: 2000
+  with:
+  - Seventh Story
+  cover:
+    url: https://i.discogs.com/9eQfVdyFL1nNcCh3ryCzPxiMblvGjUOqSs1o_DBplC8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjM3/NzMtMTM5MzAyMjM1/Ni0zNDA0LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=mK7va8bThMM
+    platform: youtube
+    embed:
+      type: youtube
+      video: mK7va8bThMM
+    tracks:
+    - title: seventh story - in stepping up
+      start: 0
+    - title: seventh story - grouper
+      start: 140
+    - title: system 2600 bodies flying with a vengeance
+      start: 289
+  source: https://www.discogs.com/release/3923773-System-2600-Seventh-Story-Split-Recording
+  with_links:
+  - name: Seventh Story
+    slug: null
+live: []
+members:
+- name: Chad Darby
+  id: discogs:1271730
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Samiam
+    slug: null
+  - name: As Friends Rust
+    slug: null
+  - name: Averkiou
+    slug: null
+  - name: Young Livers
+    slug: null
+  - name: Hawks And Doves
+    slug: null
+  - name: Chris Wollard & The Ship Thieves
+    slug: null
+  - name: The Cold Ones
+    slug: null
+  - name: The Volume Four
+    slug: null
+  - name: Ways Away
+    slug: null
+- name: John McSwain
+  id: discogs:1311345
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Boredoms
+    slug: null
+  - name: Gators!
+    slug: null
+  - name: Kumité
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/System+2600
+- label: Discogs
+  url: https://www.discogs.com/artist/2617065-System-2600

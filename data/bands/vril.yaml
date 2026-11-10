@@ -1,0 +1,163 @@
+name: Vril
+slug: vril
+aka:
+- VRIL
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Yarrow (2017)'
+periods: null
+description: American emo-hardcore band from Los Angeles, California.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4464020-Vril-8
+photo:
+  url: https://i.discogs.com/lNvE-qidcibgdeyZnm-gwIVIESNdZojUAuLkACWFEJI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ0NjQw/MjAtMTUxODAwOTky/OS01NjMyLmpwZWc.jpeg
+  width: 600
+  height: 600
+  page: https://www.discogs.com/artist/4464020-Vril-8
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4464020-Vril-8
+releases:
+- title: No Traditions
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://i.discogs.com/Hw3DCLbLBqhzKLD65zXhpKrCC_0taZjMxsIcWHbplPE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjE4/NDA5LTE1MTIwOTI5/MDUtODMyMi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Ih_hLP4ahTE
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ih_hLP4ahTE
+    tracks:
+    - title: General Consensus
+      start: 0
+    - title: Sentimental Longing For The Past
+      start: 123
+    - title: Grawlixes
+      start: 205
+    - title: No Traditions
+      start: 318
+    - title: Dispirit
+      start: 379
+    - title: Sanpaku
+      start: 501
+  source: https://www.discogs.com/master/1310906-Vril-8-No-Traditions
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - All My Wishes Were Thrown Down A Well And Should Die There
+  cover:
+    url: https://f4.bcbits.com/img/a1155628926_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://allmywishes.bandcamp.com/album/split-w-vril
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2012987927
+  source: https://www.discogs.com/master/1427138-All-My-Wishes-Were-Thrown-Down-A-Well-And-Should-Die-There-Vril-8-Split
+  with_links:
+  - name: All My Wishes Were Thrown Down A Well And Should Die There
+    slug: all-my-wishes-were-thrown-down-a-well-and-should-die-there
+- title: Yarrow
+  type: split
+  year: 2017
+  with:
+  - Untold Want
+  - Ostraca
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a2166204202_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/yarrow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1209467098
+  source: https://www.discogs.com/release/11531966-Untold-Want-Ostraca-Vril-8-Coma-Regalia-Yarrow
+  with_links:
+  - name: Untold Want
+    slug: untold-want
+  - name: Ostraca
+    slug: ostraca
+  - name: Coma Regalia
+    slug: coma-regalia
+live: []
+members:
+- name: Dominick Larocca
+  id: discogs:5850536
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Letters To Catalonia
+    slug: letters-to-catalonia
+  - name: SeeYouSpaceCowboy
+    slug: null
+  - name: Nuvolascura
+    slug: nuvolascura
+  - name: Staining The Twilight Black
+    slug: null
+- name: Taylor Jewell
+  id: discogs:5850537
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Letters To Catalonia
+    slug: letters-to-catalonia
+  - name: Heritage Unit
+    slug: heritage-unit
+  - name: Elle
+    slug: elle
+  - name: Ghost Spirit
+    slug: ghost-spirit
+  - name: Nuvolascura
+    slug: nuvolascura
+- name: Zach Rosenblatt
+  id: discogs:5850539
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Erica Shultz
+  id: discogs:11765210
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Nuvolascura
+    slug: nuvolascura
+- name: Nico Filoseta
+  id: discogs:5850535
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4464020-Vril-8
+- label: Bandcamp
+  url: https://allmywishes.bandcamp.com/album/split-w-vril

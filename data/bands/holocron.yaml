@@ -1,0 +1,143 @@
+name: holocron
+slug: holocron
+aka:
+- Holocron
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: null
+region: null
+geo: null
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Celestial Sphere (1996)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/YcC8r4MT5MQwXO0GUZEJ076pu1ytx3h8IcryYUygLQc/rs:fit/g:sm/q:90/h:428/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyODE0/NjgtMTQxNDE3ODkx/MS01Njc5LmpwZWc.jpeg
+  width: 600
+  height: 428
+  page: https://www.discogs.com/artist/1281468-Holocron-2
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1281468-Holocron-2
+releases:
+- title: Celestial Sphere
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/B14nApYJgvNhAH7HqRVaPOD9jxbPw-nzscTFmTxu9QI/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODk5/MjItMTQxNDE3OTgz/Ni04OTYzLmpwZWc.jpeg
+    width: 596
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=6YTCOu8HieM
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6YTCOu8HieM
+    tracks:
+    - title: Times
+      start: 0
+    - title: Cop Comes Knockin’
+      start: 73
+    - title: E-Fix
+      start: 146
+    - title: Dear
+      start: 178
+  source: https://www.discogs.com/release/2589922-halakrõnǝ-Celestial-Sphere
+- title: Demo
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/EGZ1JSwWXQ79WsgxUb6G-B-hpZx66gjvHDC2AxRpRzE/rs:fit/g:sm/q:90/h:373/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzQ5/NDEwLTE3MjIyNjc2/MDYtMTAyNS5qcGVn.jpeg
+    width: 600
+    height: 373
+  listen: null
+  source: https://www.discogs.com/master/3555625-Holocron-2-Demo
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Reversal Of Man
+  cover:
+    url: https://f4.bcbits.com/img/a2646405909_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reversalofman.bandcamp.com/album/holocron-split-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3431472873
+  source: https://www.discogs.com/master/2698385-Holocron-2-Reversal-Of-Man-Holocron-Reversal-Of-Man
+  with_links:
+  - name: Reversal Of Man
+    slug: reversal-of-man
+live: []
+members:
+- name: Ryan Elinsky
+  id: discogs:1839354
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Mr. Nobody
+    slug: null
+  - name: Legion 666
+    slug: null
+  - name: Countdown To Oblivion
+    slug: null
+  - name: Our War
+    slug: null
+  - name: Blastcaps
+    slug: null
+  - name: Crimson Mire
+    slug: null
+  - name: Cold Blue Sky
+    slug: null
+  - name: Dogs
+    slug: null
+- name: Tyson Howard
+  id: discogs:2043878
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Happy Sockmen
+    slug: null
+- name: Peter Shaughnessy
+  id: discogs:2043880
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Happy Sockmen
+    slug: null
+- name: Ryan Woods
+  id: discogs:3900775
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Happy Sockmen
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1281468-Holocron-2
+- label: Bandcamp
+  url: https://reversalofman.bandcamp.com/album/holocron-split-lp

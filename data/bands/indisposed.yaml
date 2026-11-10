@@ -76,7 +76,7 @@ releases:
   type: split
   year: 2020
   with:
-  - 소나기
+  - Sonagi
   - Obroa-skai
   - Coma Regalia
   cover:
@@ -108,8 +108,8 @@ releases:
       start: 1205
   source: https://musicbrainz.org/release-group/e732d947-6888-452b-af59-f04cc203d78e
   with_links:
-  - name: 소나기
-    slug: null
+  - name: Sonagi
+    slug: sonagi
   - name: Obroa-skai
     slug: obroa-skai
   - name: Coma Regalia

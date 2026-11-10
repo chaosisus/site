@@ -119,8 +119,21 @@ live:
   embed:
     type: youtube
     video: -7O0vfkKn_I
-members: []
-connected: []
+members:
+- name: Francesco Venturini
+  id: person:frank-batien
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Batièn
+    slug: batien
+connected:
+- name: Batièn
+  slug: batien
+  via:
+  - Francesco Venturini
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Noverte

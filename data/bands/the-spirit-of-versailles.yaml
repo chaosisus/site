@@ -119,7 +119,7 @@ releases:
   source: https://musicbrainz.org/release-group/e187f8f4-b406-4c47-8f38-89f241d4d5bd
   with_links:
   - name: Saqqara
-    slug: null
+    slug: saqqara
 - title: Split
   type: split
   year: 2000
@@ -167,7 +167,7 @@ releases:
   source: https://initrecords.bandcamp.com/album/spirit-of-versailles-caligari-split
   with_links:
   - name: CALIGARI
-    slug: null
+    slug: caligari
 - title: The Spirit Of Versailles
   type: lp
   year: 2001

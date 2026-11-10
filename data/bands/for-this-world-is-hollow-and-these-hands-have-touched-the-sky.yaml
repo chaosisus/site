@@ -91,13 +91,17 @@ members:
     slug: null
   - name: Grim Harvest
     slug: null
+  - name: Cady
+    slug: cady
 - name: Tom Burkett
   id: discogs:11544701
   status: current
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Cady
+    slug: cady
 - name: Chris Whitman
   id: discogs:11578625
   status: current
@@ -112,7 +116,12 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: Cady
+  slug: cady
+  via:
+  - Loz Clark
+  - Tom Burkett
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/For+This+World+Is+Hollow+and+These+Hands+Have+Touched+the+Sky

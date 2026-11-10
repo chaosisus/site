@@ -1,0 +1,196 @@
+name: Flashbulb Memory
+slug: flashbulb-memory
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo: null
+formed: 2000
+formed_basis: source
+ended: 2001
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Tour Cat (2001)'
+periods: null
+description: American punk / hardcore band from Richmond, Virginia active in the early 2000s.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1466818-Flashbulb-Memory
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f3b2564d9071067ea9cf17e291d704ee.jpg
+  width: 485
+  height: 318
+  page: https://www.last.fm/music/Flashbulb+Memory/+images/f3b2564d9071067ea9cf17e291d704ee
+  credit: Last.fm
+  uploaded_at: '2017-07-03'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1466818-Flashbulb-Memory
+releases:
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - Joshua Fit For Battle
+  cover:
+    url: https://i.discogs.com/PD3wp8T4t5feDgOvQ2Wy2Hjqypzzwkavr6HdTU5YloM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTg3/MDctMTI1MjQxODUx/OS5qcGVn.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=cFPXtNVNOaM
+    platform: youtube
+    embed:
+      type: youtube
+      video: cFPXtNVNOaM
+    tracks:
+    - title: Flashbulb Memory – Not Some Phony Symphony
+      start: 0
+    - title: Flashbulb Memory – All Them Crazies
+      start: 210
+    - title: Flashbulb Memory – No Particular Reason
+      start: 369
+    - title: Flashbulb Memory – Live Like This
+      start: 518
+    - title: Flashbulb Memory – Raise Your Hand
+      start: 753
+    - title: Flashbulb Memory – Fist Throught The Looking Glass
+      start: 961
+    - title: Joshua Fit For Battle – Soldiers Of Psychological Warefare
+      start: 1154
+    - title: Joshua Fit For Battle – Dreams
+      start: 1341
+    - title: Joshua Fit For Battle – Sleepwalkers Guide
+      start: 1572
+    - title: Joshua Fit For Battle – Slowly Eating You From The Inside Out (Kind Of Like Cancer)
+      start: 1815
+    - title: Joshua Fit For Battle – Ode To Jack Kevorkian
+      start: 1948
+  source: https://www.discogs.com/master/177611-Joshua-Fit-For-Battle-Flashbulb-Memory-Joshua-Fit-For-Battle-Flashbulb-Memory
+  with_links:
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+- title: S/t
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/_qLsFwLGVoE/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=_qLsFwLGVoE,edkSfGO6eKo,5p__A9F5mRg,llh29vyxJxw,tFryZPidn1Y,z-Y1fLXsejE
+    platform: youtube
+    embed:
+      type: youtube
+      video: _qLsFwLGVoE
+      videos:
+      - _qLsFwLGVoE
+      - edkSfGO6eKo
+      - 5p__A9F5mRg
+      - llh29vyxJxw
+      - tFryZPidn1Y
+      - z-Y1fLXsejE
+    tracks:
+    - title: Not Some Phony Symphony
+      seconds: 218
+    - title: All Them Crazies
+      seconds: 161
+    - title: No Particular Reason
+      seconds: 151
+    - title: Live Like This
+      seconds: 237
+    - title: Raise Your Hand
+      seconds: 213
+    - title: Fist Through The Looking Glass
+      seconds: 196
+  source: https://www.discogs.com/release/11782095-Flashbulb-Memory-St
+- title: Tour Cat
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/SH8yhfmmU7Y/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=SH8yhfmmU7Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: SH8yhfmmU7Y
+  source: https://www.youtube.com/watch?v=SH8yhfmmU7Y
+live: []
+members:
+- name: Jay
+  id: discogs:2272206
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Target For Aggression
+    slug: null
+- name: Jeff Grant
+  id: discogs:2910852
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Good Clean Fun
+    slug: null
+  - name: Pink Razors
+    slug: null
+  - name: Stop It!!
+    slug: stop-it
+  - name: Food
+    slug: null
+  - name: Target For Aggression
+    slug: null
+  - name: Mike Adams At His Honest Weight
+    slug: null
+  - name: Full Sun
+    slug: null
+  - name: The Sands
+    slug: null
+- name: Branch Clarke
+  id: discogs:2910853
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Pink Razors
+    slug: null
+- name: Duncan Thompson Adams
+  id: discogs:4314678
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Target For Aggression
+    slug: null
+- name: Alexander Jefferson Grant
+  id: discogs:4314680
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Target For Aggression
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Flashbulb+Memory
+- label: Discogs
+  url: https://www.discogs.com/artist/1466818-Flashbulb-Memory

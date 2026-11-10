@@ -1,0 +1,48 @@
+name: somber
+slug: somber
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: New York
+region: null
+geo: null
+formed: 2023
+formed_basis: source
+ended: 2024
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2024
+  with:
+  - ennui
+  cover:
+    url: https://f4.bcbits.com/img/a0176180842_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ennui631.bandcamp.com/album/somber-ennui
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 319533227
+  source: https://ennui631.bandcamp.com/album/somber-ennui
+  with_links:
+  - name: ennui
+    slug: ennui
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ennui631.bandcamp.com/album/somber-ennui

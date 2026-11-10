@@ -1,0 +1,142 @@
+name: Scenes We Have Missed
+slug: scenes-we-have-missed
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: Turkey
+country_code: TR
+city: Izmir
+region: null
+geo: null
+formed: 2016
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Breaks (2020)'
+periods: null
+description: Scenes We Have Missed is a Turkish emotive melodic hardcore band from İzmir. Signed to Mevzu Records, the band have released 2 EP's & a single so far; starting with Broken but Blessed and Subculture in 2018 & followed by State of Dreaming in 2019.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Scenes+We+Have+Missed/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ce6ba867e2d57f11b7e86e5dd5ce0c20.jpg
+  width: 1280
+  height: 853
+  page: https://www.last.fm/music/Scenes+We+Have+Missed/+images/ce6ba867e2d57f11b7e86e5dd5ce0c20
+  credit: Last.fm
+  uploaded_at: '2019-04-04'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/6605585-Scenes-We-Have-Missed
+releases:
+- title: Broken But Blessed
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2742560930_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sceneswehavemissed.bandcamp.com/album/broken-but-blessed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2007360918
+  source: https://www.discogs.com/release/18861679-Scenes-We-Have-Missed-Broken-But-Blessed
+- title: State Of Dreaming
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0123877811_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sceneswehavemissed.bandcamp.com/album/state-of-dreaming
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3181500359
+  source: https://www.discogs.com/release/31432289-Scenes-We-Have-Missed-State-Of-Dreaming
+- title: The Breaks
+  type: split
+  year: 2020
+  with:
+  - Ria
+  - Piet Onthel
+  - Bastos
+  - Children of Boredom
+  cover:
+    url: https://f4.bcbits.com/img/a0879116003_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lesdisquesrabat-joie.bandcamp.com/album/rj033-the-breaks-5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1199942531
+  source: https://lesdisquesrabat-joie.bandcamp.com/album/rj033-the-breaks-5-way-split
+  with_links:
+  - name: Ria
+    slug: ria
+  - name: Piet Onthel
+    slug: piet-onthel
+  - name: Bastos
+    slug: bastos
+  - name: Children of Boredom
+    slug: null
+live: []
+members:
+- name: Berk Buyankara
+  id: discogs:9886894
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: No Relics
+    slug: null
+- name: Tan Basbakkal
+  id: discogs:10756225
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ongun Kirtag
+  id: discogs:10756237
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bengi Öztorun
+  id: discogs:10756240
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: One Against All
+    slug: null
+- name: Deniz Gökpınar
+  id: discogs:14938277
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Scenes+We+Have+Missed
+- label: Discogs
+  url: https://www.discogs.com/artist/6605585-Scenes-We-Have-Missed
+- label: Bandcamp
+  url: https://lesdisquesrabat-joie.bandcamp.com/album/rj033-the-breaks-5-way-split
