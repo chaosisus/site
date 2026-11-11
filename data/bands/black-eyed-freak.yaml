@@ -15,8 +15,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: black eyed freak is Lionel Mollo’s solo project from Elda, Alicante, Spain. It blends screamo and post-hardcore with shoegaze, blackgaze and emoviolence. All tracks are recorded and mixed on a phone.
+description_source:
+  label: Submitted correction
+  url: null
 photo:
   url: https://lh3.googleusercontent.com/d/1muhGFvZ_4g82m4edQv--jWS-912mzjU3=w1600
   width: 1600
@@ -44,6 +46,22 @@ releases:
       type: bandcamp
       album: 2179033949
   source: https://blackeyedfreak.bandcamp.com/album/the-autumn-stars-are-beginning-to-cry
+- title: ángel de mi niñez
+  type: ep
+  year: 2026
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a1005099740_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blackeyedfreak.bandcamp.com/album/ngel-de-mi-ni-ez
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4209740747
+  source: https://blackeyedfreak.bandcamp.com/album/ngel-de-mi-ni-ez
 live: []
 members:
 - name: Lionel Mollo

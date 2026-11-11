@@ -27,11 +27,12 @@ description_source:
   label: Discogs
   url: https://www.discogs.com/artist/1176340-Song-Of-Zarathustra
 photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e4833adb367e4f4490cea2187677b29e.jpg
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3ae81092117247bda6e64fc8f7e9d602.jpg
   width: 421
-  height: 628
-  page: https://www.last.fm/music/Song+of+Zarathustra/+images/e4833adb367e4f4490cea2187677b29e
+  height: 622
+  page: https://www.last.fm/music/Song+of+Zarathustra/+images/3ae81092117247bda6e64fc8f7e9d602
   credit: Last.fm
+  uploaded_at: '2010-03-05'
 links:
 - label: discogs
   url: https://www.discogs.com/artist/1176340-Song-Of-Zarathustra
@@ -71,7 +72,21 @@ releases:
     url: https://i.discogs.com/3aT5h99fv59taMwBAgUbsJGQ4jhEtrOMiyiXyftmpG0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTEy/NDctMTMwODY0NjIy/NS5qcGVn.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=k3e7qigYhBo
+    platform: youtube
+    embed:
+      type: youtube
+      video: k3e7qigYhBo
+    tracks:
+    - title: Song Of Zarathustra - Recommend For Digestion
+      start: 0
+    - title: Song Of Zarathustra - Black And Blue Award
+      start: 108
+    - title: Johnny Angel - Merckx
+      start: 284
+    - title: Johnny Angel - Yearbook
+      start: 390
   source: https://www.discogs.com/release/1911247-Song-Of-Zarathustra-Johnny-Angel-3-Song-Of-Zarathustra-Johnny-Angel
   with_links:
   - name: Johnny Angel
@@ -234,15 +249,15 @@ members:
   - percussion
   years: 2000–2003
   also:
+  - name: The Infinity Dive
+    slug: the-infinity-dive
   - name: The Khayembii Communiqué
     slug: the-khayembii-communique
-  - name: The Infinity Dive
-    slug: null
+  - name: (Nineteen) Nineteen
+    slug: nineteen-nineteen
   - name: Bravo Team
     slug: null
   - name: The Book Of Right On
-    slug: null
-  - name: (Nineteen) Nineteen
     slug: null
 - name: Trever McInnis
   id: discogs:1176351
@@ -343,6 +358,14 @@ connected:
   via:
   - Mark Jorgensen
   - Mark Shaw
+- name: (Nineteen) Nineteen
+  slug: nineteen-nineteen
+  via:
+  - Mark Jorgensen
+- name: The Infinity Dive
+  slug: the-infinity-dive
+  via:
+  - Mark Jorgensen
 - name: Vi som älskade varandra så mycket
   slug: vi-som-alskade-varandra-sa-mycket
   via:

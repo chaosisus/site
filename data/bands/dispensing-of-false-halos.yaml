@@ -31,13 +31,30 @@ photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a34898b9253ab5c7caca59b9248efb76.jpg
   width: 718
   height: 459
-  page: https://www.last.fm/music/Dispensing+of+False+Halos
+  page: https://www.last.fm/music/Dispensing+of+False+Halos/+images/a34898b9253ab5c7caca59b9248efb76
   credit: Last.fm
+  uploaded_at: '2024-07-10'
 links:
 - label: discogs
   url: https://www.discogs.com/artist/1987285-Dispensing-Of-False-Halos
 releases:
 - title: Dispensing Of False Halos
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/fNDX0sEci_k/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=fNDX0sEci_k
+    platform: youtube
+    embed:
+      type: youtube
+      video: fNDX0sEci_k
+  source: https://www.youtube.com/watch?v=fNDX0sEci_k
+  with_links: []
+- title: '...Whatifiwaserased...Theworldwithoutme...'
   type: ep
   year: 2003
   with: []
@@ -97,12 +114,15 @@ releases:
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3943784713_10.jpg
+    width: 1200
+    height: 1200
   listen:
     url: https://initrecords.bandcamp.com/album/growing-up-giving-in
     platform: bandcamp
     embed:
       type: bandcamp
       album: 690362677
+      track: 3085259465
   source: https://initrecords.bandcamp.com/album/growing-up-giving-in
   with_links: []
 live:

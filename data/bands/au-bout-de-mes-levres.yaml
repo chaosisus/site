@@ -95,8 +95,7 @@ releases:
   year: 2020
   with:
   - Pique
-  - A Paramount
-  - A Love Supreme
+  - A Paramount, A Love Supreme
   - Wild Heart
   cover:
     url: https://f4.bcbits.com/img/a2910485666_10.jpg
@@ -113,22 +112,23 @@ releases:
   with_links:
   - name: Pique
     slug: pique
-  - name: A Paramount
-    slug: null
-  - name: A Love Supreme
-    slug: null
+  - name: A Paramount, A Love Supreme
+    slug: a-paramount-a-love-supreme
   - name: Wild Heart
     slug: wild-heart
 - title: Partir, le départ (I, II)
   type: ep
   year: 2020
   with: []
-  cover:
-    url: https://i.discogs.com/5EKo46zlUhyk5rB5pgl_Jb4ebzy_M4cAVVVla_lq7zY/rs:fit/g:sm/q:90/h:405/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTcx/Mjg0LTE2ODg0MTQ3/OTEtOTQ3NC5qcGVn.jpeg
-    width: 600
-    height: 405
-  listen: null
-  source: https://www.discogs.com/release/27571284-Au-bout-de-mes-lèvres-Partir-le-départ-I-II
+  cover: null
+  listen:
+    url: https://auboutdemeslevres.bandcamp.com/album/partir-le-d-part
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4071324142
+      track: 731321129
+  source: https://www.youtube.com/watch?v=xecdfnDxuFc
   with_links: []
 - title: Malgré la nuit
   type: ep
@@ -167,7 +167,7 @@ releases:
 live: []
 members:
 - name: Gabriel Wagner
-  id: discogs:2604986
+  id: null
   status: current
   roles:
   - drums
@@ -175,14 +175,14 @@ members:
   years: null
   also: []
 - name: Gabrielle Poirier
-  id: discogs:4805239
+  id: null
   status: current
   roles:
   - bass
   years: null
   also: []
 - name: Olivier Asselin
-  id: discogs:1019497
+  id: null
   status: current
   roles:
   - guitar
