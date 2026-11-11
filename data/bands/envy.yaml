@@ -159,6 +159,19 @@ releases:
     embed:
       type: youtube
       video: E9mIplIk1F8
+    tracks:
+    - title: Testimony To The Existence
+      start: 0
+    - title: Angel's Curse
+      start: 100
+    - title: Grey Wind
+      start: 273
+    - title: Echo Regenerates
+      start: 532
+    - title: Leaden Wings
+      start: 697
+    - title: Limitation
+      start: 881
   source: https://musicbrainz.org/release-group/c6c9e0db-983a-3dc5-b65e-a19303474e81
   with_links: []
 - title: Split
@@ -308,6 +321,13 @@ releases:
     embed:
       type: youtube
       video: xjKv9X3tMRY
+    tracks:
+    - title: A Far-Off Reason
+      start: 997
+    - title: Signal
+      start: 1361
+    - title: An Adventure Of Silence And Purpose
+      start: 1497
   source: https://musicbrainz.org/release-group/80849210-8af9-36cb-8729-3855ccb06f35
   with_links:
   - name: Yaphet Kotto

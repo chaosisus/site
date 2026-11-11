@@ -45,6 +45,21 @@ releases:
     embed:
       type: youtube
       video: eBP_iAyycDo
+    tracks:
+    - title: Like The City
+      start: 0
+    - title: Hooker With A Heart Of Gold
+      start: 186
+    - title: Dead I Will Not Be Forgotten
+      start: 326
+    - title: After Herbie Died
+      start: 451
+    - title: Chapters Coming Forth By Day
+      start: 592
+    - title: Where He Goes
+      start: 739
+    - title: Cacophany
+      start: 1007
   source: https://musicbrainz.org/release-group/03593efa-2fbb-41e3-b77b-663b913d6bfe
   with_links: []
 live: []

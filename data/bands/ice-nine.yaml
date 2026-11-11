@@ -86,6 +86,13 @@ releases:
     embed:
       type: youtube
       video: AQ-j4_7qlVE
+    tracks:
+    - title: Tumbleweed
+      start: 0
+    - title: One Would Think
+      start: 121
+    - title: Decreed
+      start: 255
   source: https://www.youtube.com/watch?v=AQ-j4_7qlVE
   with_links:
   - name: Charles Bronson

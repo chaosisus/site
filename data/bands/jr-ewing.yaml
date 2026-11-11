@@ -109,6 +109,23 @@ releases:
     embed:
       type: youtube
       video: yFNPOSXdfCE
+    tracks:
+    - title: Everyone Else
+      start: 0
+    - title: The Switch
+      start: 385
+    - title: Skills VS Technicians
+      start: 508
+    - title: 'The Term: In Connection'
+      start: 581
+    - title: Graduation Day
+      start: 668
+    - title: Render
+      start: 779
+    - title: Stars Over Night
+      start: 961
+    - title: Calling in Dead
+      start: 1128
   source: https://musicbrainz.org/release-group/2dc14fb2-f971-3f96-ae8b-94b91de2750a
   with_links: []
 - title: Laughing With Daggers
