@@ -1,0 +1,63 @@
+name: Plastic Flowers
+slug: plastic-flowers
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Kosovo
+country_code: XK
+city: Pristina
+region: null
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo from Pristina, Kosovo.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Plastic+Flowers/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://plasticfl0wers.bandcamp.com
+releases:
+- title: what once tormented me, now is a lasting scar.
+  type: single
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4177884516_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://plasticfl0wers.bandcamp.com/track/what-once-tormented-me-now-is-a-lasting-scar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 1156982541
+  source: https://plasticfl0wers.bandcamp.com/track/what-once-tormented-me-now-is-a-lasting-scar
+live: []
+members:
+- name: Rion G
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nart M
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://plasticfl0wers.bandcamp.com

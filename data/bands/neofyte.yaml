@@ -1,0 +1,122 @@
+name: neofyte
+slug: neofyte
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Little Rock
+region: Arkansas
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2026
+  - null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0047816469_10.jpg
+  width: 1200
+  height: 1144
+  page: https://neofyte.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://neofyte.bandcamp.com
+releases:
+- title: static
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4132150265_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://neofyte.bandcamp.com/album/static-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 739335032
+  source: https://neofyte.bandcamp.com/album/static-ep
+live: []
+members:
+- name: Natalie Wright
+  id: discogs:17370790
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Beef
+    slug: null
+  - name: South Of Empty
+    slug: null
+  - name: How To Raise Wolves
+    slug: null
+  - name: Audacity
+    slug: null
+  - name: Parallax
+    slug: null
+  - name: .Horse Funeral.
+    slug: horse-funeral
+  - name: Yessirs
+    slug: null
+- name: Ani Jane
+  id: discogs:17828151
+  status: current
+  roles:
+  - vocals
+  - synthesizer
+  years: null
+  also:
+  - name: Skeleton Meat Phantasy Library
+    slug: null
+  - name: Deathwarp
+    slug: null
+- name: Luna Dickerson
+  id: discogs:18458682
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Beef
+    slug: null
+  - name: Gods Favorite Lesbian
+    slug: null
+- name: Nate Huffmaster
+  id: discogs:18458685
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: South Of Empty
+    slug: null
+- name: June Malek
+  id: discogs:18458688
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: How To Raise Wolves
+    slug: null
+  - name: Yessirs
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/NeoFyte
+- label: Discogs
+  url: https://www.discogs.com/artist/18458679-Neofyte
+- label: Bandcamp
+  url: https://neofyte.bandcamp.com

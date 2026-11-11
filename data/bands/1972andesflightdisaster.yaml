@@ -71,6 +71,22 @@ releases:
   with_links:
   - name: All My Wishes Were Thrown Down a Well and Should Die There
     slug: all-my-wishes-were-thrown-down-a-well-and-should-die-there
+- title: Discography
+  type: comp
+  year: 2025
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a4040081320_10.jpg
+    width: 937
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/discography-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3897596347
+  source: https://oliverglennrecords.bandcamp.com/album/discography-2
 live: []
 members:
 - name: Adryan Mardesich

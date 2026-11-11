@@ -1,0 +1,89 @@
+name: Body Nest
+slug: body-nest
+aka:
+- body nest
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Toronto
+region: Ontario
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: demo (2026)'
+periods: null
+description: Body Nest is a screamo/emoviolence band from Toronto, Ontario. Their demo was released on March 1st, 2026.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Body+Nest/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://bodynest.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0514381334_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bodynest.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 262524770
+  source: https://bodynest.bandcamp.com/album/demo
+live: []
+members:
+- name: Willa
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Justin
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Clara
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gonz
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Body+Nest
+- label: Discogs
+  url: https://www.discogs.com/artist/17678352-Body-Nest
+- label: Bandcamp
+  url: https://bodynest.bandcamp.com

@@ -1,0 +1,67 @@
+name: Viscacha
+slug: viscacha
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Milwaukee
+region: Wisconsin
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: winter demo (2026)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0042773863_10.jpg
+  width: 1200
+  height: 781
+  page: https://viscacha.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://viscacha.bandcamp.com
+releases:
+- title: winter demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1366078382_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://viscacha.bandcamp.com/album/winter-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4022222976
+  source: https://viscacha.bandcamp.com/album/winter-demo
+live: []
+members:
+- name: Bethany Flanders
+  id: mb:b9d9fcfb-6bcb-4004-be59-a81472027a6c
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: iwishyoucameback
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d5309fdb-8c6f-4023-b24b-5a54b0dfa943
+- label: Last.fm
+  url: https://www.last.fm/music/Viscacha
+- label: Discogs
+  url: https://www.discogs.com/artist/18286608-Viscacha
+- label: Bandcamp
+  url: https://viscacha.bandcamp.com

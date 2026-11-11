@@ -1,0 +1,87 @@
+name: Alan Turing
+slug: alan-turing
+aka: []
+genres:
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Savannah
+region: Georgia
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: 202315 1315185 191514719 (2026)'
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://alanturing.bandcamp.com
+releases:
+- title: We Live Through What We Leave Behind
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2040237476_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alanturing.bandcamp.com/album/we-live-through-what-we-leave-behind
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3545183458
+  source: https://alanturing.bandcamp.com/album/we-live-through-what-we-leave-behind
+- title: 202315 1315185 191514719
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/fziYFAbSePI/maxresdefault.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_laec5Mi-JgPw_o62AePgZ28ivoJusuQNo
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_laec5Mi-JgPw_o62AePgZ28ivoJusuQNo
+    tracks:
+    - title: The Halting Problem
+      seconds: 136
+    - title: Thesis / Antithesis / synthesis
+      seconds: 130
+    - title: Metaphysical (Remastered)
+      seconds: 157
+    - title: Holy War In A Circuit Board (Remastered)
+      seconds: 110
+    - title: Immortality Through The Butterfly Effect (Remastered)
+      seconds: 68
+    - title: Terrestrial Hell (Remastered)
+      seconds: 65
+  source: https://www.youtube.com/playlist?list=OLAK5uy_laec5Mi-JgPw_o62AePgZ28ivoJusuQNo
+live: []
+members:
+- name: Tyler P
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: XjasperX
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://alanturing.bandcamp.com

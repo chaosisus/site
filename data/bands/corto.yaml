@@ -1,0 +1,67 @@
+name: Corto
+slug: corto
+aka:
+- corto
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: New Orleans
+region: Louisiana
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0044474515_10.jpg
+  width: 1192
+  height: 1200
+  page: https://corto.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://corto.bandcamp.com
+releases:
+- title: three song demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0418464309_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://corto.bandcamp.com/album/three-song-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2336983094
+  source: https://corto.bandcamp.com/album/three-song-demo
+live: []
+members:
+- name: Rodrigo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Isaiah
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://corto.bandcamp.com

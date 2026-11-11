@@ -30,6 +30,22 @@ links:
 - label: bandcamp
   url: https://16horasmuerto.bandcamp.com
 releases:
+- title: 4 DEMOS CULEROS
+  type: ep
+  year: 2024
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a1202946168_10.jpg
+    width: 1187
+    height: 1200
+  listen:
+    url: https://16horasmuerto.bandcamp.com/album/4-demos-culeros
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3524084144
+  source: https://16horasmuerto.bandcamp.com/album/4-demos-culeros
 - title: 16HORASMUERTO
   type: ep
   year: 2025
@@ -47,6 +63,38 @@ releases:
       track: 2980420730
   source: https://quasimodorecordsmex.bandcamp.com/album/16horasmuerto-ep
   with_links: []
+- title: Besame Hannoi Hannah
+  type: ep
+  year: 2025
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a0797249786_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://16horasmuerto.bandcamp.com/track/besame-hannoi-hannah
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 3888349946
+  source: https://16horasmuerto.bandcamp.com/track/besame-hannoi-hannah
+- title: SOLO SEGUNDAS TOMAS
+  type: ep
+  year: 2025
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a2799007559_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://16horasmuerto.bandcamp.com/album/solo-segundas-tomas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4216792935
+  source: https://16horasmuerto.bandcamp.com/album/solo-segundas-tomas
 live: []
 members:
 - name: Guillermo Quiñones

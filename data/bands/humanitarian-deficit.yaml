@@ -1,0 +1,98 @@
+name: Humanitarian Deficit
+slug: humanitarian-deficit
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo: null
+formed: 2022
+formed_basis: source
+ended: 2024
+status: inactive
+status_basis: source
+periods:
+- - 2022
+  - 2023
+description: Humanitarian Deficit was a Screamo band from Richmond, VA. Azeem from In Wolves Clothing would end up becoming the bands new vocalist and would play his first show with the band on March 10th, 2023. The band would release one split with band geronimostilton featuring Azeem on vocals in 2024 before ending up calling it quits the same year.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Humanitarian+Deficit/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0031746782_10.jpg
+  width: 1000
+  height: 1000
+  page: https://humanitariandeficit.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://humanitariandeficit.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2618985252_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://humanitariandeficit.bandcamp.com/track/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 3564737296
+  source: https://humanitariandeficit.bandcamp.com/track/demo-2
+- title: Split
+  type: split
+  year: 2023
+  with:
+  - Transgression
+  cover:
+    url: https://f4.bcbits.com/img/a3252256730_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/humanitarian-deficit-x-transgression-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1046551737
+  source: https://bsdj.bandcamp.com/album/humanitarian-deficit-x-transgression-split
+  with_links:
+  - name: Transgression
+    slug: null
+live: []
+members:
+- name: Ian
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Loki
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Charlie
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Humanitarian+Deficit
+- label: Bandcamp
+  url: https://humanitariandeficit.bandcamp.com

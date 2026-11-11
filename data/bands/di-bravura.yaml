@@ -1,0 +1,87 @@
+name: Di Bravura
+slug: di-bravura
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Sacramento
+region: California
+geo: null
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2011)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0000029318_10.jpg
+  width: 720
+  height: 480
+  page: https://dibravura.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://dibravura.bandcamp.com
+releases:
+- title: demotwothousandwhatever. v.2
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2279475108_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dibravura.bandcamp.com/album/demotwothousandwhatever-v-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4126021642
+  source: https://dibravura.bandcamp.com/album/demotwothousandwhatever-v-2
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Mane Horse
+  cover:
+    url: https://f4.bcbits.com/img/a4063443651_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dibravura.bandcamp.com/album/di-bravura-mane-horse-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2779276688
+  source: https://dibravura.bandcamp.com/album/di-bravura-mane-horse-split
+  with_links:
+  - name: Mane Horse
+    slug: null
+- title: KDVS Session Demos
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3901264955_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dibravura.bandcamp.com/album/kdvs-session-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 335230622
+  source: https://dibravura.bandcamp.com/album/kdvs-session-demos
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Di+Bravura
+- label: Bandcamp
+  url: https://dibravura.bandcamp.com

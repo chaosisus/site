@@ -1,0 +1,143 @@
+name: Malevich
+slug: malevich
+aka:
+- MALEVICH
+genres:
+- screamo
+tags:
+- sludge
+- grind
+- blackened
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo: null
+formed: 2016
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8a3335795f1583713bc23f3e461798e1.jpg
+  width: 1440
+  height: 960
+  page: https://www.last.fm/music/Malevich/+images/8a3335795f1583713bc23f3e461798e1
+  credit: Last.fm
+  uploaded_at: '2020-12-08'
+links:
+- label: bandcamp
+  url: https://malevichatlanta.bandcamp.com
+releases:
+- title: Only the Flies
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1907017866_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malevichatlanta.bandcamp.com/album/only-the-flies
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4099140041
+  source: https://malevichatlanta.bandcamp.com/album/only-the-flies
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Iron Gag
+  cover:
+    url: https://f4.bcbits.com/img/a2695811387_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malevichatlanta.bandcamp.com/album/malevich-iron-gag-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 547885825
+  source: https://malevichatlanta.bandcamp.com/album/malevich-iron-gag-split
+  with_links:
+  - name: Iron Gag
+    slug: null
+- title: Our Hollow
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2271825095_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/our-hollow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3343341386
+  source: https://zegemabeachrecords.bandcamp.com/album/our-hollow
+- title: 'Meditations In Affinity: Understanding'
+  type: split
+  year: 2022
+  with:
+  - R. Josef
+  - Heel Turn
+  - Wanderer
+  cover:
+    url: https://i.discogs.com/ZDJXK-vToS_Q4FOIjFXsX4UAicANtrWizvnvJoAtaLo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDA0/NzAyLTE2NjIyMzEx/NTMtODYxOC5wbmc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/master/2771624-Malevich-R-Josef-Heel-Turn-Wanderer-10-Meditations-In-Affinity-Understanding
+  with_links:
+  - name: R. Josef
+    slug: null
+  - name: Heel Turn
+    slug: null
+  - name: Wanderer
+    slug: null
+- title: Trembling and Dowsed
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2862898075_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malevichatlanta.bandcamp.com/album/trembling-and-dowsed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3209554087
+  source: https://malevichatlanta.bandcamp.com/album/trembling-and-dowsed
+- title: Under a Gilded Sun
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1500133093_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://malevichatlanta.bandcamp.com/album/under-a-gilded-sun
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3929532277
+  source: https://malevichatlanta.bandcamp.com/album/under-a-gilded-sun
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Malevich
+- label: Discogs
+  url: https://www.discogs.com/artist/941332-Malevich
+- label: Bandcamp
+  url: https://malevichatlanta.bandcamp.com

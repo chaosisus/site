@@ -1,0 +1,76 @@
+name: Hmara
+slug: hmara
+aka: []
+genres:
+- emo-crust
+tags: []
+country: Israel
+country_code: IL
+city: Haifa
+region: null
+geo: null
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0040589111_10.jpg
+  width: 640
+  height: 640
+  page: https://hmarapunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hmarapunx.bandcamp.com
+releases:
+- title: live demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4076930442_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hmarapunx.bandcamp.com/album/live-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1234180001
+  source: https://hmarapunx.bandcamp.com/album/live-demo
+live: []
+members:
+- name: Matvei
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Stefan
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Sonya
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Oleksandr
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/HMARA
+- label: Bandcamp
+  url: https://hmarapunx.bandcamp.com
