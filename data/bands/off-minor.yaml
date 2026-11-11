@@ -173,7 +173,12 @@ releases:
     url: https://coverartarchive.org/release/aff9a97e-0ed2-41d7-9e8e-b18ea895a835/40500756623-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=wNkzCoImg4E
+    platform: youtube
+    embed:
+      type: youtube
+      video: wNkzCoImg4E
   source: https://www.discogs.com/master/1122814-Off-Minor-My-Disco-Some-Clown-Troubled-Receiver
   with_links:
   - name: My Disco
@@ -193,6 +198,17 @@ releases:
     embed:
       type: youtube
       video: s9XvOmq6I78
+    tracks:
+    - title: Some Clown
+      start: 0
+    - title: Abbatoir
+      start: 176
+    - title: Everything Explicit
+      start: 260
+    - title: 体脂肪と戦う
+      start: 624
+    - title: 脳死が俺の側に
+      start: 944
   source: https://musicbrainz.org/release-group/acdc60fd-9213-4c5c-9531-941aaeea8def
   with_links:
   - name: killie
