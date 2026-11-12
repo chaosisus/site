@@ -119,21 +119,12 @@ releases:
     width: 1280
     height: 720
   listen:
-    url: https://www.youtube.com/watch?v=SH8yhfmmU7Y
-    platform: youtube
+    url: https://flashbulbmemory.bandcamp.com/album/tour-cat
+    platform: bandcamp
     embed:
-      type: youtube
-      video: SH8yhfmmU7Y
-    tracks:
-    - title: money clip
-      start: 0
-    - title: lazilywelay
-      start: 272
-    - title: heres that word again
-      start: 475
-    - title: untitled (coda)
-      start: 645
-  source: https://www.youtube.com/watch?v=SH8yhfmmU7Y
+      type: bandcamp
+      album: 1080646610
+  source: https://flashbulbmemory.bandcamp.com/album/tour-cat
 live: []
 members:
 - name: Jay

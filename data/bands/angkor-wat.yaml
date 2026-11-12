@@ -93,6 +93,11 @@ releases:
     embed:
       type: youtube
       video: SMapEc1tkuA
+    tracks:
+    - title: Tragedia
+      start: 0
+    - title: Nueve
+      start: 140
   source: https://musicbrainz.org/release-group/01552868-fdc1-4395-a1cb-3f45d862700d
   with_links:
   - name: Día Gris

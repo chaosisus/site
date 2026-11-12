@@ -71,6 +71,19 @@ releases:
     embed:
       type: youtube
       video: -oiKBcURFyU
+    tracks:
+    - title: Und Wieder
+      start: 0
+    - title: Aleska
+      start: 447
+    - title: Recherche
+      start: 723
+    - title: Echoes
+      start: 873
+    - title: Grobes Rund
+      start: 1203
+    - title: Schmelzpunkt
+      start: 1759
   source: https://www.discogs.com/master/337940-June-Paik-June-Paik
   with_links: []
 - title: Split
@@ -125,6 +138,15 @@ releases:
     embed:
       type: youtube
       video: YbGH7zx5VOU
+    tracks:
+    - title: Elmsfeuer
+      start: 0
+    - title: Traufe
+      start: 451
+    - title: Mit Abstand
+      start: 687
+    - title: Auswurf
+      start: 924
   source: https://www.discogs.com/master/875125-June-Paik-June-Paik
   with_links: []
 live:

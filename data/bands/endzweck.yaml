@@ -240,6 +240,25 @@ releases:
     embed:
       type: youtube
       video: RCUFEOavPBI
+    tracks:
+    - title: Take Back
+      start: 0
+    - title: Chain Of Creativity
+      start: 132
+    - title: You And I
+      start: 229
+    - title: Haves
+      start: 377
+    - title: Purity
+      start: 542
+    - title: After Image
+      start: 658
+    - title: Again
+      start: 756
+    - title: For Now
+      start: 895
+    - title: The Naked And The Dead
+      start: 1044
   source: https://musicbrainz.org/release-group/61387341-f351-4d7b-866d-d796b7763fdb
 - title: Split
   type: split

@@ -142,6 +142,13 @@ releases:
     embed:
       type: youtube
       video: RdBdtobnpYc
+    tracks:
+    - title: Laughing With Daggers
+      start: 0
+    - title: When You're Gone
+      start: 165
+    - title: What's Left Is Right
+      start: 278
   source: https://musicbrainz.org/release-group/66daccfc-d94c-373b-99fb-a3b47bc4ee68
   with_links: []
 - title: Ride Paranoia

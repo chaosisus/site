@@ -126,6 +126,13 @@ releases:
     embed:
       type: youtube
       video: FkI2plIQsCE
+    tracks:
+    - title: Paper Tiger
+      start: 0
+    - title: Asking For Directions
+      start: 104
+    - title: Song For Broken Trains
+      start: 244
   source: https://www.discogs.com/master/3255400-My-Lai-2-My-Lai
   with_links: []
 live: []

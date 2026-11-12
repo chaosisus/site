@@ -81,6 +81,17 @@ releases:
     embed:
       type: youtube
       video: AavzDzFd3xA
+    tracks:
+    - title: Il Nous Reste Les Caillasses
+      start: 0
+    - title: La Perte
+      start: 240
+    - title: La Poussière Et La Cendre
+      start: 457
+    - title: L'air Du Temps
+      start: 696
+    - title: Ultramort
+      start: 904
   source: https://musicbrainz.org/release-group/fb4c845a-a743-32a5-aff2-f257b10efad2
   with_links: []
 - title: Pleine de grâce
@@ -97,6 +108,13 @@ releases:
     embed:
       type: youtube
       video: srENYG_ZXbI
+    tracks:
+    - title: Pleine de grâce
+      start: 0
+    - title: Écarté du lucre
+      start: 189
+    - title: La Malade Macquerelle
+      start: 384
   source: https://musicbrainz.org/release-group/fdd29247-e369-3bcb-9b68-6618ff86f3ec
   with_links: []
 - title: Amanda Woodward / 1905
@@ -132,6 +150,23 @@ releases:
     embed:
       type: youtube
       video: 2y8hB_fcUeA
+    tracks:
+    - title: La Décadence De La Décadence
+      start: 0
+    - title: Binaire Et Lisible
+      start: 212
+    - title: '"On" Est Un Con'
+      start: 447
+    - title: Le Temps Du Deuil
+      start: 690
+    - title: Sous Le Feu Nourri
+      start: 1005
+    - title: Dans Le Cas Où Les Flammes
+      start: 1159
+    - title: Mise À Sac
+      start: 1409
+    - title: Massacre À La Poinçonneuse
+      start: 1701
   source: https://musicbrainz.org/release-group/96ced055-1fe3-3537-a161-d819003d617b
   with_links: []
 - title: Meurt la soif

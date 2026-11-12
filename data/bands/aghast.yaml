@@ -191,6 +191,9 @@ releases:
     embed:
       type: youtube
       video: ezM1pQvZgW8
+    tracks:
+    - title: rot
+      start: 0
   source: https://musicbrainz.org/release-group/c669a392-c58e-41e7-b9ca-1f149d4300b8
   with_links:
   - name: akoge

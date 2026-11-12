@@ -76,6 +76,17 @@ releases:
     embed:
       type: youtube
       video: C38zd3j2_Dw
+    tracks:
+    - title: Le chevalier de la Barre
+      start: 0
+    - title: Withering of the Sun
+      start: 68
+    - title: Self-Motivation for Life
+      start: 129
+    - title: All Your Wishes Are Leading to One
+      start: 260
+    - title: They Come
+      start: 325
   source: https://musicbrainz.org/release-group/0e4daa30-a6a2-4259-90e9-5ecec77a6fb6
   with_links: []
 live: []
