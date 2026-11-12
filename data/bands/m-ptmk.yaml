@@ -1,0 +1,63 @@
+name: MπΤΜΚ (ΜPTMK)
+slug: m-ptmk
+aka:
+- MπΤΜΚ
+- ΜPTMK
+- MPTMK
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo/emoviolence solo project of Alex M from soastasphrenas, based in Berlin.
+description_source:
+  label: Form submission
+photo: null
+links: []
+releases:
+- title: karma? no, i think it was a bullet
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3605204799_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://phrenokomion.bandcamp.com/album/karma-no-i-think-it-was-a-bullet
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2336788409
+  source: https://phrenokomion.bandcamp.com/album/karma-no-i-think-it-was-a-bullet
+  with_links: []
+live: []
+members:
+- name: Alex M
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: soastasphrenas
+    slug: soastasphrenas
+connected:
+- name: soastasphrenas
+  slug: soastasphrenas
+  via:
+  - Alex M
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/M%CF%80%CE%A4%CE%9C%CE%9A

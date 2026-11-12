@@ -19,7 +19,7 @@ ended: null
 status: inactive
 status_basis: source
 periods: null
-description: 'Book of Dead Names were a band formed in Minneapolis in the Spring of 1999. Within months they had recorded a seven song demo which eventually became a split 7" w/ Remingtin: West Fucking Triad (Blood Of The Young Records) as well as a 5" split w/ Jerome''s Dream (Witching Hour Records). The releases were followed by a US tour which featured shows alongside the likes of The Locust, Reversal Of Man, Combatwoundedveteran and Bread and Circuits.'
+description: 'Book of Dead Names were a band formed in Minneapolis in the Spring of 1999. Within months they had recorded a seven song demo which eventually became a split 7" w/Remingtin: West Fucking Triad (Blood Of The Young Records) as well as a 5" split w/Jerome''s Dream (Witching Hour Records). The releases were followed by a US tour which featured shows alongside the likes of The Locust, Reversal Of Man, Combatwoundedveteran and Bread and Circuits.'
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/Book+of+Dead+Names/+wiki
@@ -27,8 +27,9 @@ photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5f88638da0f04387bdc92bd5272da652.jpg
   width: 887
   height: 575
-  page: https://www.last.fm/music/Book+of+Dead+Names
+  page: https://www.last.fm/music/Book+of+Dead+Names/+images/5f88638da0f04387bdc92bd5272da652
   credit: Last.fm
+  uploaded_at: '2013-06-24'
 links:
 - label: discogs
   url: https://www.discogs.com/artist/929296-The-Book-Of-Dead-Names
@@ -52,6 +53,22 @@ releases:
   with_links:
   - name: Jeromes Dream
     slug: jeromes-dream
+- title: Live
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/TUGcM4dtD_k/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=TUGcM4dtD_k
+    platform: youtube
+    embed:
+      type: youtube
+      video: TUGcM4dtD_k
+  source: https://www.youtube.com/watch?v=TUGcM4dtD_k
+  with_links: []
 - title: West Fucking Triad
   type: split
   year: 1999
@@ -228,7 +245,7 @@ members:
   years: null
   also:
   - name: The Infinity Dive
-    slug: null
+    slug: the-infinity-dive
   - name: The Crush
     slug: null
   - name: Start.Destruct
@@ -279,6 +296,14 @@ connected:
   via:
   - Travis Bos
   - James Munsen
+- name: (Nineteen) Nineteen
+  slug: nineteen-nineteen
+  via:
+  - Seth Johnson
+- name: The Infinity Dive
+  slug: the-infinity-dive
+  via:
+  - Andy Richardson
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Book+of+Dead+Names

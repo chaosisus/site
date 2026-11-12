@@ -1,0 +1,151 @@
+name: Breed
+slug: breed
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Croatia
+country_code: HR
+city: null
+region: null
+geo: null
+formed: 2002
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2003)'
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://i.discogs.com/8IFV50MOR-EeRhId0WLkKhTkgzBV1hCkVDHpYrkxP2Y/rs:fit/g:sm/q:90/h:398/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1NzY3/NjYtMTI5MDk5NDc5/NS5qcGVn.jpeg
+  width: 600
+  height: 398
+  page: https://www.discogs.com/artist/1576766-Breed-3
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1576766-Breed-3
+releases:
+- title: I Couldn't Think Of Happier Way Of Having It Spoiled
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/Inpc1cJUqjamJVkGnRAauzNdedFi0UxvotnkM-v6lZ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDA5/MDItMTI1Mzg3OTQ0/Mi5qcGVn.jpeg
+    width: 600
+    height: 593
+  listen: null
+  source: https://www.discogs.com/master/182882-Breed-3-I-Couldnt-Think-Of-Happier-Way-Of-Having-It-Spoiled
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Anita
+  - Pale
+  cover:
+    url: https://f4.bcbits.com/img/a4147564069_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://carpediemrecordsyears.bandcamp.com/album/breed-anita
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1683750985
+      track: 1585207384
+  source: https://www.discogs.com/release/1937173-Breed-3-Anita-16-Breed-Anita
+  with_links:
+  - name: Anita
+    slug: null
+  - name: Pale
+    slug: null
+live: []
+members:
+- name: Joško Žižić
+  id: discogs:1606393
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: null
+  also:
+  - name: Giht Shasie
+    slug: null
+  - name: TO
+    slug: null
+  - name: Anita
+    slug: null
+  - name: Crvi
+    slug: null
+  - name: Essence
+    slug: null
+  - name: Wizard Of Stone Mountain
+    slug: null
+  - name: Tihi Sadist
+    slug: null
+  - name: Kastritis
+    slug: null
+  - name: 65bandits
+    slug: null
+- name: Igor Mihovilović
+  id: discogs:1606403
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Karmakumulator
+    slug: null
+  - name: Giht Shasie
+    slug: null
+  - name: Crvi
+    slug: null
+  - name: PBK Theatre
+    slug: null
+  - name: Čuljić Mihovilović Duo
+    slug: null
+  - name: Sivi
+    slug: null
+  - name: Dim
+    slug: null
+  - name: Stražarni Lopov I Dobri Ljudi
+    slug: null
+- name: Vinko Madirazza Ravlić
+  id: discogs:1817043
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Essence
+    slug: null
+- name: Marko Pogačar
+  id: discogs:1817044
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: PBK Theatre
+    slug: null
+  - name: Death Disco
+    slug: null
+  - name: Helmut
+    slug: null
+- name: Srđan Marušić
+  id: discogs:2067899
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Justin's Johnson
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1576766-Breed-3

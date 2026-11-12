@@ -123,7 +123,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: MπΤΜΚ (ΜPTMK)
+    slug: m-ptmk
 - name: Markos
   id: null
   status: current
@@ -138,7 +140,11 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: MπΤΜΚ (ΜPTMK)
+  slug: m-ptmk
+  via:
+  - Alex M
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/soastasphrenas

@@ -1,0 +1,156 @@
+name: Clean
+slug: clean
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: Croatia
+country_code: HR
+city: Zagreb
+region: null
+geo:
+  lat: 45.8144
+  lon: 15.978
+formed: 1998
+formed_basis: source
+ended: 2000
+status: inactive
+status_basis: source
+periods: null
+description: 90s Ebullition/Stonehedge-styled emocore with straight edge ethics from Zagreb, Croatia. Slow but steady, melancholic and cathartic, with soft-loud dynamics.
+description_source:
+  label: dekonstrukcija yugoviolence
+  url: https://dekonstrukcijayugoviolence.blogspot.com/2023/10/clean.html
+photo:
+  url: https://i.discogs.com/x-T1y3IZt4v-AT555lmVplqWjCnRvpBnTMcYuwF6l_I/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIzMjM5/MTMtMTUzOTAwMzk0/NS0yNTc3LmpwZWc.jpeg
+  width: 599
+  height: 400
+  page: https://www.discogs.com/artist/2323913-Clean-8
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2323913-Clean-8
+releases:
+- title: Clean
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/Buk4nwCR-WCweSZrniIqvhMIU_BezPlJ5AR56iPnEFU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzI5/NzctMTMxNDQ0MzIz/Ni5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/3072977-Clean-8-Clean
+  with_links: []
+- title: Cleanxxx
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/xUZyIPsmla3TumWOy09dwa9FdnrmLjtJVbW8CPTmF0s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODg4/NzUtMTM0MDQ1NDA0/My00NjUwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=525SW2CmCVg
+    platform: youtube
+    embed:
+      type: youtube
+      video: 525SW2CmCVg
+    tracks:
+    - title: One
+      start: 0
+    - title: Love is my god
+      start: 130
+    - title: Iva
+      start: 398
+    - title: From seed to harvest under artificial sun
+      start: 596
+    - title: Evilution
+      start: 837
+    - title: and naked
+      start: 1020
+    - title: The art of
+      start: 1242
+    - title: Angel of my own
+      start: 1376
+    - title: Silver
+      start: 1542
+    - title: Season of fire
+      start: 1648
+    - title: Last prayer for babylon
+      start: 1822
+    - title: Illuminate my wrong
+      start: 2020
+    - title: Pelin
+      start: 2242
+  source: https://www.discogs.com/release/3688875-Cleanxxx-Cleanxxx
+  with_links: []
+live: []
+members:
+- name: Ivan Jakić
+  id: discogs:935578
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Nikad
+    slug: nikad
+  - name: Amok
+    slug: null
+  - name: Senata Fox
+    slug: null
+  - name: Ponor
+    slug: null
+- name: Neven Kamenski
+  id: discogs:1794611
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Nikad
+    slug: nikad
+  - name: Don't Mess With Texas
+    slug: null
+  - name: Radio Free Isaac
+    slug: null
+  - name: Storms
+    slug: null
+  - name: Kinoklub
+    slug: null
+- name: Krešo Žerjav
+  id: discogs:2391573
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Nikad
+    slug: nikad
+  - name: Senata Fox
+    slug: null
+  - name: Dead Dog Summer
+    slug: null
+- name: Srđan Jelisić
+  id: discogs:2391597
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Željko Marušić
+  id: discogs:2391599
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Nikad
+  slug: nikad
+  via:
+  - Ivan Jakić
+  - Neven Kamenski
+  - Krešo Žerjav
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2323913-Clean-8
