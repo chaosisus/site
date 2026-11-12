@@ -1,0 +1,80 @@
+name: The Exploder
+slug: the-exploder
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 1997
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+periods: null
+description: The Exploder was a post-hardcore band from Richmond, Virginia. Curiously two of the members of this band; the drummer and guitarist, went on to play in the popular punk band Strike Anywhere. The bassist went on to play with Regents (members of Sleepytime Trio).
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/03/the-exploder-discography-1997-2000.html
+photo:
+  url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheWJncPfVTHen94Tv_ulKAw_Qyw821nVAcj76MQUSb10ssXcOHYPyvIbU8HPJxNl7fKEXIXvKfOUHeBsLpZyAJkdsFZzzvHSbMopcHjfR8F8XCP1hqQvPka5lmO5seDvnt42qqq65mH9Y/s1600/1679370310719284-0.png
+  width: 770
+  height: 516
+  page: https://canadianwastelandarchives.blogspot.com/2023/03/the-exploder-discography-1997-2000.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
+releases:
+- title: A Split Twelve Inch
+  type: split
+  year: 1998
+  with:
+  - Griver
+  cover:
+    url: https://i.ytimg.com/vi/rvwEn9o5BBE/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=rvwEn9o5BBE
+    platform: youtube
+    embed:
+      type: youtube
+      video: rvwEn9o5BBE
+    tracks:
+    - title: You Broke My Thermostat
+      start: 0
+      side: A
+    - title: On Houses Burning Down
+      start: 129
+      side: A
+    - title: Standard Diary
+      start: 567
+      side: A
+    - title: Last Picture Show
+      start: 963
+      side: B
+    - title: My Heart Is Punctured
+      start: 1096
+      side: B
+    - title: Stay Awake
+      start: 1319
+      side: B
+    - title: Enter Erupt
+      start: 1487
+      side: B
+    - title: Twelve Months
+      start: 1674
+      side: B
+  source: https://www.youtube.com/watch?v=rvwEn9o5BBE
+  with_links:
+  - name: Griver
+    slug: griver
+live: []
+members: []
+connected: []
+sources: []

@@ -9,6 +9,7 @@
 {{- range $releases }}{{ if and .listen.embed (in (slice "bandcamp" "youtube") (lower (.listen.platform | default ""))) }}{{ $playable = true }}{{ end }}{{ end -}}
 {{- $place := slice -}}
 {{- range slice .Params.city .Params.region .Params.country }}{{ with . }}{{ $place = $place | append . }}{{ end }}{{ end -}}
+{{- $place = collections.Uniq $place -}}
 
 {{- $aka := slice -}}
 {{- $seen := slice (replaceRE `[^\pL\pN]+` "" (lower $name)) -}}
@@ -42,7 +43,7 @@
 
     <dl class="facts">
       <div class="fact"><dt>from</dt><dd>{{ with $place }}{{ delimit . ", " }}{{ else }}<span class="unk">unknown</span>{{ end }}</dd></div>
-      <div class="fact"{{ if eq .Params.formed_basis "first_release" }} title="year of the first record"{{ end }}><dt>formed</dt><dd>{{ with .Params.formed }}{{ . }}{{ else }}<span class="unk">unknown</span>{{ end }}</dd></div>
+      <div class="fact"{{ if eq .Params.formed_basis "first_release" }} title="year of the first record"{{ end }}><dt>{{ if eq .Params.formed_basis "first_release" }}first record{{ else }}formed{{ end }}</dt><dd>{{ with .Params.formed }}{{ . }}{{ else }}<span class="unk">unknown</span>{{ end }}</dd></div>
       <div class="fact"><dt>status</dt><dd>{{ if $known }}{{ $likely := eq .Params.status_basis "last_release" }}{{ $quote := .Params.status_note | default "" }}<span class="status {{ $status }}{{ if $likely }} likely{{ end }}"{{ if and $likely $quote }} title="{{ $quote }}"{{ end }}>{{ $status }}</span>{{ else }}<span class="status unknown">unknown</span>{{ end }}{{ with $years }} <span class="per">{{ . }}</span>{{ end }}</dd></div>
       {{- with $aka }}
       <div class="fact"><dt>aka</dt><dd>{{ delimit . ", " }}</dd></div>
