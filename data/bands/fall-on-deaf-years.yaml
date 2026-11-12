@@ -142,6 +142,22 @@ releases:
   with_links:
   - name: Dawn Treader
     slug: dawn-treader
+- title: DISCOGRAPHY 1999-2003
+  type: comp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2752262925_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://behappyrecords.bandcamp.com/album/discography-1999-2003
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1238505746
+  source: https://behappyrecords.bandcamp.com/album/discography-1999-2003
+  with_links: []
 live:
 - title: fall on deaf years - last show (09/26/2003) @ 1619 HOUSE, Williamstown NJ
   url: https://www.youtube.com/watch?v=ruaVUTKJyM0

@@ -101,6 +101,22 @@ releases:
   with_links:
   - name: Shotmaker
     slug: null
+- title: Discography (Remastered)
+  type: comp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1757648609_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maximilliancolby.bandcamp.com/album/discography-remastered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1377794716
+  source: https://maximilliancolby.bandcamp.com/album/discography-remastered
+  with_links: []
 live: []
 members:
 - name: Drew Ringo

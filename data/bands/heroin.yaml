@@ -105,6 +105,22 @@ releases:
       seconds: 320
   source: https://musicbrainz.org/release-group/3d67a250-8626-314e-a869-4748c4c38c9f
   with_links: []
+- title: Discography
+  type: comp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1212115206_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://heroinsl.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 387542107
+  source: https://heroinsl.bandcamp.com/album/discography
+  with_links: []
 live: []
 members:
 - name: Matt Anderson

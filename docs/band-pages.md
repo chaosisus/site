@@ -27,7 +27,7 @@ Hugo reads these files and builds a page for each band with `content/bands/_cont
 | `members` | Band members with `name`, `roles`, `status` (current or past), and `years`. |
 | `connected` | Bands that share members, with `name` and `slug`. |
 | `live` | Up to six YouTube videos of live performances. Fields: `title`, `url`, `channel`, `kind` (`full_set`, `session`, `live_song`), `year`, `embed`. |
-| `sources` | All sources for the page, with links. |
+| `sources` | Band profile and database pages. Blog posts stay in research evidence or the relevant field attribution. Bandcamp album and track URLs belong in release fields; the band's Bandcamp profile can appear here. |
 | `status_note` | optional. When `status_basis` is `last_release`, the line behind it (for example `latest record: Title (2019)`), shown as a tooltip on the status. Leave it out otherwise. |
 
 When you change a fact, say in the pull request where the correct value comes from.

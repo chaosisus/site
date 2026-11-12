@@ -90,6 +90,22 @@ releases:
       start: 307
   source: https://www.discogs.com/master/1747849-Eurich-The-Unified-Field-Theory-EP
   with_links: []
+- title: Discography (1994-1996)
+  type: comp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1181937693_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eurich.bandcamp.com/album/discography-1994-1996
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3165552746
+  source: https://eurich.bandcamp.com/album/discography-1994-1996
+  with_links: []
 live: []
 members:
 - name: Cris Piss

@@ -98,6 +98,22 @@ releases:
       start: 446
   source: https://www.discogs.com/master/567452-Constatine-Sankathi-Baby-Unicorn-Tripped-Over-A-Rock-And-Hurt-Its-Throat-And-Then-Vomited
   with_links: []
+- title: Discography
+  type: comp
+  year: 1997
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1450488247_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://constatinesankathi.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 610152517
+  source: https://constatinesankathi.bandcamp.com/album/discography
+  with_links: []
 live:
 - title: Constatine Sankathi Live 7/15/1996
   url: https://www.youtube.com/watch?v=nevfFdwelRE

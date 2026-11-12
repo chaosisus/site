@@ -97,6 +97,22 @@ releases:
   with_links:
   - name: Charles Bronson
     slug: null
+- title: Discography 1993-96 (2004 HCNL Records)
+  type: comp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3110364660_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icenine2.bandcamp.com/album/discography-1993-96-2004-hcnl-records
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1372734086
+  source: https://icenine2.bandcamp.com/album/discography-1993-96-2004-hcnl-records
+  with_links: []
 live: []
 members:
 - name: Jon-Michael Gioe

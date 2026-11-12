@@ -15,16 +15,20 @@ formed_basis: first_release
 ended: null
 status: inactive
 status_basis: last_release
-status_note: 'latest record: Jonah (2015)'
+status_note: 'latest record: Jonah / The Weak Link Breaks split (1997)'
 periods: null
 description: Jonah was a hardcore band from Les Saules, Quebec.
 description_source:
   label: CanadianWasteland Archives
   url: https://canadianwastelandarchives.blogspot.com/2023/06/jonah-discography-1995-1997.html
-photo: null
-links:
-- label: bandcamp
-  url: https://jonahbandpa.bandcamp.com
+photo:
+  url: https://blogger.googleusercontent.com/img/a/AVvXsEh_vg2euAnFncGZln-o9SqrZLgWdlsJpm35cXWH9zwQtHIim1oWJ99eAzmBw8f1rOFyCYxI2lp1V0C5_V8cXMa6oUPzCbbFG7YDlOdScmzB3EH8QhGsuw033E243iU4DEIZtLFfx5VcjjWAPvbnFH5MlpqYJ0peaj3SF-egkQ9mCRLHcm-hdRJtZ6ih
+  width: 1529
+  height: 1283
+  page: https://canadianwastelandarchives.blogspot.com/2023/06/jonah-discography-1995-1997.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
 releases:
 - title: Now That Much Has Been Said, Much Must Be Done
   type: split
@@ -53,23 +57,55 @@ releases:
   - name: Drift
     slug: drift
 - title: Jonah
-  type: lp
-  year: 2015
+  type: ep
+  year: 1997
   with: []
   cover:
-    url: https://f4.bcbits.com/img/a4218526451_10.jpg
-    width: 1200
-    height: 1200
+    url: https://blogger.googleusercontent.com/img/a/AVvXsEjR2I495dTkMXyCtNh1d_oeT6r_jRUhmNb9x1uGG-B2th9g7y40tgH80X84Beinh6aWCiEeH6kkwu9nS_MowNOlJu2_dk00dCzo_b8lEk7dH6lVU_Darhn-rT1h6Hb7rTfVfnLeyAYZ_TlKh_ovF0S5igRLhabuDH-XXykn4_84pte0FSBZ3BxQJwVj
+    width: 2155
+    height: 2160
   listen:
-    url: https://jonahbandpa.bandcamp.com/album/jonah
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=swqzvc9ZGL0
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 1541451998
-  source: https://jonahbandpa.bandcamp.com/album/jonah
+      type: youtube
+      video: swqzvc9ZGL0
+    tracks:
+    - title: Dormir Sous L'Empire
+      start: 0
+    - title: Duality
+      start: 229
+    - title: Haunted By The Past
+      start: 341
+  source: https://canadianwastelandarchives.blogspot.com/2023/06/jonah-discography-1995-1997.html
+  with_links: []
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - The Weak Link Breaks
+  cover:
+    url: https://blogger.googleusercontent.com/img/a/AVvXsEiAN5zXgV-GMRmev5VOG74ptozrTUA8Qil34sb2uheLnmkOJPSpU3ja4dZAfrRmSn5c52vWOGFGq8H7NKurLjpnajF84R5tYyQ-4i52rZl-xJ0xyU9dfa3TlrYCkaxWhr5HzRCGl9RoQ7bjnxtHfyb_FPRybr5PQDb0GZ8E9Y0JGaoKNtmf7VDK9i2k
+    width: 1948
+    height: 2180
+  listen:
+    url: https://www.youtube.com/watch?v=hKX3QteQqqQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: hKX3QteQqqQ
+    tracks:
+    - title: The Weak Link Breaks - Mobile Home
+      start: 0
+    - title: The Weak Link Breaks - This is the impossible
+      start: 187
+    - title: Jonah - Souvenirs De La Maison Des Morts
+      start: 340
+  source: https://canadianwastelandarchives.blogspot.com/2023/06/jonah-discography-1995-1997.html
+  with_links:
+  - name: The Weak Link Breaks
+    slug: null
 live: []
 members: []
 connected: []
-sources:
-- label: Bandcamp
-  url: https://jonahbandpa.bandcamp.com
+sources: []

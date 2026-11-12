@@ -201,6 +201,22 @@ releases:
       start: 1190
   source: https://musicbrainz.org/release-group/d2ef2dfb-28ec-4873-96b0-a18d9180088f
   with_links: []
+- title: Discography
+  type: comp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2445316351_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2935664858
+  source: https://initrecords.bandcamp.com/album/discography
+  with_links: []
 - title: X Summer 1999 X
   type: ep
   year: 2020

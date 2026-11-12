@@ -93,6 +93,22 @@ releases:
     slug: null
   - name: Fly By Wire
     slug: null
+- title: Discography
+  type: comp
+  year: 1996
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1920693803_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swingkids.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4028281072
+  source: https://swingkids.bandcamp.com/album/discography
+  with_links: []
 live:
 - title: Swing kids live at Ieper festival 1996 full show
   url: https://www.youtube.com/watch?v=ty35ewk-JbI

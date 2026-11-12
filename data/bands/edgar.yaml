@@ -64,6 +64,22 @@ releases:
   with_links:
   - name: Tetsuo
     slug: null
+- title: Edgar, 1994-1996
+  type: comp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4200526336_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://edgar94.bandcamp.com/album/edgar-1994-1996
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3017176028
+  source: https://edgar94.bandcamp.com/album/edgar-1994-1996
+  with_links: []
 live: []
 members:
 - name: Robert English
