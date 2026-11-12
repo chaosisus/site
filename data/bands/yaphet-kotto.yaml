@@ -99,12 +99,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=szQG1H28e1I
-    platform: youtube
+    url: https://laagoniadevivir.bandcamp.com/album/ladv161-yaphet-kotto-syncopated-synthetic-laments-for-love-lp-reissue
+    platform: bandcamp
     embed:
-      type: youtube
-      video: szQG1H28e1I
-  source: https://musicbrainz.org/release-group/46399f56-40b3-376d-aa09-c06603caaf17
+      type: bandcamp
+      album: 2259748816
+  source: https://laagoniadevivir.bandcamp.com/album/ladv161-yaphet-kotto-syncopated-synthetic-laments-for-love-lp-reissue
   with_links: []
 - title: Usual Suspects
   type: ep
