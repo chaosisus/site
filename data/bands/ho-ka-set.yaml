@@ -4,12 +4,12 @@ aka: []
 genres:
 - screamo
 tags: []
-country: null
-country_code: null
-city: null
-region: null
+country: United States
+country_code: US
+city: Austin
+region: Texas
 geo: null
-formed: 2003
+formed: 2005
 formed_basis: first_release
 ended: null
 status: inactive
@@ -26,25 +26,6 @@ photo:
   credit: Last.fm
 links: []
 releases:
-- title: Split
-  type: split
-  year: 2003
-  with:
-  - With Love
-  cover:
-    url: https://f4.bcbits.com/img/a3505213517_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://coalsessions.bandcamp.com/album/split-w-with-love
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3494636774
-  source: https://coalsessions.bandcamp.com/album/split-w-with-love
-  with_links:
-  - name: With Love
-    slug: with-love
 - title: 2 various songs
   type: ep
   year: 2005
