@@ -176,7 +176,7 @@ members:
   years: null
   also:
   - name: Elentári
-    slug: null
+    slug: elentari
 - name: Azwari Zainal
   id: discogs:1472482
   status: current
@@ -214,7 +214,9 @@ members:
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: cues in braille
+    slug: cues-in-braille
 connected:
 - name: Piri Reis
   slug: piri-reis
@@ -228,6 +230,14 @@ connected:
   slug: utarid
   via:
   - Azwari Zainal
+- name: Elentári
+  slug: elentari
+  via:
+  - Akhmar Razak
+- name: cues in braille
+  slug: cues-in-braille
+  via:
+  - Yuhelmy Yusop
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Kias+Fansuri

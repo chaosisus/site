@@ -91,14 +91,20 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Yumi
+    slug: yumi
+  - name: Sjanse
+    slug: sjanse
 - name: Tim
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Naedr
+    slug: naedr
 - name: Dylan
   id: null
   status: current
@@ -113,7 +119,19 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Yumi
+  slug: yumi
+  via:
+  - Mimi
+- name: Sjanse
+  slug: sjanse
+  via:
+  - Mimi
+- name: Naedr
+  slug: naedr
+  via:
+  - Tim
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Bethari

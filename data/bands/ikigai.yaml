@@ -60,8 +60,20 @@ releases:
   - name: Porteit
     slug: null
 live: []
-members: []
-connected: []
+members:
+- name: Basil
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: emes
+    slug: emes
+connected:
+- name: emes
+  slug: emes
+  via:
+  - Basil
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/13316967-Ikigai-3

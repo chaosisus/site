@@ -322,7 +322,9 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: The World That Summer
+    slug: the-world-that-summer
 connected:
 - name: Biological Fathers
   slug: biological-fathers
@@ -344,6 +346,10 @@ connected:
   slug: our-future-is-an-absolute-shadow
   via:
   - Jesse Mowery
+- name: The World That Summer
+  slug: the-world-that-summer
+  via:
+  - David Norman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Apostles+Of+Eris

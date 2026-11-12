@@ -46,8 +46,20 @@ releases:
       album: 2707411836
   source: https://cuesinbraille.bandcamp.com/album/yamut
 live: []
-members: []
-connected: []
+members:
+- name: Yuhelmy Yusop
+  id: discogs:1472487
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Kias Fansuri
+    slug: kias-fansuri
+connected:
+- name: Kias Fansuri
+  slug: kias-fansuri
+  via:
+  - Yuhelmy Yusop
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Cues+In+Braille

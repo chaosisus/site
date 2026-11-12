@@ -112,7 +112,15 @@ releases:
   source: https://yumisg.bandcamp.com/album/inertia
   with_links: []
 live: []
-members: []
+members:
+- name: Mimi
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Bethari
+    slug: bethari
 connected:
 - name: Paris in the making
   slug: paris-in-the-making
@@ -120,6 +128,10 @@ connected:
   - Izzad Radzali Shah
 - name: Sjanse
   slug: sjanse
+  via:
+  - Mimi
+- name: Bethari
+  slug: bethari
   via:
   - Mimi
 sources:

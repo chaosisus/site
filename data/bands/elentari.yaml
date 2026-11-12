@@ -30,7 +30,7 @@ links:
 - label: bandcamp
   url: https://elentari.bandcamp.com
 releases:
-- title: ST
+- title: ep.i.
   type: ep
   year: 2026
   with: []
@@ -39,21 +39,76 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://elentari.bandcamp.com/album/elent-ri-st
+    url: https://elentari.bandcamp.com/album/ep-i
     platform: bandcamp
     embed:
       type: bandcamp
       album: 2883747422
-      track: 1058261454
-  source: https://elentari.bandcamp.com/album/elent-ri-st
+  source: https://elentari.bandcamp.com/album/ep-i
+  with_links: []
+- title: ep.ii.
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3154999596_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elentari.bandcamp.com/album/ep-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4123759592
+  source: https://elentari.bandcamp.com/album/ep-ii
   with_links: []
 live: []
-members: []
+members:
+- name: Akhmar Razak
+  id: discogs:1472481
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Kias Fansuri
+    slug: kias-fansuri
+- name: Connor O’Leary
+  id: discogs:3722775
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Laramie Jr
+    slug: null
+- name: Matt Estall
+  id: discogs:7448218
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Battle of Wolf 359
+    slug: battle-of-wolf-359
+- name: AJ
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Hakim
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected:
 - name: Battle of Wolf 359
   slug: battle-of-wolf-359
   via:
   - Matt Estall
+- name: Kias Fansuri
+  slug: kias-fansuri
+  via:
+  - Akhmar Razak
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Elent%C3%A1ri

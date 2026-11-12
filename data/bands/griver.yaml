@@ -47,6 +47,50 @@ releases:
       type: bandcamp
       album: 1596767503
   source: https://griver.bandcamp.com/album/griver
+- title: A Split Twelve Inch
+  type: split
+  year: 1998
+  with:
+  - The Exploder
+  cover:
+    url: https://i.ytimg.com/vi/rvwEn9o5BBE/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=rvwEn9o5BBE
+    platform: youtube
+    embed:
+      type: youtube
+      video: rvwEn9o5BBE
+    tracks:
+    - title: You Broke My Thermostat
+      start: 0
+      side: A
+    - title: On Houses Burning Down
+      start: 129
+      side: A
+    - title: Standard Diary
+      start: 567
+      side: A
+    - title: Last Picture Show
+      start: 963
+      side: B
+    - title: My Heart Is Punctured
+      start: 1096
+      side: B
+    - title: Stay Awake
+      start: 1319
+      side: B
+    - title: Enter Erupt
+      start: 1487
+      side: B
+    - title: Twelve Months
+      start: 1674
+      side: B
+  source: https://www.youtube.com/watch?v=rvwEn9o5BBE
+  with_links:
+  - name: The Exploder
+    slug: the-exploder
 live:
 - title: Griver - Live At Fireside Bowl 1997
   url: https://www.youtube.com/watch?v=kNoMzhwld_Q

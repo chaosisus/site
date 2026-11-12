@@ -147,6 +147,8 @@ members:
     slug: null
   - name: Stiletto
     slug: null
+  - name: Bethari
+    slug: bethari
 - name: Wall Probo
   id: discogs:6169820
   status: current
@@ -208,6 +210,10 @@ connected:
   - Darul
 - name: Yumi
   slug: yumi
+  via:
+  - Mimi
+- name: Bethari
+  slug: bethari
   via:
   - Mimi
 sources:

@@ -135,6 +135,8 @@ members:
     slug: our-future-is-an-absolute-shadow
   - name: Coma Of Eris
     slug: coma-of-eris
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
 connected:
 - name: Coma Of Eris
   slug: coma-of-eris
@@ -142,6 +144,10 @@ connected:
   - David Norman
 - name: Our Future Is An Absolute Shadow
   slug: our-future-is-an-absolute-shadow
+  via:
+  - David Norman
+- name: Apostles Of Eris
+  slug: apostles-of-eris
   via:
   - David Norman
 sources:

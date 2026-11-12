@@ -72,7 +72,11 @@ members:
   also:
   - name: Ikigai
     slug: ikigai
-connected: []
+connected:
+- name: Ikigai
+  slug: ikigai
+  via:
+  - Basil
 sources:
 - label: Bandcamp
   url: https://emesisaband.bandcamp.com

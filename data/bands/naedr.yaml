@@ -9,7 +9,7 @@ genres:
 tags: []
 country: Singapore
 country_code: SG
-city: Singapore-
+city: Singapore
 region: null
 geo:
   lat: 1.2897
@@ -127,11 +127,23 @@ members:
     slug: null
   - name: C.L.A.W.
     slug: null
+- name: Tim
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Bethari
+    slug: bethari
 connected:
 - name: rûth
   slug: ruth
   via:
   - Shafiq Agoes Djaja
+- name: Bethari
+  slug: bethari
+  via:
+  - Tim
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Naedr
