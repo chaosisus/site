@@ -55,9 +55,7 @@ releases:
 - title: S/T
   type: ep
   year: 2020
-  with:
-  - S/T emoviolence
-  - screamo 2020 full
+  with: []
   cover:
     url: https://i.discogs.com/tr6u835uzM4ev-bL44NXQ4uv_yAfhMZWATb31dYHM1Y/rs:fit/g:sm/q:90/h:600/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcz/MDg1LTE2MDI5NTIy/NDItOTc0OC5qcGVn.jpeg
     width: 571
@@ -70,10 +68,6 @@ releases:
       video: dd7SrtoE5OU
   source: https://www.discogs.com/release/16073085-Portrëit-ST
   with_links:
-  - name: S/T emoviolence
-    slug: null
-  - name: screamo 2020 full
-    slug: null
 - title: Split
   type: split
   year: 2021

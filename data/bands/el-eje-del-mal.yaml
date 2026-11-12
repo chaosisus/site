@@ -38,7 +38,10 @@ releases:
   type: split
   year: 2005
   with:
-  - el eje del mäl_Shooting victor francis_Socrates_Violent breakfast
+  - el eje del mäl
+  - Shooting victor francis
+  - Socrates
+  - Violent breakfast
   cover:
     url: https://f4.bcbits.com/img/a3421156761_10.jpg
     width: 1200
@@ -52,7 +55,13 @@ releases:
       track: 278313607
   source: https://elejedelmalisfuckingdead.bandcamp.com/album/4-ways-split-cd
   with_links:
-  - name: el eje del mäl_Shooting victor francis_Socrates_Violent breakfast
+  - name: el eje del mäl
+    slug: null
+  - name: Shooting victor francis
+    slug: null
+  - name: Socrates
+    slug: null
+  - name: Violent breakfast
     slug: null
 - title: Son ponys de feria
   type: lp

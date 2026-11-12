@@ -74,7 +74,7 @@ releases:
   with:
   - Healing Powers
   - Trueth
-  - Asthenia Full Digitized
+  - Asthenia
   cover:
     url: https://f4.bcbits.com/img/a2646300942_10.jpg
     width: 1200
@@ -91,8 +91,8 @@ releases:
     slug: healing-powers
   - name: Trueth
     slug: trueth
-  - name: Asthenia Full Digitized
-    slug: null
+  - name: Asthenia
+    slug: asthenia
 live: []
 members:
 - name: Rory Butterworth

@@ -54,8 +54,7 @@ releases:
 - title: 318 366 .2.
   type: ep
   year: 2001
-  with:
-  - 318 366 .2. [Album]
+  with: []
   cover:
     url: https://f4.bcbits.com/img/a0916411365_10.jpg
     width: 1200
@@ -68,8 +67,6 @@ releases:
       album: 729291883
   source: https://gantz-officiel.bandcamp.com/album/3183662
   with_links:
-  - name: 318 366 .2. [Album]
-    slug: null
 - title: Les Jours Se Suivent Et Ne Se Ressemblent Plus
   type: lp
   year: 2002

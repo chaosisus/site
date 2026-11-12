@@ -97,8 +97,6 @@ releases:
   year: 1992
   with:
   - ICONOCLAST
-  - Old Glory Records (1992) [US hardcore
-  - 90s emo]
   cover:
     url: https://i.ytimg.com/vi/G7sdeGirnv8/sddefault.jpg
     width: 640
@@ -113,10 +111,6 @@ releases:
   with_links:
   - name: ICONOCLAST
     slug: iconoclast
-  - name: Old Glory Records (1992) [US hardcore
-    slug: null
-  - name: 90s emo]
-    slug: null
 - title: Merel
   type: lp
   year: 1994
