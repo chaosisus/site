@@ -126,25 +126,37 @@ members:
   also:
   - name: MπΤΜΚ (ΜPTMK)
     slug: m-ptmk
+  - name: Spoiled
+    slug: spoiled
 - name: Markos
   id: null
   status: current
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Spoiled
+    slug: spoiled
 - name: Chris
   id: null
   status: current
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Spoiled
+    slug: spoiled
 connected:
 - name: MπΤΜΚ (ΜPTMK)
   slug: m-ptmk
   via:
   - Alex M
+- name: Spoiled
+  slug: spoiled
+  via:
+  - Alex M
+  - Markos
+  - Chris
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/soastasphrenas

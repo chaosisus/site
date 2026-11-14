@@ -1,0 +1,56 @@
+name: Imla
+slug: imla
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Bremen
+region: null
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Post-screamo from Odesa, Ukraine, based in Bremen, Germany.
+description_source:
+  label: Bandcamp
+  url: https://imlascreamo.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0047047984_10.jpg
+  width: 1200
+  height: 1200
+  page: https://imlascreamo.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://imlascreamo.bandcamp.com
+releases:
+- title: Паперовий човник зазнає краху
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4073351178_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://imlascreamo.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 275061655
+  source: https://imlascreamo.bandcamp.com/album/-
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/imla
+- label: Bandcamp
+  url: https://imlascreamo.bandcamp.com

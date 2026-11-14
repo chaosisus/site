@@ -48,8 +48,38 @@ releases:
   source: https://larry187.bandcamp.com/album/av-syndrome-0-1
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Alex M
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Soastasphrenas
+    slug: soastasphrenas
+- name: Markos
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Soastasphrenas
+    slug: soastasphrenas
+- name: Chris
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Soastasphrenas
+    slug: soastasphrenas
+connected:
+- name: Soastasphrenas
+  slug: soastasphrenas
+  via:
+  - Alex M
+  - Markos
+  - Chris
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/7fe69fcc-feeb-4f58-9af7-e607187e0d73
