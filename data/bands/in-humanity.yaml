@@ -133,7 +133,39 @@ releases:
     url: https://coverartarchive.org/release/255dc369-dc4d-47b5-9e39-a3990b3cc497/42118026602-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://archive.org/details/chaosis-in-humanity-damad-rehearse-for-the-apocalypse-1995
+    platform: archive
+    embed:
+      type: archive
+      item: chaosis-in-humanity-damad-rehearse-for-the-apocalypse-1995
+      files:
+      - 01 - Damad - Tinnitus.mp3
+      - 02 - Damad - Slow Heal II.mp3
+      - 03 - In-Humanity - Microcephalic Intro.mp3
+      - 04 - In-Humanity - NOMPH.mp3
+      - 05 - In-Humanity - Freedom De Las Machinas.mp3
+      - 06 - In-Humanity - In-Humanity Is The Bastard.mp3
+    tracks:
+    - title: Tinnitus
+      seconds: 149.528
+      side: Damad
+    - title: Slow Heal II
+      seconds: 248.297
+      side: Damad
+    - title: Microcephalic Intro
+      seconds: 44.725
+      side: In-Humanity
+    - title: NOMPH
+      seconds: 142.919
+      side: In-Humanity
+    - title: Freedom De Las Machinas
+      seconds: 177.296
+      side: In-Humanity
+    - title: In-Humanity Is The Bastard
+      seconds: 54.73
+      side: In-Humanity
+    source: editor
   source: https://musicbrainz.org/release-group/94043c0f-e45e-49a7-a108-2f4ed1c7fdaf
   with_links:
   - name: Damad

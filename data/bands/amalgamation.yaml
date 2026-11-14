@@ -42,7 +42,30 @@ releases:
     url: https://i.discogs.com/-Xm02Uhqae3zWPvSu_lLFlMYyC7ztkSKp8nNnO06I9w/rs:fit/g:sm/q:90/h:347/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODUw/NTk3LTE3NzA4NDk0/NDEtNzQzOC5qcGVn.jpeg
     width: 600
     height: 347
-  listen: null
+  listen:
+    url: https://archive.org/details/amalgamation-amalgamation-1996
+    platform: archive
+    embed:
+      type: archive
+      item: amalgamation-amalgamation-1996
+      files:
+      - 01 - Amalgamation - Escape The Duality.flac
+      - 02 - Amalgamation - Sun Won't Stay.flac
+      - 03 - Amalgamation - Break The Chain.flac
+      - 04 - Amalgamation - Pedestal.flac
+      - 05 - Amalgamation - Moment.flac
+    tracks:
+    - title: Escape The Duality
+      seconds: 247.607
+    - title: Sun Won't Stay
+      seconds: 147.197
+    - title: Break The Chain
+      seconds: 81.544
+    - title: Pedestal
+      seconds: 89.348
+    - title: Moment
+      seconds: 148.899
+    source: editor
   source: https://www.discogs.com/release/32850597-Amalgamation-Amalgamation
   with_links: []
 - title: Split

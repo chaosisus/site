@@ -122,7 +122,33 @@ releases:
     url: https://i.discogs.com/aDHwomSW6hvvHrsRNGIBxu_Ef05th7fXUZgN8TBEE-k/rs:fit/g:sm/q:90/h:281/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTgx/NDQ0LTE2OTIxMTI2/NzctNTczOS5qcGVn.jpeg
     width: 600
     height: 281
-  listen: null
+  listen:
+    url: https://archive.org/details/chaosis-moss-icon-untitled-1991
+    platform: archive
+    embed:
+      type: archive
+      item: chaosis-moss-icon-untitled-1991
+      files:
+      - 01 - Moss Icon - Memorial.mp3
+      - 02 - Moss Icon - As Afterwards the Words Still Ring.mp3
+      - 03 - Moss Icon - Our Heart to Conquer.mp3
+      - 04 - Moss Icon - Sioux Day.mp3
+      - 05 - Moss Icon - Guatemala (live).mp3
+      - 06 - Moss Icon - Outro.mp3
+    tracks:
+    - title: Memorial
+      seconds: 367.912
+    - title: As Afterwards the Words Still Ring
+      seconds: 342.913
+    - title: Our Heart to Conquer
+      seconds: 261.463
+    - title: Sioux Day
+      seconds: 367.833
+    - title: Guatemala (live)
+      seconds: 422.246
+    - title: Outro
+      seconds: 38.586
+    source: editor
   source: https://www.discogs.com/release/27981444-Moss-Icon-Untitled-Cassette
   with_links: []
 - title: Lyburnum Wits End Liberation Fly

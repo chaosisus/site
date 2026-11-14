@@ -42,7 +42,48 @@ releases:
     url: https://i.discogs.com/zvt81vUgVmexaALSgD6k1TqkTXW-gSmKLVGvDPIC5iU/rs:fit/g:sm/q:90/h:489/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDgx/OTIzLTE1MDk1MjA5/NDAtNTY0MS5qcGVn.jpeg
     width: 500
     height: 489
-  listen: null
+  listen:
+    url: https://archive.org/details/va---TERSANJUNG-13INQUIRY-LAST-SCENERY-split_TERSANJUNG-13INQUIRY-LAST-SCENERY-
+    platform: archive
+    embed:
+      type: archive
+      item: va---TERSANJUNG-13INQUIRY-LAST-SCENERY-split_TERSANJUNG-13INQUIRY-LAST-SCENERY-
+      files:
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/01 Land Of The Dead - TERSANJUNG 13.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/02 Confuse - INQUIRY LAST SCENERY.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/03 Global Warming - TERSANJUNG 13.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/04 Behind The Mask - INQUIRY LAST SCENERY.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/05 Pro Inul Grindcore - TERSANJUNG 13.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/06 Smash The Walls - INQUIRY LAST SCENERY.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/07 Freaky Circle Pit - TERSANJUNG 13.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/08 Sastra Pemberontakan - INQUIRY LAST SCENERY.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/09 Jangan Lakukan Dirumah - TERSANJUNG 13.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/10 Solely Dependent - INQUIRY LAST SCENERY.mp3
+      - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/11 Collapse - TERSANJUNG 13.mp3
+    tracks:
+    - title: Land Of The Dead - TERSANJUNG 13
+      seconds: 23.64
+    - title: Confuse - INQUIRY LAST SCENERY
+      seconds: 72.72
+    - title: Global Warming - TERSANJUNG 13
+      seconds: 84.77
+    - title: Behind The Mask - INQUIRY LAST SCENERY
+      seconds: 78.21
+    - title: Pro Inul Grindcore - TERSANJUNG 13
+      seconds: 51.72
+    - title: Smash The Walls - INQUIRY LAST SCENERY
+      seconds: 35.6
+    - title: Freaky Circle Pit - TERSANJUNG 13
+      seconds: 96.21
+    - title: Sastra Pemberontakan - INQUIRY LAST SCENERY
+      seconds: 31.76
+    - title: Jangan Lakukan Dirumah - TERSANJUNG 13
+      seconds: 123.95
+    - title: Solely Dependent - INQUIRY LAST SCENERY
+      seconds: 35.81
+    - title: Collapse - TERSANJUNG 13
+      seconds: 34.59
+    source: editor
   source: https://www.discogs.com/release/11081923-Tersanjung13-Inquiry-Last-Scenery-Tersanjung13-Inquiry-Last-Scenery
   with_links:
   - name: Tersanjung13

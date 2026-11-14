@@ -73,7 +73,39 @@ releases:
     url: https://coverartarchive.org/release/579ac828-f554-449f-b4a8-7a5c7d3d61da/29908766422-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://archive.org/details/chaosis-gospel-the-kodan-armada-split-2004
+    platform: archive
+    embed:
+      type: archive
+      item: chaosis-gospel-the-kodan-armada-split-2004
+      files:
+      - 01 - Gospel - Congratulations... You've Hit Bottom!.mp3
+      - 02 - Gospel - Ghost & Gun.mp3
+      - 03 - Gospel - What Means Of Witchery.mp3
+      - 04 - Kodan Armada - Coppers!.mp3
+      - 05 - Kodan Armada - Death Wears A Necktie.mp3
+      - 06 - Kodan Armada - Say Something.mp3
+    tracks:
+    - title: Congratulations... You've Hit Bottom!
+      seconds: 221.16
+      side: Gospel
+    - title: Ghost & Gun
+      seconds: 112.107
+      side: Gospel
+    - title: What Means Of Witchery
+      seconds: 373.627
+      side: Gospel
+    - title: Coppers!
+      seconds: 147.72
+      side: Kodan Armada
+    - title: Death Wears A Necktie
+      seconds: 90.56
+      side: Kodan Armada
+    - title: Say Something
+      seconds: 298.507
+      side: Kodan Armada
+    source: editor
   source: https://musicbrainz.org/release-group/e365e517-4c33-354a-8670-d6bd69ef16eb
   with_links:
   - name: The Kodan Armada

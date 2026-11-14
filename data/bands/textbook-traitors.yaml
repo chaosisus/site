@@ -60,7 +60,27 @@ releases:
     url: https://coverartarchive.org/release/1ff49cbd-2d8a-4a0e-a2d2-be43a6a2f365/42057524285-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://archive.org/details/chaosis-textbook-traitors-rats-into-robots-split-2003
+    platform: archive
+    embed:
+      type: archive
+      item: chaosis-textbook-traitors-rats-into-robots-split-2003
+      files:
+      - 01 - Textbook Traitors - A Notre Temps (A Toast To Errors).mp3
+      - 02 - Rats Into Robots - Pretext For War.mp3
+      - 03 - Rats Into Robots - Froze In A Maze.mp3
+    tracks:
+    - title: A Notre Temps (A Toast To Errors)
+      seconds: 261.253
+      side: Textbook Traitors
+    - title: Pretext For War
+      seconds: 234.951
+      side: Rats Into Robots
+    - title: Froze In A Maze
+      seconds: 115.937
+      side: Rats Into Robots
+    source: editor
   source: https://musicbrainz.org/release-group/14a09858-b0f6-413f-93df-61e5b2e91f39
   with_links:
   - name: Rats Into Robots

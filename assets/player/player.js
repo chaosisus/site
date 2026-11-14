@@ -109,6 +109,12 @@
     var l = r && r.listen;
     if (!l || !l.url) return null;
     var e = l.embed;
+    if (e && e.type === "archive" && /^[a-zA-Z0-9][\w.-]{0,99}$/.test(e.item) && Array.isArray(e.files) && e.files.length && e.files.length <= 500) {
+      var valid = e.files.every(function (f) {
+        return typeof f === "string" && /\.(mp3|ogg|flac|m4a)$/i.test(f) && !f.split("/").some(function (part) { return part === "." || part === ".."; });
+      });
+      if (valid) return { type: "archive", item: e.item, files: e.files.slice() };
+    }
     if (e && e.type === "bandcamp" && /^\d+$/.test(String(e.album))) return { type: "bandcamp", album: String(e.album), track: String(e.track || "") };
     if (e && e.type === "bandcamp" && !e.album && /^\d+$/.test(String(e.track))) return { type: "bandcamp", album: "", track: String(e.track) };   // a single: the track alone
     if (e && e.type === "youtube" && Array.isArray(e.videos)) {
@@ -466,7 +472,7 @@
 
   // The list of a YouTube stream: one row per track, {t: title, s: start in seconds (one video), n: length in seconds (a playlist), d: side}.
   function rowsOf(item) {
-    var l = item && item.e.type === "youtube" && item.r.listen;
+    var l = item && (item.e.type === "youtube" || item.e.type === "archive") && item.r.listen;
     var t = l && l.tracks;
     if (!t || t.length < 2) return null;
     if (!l.rows) l.rows = t.map(function (x) { return { t: x.t, s: x.s == null ? null : x.s, n: x.n == null ? null : x.n, d: x.d || "" }; });
@@ -591,7 +597,7 @@
 
   function tick() {
     var item = queue[pos];
-    if (!yt || !ytOk || !item || item.e.type !== "youtube" || typeof yt.getDuration !== "function") return;
+    if (!yt || !ytOk || !item || (item.e.type !== "youtube" && item.e.type !== "archive") || typeof yt.getDuration !== "function") return;
     var d = 0, t = 0;
     try { d = yt.getDuration() || 0; t = yt.getCurrentTime() || 0; } catch (e) { return; }
     ui.range.disabled = !(d > 0);
@@ -685,7 +691,7 @@
     if (row == null && wantRow != null) { row = wantRow; if (rows && byTime(rows)) from = rows[row].s; }
     wantRow = null;
     var listRow = row != null && rows && !byTime(rows) ? row : null;
-    if (yt && ytOk) {
+    if (yt && ytOk && typeof yt.loadVideoById === "function") {
       seq++;
       try {
         if (e.videos) yt.loadPlaylist(e.videos, listRow != null ? listRow : 0);
@@ -732,6 +738,77 @@
     }, function () {
       if (token === seq && queue[pos] === item) showMsg(item);
     });
+  }
+
+  // Native Archive audio implements the transport used by the shared seek and track controls.
+  function mountArchive(item) {
+    destroyYT();
+    var token = seq;
+    var e = item.e;
+    var index = startRow != null ? startRow : wantRow != null ? wantRow : 0;
+    var from = startAt;
+    startAt = 0; startRow = null; wantRow = null;
+    index = Math.max(0, Math.min(e.files.length - 1, index));
+    ui.frame.textContent = "";
+    ui.bc.textContent = "";
+    var cover = item.r.cover && item.r.cover.url;
+    if (cover && /^https:\/\//.test(cover)) {
+      var img = el("img", "sxp-cover");
+      img.alt = ""; img.src = cover; ui.frame.appendChild(img);
+    }
+    var audio = document.createElement("audio");
+    audio.preload = "metadata";
+    audio.hidden = true;
+    ui.frame.appendChild(audio);
+    function current() { return token === seq && queue[pos] === item; }
+    function playAudio() {
+      var result = audio.play();
+      if (result) result.catch(function (error) {
+        if (!current() || error.name === "AbortError") return;
+        if (audio.error) showMsg(item);
+        else if (error.name === "NotAllowedError" && ui.bar.getAttribute("data-sxp-state") !== "error") setState("paused");
+        else showMsg(item);
+      });
+    }
+    function select(n) {
+      if (!current() || n < 0 || n >= e.files.length) return;
+      index = n;
+      resetSeek();
+      setState("loading");
+      audio.src = "https://archive.org/download/" + encodeURIComponent(e.item) + "/" + e.files[n].split("/").map(encodeURIComponent).join("/");
+      playAudio();
+    }
+    yt = {
+      getDuration: function () { return isFinite(audio.duration) ? audio.duration : 0; },
+      getCurrentTime: function () { return audio.currentTime; },
+      getPlaylistIndex: function () { return index; },
+      getPlaylist: function () { return e.files; },
+      getPlayerState: function () { return audio.paused ? 2 : audio.readyState < 3 ? 3 : 1; },
+      playVideo: playAudio,
+      pauseVideo: function () { audio.pause(); },
+      playVideoAt: select,
+      nextVideo: function () { select(index + 1); },
+      previousVideo: function () { select(index - 1); },
+      seekTo: function (time) { audio.currentTime = Math.max(0, Math.min(audio.duration || 0, time)); },
+      destroy: function () { audio.pause(); audio.removeAttribute("src"); audio.load(); audio.remove(); }
+    };
+    ytOk = true;
+    audio.addEventListener("loadedmetadata", function () {
+      if (!current()) return;
+      if (from) { audio.currentTime = from; from = 0; }
+      tick();
+    });
+    audio.addEventListener("playing", function () { if (current()) setState("playing"); });
+    audio.addEventListener("pause", function () { if (current() && !audio.ended && !audio.error && ui.bar.getAttribute("data-sxp-state") !== "error") setState("paused"); });
+    audio.addEventListener("waiting", function () { if (current() && !audio.error) setState("buffering"); });
+    audio.addEventListener("timeupdate", function () { if (current()) tick(); });
+    audio.addEventListener("error", function () { if (current() && audio.error) showMsg(item); });
+    audio.addEventListener("ended", function () {
+      if (!current()) return;
+      if (index < e.files.length - 1) select(index + 1);
+      else { setState("ended"); if (pos < queue.length - 1) api.next(); }
+    });
+    select(index);
   }
 
   function onYTState(ev) {
@@ -815,6 +892,7 @@
     var item = queue[pos];
     var r = item.r;
     var bc = item.e.type === "bandcamp";
+    var platform = bc ? "bandcamp" : item.e.type === "archive" ? "Archive.org" : "youtube";
     ui.bar.setAttribute("data-sxp-platform", item.e.type);
     ui.bar.classList.toggle("sxp-open", expanded);
     ui.more.setAttribute("aria-expanded", String(expanded));
@@ -830,9 +908,10 @@
     ui.title.textContent = t;
     ui.info.textContent = describe(r);
     ui.out.href = r.listen.url;
-    ui.out.textContent = (bc ? "bandcamp" : "youtube") + " \u2197";
-    ui.out.setAttribute("aria-label", "open on " + (bc ? "bandcamp" : "youtube") + " (new tab)");
+    ui.out.textContent = platform + " \u2197";
+    ui.out.setAttribute("aria-label", "open on " + platform + " (new tab)");
     ui.toggle.hidden = bc;
+    ui.prev.hidden = ui.next.hidden = item.e.type === "archive" && queue.length < 2;
     ui.prev.setAttribute("aria-label", item.live ? "previous video" : "previous release");
     ui.next.setAttribute("aria-label", item.live ? "next video" : "next release");
     ui.prev.setAttribute("aria-disabled", String(pos <= 0));
@@ -846,6 +925,8 @@
     if (bc) {
       destroyYT();
       auto = mountBandcamp(item);
+    } else if (item.e.type === "archive") {
+      mountArchive(item);
     } else {
       mountYouTube(item);
     }
@@ -952,7 +1033,7 @@
     }).then(function (hit) {
       if (!hit) return false;
       var same = band && band.slug === hit.band.slug && queue[pos] && hit.queue[hit.pos] && queue[pos].i === hit.queue[hit.pos].i && !!queue[pos].live === !!live;
-      if (same && (at != null || row != null) && yt && ytOk && queue[pos].e.type === "youtube") {
+      if (same && (at != null || row != null) && yt && ytOk && (queue[pos].e.type === "youtube" || queue[pos].e.type === "archive")) {
         if (row != null) rowGo(Number(row));
         else { seekTo(at); try { yt.playVideo(); } catch (e) {} }
         return true;

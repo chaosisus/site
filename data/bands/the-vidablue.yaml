@@ -89,7 +89,21 @@ releases:
     url: https://i.discogs.com/ghc8cGwU4Dp3AZ8ehNk9cTS4UjAXJCHtQ0PeImQ7qpM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTY0/OTgtMTU5OTg0MzI2/Mi00MDY5LmpwZWc.jpeg
     width: 599
     height: 600
-  listen: null
+  listen:
+    url: https://archive.org/details/the-vidablue-patent-4237876
+    platform: archive
+    embed:
+      type: archive
+      item: the-vidablue-patent-4237876
+      files:
+      - 'the Vida Blue - the Vida Blue - Patent #4,237,876 - 01 Difference.mp3'
+      - 'the Vida Blue - the Vida Blue - Patent #4,237,876 - 02 Brain-O - Midwinter.mp3'
+    tracks:
+    - title: Difference
+      seconds: 259.92
+    - title: Brain-O / Midwinter
+      seconds: 332.8
+    source: editor
   source: https://www.discogs.com/master/412471-The-Vidablue-Vida-Blue
   with_links: []
 - title: Our Miracle Point Of Contact

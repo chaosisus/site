@@ -6,7 +6,7 @@
 {{- $releases := slice -}}
 {{- range $i, $r := .Params.releases }}{{ if reflect.IsMap $r }}{{ $listen := dict }}{{ with $r.listen }}{{ if and (reflect.IsMap .) .url }}{{ $listen = . }}{{ end }}{{ end }}{{ $releases = $releases | append (dict "i" $i "r" $r "listen" $listen) }}{{ end }}{{ end -}}
 {{- $playable := false -}}
-{{- range $releases }}{{ if and .listen.embed (in (slice "bandcamp" "youtube") (lower (.listen.platform | default ""))) }}{{ $playable = true }}{{ end }}{{ end -}}
+{{- range $releases }}{{ if and .listen.embed (in (slice "bandcamp" "youtube" "archive") (lower (.listen.platform | default ""))) }}{{ $playable = true }}{{ end }}{{ end -}}
 {{- $place := slice -}}
 {{- range slice .Params.city .Params.region .Params.country }}{{ with . }}{{ $place = $place | append . }}{{ end }}{{ end -}}
 {{- $place = collections.Uniq $place -}}
@@ -143,7 +143,7 @@
           <span class="rnone">no stream yet</span>
           {{- with $r.source }}<a class="rsource" href="{{ . }}" rel="noreferrer" target="_blank">source ↗</a>{{ end }}
           {{- end }}
-          {{- if and $listen.url $listen.embed (in (slice "bandcamp" "youtube") $platform) }}
+          {{- if and $listen.url $listen.embed (in (slice "bandcamp" "youtube" "archive") $platform) }}
           <span class="pwrap"><button class="play-btn" type="button" data-play-band="{{ $slug }}" data-play-release="{{ .i }}" aria-label="play {{ $r.title }}">▶ play</button></span>
           {{- end }}
         </li>

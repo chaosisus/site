@@ -12,7 +12,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' {{ delimit $hashes " " }} https://www.youtube.com https://s.ytimg.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; font-src 'self'; connect-src {{ delimit $connect " " }}; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://bandcamp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' {{ delimit $hashes " " }} https://www.youtube.com https://s.ytimg.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; font-src 'self'; connect-src {{ delimit $connect " " }}; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://bandcamp.com; media-src 'self' https://archive.org https://*.archive.org; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="description" content="{{ with .Params.description }}{{ . | plainify | truncate 160 }}{{ else }}{{ site.Params.description }}{{ end }}">
     {{- $desc := "" }}{{ with .Params.description }}{{ $desc = . | plainify | truncate 160 }}{{ else }}{{ $desc = site.Params.description }}{{ end }}
     {{- $shareTitle := cond .IsHome site.Params.tabTitle (printf "%s: %s" site.Params.tabTitle (.Params.name | default .Title)) }}

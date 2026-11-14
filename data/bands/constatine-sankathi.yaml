@@ -70,7 +70,24 @@ releases:
     url: https://i.discogs.com/DE1skSgr_PNXy-46nxVAWZIFjGbW1J1muRvkdQNggL4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDc3/OTItMTQxMzc3Nzk1/OS03MzczLmpwZWc.jpeg
     width: 600
     height: 594
-  listen: null
+  listen:
+    url: https://archive.org/details/constatine-sankathi-who-killed-the-killed-kid-1995
+    platform: archive
+    embed:
+      type: archive
+      item: constatine-sankathi-who-killed-the-killed-kid-1995
+      files:
+      - 01 - Constatine Sankathi - I Am An Android.mp3
+      - 02 - Constatine Sankathi - Husniyah.mp3
+      - 03 - Constatine Sankathi - Thanks For The Candy.mp3
+    tracks:
+    - title: I Am An Android
+      seconds: 81.466
+    - title: Husniyah
+      seconds: 182.969
+    - title: Thanks For The Candy
+      seconds: 284.942
+    source: editor
   source: https://www.discogs.com/master/378945-Constatine-Sankathi-Who-Killed-The-Killed-Kid
   with_links: []
 - title: Baby Unicorn Tripped Over A Rock And Hurt Its Throat And Then Vomited

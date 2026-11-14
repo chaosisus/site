@@ -42,7 +42,30 @@ releases:
     url: https://i.discogs.com/g7-DVvoOPjg-pcphLkloW3bFDxhTtJ7t0reS0Vdkjzs/rs:fit/g:sm/q:90/h:600/w:375/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDg1/NTY3LTE3NzA5MzI1/MDYtNTA1My5qcGVn.jpeg
     width: 375
     height: 600
-  listen: null
+  listen:
+    url: https://archive.org/details/Sawpit_1st-Material-demo-1995
+    platform: archive
+    embed:
+      type: archive
+      item: Sawpit_1st-Material-demo-1995
+      files:
+      - media/user/SCRAPE/test/2016-04-sawpit/extracted/Sawpit/01 Tired-Fine-Tired.mp3
+      - media/user/SCRAPE/test/2016-04-sawpit/extracted/Sawpit/02 Bounce At Bottom.mp3
+      - media/user/SCRAPE/test/2016-04-sawpit/extracted/Sawpit/03 Cut.mp3
+      - media/user/SCRAPE/test/2016-04-sawpit/extracted/Sawpit/04 Rough Trade (S.L.F.).mp3
+      - media/user/SCRAPE/test/2016-04-sawpit/extracted/Sawpit/05 Under Act.mp3
+    tracks:
+    - title: Tired-Fine-Tired
+      seconds: 210.44
+    - title: Bounce At Bottom
+      seconds: 182.96
+    - title: Cut
+      seconds: 233.98
+    - title: Rough Trade (S.L.F.)
+      seconds: 174.92
+    - title: Under Act
+      seconds: 195.29
+    source: editor
   source: https://www.discogs.com/release/36085567-Sawpit-1st-Material
   with_links: []
 - title: Sawpit

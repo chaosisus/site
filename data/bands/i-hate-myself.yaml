@@ -88,7 +88,27 @@ releases:
     url: https://i.discogs.com/NceKelj2zseRNyVYNXIAesP-xydjsi2RAkH9s0MCYMU/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTE0/ODMtMTIwMTAyOTEz/OS5qcGVn.jpeg
     width: 500
     height: 500
-  listen: null
+  listen:
+    url: https://archive.org/details/chaosis-i-hate-myself-strikeforce-diablo-split-1997
+    platform: archive
+    embed:
+      type: archive
+      item: chaosis-i-hate-myself-strikeforce-diablo-split-1997
+      files:
+      - 01 - I Hate Myself - To A Husband At War.mp3
+      - 02 - Strikeforce Diablo - Lift Me Up.mp3
+      - 03 - Strikeforce Diablo - Sleepyhollow.mp3
+    tracks:
+    - title: To A Husband At War
+      seconds: 185.447
+      side: I Hate Myself
+    - title: Lift Me Up
+      seconds: 139.093
+      side: Strikeforce Diablo
+    - title: Sleepyhollow
+      seconds: 195.809
+      side: Strikeforce Diablo
+    source: editor
   source: https://musicbrainz.org/release-group/cd323c53-cd86-4e93-abfe-1418236080a9
   with_links:
   - name: Strikeforce Diablo
