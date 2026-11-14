@@ -88,7 +88,12 @@ releases:
     url: https://i.discogs.com/q6lssqZ1BsX8CTbucPewJYk9m_QDIbCD2EBLLKViXXA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzY0/MjEtMTcwMDgyMzEz/Mi02NDY2LmpwZWc.jpeg
     width: 600
     height: 598
-  listen: null
+  listen:
+    url: https://trikorona.bandcamp.com/album/split-7-with-no-yard
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2721941360
   source: https://www.discogs.com/release/4576421-No-Yard-Trikorona-No-Yard-Trikorona
   with_links:
   - name: No-Yard
@@ -203,7 +208,12 @@ releases:
     url: https://i.discogs.com/SxgwTjXGprrdsYezrG2gQlHc6BjLahdaSq9owvnv2Fo/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzYw/NzU1LTE2OTAxMjQ1/OTQtODE5OS5qcGVn.jpeg
     width: 600
     height: 541
-  listen: null
+  listen:
+    url: https://trikorona.bandcamp.com/album/various-embarrassements
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3689578472
   source: https://www.discogs.com/release/27760755-Trikorona-様々な困惑-Various-Embarassements
   with_links: []
 live:

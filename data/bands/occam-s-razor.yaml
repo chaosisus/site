@@ -59,7 +59,12 @@ releases:
     url: https://i.discogs.com/Aai7Dudt2PI3VD0SReoSaUxgEqh5ewygNd-vbU36ny4/rs:fit/g:sm/q:90/h:475/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDI5/NzI3LTE1NzQzNjYz/OTItNzI5OC5qcGVn.jpeg
     width: 600
     height: 475
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=e9RDqzln1xE
+    platform: youtube
+    embed:
+      type: youtube
+      video: e9RDqzln1xE
   source: https://www.discogs.com/release/14429727-Occams-Razor-4-Business-Card-Cdr-Demo
   with_links: []
 - title: Split

@@ -69,7 +69,12 @@ releases:
     url: https://coverartarchive.org/release/9701d3c1-2c38-4c9d-adf1-a538b011decd/37907483367-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=pqvbTCtTVwM
+    platform: youtube
+    embed:
+      type: youtube
+      video: pqvbTCtTVwM
   source: https://musicbrainz.org/release-group/818e1d72-fd00-481f-90f5-14826d3bdf55
   with_links:
   - name: Icon Of Hyemes

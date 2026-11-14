@@ -42,7 +42,12 @@ releases:
     url: https://i.discogs.com/AZJdOV9lcM2PCfeeNbbyj0iS_UcN2oSwgWhh3AnlIOI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDg3/NjMtMTQwODA1Nzg3/MS0yODk3LmpwZWc.jpeg
     width: 600
     height: 596
-  listen: null
+  listen:
+    url: https://hamilton666.bandcamp.com/album/complete-recorded-works-1997-1999
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3479722089
   source: https://www.discogs.com/master/3167094-Hamilton-11-From-This-Wicked-Fall
   with_links: []
 - title: Split

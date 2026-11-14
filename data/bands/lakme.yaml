@@ -40,7 +40,12 @@ releases:
     url: https://i.discogs.com/op7_EQ0Dx04hmatBhJt2LtXh2TH2YAWdDTujt4joGi0/rs:fit/g:sm/q:90/h:138/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzcw/NzgtMTM0OTgxNDg5/MC00MjcyLmpwZWc.jpeg
     width: 150
     height: 138
-  listen: null
+  listen:
+    url: https://sadexratrecords.bandcamp.com/album/discography-2006-2009
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 407711082
   source: https://www.discogs.com/release/3937078-Lakmé-Lakmé
   with_links: []
 - title: Lakmé

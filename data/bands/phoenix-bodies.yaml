@@ -116,7 +116,7 @@ releases:
     url: https://coverartarchive.org/release/f5fc601e-06c6-4ed6-8b07-8827bcdb3c10/13176004990-500.jpg
     width: 500
     height: 500
-  listen: &id001
+  listen:
     url: https://initrecords.bandcamp.com/album/phoenix-bodies-tyranny-of-shaw-split
     platform: bandcamp
     embed:
@@ -135,7 +135,12 @@ releases:
     url: https://coverartarchive.org/release/6ec79078-1606-47f8-9a11-ca6fd0ed139a/42488986464-1200.jpg
     width: 1200
     height: 1200
-  listen: *id001
+  listen:
+    url: https://initrecords.bandcamp.com/album/phoenix-bodies-tyranny-of-shaw-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1415846728
   source: https://musicbrainz.org/release-group/6aebaf41-d091-436e-bbd2-d41c787ed88a
   with_links:
   - name: The Dream Is Dead
@@ -211,7 +216,12 @@ releases:
     url: https://coverartarchive.org/release/fa9a9559-7bd5-4b81-9503-bf22e2b1551b/42488946943-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://gileadmedia.bandcamp.com/album/hewhocorrupts-phoenix-bodies-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4124038816
   source: https://musicbrainz.org/release-group/847bf911-ca05-4f03-85a4-42579cee6e86
   with_links:
   - name: Hewhocorrupts

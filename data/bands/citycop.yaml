@@ -195,7 +195,12 @@ releases:
     url: https://i.discogs.com/xbhF1HrSmGEU_Fwe7y8lSLRzRejYyV6ExsYtEfTqO88/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NjQy/OTEtMTQ4NTk4NzMz/Mi00MTc1LmpwZWc.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://friendlyotter.bandcamp.com/album/fo-60-4-way-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1303484706
   source: https://www.discogs.com/release/9764291-Gillian-Carter-Wounded-Knee-9-Messes-CityCop-4-Way-Split
   with_links:
   - name: Gillian Carter

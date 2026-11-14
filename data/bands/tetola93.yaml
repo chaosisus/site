@@ -44,7 +44,12 @@ releases:
     url: https://i.discogs.com/wrtO9V0rthxvg2ONmp9zUx-NZcCndwJ6esBCBIOVZuo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODI0/NjAtMTMzNjE3NTcx/My5qcGVn.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://phone3.bandcamp.com/album/phone-tetola93-ao-3way
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4101685982
   source: https://www.discogs.com/release/3582460-Phone-3-Tetola93-Ao-10-3WAY
   with_links:
   - name: Phone

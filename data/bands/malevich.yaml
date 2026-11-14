@@ -92,7 +92,12 @@ releases:
     url: https://i.discogs.com/ZDJXK-vToS_Q4FOIjFXsX4UAicANtrWizvnvJoAtaLo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDA0/NzAyLTE2NjIyMzEx/NTMtODYxOC5wbmc.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/understanding
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 793155748
   source: https://www.discogs.com/master/2771624-Malevich-R-Josef-Heel-Turn-Wanderer-10-Meditations-In-Affinity-Understanding
   with_links:
   - name: R. Josef

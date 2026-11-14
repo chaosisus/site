@@ -90,7 +90,12 @@ releases:
     url: https://f4.bcbits.com/img/a2257776243_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://squareofoppositionrecords.bandcamp.com/album/4-way-split-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1873837841
   source: https://wewereskeletons.bandcamp.com/album/4-way-split
   with_links:
   - name: Florence & Libby

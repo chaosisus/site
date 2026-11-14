@@ -62,7 +62,12 @@ releases:
     url: https://i.discogs.com/EGZ1JSwWXQ79WsgxUb6G-B-hpZx66gjvHDC2AxRpRzE/rs:fit/g:sm/q:90/h:373/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzQ5/NDEwLTE3MjIyNjc2/MDYtMTAyNS5qcGVn.jpeg
     width: 600
     height: 373
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=DUMpK8RTU7Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: DUMpK8RTU7Q
   source: https://www.discogs.com/master/3555625-Holocron-2-Demo
 - title: Split
   type: split

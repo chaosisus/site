@@ -51,7 +51,12 @@ releases:
     url: https://i.discogs.com/OnXRQup4M8W_jUsKzj3MllxbOanCep_Ozgm4wehUnAc/rs:fit/g:sm/q:90/h:569/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MTM3/NzctMTcyNjczNjA0/Ni00MTEyLmpwZWc.jpeg
     width: 600
     height: 569
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=0LgaWU6paCo
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0LgaWU6paCo
   source: https://www.discogs.com/master/1745430-Shadows-And-The-Silence-Robots-Dont-Cry-Summer-Tour-7
   with_links:
   - name: Robots Don't Cry

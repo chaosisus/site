@@ -64,7 +64,12 @@ releases:
     url: https://i.discogs.com/icKbmg8RLPnZIOkVNNP_m_CFhb9w0NoIP3M-xOYdPQ8/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzODYx/MDAtMTQ4MjE3OTIx/MS05OTU3LmpwZWc.jpeg
     width: 600
     height: 450
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=D0mHZ_BXX08
+    platform: youtube
+    embed:
+      type: youtube
+      video: D0mHZ_BXX08
   source: https://www.discogs.com/release/4386100-And-They-Say-Echo-Echo-Landscape-Ju-Förr-Desto-Bättre
   with_links:
   - name: Echo, Echo, Landscape!

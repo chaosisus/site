@@ -41,7 +41,12 @@ releases:
     url: https://i.discogs.com/K6dkThQL_K4F3cK5yol7qfB9X37SJ9A8V0uiJUcszCE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTAx/Ny0xMjk1NDgwNTMx/LmpwZWc.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=Bo9NHzz6o7c
+    platform: youtube
+    embed:
+      type: youtube
+      video: Bo9NHzz6o7c
   source: https://www.discogs.com/master/1179768-Forstella-Ford-The-Assistant-2-Forstella-Ford-The-Assistant
   with_links:
   - name: Forstella Ford

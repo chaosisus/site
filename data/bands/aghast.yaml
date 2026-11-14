@@ -207,7 +207,12 @@ releases:
     url: https://f4.bcbits.com/img/a2564826012_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://aurevoirbaronnoir.bandcamp.com/track/au-feu
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 2755782639
   source: https://aurevoirbaronnoir.bandcamp.com/album/aghast-baron-noir-split-release
   with_links:
   - name: Baron Noir

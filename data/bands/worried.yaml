@@ -96,7 +96,12 @@ releases:
     url: https://i.discogs.com/nsIwFnNE4NpWklUP7EejQcuK5rZ3H9OW71TnK-YqT40/rs:fit/g:sm/q:90/h:256/w:248/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODQ5/Nzc2LTE3ODM3MjE3/NzEtNzE4NC5wbmc.jpeg
     width: 248
     height: 256
-  listen: null
+  listen:
+    url: https://worriedgrind.bandcamp.com/album/split-with-justletmego
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3248534360
   source: https://www.discogs.com/release/37849776-Worried-2-With-Hate
   with_links: []
 live: []

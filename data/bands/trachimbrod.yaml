@@ -43,7 +43,12 @@ releases:
     url: https://i.discogs.com/lCP4r_fBEgYlhW1aVad2LbFzeb_RM9tQf6Ei0k5R0Gg/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjU0/OTktMTMyNzUxMTMz/OC5qcGVn.jpeg
     width: 300
     height: 300
-  listen: null
+  listen:
+    url: https://tokyojupiter.bandcamp.com/track/patterns-are-forlorn
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 301531162
   source: https://www.discogs.com/release/3365499-Come-Across-Trachimbrod-Eating-People-Is-Easy
   with_links: []
 - title: Eclarion

@@ -160,7 +160,12 @@ releases:
     url: https://coverartarchive.org/release/e62b7c84-2005-4d52-9874-dee270363756/41483604851-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=Y_GtGgKNxdM
+    platform: youtube
+    embed:
+      type: youtube
+      video: Y_GtGgKNxdM
   source: https://musicbrainz.org/release-group/eb57879c-8d1e-4f84-9249-aaa7d7a2fb45
   with_links: []
 - title: Split

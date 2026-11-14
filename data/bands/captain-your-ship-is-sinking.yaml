@@ -130,7 +130,12 @@ releases:
     url: https://i.discogs.com/vRwVqte-2t3JpZFbh639e5tLUBGXl5DJ2ci8G0vNt64/rs:fit/g:sm/q:90/h:254/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTAw/NjEyLTE2NzQ4MTQ3/NDYtOTQ5Ni5qcGVn.jpeg
     width: 600
     height: 254
-  listen: null
+  listen:
+    url: https://emergencerecords.bandcamp.com/album/red-book
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1867619801
   source: https://www.discogs.com/master/2991275-Captain-Your-Ship-Is-Sinking-Life-Without-Soul-Red-Book
   with_links:
   - name: Life Without Soul

@@ -41,7 +41,12 @@ releases:
     url: https://f4.bcbits.com/img/a0935596889_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://trainwreck5.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2321442895
   source: https://trainwreck5.bandcamp.com/album/ep
   with_links: []
 - title: Split

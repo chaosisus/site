@@ -90,7 +90,12 @@ releases:
     url: https://coverartarchive.org/release/409d319a-f87d-4c93-8cad-265c91d4e3e8/41996018496-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://lich.bandcamp.com/album/split-10-w-man-hands
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1113257710
   source: https://musicbrainz.org/release-group/57248025-5904-42d8-ad19-85442342e307
   with_links:
   - name: Human Junk

@@ -44,7 +44,12 @@ releases:
     url: https://coverartarchive.org/release/6e624d92-84a4-4ac2-b0b4-175bef8723ce/17644209056-500.jpg
     width: 500
     height: 500
-  listen: null
+  listen:
+    url: https://youthnovel.bandcamp.com/track/boyish
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 2987419314
   source: https://musicbrainz.org/release-group/a1266a71-66df-4872-b516-9a6c196d9ff0
   with_links: []
 - title: Turned Around Abruptly Beside a Mirror and Jumped at My Own Reflection

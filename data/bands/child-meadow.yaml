@@ -42,7 +42,12 @@ releases:
     url: https://i.discogs.com/H3gaE7q3ucde3JX-5vai1cgE_a4QpzVUUbgZxur7sa8/rs:fit/g:sm/q:90/h:174/w:174/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTk5/MTItMTQ1OTI3OTEw/NS0yOTc0LnBuZw.jpeg
     width: 174
     height: 174
-  listen: null
+  listen:
+    url: https://childmeadow.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3670200659
   source: https://www.discogs.com/release/8319912-Child-Meadow-Child-Meadow
   with_links: []
 - title: Rad

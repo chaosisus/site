@@ -42,7 +42,12 @@ releases:
     url: https://i.discogs.com/lufZQr3k0aK7n-K7euNMWKuYkY_JuxEWy2WWhIPLVnc/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODkz/MzUtMTQwNTUwMjE0/NC03NjE2LmpwZWc.jpeg
     width: 300
     height: 300
-  listen: null
+  listen:
+    url: https://busstoppress.bandcamp.com/album/discography-2010-2012
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3083680062
   source: https://www.discogs.com/release/5889335-Dollores-Dollores
   with_links: []
 - title: Orphan

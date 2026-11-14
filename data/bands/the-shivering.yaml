@@ -41,7 +41,12 @@ releases:
     url: https://i.discogs.com/t2tVqh_2rT0xpnvi_KUz3WbRX1Dd8qs4OL7Mw8ggq_k/rs:fit/g:sm/q:90/h:390/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxODk4/MDEtMTQ1NTQxNTMy/MS0yNDA1LmpwZWc.jpeg
     width: 390
     height: 390
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=vvESfvpZZrk
+    platform: youtube
+    embed:
+      type: youtube
+      video: vvESfvpZZrk
   source: https://www.discogs.com/release/6189801-The-Shivering-Behind-Broken-Eyes
 - title: Split
   type: split

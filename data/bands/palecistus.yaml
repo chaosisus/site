@@ -43,7 +43,12 @@ releases:
     url: https://coverartarchive.org/release/7a5f659b-f570-463c-afd3-2299dab1326e/40672680525-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://palecistusisnotrealemo.bandcamp.com/album/lets-make-something-happen-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3561999441
   source: https://musicbrainz.org/release-group/da5f6e0e-121e-4258-b5f1-48c43f2cbc0a
   with_links: []
 - title: something happens and remains

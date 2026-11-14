@@ -259,7 +259,12 @@ releases:
     url: https://coverartarchive.org/release/e253a746-a828-4d3a-b7c2-c3e616577dcf/41925083384-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=PIkp_OaucB0
+    platform: youtube
+    embed:
+      type: youtube
+      video: PIkp_OaucB0
   source: https://musicbrainz.org/release-group/407f12e6-993b-4d8c-be89-fd3435211bb3
   with_links:
   - name: Dead City

@@ -46,7 +46,12 @@ releases:
     url: https://i.discogs.com/XLs0HIRXE0uiv4OWMiPZfDcaMhoCjPHAmDoGqSWTUsI/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTQy/NjIwLTE3OTA0NTM1/ODYtMjA5OC5qcGVn.jpeg
     width: 593
     height: 600
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=aj_VJ9OZyzQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: aj_VJ9OZyzQ
   source: https://www.discogs.com/release/38542620-Age-Sixteen-Wren-Lloyd-Age-Sixteen-Wren-Lloyd
   with_links:
   - name: Wren Lloyd

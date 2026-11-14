@@ -189,7 +189,12 @@ releases:
     url: https://i.discogs.com/Z0r-aIZgvqxYObLGGCoNzV0jqmj8hO1-6IVKbPNnZMk/rs:fit/g:sm/q:90/h:392/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjYy/NDQtMTMzNTUzNzk5/NS5qcGVn.jpeg
     width: 400
     height: 392
-  listen: null
+  listen:
+    url: https://timeasacolor.bandcamp.com/album/time-17-leave-nothing-but-footprints-take-nothing-but-photographs-chapter-ii-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 40307917
   source: https://www.discogs.com/master/612270-The-Rabbit-Theory-Kids-Return-2-Duct-Hearts-Eucalypt-Leave-Nothing-But-Footprints-Take-Nothing-But-P
   with_links:
   - name: The Rabbit Theory
