@@ -97,6 +97,8 @@ members:
   also:
   - name: Reverie
     slug: reverie
+  - name: well fallen
+    slug: well-fallen
 - name: Casey Green
   id: null
   status: former
@@ -104,7 +106,11 @@ members:
   - bass
   years: 2021-2023
   also: []
-connected: []
+connected:
+- name: well fallen
+  slug: well-fallen
+  via:
+  - Jack Waechter
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/antlr
