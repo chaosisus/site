@@ -1,0 +1,87 @@
+name: 偶人
+slug: gu-jin
+aka:
+- Gu-Jin
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: 偶人 (Gu-Jin) is a screamo and emoviolence band from Tokyo, Japan.
+description_source:
+  label: Bandcamp
+  url: https://gu-jin.bandcamp.com
+photo:
+  url: https://iili.io/o9OzbOx.jpg
+  width: 640
+  height: 427
+  page: https://freeimage.host/i/o9OzbOx
+  credit: Submitted photo
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://gu-jin.bandcamp.com
+releases:
+- title: Untitled
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3099428278_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gu-jin.bandcamp.com/album/untitled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 831983432
+  source: https://gu-jin.bandcamp.com/album/untitled
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - '5000'
+  cover:
+    url: https://f4.bcbits.com/img/a2280768804_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gu-jin.bandcamp.com/album/5000-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3031190639
+  source: https://gu-jin.bandcamp.com/album/5000-split
+  with_links:
+  - name: '5000'
+    slug: null
+live: []
+members:
+- name: コジマアツヲ
+  id: mb:e45d2fb1-616f-4ffa-bba8-01004409c815
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: moreru
+    slug: moreru
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%E5%81%B6%E4%BA%BA
+- label: Bandcamp
+  url: https://gu-jin.bandcamp.com
