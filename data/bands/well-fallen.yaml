@@ -94,8 +94,20 @@ releases:
   source: https://wellfallen.bandcamp.com/album/2025
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Jack Waechter
+  id: discogs:15411138
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: ANTLR
+    slug: antlr
+connected:
+- name: ANTLR
+  slug: antlr
+  via:
+  - Jack Waechter
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/well+fallen
