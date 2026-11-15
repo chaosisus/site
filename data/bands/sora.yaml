@@ -1,0 +1,135 @@
+name: Sora
+slug: sora
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Hachiōji
+region: Tokyo
+geo: null
+formed: 2002
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 灯台の上で待つ (2012)'
+periods: null
+description: Japanese band whose early screamo sound developed into emo and indie rock. They disbanded in 2012.
+description_source:
+  label: Nikucube
+  url: https://nikucube.com/p/second-wave-japanese-screamo-2002
+photo:
+  url: /images/bands/sora-live-nagoya-2012.jpg
+  width: 480
+  height: 360
+  page: https://www.youtube.com/watch?v=GD3R3lhwy18
+  credit: Live video, Nagoya Club Rock'n'Roll, 2012-11-17
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2443270-Sora-10
+releases:
+- title: Demo
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/vWSmXxByZjhEhCkRnjYmM1WlYCWQ_WuVPsUzT206SRw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDUz/MzYtMTY3MzExODA2/NC04ODA0LmpwZWc.jpeg
+    width: 600
+    height: 593
+  listen:
+    url: https://www.youtube.com/watch?v=UKO5nz17J1g
+    platform: youtube
+    embed:
+      type: youtube
+      video: UKO5nz17J1g
+    tracks:
+    - title: Sora No Shita
+      start: 0
+    - title: Mushoku No Keshiki
+      start: 231
+  source: https://www.discogs.com/release/3145336-Sora-10-Demo
+- title: Doors
+  type: split
+  year: 2006
+  with:
+  - Revival Sleep
+  - Forgetmenot
+  - Folio
+  cover:
+    url: https://i.discogs.com/DrdZ04di_MHqO0qe2hEVvCAGOdN6GPgGnm7E0gqfqMc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0ODg3/NDctMTM2NjMzMDgx/Ni0yODYxLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=ls1qVDQzQsg
+    platform: youtube
+    embed:
+      type: youtube
+      video: ls1qVDQzQsg
+  source: https://www.discogs.com/release/4488747-Revival-Sleep-Forget-Me-Not-Sora-10-Folio-4-Doors
+  with_links:
+  - name: Revival Sleep
+    slug: null
+  - name: Forgetmenot
+    slug: forget-me-not
+  - name: Folio
+    slug: null
+- title: 耳鳴りとその訳
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/iDgzdEJR1GF7aqezRXbuD_DJ54HA41INCjb1-IgwVCw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODg3/NzYtMTY1MzE2MjMx/NS0yOTE1LmpwZWc.jpeg
+    width: 600
+    height: 592
+  listen:
+    url: https://www.youtube.com/watch?v=awnp8JrUGYc
+    platform: youtube
+    embed:
+      type: youtube
+      video: awnp8JrUGYc
+    tracks:
+    - title: 空の下
+      start: 0
+    - title: モノクローム
+      start: 259
+    - title: 飛べない鳥は夢を見る
+      start: 752
+    - title: Last Days
+      start: 1019
+    - title: 新世界
+      start: 1407
+  source: https://www.discogs.com/release/3488776-Sora-10-耳鳴りとその訳
+- title: いつかのテープレコーダー
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/Y2tjAgLEp2KQkn3pcRx6TQFS5jPeLmsyqRSxeJLKC9U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0ODg2/ODktMTY3MjM1NDE4/NS02NTU1LmpwZWc.jpeg
+    width: 600
+    height: 594
+  listen: null
+  source: https://www.discogs.com/release/4488689-Sora-10-いつかのテープレコーダー
+- title: 灯台の上で待つ
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://i.discogs.com/f8Ukm6f8P283blg31kImSnxZ5yHTQNSa-EzOczBEDN0/rs:fit/g:sm/q:90/h:500/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0ODg2/OTYtMTM2NjMyODY4/NS0yNTcxLmpwZWc.jpeg
+    width: 560
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=4hjO7d-6bSk
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4hjO7d-6bSk
+  source: https://www.discogs.com/release/4488696-Sora-10-灯台の上で待つ
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2443270-Sora-10

@@ -1,0 +1,90 @@
+name: Creep
+slug: creep
+aka: []
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Osaka
+region: null
+geo: null
+formed: 1999
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Unfold (2002)'
+periods: null
+description: Screamo band from Osaka, Japan.
+description_source:
+  label: Nikucube
+  url: https://nikucube.com/p/first-wave-japanese-screamo-1993
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2636522-Creep-9
+releases:
+- title: My Self Portrait
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/GfkDMlfTYuWjfGY_ynh5LvLCaZ8lp3XHVInnkYSTOzE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODQy/MDUtMTM2OTA5MzE3/Mi0zNzY2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=xdcD6YzaSpw
+    platform: youtube
+    embed:
+      type: youtube
+      video: xdcD6YzaSpw
+    tracks:
+    - title: Intro
+      start: 0
+    - title: Entered me
+      start: 179
+    - title: Cynicism
+      start: 400
+    - title: Narrow
+      start: 497
+    - title: Link up
+      start: 728
+    - title: Wall
+      start: 867
+    - title: Nothing
+      start: 1058
+  source: https://www.discogs.com/release/4584205-Creep-9-My-Self-Portrait
+- title: Unfold
+  type: split
+  year: 2002
+  with:
+  - Karma Stench
+  - Dig A Hole
+  cover:
+    url: https://i.discogs.com/1YSYMeKTHvRtkIwD4ofc3YQzfhZkv6q3-vxs-KLsR_o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDc2/NzUtMTMxNzk3MDgx/Ny5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/3147675-Creep-9-Karma-Stench-Dig-A-Hole-Unfold
+  with_links:
+  - name: Karma Stench
+    slug: null
+  - name: Dig A Hole
+    slug: null
+- title: 2song demo
+  type: ep
+  year: null
+  with: []
+  cover:
+    url: https://i.discogs.com/wkoPp0xyhj3zIIYAPPBCzzafp6N8ekBh278RDYipl2Y/rs:fit/g:sm/q:90/h:600/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDQ3/MDAyLTE1MjcyMjM0/NTMtMTQ1MS5qcGVn.jpeg
+    width: 387
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/12047002-Creep-9-2song-demo
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2636522-Creep-9
