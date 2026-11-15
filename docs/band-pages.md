@@ -16,7 +16,7 @@ Hugo reads these files and builds a page for each band with `content/bands/_cont
 | `city`, `region` | The band's home city and state or province. |
 | `geo` | The city's `lat` and `lon` for the map. GeoNames must match the city and country to one place. A country alone has no map pin. |
 | `formed` | The formation year. Required for a public listing. |
-| `formed_basis` | `source` means a source states the formation year. `first_release` means the year comes from the first record. The page labels this year "first record". |
+| `formed_basis` | `source` means a source states the formation year. `first_release` means the first known release year is used as a formation date heuristic. The page labels the year "formed", with a tooltip explaining the estimate. |
 | `ended` | The last active year, or `null`. |
 | `status` | `active`, `inactive`, or `unknown`. Required for a public listing. |
 | `status_basis` | `source` means the status comes from a source. `last_release` means the latest record determines the status. A record from the last five years means active. |

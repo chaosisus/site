@@ -9,7 +9,7 @@
   {{ partial "photo.html" (dict "photo" .Params.photo "name" $name) }}
   <span class="name" style="--nl:{{ partial "name-length.html" $name }}">{{ $name }}</span>
   <span class="from">{{ partial "place.html" . | default "—" }}</span>
-  {{- $tip := cond (eq .Params.formed_basis "first_release") ` title="year of first record"` "" }}
+  {{- $tip := cond (eq .Params.formed_basis "first_release") ` title="formation year estimated from the first known release"` "" }}
   <span class="formed"{{ $tip | safeHTMLAttr }}>{{ .Params.formed }}</span>
   <span class="years"{{ $tip | safeHTMLAttr }}>{{ partial "years.html" . | default "—" }}</span>
   {{- $likely := eq .Params.status_basis "last_release" }}{{ $quote := .Params.status_note | default "" }}
