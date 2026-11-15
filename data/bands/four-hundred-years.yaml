@@ -249,6 +249,8 @@ members:
     slug: null
   - name: Soulfish
     slug: null
+  - name: Delegate
+    slug: null
 - name: Dave Jackson
   id: discogs:1627309
   status: current
@@ -290,14 +292,6 @@ members:
   - bass
   years: 1996–1999
   also: []
-- name: Darron Hollowell
-  id: mb:4d4fdc1a-6e24-4b46-bcf1-2b99e3b1c83a
-  status: former
-  roles: []
-  years: null
-  also:
-  - name: Delegate
-    slug: null
 connected: []
 sources:
 - label: MusicBrainz
