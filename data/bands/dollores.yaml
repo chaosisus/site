@@ -42,12 +42,7 @@ releases:
     url: https://i.discogs.com/lufZQr3k0aK7n-K7euNMWKuYkY_JuxEWy2WWhIPLVnc/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODkz/MzUtMTQwNTUwMjE0/NC03NjE2LmpwZWc.jpeg
     width: 300
     height: 300
-  listen:
-    url: https://busstoppress.bandcamp.com/album/discography-2010-2012
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3083680062
+  listen: null
   source: https://www.discogs.com/release/5889335-Dollores-Dollores
   with_links: []
 - title: Orphan
@@ -67,6 +62,45 @@ releases:
       track: 3528503784
   source: https://dollores.bandcamp.com/album/orphan
   with_links: []
+- title: Discography 2010-2012
+  type: comp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3247143135_10.jpg
+    width: 768
+    height: 1200
+  listen:
+    url: https://busstoppress.bandcamp.com/album/discography-2010-2012
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3083680062
+      track: 800154847
+    tracks:
+    - title: Intro
+      seconds: 32.287
+    - title: Doors and dreams
+      seconds: 166.792
+    - title: Barbarian
+      seconds: 115.931
+    - title: Something Nothing
+      seconds: 188.473
+    - title: Smth.wrong
+      seconds: 114.704
+    - title: How does it feel?
+      seconds: 185.104
+    - title: Your you
+      seconds: 138.344
+    - title: Bondage
+      seconds: 158.171
+    - title: Птицей уставшей
+      seconds: 119.484
+    - title: Orphan
+      seconds: 119.171
+    - title: I'm coming home
+      seconds: 166.844
+  source: https://busstoppress.bandcamp.com/album/discography-2010-2012
 live: []
 members:
 - name: Тоня

@@ -88,6 +88,63 @@ releases:
   with_links:
   - name: Off Minor
     slug: off-minor
+- title: anthology
+  type: comp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3639759533_10.jpg
+    width: 1200
+    height: 1081
+  listen:
+    url: https://stalbanskids.bandcamp.com/album/anthology
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2855825523
+      track: 838936300
+    tracks:
+    - title: when we’re but days away from illiteracy
+      seconds: 176.401
+    - title: we all get down to the status quo
+      seconds: 173.987
+    - title: an exercise in self afirmation
+      seconds: 67.75
+    - title: dialogue with a consumer product
+      seconds: 73.88
+    - title: dance on road, dance on street, dance on face
+      seconds: 131.88
+    - title: i am hip-hop
+      seconds: 80.52
+    - title: last drinkers at the modernist hotel
+      seconds: 145.68
+    - title: the children of Marx and Coca-Cola
+      seconds: 121.44
+    - title: Barthes for breakfast
+      seconds: 116.52
+    - title: and with that... summer's kids turned into winter's adults
+      seconds: 109.733
+    - title: seducing an outdated model of youth enragement
+      seconds: 243.197
+    - title: dissthentic penetration (Huggy Bear)
+      seconds: 51.827
+    - title: dialogue with a consumer product (demo)
+      seconds: 102.653
+    - title: taking pot-shots at dead bodies (demo)
+      seconds: 56.813
+    - title: bridging feldman and foucault (demo)
+      seconds: 99.693
+    - title: the children of Marx and Coca-Cola (demo)
+      seconds: 152.36
+    - title: an exercise in self-affirmation (demo)
+      seconds: 111.267
+    - title: untitled (demo)
+      seconds: 313.2
+    - title: live in Rundle Mall pt.1
+      seconds: 632.613
+    - title: live in Rundle Mall pt.2
+      seconds: 617.181
+  source: https://stalbanskids.bandcamp.com/album/anthology
 live:
 - title: St Albans Kids Live!
   url: https://www.youtube.com/watch?v=xGcUbblUKe4

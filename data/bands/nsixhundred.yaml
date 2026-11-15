@@ -94,6 +94,45 @@ releases:
   listen: null
   source: https://www.discogs.com/release/37776111-nsixhundred-Two-Songs
   with_links: []
+- title: Discography '24-'25
+  type: comp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3421059131_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/discography-24-25
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3742705816
+      track: 377523616
+    tracks:
+    - title: and longing for the truth i say...
+      seconds: 103.0
+    - title: yogurt
+      seconds: 125.0
+    - title: immediate sword master
+      seconds: 60.265
+    - title: as fast as a snail
+      seconds: 138.188
+    - title: well guess what?!
+      seconds: 133.0
+    - title: Mr. Noob
+      seconds: 142.542
+    - title: The Duel
+      seconds: 140.747
+    - title: Return of the Shirt
+      seconds: 112.0
+    - title: let's have a ball!!!
+      seconds: 76.742
+    - title: santiago's big day
+      seconds: 85.131
+    - title: blue dream (live)
+      seconds: 168.731
+  source: https://zegemabeachrecords.bandcamp.com/album/discography-24-25
 live:
 - title: nsixhundred live at Mathcore Index Fest 2025 (full set)
   url: https://www.youtube.com/watch?v=jUQ1O3_lxTM

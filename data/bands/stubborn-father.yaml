@@ -126,6 +126,59 @@ releases:
   with_links:
   - name: R3-N7
     slug: null
+- title: 2002-2012
+  type: comp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4217625728_10.jpg
+    width: 600
+    height: 600
+  listen:
+    url: https://meatcubelabel.bandcamp.com/album/2002-2012
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1854997136
+      track: 1339186341
+    tracks:
+    - title: 十二日目の麓 (The Beginning of the 12th Day)
+      seconds: 303.025
+    - title: イデア (Idea)
+      seconds: 188.493
+    - title: 揺れる扉 (Swinging Door)
+      seconds: 134.937
+    - title: 依存 (Dependence)
+      seconds: 112.003
+    - title: 理論と無限 (Theory and Infinity)
+      seconds: 138.386
+    - title: 止まらない手拍手 (Unstoppable Clapping)
+      seconds: 91.0
+    - title: 思想信念 (Thought Conviction)
+      seconds: 98.636
+    - title: ガラクタな楽園 (Junk Paradise)
+      seconds: 176.246
+    - title: PAST MYSELF
+      seconds: 126.0
+    - title: NEVERENDING PATH
+      seconds: 188.0
+    - title: UNFAIR DEW
+      seconds: 85.811
+    - title: OVERFLOW
+      seconds: 147.993
+    - title: TWO HANDS
+      seconds: 137.29
+    - title: HEAVY STAKE
+      seconds: 97.808
+    - title: IGNORANCE
+      seconds: 94.5
+    - title: NUMBNESS
+      seconds: 99.2
+    - title: HYPOCRISY
+      seconds: 94.4
+    - title: ENABLE
+      seconds: 108.553
+  source: https://meatcubelabel.bandcamp.com/album/2002-2012
 - title: Split
   type: split
   year: 2014

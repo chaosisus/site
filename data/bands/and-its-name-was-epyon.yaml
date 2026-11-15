@@ -42,20 +42,6 @@ links:
 - label: bandcamp
   url: https://anditsnamewasepyon.bandcamp.com
 releases:
-- title: Split
-  type: split
-  year: 2018
-  with:
-  - Without
-  cover:
-    url: https://i.discogs.com/TXWlMzjmzNZZrrVYLB-V7cQGOKwsMGefxpbYKOMi2n4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzIz/MjY2LTE1NTIyNTQ1/NTAtMjY0OS5qcGVn.jpeg
-    width: 600
-    height: 600
-  listen: null
-  source: https://www.discogs.com/release/12323266-And-Its-Name-Was-Epyon-Without-10-And-Its-Name-Was-Epyon-Without
-  with_links:
-  - name: Without
-    slug: without
 - title: '...And Its Name Was Epyon'
   type: ep
   year: 2018
@@ -79,6 +65,20 @@ releases:
       start: 475
   source: https://www.youtube.com/watch?v=32Fbf8Opg_M
   with_links: []
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Without
+  cover:
+    url: https://i.discogs.com/TXWlMzjmzNZZrrVYLB-V7cQGOKwsMGefxpbYKOMi2n4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzIz/MjY2LTE1NTIyNTQ1/NTAtMjY0OS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/12323266-And-Its-Name-Was-Epyon-Without-10-And-Its-Name-Was-Epyon-Without
+  with_links:
+  - name: Without
+    slug: without
 - title: 'Meditations In Affinity: Cultivation'
   type: split
   year: 2019
@@ -122,6 +122,39 @@ releases:
       track: 3206674011
   source: https://larry187.bandcamp.com/album/visit-to-a-grave
   with_links: []
+- title: 2018-2019
+  type: comp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3175003403_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/2018-2019
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3034418593
+      track: 1697849412
+    tracks:
+    - title: War in the Pocket
+      seconds: 217.296
+    - title: Dark Histories
+      seconds: 258.293
+    - title: Return to Forever
+      seconds: 259.541
+    - title: Side 7 (split version)
+      seconds: 112.281
+    - title: Granada
+      seconds: 229.981
+    - title: Side 7
+      seconds: 113.162
+    - title: Rudah
+      seconds: 137.078
+    - title: Living Dead Division
+      seconds: 246.235
+  source: https://tombtreetapes.bandcamp.com/album/2018-2019
 live:
 - title: AND ITS NAME WAS EPYON - Live @ Dilly Dally Festival 3 / Underground Arts  11/15/25
   url: https://www.youtube.com/watch?v=3rfEbm9UtvI

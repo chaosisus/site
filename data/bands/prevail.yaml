@@ -144,6 +144,87 @@ releases:
   listen: null
   source: https://www.discogs.com/release/36974010-Prevail-2-Time-To-Die
   with_links: []
+- title: Curtain Call
+  type: comp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1649558557_10.jpg
+    width: 395
+    height: 400
+  listen:
+    url: https://stickfigurerecordings.bandcamp.com/album/curtain-call
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3801018492
+      track: 2082158688
+    tracks:
+    - title: Carousel
+      seconds: 78.773
+    - title: Burn
+      seconds: 144.44
+    - title: Your Last Chance
+      seconds: 74.4
+    - title: Dominion
+      seconds: 88.373
+    - title: Spark
+      seconds: 91.68
+    - title: Ol' Man Johnson
+      seconds: 87.52
+    - title: Barrier To Separate
+      seconds: 160.96
+    - title: Nine
+      seconds: 145.76
+    - title: Harvest
+      seconds: 83.88
+    - title: Fifty Second Warning
+      seconds: 62.253
+    - title: Mark
+      seconds: 209.08
+    - title: Take It Lightly
+      seconds: 121.76
+    - title: No Apologies
+      seconds: 149.96
+    - title: Sleeper
+      seconds: 117.053
+    - title: New Foundations
+      seconds: 91.56
+    - title: Persona Non Grata
+      seconds: 106.853
+    - title: What Comes First
+      seconds: 90.213
+    - title: Invertebrate
+      seconds: 101.907
+    - title: Candy Coated
+      seconds: 123.707
+    - title: Inertia
+      seconds: 171.213
+    - title: Nine
+      seconds: 148.253
+    - title: Premonition
+      seconds: 140.093
+    - title: Age
+      seconds: 139.507
+    - title: Friend
+      seconds: 140.547
+    - title: Candy Coated
+      seconds: 143.373
+    - title: Inertia
+      seconds: 177.48
+    - title: Steel
+      seconds: 115.413
+    - title: Rhetoric
+      seconds: 148.213
+    - title: Judge And Jury
+      seconds: 228.093
+    - title: Self Addressed Stamped Envelope
+      seconds: 152.213
+    - title: Model
+      seconds: 179.08
+    - title: Untitled Bonus Track
+      seconds: 41.067
+  source: https://stickfigurerecordings.bandcamp.com/album/curtain-call
 - title: Faded Words...
   type: lp
   year: null

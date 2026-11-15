@@ -82,6 +82,51 @@ releases:
   with_links:
   - name: Jason And The Argonauts
     slug: null
+- title: The Sound of Gefle 1998-2001...
+  type: comp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2451832115_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://honeysucklerecords.bandcamp.com/album/the-sound-of-gefle-1998-2001
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3937862563
+      track: 899533497
+    tracks:
+    - title: Picture This
+      seconds: 135.333
+    - title: 62 Degrees Left
+      seconds: 99.359
+    - title: Busstop Headache
+      seconds: 146.828
+    - title: Narjana Lied
+      seconds: 154.496
+    - title: Numero Uno
+      seconds: 114.667
+    - title: Castro Hi-Fi Lies
+      seconds: 143.833
+    - title: Sandviken
+      seconds: 82.333
+    - title: Action Reaction
+      seconds: 129.167
+    - title: Safe/Secure
+      seconds: 125.333
+    - title: Micro Emission
+      seconds: 174.0
+    - title: Delete
+      seconds: 180.333
+    - title: Contra Plus Zero
+      seconds: 175.333
+    - title: Gattaca
+      seconds: 213.333
+    - title: School Dance
+      seconds: 212.0
+  source: https://honeysucklerecords.bandcamp.com/album/the-sound-of-gefle-1998-2001
 live: []
 members:
 - name: Ralf Kuja-Halkola

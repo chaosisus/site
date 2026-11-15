@@ -40,12 +40,7 @@ releases:
     url: https://i.discogs.com/op7_EQ0Dx04hmatBhJt2LtXh2TH2YAWdDTujt4joGi0/rs:fit/g:sm/q:90/h:138/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzcw/NzgtMTM0OTgxNDg5/MC00MjcyLmpwZWc.jpeg
     width: 150
     height: 138
-  listen:
-    url: https://sadexratrecords.bandcamp.com/album/discography-2006-2009
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 407711082
+  listen: null
   source: https://www.discogs.com/release/3937078-Lakmé-Lakmé
   with_links: []
 - title: Lakmé
@@ -106,6 +101,69 @@ releases:
   with_links:
   - name: Bökanövsky
     slug: bokanovsky
+- title: Discography 2006-2009
+  type: comp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4124418616_10.jpg
+    width: 438
+    height: 500
+  listen:
+    url: https://sadexratrecords.bandcamp.com/album/discography-2006-2009
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 407711082
+      track: 2081949255
+    tracks:
+    - title: Labutí Píseň
+      seconds: 133.16
+    - title: První Píseň O Naději
+      seconds: 354.547
+    - title: Krajina Živoucí Smrti II
+      seconds: 253.24
+    - title: 'Život: Prodáno'
+      seconds: 214.84
+    - title: Potkávám Tě U Dveří (Každý Den)
+      seconds: 225.414
+    - title: Krajina Živoucí Smrti
+      seconds: 269.44
+    - title: Stálo To Za To?
+      seconds: 255.96
+    - title: F.XX
+      seconds: 145.2
+    - title: 100000 Stránek
+      seconds: 279.0
+    - title: Solidarity (Saidiwas)
+      seconds: 138.374
+    - title: Naučil Jsem Se Tě Nevidět Celou
+      seconds: 357.0
+    - title: I Love Hardcore Boys (Limp Wrist)
+      seconds: 60.534
+    - title: Bestie
+      seconds: 211.787
+    - title: Bludičky
+      seconds: 150.134
+    - title: Nechci Dovolenou, Chci Volnost
+      seconds: 193.347
+    - title: Bez Směru
+      seconds: 186.707
+    - title: Nejsem Tvůj Splněný Sen
+      seconds: 147.6
+    - title: '... A Tolik Bych Si Přál Aby To Pochopili'
+      seconds: 143.0
+    - title: Je Na Nás Postavit Nové Cesty
+      seconds: 248.934
+    - title: Bludičky (Demo)
+      seconds: 164.454
+    - title: Nemůžu Být Tvůj Splněný Sen (Demo)
+      seconds: 137.174
+    - title: '... A Tolik Bych Si Přál Aby To Pochopili (Demo)'
+      seconds: 154.814
+    - title: Bez Směru (Demo)
+      seconds: 209.28
+  source: https://sadexratrecords.bandcamp.com/album/discography-2006-2009
 - title: Split
   type: split
   year: 2010

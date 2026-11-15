@@ -86,6 +86,16 @@ releases:
     - title: Sianara
       seconds: 266
   source: https://www.discogs.com/release/5970695-Damore-Fottere-Merda-Sù-E-Amore-Ciascuno-Diversi
+- title: Fuck The Patriot Act
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/3HVYqQ2c1tJrguAD8gNlrNHvyCJvd5-qNzPZPGLeRBo/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDE2/MDgyLTE2MjU3MTgz/MTEtNzg0OC5qcGVn.jpeg
+    width: 600
+    height: 581
+  listen: null
+  source: https://www.discogs.com/release/19416082-Damore-Fuck-The-Patriot-Act
 - title: Split
   type: split
   year: 2005
@@ -146,16 +156,6 @@ releases:
   with_links:
   - name: Dawn Treader
     slug: dawn-treader
-- title: Fuck The Patriot Act
-  type: lp
-  year: 2005
-  with: []
-  cover:
-    url: https://i.discogs.com/3HVYqQ2c1tJrguAD8gNlrNHvyCJvd5-qNzPZPGLeRBo/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDE2/MDgyLTE2MjU3MTgz/MTEtNzg0OC5qcGVn.jpeg
-    width: 600
-    height: 581
-  listen: null
-  source: https://www.discogs.com/release/19416082-Damore-Fuck-The-Patriot-Act
 - title: Split
   type: split
   year: 2005
@@ -189,6 +189,105 @@ releases:
   with_links:
   - name: Marc Antony
     slug: null
+- title: discography
+  type: comp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3421807766_10.jpg
+    width: 400
+    height: 400
+  listen:
+    url: https://damore.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1447976659
+      track: 1158465672
+    tracks:
+    - title: 12 clicks
+      seconds: 166.427
+    - title: charlie brown song
+      seconds: 90.453
+    - title: for a hundred years
+      seconds: 181.107
+    - title: odweeds jam
+      seconds: 444.333
+    - title: shake your leg son!
+      seconds: 240.747
+    - title: wrote a letter
+      seconds: 123.48
+    - title: buildings can't shake hands
+      seconds: 159.347
+    - title: con amore a mici
+      seconds: 150.885
+    - title: 'you: a monilith'
+      seconds: 31.213
+    - title: i wish i were a superhero
+      seconds: 131.52
+    - title: time is irrelevant
+      seconds: 46.76
+    - title: your signature is just a poorly written name
+      seconds: 114.16
+    - title: american gladiators
+      seconds: 181.48
+    - title: allergy season
+      seconds: 140.533
+    - title: boyz II men song
+      seconds: 564.693
+    - title: tres amigos
+      seconds: 72.147
+    - title: novelty
+      seconds: 73.213
+    - title: dustin diamond
+      seconds: 66.133
+    - title: gw ='s global war in 2004
+      seconds: 176.693
+    - title: big buttons for bush
+      seconds: 85.96
+    - title: belial-core
+      seconds: 103.213
+    - title: there should be a surgeon general warning on job applications
+      seconds: 170.493
+    - title: what did you say mr. president? i couldn't beer you
+      seconds: 121.587
+    - title: they'll find us dead for this
+      seconds: 83.867
+    - title: batteries never included
+      seconds: 113.187
+    - title: i get by with a little help from my friends
+      seconds: 77.92
+    - title: sianara
+      seconds: 265.707
+    - title: shake your leg son! [live]
+      seconds: 221.027
+    - title: wrote a letter [live]
+      seconds: 119.973
+    - title: charlie brown song [live]
+      seconds: 95.947
+    - title: american gladiators [live]
+      seconds: 187.4
+    - title: dustin diamond [live]
+      seconds: 79.333
+    - title: tres amigos [demo]
+      seconds: 60.447
+    - title: belial-core [demo]
+      seconds: 103.105
+    - title: novelty [demo]
+      seconds: 86.439
+    - title: dustin diamond [demo]
+      seconds: 65.045
+    - title: gw ='s global war in 2004 [demo]
+      seconds: 173.401
+    - title: i get by with a little help from my friends [demo]
+      seconds: 83.043
+    - title: untitled i [live]
+      seconds: 128.879
+    - title: fetchy
+      seconds: 217.853
+    - title: fetchy [live]
+      seconds: 168.26
+  source: https://damore.bandcamp.com/album/discography
 live: []
 members:
 - name: Craig Woods

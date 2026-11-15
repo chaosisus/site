@@ -35,7 +35,7 @@ The decade filter uses the formation year in `formed`.
 
 ## Releases
 
-`releases` lists LPs, EPs, and splits, oldest first.
+`releases` lists LPs, EPs, splits, and compilations, oldest first. A whole-band discography appears as a separate `comp` alongside the original records. Its year is the collection's publication year, not the recording years in its title.
 
 | Field | Meaning |
 |---|---|

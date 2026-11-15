@@ -42,12 +42,7 @@ releases:
     url: https://i.discogs.com/AZJdOV9lcM2PCfeeNbbyj0iS_UcN2oSwgWhh3AnlIOI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDg3/NjMtMTQwODA1Nzg3/MS0yODk3LmpwZWc.jpeg
     width: 600
     height: 596
-  listen:
-    url: https://hamilton666.bandcamp.com/album/complete-recorded-works-1997-1999
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3479722089
+  listen: null
   source: https://www.discogs.com/master/3167094-Hamilton-11-From-This-Wicked-Fall
   with_links: []
 - title: Split
@@ -86,6 +81,81 @@ releases:
       track: 3811550383
   source: https://larry187.bandcamp.com/album/once-and-never-kings
   with_links: []
+- title: Complete Recorded Works 1997-1999
+  type: comp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4125348636_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hamilton666.bandcamp.com/album/complete-recorded-works-1997-1999
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3479722089
+      track: 2635759500
+    tracks:
+    - title: Waiting for the Sun to Shine
+      seconds: 216.451
+    - title: Two
+      seconds: 182.7
+    - title: MIDS
+      seconds: 176.379
+    - title: Reggie Jackson Revolution
+      seconds: 230.296
+    - title: Chocki
+      seconds: 136.359
+    - title: Weekends & Holidays
+      seconds: 225.149
+    - title: Station Wagons Come Out at Night
+      seconds: 215.642
+    - title: Metaphor
+      seconds: 177.445
+    - title: Exide Variety
+      seconds: 247.523
+    - title: The Last C
+      seconds: 222.98
+    - title: MIDS (Early Version)
+      seconds: 194.141
+    - title: Live in Grand Haven 5/14/99 - Alaska Ironclad, Reggie Jackson Revolution, Sandwich, and Weekends & Holidays
+      seconds: 750.466
+    - title: Intro
+      seconds: 19.316
+    - title: Words for Anything
+      seconds: 121.021
+    - title: Weekends & Holidays (Early Version)
+      seconds: 310.728
+    - title: Handle
+      seconds: 152.089
+    - title: October
+      seconds: 153.018
+    - title: Slip On Grey
+      seconds: 98.242
+    - title: Programme
+      seconds: 145.123
+    - title: February 29
+      seconds: 117.12
+    - title: The Pretty Song
+      seconds: 311.355
+    - title: The Most Pissed Off Song Ever
+      seconds: 175.054
+    - title: Canopener
+      seconds: 128.893
+    - title: Settown
+      seconds: 149.767
+    - title: Alaska Ironclad
+      seconds: 195.093
+    - title: Exide Variety (Early Version)
+      seconds: 197.136
+    - title: Children of the Grave
+      seconds: 282.121
+    - title: World Will Go On/Reverse Noise
+      seconds: 80.245
+    - title: Words for Anything (Practice Tape 1997)
+      seconds: 120.369
+  source: https://hamilton666.bandcamp.com/album/complete-recorded-works-1997-1999
 live: []
 members:
 - name: James Obenour
