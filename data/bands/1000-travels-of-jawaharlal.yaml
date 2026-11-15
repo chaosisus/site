@@ -66,7 +66,30 @@ releases:
     url: https://coverartarchive.org/release/5b3781f2-6404-46b0-bb82-dc2afb170c37/30641735840-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://archive.org/details/1000-travels-of-jawaharlal-letter-1999
+    platform: archive
+    embed:
+      type: archive
+      item: 1000-travels-of-jawaharlal-letter-1999
+      files:
+      - 01 - 1000 Travels of Jawaharlal - Nandedaro.mp3
+      - 02 - 1000 Travels of Jawaharlal - Atarashii Tabira.mp3
+      - 03 - 1000 Travels of Jawaharlal - Genjitsu.mp3
+      - 04 - 1000 Travels of Jawaharlal - Kage.mp3
+      - 05 - 1000 Travels of Jawaharlal - Moshikashitara.mp3
+    tracks:
+    - title: Nandedaro
+      seconds: 288.63
+    - title: Atarashii Tabira
+      seconds: 152.349
+    - title: Genjitsu
+      seconds: 232.728
+    - title: Kage
+      seconds: 257.858
+    - title: Moshikashitara
+      seconds: 219.118
+    source: editor
   source: https://musicbrainz.org/release-group/bdbc5238-70a4-368c-bbca-3b5ea802a4b5
 - title: Split
   type: split

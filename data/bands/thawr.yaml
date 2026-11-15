@@ -1,0 +1,72 @@
+name: THAWR
+slug: thawr
+aka:
+- Thawr
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Malaysia
+country_code: MY
+city: Tampin
+region: null
+geo:
+  lat: 2.4701
+  lon: 102.2302
+formed: 2014
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2014
+  - null
+description: Thawr is a Malaysian post hardcore/screamo band that formed in 2014 in Tampin.
+description_source:
+  label: Bandcamp
+  url: https://thawr.bandcamp.com/
+photo: null
+links:
+- label: bandcamp
+  url: https://thawr.bandcamp.com
+releases:
+- title: REFLEKSI
+  type: single
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0178676240_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thawr.bandcamp.com/track/refleksi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 4076389033
+  source: https://thawr.bandcamp.com/track/refleksi
+- title: Sauh
+  type: single
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1239247990_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thawr.bandcamp.com/track/sauh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 169030969
+  source: https://thawr.bandcamp.com/track/sauh
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Thawr
+- label: Discogs
+  url: https://www.discogs.com/artist/15039386-Thawr
+- label: Bandcamp
+  url: https://thawr.bandcamp.com

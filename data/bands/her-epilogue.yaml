@@ -1,0 +1,85 @@
+name: her_epilogue
+slug: her-epilogue
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Skramz/Emoviolence band based in KL/Selangor
+description_source:
+  label: Bandcamp
+  url: https://herepilogue.bandcamp.com/
+photo:
+  url: https://f4.bcbits.com/img/0048078529_10.jpg
+  width: 1060
+  height: 1060
+  page: https://herepilogue.bandcamp.com/
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://herepilogue.bandcamp.com
+releases:
+- title: The Arsonist
+  type: single
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3504231804_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://herepilogue.bandcamp.com/track/the-arsonist
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      track: 2791327808
+  source: https://herepilogue.bandcamp.com/track/the-arsonist
+live: []
+members:
+- name: Peter
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ryan
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Wasif
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Seth
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://herepilogue.bandcamp.com
