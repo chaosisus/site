@@ -56,7 +56,6 @@ releases:
   year: 2013
   with:
   - Swan Of Tuonela
-  - probably not
   cover:
     url: https://f4.bcbits.com/img/a0968965376_10.jpg
     width: 1200
@@ -72,8 +71,6 @@ releases:
   with_links:
   - name: Swan Of Tuonela
     slug: swan-of-tuonela
-  - name: probably not
-    slug: null
 - title: Split
   type: split
   year: 2015

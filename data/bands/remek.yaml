@@ -1,0 +1,248 @@
+name: Remek
+slug: remek
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Czechia
+country_code: CZ
+city: Hlavní město Praha
+region: null
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: Remek is a Czech hardcore punk band formed in Prague, Czech Republic in 2010. and a strong emphasis on DIY ethics, politics and veganism.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Remek/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0015046590_10.jpg
+  width: 1200
+  height: 785
+  page: https://remekdiy.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://remekdiy.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2047662634_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remekdiy.bandcamp.com/album/demo-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3138298068
+  source: https://remekdiy.bandcamp.com/album/demo-ep
+- title: Flexi
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3417772707_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remekdiy.bandcamp.com/album/flexi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 982562651
+  source: https://remekdiy.bandcamp.com/album/flexi
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Child Meadow
+  - Paperplanecrash
+  cover:
+    url: https://f4.bcbits.com/img/a2232943965_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remekdiy.bandcamp.com/album/split-lp-w-child-meadow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1492035287
+  source: https://remekdiy.bandcamp.com/album/split-lp-w-child-meadow
+  with_links:
+  - name: Child Meadow
+    slug: child-meadow
+  - name: Paperplanecrash
+    slug: null
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Child Meadow
+  cover:
+    url: https://f4.bcbits.com/img/a1084330926_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://childmeadow.bandcamp.com/album/split-12-with-remek
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2385376483
+  source: https://winhteinrecords.bandcamp.com/album/remek-child-meadow
+  with_links:
+  - name: Child Meadow
+    slug: child-meadow
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Child Meadow
+  - Paperplanecrash
+  cover:
+    url: https://f4.bcbits.com/img/a1477726004_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remekdiy.bandcamp.com/album/split-lp-w-paperplanecrash
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3930054853
+  source: https://remekdiy.bandcamp.com/album/split-lp-w-paperplanecrash
+  with_links:
+  - name: Child Meadow
+    slug: child-meadow
+  - name: Paperplanecrash
+    slug: null
+- title: LP
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1631945587_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remekdiy.bandcamp.com/album/lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1471683072
+  source: https://remekdiy.bandcamp.com/album/lp
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Lawine
+  cover:
+    url: https://f4.bcbits.com/img/a4004883807_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://remekdiy.bandcamp.com/album/split-lp-w-lawine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 122044304
+  source: https://remekdiy.bandcamp.com/album/split-lp-w-lawine
+  with_links:
+  - name: Lawine
+    slug: null
+live: []
+members:
+- name: Juraj Valent
+  id: discogs:1615547
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Jednota
+    slug: null
+  - name: Marnost
+    slug: null
+  - name: Nervy
+    slug: null
+  - name: V0NT
+    slug: null
+- name: Honza
+  id: discogs:3680133
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Bugmen
+    slug: null
+  - name: Lakmé
+    slug: lakme
+  - name: Gattaca
+    slug: null
+  - name: Marnost
+    slug: null
+  - name: Nervy
+    slug: null
+  - name: Osawatomie
+    slug: null
+  - name: V0NT
+    slug: null
+  - name: Dakhma
+    slug: null
+  - name: Protijed
+    slug: null
+- name: Simona Poustková
+  id: discogs:3824991
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: True Fir
+    slug: null
+- name: Marek Zeman
+  id: discogs:4380376
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Lakmé
+    slug: lakme
+  - name: '!úl..'
+    slug: null
+  - name: Marnost
+    slug: null
+  - name: Osawatomie
+    slug: null
+  - name: V0NT
+    slug: null
+  - name: Dakhma
+    slug: null
+  - name: Bahratal
+    slug: null
+  - name: Lament
+    slug: null
+  - name: Blau Blut
+    slug: null
+  - name: CEP
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/902b62d5-2370-4da1-a245-74c1c252f20a
+- label: Last.fm
+  url: https://www.last.fm/music/Remek
+- label: Discogs
+  url: https://www.discogs.com/artist/599426-Remek
+- label: Bandcamp
+  url: https://remekdiy.bandcamp.com

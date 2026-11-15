@@ -1,0 +1,110 @@
+name: Probably Not
+slug: probably-not
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+- mathy
+country: United Kingdom
+country_code: GB
+city: Exeter
+region: null
+geo:
+  lat: 50.7236
+  lon: -3.5275
+formed: 2017
+formed_basis: source
+ended: 2021
+status: inactive
+status_basis: source
+periods:
+- - 2017
+  - 2021
+description: Three-piece post-hardcore and screamo band from Exeter, England, active from 2017 to 2021.
+description_source:
+  label: Bandcamp
+  url: https://probsnot.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0011391518_0.jpg
+  width: 960
+  height: 720
+  page: https://probsnot.bandcamp.com
+  credit: Bandcamp
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://probsnot.bandcamp.com
+releases:
+- title: The Same Pain
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0899040482_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://probsnot.bandcamp.com/album/the-same-pain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3040930770
+  source: https://circlehouserecords.bandcamp.com/album/the-same-pain
+- title: More Than Skin
+  type: split
+  year: 2020
+  with:
+  - ZilpZalp
+  cover:
+    url: https://f4.bcbits.com/img/a1173484980_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cgthrnrparty.bandcamp.com/album/zilpzalp-probably-not-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2253312911
+  source: https://probsnot.bandcamp.com/album/more-than-skin
+  with_links:
+  - name: ZilpZalp
+    slug: zilpzalp
+live: []
+members:
+- name: Tom Gilbert
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Piper Wright
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alex Hall
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Tom Stephens
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/6081206-Probably-Not
+- label: Bandcamp
+  url: https://probsnot.bandcamp.com

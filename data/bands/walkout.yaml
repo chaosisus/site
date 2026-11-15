@@ -1,0 +1,70 @@
+name: Walkout
+slug: walkout
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Calgary
+region: Alberta
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: First Step (2023)'
+periods: null
+description: Three-piece band from Calgary, Alberta, combining emoviolence, hardcore, grind and doom.
+description_source:
+  label: Bandcamp
+  url: https://walkoutband.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://walkoutband.bandcamp.com
+releases:
+- title: First Step
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0886288643_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://walkoutband.bandcamp.com/album/first-step
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 83377207
+  source: https://walkoutband.bandcamp.com/album/first-step
+live: []
+members:
+- name: Lyndon
+  id: null
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: null
+  also: []
+- name: Ethan
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Cam
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://walkoutband.bandcamp.com

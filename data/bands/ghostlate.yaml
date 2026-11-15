@@ -1,0 +1,140 @@
+name: ghostlate
+slug: ghostlate
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Hachioji
+region: null
+geo: null
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2017)'
+periods: null
+description: Emotive hardcore band formed in Hachioji, Tokyo, in 2009.
+description_source:
+  label: Bandcamp
+  url: https://ghostlate.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://ghostlate.bandcamp.com
+releases:
+- title: 課せられた調和e.p
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/hkwEYofxJeSGBSAg59h8n--WMPTyvEg1z-no--qA3js/rs:fit/g:sm/q:90/h:233/w:236/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MDEy/MzMtMTQ0NzAxMzI4/MS00MDc3LmpwZWc.jpeg
+    width: 236
+    height: 233
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=z1qaq9-memQ,0KleF1gUB-Y,5rhs-QFGZpg
+    platform: youtube
+    embed:
+      type: youtube
+      video: z1qaq9-memQ
+      videos:
+      - z1qaq9-memQ
+      - 0KleF1gUB-Y
+      - 5rhs-QFGZpg
+    tracks:
+    - title: イントロ
+      seconds: 60
+    - title: Ghostlate 地下から君へ
+      seconds: 155
+    - title: あの場所へ
+      seconds: 115
+  source: https://www.discogs.com/release/7701233-Ghostlate-課せられた調和ep
+- title: paradigm shift
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0931373821_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ghostlate.bandcamp.com/album/paradigm-shift
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1968264548
+  source: https://ghostlate.bandcamp.com/album/paradigm-shift
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - healing powers
+  - i hate sex
+  - yotsuya kaidan
+  - thisismenothinkingofyou
+  cover:
+    url: https://f4.bcbits.com/img/a3932189364_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://healingpowers.bandcamp.com/album/split-w-i-hate-sex-yotsuya-kaidan-thisismenothinkingofyou-ghostlate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3808714473
+  source: https://healingpowers.bandcamp.com/album/split-w-i-hate-sex-yotsuya-kaidan-thisismenothinkingofyou-ghostlate
+  with_links:
+  - name: healing powers
+    slug: healing-powers
+  - name: i hate sex
+    slug: i-hate-sex
+  - name: yotsuya kaidan
+    slug: yotsuya-kaidan
+  - name: thisismenothinkingofyou
+    slug: null
+live: []
+members:
+- name: Suzuki Takaaki
+  id: discogs:3352727
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Tada Shohei
+  id: discogs:3352725
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Portia Fading
+    slug: null
+- name: Yamazaki Takuma
+  id: discogs:3352726
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Tonoura Takeshi
+  id: discogs:3352723
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ghostlate
+- label: Discogs
+  url: https://www.discogs.com/artist/3352724-Ghostlate
+- label: Bandcamp
+  url: https://ghostlate.bandcamp.com

@@ -1,0 +1,86 @@
+name: Foxes
+slug: foxes
+aka: []
+genres:
+- screamo
+tags: []
+country: Australia
+country_code: AU
+city: Perth
+region: Western Australia
+geo: null
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Organic Vessels (2015)'
+periods: null
+description: Five-piece screamo and post-punk band from Perth, Western Australia. Released Organic Vessels through Dog Knights Productions in 2015.
+description_source:
+  label: triple j Unearthed
+  url: https://www.abc.net.au/triplejunearthed/artist/foxes-0
+photo:
+  url: https://assets-au-01.kc-usercontent.com/a74cc67d-6861-022b-4d6d-57679e9d331f/4412eb29-7f08-4d70-a9c7-a3b0e50bdf30/3b629a59-38e5-42a7-922c-1823c7510e7f.jpg
+  width: 598
+  height: 399
+  page: https://www.abc.net.au/triplejunearthed/artist/foxes-0
+  credit: triple j Unearthed
+  reviewed: true
+links:
+- label: official site
+  url: https://www.facebook.com/foxesinperth
+releases:
+- title: Foxes
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2125575934_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk026-foxes-foxes-12-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4227837699
+  source: https://dogknightsproductions.bandcamp.com/album/dk026-foxes-foxes-12-ep
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Iselia
+  cover:
+    url: https://f4.bcbits.com/img/a0389832285_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iselia.bandcamp.com/album/foxes-iselia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1405962407
+  source: https://iselia.bandcamp.com/album/foxes-iselia-split
+  with_links:
+  - name: Iselia
+    slug: iselia
+- title: Organic Vessels
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2498570484_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk081-foxes-organic-vessels-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4255249131
+  source: https://dogknightsproductions.bandcamp.com/album/dk081-foxes-organic-vessels-lp
+live: []
+members: []
+connected: []
+sources: []

@@ -1,0 +1,77 @@
+name: Rusk Remo
+slug: rusk-remo
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Tomsk
+region: null
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Мой Серый Город (2011)'
+periods: null
+description: Rusk Remo - emo band from Tomsk, Russia.
+description_source:
+  label: Bandcamp
+  url: https://ruskremo.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://ruskremo.bandcamp.com
+releases:
+- title: Мой Серый Город
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0333177149_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ruskremo.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4152047721
+  source: https://ruskremo.bandcamp.com/album/-
+live: []
+members:
+- name: Stepan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tihon
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Slava
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dima
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ruskremo.bandcamp.com

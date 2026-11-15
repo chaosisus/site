@@ -1,0 +1,294 @@
+name: Human Hands
+slug: human-hands
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United Kingdom
+country_code: GB
+city: null
+region: null
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: Emo and screamo band from the English Midlands, associated with Birmingham and the UK DIY scene.
+description_source:
+  label: Bandcamp
+  url: https://humanhands.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0000094486_0.jpg
+  width: 540
+  height: 720
+  page: https://humanhands.bandcamp.com
+  credit: Bandcamp
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://humanhands.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1423689739_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://humanhands.bandcamp.com/album/demo-cdr
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2520009418
+  source: https://humanhands.bandcamp.com/album/demo-cdr
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - bird calls
+  cover:
+    url: https://f4.bcbits.com/img/a0513036172_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://artforblind.bandcamp.com/album/bird-calls-human-hands-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4051657204
+  source: https://humanhands.bandcamp.com/album/split-7-w-bird-calls
+  with_links:
+  - name: bird calls
+    slug: null
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - your neighbour the liar
+  cover:
+    url: https://f4.bcbits.com/img/a2148303708_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://humanhands.bandcamp.com/album/split-7-w-your-neighbour-the-liar
+  with_links:
+  - name: your neighbour the liar
+    slug: null
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - deergear
+  cover:
+    url: https://f4.bcbits.com/img/a0718265292_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://humanhands.bandcamp.com/album/split-tape-with-deergear
+  with_links:
+  - name: deergear
+    slug: null
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - verme
+  cover:
+    url: https://f4.bcbits.com/img/a1080180339_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://humanhands.bandcamp.com/album/split-tape-with-verme
+  with_links:
+  - name: verme
+    slug: null
+- title: s/t 7"
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3518795578_0.jpg
+  source: https://humanhands.bandcamp.com/album/s-t-7
+  listen:
+    url: https://humanhands.bandcamp.com/album/s-t-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4061707219
+- title: s/t cassette
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3826890781_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://humanhands.bandcamp.com/album/s-t-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4061707219
+  source: https://humanhands.bandcamp.com/album/s-t-cassette
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - wits end
+  cover:
+    url: https://f4.bcbits.com/img/a0378020564_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://humanhands.bandcamp.com/album/split-7-with-wits-end
+  with_links:
+  - name: wits end
+    slug: null
+- title: Human Hands
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3969012348_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://humanhands.bandcamp.com/album/s-t-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2816656817
+  source: https://humanhands.bandcamp.com/album/s-t-lp
+- title: My Heart In Your Hand
+  type: split
+  year: 2014
+  with:
+  - Asthenia
+  - Nebraska
+  - Manku Kapak
+  - Duct Hearts
+  cover:
+    url: https://f4.bcbits.com/img/a1956605404_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caleiah.bandcamp.com/album/my-heart-in-your-hand
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2071863010
+  source: https://humanhands.bandcamp.com/album/split-10
+  with_links:
+  - name: Asthenia
+    slug: asthenia
+  - name: Nebraska
+    slug: null
+  - name: Manku Kapak
+    slug: null
+  - name: Duct Hearts
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - carson wells
+  cover:
+    url: https://f4.bcbits.com/img/a1793947523_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://artforblind.bandcamp.com/album/split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3577947325
+  source: https://humanhands.bandcamp.com/album/split-7-with-carson-wells
+  with_links:
+  - name: carson wells
+    slug: null
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - mars to stay
+  cover:
+    url: https://f4.bcbits.com/img/a2500379840_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://caleiah.bandcamp.com/album/human-hands-iii-mars-to-stay-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2797073822
+  source: https://humanhands.bandcamp.com/album/split-7-with-mars-to-stay
+  with_links:
+  - name: mars to stay
+    slug: null
+- title: Morning Sun
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2982023643_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://humanhands.bandcamp.com/album/morning-sun-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3802266879
+  source: https://larry187.bandcamp.com/album/morning-sun
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Asthenia
+  - Arkless
+  cover:
+    url: https://i.discogs.com/P7YoruV8MDSwbOd31Jp2wnDSwoF_fgem3a-MB01P7XQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDg2/NDctMTQ4MTc1NjE4/MS01NjI3LnBuZw.jpeg
+    width: 600
+    height: 599
+  listen: null
+  source: https://www.discogs.com/release/8908647-Asthenia-2-Human-Hands-3-Arkless-3-Way-Split-
+  with_links:
+  - name: Asthenia
+    slug: asthenia
+  - name: Arkless
+    slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - the blue period
+  cover:
+    url: https://f4.bcbits.com/img/a1228877005_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ifbrecords.bandcamp.com/album/human-hands-the-blue-period
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3571371601
+  source: https://humanhands.bandcamp.com/album/split-12-with-the-blue-period
+  with_links:
+  - name: the blue period
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/87d99f3e-5c8e-4e5f-95c1-b3ca2f553828
+- label: Discogs
+  url: https://www.discogs.com/artist/2293540-Human-Hands-3
+- label: Bandcamp
+  url: https://humanhands.bandcamp.com

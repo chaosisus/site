@@ -1,0 +1,61 @@
+name: Hawkes
+slug: hawkes
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Montreal
+region: Québec
+geo: null
+formed: 2008
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Three-piece screamo band from Montreal. The band has split up; Demo XXVIII contains its complete recorded output.
+description_source:
+  label: Bandcamp
+  url: https://hawkesmtl.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0010478744_10.jpg
+  width: 640
+  height: 426
+  page: https://hawkesmtl.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://hawkesmtl.bandcamp.com
+releases:
+- title: Demo XXVIII
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0930947802_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hawkesmtl.bandcamp.com/album/demo-xxviii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2481010316
+  source: https://hawkesmtl.bandcamp.com/album/demo-xxviii
+live: []
+members:
+- name: Greg
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://hawkesmtl.bandcamp.com

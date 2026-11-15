@@ -1,0 +1,152 @@
+name: ANKOU
+slug: ankou
+aka: []
+genres:
+- screamo
+tags:
+- blackened
+country: United States
+country_code: US
+city: St. Louis
+region: Missouri
+geo:
+  lat: 38.6273
+  lon: -90.1979
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2016)'
+periods: null
+description: Blackened screamo band from St Louis, Missouri, previously known as Laika. Released splits with Anodes and Euth.
+description_source:
+  label: OPENmind/SATURATEDbrain
+  url: https://openmindsaturatedbrain.blogspot.com/2017/01/best-of-2016.html
+photo:
+  url: https://f4.bcbits.com/img/0009229902_10.jpg
+  width: 900
+  height: 1200
+  page: https://ankou.bandcamp.com
+  credit: Bandcamp
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ankou.bandcamp.com
+releases:
+- title: The Brother, The Solace, The Pariah, The Father
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1715314905_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ankou.bandcamp.com/album/the-brother-the-solace-the-pariah-the-father
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2292055979
+  source: https://ankou.bandcamp.com/album/the-brother-the-solace-the-pariah-the-father
+- title: Your birthday was fake and your parents are dead.
+  type: split
+  year: 2013
+  with:
+  - Weakness
+  cover:
+    url: https://f4.bcbits.com/img/a0779929933_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ankou.bandcamp.com/album/your-birthday-was-fake-and-your-parents-are-dead-split-with-weakness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 80710469
+  source: https://ankou.bandcamp.com/album/your-birthday-was-fake-and-your-parents-are-dead-split-with-weakness
+  with_links:
+  - name: Weakness
+    slug: null
+- title: Live at Home
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3478281235_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ankou.bandcamp.com/album/live-at-home
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1083741848
+  source: https://ankou.bandcamp.com/album/live-at-home
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Anodes
+  cover:
+    url: https://f4.bcbits.com/img/a0505904042_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ankou.bandcamp.com/album/split-12-w-anodes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3131629864
+  source: https://ankou.bandcamp.com/album/split-12-w-anodes
+  with_links:
+  - name: Anodes
+    slug: anodes
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - EUTH
+  cover:
+    url: https://f4.bcbits.com/img/a3403287752_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ankou.bandcamp.com/album/split-with-euth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3737043900
+  source: https://ankou.bandcamp.com/album/split-with-euth
+  with_links:
+  - name: EUTH
+    slug: euth
+live: []
+members:
+- name: Jack
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Paul
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mike
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ankou.bandcamp.com

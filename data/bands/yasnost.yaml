@@ -1,0 +1,98 @@
+name: Ясность
+slug: yasnost
+aka:
+- Lucidity
+genres:
+- screamo
+tags: []
+country: Georgia
+country_code: GE
+city: Batumi
+region: Georgia
+geo:
+  lat: 41.6408
+  lon: 41.6306
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo trio based in Batumi, Georgia, also known as Lucidity and Ясность. Released records through Zegema Beach Records.
+description_source:
+  label: Bandcamp
+  url: https://yasnost.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0042093257_0.jpg
+  width: 1269
+  height: 1418
+  page: https://yasnost.bandcamp.com
+  credit: Bandcamp
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://yasnost.bandcamp.com
+releases:
+- title: Минское море
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1235372983_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yasnost.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2832940389
+  source: https://yasnost.bandcamp.com/album/-
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Our Future Is An Absolute Shadow
+  cover:
+    url: https://f4.bcbits.com/img/a1763867350_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yasnost.bandcamp.com/album/split-w-our-future-is-an-absolute-shadow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2026695639
+  source: https://yasnost.bandcamp.com/album/split-w-our-future-is-an-absolute-shadow
+  with_links:
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+live: []
+members:
+- name: Alexey
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Rodion
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Artemy
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://yasnost.bandcamp.com

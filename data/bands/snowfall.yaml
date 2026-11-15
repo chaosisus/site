@@ -1,0 +1,84 @@
+name: snowfall
+slug: snowfall
+aka:
+- Snowfall
+genres:
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Ventura
+region: California
+geo: null
+formed: 2013
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2026)'
+periods: null
+description: Four-piece emoviolence band from Ventura, California.
+description_source:
+  label: Bandcamp
+  url: https://snowfallev.bandcamp.com
+photo:
+  url: https://i.discogs.com/wa3gfStEpXCsuwPHET0LepFw_iQ0_X8Jjt9eijR3DdY/rs:fit/g:sm/q:90/h:585/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4MzAx/NDQzLTE3OTAwMDQz/NTEtMzg0MS5qcGVn.jpeg
+  width: 585
+  height: 585
+  page: https://www.discogs.com/artist/18301443-snowfall-11
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://snowfallev.bandcamp.com
+releases:
+- title: 3-Song Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0498403311_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://snowfallev.bandcamp.com/album/3-song-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1536607925
+  source: https://snowfallev.bandcamp.com/album/3-song-demo
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Letters of Marque
+  - A Home Beneath
+  - Sue
+  cover:
+    url: https://f4.bcbits.com/img/a0917131128_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diskusa.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4056248910
+  source: https://musicbrainz.org/release-group/cd98880e-770b-4156-badc-a0f8c9399a3c
+  with_links:
+  - name: Letters of Marque
+    slug: letters-of-marque
+  - name: A Home Beneath
+    slug: null
+  - name: Sue
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/024f00e7-13c2-4264-a9e3-df234ffd7399
+- label: Discogs
+  url: https://www.discogs.com/artist/18301443-snowfall-11
+- label: Bandcamp
+  url: https://snowfallev.bandcamp.com

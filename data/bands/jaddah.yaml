@@ -1,0 +1,76 @@
+name: Jaddah
+slug: jaddah
+aka: []
+genres:
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: null
+region: null
+geo: null
+formed: 2017
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Self-Titled (2019)'
+periods: null
+description: Experimental blackgaze and screamo band formed in 2017, with members from Malaysia and Singapore and based mainly in Malaysia.
+description_source:
+  label: Bandcamp
+  url: https://jaddahmy.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0016996735_10.jpg
+  width: 1200
+  height: 804
+  page: https://jaddahmy.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://jaddahmy.bandcamp.com
+releases:
+- title: Self-Titled
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2836220378_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jaddahmy.bandcamp.com/album/self-titled-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2404889077
+  source: https://jaddahmy.bandcamp.com/album/self-titled-ep
+live: []
+members:
+- name: Adib
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Farid
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Puteri
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/8063272-Jaddah
+- label: Bandcamp
+  url: https://jaddahmy.bandcamp.com

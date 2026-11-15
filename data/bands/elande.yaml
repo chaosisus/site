@@ -1,0 +1,68 @@
+name: Elände
+slug: elande
+aka: []
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Lille
+region: null
+geo: null
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Patience (2014)'
+periods: null
+description: French screamo and post-rock band from Lille.
+description_source:
+  label: Bandcamp
+  url: https://elande.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0002534341_10.jpg
+  width: 900
+  height: 600
+  page: https://elande.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://elande.bandcamp.com
+releases:
+- title: '2013'
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0889961914_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elande.bandcamp.com/album/ep-2013
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 510086697
+  source: https://elande.bandcamp.com/album/ep-2013
+- title: Patience
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0625529679_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elande.bandcamp.com/album/patience-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1525312993
+  source: https://elande.bandcamp.com/album/patience-ep
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://elande.bandcamp.com

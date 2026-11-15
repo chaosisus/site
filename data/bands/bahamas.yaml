@@ -1,0 +1,77 @@
+name: BAHÄMAS
+slug: bahamas
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: France
+country_code: FR
+city: null
+region: Bourgogne-Franche-Comté
+geo: null
+formed: 2020
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Emo and screamo band from Burgundy, France. The band describes itself as defunct in the early 2020s.
+description_source:
+  label: Bandcamp
+  url: https://bahamastheband2.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0041254511_10.jpg
+  width: 960
+  height: 720
+  page: https://bahamastheband2.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bahamastheband2.bandcamp.com
+releases:
+- title: BAHÄMAS
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1848158455_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bahamastheband2.bandcamp.com/album/bah-mas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3155312048
+  source: https://bahamastheband2.bandcamp.com/album/bah-mas
+live: []
+members:
+- name: Niko
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Bébert
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Thibo
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/26f78761-e454-4bb0-adcc-a88729e5e0c1
+- label: Bandcamp
+  url: https://bahamastheband2.bandcamp.com

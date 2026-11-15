@@ -1,0 +1,76 @@
+name: brainsick
+slug: brainsick
+aka: []
+genres:
+- screamo
+tags:
+- crust
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo: null
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo (2023)'
+periods: null
+description: Crusty screamo trio from Portland, Oregon.
+description_source:
+  label: Bandcamp
+  url: https://brainsickpdx.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0033573717_10.jpg
+  width: 1200
+  height: 769
+  page: https://brainsickpdx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://brainsickpdx.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2835921467_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://brainsickpdx.bandcamp.com/album/demo-2023
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2342705726
+  source: https://brainsickpdx.bandcamp.com/album/demo-2023
+live: []
+members:
+- name: Murph
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Flor
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Zach
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://brainsickpdx.bandcamp.com

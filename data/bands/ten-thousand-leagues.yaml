@@ -1,0 +1,184 @@
+name: Ten Thousand Leagues
+slug: ten-thousand-leagues
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Self-Titled (2015)'
+periods: null
+description: DIY screamo and hardcore band from Los Angeles and Oakland, California, active from fall 2010.
+description_source:
+  label: Bandcamp / scene history
+  url: https://sophiesfloorboard.blogspot.com/2017/01/ten-thousand-leagues.html
+photo:
+  url: https://f4.bcbits.com/img/0008679770_10.jpg
+  width: 799
+  height: 534
+  page: https://tenthousandleagues.bandcamp.com
+  credit: Bandcamp
+links:
+- label: official site
+  url: https://web.archive.org/web/20140107070616/http://www.tenthousandleagues.com/
+- label: bandcamp
+  url: https://tenthousandleagues.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1427081432_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tenthousandleagues.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2267035968
+  source: https://tenthousandleagues.bandcamp.com/album/demo
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - John Cota
+  cover:
+    url: https://f4.bcbits.com/img/a2977246156_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://tenthousandleagues.bandcamp.com/album/split-w-john-cota
+  with_links:
+  - name: John Cota
+    slug: john-cota
+- title: 2012 Summer Tour Demo
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4101410299_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tenthousandleagues.bandcamp.com/album/2012-summer-tour-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3816526285
+  source: https://tenthousandleagues.bandcamp.com/album/2012-summer-tour-demo
+- title: Self-Titled
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://i.discogs.com/HRPVYT15yBwpl_KjXoRaJKO7ZArwYxoysgYhnb9CntQ/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODMx/MzczLTE3NTUzMjE5/NzktOTY2Mi5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/watch?v=VjtYE9U4X7k
+    platform: youtube
+    embed:
+      type: youtube
+      video: VjtYE9U4X7k
+  source: https://musicbrainz.org/release-group/8628cd73-0eb6-4520-b7b1-e16e9ea752e8
+- title: Ten Thousand Leagues
+  type: ep
+  year: 2015
+  with: []
+  cover: null
+  listen:
+    url: https://www.youtube.com/watch?v=VjtYE9U4X7k
+    platform: youtube
+    embed:
+      type: youtube
+      video: VjtYE9U4X7k
+  source: https://www.youtube.com/watch?v=VjtYE9U4X7k
+live: []
+members:
+- name: Andrew Yeung
+  id: discogs:4623642
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Matsuri
+    slug: matsuri
+  - name: Moldar
+    slug: moldar
+  - name: No Tongue
+    slug: no-tongue
+- name: 陳保明
+  id: discogs:2572484
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Moldar
+    slug: moldar
+  - name: Summer Vacation
+    slug: null
+  - name: Winter Break
+    slug: null
+  - name: Heritage Unit
+    slug: heritage-unit
+- name: Hannah Rosner
+  id: discogs:4631970
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Lautrec
+    slug: lautrec
+- name: Jeff Day
+  id: discogs:5249080
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Calculator
+    slug: null
+  - name: Hundred Bliss
+    slug: null
+- name: Sonny Soriano
+  id: discogs:2242225
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ramy Silyan
+  id: discogs:4631969
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: ColorChromatic
+    slug: null
+  - name: coherence
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/59caa230-5b3e-4a2c-88f4-42b7acd31eec
+- label: Last.fm
+  url: https://www.last.fm/music/Ten+Thousand+Leagues
+- label: Discogs
+  url: https://www.discogs.com/artist/2404770-Ten-Thousand-Leagues
+- label: Bandcamp
+  url: https://tenthousandleagues.bandcamp.com

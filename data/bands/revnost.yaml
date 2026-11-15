@@ -1,0 +1,133 @@
+name: Ревность
+slug: revnost
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2013
+formed_basis: source
+ended: 2020
+status: inactive
+status_basis: source
+periods: null
+description: Screamo and post-hardcore band from Saint Petersburg, Russia, active from 2013 to 2020. The band played 50 shows during its seven years together.
+description_source:
+  label: Bandcamp
+  url: https://revnost.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0016603873_0.jpg
+  width: 2560
+  height: 1442
+  page: https://revnost.bandcamp.com
+  credit: Bandcamp
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://revnost.bandcamp.com
+releases:
+- title: Отличный Альбом
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3995536393_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://revnost.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1081073222
+  source: https://revnost.bandcamp.com/album/-
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Tarkovsky
+  - Buran
+  - Pathetic I
+  cover:
+    url: https://f4.bcbits.com/img/a2813507254_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://revnost.bandcamp.com/album/split-w-tarkovsky-buran-pathefic-i
+  with_links:
+  - name: Tarkovsky
+    slug: tarkovsky
+  - name: Buran
+    slug: null
+  - name: Pathetic I
+    slug: pathetic-i
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Eirga
+  - Good Mourning!
+  cover:
+    url: https://f4.bcbits.com/img/a2010457479_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleepingcatsrec.bandcamp.com/album/eirga-good-morning-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2885765781
+  source: https://revnost.bandcamp.com/album/split-w-eirga-good-morning
+  with_links:
+  - name: Eirga
+    slug: eirga
+  - name: Good Mourning!
+    slug: good-mourning
+- title: S/t
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2916479714_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://revnost.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2229551333
+  source: https://revnost.bandcamp.com/album/s-t
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Taches Noire De La Sclerotica
+  - Kiss×sis
+  cover:
+    url: https://f4.bcbits.com/img/a3255874600_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sleepingcatsrec.bandcamp.com/album/taches-noire-de-la-sclerotica-kiss-sis
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 386024444
+  source: https://revnost.bandcamp.com/album/split-w-taches-noire-de-la-sclerotica-kiss-sis
+  with_links:
+  - name: Taches Noire De La Sclerotica
+    slug: null
+  - name: Kiss×sis
+    slug: kiss-sis
+live: []
+members: []
+connected: []
+sources: []

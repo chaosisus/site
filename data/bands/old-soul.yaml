@@ -1,0 +1,189 @@
+name: Old Soul
+slug: old-soul
+aka:
+- OLD SOUL
+- old soul
+genres:
+- screamo
+tags:
+- post-metal
+- post-hardcore
+- blackened
+country: United States
+country_code: US
+city: Mount Pleasant
+region: Michigan
+geo: null
+formed: 2009
+formed_basis: source
+ended: 2016
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2016
+description: Old Soul is an experimental post-rock/hardcore/Screamo band from Mount Pleasant, Michigan, USA who have released Three albums. 2010 "Natures Arms Encircle All" 2011 "Who Are Willing To Draw Close" 2013 "Tidal Lock". Two Split Records "Old Soul/██████ and Old Soul/Lentic Waters, were released during a European tour in 2014.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Old+Soul/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4c8af97f99524862a2ca47b344ffd641.jpg
+  width: 600
+  height: 346
+  page: https://www.last.fm/music/Old+Soul/+images/4c8af97f99524862a2ca47b344ffd641
+  credit: Last.fm
+  uploaded_at: '2013-02-15'
+links:
+- label: bandcamp
+  url: https://oldsoulband.bandcamp.com
+releases:
+- title: Natures Arms Encircle All
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2115838132_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oldsoulband.bandcamp.com/album/natures-arms-encircle-all-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2998384447
+  source: https://ancientinjuryrecords.bandcamp.com/album/old-soul-natures-arms-encircle-all
+- title: Who Are Willing To Draw Close
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2836449529_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oldsoulband.bandcamp.com/album/who-are-willing-to-draw-close
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3246680171
+  source: https://oldsoulband.bandcamp.com/album/who-are-willing-to-draw-close
+- title: Tidal Lock
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1410890577_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oldsoulband.bandcamp.com/album/tidal-lock
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3383362402
+  source: https://dogknightsproductions.bandcamp.com/album/dk041-old-soul-tidal-lock-12-lp
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Lentic Waters
+  cover:
+    url: https://f4.bcbits.com/img/a1762076718_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://oldsoulband.bandcamp.com/album/old-soul-lentic-waters-split
+  with_links:
+  - name: Lentic Waters
+    slug: lentic-waters
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - NIC (the band with no name)
+  cover:
+    url: https://f4.bcbits.com/img/a2762285970_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/old-soul-nic-split-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 78240788
+  source: https://zegemabeachrecords.bandcamp.com/album/old-soul-nic-split-12
+  with_links:
+  - name: NIC (the band with no name)
+    slug: null
+- title: Blue Heron
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4105007249_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oldsoulband.bandcamp.com/album/blue-heron
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 717285959
+  source: https://ifbrecords.bandcamp.com/album/blue-heron
+live: []
+members:
+- name: Mikey Baugher
+  id: discogs:5296303
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Niboowin
+    slug: niboowin
+- name: Nick Magnell
+  id: discogs:6528167
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Niboowin
+    slug: niboowin
+- name: Jimmy Stellwagon
+  id: discogs:7582488
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: All Hype
+    slug: null
+  - name: Under Anchor
+    slug: null
+  - name: Niboowin
+    slug: niboowin
+  - name: Tornado Parade
+    slug: null
+- name: Adrian Lee Manges
+  id: discogs:2914472
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Old Soul
+    slug: null
+  - name: Cloud Rat
+    slug: null
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/83a0a1ab-6e01-4456-add3-aaecd3d58298
+- label: Last.fm
+  url: https://www.last.fm/music/Old+Soul
+- label: Discogs
+  url: https://www.discogs.com/artist/2683075-Old-Soul-2
+- label: Bandcamp
+  url: https://oldsoulband.bandcamp.com

@@ -1,0 +1,151 @@
+name: Gendarme
+slug: gendarme
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Russia
+country_code: RU
+city: Kirov
+region: Kirov Oblast
+geo: null
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: II (2016)'
+periods: null
+description: Russian screamo/emo band from Kirov, formed in 2010.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3853341-Gendarme
+photo:
+  url: https://f4.bcbits.com/img/0017416535_10.jpg
+  width: 1200
+  height: 800
+  page: https://gendarme.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://gendarme.bandcamp.com
+releases:
+- title: demo`
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2197818247_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gendarme.bandcamp.com/album/demo2011
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3645655667
+  source: https://gendarme.bandcamp.com/album/demo2011
+- title: EP
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1257467073_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gendarme.bandcamp.com/album/ep-2012
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 435255729
+  source: https://gendarme.bandcamp.com/album/ep-2012
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Lost Generation, Last Revolution
+  cover:
+    url: https://f4.bcbits.com/img/a0747212861_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gendarme.bandcamp.com/album/split-w-lost-generation-last-revolution
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1611216167
+  source: https://gendarme.bandcamp.com/album/split-w-lost-generation-last-revolution
+  with_links:
+  - name: Lost Generation, Last Revolution
+    slug: lost-generation-last-revolution
+- title: '2015'
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3925249410_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gendarme.bandcamp.com/album/ep-2015
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 407250574
+  source: https://gendarme.bandcamp.com/album/ep-2015
+- title: II
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1218215380_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wintersearecords.bandcamp.com/album/gendarme-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2420461730
+  source: https://wintersearecords.bandcamp.com/album/gendarme-ii
+live: []
+members:
+- name: Евгений Казаковцев
+  id: mb:269e3c28-daee-4597-aa90-5214767e0823
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Евгений Овчаренко
+  id: mb:44533384-a02e-4dd9-b53a-21f3b32e2a92
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Olše
+    slug: olse
+  - name: Vólan
+    slug: null
+- name: Игорь Рысев
+  id: mb:b9cc26ad-3278-49c1-93d1-484726a172f0
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/e041baa0-ad56-47f3-8289-9a6f4431eabd
+- label: Last.fm
+  url: https://www.last.fm/music/Gendarme
+- label: Discogs
+  url: https://www.discogs.com/artist/3853341-Gendarme
+- label: Bandcamp
+  url: https://gendarme.bandcamp.com
