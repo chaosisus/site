@@ -42,7 +42,24 @@ releases:
     url: https://i.discogs.com/AZJdOV9lcM2PCfeeNbbyj0iS_UcN2oSwgWhh3AnlIOI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDg3/NjMtMTQwODA1Nzg3/MS0yODk3LmpwZWc.jpeg
     width: 600
     height: 596
-  listen: null
+  listen:
+    url: https://archive.org/details/hamilton-from-this-wicked-fall-1998
+    platform: archive
+    embed:
+      type: archive
+      item: hamilton-from-this-wicked-fall-1998
+      files:
+      - 01 - Hamilton - Metaphor.mp3
+      - 02 - Hamilton - Exide Variety.mp3
+      - 03 - Hamilton - The Last C.mp3
+    tracks:
+    - title: Metaphor
+      seconds: 177.445
+    - title: Exide Variety
+      seconds: 247.523
+    - title: The Last C
+      seconds: 222.98
+    source: editor
   source: https://www.discogs.com/master/3167094-Hamilton-11-From-This-Wicked-Fall
   with_links: []
 - title: Split

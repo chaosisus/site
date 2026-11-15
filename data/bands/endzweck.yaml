@@ -302,7 +302,13 @@ releases:
     url: https://i.discogs.com/IATHr9KFAuPDQ4FlKSH_mgV-8s_D_XCemAtxXEJHFfw/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MzEz/ODItMTQyNTQ5MzM1/MC03OTAxLmpwZWc.jpeg
     width: 450
     height: 450
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=h_iUIfG8hW8
+    platform: youtube
+    embed:
+      type: youtube
+      video: h_iUIfG8hW8
+    source: editor
   source: https://musicbrainz.org/release-group/3fe9da76-daca-4112-aa7f-503b90f998b9
 - title: Tales Of The Jazz Age
   type: ep
@@ -312,7 +318,13 @@ releases:
     url: https://i.discogs.com/VOBeVHOCuKCSbIuvn7kIYSX6NjgL0iRyZ-kBuojxmQc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTcy/NTgwLTE1MDAxNDE3/NTktMjExMS5qcGVn.jpeg
     width: 500
     height: 500
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=F8IjLRqEHJ4
+    platform: youtube
+    embed:
+      type: youtube
+      video: F8IjLRqEHJ4
+    source: editor
   source: https://www.discogs.com/release/10572580-Endzweck-Tales-Of-The-Jazz-Age
 - title: All The Sad Young Men
   type: ep
@@ -378,16 +390,6 @@ releases:
   with_links:
   - name: Malegoat
     slug: null
-- title: Demo
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://i.discogs.com/xDi9sC96DZ2vw126u9o5fzYQX_qCKmRkJT7pzjfizNg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NTI2/MDAtMTQ0OTk4MTAx/My0xMzMzLmpwZWc.jpeg
-    width: 600
-    height: 600
-  listen: null
-  source: https://www.discogs.com/release/7452600-Endzweck-Demo
 live:
 - title: Endzweck - Halloween Special Live At Shibuya Kinoto (10.31.2015)
   url: https://www.youtube.com/watch?v=1-oyPZZ8Qb4

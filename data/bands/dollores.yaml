@@ -42,7 +42,33 @@ releases:
     url: https://i.discogs.com/lufZQr3k0aK7n-K7euNMWKuYkY_JuxEWy2WWhIPLVnc/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODkz/MzUtMTQwNTUwMjE0/NC03NjE2LmpwZWc.jpeg
     width: 300
     height: 300
-  listen: null
+  listen:
+    url: https://archive.org/details/dollores-dollores-2010
+    platform: archive
+    embed:
+      type: archive
+      item: dollores-dollores-2010
+      files:
+      - 01 - Dollores - Intro.mp3
+      - 02 - Dollores - Doors and dreams.mp3
+      - 03 - Dollores - Barbarian.mp3
+      - 04 - Dollores - Something nothing.mp3
+      - 05 - Dollores - Smth.wrong.mp3
+      - 06 - Dollores - How does it feel.mp3
+    tracks:
+    - title: Intro
+      seconds: 32.291
+    - title: Doors and dreams
+      seconds: 166.796
+    - title: Barbarian
+      seconds: 115.935
+    - title: Something nothing
+      seconds: 188.477
+    - title: Smth.wrong
+      seconds: 114.708
+    - title: How does it feel
+      seconds: 185.108
+    source: editor
   source: https://www.discogs.com/release/5889335-Dollores-Dollores
   with_links: []
 - title: Orphan

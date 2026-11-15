@@ -42,7 +42,33 @@ releases:
     url: https://i.discogs.com/6WDtcNy4L7NwzZM9cIrzwgqqRg2HtlHYvWtOy_El72k/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMzg2/MDEtMTQ1OTY2MDY3/NC02NjI5LmpwZWc.jpeg
     width: 400
     height: 398
-  listen: null
+  listen:
+    url: https://archive.org/details/plague-walker-saludos-2015
+    platform: archive
+    embed:
+      type: archive
+      item: plague-walker-saludos-2015
+      files:
+      - 01 - Plague Walker - Don't Tell Me What To Do.mp3
+      - 02 - Plague Walker - Sola.mp3
+      - 03 - Plague Walker - Prioridades.mp3
+      - 04 - Plague Walker - Vacia.mp3
+      - 05 - Plague Walker - Ruido.mp3
+      - 06 - Plague Walker - Creciendo.mp3
+    tracks:
+    - title: Don't Tell Me What To Do
+      seconds: 45.592
+    - title: Sola
+      seconds: 57.277
+    - title: Prioridades
+      seconds: 37.824
+    - title: Vacia
+      seconds: 40.035
+    - title: Ruido
+      seconds: 70.282
+    - title: Creciendo
+      seconds: 80.811
+    source: editor
   source: https://www.discogs.com/release/8338601-Plague-Walker-Saludos
   with_links: []
 - title: palomas

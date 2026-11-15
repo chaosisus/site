@@ -109,7 +109,33 @@ releases:
     url: https://i.discogs.com/4AHA5bBKvVKB20nKbnhRVjO_T5PDC0b0wXmGuFUMWYw/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1OTU3/MzgtMTQyMjc2MTY5/OS0zMzY1LmpwZWc.jpeg
     width: 600
     height: 527
-  listen: null
+  listen:
+    url: https://archive.org/details/stubborn-father-the-game-for-bridging-the-gap-2006
+    platform: archive
+    embed:
+      type: archive
+      item: stubborn-father-the-game-for-bridging-the-gap-2006
+      files:
+      - 01 - Stubborn Father - 揺れる扉.mp3
+      - 02 - Stubborn Father - 依存.mp3
+      - 03 - Stubborn Father - 理論と無限.mp3
+      - 04 - Stubborn Father - 止まらない手拍手.mp3
+      - 05 - Stubborn Father - 思想信念.mp3
+      - 06 - Stubborn Father - ガラクタな楽園.mp3
+    tracks:
+    - title: 揺れる扉
+      seconds: 134.936
+    - title: 依存
+      seconds: 112.003
+    - title: 理論と無限
+      seconds: 138.386
+    - title: 止まらない手拍手
+      seconds: 91.0
+    - title: 思想信念
+      seconds: 98.636
+    - title: ガラクタな楽園
+      seconds: 176.246
+    source: editor
   source: https://www.discogs.com/release/6595738-Stubborn-Father-The-Game-For-Bridging-The-Gap
   with_links: []
 - title: Split

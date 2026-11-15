@@ -59,7 +59,27 @@ releases:
     url: https://i.discogs.com/jDkl-axRpPfZPUfzLrqhRcj51kwKJD_XF5QDEUeTd74/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjU0/OTEtMTMyNzUxMDk1/OC5qcGVn.jpeg
     width: 200
     height: 200
-  listen: null
+  listen:
+    url: https://archive.org/details/trachimbrod-eclarion-2009
+    platform: archive
+    embed:
+      type: archive
+      item: trachimbrod-eclarion-2009
+      files:
+      - 01 - Trachimbrod - Me, I Am Chaos.mp3
+      - 02 - Trachimbrod - This Woman Doesn't Even Know Us.mp3
+      - 03 - Trachimbrod - Escaping From A Vulcanic Eruption.mp3
+      - 04 - Trachimbrod - Lumos! Crystalline Water Ice.mp3
+    tracks:
+    - title: Me, I Am Chaos
+      seconds: 529.44
+    - title: This Woman Doesn't Even Know Us
+      seconds: 493.333
+    - title: Escaping From A Vulcanic Eruption
+      seconds: 6.0
+    - title: Lumos! Crystalline Water Ice
+      seconds: 473.453
+    source: editor
   source: https://www.discogs.com/master/485272-Come-Across-Trachimbrod-Eclarion
   with_links: []
 - title: Come Across Trachimbrod | Marasme

@@ -37,7 +37,51 @@ releases:
     url: https://i.discogs.com/np7GCd-GKJy7N5cbZrySgPT2O3lhBgtlka8JRGzfb7A/rs:fit/g:sm/q:90/h:597/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDMy/NzctMTI5NzI1MjEy/NC5qcGVn.jpeg
     width: 599
     height: 597
-  listen: null
+  listen:
+    url: https://archive.org/details/enfold-chispa-split-1999
+    platform: archive
+    embed:
+      type: archive
+      item: enfold-chispa-split-1999
+      files:
+      - 01 - Chispa - Alienation.mp3
+      - 02 - Chispa - Iskra.mp3
+      - 03 - Chispa - Neuschnee.mp3
+      - 04 - Chispa - Bradley.mp3
+      - 05 - Chispa - Glorification.mp3
+      - 06 - Enfold - Comfort.mp3
+      - 07 - Enfold - Run Down.mp3
+      - 08 - Enfold - On First Hand Down.mp3
+      - 09 - Enfold - Mimesis.mp3
+    tracks:
+    - title: Alienation
+      seconds: 107.627
+      side: Chispa
+    - title: Iskra
+      seconds: 129.693
+      side: Chispa
+    - title: Neuschnee
+      seconds: 131.64
+      side: Chispa
+    - title: Bradley
+      seconds: 107.733
+      side: Chispa
+    - title: Glorification
+      seconds: 151.0
+      side: Chispa
+    - title: Comfort
+      seconds: 123.56
+      side: Enfold
+    - title: Run Down
+      seconds: 116.48
+      side: Enfold
+    - title: On First Hand Down
+      seconds: 120.093
+      side: Enfold
+    - title: Mimesis
+      seconds: 150.373
+      side: Enfold
+    source: editor
   source: https://www.discogs.com/release/2703277-Enfold-Chispa-Enfold-Chispa
   with_links:
   - name: Enfold

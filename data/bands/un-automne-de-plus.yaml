@@ -69,7 +69,36 @@ releases:
     url: https://i.discogs.com/S1_jVpWiACeQO0xcB4js8mpsOzNho51x7ER4EyI-OK4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzU3/OTYtMTQ1NDY4MTE3/OS0zNDQ0LmpwZWc.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://archive.org/details/un-automne-de-plus-2010-2013
+    platform: archive
+    embed:
+      type: archive
+      item: un-automne-de-plus-2010-2013
+      files:
+      - 01 - Un Automne De Plus - 2010-2014.mp3
+      - 02 - Un Automne De Plus - Ayant La Mort Entre Les Dents.mp3
+      - 03 - Un Automne De Plus - Je Me Souviendrai Toujours De Toi (The Day After Tomorrow).mp3
+      - 04 - Un Automne De Plus - Cette Vérité Pour Son Innocence.mp3
+      - 05 - Un Automne De Plus - UTPP V2.mp3
+      - 06 - Un Automne De Plus - Sans Vous (Without you).mp3
+      - 07 - Un Automne De Plus - Ce Qu'Ils Veulent C'Est Nos Mémoires.mp3
+    tracks:
+    - title: 2010-2014
+      seconds: 120.0
+    - title: Ayant La Mort Entre Les Dents
+      seconds: 236.033
+    - title: Je Me Souviendrai Toujours De Toi (The Day After Tomorrow)
+      seconds: 267.166
+    - title: Cette Vérité Pour Son Innocence
+      seconds: 220.0
+    - title: UTPP V2
+      seconds: 297.875
+    - title: Sans Vous (Without you)
+      seconds: 123.273
+    - title: Ce Qu'Ils Veulent C'Est Nos Mémoires
+      seconds: 264.4
+    source: editor
   source: https://www.discogs.com/release/8075796-Un-Automne-De-Plus-2010
   with_links: []
 - title: Qu'Adviendra-t-il de nos souvenirs?

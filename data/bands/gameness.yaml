@@ -70,7 +70,35 @@ releases:
     url: https://coverartarchive.org/release/9021b2cd-d300-47a1-a011-29d277380013/41925415813-1200.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://archive.org/details/gameness-boog-ia-gameness-meet-boog-ia-2001
+    platform: archive
+    embed:
+      type: archive
+      item: gameness-boog-ia-gameness-meet-boog-ia-2001
+      files:
+      - 01 - Gameness - No Need to Lie.mp3
+      - 02 - Gameness - Servants Against Central Nervous System.mp3
+      - 03 - Gameness - Honor.mp3
+      - 04 - Boog-ïa - Bruise.mp3
+      - 05 - Boog-ïa - 49 Th Martyr.mp3
+    tracks:
+    - title: No Need to Lie
+      seconds: 203.001
+      side: Gameness
+    - title: Servants Against Central Nervous System
+      seconds: 43.393
+      side: Gameness
+    - title: Honor
+      seconds: 199.553
+      side: Gameness
+    - title: Bruise
+      seconds: 234.191
+      side: Boog-ïa
+    - title: 49 Th Martyr
+      seconds: 162.224
+      side: Boog-ïa
+    source: editor
   source: https://musicbrainz.org/release-group/0e17d469-e725-4ece-91ae-0312235184a4
   with_links:
   - name: Boog-ïa

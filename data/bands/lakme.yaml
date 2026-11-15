@@ -40,7 +40,27 @@ releases:
     url: https://i.discogs.com/op7_EQ0Dx04hmatBhJt2LtXh2TH2YAWdDTujt4joGi0/rs:fit/g:sm/q:90/h:138/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzcw/NzgtMTM0OTgxNDg5/MC00MjcyLmpwZWc.jpeg
     width: 150
     height: 138
-  listen: null
+  listen:
+    url: https://archive.org/details/lakme-lakme-2006
+    platform: archive
+    embed:
+      type: archive
+      item: lakme-lakme-2006
+      files:
+      - 01 - Lakmé - Bludičky.mp3
+      - 02 - Lakmé - Nemůžu Být Tvůj Splněný Sen.mp3
+      - 03 - Lakmé - A Tolik Bych Si Přál, Aby To Pochopili.mp3
+      - 04 - Lakmé - Bez Směru.mp3
+    tracks:
+    - title: Bludičky
+      seconds: 164.453
+    - title: Nemůžu Být Tvůj Splněný Sen
+      seconds: 137.173
+    - title: A Tolik Bych Si Přál, Aby To Pochopili
+      seconds: 154.813
+    - title: Bez Směru
+      seconds: 209.28
+    source: editor
   source: https://www.discogs.com/release/3937078-Lakmé-Lakmé
   with_links: []
 - title: Lakmé

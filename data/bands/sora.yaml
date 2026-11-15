@@ -110,7 +110,27 @@ releases:
     url: https://i.discogs.com/Y2tjAgLEp2KQkn3pcRx6TQFS5jPeLmsyqRSxeJLKC9U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0ODg2/ODktMTY3MjM1NDE4/NS02NTU1LmpwZWc.jpeg
     width: 600
     height: 594
-  listen: null
+  listen:
+    url: https://archive.org/details/sora-itsuka-no-tape-recorder-2009
+    platform: archive
+    embed:
+      type: archive
+      item: sora-itsuka-no-tape-recorder-2009
+      files:
+      - 01 - Sora - 影と踊る.flac
+      - 02 - Sora - 月は静かに.flac
+      - 03 - Sora - 公園.flac
+      - 04 - Sora - 無色の景色(走馬灯ver.).flac
+    tracks:
+    - title: 影と踊る
+      seconds: 222.0
+    - title: 月は静かに
+      seconds: 345.0
+    - title: 公園
+      seconds: 297.0
+    - title: 無色の景色(走馬灯ver.)
+      seconds: 245.0
+    source: editor
   source: https://www.discogs.com/release/4488689-Sora-10-いつかのテープレコーダー
 - title: 灯台の上で待つ
   type: lp

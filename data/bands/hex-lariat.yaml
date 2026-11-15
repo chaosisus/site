@@ -39,7 +39,33 @@ releases:
     url: https://i.discogs.com/6pW-a4RUv4zMZUyHxPsskefpOseUUKsNTYYhFzCwsSU/rs:fit/g:sm/q:90/h:600/w:465/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1Mjc2/NjktMTQ4MjEzNDgz/Ni0xOTQ4LmpwZWc.jpeg
     width: 465
     height: 600
-  listen: null
+  listen:
+    url: https://archive.org/details/hex-lariat-subaqueous-2016
+    platform: archive
+    embed:
+      type: archive
+      item: hex-lariat-subaqueous-2016
+      files:
+      - 01 - Hex Lariat - I.mp3
+      - 02 - Hex Lariat - II.mp3
+      - 03 - Hex Lariat - III.mp3
+      - 04 - Hex Lariat - IV.mp3
+      - 05 - Hex Lariat - V.mp3
+      - 06 - Hex Lariat - VI.mp3
+    tracks:
+    - title: I
+      seconds: 319.03
+    - title: II
+      seconds: 208.313
+    - title: III
+      seconds: 179.586
+    - title: IV
+      seconds: 129.47
+    - title: V
+      seconds: 280.186
+    - title: VI
+      seconds: 161.037
+    source: editor
   source: https://www.discogs.com/release/9527669-Hex-Lariat-Subaqueous
   with_links: []
 - title: Empyrean

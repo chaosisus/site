@@ -119,7 +119,23 @@ releases:
     url: https://i.discogs.com/1K0diFrQ34zGv5Hjm6dRx6LNU33NUxN2-gd6yIf9vss/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MDQ2/MTktMTQwMzEyODc2/NC02MzUzLmpwZWc.jpeg
     width: 500
     height: 493
-  listen: null
+  listen:
+    url: https://archive.org/details/brito-mouse-ear-split-2013
+    platform: archive
+    embed:
+      type: archive
+      item: brito-mouse-ear-split-2013
+      files:
+      - 01 - BRITO - Haunted.mp3
+      - 02 - Mouse Ear - Melatonin.mp3
+    tracks:
+    - title: Haunted
+      seconds: 232.229
+      side: BRITO
+    - title: Melatonin
+      seconds: 192.94
+      side: Mouse Ear
+    source: editor
   source: https://www.discogs.com/release/5804619-Brito-2-Mouse-Ear-Brito-Mouse-Ear
   with_links:
   - name: Mouse Ear

@@ -43,7 +43,33 @@ releases:
     url: https://i.discogs.com/fTIM9cxs2O9_MPk2cN-qvFuzS4mo92I1iWEqLc-iQQc/rs:fit/g:sm/q:90/h:442/w:310/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjE0/MTAtMTM1MDYzNTIx/Ni03MDM5LnBuZw.jpeg
     width: 310
     height: 442
-  listen: null
+  listen:
+    url: https://archive.org/details/grinding-halt-het-oordeel-is-altijd-het-falen-2003
+    platform: archive
+    embed:
+      type: archive
+      item: grinding-halt-het-oordeel-is-altijd-het-falen-2003
+      files:
+      - 01 - Grinding Halt - Hoera.mp3
+      - 02 - Grinding Halt - Good Thinking Asshole.mp3
+      - 03 - Grinding Halt - Apologies.mp3
+      - 04 - Grinding Halt - Onbekende Werknemer.mp3
+      - 05 - Grinding Halt - Naast En Liefde.mp3
+      - 06 - Grinding Halt - Kill The Traitors.mp3
+    tracks:
+    - title: Hoera
+      seconds: 110.323
+    - title: Good Thinking Asshole
+      seconds: 104.158
+    - title: Apologies
+      seconds: 115.678
+    - title: Onbekende Werknemer
+      seconds: 147.887
+    - title: Naast En Liefde
+      seconds: 68.37
+    - title: Kill The Traitors
+      seconds: 101.285
+    source: editor
   source: https://www.discogs.com/release/3961410-Grinding-Halt-2-Het-Oordeel-Is-Altijd-Het-Falen
   with_links: []
 - title: Split

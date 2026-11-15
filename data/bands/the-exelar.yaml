@@ -28,6 +28,52 @@ photo:
   credit: Last.fm
 links: []
 releases:
+- title: Exelar
+  year: 2001
+  type: ep
+  with: []
+  with_links: []
+  source: https://www.discogs.com/release/15176821
+  cover:
+    url: https://i.discogs.com/V-1SRC72j0rI_er6Acu9dL4NyPo9rZgcyPO3Z30-F2o/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTc2/ODIxLTE1ODc2OTMx/NTEtNjE3OC5qcGVn.jpeg
+    width: 450
+    height: 600
+  listen:
+    url: https://archive.org/details/the-exelar-exelar-2001
+    platform: archive
+    embed:
+      type: archive
+      item: the-exelar-exelar-2001
+      files:
+      - 01 - The Exelar - New National Anthem.mp3
+      - 02 - The Exelar - You're Not Being Blacklisted, Asshole.mp3
+      - 03 - The Exelar - Phony.mp3
+      - 04 - The Exelar - British Smile.mp3
+      - 05 - The Exelar - The Costume Party .mp3
+      - 06 - The Exelar - Weather And Volcanoes.mp3
+      - 07 - The Exelar - There's Something In The Water.mp3
+      - 08 - The Exelar - Ode To The Flag.mp3
+      - 09 - The Exelar - The Moment Redux.mp3
+    tracks:
+    - title: New National Anthem
+      seconds: 69.102
+    - title: You're Not Being Blacklisted, Asshole
+      seconds: 47.655
+    - title: Phony
+      seconds: 144.308
+    - title: British Smile
+      seconds: 68.684
+    - title: 'The Costume Party '
+      seconds: 81.04
+    - title: Weather And Volcanoes
+      seconds: 66.463
+    - title: There's Something In The Water
+      seconds: 96.896
+    - title: Ode To The Flag
+      seconds: 74.979
+    - title: The Moment Redux
+      seconds: 65.732
+    source: editor
 - title: Split
   type: split
   year: 2002
@@ -59,9 +105,133 @@ releases:
       track: 1177963111
   source: https://peterwalkeerecords.bandcamp.com/album/the-exelar-witness-relocation-program
   with_links: []
+- title: Early Demonstrations
+  type: split
+  year: 2006
+  with:
+  - Towers
+  with_links:
+  - name: Towers
+    slug: null
+  source: https://www.discogs.com/release/2217395-The-Exelar-Towers-Early-Demonstrations
+  cover:
+    url: https://i.discogs.com/6HoZQfd_EUWkmgXkkILZkvar6LtsYmoOc2JirTjUyL4/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTcz/OTUtMTI4NjU1MjU0/MS5qcGVn.jpeg
+    width: 200
+    height: 200
+  listen:
+    url: https://archive.org/details/the-exelar-towers-early-demonstrations-2006
+    platform: archive
+    embed:
+      type: archive
+      item: the-exelar-towers-early-demonstrations-2006
+      files:
+      - 01 - Unknown Artist - Untitled.mp3
+      - 02 - Towers - Mutagen _ Stoner's Pot Palace.flac
+      - 03 - The Exelar - You're Not Being Blacklisted.mp3
+      - 04 - Towers - The Queen Of Space Cows.flac
+      - 05 - The Exelar - Costume Party.mp3
+      - 06 - Towers - Khaaaaaaaaaaaaaaan.flac
+      - 07 - The Exelar - Ode To The Flag.mp3
+      - 08 - The Exelar - Redux.mp3
+      - 09 - The Exelar - A New National Anthem.mp3
+      - 10 - Towers - The Cosmic Ballet Goes On.flac
+      - 11 - The Exelar - Something In The Water.mp3
+      - 12 - The Exelar - A British Smile.mp3
+      - 13 - Towers - Soon To Be A Major Religion.flac
+      - 14 - The Exelar - Weather And Volcanoes.mp3
+      - 15 - Unknown Artist - Untitled.mp3
+      - 16 - Towers - See You Space Cowboy.flac
+    tracks:
+    - title: Untitled
+      seconds: 42.841
+      side: Unknown Artist
+    - title: Mutagen / Stoner's Pot Palace
+      seconds: 254.04
+      side: Towers
+    - title: You're Not Being Blacklisted
+      seconds: 49.162
+      side: The Exelar
+    - title: The Queen Of Space Cows
+      seconds: 54.613
+      side: Towers
+    - title: Costume Party
+      seconds: 81.868
+      side: The Exelar
+    - title: Khaaaaaaaaaaaaaaan
+      seconds: 110.933
+      side: Towers
+    - title: Ode To The Flag
+      seconds: 75.624
+      side: The Exelar
+    - title: Redux
+      seconds: 64.862
+      side: The Exelar
+    - title: A New National Anthem
+      seconds: 73.404
+      side: The Exelar
+    - title: The Cosmic Ballet Goes On
+      seconds: 165.067
+      side: Towers
+    - title: Something In The Water
+      seconds: 97.045
+      side: The Exelar
+    - title: A British Smile
+      seconds: 69.878
+      side: The Exelar
+    - title: Soon To Be A Major Religion
+      seconds: 140.96
+      side: Towers
+    - title: Weather And Volcanoes
+      seconds: 65.855
+      side: The Exelar
+    - title: Untitled
+      seconds: 20.584
+      side: Unknown Artist
+    - title: See You Space Cowboy
+      seconds: 267.84
+      side: Towers
+    source: editor
+- title: Message From A Moving Target
+  year: 2006
+  type: ep
+  with: []
+  with_links: []
+  source: https://www.discogs.com/release/3074184
+  cover:
+    url: https://f4.bcbits.com/img/a1285224875_10.jpg
+    width: 1150
+    height: 1200
+  listen:
+    url: https://mattgrande.bandcamp.com/album/message-from-a-moving-target
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2704806405
+      track: 4273506145
+    source: editor
+- title: The Newburgh Conspiracy
+  year: 2009
+  type: lp
+  with: []
+  with_links: []
+  source: https://www.discogs.com/release/25810306
+  cover:
+    url: https://f4.bcbits.com/img/a0705176371_10.jpg
+    width: 1200
+    height: 925
+  listen:
+    url: https://mattgrande.bandcamp.com/album/the-newburgh-conspiracy
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3640770416
+      track: 636634940
+    source: editor
 live: []
 members: []
 connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Exelar
+- label: Discogs
+  url: https://www.discogs.com/artist/1774998-The-Exelar

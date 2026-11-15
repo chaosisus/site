@@ -35,17 +35,6 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/1259809-To-Dream-Of-Autumn
 releases:
-- title: To Dream Of Autumn.
-  type: ep
-  year: 1998
-  with: []
-  cover:
-    url: https://i.discogs.com/wD_7KWHvDWIHR0o-U3d9U5M1emds6M6oG__PTFxiyWw/rs:fit/g:sm/q:90/h:387/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDg1/NjU5LTE2ODQxNjA0/MTQtOTcxMC5qcGVn.jpeg
-    width: 600
-    height: 387
-  listen: null
-  source: https://www.discogs.com/release/27085659-To-Dream-Of-Autumn-To-Dream-Of-Autumn
-  with_links: []
 - title: Split
   type: split
   year: 1998
@@ -65,6 +54,88 @@ releases:
   with_links:
   - name: Racebannon
     slug: racebannon
+- title: To Dream Of Autumn.
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/wD_7KWHvDWIHR0o-U3d9U5M1emds6M6oG__PTFxiyWw/rs:fit/g:sm/q:90/h:387/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDg1/NjU5LTE2ODQxNjA0/MTQtOTcxMC5qcGVn.jpeg
+    width: 600
+    height: 387
+  listen: null
+  source: https://www.discogs.com/release/27085659-To-Dream-Of-Autumn-To-Dream-Of-Autumn
+  with_links: []
+- title: Tour CD
+  year: 1999
+  type: ep
+  with: []
+  with_links: []
+  source: https://www.discogs.com/release/3574298
+  cover:
+    url: https://i.discogs.com/Hu_x6p6uCYLI_kHJFkJiH7xl6QKheclHZE9TGLh05Lo/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzQy/OTgtMTM1NzY2Njk3/OC03MTg2LmpwZWc.jpeg
+    width: 600
+    height: 582
+  listen:
+    url: https://archive.org/details/to-dream-of-autumn-tour-cd-1999
+    platform: archive
+    embed:
+      type: archive
+      item: to-dream-of-autumn-tour-cd-1999
+      files:
+      - 01 - To Dream of Autumn - Perhaps We Are Going Away.mp3
+      - 02 - To Dream of Autumn - A Prayer For Elian.mp3
+      - 03 - To Dream of Autumn - Tribute.mp3
+      - 04 - To Dream of Autumn - Baby Jessica (Where You At_).mp3
+      - 05 - To Dream of Autumn - What Birds Plunge Through Is Not The Intimate Space.mp3
+    tracks:
+    - title: Perhaps We Are Going Away
+      seconds: 156.027
+    - title: A Prayer For Elian
+      seconds: 324.04
+    - title: Tribute
+      seconds: 121.344
+    - title: Baby Jessica (Where You At?)
+      seconds: 359.495
+    - title: What Birds Plunge Through Is Not The Intimate Space
+      seconds: 345.102
+    source: editor
+- title: To Dream Of Autumn
+  year: 2000
+  type: lp
+  with: []
+  with_links: []
+  source: https://www.discogs.com/release/2939133
+  cover:
+    url: https://i.discogs.com/gZxTILmxEDr_3DeJNk1xtAHaGPyaua6i3pzdlYhknBM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mzkx/MzMtMTM4MDExMTgw/Ni02OTk1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://archive.org/details/to-dream-of-autumn-to-dream-of-autumn-2000
+    platform: archive
+    embed:
+      type: archive
+      item: to-dream-of-autumn-to-dream-of-autumn-2000
+      files:
+      - 01 - To Dream of Autumn - Sun And Shadow.mp3
+      - 02 - To Dream of Autumn - The Pill Versus The Springhill Mine Disaster.mp3
+      - 03 - To Dream of Autumn - Totoro.mp3
+      - 04 - To Dream of Autumn - Sightless Among Miracles.mp3
+      - 05 - To Dream of Autumn - The Permanence Of The Loss Of Memory.mp3
+      - 06 - To Dream of Autumn - The Killing Fields.mp3
+    tracks:
+    - title: Sun And Shadow
+      seconds: 183.427
+    - title: The Pill Versus The Springhill Mine Disaster
+      seconds: 176.373
+    - title: Totoro
+      seconds: 272.627
+    - title: Sightless Among Miracles
+      seconds: 130.307
+    - title: The Permanence Of The Loss Of Memory
+      seconds: 200.4
+    - title: The Killing Fields
+      seconds: 442.4
+    source: editor
 - title: Kill Your Cul-de-Sac
   type: ep
   year: 2001
