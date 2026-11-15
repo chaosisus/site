@@ -51,7 +51,30 @@ releases:
     url: https://i.discogs.com/HWnNkydN4Brfl9QlnTaQcUw4x91ul_8ikXzFCU7FRuY/rs:fit/g:sm/q:90/h:375/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODM2/NzUtMTQ0NDU0Nzk4/MS0xODIwLmpwZWc.jpeg
     width: 600
     height: 375
-  listen: null
+  listen:
+    url: https://archive.org/details/ordstro-ii-2009
+    platform: archive
+    embed:
+      type: archive
+      item: ordstro-ii-2009
+      files:
+      - 01 - Ordstro - Hin-Din Rubbish.mp3
+      - 02 - Ordstro - Super Cunt Omega.mp3
+      - 03 - Ordstro - Cinderella Backburner.mp3
+      - 04 - Ordstro - Nothing But A Loose-Canon Cop.mp3
+      - 05 - Ordstro - A Third Porcupine.mp3
+    tracks:
+    - title: Hin-Din Rubbish
+      seconds: 28.552
+    - title: Super Cunt Omega
+      seconds: 67.866
+    - title: Cinderella Backburner
+      seconds: 36.467
+    - title: Nothing But A Loose-Canon Cop
+      seconds: 94.877
+    - title: A Third Porcupine
+      seconds: 19.357
+    source: editor
   source: https://www.discogs.com/release/7583675-Ordstro-II
 - title: AH-!!!/ORDSTRO Split
   type: split

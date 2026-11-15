@@ -91,7 +91,13 @@ releases:
     url: https://i.discogs.com/WMzYG52dAXhNASb9BeP9kRigjKcnkLEjtmj7XDpthlI/rs:fit/g:sm/q:90/h:368/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzc2/MTExLTE3ODU3MDE0/MjktOTc3MC5wbmc.jpeg
     width: 600
     height: 368
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=n56DW3fkMgM
+    platform: youtube
+    embed:
+      type: youtube
+      video: n56DW3fkMgM
+    source: editor
   source: https://www.discogs.com/release/37776111-nsixhundred-Two-Songs
   with_links: []
 - title: Discography '24-'25

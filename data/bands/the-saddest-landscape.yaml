@@ -436,7 +436,27 @@ releases:
     url: https://i.discogs.com/5--rxMeVlP99wVAqCM9HjVH_3WjvhNav0n9E_6578ck/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MjA4/NDQtMTczOTE3Njk1/Mi02MzUyLmpwZWc.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://archive.org/details/pet-symmetry-the-saddest-landscape-split-2015
+    platform: archive
+    embed:
+      type: archive
+      item: pet-symmetry-the-saddest-landscape-split-2015
+      files:
+      - 01 - Pet Symmetry - Cereal Killer.mp3
+      - 02 - Pet Symmetry - Go Outside_ Stare At The Sun.mp3
+      - 03 - The Saddest Landscape - All Grace Intact.mp3
+    tracks:
+    - title: Cereal Killer
+      seconds: 64.032
+      side: Pet Symmetry
+    - title: 'Go Outside: Stare At The Sun'
+      seconds: 120.12
+      side: Pet Symmetry
+    - title: All Grace Intact
+      seconds: 311.873
+      side: The Saddest Landscape
+    source: editor
   source: https://www.discogs.com/master/817649-The-Saddest-Landscape-Pet-Symmetry-The-Saddest-Landscape-And-Pet-Symmetry-Split-7
   with_links:
   - name: Pet Symmetry

@@ -40,7 +40,30 @@ releases:
     url: https://i.discogs.com/v3ITgqlocEKyOTcp6DyDrsQZxpMIfPsk7xE0ZIvV8KA/rs:fit/g:sm/q:90/h:557/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDY3/MzMtMTQ3NzcyMzc3/Ni05MTYzLmpwZWc.jpeg
     width: 600
     height: 557
-  listen: null
+  listen:
+    url: https://archive.org/details/the-jonah-complex-the-jonah-complex-cd1-2005
+    platform: archive
+    embed:
+      type: archive
+      item: the-jonah-complex-the-jonah-complex-cd1-2005
+      files:
+      - 01 - The Jonah Complex - The Cricco Run And Throw.mp3
+      - 02 - The Jonah Complex - I Wanna Like You Guys, But Your Style Is All Wrong.mp3
+      - 03 - The Jonah Complex - My Four Bagger Beats Your Turkey.mp3
+      - 04 - The Jonah Complex - Tank License, Denied.mp3
+      - 05 - The Jonah Complex - Hey Bob Barker, Fuck You And Your Microphone.mp3
+    tracks:
+    - title: The Cricco Run And Throw
+      seconds: 45.307
+    - title: I Wanna Like You Guys, But Your Style Is All Wrong
+      seconds: 32.36
+    - title: My Four Bagger Beats Your Turkey
+      seconds: 34.307
+    - title: Tank License, Denied
+      seconds: 63.773
+    - title: Hey Bob Barker, Fuck You And Your Microphone
+      seconds: 66.48
+    source: editor
   source: https://www.discogs.com/release/7806733-The-Jonah-Complex-The-Jonah-Complex
 - title: Demo
   type: ep

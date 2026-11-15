@@ -60,7 +60,13 @@ releases:
     url: https://i.discogs.com/hTM3FZemGQPKly-N7jPWkL7KmycUqCO3pd8k_I18BD8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDg1/MDg1LTE2ODc2NTQy/ODktNzI0OS5qcGVn.jpeg
     width: 600
     height: 600
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=3uH6lmHgFHU
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3uH6lmHgFHU
+    source: editor
   source: https://www.discogs.com/release/27485085-The-Truth-About-Dreaming-Crocodile-Hiss-Disgrace-To-The-Corpse-Of-Tim
   with_links:
   - name: Crocodile Hiss

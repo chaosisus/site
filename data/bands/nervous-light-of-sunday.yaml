@@ -145,7 +145,24 @@ releases:
     url: https://i.discogs.com/LCBk-kS-C2vMeBUYGndH9UQuMBfVc8Erh_O2KS_rWdc/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MTcy/NDctMTQ2MTE4OTA2/OC0yOTY3LmpwZWc.jpeg
     width: 599
     height: 600
-  listen: null
+  listen:
+    url: https://archive.org/details/nervous-light-of-sunday-reisei-2014
+    platform: archive
+    embed:
+      type: archive
+      item: nervous-light-of-sunday-reisei-2014
+      files:
+      - 01 - Nervous Light of Sunday - 暗い部屋.flac
+      - 02 - Nervous Light of Sunday - 沈黙の花.flac
+      - 03 - Nervous Light of Sunday - 深刻な傷.flac
+    tracks:
+    - title: 暗い部屋
+      seconds: 175.787
+    - title: 沈黙の花
+      seconds: 226.32
+    - title: 深刻な傷
+      seconds: 292.533
+    source: editor
   source: https://www.discogs.com/release/8417247-Nervous-Light-Of-Sunday-冷静
   with_links: []
 - title: 深層心理
@@ -172,7 +189,30 @@ releases:
     url: https://i.discogs.com/99QLkwk4vDFiUO3wW37IRIIGEklZeIRiq77fdlWhr-g/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjU3/MDU2LTE1MzE1NzAw/OTMtMjk2OS5wbmc.jpeg
     width: 597
     height: 600
-  listen: null
+  listen:
+    url: https://archive.org/details/nervous-light-of-sunday-jiko-anji-2018
+    platform: archive
+    embed:
+      type: archive
+      item: nervous-light-of-sunday-jiko-anji-2018
+      files:
+      - 01 - Nervous Light of Sunday - 連想.flac
+      - 02 - Nervous Light of Sunday - 残念.flac
+      - 03 - Nervous Light of Sunday - 解体.flac
+      - 04 - Nervous Light of Sunday - 結成.flac
+      - 05 - Nervous Light of Sunday - 暗示.flac
+    tracks:
+    - title: 連想
+      seconds: 87.28
+    - title: 残念
+      seconds: 107.027
+    - title: 解体
+      seconds: 122.787
+    - title: 結成
+      seconds: 96.013
+    - title: 暗示
+      seconds: 83.787
+    source: editor
   source: https://www.discogs.com/release/12257056-Nervous-Light-Of-Sunday-自己暗示
   with_links: []
 - title: 連鎖反応

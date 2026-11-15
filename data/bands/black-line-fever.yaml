@@ -40,7 +40,20 @@ releases:
     url: https://i.discogs.com/DB1ufbm39G_eGWoCxZ_PEXH9ifjkaX0-UIjP1nkVXUY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDUw/NTEtMTMxNzg0MTA2/NC5qcGVn.jpeg
     width: 600
     height: 592
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=1TWdqo8P7CA
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1TWdqo8P7CA
+    source: editor
+    tracks:
+    - title: Dry Flower
+      start: 0
+    - title: God Speed
+      start: 137
+    - title: 唯無 (called Am I on their s/t)
+      start: 248
   source: https://www.discogs.com/release/3145051-The-Black-Line-Fever-Demo
 - title: The Black Line Fever
   type: lp

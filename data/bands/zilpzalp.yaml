@@ -63,12 +63,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://zilpzalp.bandcamp.com/album/unter-dem-eis
+    url: https://cgthrnrparty.bandcamp.com/album/zilpzalp-probably-not-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1001233637
-      track: 3643770753
+      album: 2253312911
   source: https://zilpzalp.bandcamp.com/album/unter-dem-eis
   with_links:
   - name: Probably Not
