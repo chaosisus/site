@@ -1,0 +1,58 @@
+name: Kashyyyk
+slug: kashyyyk
+aka:
+- kashyyyk
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Screamo/emoviolence band from Berlin, Germany.
+description_source:
+  label: Bandcamp
+  url: https://kashyyykpunx.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0011149615_10.jpg
+  width: 600
+  height: 600
+  page: https://kashyyykpunx.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://kashyyykpunx.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3461667084_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kashyyykpunx.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3007822762
+  source: https://kashyyykpunx.bandcamp.com/album/demo
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://kashyyykpunx.bandcamp.com
