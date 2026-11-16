@@ -51,7 +51,8 @@ releases:
 - title: HOARSE
   type: split
   year: 2022
-  with: []
+  with:
+  - Hoarse
   cover:
     url: https://f4.bcbits.com/img/a0257246157_10.jpg
     width: 1200
@@ -64,7 +65,9 @@ releases:
       album: 4015767225
       track: 2132529070
   source: https://pretendingpdx.bandcamp.com/album/pretending-hoarse
-  with_links: []
+  with_links:
+  - name: Hoarse
+    slug: null
 - title: Some Things Never Change
   type: ep
   year: 2022

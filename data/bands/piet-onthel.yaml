@@ -182,7 +182,10 @@ releases:
 - title: Alone/Together
   type: split
   year: 2023
-  with: []
+  with:
+  - Warren Of Ohms
+  - old pride
+  - Dead Friend Collective
   cover:
     url: https://f4.bcbits.com/img/a3531526846_10.jpg
     width: 1200
@@ -195,7 +198,13 @@ releases:
       album: 2302659927
       track: 2372612248
   source: https://pietonthel.bandcamp.com/album/alone-together-4-way-split
-  with_links: []
+  with_links:
+  - name: Warren Of Ohms
+    slug: warren-of-ohms
+  - name: old pride
+    slug: old-pride
+  - name: Dead Friend Collective
+    slug: null
 live:
 - title: PIET ONTHEL @ Noise Cave Studio (Kuantan) , Oct 2022
   url: https://www.youtube.com/watch?v=57qXvw0m5N0

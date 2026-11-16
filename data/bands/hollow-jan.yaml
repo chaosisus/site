@@ -36,20 +36,23 @@ releases:
 - title: Split
   type: split
   year: 2016
-  with: []
+  with:
+  - Факел
   cover:
     url: https://f4.bcbits.com/img/a1503094678_10.jpg
     width: 1200
     height: 1200
   listen:
-    url: https://flambeau.bandcamp.com/album/split
+    url: https://lifeisafunnything.bandcamp.com/album/split-5
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3665552058
-      track: 660319355
+      album: 2623848353
+      track: 932207604
   source: https://flambeau.bandcamp.com/album/split
-  with_links: []
+  with_links:
+  - name: Факел
+    slug: null
 - title: Day Off
   type: lp
   year: 2025

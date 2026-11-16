@@ -36,7 +36,9 @@ releases:
 - title: fall split
   type: split
   year: 2025
-  with: []
+  with:
+  - Inward Heal
+  - MIDDLING
   cover:
     url: https://f4.bcbits.com/img/a1813539019_10.jpg
     width: 1200
@@ -49,7 +51,11 @@ releases:
       album: 1485588612
       track: 786520148
   source: https://starsfadingoutquietly.bandcamp.com/album/fall-split
-  with_links: []
+  with_links:
+  - name: Inward Heal
+    slug: null
+  - name: MIDDLING
+    slug: middling
 - title: Pachuco
   type: ep
   year: 2025

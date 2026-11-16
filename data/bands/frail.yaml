@@ -32,7 +32,7 @@ links:
   url: https://www.discogs.com/artist/329212-Frail
 releases:
 - title: Demo
-  type: split
+  type: ep
   year: 1993
   with: []
   cover:
@@ -51,6 +51,7 @@ releases:
     - title: Rifle
       start: 186
   source: https://www.youtube.com/watch?v=fRhjQkpKhrw
+  with_links: []
 - title: Frail
   type: ep
   year: 1994

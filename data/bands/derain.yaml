@@ -36,7 +36,10 @@ releases:
 - title: Habita Tus Fantasmas
   type: split
   year: 2022
-  with: []
+  with:
+  - Wilson Serrano
+  - CNQLNTSL
+  - Korovka
   cover:
     url: https://f4.bcbits.com/img/a2715116903_10.jpg
     width: 1200
@@ -49,7 +52,13 @@ releases:
       album: 2819658362
       track: 4135693700
   source: https://deraindiy.bandcamp.com/album/4-way-split-habita-tus-fantasmas
-  with_links: []
+  with_links:
+  - name: Wilson Serrano
+    slug: wilson-serrano
+  - name: CNQLNTSL
+    slug: null
+  - name: Korovka
+    slug: null
 - title: Humboldt
   type: split
   year: 2023

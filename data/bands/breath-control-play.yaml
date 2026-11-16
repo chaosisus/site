@@ -54,7 +54,8 @@ releases:
 - title: Split
   type: split
   year: 2025
-  with: []
+  with:
+  - Альфатер
   cover:
     url: https://f4.bcbits.com/img/a1746615963_10.jpg
     width: 1200
@@ -67,7 +68,9 @@ releases:
       album: 288152020
       track: 1769430791
   source: https://erythroleukoplakia.bandcamp.com/album/split-2
-  with_links: []
+  with_links:
+  - name: Альфатер
+    slug: null
 live: []
 members: []
 connected: []

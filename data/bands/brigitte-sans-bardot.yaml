@@ -35,7 +35,8 @@ releases:
 - title: Topograf! Zemlemer split
   type: split
   year: 2010
-  with: []
+  with:
+  - Topograf! Zemlemer
   cover:
     url: https://f4.bcbits.com/img/a1907155556_10.jpg
     width: 1200
@@ -47,7 +48,9 @@ releases:
       type: bandcamp
       album: 393097947
   source: https://brigitte-sans-bardot.bandcamp.com/album/brigitte-sans-bardot-topograf-zemlemer-split
-  with_links: []
+  with_links:
+  - name: Topograf! Zemlemer
+    slug: null
 - title: La Mort de Bardot
   type: lp
   year: 2013

@@ -37,25 +37,6 @@ links:
 - label: bandcamp
   url: https://agesixteen.bandcamp.com
 releases:
-- title: Split
-  type: split
-  year: 2009
-  with:
-  - Wren Lloyd
-  cover:
-    url: https://i.discogs.com/XLs0HIRXE0uiv4OWMiPZfDcaMhoCjPHAmDoGqSWTUsI/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTQy/NjIwLTE3OTA0NTM1/ODYtMjA5OC5qcGVn.jpeg
-    width: 593
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=aj_VJ9OZyzQ
-    platform: youtube
-    embed:
-      type: youtube
-      video: aj_VJ9OZyzQ
-  source: https://www.discogs.com/release/38542620-Age-Sixteen-Wren-Lloyd-Age-Sixteen-Wren-Lloyd
-  with_links:
-  - name: Wren Lloyd
-    slug: null
 - title: Open Up Finders, Please
   type: lp
   year: 2009
@@ -75,28 +56,17 @@ releases:
 - title: Split
   type: split
   year: 2009
-  with: []
+  with:
+  - Wren Lloyd
   cover:
-    url: https://i.ytimg.com/vi/aj_VJ9OZyzQ/sddefault.jpg
-    width: 640
-    height: 480
-  listen:
-    url: https://www.youtube.com/watch?v=aj_VJ9OZyzQ
-    platform: youtube
-    embed:
-      type: youtube
-      video: aj_VJ9OZyzQ
-    tracks:
-    - title: Ergotism
-      start: 0
-    - title: Radical Edward's Dream
-      start: 260
-    - title: Purple Skeleton
-      start: 540
-    - title: Clump Spirit
-      start: 686
-  source: https://www.youtube.com/watch?v=aj_VJ9OZyzQ
-  with_links: []
+    url: https://i.discogs.com/XLs0HIRXE0uiv4OWMiPZfDcaMhoCjPHAmDoGqSWTUsI/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTQy/NjIwLTE3OTA0NTM1/ODYtMjA5OC5qcGVn.jpeg
+    width: 593
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/38542620-Age-Sixteen-Wren-Lloyd-Age-Sixteen-Wren-Lloyd
+  with_links:
+  - name: Wren Lloyd
+    slug: null
 live: []
 members:
 - name: John Crogan

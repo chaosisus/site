@@ -113,7 +113,7 @@ releases:
   source: https://www.discogs.com/master/548243-My-Lai-2-Learn-Forget-Re-Learn
   with_links: []
 - title: My Lai
-  type: split
+  type: ep
   year: 1999
   with: []
   cover:
@@ -121,18 +121,12 @@ releases:
     width: 594
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=FkI2plIQsCE
-    platform: youtube
+    url: https://dupagecountyhardcore.bandcamp.com/album/my-lai
+    platform: bandcamp
     embed:
-      type: youtube
-      video: FkI2plIQsCE
-    tracks:
-    - title: Paper Tiger
-      start: 0
-    - title: Asking For Directions
-      start: 104
-    - title: Song For Broken Trains
-      start: 244
+      type: bandcamp
+      album: 2838831894
+      track: 3352413606
   source: https://www.discogs.com/master/3255400-My-Lai-2-My-Lai
   with_links: []
 live: []

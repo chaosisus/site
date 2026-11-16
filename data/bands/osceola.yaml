@@ -33,7 +33,10 @@ releases:
 - title: Ananujin
   type: split
   year: 2008
-  with: []
+  with:
+  - Lautrec
+  - The Reptilian
+  - Boy Problems
   cover:
     url: https://i.ytimg.com/vi/bKj08iGExPM/maxresdefault.jpg
     width: 1280
@@ -62,6 +65,13 @@ releases:
     - title: Osceola - Malax
       start: 1388
   source: https://www.youtube.com/watch?v=bKj08iGExPM
+  with_links:
+  - name: Lautrec
+    slug: lautrec
+  - name: The Reptilian
+    slug: null
+  - name: Boy Problems
+    slug: boy-problems
 - title: Split
   type: split
   year: 2009

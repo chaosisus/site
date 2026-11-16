@@ -25,7 +25,8 @@ releases:
 - title: Split
   type: split
   year: 2025
-  with: []
+  with:
+  - Oscuro
   cover:
     url: https://f4.bcbits.com/img/a4164821640_10.jpg
     width: 1200
@@ -38,11 +39,14 @@ releases:
       album: 1372608494
       track: 808395365
   source: https://amamoselcolapso.bandcamp.com/album/amamos-el-colapso-oscuro-split-2025
-  with_links: []
+  with_links:
+  - name: Oscuro
+    slug: null
 - title: AEC/LBDK Split
   type: split
   year: 2026
-  with: []
+  with:
+  - La Belleza Del Kaos
   cover:
     url: https://f4.bcbits.com/img/a0713160292_10.jpg
     width: 1200
@@ -55,7 +59,9 @@ releases:
       album: 2622064289
       track: 3337137100
   source: https://amamoselcolapso.bandcamp.com/album/aec-lbdk-split
-  with_links: []
+  with_links:
+  - name: La Belleza Del Kaos
+    slug: null
 live: []
 members: []
 connected: []

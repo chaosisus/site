@@ -95,7 +95,8 @@ releases:
 - title: Split
   type: split
   year: 2013
-  with: []
+  with:
+  - The Sky Above And Earth Below
   cover:
     url: https://f4.bcbits.com/img/a2751694451_10.jpg
     width: 1200
@@ -108,7 +109,9 @@ releases:
       album: 2781558337
       track: 1509905616
   source: https://mahriaskram.bandcamp.com/album/7-split
-  with_links: []
+  with_links:
+  - name: The Sky Above And Earth Below
+    slug: the-sky-above-and-earth-below
 - title: Split
   type: split
   year: 2013

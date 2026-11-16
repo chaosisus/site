@@ -83,7 +83,8 @@ releases:
 - title: hanoi split
   type: split
   year: 2011
-  with: []
+  with:
+  - Hanoi
   cover:
     url: https://f4.bcbits.com/img/a0902197063_10.jpg
     width: 1200
@@ -95,6 +96,9 @@ releases:
       type: bandcamp
       album: 3128774770
   source: https://libidowins.bandcamp.com/album/hanoi-split
+  with_links:
+  - name: Hanoi
+    slug: null
 - title: Anhedonia
   type: lp
   year: 2016

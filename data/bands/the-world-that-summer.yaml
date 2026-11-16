@@ -57,7 +57,14 @@ releases:
 - title: Eight Feet Under 2x12" 8-band/4-country split
   type: split
   year: 2017
-  with: []
+  with:
+  - Nous Étions
+  - Via Fondo
+  - Vi som älskade varandra så mycket
+  - Youth Novel
+  - Sleeper Wave
+  - Lamantide
+  - Pastel
   cover:
     url: https://f4.bcbits.com/img/a4220216727_10.jpg
     width: 1200
@@ -70,7 +77,21 @@ releases:
       album: 800924028
       track: 3264232785
   source: https://theworldthatsummer.bandcamp.com/album/eight-feet-under-2x12-8-band-4-country-split
-  with_links: []
+  with_links:
+  - name: Nous Étions
+    slug: nous-etions
+  - name: Via Fondo
+    slug: via-fondo
+  - name: Vi som älskade varandra så mycket
+    slug: vi-som-alskade-varandra-sa-mycket
+  - name: Youth Novel
+    slug: youth-novel
+  - name: Sleeper Wave
+    slug: sleeper-wave
+  - name: Lamantide
+    slug: null
+  - name: Pastel
+    slug: null
 - title: Split
   type: split
   year: 2017

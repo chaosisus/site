@@ -70,7 +70,8 @@ releases:
 - title: 'Bromance: Bear Garden/A Corrosive Melody Split'
   type: split
   year: 2007
-  with: []
+  with:
+  - Bear Garden
   cover:
     url: https://f4.bcbits.com/img/a2938514128_10.jpg
     width: 1200
@@ -83,7 +84,9 @@ releases:
       album: 3093786223
       track: 2845364464
   source: https://acorrosivemelody.bandcamp.com/album/bromance-bear-garden-a-corrosive-melody-split-ep
-  with_links: []
+  with_links:
+  - name: Bear Garden
+    slug: bear-garden
 live:
 - title: A Corrosive Melody - Live in Washington D.C. 2006 [Full Concert]
   url: https://www.youtube.com/watch?v=u3HHlgwuc5A

@@ -162,22 +162,6 @@ releases:
     - title: Against Again
       start: 1624
   source: https://www.youtube.com/watch?v=3Iul0t-23h0
-- title: I Dreamed ... / ゆめをみたの
-  type: split
-  year: 2001
-  with:
-  cover:
-    url: https://f4.bcbits.com/img/a1928303301_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://lefthandlabel.bandcamp.com/album/lhl022-swarrrm-i-dreamed
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 894759693
-  source: https://lefthandlabel.bandcamp.com/album/lhl022-swarrrm-i-dreamed
-  with_links:
 - title: Split
   type: split
   year: 2003
@@ -222,7 +206,7 @@ releases:
 - title: 偽救世主共 (Nise Kyûseishu Domo -Thee Imitation Messiahs-)
   type: lp
   year: 2003
-  with:
+  with: null
   cover:
     url: https://i.ytimg.com/vi/S3EI8pJzuPs/maxresdefault.jpg
     width: 1280
@@ -369,7 +353,7 @@ releases:
 - title: Flower
   type: lp
   year: 2014
-  with:
+  with: null
   cover:
     url: https://i.ytimg.com/vi/m6KLyeTlqYk/sddefault.jpg
     width: 640
@@ -406,25 +390,6 @@ releases:
     - title: 心
       start: 2121
   source: https://www.youtube.com/watch?v=m6KLyeTlqYk
-- title: Split
-  type: split
-  year: 2016
-  with:
-  - 20year chaos
-  cover:
-    url: https://f4.bcbits.com/img/a1775572336_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://swarrrm.bandcamp.com/album/20year-chaos-swarrrm
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 4088941541
-  source: https://swarrrm.bandcamp.com/album/20year-chaos-swarrrm
-  with_links:
-  - name: 20year chaos
-    slug: null
 - title: Skylab Hurricane
   type: split
   year: 2016
@@ -457,6 +422,25 @@ releases:
   with_links:
   - name: DISGUNDER
     slug: null
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - 20year chaos
+  cover:
+    url: https://f4.bcbits.com/img/a1775572336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swarrrm.bandcamp.com/album/20year-chaos-swarrrm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4088941541
+  source: https://swarrrm.bandcamp.com/album/20year-chaos-swarrrm
+  with_links:
+  - name: 20year chaos
+    slug: null
 - title: 耐え忍び霞を喰らう
   type: ep
   year: 2017
@@ -487,6 +471,23 @@ releases:
       type: bandcamp
       album: 262145315
   source: https://larry187.bandcamp.com/album/beginning-to-break
+- title: I Dreamed ... / ゆめをみたの
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1928303301_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swarrrm.bandcamp.com/album/i-dreamed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2117370292
+      track: 1245239545
+  source: https://lefthandlabel.bandcamp.com/album/lhl022-swarrrm-i-dreamed
+  with_links: []
 - title: ゆめをみたの - i dreamed...
   type: lp
   year: 2021

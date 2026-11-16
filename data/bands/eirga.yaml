@@ -73,7 +73,9 @@ releases:
 - title: \ Good Mourning! \ Ревность
   type: split
   year: 2015
-  with: []
+  with:
+  - Good Mourning!
+  - Ревность
   cover:
     url: https://f4.bcbits.com/img/a0426151780_10.jpg
     width: 1200
@@ -86,7 +88,11 @@ releases:
       album: 2200376180
       track: 3132299998
   source: https://eirga.bandcamp.com/album/eirga-good-mourning-split
-  with_links: []
+  with_links:
+  - name: Good Mourning!
+    slug: good-mourning
+  - name: Ревность
+    slug: revnost
 live: []
 members: []
 connected: []

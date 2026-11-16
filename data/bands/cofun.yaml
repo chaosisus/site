@@ -38,7 +38,11 @@ releases:
 - title: Split
   type: split
   year: 2012
-  with: []
+  with:
+  - Blue Friend
+  - from ten to nine
+  - kanataharuka
+  - none but air
   cover:
     url: https://f4.bcbits.com/img/a2147667217_10.jpg
     width: 1200
@@ -51,7 +55,15 @@ releases:
       album: 40962600
       track: 151526642
   source: https://cofun.bandcamp.com/album/5-way-split
-  with_links: []
+  with_links:
+  - name: Blue Friend
+    slug: blue-friend
+  - name: from ten to nine
+    slug: null
+  - name: kanataharuka
+    slug: null
+  - name: none but air
+    slug: null
 - title: Split
   type: split
   year: 2012

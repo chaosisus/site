@@ -85,7 +85,8 @@ releases:
 - title: Swells Split
   type: split
   year: 2015
-  with: []
+  with:
+  - Swells
   cover:
     url: https://f4.bcbits.com/img/a4256120123_10.jpg
     width: 1200
@@ -98,7 +99,9 @@ releases:
       album: 1355041094
       track: 2157118048
   source: https://marcymusic.bandcamp.com/album/swells-split
-  with_links: []
+  with_links:
+  - name: Swells
+    slug: null
 live: []
 members: []
 connected: []

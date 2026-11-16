@@ -33,7 +33,9 @@ releases:
 - title: Summer Ninety Six
   type: split
   year: 1995
-  with: []
+  with:
+  - Hope Springs Eternal
+  - Don Martin Three
   cover:
     url: https://i.ytimg.com/vi/WpuAmJHnKZk/hqdefault.jpg
     width: 480
@@ -52,6 +54,11 @@ releases:
     - title: Don Martin Three – Transistor
       start: 454
   source: https://www.youtube.com/watch?v=WpuAmJHnKZk
+  with_links:
+  - name: Hope Springs Eternal
+    slug: null
+  - name: Don Martin Three
+    slug: don-martin-three
 - title: Split
   type: split
   year: 1997

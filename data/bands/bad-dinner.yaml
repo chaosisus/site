@@ -31,7 +31,8 @@ releases:
 - title: Ward split
   type: split
   year: 2015
-  with: []
+  with:
+  - Ward
   cover:
     url: https://f4.bcbits.com/img/a0636406136_10.jpg
     width: 1200
@@ -43,6 +44,9 @@ releases:
       type: bandcamp
       album: 3517954889
   source: https://baddinner.bandcamp.com/album/ward-split-cassette
+  with_links:
+  - name: Ward
+    slug: null
 live: []
 members:
 - name: Stephen Devin Matt Brett

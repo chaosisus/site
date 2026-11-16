@@ -52,7 +52,8 @@ releases:
 - title: Split
   type: split
   year: 2017
-  with: []
+  with:
+  - Aves
   cover:
     url: https://f4.bcbits.com/img/a3296373602_10.jpg
     width: 1200
@@ -65,7 +66,9 @@ releases:
       album: 526456197
       track: 1847648300
   source: https://avescrams.bandcamp.com/album/split
-  with_links: []
+  with_links:
+  - name: Aves
+    slug: null
 - title: Melodías a la Luna Muerta
   type: ep
   year: 2018

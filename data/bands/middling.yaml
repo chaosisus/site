@@ -153,7 +153,9 @@ releases:
 - title: Fall Split
   type: split
   year: 2025
-  with: []
+  with:
+  - Inward Heal
+  - starsfadingoutquietly
   cover:
     url: https://f4.bcbits.com/img/a1591192806_10.jpg
     width: 1200
@@ -166,7 +168,11 @@ releases:
       album: 2944210326
       track: 1859925122
   source: https://middling.bandcamp.com/album/fall-split
-  with_links: []
+  with_links:
+  - name: Inward Heal
+    slug: null
+  - name: starsfadingoutquietly
+    slug: starsfadingoutquietly
 - title: This I Know for Certain
   type: lp
   year: 2026

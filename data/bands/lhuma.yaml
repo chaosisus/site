@@ -69,7 +69,8 @@ releases:
 - title: AMOR & PSYCHOSE SPLIT
   type: split
   year: 2025
-  with: []
+  with:
+  - TREMØRE
   cover:
     url: https://f4.bcbits.com/img/a1296398754_10.jpg
     width: 1200
@@ -82,7 +83,9 @@ releases:
       album: 1614663199
       track: 2430569727
   source: https://lhumanoise.bandcamp.com/album/amor-psychose-split
-  with_links: []
+  with_links:
+  - name: TREMØRE
+    slug: null
 live: []
 members: []
 connected: []
