@@ -58,6 +58,32 @@ releases:
   with_links:
   - name: In Braille
     slug: null
+- title: New Horizons
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/5RBOZsbKKvj57gGX1ZfpoAeo7IKuOaI7xSUeJFSgrOI/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzgy/NTc5LTE2NTYxMzYy/OTUtNTc4Ni5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/watch?v=FLV6wYnmhso
+    platform: youtube
+    tracks:
+    - title: Untitled
+      start: 0
+      side: A
+    - title: Guardian
+      start: 51
+      side: A
+    - title: Saddle Up
+      start: 107
+      side: B
+    - title: Chasing Sunsets
+      start: 165
+      side: B
+  source: https://www.discogs.com/release/15782579-iwontstopwonderinguntilyoustopbreathing-New-Horizons-EP
+  with_links: []
 - title: Split
   type: split
   year: 2011
@@ -95,32 +121,6 @@ releases:
   with_links:
   - name: The Truth About Dreaming
     slug: the-truth-about-dreaming
-- title: New Horizons
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://i.discogs.com/5RBOZsbKKvj57gGX1ZfpoAeo7IKuOaI7xSUeJFSgrOI/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzgy/NTc5LTE2NTYxMzYy/OTUtNTc4Ni5qcGVn.jpeg
-    width: 600
-    height: 450
-  listen:
-    url: https://www.youtube.com/watch?v=FLV6wYnmhso
-    platform: youtube
-    tracks:
-    - title: Untitled
-      start: 0
-      side: A
-    - title: Guardian
-      start: 51
-      side: A
-    - title: Saddle Up
-      start: 107
-      side: B
-    - title: Chasing Sunsets
-      start: 165
-      side: B
-  source: https://www.discogs.com/release/15782579-iwontstopwonderinguntilyoustopbreathing-New-Horizons-EP
-  with_links: []
 live: []
 members: []
 connected: []

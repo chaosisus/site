@@ -61,6 +61,34 @@ releases:
       type: youtube
       video: W2XxfkZmHwc
   source: https://www.discogs.com/release/11319764-Dove-12-Everything-Is-Inside-My-Heart-And-Everything-Is-Same-As-Nothing
+- title: I'm Still Scared To Be Alone
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/OMSMB-OtmBbXOvlGtzeFwtPG7Pp253wzb_bJ39XPHoM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzMy/MDg2LTE2NDEzNDUx/NDEtMzAyOS5qcGVn.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=1GZ_1rd_FQg
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1GZ_1rd_FQg
+    tracks:
+    - title: Intro
+      start: 0
+      side: A
+    - title: Notice
+      start: 90
+      side: A
+    - title: Faithfull
+      start: 235
+      side: B
+    - title: Alone
+      start: 372
+      side: B
+  source: https://www.discogs.com/release/12332086-Dove-12-Im-Still-Scared-To-Be-Alone
 - title: Pessimistic Tourist
   type: lp
   year: 2000
@@ -91,34 +119,6 @@ releases:
       type: youtube
       video: apmin8LHvuk
   source: https://www.discogs.com/release/3486839-Dove-12-plus-Speak-For-Myself-Throw-Imagination-Into-The-Confusion
-- title: I'm Still Scared To Be Alone
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://i.discogs.com/OMSMB-OtmBbXOvlGtzeFwtPG7Pp253wzb_bJ39XPHoM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzMy/MDg2LTE2NDEzNDUx/NDEtMzAyOS5qcGVn.jpeg
-    width: 599
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=1GZ_1rd_FQg
-    platform: youtube
-    embed:
-      type: youtube
-      video: 1GZ_1rd_FQg
-    tracks:
-    - title: Intro
-      start: 0
-      side: A
-    - title: Notice
-      start: 90
-      side: A
-    - title: Faithfull
-      start: 235
-      side: B
-    - title: Alone
-      start: 372
-      side: B
-  source: https://www.discogs.com/release/12332086-Dove-12-Im-Still-Scared-To-Be-Alone
 live: []
 members: []
 connected: []

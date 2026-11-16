@@ -123,6 +123,23 @@ releases:
       track: 2175758126
   source: https://mahciu.bandcamp.com/album/friends-applaud-the-comedy-is-over
   with_links: []
+- title: home demos
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3923429411_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mahciu.bandcamp.com/album/home-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2507815437
+      track: 1297395968
+  source: https://mahciu.bandcamp.com/album/home-demos
+  with_links: []
 - title: ASUNDER
   type: lp
   year: 2025
@@ -139,23 +156,6 @@ releases:
       album: 4172210879
       track: 3158477528
   source: https://mahciu.bandcamp.com/album/asunder
-  with_links: []
-- title: home demos
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a3923429411_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://mahciu.bandcamp.com/album/home-demos
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 2507815437
-      track: 1297395968
-  source: https://mahciu.bandcamp.com/album/home-demos
   with_links: []
 live:
 - title: me and him call it us @  Swayze's 2006

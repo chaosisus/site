@@ -32,6 +32,34 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/4748997-The-Jonah-Complex
 releases:
+- title: Demo
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/AzKA386HSiCSzWG-nT4Xupo6CWr2sqqgJnjbWt4S8Sw/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTY1/MDcxLTE3MTg0MTgz/MzEtNjc3OC5qcGVn.jpeg
+    width: 600
+    height: 577
+  listen:
+    url: https://www.youtube.com/watch?v=LCuPnntnOGo
+    platform: youtube
+    embed:
+      type: youtube
+      video: LCuPnntnOGo
+    tracks:
+    - title: ???
+      start: 0
+    - title: ???
+      start: 44
+    - title: ???
+      start: 114
+    - title: ???
+      start: 276
+    - title: ???
+      start: 316
+    - title: ???
+      start: 487
+  source: https://www.discogs.com/release/30965071-The-Jonah-Complex-Demo
 - title: The Jonah Complex
   type: ep
   year: 2005
@@ -65,34 +93,6 @@ releases:
       seconds: 66.48
     source: editor
   source: https://www.discogs.com/release/7806733-The-Jonah-Complex-The-Jonah-Complex
-- title: Demo
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://i.discogs.com/AzKA386HSiCSzWG-nT4Xupo6CWr2sqqgJnjbWt4S8Sw/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTY1/MDcxLTE3MTg0MTgz/MzEtNjc3OC5qcGVn.jpeg
-    width: 600
-    height: 577
-  listen:
-    url: https://www.youtube.com/watch?v=LCuPnntnOGo
-    platform: youtube
-    embed:
-      type: youtube
-      video: LCuPnntnOGo
-    tracks:
-    - title: ???
-      start: 0
-    - title: ???
-      start: 44
-    - title: ???
-      start: 114
-    - title: ???
-      start: 276
-    - title: ???
-      start: 316
-    - title: ???
-      start: 487
-  source: https://www.discogs.com/release/30965071-The-Jonah-Complex-Demo
 live: []
 members:
 - name: Matt Roche

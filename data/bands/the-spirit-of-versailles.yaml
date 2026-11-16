@@ -63,6 +63,34 @@ releases:
       start: 555
   source: https://musicbrainz.org/release-group/195fae69-ed7e-4eaa-b468-a35a1a753b70
   with_links: []
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Saqqara
+  cover:
+    url: https://coverartarchive.org/release/1542e4ff-929d-403f-b08b-83bae535701b/44310838354-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=xLqv3YBv3Bs
+    platform: youtube
+    embed:
+      type: youtube
+      video: xLqv3YBv3Bs
+    tracks:
+    - title: Spirit – One
+      start: 0
+    - title: Spirit – Two
+      start: 134
+    - title: Saqqara – Song number one
+      start: 330
+    - title: Saqqara – Song number two
+      start: 489
+  source: https://musicbrainz.org/release-group/e187f8f4-b406-4c47-8f38-89f241d4d5bd
+  with_links:
+  - name: Saqqara
+    slug: saqqara
 - title: The Confluence of All the Senses
   type: ep
   year: 1999
@@ -92,34 +120,6 @@ releases:
       start: 1025
   source: https://musicbrainz.org/release-group/7c2954bd-c1bc-3aaa-b4c1-69aec7c8461c
   with_links: []
-- title: Split
-  type: split
-  year: 1999
-  with:
-  - Saqqara
-  cover:
-    url: https://coverartarchive.org/release/1542e4ff-929d-403f-b08b-83bae535701b/44310838354-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=xLqv3YBv3Bs
-    platform: youtube
-    embed:
-      type: youtube
-      video: xLqv3YBv3Bs
-    tracks:
-    - title: Spirit – One
-      start: 0
-    - title: Spirit – Two
-      start: 134
-    - title: Saqqara – Song number one
-      start: 330
-    - title: Saqqara – Song number two
-      start: 489
-  source: https://musicbrainz.org/release-group/e187f8f4-b406-4c47-8f38-89f241d4d5bd
-  with_links:
-  - name: Saqqara
-    slug: saqqara
 - title: Split
   type: split
   year: 2000
@@ -217,6 +217,23 @@ releases:
       album: 2935664858
   source: https://initrecords.bandcamp.com/album/discography
   with_links: []
+- title: '...Is Dead'
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3166750463_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://offcloudnine-label.bandcamp.com/album/is-dead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 11470383
+      track: 2451940193
+  source: https://offcloudnine-label.bandcamp.com/album/is-dead
+  with_links: []
 - title: X Summer 1999 X
   type: ep
   year: 2020
@@ -233,23 +250,6 @@ releases:
       album: 83946122
       track: 3358263638
   source: https://larry187.bandcamp.com/album/x-summer-1999-x
-  with_links: []
-- title: '...Is Dead'
-  type: lp
-  year: null
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a3166750463_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://offcloudnine-label.bandcamp.com/album/is-dead
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 11470383
-      track: 2451940193
-  source: https://offcloudnine-label.bandcamp.com/album/is-dead
   with_links: []
 live:
 - title: the spirit of versailles live @ yr renaissance fest 5/24/25

@@ -14,13 +14,13 @@ region: null
 geo:
   lat: -36.4248
   lon: -71.958
-formed: 2024
-formed_basis: first_release
+formed: 2022
+formed_basis: source
 ended: null
 status: active
 status_basis: source
 periods: null
-description: Conjunto vacío is a band born in the winter of 2022, in San. They debuted in July of that same year at a friend's house and at local gigs. Through sonic passages that swing between chaos and melody, it portrays the unease, boredom and daily anguish left by the emptiness of existence.
+description: Conjunto vacío is a band born in the winter of 2022, in San Carlos, Chile. They debuted in July of that same year at a friend's house and at local gigs. Through sonic passages that swing between chaos and melody, it portrays the unease, boredom and daily anguish left by the emptiness of existence.
 description_source:
   label: Bandcamp
   url: https://conjunto-vacio.bandcamp.com
@@ -79,3 +79,5 @@ sources:
   url: https://www.last.fm/music/Conjunto+Vac%C3%ADo
 - label: Bandcamp
   url: https://conjunto-vacio.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/8105853-Conjunto-Vacío

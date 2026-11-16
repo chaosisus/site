@@ -91,6 +91,37 @@ releases:
       start: 1216
   source: https://musicbrainz.org/release-group/278a3d4b-0302-3028-b4b0-1cbaf8c46f1e
   with_links: []
+- title: 7 Songs
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/zVNla9jz40wDLNsFhGdLjNWZ6pEBfFb-MuOPJ7DuNw0/rs:fit/g:sm/q:90/h:600/w:396/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Nzg4/MDk0LTE2OTQyMDgw/NjItOTkyNi5qcGVn.jpeg
+    width: 396
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=lfYZIxW66jw
+    platform: youtube
+    embed:
+      type: youtube
+      video: lfYZIxW66jw
+    tracks:
+    - title: '...So He Could Hear His Footsteps'
+      start: 0
+    - title: Shadowless Nights
+      start: 201
+    - title: Sacrine Leaves
+      start: 422
+    - title: A Graveled Street Held Together
+      start: 594
+    - title: Ruined Tounges
+      start: 719
+    - title: Kiss Me Through The Computer Screen
+      start: 1038
+    - title: Lights Out
+      start: 1260
+  source: https://www.discogs.com/release/27788094-Toru-Okada-2-7-Songs
+  with_links: []
 - title: 8 songs
   type: lp
   year: 2004
@@ -140,37 +171,6 @@ releases:
   with_links:
   - name: Olive Tree
     slug: null
-- title: 7 Songs
-  type: lp
-  year: null
-  with: []
-  cover:
-    url: https://i.discogs.com/zVNla9jz40wDLNsFhGdLjNWZ6pEBfFb-MuOPJ7DuNw0/rs:fit/g:sm/q:90/h:600/w:396/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Nzg4/MDk0LTE2OTQyMDgw/NjItOTkyNi5qcGVn.jpeg
-    width: 396
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=lfYZIxW66jw
-    platform: youtube
-    embed:
-      type: youtube
-      video: lfYZIxW66jw
-    tracks:
-    - title: '...So He Could Hear His Footsteps'
-      start: 0
-    - title: Shadowless Nights
-      start: 201
-    - title: Sacrine Leaves
-      start: 422
-    - title: A Graveled Street Held Together
-      start: 594
-    - title: Ruined Tounges
-      start: 719
-    - title: Kiss Me Through The Computer Screen
-      start: 1038
-    - title: Lights Out
-      start: 1260
-  source: https://www.discogs.com/release/27788094-Toru-Okada-2-7-Songs
-  with_links: []
 live:
 - title: Toru Okada - Live 06.20.05
   url: https://www.youtube.com/watch?v=8yxHweG_i_Y

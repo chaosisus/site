@@ -101,41 +101,9 @@ releases:
       side: B
   source: https://www.discogs.com/release/3004234-Agna-Moraines-Autobiography-Chapter-Two-The-Recalcitrant-Memory-Of
   with_links: []
-- title: This Is Love
-  type: split
-  year: 2000
-  with:
-  - Rentamerica
-  cover:
-    url: https://i.discogs.com/gpJi9M-dfsed3JeVAU9Sl2Ihwg9SiAoL0cCE03oogo4/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDQy/MDktMTc0NDEzODMy/MC0yNjIyLmpwZWc.jpeg
-    width: 599
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=O_BpdwACA3U
-    platform: youtube
-    embed:
-      type: youtube
-      video: O_BpdwACA3U
-    tracks:
-    - title: Agna Moraine – Harvest of breath
-      start: 0
-    - title: Agna Moraine – Uncharted waters
-      start: 92
-    - title: Agna Moraine – Choking in the rain
-      start: 278
-    - title: Rentamerica – A child dies
-      start: 367
-    - title: Rentamerica – Border control
-      start: 493
-    - title: Rentamerica – 19 years
-      start: 609
-  source: https://www.discogs.com/master/608770-Agna-Moraines-Autobiography-Rentamerica-This-Is-Love
-  with_links:
-  - name: Rentamerica
-    slug: rentamerica
 - title: Burn This Heart
   type: ep
-  year: null
+  year: 1999
   with: []
   cover:
     url: https://i.discogs.com/ckzKKUT6ixVcB6oIHeQ_VbhwfBW-MtTxTkIDwTTZViw/rs:fit/g:sm/q:90/h:600/w:408/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTYx/NTItMTQ3OTA2OTQw/OS02MDkyLmpwZWc.jpeg
@@ -172,6 +140,38 @@ releases:
       seconds: 121
   source: https://www.discogs.com/release/6396152-Agna-Moraines-Autobiography-Burn-This-Heart
   with_links: []
+- title: This Is Love
+  type: split
+  year: 2000
+  with:
+  - Rentamerica
+  cover:
+    url: https://i.discogs.com/gpJi9M-dfsed3JeVAU9Sl2Ihwg9SiAoL0cCE03oogo4/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDQy/MDktMTc0NDEzODMy/MC0yNjIyLmpwZWc.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=O_BpdwACA3U
+    platform: youtube
+    embed:
+      type: youtube
+      video: O_BpdwACA3U
+    tracks:
+    - title: Agna Moraine – Harvest of breath
+      start: 0
+    - title: Agna Moraine – Uncharted waters
+      start: 92
+    - title: Agna Moraine – Choking in the rain
+      start: 278
+    - title: Rentamerica – A child dies
+      start: 367
+    - title: Rentamerica – Border control
+      start: 493
+    - title: Rentamerica – 19 years
+      start: 609
+  source: https://www.discogs.com/master/608770-Agna-Moraines-Autobiography-Rentamerica-This-Is-Love
+  with_links:
+  - name: Rentamerica
+    slug: rentamerica
 live: []
 members:
 - name: Joe Mattson

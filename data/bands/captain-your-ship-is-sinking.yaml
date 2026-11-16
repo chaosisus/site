@@ -33,6 +33,36 @@ links:
 - label: bandcamp
   url: https://captainyourshipissinking.bandcamp.com
 releases:
+- title: Captain, Your Ship Is Sinking
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/Ul6bzNrbwuY/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=Ul6bzNrbwuY,Al9pN6qr9pg,d6fjNmI5H9M,vBiOsttsgZs
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ul6bzNrbwuY
+      videos:
+      - Ul6bzNrbwuY
+      - Al9pN6qr9pg
+      - d6fjNmI5H9M
+      - vBiOsttsgZs
+    tracks:
+    - title: Let the Blood of the Martyrs Command You
+      seconds: 327
+    - title: We Will Ninja Your Loot
+      seconds: 256
+    - title: Captain, Your Ship Is Sinking! - No Shit, I'm The Professional Partytrasher
+      seconds: 431
+    - title: Noah, Build Me an Ark
+      seconds: 342
+  source: https://musicbrainz.org/release-group/5b296b08-9e3d-4a82-baaf-8c3a90f69168
+  with_links: []
 - title: Cross your fingers for the epilogue
   type: ep
   year: 2009
@@ -50,26 +80,6 @@ releases:
       track: 2360225942
   source: https://captainyourshipissinking.bandcamp.com/album/cross-your-fingers-for-the-epilogue
   with_links: []
-- title: Split
-  type: split
-  year: 2010
-  with:
-  - Mio
-  cover:
-    url: https://f4.bcbits.com/img/a2734542622_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://captainyourshipissinking.bandcamp.com/album/captain-mio-split-12
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1171212692
-      track: 2190521023
-  source: https://captainyourshipissinking.bandcamp.com/album/captain-mio-split-12
-  with_links:
-  - name: Mio
-    slug: null
 - title: Connections Part 2 (A Sixway Split Record)
   type: split
   year: 2010
@@ -100,6 +110,26 @@ releases:
   - name: Isaïah
     slug: isaiah
   - name: Adorno
+    slug: null
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Mio
+  cover:
+    url: https://f4.bcbits.com/img/a2734542622_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://captainyourshipissinking.bandcamp.com/album/captain-mio-split-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1171212692
+      track: 2190521023
+  source: https://captainyourshipissinking.bandcamp.com/album/captain-mio-split-12
+  with_links:
+  - name: Mio
     slug: null
 - title: Split
   type: split
@@ -140,36 +170,6 @@ releases:
   with_links:
   - name: Life Without Soul
     slug: null
-- title: Captain, Your Ship Is Sinking
-  type: ep
-  year: null
-  with: []
-  cover:
-    url: https://i.ytimg.com/vi/Ul6bzNrbwuY/maxresdefault.jpg
-    width: 1280
-    height: 720
-  listen:
-    url: https://www.youtube.com/watch_videos?video_ids=Ul6bzNrbwuY,Al9pN6qr9pg,d6fjNmI5H9M,vBiOsttsgZs
-    platform: youtube
-    embed:
-      type: youtube
-      video: Ul6bzNrbwuY
-      videos:
-      - Ul6bzNrbwuY
-      - Al9pN6qr9pg
-      - d6fjNmI5H9M
-      - vBiOsttsgZs
-    tracks:
-    - title: Let the Blood of the Martyrs Command You
-      seconds: 327
-    - title: We Will Ninja Your Loot
-      seconds: 256
-    - title: Captain, Your Ship Is Sinking! - No Shit, I'm The Professional Partytrasher
-      seconds: 431
-    - title: Noah, Build Me an Ark
-      seconds: 342
-  source: https://musicbrainz.org/release-group/5b296b08-9e3d-4a82-baaf-8c3a90f69168
-  with_links: []
 live: []
 members:
 - name: Urje
