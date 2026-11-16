@@ -1,24 +1,20 @@
-{{- $catalogue := or .IsHome .Params.catalogue -}}
-{{- $about := eq .Layout "about" -}}
+{{- $catalogue := or .IsHome .Params.catalogue (eq .Layout "about") -}}
 <header class="bar">
   <div class="bar-in">
     <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ replace (site.Title | lower) "..." `<span class="ell">...</span>` | safeHTML }}</a>
-    {{- if $about }}
-    <a class="bar-link" href="{{ site.Home.RelPermalink }}">index</a>
-    {{- else }}
     <a class="bar-link" href="{{ "about/" | relURL }}">about</a>
     <form class="search" action="{{ site.Home.RelPermalink }}" role="search">
       <label class="vh" for="q">search bands</label>
       <input id="q" name="q" type="search" placeholder="search bands, places, records" autocomplete="off" spellcheck="false">
       {{- if $catalogue }}<kbd aria-hidden="true">/</kbd>{{ end }}
     </form>
-    {{- end }}
     {{- if $catalogue }}
     <div class="view" role="group" aria-label="view">
       <button type="button" data-view="grid" aria-pressed="true">grid</button>
       <button type="button" data-view="list" aria-pressed="false">list</button>
       <button type="button" data-view="map" aria-pressed="false">map</button>
       <button type="button" data-view="saved" aria-pressed="false">saved <span class="saved-n" hidden></span></button>
+      <button type="button" data-view="about" aria-pressed="false">about</button>
     </div>
     {{- end }}
   </div>

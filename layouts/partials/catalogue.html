@@ -5,7 +5,7 @@
   {{- $countries = $countries | append (dict "name" .Key "value" (lower .Key) "code" $code "count" (len .Pages)) -}}
 {{- end -}}
 {{- $countries = sort (sort $countries "value") "count" "desc" -}}
-<main id="catalogue">
+<main id="catalogue" data-url="{{ site.Home.RelPermalink }}" data-title="{{ site.Params.tabTitle }}">
   {{- if $bands }}
   <button class="filters-toggle" type="button" aria-expanded="false" aria-controls="filters">filters <span class="filters-summary"></span></button>
   <section class="filters" id="filters" aria-label="filters">

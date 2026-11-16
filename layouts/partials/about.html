@@ -1,0 +1,7 @@
+{{ with site.GetPage "about" }}
+<main class="about" id="about-page" data-url="{{ .RelPermalink }}" data-title="{{ site.Params.tabTitle }}: {{ .Title }}">
+  <h1 tabindex="-1">about</h1>
+  {{ .Content }}
+  <p class="back"><a href="{{ site.Home.RelPermalink }}">back to the index</a></p>
+</main>
+{{ end }}
