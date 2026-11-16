@@ -121,12 +121,16 @@ members:
   - name: Petturi
     slug: null
   - name: Gallows (Fin)
-    slug: null
+    slug: gallows-fin
   - name: Letterbombs
     slug: letterbombs
 connected:
 - name: Letterbombs
   slug: letterbombs
+  via:
+  - Juuso Suomela
+- name: gallows (fin)
+  slug: gallows-fin
   via:
   - Juuso Suomela
 sources:

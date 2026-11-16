@@ -1,0 +1,178 @@
+name: Syn*Error
+slug: syn-error
+aka:
+- Syn*Error
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2006
+formed_basis: source
+ended: 2011
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2011
+description: syn*error is a four-piece band from Berlin. Over time their sound grew more complex, drawing on diverse influences including, among others, Post-Punk, Indie Rock, all kinds of Rock actually, also Funk and Pop, some DC-Post-Hardcore... they played a lot of shows and a few longer tours, and so far released a cd-r, a split tape, a self released split cd-r, two split 7 inches, one with What Price, Wonderland? from the UK, with whom they also played a longer tour, and one with Adorno from Portugal.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/syn%2Aerror/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3acc1e07f82d41318fb765b0f44b3eef.jpg
+  width: 599
+  height: 480
+  page: https://www.last.fm/music/syn*error/+images/3acc1e07f82d41318fb765b0f44b3eef
+  credit: Last.fm
+  uploaded_at: '2010-07-13'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1469804-SynError
+releases:
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Jet Pilot
+  cover:
+    url: https://i.discogs.com/AWXPSqNLmYLvyLca1e-j8G2HM6ca5rN2xkFz0urxd5M/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTA0/NzQtMTMyOTMzMDM4/OC5qcGVn.jpeg
+    width: 450
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/3410474-Jet-Pilot-SynError-Split-Tape
+  with_links:
+  - name: Jet Pilot
+    slug: null
+- title: Summer 2007
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/EQhuo-yLkOUKfX0XJGz6tquHb-aWwvhW9KQMKgOzxZk/rs:fit/g:sm/q:90/h:600/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MTk4/MzAtMTY4MzQ1OTYz/MS05MjM4LmpwZWc.jpeg
+    width: 575
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=j6lxWOmWO7I
+    platform: youtube
+    embed:
+      type: youtube
+      video: j6lxWOmWO7I
+    tracks:
+    - title: Syn*Error - Save The Clock Tower
+      start: 0
+    - title: Syn*Error - Nummer 5 Lebt!
+      start: 273
+    - title: Syn*Error - 92
+      start: 447
+    - title: Syn*Error - Look What I've Found In The Mailbox Today!
+      start: 731
+    - title: What Price, Wonderland? - On Guilt
+      start: 978
+    - title: What Price, Wonderland? - Matter Of Hope
+      start: 1131
+    - title: What Price, Wonderland? - Being Static
+      start: 1331
+  source: https://www.discogs.com/release/6419830-SynError-N-What-Price-Wonderland-Summer-2007-
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Adorno
+  cover:
+    url: https://i.discogs.com/issTJAK1qAGTjlg2gpD3jYtJB7cygNxui48f9Hb5qtE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTM4/NDQtMTQzMjcyNzMx/Ni02MDU1LmpwZWc.jpeg
+    width: 600
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch?v=HR4xU6FHjO8
+    platform: youtube
+    embed:
+      type: youtube
+      video: HR4xU6FHjO8
+    tracks:
+    - title: Syn*Error – Lowered Expectations
+      start: 0
+      side: A
+    - title: Adorno – Anchors Aweigh
+      start: 318
+      side: B
+    - title: Adorno – Time Line
+      start: 518
+      side: B
+  source: https://www.discogs.com/release/1793844-Adorno-SynError-Adorno-SynError
+  with_links:
+  - name: Adorno
+    slug: null
+- title: Verlustgeschäft
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3640930614_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://synerror.bandcamp.com/album/verlustgesch-ft
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 508398658
+  source: https://www.discogs.com/release/2796118-Synerror-Verlustgeschäft
+live: []
+members:
+- name: Robert Karoly Müller
+  id: discogs:1469800
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Malatesta
+    slug: malatesta
+  - name: Ringo Starwars
+    slug: null
+  - name: Tanning Bats
+    slug: null
+  - name: Big Eater
+    slug: null
+- name: Daniel Schönfeld
+  id: discogs:1469801
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mark Lehmann
+  id: discogs:1469802
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Stephan Stamm
+  id: discogs:1469803
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Malatesta
+  slug: malatesta
+  via:
+  - Robert Karoly Müller
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/syn%2Aerror
+- label: Discogs
+  url: https://www.discogs.com/artist/1469804-SynError

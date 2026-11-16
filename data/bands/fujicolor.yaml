@@ -1,0 +1,88 @@
+name: Fujicolor
+slug: fujicolor
+aka: []
+genres:
+- screamo
+tags:
+- chaotic
+country: Malaysia
+country_code: MY
+city: null
+region: null
+geo: null
+formed: 2008
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: 5 pieces hardcore/punk/screamo band from north of Malaysia. also will be release their split with a band from Chile.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Fujicolor/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/93ed60ab2d8d4f21a37c723c5d5e0169.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Fujicolor/+images/93ed60ab2d8d4f21a37c723c5d5e0169
+  credit: Last.fm
+  uploaded_at: '2011-01-05'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1625483-Fujicolor
+releases:
+- title: Demo
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3637653641_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://swarmofnails.bandcamp.com/album/son-dig01-demo-2007-2010-version
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1984292974
+  source: https://www.discogs.com/master/1508274-Fujicolor-Demo-2007
+live: []
+members:
+- name: Ahmad Syarikin Hj Mohd Saparti
+  id: discogs:4683661
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Azmir Abdullah
+  id: discogs:4683662
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Norsham Samsudin
+  id: discogs:4683663
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Fairus Firhan Bakhari
+  id: discogs:4683665
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Body Rag
+    slug: null
+- name: Mohd Razman Rashid
+  id: discogs:4683666
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fujicolor
+- label: Discogs
+  url: https://www.discogs.com/artist/1625483-Fujicolor

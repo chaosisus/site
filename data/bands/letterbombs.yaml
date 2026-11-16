@@ -477,6 +477,8 @@ members:
   also:
   - name: Claire Voyancé
     slug: claire-voyance
+  - name: gallows (fin)
+    slug: gallows-fin
 - name: Jussi Pohjanen
   id: discogs:2611943
   status: former
@@ -500,6 +502,10 @@ connected:
   - Christopher Livingstone
 - name: Claire Voyancé
   slug: claire-voyance
+  via:
+  - Juuso Suomela
+- name: gallows (fin)
+  slug: gallows-fin
   via:
   - Juuso Suomela
 sources:

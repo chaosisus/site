@@ -87,7 +87,7 @@ members:
   - name: Studying
     slug: null
   - name: Solomon Solomon
-    slug: null
+    slug: solomon-solomon
 - name: Kris Fulton
   id: discogs:4095875
   status: current
@@ -198,6 +198,10 @@ connected:
   slug: pansori
   via:
   - Angel Marcloid
+- name: Solomon Solomon
+  slug: solomon-solomon
+  via:
+  - John Crogan
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3aa97b3a-a5c7-42b2-84bb-fb88e1216142

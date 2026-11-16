@@ -101,7 +101,7 @@ members:
   - name: cofun
     slug: cofun
   - name: none but air
-    slug: null
+    slug: none-but-air-at-the-vanishing-point
 connected:
 - name: Sano Ex Machina
   slug: sano-ex-machina
@@ -123,6 +123,10 @@ connected:
   via:
   - 黒羽
   - Kuroha
+- name: None But Air [at the vanishing point]
+  slug: none-but-air-at-the-vanishing-point
+  via:
+  - Ryoma
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/K%C3%BCchenherd

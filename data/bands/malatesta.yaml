@@ -109,7 +109,11 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Syn*Error
+  slug: syn-error
+  via:
+  - Robert Karoly Müller
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1820668-Malatesta-3

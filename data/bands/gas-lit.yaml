@@ -1,0 +1,88 @@
+name: Gas Lit
+slug: gas-lit
+aka:
+- gas Lit
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: null
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Gas Lit is a scattered collective out of the U.S., pieced together across state lines.
+description_source:
+  label: IDIOTEQ
+  url: https://idioteq.com/raw-screamo-emoviolence-act-gas-lit-punches-with-a-chaotic-debut-demo/
+photo: null
+links: []
+releases:
+- title: Demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1025880032_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skramzdemonaudio.bandcamp.com/album/demo-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2912998476
+  source: https://brokenchordrecords.bandcamp.com/album/demo
+- title: Maybe Humans Are The Closest Thing To Demons Alive
+  type: split
+  year: 2025
+  with:
+  - CuteWhenDead
+  - Jeromeswithemdownthethird
+  cover:
+    url: https://f4.bcbits.com/img/a3673464417_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skramzdemonaudio.bandcamp.com/album/maybe-humans-are-the-closest-thing-to-demons-alive
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1432509226
+  source: https://skramzdemonaudio.bandcamp.com/album/maybe-humans-are-the-closest-thing-to-demons-alive
+  with_links:
+  - name: CuteWhenDead
+    slug: cutewhendead
+  - name: Jeromeswithemdownthethird
+    slug: null
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - iwishyoucameback
+  cover:
+    url: https://f4.bcbits.com/img/a1167209476_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://skramzdemonaudio.bandcamp.com/album/gas-lit-iwishyoucameback-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2917358716
+  source: https://skramzdemonaudio.bandcamp.com/album/gas-lit-iwishyoucameback-split
+  with_links:
+  - name: iwishyoucameback
+    slug: iwishyoucameback
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/gas+lit

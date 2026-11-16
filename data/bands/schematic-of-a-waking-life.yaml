@@ -184,7 +184,7 @@ members:
   - name: Estrogen Highs
     slug: null
   - name: They And The Children
-    slug: null
+    slug: they-and-the-children
   - name: Iron Hand
     slug: null
   - name: The Mountain Movers
@@ -224,6 +224,10 @@ members:
 connected:
 - name: My First Step Toward Failure
   slug: my-first-step-toward-failure
+  via:
+  - Ross Menze
+- name: They And The Children
+  slug: they-and-the-children
   via:
   - Ross Menze
 sources:

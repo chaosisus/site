@@ -54,8 +54,12 @@ members:
   years: null
   also:
   - name: iwishyoucameback
-    slug: null
-connected: []
+    slug: iwishyoucameback
+connected:
+- name: iwishyoucameback
+  slug: iwishyoucameback
+  via:
+  - Bethany Flanders
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/d5309fdb-8c6f-4023-b24b-5a54b0dfa943

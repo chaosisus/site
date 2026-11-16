@@ -1,0 +1,161 @@
+name: Solomon Solomon
+slug: solomon-solomon
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- post-rock
+country: United States
+country_code: US
+city: Annandale
+region: Virginia
+geo:
+  lat: 38.8304
+  lon: -77.1964
+formed: 2009
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2012
+description: Solomon Solomon was an emo hardcore punk band from Annandale, VA from 2009-2012. Band interests included estarland and blue thing. Their entire discography, a demo and a full length.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Solomon+Solomon/+wiki
+photo:
+  url: https://f4.bcbits.com/img/a1585977237_10.jpg
+  width: 350
+  height: 350
+  page: https://solomonsolomon.bandcamp.com/album/2010-demos
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://solomonsolomon.bandcamp.com
+releases:
+- title: 2010 Demos
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1585977237_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://solomonsolomon.bandcamp.com/album/2010-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 682527434
+  source: https://solomonsolomon.bandcamp.com/album/2010-demos
+- title: Lent, or, ink on
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3821594641_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://solomonsolomon.bandcamp.com/album/lent-or-ink-on
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3933393550
+  source: https://solomonsolomon.bandcamp.com/album/lent-or-ink-on
+live: []
+members:
+- name: Josh Burton
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: John Crogan
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Ostraca
+    slug: ostraca
+  - name: Age Sixteen
+    slug: age-sixteen
+  - name: Kaoru Nagisa
+    slug: kaoru-nagisa
+- name: Josh Niezgoda
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ted Gordon
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - glockenspiel
+  years: null
+  also: []
+- name: Brian Russo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Caust
+    slug: caust
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Ostraca
+    slug: ostraca
+- name: Brandon Clark
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - Brian Russo
+  - John Crogan
+- name: Ostraca
+  slug: ostraca
+  via:
+  - Brian Russo
+  - John Crogan
+- name: Age Sixteen
+  slug: age-sixteen
+  via:
+  - John Crogan
+- name: Caust
+  slug: caust
+  via:
+  - Brian Russo
+- name: Kaoru Nagisa
+  slug: kaoru-nagisa
+  via:
+  - John Crogan
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Solomon+Solomon
+- label: Discogs
+  url: https://www.discogs.com/artist/16596116-Solomon-Solomon
+- label: Bandcamp
+  url: https://solomonsolomon.bandcamp.com

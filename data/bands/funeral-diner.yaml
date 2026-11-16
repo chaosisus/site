@@ -77,7 +77,7 @@ releases:
   source: https://musicbrainz.org/release-group/8b49e06a-469a-3b2e-a53f-5a698d4f419b
   with_links:
   - name: Nexus 6
-    slug: null
+    slug: nexus-6
 - title: The World of the Forms
   type: split
   year: 2000
@@ -494,7 +494,7 @@ members:
   - name: '...Who Calls So Loud'
     slug: who-calls-so-loud
   - name: Nexus 6
-    slug: null
+    slug: nexus-6
 - name: Daniel Patrick Bajda
   id: discogs:1600274
   status: current
@@ -504,7 +504,7 @@ members:
   years: 1998–2007
   also:
   - name: Nexus 6
-    slug: null
+    slug: nexus-6
 - name: Matthew Martin Bajda
   id: discogs:1599565
   status: current
@@ -517,7 +517,7 @@ members:
   - name: '...Who Calls So Loud'
     slug: who-calls-so-loud
   - name: Nexus 6
-    slug: null
+    slug: nexus-6
 - name: Seth Robert Babb
   id: discogs:1599561
   status: current
@@ -597,6 +597,12 @@ connected:
   slug: takaru
   via:
   - Seth Robert Babb
+- name: Nexus 6
+  slug: nexus-6
+  via:
+  - David Manuel Mello
+  - Matthew Martin Bajda
+  - Daniel Patrick Bajda
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8e6c3ef4-150c-4333-8069-4b2f4f21f29a

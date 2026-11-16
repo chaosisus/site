@@ -1,0 +1,95 @@
+name: gallows (fin)
+slug: gallows-fin
+aka:
+- gallows (fin)
+genres:
+- emoviolence
+tags:
+- grind
+- emo
+country: Finland
+country_code: FI
+city: Vaasa
+region: null
+geo:
+  lat: 63.096
+  lon: 21.6158
+formed: 2020
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://gallowsmath.bandcamp.com
+releases:
+- title: Praying Hands Meld Together
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2348496802_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gallowsmath.bandcamp.com/album/praying-hands-meld-together
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 319018592
+  source: https://gallowsmath.bandcamp.com/album/praying-hands-meld-together
+- title: Collected Works 2020 - 2021
+  type: comp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3249885877_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gallowsmath.bandcamp.com/album/collected-works-2020-2021
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2970914987
+  source: https://gallowsmath.bandcamp.com/album/collected-works-2020-2021
+live: []
+members:
+- name: Juuso Suomela
+  id: discogs:7991042
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Instant
+    slug: null
+  - name: Kuvotus
+    slug: null
+  - name: Claire Voyancé
+    slug: claire-voyance
+  - name: Touch Starved
+    slug: null
+  - name: Petturi
+    slug: null
+  - name: Letterbombs
+    slug: letterbombs
+connected:
+- name: Claire Voyancé
+  slug: claire-voyance
+  via:
+  - Juuso Suomela
+- name: Letterbombs
+  slug: letterbombs
+  via:
+  - Juuso Suomela
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/gallows+(fin)
+- label: Discogs
+  url: https://www.discogs.com/artist/11287397-Gallows-Fin
+- label: Bandcamp
+  url: https://gallowsmath.bandcamp.com

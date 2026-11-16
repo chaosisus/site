@@ -1,0 +1,84 @@
+name: Shoganai
+slug: shoganai
+aka:
+- SHOGANAI
+genres:
+- screamo
+- emoviolence
+tags:
+- post-hardcore
+- mathy
+- noise
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://shoganaiatx.bandcamp.com
+releases:
+- title: Shoganai
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1326503293_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoganaiatx.bandcamp.com/album/shoganai
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 834635805
+  source: https://zegemabeachrecords.bandcamp.com/album/shoganai
+live: []
+members:
+- name: Matt Gonzalez
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: John Saigusa
+  id: null
+  status: current
+  roles:
+  - drums
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Jack Saigusa
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jakob De La O
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/994400d9-80c8-47f5-9999-fb45d493c50a
+- label: Last.fm
+  url: https://www.last.fm/music/shoganai
+- label: Bandcamp
+  url: https://shoganaiatx.bandcamp.com

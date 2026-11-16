@@ -274,7 +274,7 @@ members:
   - name: Studying
     slug: null
   - name: Solomon Solomon
-    slug: null
+    slug: solomon-solomon
 - name: Brian Russo
   id: discogs:6650441
   status: current
@@ -286,6 +286,8 @@ members:
     slug: caust
   - name: .gif from god
     slug: gif-from-god
+  - name: Solomon Solomon
+    slug: solomon-solomon
 connected:
 - name: Caust
   slug: caust
@@ -304,6 +306,11 @@ connected:
 - name: Kaoru Nagisa
   slug: kaoru-nagisa
   via:
+  - John Crogan
+- name: Solomon Solomon
+  slug: solomon-solomon
+  via:
+  - Brian Russo
   - John Crogan
 sources:
 - label: MusicBrainz

@@ -1,0 +1,86 @@
+name: None But Air [at the vanishing point]
+slug: none-but-air-at-the-vanishing-point
+aka:
+- none but air [at the vanishing point]
+- None But Air
+genres:
+- screamo
+tags:
+- post-rock
+country: Japan
+country_code: JP
+city: Kyoto
+region: null
+geo:
+  lat: 35.0211
+  lon: 135.7538
+formed: 2010
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Blue Friend
+  - From Ten To Nine
+  - Cofun
+  - kanataharuka
+  cover:
+    url: https://f4.bcbits.com/img/a3997684525_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meatcubelabel.bandcamp.com/album/5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 691510422
+  source: https://meatcubelabel.bandcamp.com/album/5-way-split
+  with_links:
+  - name: Blue Friend
+    slug: blue-friend
+  - name: From Ten To Nine
+    slug: null
+  - name: Cofun
+    slug: cofun
+  - name: kanataharuka
+    slug: null
+- title: None But Air [at the vanishing point]
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1787454484_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=SsHVIvhl4Cc
+    platform: youtube
+    embed:
+      type: youtube
+      video: SsHVIvhl4Cc
+  source: https://furtherplatonix.bandcamp.com/album/self-titled
+  original: true
+  dated: editor
+live: []
+members: []
+connected:
+- name: cofun
+  slug: cofun
+  via:
+  - Ryoma
+- name: Küchenherd
+  slug: kuchenherd
+  via:
+  - Ryoma
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/none+but+air+%5Bat+the+vanishing+point%5D

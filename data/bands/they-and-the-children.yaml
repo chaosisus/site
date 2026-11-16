@@ -1,0 +1,211 @@
+name: They And The Children
+slug: they-and-the-children
+aka:
+- They and the Children
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Middletown
+region: Connecticut
+geo:
+  lat: 41.5623
+  lon: -72.6506
+formed: 2003
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2003
+  - 2008
+description: A cornerstone of Connecticut's DIY screamo/hardcore scene, They and the Children started kicking around in 2003, with their first show in March of that year. Fronted by veteran show promoter Brian. They also contributed their song "Aphasia" to both a split with Towers and a local compilation called 'CT Sucks'. However, the band broke up in September 2008, and according to Brian, "it was time to move on to other things."
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/They+And+The+Children/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0015597151_10.jpg
+  width: 600
+  height: 402
+  page: https://theyandthechildren.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://theyandthechildren.bandcamp.com
+releases:
+- title: '14:39'
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/CQnrXguxCREkMjtLtvKyUCaRZsepWRgPJRcVGAjv2H4/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjE5/NzgyLTE1NDY0MDc0/ODUtNjM5OC5qcGVn.jpeg
+    width: 600
+    height: 587
+  listen:
+    url: https://www.youtube.com/watch?v=o3vEvCxhjQo
+    platform: youtube
+    embed:
+      type: youtube
+      video: o3vEvCxhjQo
+    tracks:
+    - title: Feeding Ignorance To The Masses
+      start: 0
+    - title: With The Right Kind Of Eyes
+      start: 100
+    - title: Adaption As A Necessity
+      start: 338
+    - title: Faculty Of Man
+      start: 444
+    - title: A Simple Phone Call
+      start: 637
+  source: https://www.discogs.com/release/10219782-They-And-The-Children-1439
+- title: They And The Children
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0421894132_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theyandthechildren.bandcamp.com/album/they-and-the-children
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2210410883
+  source: https://theyandthechildren.bandcamp.com/album/they-and-the-children
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Daniel Striped Tiger
+  cover:
+    url: https://f4.bcbits.com/img/a1425015252_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theyandthechildren.bandcamp.com/album/split-record-with-daniel-striped-tiger
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 782649816
+  source: https://theyandthechildren.bandcamp.com/album/split-record-with-daniel-striped-tiger
+  with_links:
+  - name: Daniel Striped Tiger
+    slug: null
+- title: Thoughts On Becoming A Ghost
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0098468282_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theyandthechildren.bandcamp.com/album/thoughts-on-becoming-a-ghost
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2945442942
+  source: https://theyandthechildren.bandcamp.com/album/thoughts-on-becoming-a-ghost
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Towers
+  cover:
+    url: https://f4.bcbits.com/img/a2657553877_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://towers.bandcamp.com/album/split-7-w-they-and-the-children
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 415546701
+  source: https://www.discogs.com/release/1740809-Towers-They-And-The-Children-Towers-They-And-The-Children
+  with_links:
+  - name: Towers
+    slug: null
+- title: Home
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2405155878_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theyandthechildren.bandcamp.com/album/home
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3413596966
+  source: https://theyandthechildren.bandcamp.com/album/home
+live: []
+members:
+- name: Christopher Perrotti
+  id: discogs:1432744
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: My First Step Toward Failure
+    slug: my-first-step-toward-failure
+  - name: '...And Sometimes I'
+    slug: null
+- name: Sean Gorman
+  id: discogs:1432746
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ryan Gorman
+  id: discogs:1432748
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ross Menze
+  id: discogs:3138376
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: My First Step Toward Failure
+    slug: my-first-step-toward-failure
+  - name: Estrogen Highs
+    slug: null
+  - name: Schematic Of A Waking Life
+    slug: schematic-of-a-waking-life
+  - name: Iron Hand
+    slug: null
+  - name: The Mountain Movers
+    slug: null
+  - name: Headroom
+    slug: null
+  - name: Tombstone Minds
+    slug: null
+connected:
+- name: My First Step Toward Failure
+  slug: my-first-step-toward-failure
+  via:
+  - Christopher Perrotti
+  - Ross Menze
+- name: Schematic of a Waking Life
+  slug: schematic-of-a-waking-life
+  via:
+  - Ross Menze
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/They+And+The+Children
+- label: Discogs
+  url: https://www.discogs.com/artist/1432747-They-And-The-Children
+- label: Bandcamp
+  url: https://theyandthechildren.bandcamp.com

@@ -1,0 +1,103 @@
+name: VÄYLÄ
+slug: vayla
+aka:
+- VÄYLÄ
+genres:
+- screamo
+tags:
+- emo
+country: Finland
+country_code: FI
+city: Helsinki
+region: null
+geo:
+  lat: 60.1695
+  lon: 24.9354
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Post-hardcore band from Helsinki, Finland.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/15544398-Väylä-2
+photo:
+  url: https://f4.bcbits.com/img/0035367094_10.jpg
+  width: 1200
+  height: 1200
+  page: https://vayla.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://vayla.bandcamp.com
+releases:
+- title: Välitön tila
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2109928128_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vayla.bandcamp.com/album/v-lit-n-tila
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1275833857
+  source: https://vayla.bandcamp.com/album/v-lit-n-tila
+- title: Pinttyneet kuvat
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4110320160_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vayla.bandcamp.com/album/pinttyneet-kuvat
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3728476474
+  source: https://vayla.bandcamp.com/album/pinttyneet-kuvat
+live: []
+members:
+- name: Antti
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jesse
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Peetu
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Samuli
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b0e9808d-789e-450a-a8ac-4acfc1f26748
+- label: Last.fm
+  url: https://www.last.fm/music/V%C3%A4yl%C3%A4
+- label: Discogs
+  url: https://www.discogs.com/artist/15544398-Väylä-2
+- label: Bandcamp
+  url: https://vayla.bandcamp.com

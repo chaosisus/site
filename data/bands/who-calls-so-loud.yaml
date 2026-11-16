@@ -75,7 +75,7 @@ members:
   - name: Funeral Diner
     slug: funeral-diner
   - name: Nexus 6
-    slug: null
+    slug: nexus-6
 - name: Matthew Martin Bajda
   id: discogs:1599565
   status: current
@@ -87,7 +87,7 @@ members:
   - name: Funeral Diner
     slug: funeral-diner
   - name: Nexus 6
-    slug: null
+    slug: nexus-6
 - name: Freddie Ruiz
   id: discogs:16636019
   status: current
@@ -113,6 +113,11 @@ connected:
 - name: Portraits of Past
   slug: portraits-of-past
   via:
+  - Matthew Martin Bajda
+- name: Nexus 6
+  slug: nexus-6
+  via:
+  - David Manuel Mello
   - Matthew Martin Bajda
 sources:
 - label: MusicBrainz

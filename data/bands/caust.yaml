@@ -185,6 +185,8 @@ members:
     slug: ostraca
   - name: .gif from god
     slug: gif-from-god
+  - name: Solomon Solomon
+    slug: solomon-solomon
 - name: Phil Edfors
   id: discogs:3598484
   status: former
@@ -229,6 +231,10 @@ connected:
   slug: swan-of-tuonela
   via:
   - Will Neer
+- name: Solomon Solomon
+  slug: solomon-solomon
+  via:
+  - Brian Russo
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/3012609-Caust

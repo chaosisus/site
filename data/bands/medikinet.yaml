@@ -73,8 +73,14 @@ members:
   roles:
   - vocals
   years: null
-  also: []
-connected: []
+  also:
+  - name: Seasons Never Autumn
+    slug: seasons-never-autumn
+connected:
+- name: Seasons Never Autumn
+  slug: seasons-never-autumn
+  via:
+  - Finn
 sources:
 - label: Bandcamp
   url: https://medikinet.bandcamp.com

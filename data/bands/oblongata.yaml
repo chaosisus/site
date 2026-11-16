@@ -1,0 +1,79 @@
+name: Oblongata
+slug: oblongata
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Cleveland
+region: Ohio
+geo:
+  lat: 41.4995
+  lon: -81.6954
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://oblongata216330.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2122411999_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oblongata216330.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3532785829
+  source: https://oblongata216330.bandcamp.com/album/demo
+live: []
+members:
+- name: Brendan Sedlak
+  id: discogs:3641406
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Clan Of The Cave Bear
+    slug: null
+  - name: Self Destruct Button
+    slug: null
+- name: Joe Williams
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Pete Levine
+  id: discogs:12448816
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Oblongata
+- label: Discogs
+  url: https://www.discogs.com/artist/12448765-Oblongata-2
+- label: Bandcamp
+  url: https://oblongata216330.bandcamp.com

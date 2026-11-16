@@ -63,7 +63,7 @@ releases:
   - name: kanataharuka
     slug: null
   - name: none but air
-    slug: null
+    slug: none-but-air-at-the-vanishing-point
 - title: Split
   type: split
   year: 2012
@@ -148,7 +148,7 @@ members:
   - name: Küchenherd
     slug: kuchenherd
   - name: none but air
-    slug: null
+    slug: none-but-air-at-the-vanishing-point
 - name: Shun
   id: discogs:13288944
   status: current
@@ -159,6 +159,10 @@ members:
 connected:
 - name: Küchenherd
   slug: kuchenherd
+  via:
+  - Ryoma
+- name: None But Air [at the vanishing point]
+  slug: none-but-air-at-the-vanishing-point
   via:
   - Ryoma
 sources:

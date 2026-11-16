@@ -1,0 +1,80 @@
+name: Seasons Never Autumn
+slug: seasons-never-autumn
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Germany
+country_code: DE
+city: Mannheim
+region: null
+geo:
+  lat: 49.4891
+  lon: 8.4669
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: A three-piece screamo band from Mannheim and Mainz, Germany.
+description_source:
+  label: Kulturcafé Mainz
+  url: https://kulturcafe-mainz.de/bands-am-montag-harker-seasons-never-autum/
+photo: null
+links:
+- label: bandcamp
+  url: https://seasonsneverautumn.bandcamp.com
+releases:
+- title: Gebaut Demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/P81oCDs6NnQ/maxresdefault.jpg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=P81oCDs6NnQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: P81oCDs6NnQ
+  source: https://www.youtube.com/watch?v=P81oCDs6NnQ
+- title: Adern
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4159461917_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seasonsneverautumn.bandcamp.com/album/adern
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2152897181
+  source: https://seasonsneverautumn.bandcamp.com/album/adern
+live: []
+members:
+- name: Finn
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: medikinet
+    slug: medikinet
+connected:
+- name: medikinet
+  slug: medikinet
+  via:
+  - Finn
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Seasons+Never+Autumn
+- label: Bandcamp
+  url: https://seasonsneverautumn.bandcamp.com

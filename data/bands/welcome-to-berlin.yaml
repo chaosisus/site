@@ -1,0 +1,94 @@
+name: Welcome to Berlin
+slug: welcome-to-berlin
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: United States
+country_code: US
+city: Carrboro
+region: North Carolina
+geo:
+  lat: 35.9101
+  lon: -79.0753
+formed: 2023
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0032506887_10.jpg
+  width: 1200
+  height: 1200
+  page: https://welcometoberlin.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://welcometoberlin.bandcamp.com
+releases:
+- title: '...And It''s Blinding'
+  type: lp
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1549550523_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://welcometoberlin.bandcamp.com/album/and-its-blinding
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2677406657
+  source: https://welcometoberlin.bandcamp.com/album/and-its-blinding
+live: []
+members:
+- name: Evren Centeno
+  id: discogs:6916488
+  status: current
+  roles:
+  - drums
+  - vocals
+  - trumpet
+  - percussion
+  years: null
+  also:
+  - name: The RockNRoll Hi-Fives
+    slug: null
+  - name: Rain Recordings
+    slug: null
+  - name: Sacred Heart Academy
+    slug: null
+- name: Nathan McMurray
+  id: discogs:12247990
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - percussion
+  - bass
+  years: null
+  also:
+  - name: Oldstar
+    slug: null
+  - name: memory card
+    slug: null
+  - name: Deerest Friends
+    slug: null
+  - name: Sects
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fabdd91b-785b-48fb-b0e5-620d661c6155
+- label: Last.fm
+  url: https://www.last.fm/music/Welcome+To+Berlin
+- label: Discogs
+  url: https://www.discogs.com/artist/13836205-Welcome-to-Berlin
+- label: Bandcamp
+  url: https://welcometoberlin.bandcamp.com

@@ -171,10 +171,14 @@ members:
   - name: Strong As Ten
     slug: null
   - name: Shall Not Kill
-    slug: null
+    slug: shallnotkill
   - name: Bud Spencer
     slug: null
-connected: []
+connected:
+- name: Shallnotkill
+  slug: shallnotkill
+  via:
+  - Vince
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Aleska

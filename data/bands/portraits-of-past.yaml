@@ -288,7 +288,7 @@ members:
   - name: '...Who Calls So Loud'
     slug: who-calls-so-loud
   - name: Nexus 6
-    slug: null
+    slug: nexus-6
 - name: Aaron Lee Schlieve
   id: discogs:2159614
   status: former
@@ -314,6 +314,10 @@ connected:
   - Matthew Martin Bajda
 - name: '...Who Calls So Loud'
   slug: who-calls-so-loud
+  via:
+  - Matthew Martin Bajda
+- name: Nexus 6
+  slug: nexus-6
   via:
   - Matthew Martin Bajda
 - name: Torches To Rome

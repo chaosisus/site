@@ -1,0 +1,141 @@
+name: SLOTHS
+slug: sloths
+aka: []
+genres:
+- screamo
+tags:
+- sludge
+country: United States
+country_code: US
+city: Portland
+region: Oregon
+geo:
+  lat: 45.5234
+  lon: -122.6762
+formed: 2010
+formed_basis: source
+ended: 2016
+status: inactive
+status_basis: source
+periods:
+- - 2010
+  - 2016
+description: SLOTHS are a band from Portland OR. Formed in 2010, they play a blend heavy but melodic music with a wide range of influences. The music is at once sludgey and slow, fast and discordant, and occasionally mathy. Each of the 3 members brings a different set of influences and sounds to the band.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Sloths/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0004875692_10.jpg
+  width: 960
+  height: 638
+  page: https://sloths.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sloths.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3051375805_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sloths.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3561141345
+  source: https://sloths.bandcamp.com/album/demo
+- title: Transit
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2743396963_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sloths.bandcamp.com/album/transit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3120705441
+  source: https://sloths.bandcamp.com/album/transit
+- title: Knives
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4291815384_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sloths.bandcamp.com/album/knives
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 354748598
+  source: https://sloths.bandcamp.com/album/knives
+- title: Twenty Years
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2505042968_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sloths.bandcamp.com/album/twenty-years
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3064496848
+  source: https://sloths.bandcamp.com/album/twenty-years
+live: []
+members:
+- name: Drowse
+  id: mb:dfd30131-6725-4051-bded-c3c418bb57e2
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Nate Sonenfeld
+  id: discogs:3818925
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Your Rival
+    slug: null
+- name: Kyle Bates
+  id: discogs:3818926
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Alec van Staveren
+  id: discogs:3818927
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/2583d5e2-83a8-4e37-a0d0-d3b1e3bb94e1
+- label: Last.fm
+  url: https://www.last.fm/music/Sloths
+- label: Discogs
+  url: https://www.discogs.com/artist/6353201-Sloths-2
+- label: Bandcamp
+  url: https://sloths.bandcamp.com

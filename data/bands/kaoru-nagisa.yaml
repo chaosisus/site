@@ -113,6 +113,8 @@ members:
     slug: gif-from-god
   - name: Ostraca
     slug: ostraca
+  - name: Solomon Solomon
+    slug: solomon-solomon
 - name: Erich
   id: null
   status: former
@@ -162,6 +164,10 @@ connected:
   - Christopher Morgan
 - name: Ostraca
   slug: ostraca
+  via:
+  - John
+- name: Solomon Solomon
+  slug: solomon-solomon
   via:
   - John
 sources:

@@ -210,7 +210,7 @@ members:
   - name: Studying
     slug: null
   - name: Solomon Solomon
-    slug: null
+    slug: solomon-solomon
 - name: Sofia Lakis
   id: discogs:7401869
   status: current
@@ -244,6 +244,8 @@ members:
     slug: caust
   - name: Ostraca
     slug: ostraca
+  - name: Solomon Solomon
+    slug: solomon-solomon
 - name: Andrew Schwartz
   id: discogs:6650440
   status: current
@@ -302,6 +304,11 @@ connected:
   slug: truman
   via:
   - Mitchie Shue
+- name: Solomon Solomon
+  slug: solomon-solomon
+  via:
+  - Brian Russo
+  - John Crogan
 - name: Listless
   slug: listless
   via:

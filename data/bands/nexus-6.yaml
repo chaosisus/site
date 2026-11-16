@@ -1,0 +1,174 @@
+name: Nexus 6
+slug: nexus-6
+aka:
+- Nexus Six
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Half Moon Bay
+region: California
+geo:
+  lat: 37.4635
+  lon: -122.4286
+formed: 1995
+formed_basis: source
+ended: 1998
+status: inactive
+status_basis: source
+periods: null
+description: Nexus 6 was a hardcore band from Half Moon Bay, California. Its members also played in Portraits of Past, Funeral Diner and ...Who Calls So Loud.
+description_source:
+  label: spareorgan
+  url: https://www.spareorgan.com/musicreleases
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1818112-Nexus-6-7
+releases:
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Funeral Diner
+  cover:
+    url: https://coverartarchive.org/release/e560f5f5-4c51-4f9a-a5a4-bf72b98c0734/20411406654-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=aFaTVIYBXkM
+    platform: youtube
+    embed:
+      type: youtube
+      video: aFaTVIYBXkM
+    tracks:
+    - title: Nexus 6 – Chameleon
+      start: 0
+    - title: Nexus 6 – Clickboomcrash
+      start: 172
+    - title: Nexus 6 – One last wound
+      start: 333
+    - title: Nexus 6 – Views of regret
+      start: 522
+    - title: Nexus 6 – The end game
+      start: 688
+    - title: Nexus 6 – For alarm
+      start: 993
+    - title: Funeral Diner – Lucky strike
+      start: 1100
+    - title: Funeral Diner – Wish i could do the back stroke
+      start: 1498
+    - title: Funeral Diner – Choirs and cannons
+      start: 1744
+    - title: Funeral Diner – Shifting
+      start: 2052
+  source: https://www.discogs.com/master/1162314-Nexus-6-7-Funeral-Diner-Nexus-6-Funeral-Diner
+  with_links:
+  - name: Funeral Diner
+    slug: funeral-diner
+- title: Six Songs + Live Radio Show
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/U9yRwnTSGjA/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=U9yRwnTSGjA
+    platform: youtube
+    embed:
+      type: youtube
+      video: U9yRwnTSGjA
+    tracks:
+    - title: Chameleon
+      start: 0
+    - title: Untitled
+      start: 148
+    - title: Torn
+      start: 312
+    - title: Flying Blind
+      start: 483
+    - title: Silver Glitter and Rocket Ships
+      start: 698
+    - title: Local Boy Does Good
+      start: 862
+    - title: Live at KZSU, Stanford
+      start: 1067
+  source: https://www.youtube.com/watch?v=U9yRwnTSGjA
+live: []
+members:
+- name: Konane Cramer
+  id: discogs:480612
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Under a Dying Sun
+    slug: null
+  - name: Living War Room
+    slug: null
+- name: David Manuel Mello
+  id: discogs:1599563
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: null
+  also:
+  - name: Funeral Diner
+    slug: funeral-diner
+  - name: '...Who Calls So Loud'
+    slug: who-calls-so-loud
+- name: Matthew Martin Bajda
+  id: discogs:1599565
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Portraits Of Past
+    slug: portraits-of-past
+  - name: Funeral Diner
+    slug: funeral-diner
+  - name: '...Who Calls So Loud'
+    slug: who-calls-so-loud
+- name: Daniel Patrick Bajda
+  id: discogs:1600274
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Funeral Diner
+    slug: funeral-diner
+- name: Josh Trentor
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Funeral Diner
+  slug: funeral-diner
+  via:
+  - David Manuel Mello
+  - Matthew Martin Bajda
+  - Daniel Patrick Bajda
+- name: '...Who Calls So Loud'
+  slug: who-calls-so-loud
+  via:
+  - David Manuel Mello
+  - Matthew Martin Bajda
+- name: Portraits of Past
+  slug: portraits-of-past
+  via:
+  - Matthew Martin Bajda
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1818112-Nexus-6-7

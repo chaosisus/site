@@ -1,0 +1,55 @@
+name: wells.
+slug: wells
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Orlando
+region: Florida
+geo:
+  lat: 28.5383
+  lon: -81.3792
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: null
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0040660441_10.jpg
+  width: 1170
+  height: 1175
+  page: https://whereiswells.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://whereiswells.bandcamp.com
+releases:
+- title: embraced discomfort
+  type: single
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0496841331_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://whereiswells.bandcamp.com/album/embraced-discomfort
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2564344165
+  source: https://whereiswells.bandcamp.com/album/embraced-discomfort
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/wells.
+- label: Bandcamp
+  url: https://whereiswells.bandcamp.com

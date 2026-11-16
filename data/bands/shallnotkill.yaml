@@ -1,0 +1,92 @@
+name: Shallnotkill
+slug: shallnotkill
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 2001
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2004
+description: 'Shallnotkill was a French Sludge Metal/Grind/Post-Hardcore band, who released one full length: shallnotkill.'
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/ShallNotKill/+wiki
+photo: null
+links: []
+releases:
+- title: Shall Not Kill
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/o9UencFEOlE/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=o9UencFEOlE
+    platform: youtube
+    embed:
+      type: youtube
+      video: o9UencFEOlE
+    tracks:
+    - title: Laius
+      start: 0
+      side: A
+    - title: Désaffection Ordinaire
+      start: 415
+      side: B
+    - title: La Désuétude De L'Acte
+      start: 610
+      side: B
+  source: https://www.youtube.com/watch?v=o9UencFEOlE
+live: []
+members:
+- name: Christelle
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Clément
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Julien
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Vincent
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Aleska
+  slug: aleska
+  via:
+  - Vince
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/ShallNotKill

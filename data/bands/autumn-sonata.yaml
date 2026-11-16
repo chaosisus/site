@@ -1,0 +1,84 @@
+name: Autumn Sonata
+slug: autumn-sonata
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo:
+  lat: 37.5538
+  lon: -77.4603
+formed: 2023
+formed_basis: source
+ended: 2025
+status: inactive
+status_basis: source
+periods:
+- - 2023
+  - 2025
+description: Autumn Sonata was a 4-piece white belt screamo band from Richmond, Virginia.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Autumn+Sonata/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6dacc43d2f998a56e821662a5af300a4.jpg
+  width: 1080
+  height: 810
+  page: https://www.last.fm/music/Autumn+Sonata/+images/6dacc43d2f998a56e821662a5af300a4
+  credit: Last.fm
+  uploaded_at: '2025-05-18'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/14974733-Autumn-Sonata
+releases:
+- title: Demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://i.discogs.com/Mns0EU_ArRDiPjOyT2mNgsxfORlstOhC5WAHrs-gads/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTE4/NzIyLTE3MjQwODAw/MTItNjcxOS5qcGVn.jpeg
+    width: 600
+    height: 585
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=OaAL_7_Zp4o,6wURfnfFjWI
+    platform: youtube
+    embed:
+      type: youtube
+      video: OaAL_7_Zp4o
+      videos:
+      - OaAL_7_Zp4o
+      - 6wURfnfFjWI
+  source: https://www.discogs.com/release/31518722-Autumn-Sonata-Demo
+- title: weekender split
+  type: split
+  year: 2024
+  with:
+  - Meg Ryan
+  - Donald Shimoda
+  - Parry Romberg
+  cover:
+    url: https://i.discogs.com/PwJqf-WUsiyRPcAV2fGJgQz83hUFsVqJVmi6gtpmbHo/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTIw/ODM3LTE3NDg1NDQw/MDgtMTMxMS5qcGVn.jpeg
+    width: 600
+    height: 584
+  listen: null
+  source: https://www.discogs.com/release/34120837-Autumn-Sonata-Meg-Ryan-4-Donald-Shimoda-Parry-Romberg-weekender-split
+  with_links:
+  - name: Meg Ryan
+    slug: meg-ryan
+  - name: Donald Shimoda
+    slug: null
+  - name: Parry Romberg
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Autumn+Sonata
+- label: Discogs
+  url: https://www.discogs.com/artist/14974733-Autumn-Sonata
