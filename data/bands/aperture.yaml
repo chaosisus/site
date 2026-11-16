@@ -106,28 +106,38 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
+  - name: Ghia
+    slug: ghia
 - name: Slater
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
 - name: Dan
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
 - name: Jarrett
   id: null
   status: current
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
 - name: Galen
   id: null
   status: current
@@ -146,10 +156,14 @@ connected:
 - name: Summons To Yomi
   slug: summons-to-yomi
   via:
-  - Slater Clampitt
-  - Jarrett Mcmanus
-  - Dan Maguire
-  - Dylan Murphy
+  - Slater
+  - Jarrett
+  - Dan
+  - Dylan
+- name: Ghia
+  slug: ghia
+  via:
+  - Dylan
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/aperture.

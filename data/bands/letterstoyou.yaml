@@ -222,6 +222,8 @@ members:
     slug: life
   - name: youreyesinmine
     slug: youreyesinmine
+  - name: rpg'97
+    slug: rpg-97
 connected:
 - name: Life
   slug: life
@@ -229,6 +231,10 @@ connected:
   - Damián Antón Ojeda
 - name: youreyesinmine
   slug: youreyesinmine
+  via:
+  - Damián Antón Ojeda
+- name: rpg'97
+  slug: rpg-97
   via:
   - Damián Antón Ojeda
 sources:

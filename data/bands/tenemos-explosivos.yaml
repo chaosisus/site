@@ -243,7 +243,15 @@ members:
     slug: null
   - name: Juan Autista
     slug: null
-connected: []
+connected:
+- name: Asamblea Internacional del Fuego
+  slug: asamblea-internacional-del-fuego
+  via:
+  - Juan José Sánchez
+- name: Joliette
+  slug: joliette
+  via:
+  - Matias Acuña
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2969636-Tenemos-Explosivos

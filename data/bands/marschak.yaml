@@ -132,7 +132,7 @@ members:
   - name: Ricochet
     slug: null
   - name: Salpetriere
-    slug: null
+    slug: salpetriere
   - name: Ярче 1000 Солнц
     slug: null
   - name: Особые Условия
@@ -157,7 +157,7 @@ members:
   - name: Ricochet
     slug: null
   - name: Salpetriere
-    slug: null
+    slug: salpetriere
   - name: Enola
     slug: null
 - name: Мыкита Цветок
@@ -230,6 +230,9 @@ connected:
   - Мыкита Цветок
   - Андрей Скворцов
   - Михаил Сердюков
+  - Руслан Гончаренко
+  - Михаил Карякин
+  - Дмитрий Глухов
 - name: Every Time She Lied
   slug: every-time-she-lied
   via:
@@ -248,6 +251,15 @@ connected:
   - Мыкита Цветок
   - Андрей Скворцов
   - Вадим Брайдов
+- name: Salpetriere
+  slug: salpetriere
+  via:
+  - Timur Enaliev
+  - Даша
+- name: Gendarme
+  slug: gendarme
+  via:
+  - Евгений Овчаренко
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0c9b07fc-1bc3-4b56-a9d9-04e08b823445

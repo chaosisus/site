@@ -158,7 +158,7 @@ members:
   - name: Jasemine
     slug: jasemine
   - name: Finger Print
-    slug: null
+    slug: finger-print
   - name: Year Of No Light
     slug: null
   - name: Inertie
@@ -210,6 +210,10 @@ members:
 connected:
 - name: Jasemine
   slug: jasemine
+  via:
+  - Christophe Mora
+- name: Finger Print
+  slug: finger-print
   via:
   - Christophe Mora
 sources:

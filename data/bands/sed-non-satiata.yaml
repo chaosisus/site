@@ -223,7 +223,7 @@ members:
   - name: Ancre
     slug: null
   - name: Urge
-    slug: null
+    slug: urge
   - name: Orme
     slug: null
 - name: Arnaud Brissonnet
@@ -289,7 +289,11 @@ members:
     slug: null
   - name: Dweamz
     slug: null
-connected: []
+connected:
+- name: Urge
+  slug: urge
+  via:
+  - Simon Chaubard
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/83159bb9-d9ad-4978-88f3-dc1df9b8b667

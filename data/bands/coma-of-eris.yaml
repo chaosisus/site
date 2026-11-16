@@ -79,6 +79,8 @@ members:
     slug: our-future-is-an-absolute-shadow
   - name: The World That Summer
     slug: the-world-that-summer
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
 - name: Jesse Mowery
   id: discogs:2153092
   status: current
@@ -96,6 +98,10 @@ members:
     slug: our-future-is-an-absolute-shadow
   - name: Biological Fathers
     slug: biological-fathers
+  - name: Sightblinder
+    slug: sightblinder
+  - name: Karoshi
+    slug: karoshi
 - name: Tom Schlatter
   id: discogs:294017
   status: current
@@ -121,6 +127,8 @@ members:
     slug: what-of-us
   - name: You and I
     slug: you-and-i
+  - name: Metastatic
+    slug: metastatic
 - name: Jason Wolpert
   id: discogs:3303376
   status: current
@@ -146,6 +154,7 @@ connected:
   slug: apostles-of-eris
   via:
   - Jesse Mowery
+  - David Norman
 - name: Biological Fathers
   slug: biological-fathers
   via:
@@ -194,6 +203,7 @@ connected:
   slug: metastatic
   via:
   - Edie Quinn
+  - Tom Schlatter
 - name: Notion of Distance
   slug: notion-of-distance
   via:
@@ -230,6 +240,14 @@ connected:
   slug: you-and-i
   via:
   - Tom Schlatter
+- name: Karoshi
+  slug: karoshi
+  via:
+  - Jesse Mowery
+- name: Sightblinder
+  slug: sightblinder
+  via:
+  - Jesse Mowery
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Coma+of+Eris

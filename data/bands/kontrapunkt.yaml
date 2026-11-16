@@ -154,7 +154,7 @@ members:
   years: null
   also:
   - name: Mononoke
-    slug: null
+    slug: mononoke
   - name: deCleyre
     slug: null
 - name: Lukas Wenninger
@@ -186,7 +186,11 @@ members:
     slug: null
   - name: Castillano & Wenninger
     slug: null
-connected: []
+connected:
+- name: Mononoke
+  slug: mononoke
+  via:
+  - Nils Bigge
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Kontrapunkt

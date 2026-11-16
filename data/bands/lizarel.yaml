@@ -76,6 +76,8 @@ members:
     slug: what-of-us
   - name: You and I
     slug: you-and-i
+  - name: Metastatic
+    slug: metastatic
 - name: Shawn Decker
   id: discogs:3073793
   status: current
@@ -103,6 +105,10 @@ members:
     slug: plague-walker
   - name: The Longer We Stray From The Light
     slug: the-longer-we-stray-from-the-light
+  - name: All These Fucking Eyes
+    slug: all-these-fucking-eyes
+  - name: Static Intervals
+    slug: static-intervals
 connected:
 - name: Notion of Distance
   slug: notion-of-distance
@@ -177,6 +183,18 @@ connected:
   slug: you-and-i
   via:
   - Tom Schlatter
+- name: All These Fucking Eyes
+  slug: all-these-fucking-eyes
+  via:
+  - Shawn Decker
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Tom Schlatter
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Shawn Decker
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Lizarel

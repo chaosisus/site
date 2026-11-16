@@ -115,8 +115,15 @@ members:
   roles:
   - guitar
   years: null
-  also: []
-connected: []
+  also:
+  - name: The Mock Heroic
+    slug: the-mock-heroic
+connected:
+- name: The Mock Heroic
+  slug: the-mock-heroic
+  via:
+  - Jop
+  - Oliver Milk
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2026842-We-Close-Our-Eyes

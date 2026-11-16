@@ -340,7 +340,7 @@ members:
   years: null
   also:
   - name: '2138'
-    slug: null
+    slug: '2138'
   - name: Cause & Effect
     slug: null
   - name: Lee Majors
@@ -359,7 +359,7 @@ members:
   - name: Season
     slug: season
   - name: '2138'
-    slug: null
+    slug: '2138'
   - name: End It
     slug: null
   - name: Cemented Minds
@@ -389,7 +389,7 @@ members:
   - name: Carther Matha
     slug: carther-matha
   - name: '2138'
-    slug: null
+    slug: '2138'
   - name: Aguirre
     slug: null
   - name: Alcatraz
@@ -452,7 +452,6 @@ connected:
 - name: Soar
   slug: soar
   via:
-  - bastien jouvin
   - Bastien Jouvin
 - name: Carther Matha
   slug: carther-matha
@@ -465,6 +464,12 @@ connected:
 - name: Season
   slug: season
   via:
+  - Pierre Goubard
+- name: '2138'
+  slug: '2138'
+  via:
+  - Antoine Goubard
+  - Gérome Desmaison
   - Pierre Goubard
 sources:
 - label: MusicBrainz

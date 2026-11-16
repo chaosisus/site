@@ -79,7 +79,11 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Rayleigh
+    slug: rayleigh
+  - name: Mahria
+    slug: mahria
 - name: Tyler
   id: null
   status: former
@@ -106,7 +110,11 @@ connected:
 - name: Rayleigh
   slug: rayleigh
   via:
-  - Paul Maas
+  - Paul
+- name: Mahria
+  slug: mahria
+  via:
+  - Paul
 sources:
 - label: Bandcamp
   url: https://watcherbc.bandcamp.com

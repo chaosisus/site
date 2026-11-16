@@ -77,7 +77,7 @@ members:
   - name: Altar Of Complaints
     slug: null
   - name: Sightblinder
-    slug: null
+    slug: sightblinder
 - name: Justin Frazier
   id: discogs:2613618
   status: current
@@ -98,6 +98,10 @@ connected:
   slug: cease-upon-the-capitol
   via:
   - Matt Strickland
+  - Roy Batts
+- name: Sightblinder
+  slug: sightblinder
+  via:
   - Roy Batts
 sources:
 - label: Last.fm

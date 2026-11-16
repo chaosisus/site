@@ -274,7 +274,7 @@ members:
   - name: GHOLA
     slug: ghola
   - name: Lautrec
-    slug: null
+    slug: lautrec
 - name: Niko Zaglaras
   id: discogs:2069103
   status: current
@@ -334,6 +334,10 @@ connected:
   slug: the-new-yorker
   via:
   - Niko Zaglaras
+- name: Lautrec
+  slug: lautrec
+  via:
+  - Erik Anderson
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8fa7a366-f47b-4d22-9635-e687dc0f9ea0

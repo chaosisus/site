@@ -70,7 +70,7 @@ members:
   years: null
   also:
   - name: Robots Don't Cry
-    slug: null
+    slug: robots-don-t-cry
 - name: Scott Hillabrand
   id: discogs:1634556
   status: current
@@ -80,7 +80,7 @@ members:
   - name: Eyes Of Verotika
     slug: eyes-of-verotika
   - name: Robots Don't Cry
-    slug: null
+    slug: robots-don-t-cry
 - name: Kevin Kowal
   id: discogs:3430766
   status: current
@@ -93,6 +93,11 @@ connected:
 - name: Eyes Of Verotika
   slug: eyes-of-verotika
   via:
+  - Scott Hillabrand
+- name: Robots Don't Cry
+  slug: robots-don-t-cry
+  via:
+  - Eric Brouillette
   - Scott Hillabrand
 sources:
 - label: Last.fm

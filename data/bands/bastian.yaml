@@ -64,7 +64,11 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: United Nations
+    slug: united-nations
+  - name: Forcefedglass
+    slug: forcefedglass
 - name: Jeff Lavallee
   id: null
   status: current
@@ -95,6 +99,10 @@ members:
 connected:
 - name: United Nations
   slug: united-nations
+  via:
+  - Ben Koller
+- name: Forcefedglass
+  slug: forcefedglass
   via:
   - Ben Koller
 sources:

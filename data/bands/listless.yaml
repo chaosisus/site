@@ -108,7 +108,19 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - Mitchie Shue
+- name: Samarra
+  slug: samarra
+  via:
+  - Mitchie
+- name: Truman
+  slug: truman
+  via:
+  - Mitchie Shue
 sources:
 - label: Bandcamp
   url: https://listless.bandcamp.com

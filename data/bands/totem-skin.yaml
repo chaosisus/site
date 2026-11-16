@@ -152,7 +152,11 @@ members:
   also:
   - name: Dödsrit
     slug: null
-connected: []
+connected:
+- name: To Languish
+  slug: to-languish
+  via:
+  - Jonna Wiberg
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/e95644ff-e004-4e15-a1e5-df16b064a930

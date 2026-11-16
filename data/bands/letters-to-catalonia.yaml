@@ -110,7 +110,7 @@ members:
   - name: Nuvolascura
     slug: nuvolascura
   - name: Vril
-    slug: null
+    slug: vril
   - name: SeeYouSpaceCowboy
     slug: null
   - name: Staining The Twilight Black
@@ -132,7 +132,7 @@ members:
   - name: Nuvolascura
     slug: nuvolascura
   - name: Vril
-    slug: null
+    slug: vril
 - name: Pj Myers
   id: discogs:5826249
   status: former
@@ -168,6 +168,11 @@ connected:
   slug: heritage-unit
   via:
   - Taylor Jewell
+- name: Vril
+  slug: vril
+  via:
+  - Taylor Jewell
+  - Dominick Larocca
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Letters+To+Catalonia

@@ -297,7 +297,7 @@ members:
   years: null
   also:
   - name: Torches To Rome
-    slug: null
+    slug: torches-to-rome
   - name: Confidante
     slug: null
 - name: Daniel Fenton
@@ -316,6 +316,10 @@ connected:
   slug: who-calls-so-loud
   via:
   - Matthew Martin Bajda
+- name: Torches To Rome
+  slug: torches-to-rome
+  via:
+  - Aaron Lee Schlieve
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/771d4f89-66c3-4818-9297-cc14f373b8ac

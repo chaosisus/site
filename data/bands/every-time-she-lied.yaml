@@ -118,6 +118,9 @@ connected:
   via:
   - Имам Шахбанов
   - Михаил Сердюков
+  - Руслан Гончаренко
+  - Михаил Карякин
+  - Дмитрий Глухов
 - name: SHOT TWICE
   slug: shot-twice
   via:
@@ -128,6 +131,10 @@ connected:
   via:
   - Вадим Брайдов
   - Имам Шахбанов
+- name: Gendarme
+  slug: gendarme
+  via:
+  - Евгений Овчаренко
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/66de89c7-10f5-490a-aec0-3e2bdfbadac4

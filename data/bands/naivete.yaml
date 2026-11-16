@@ -125,9 +125,15 @@ members:
   also:
   - name: Joliette
     slug: joliette
+  - name: Acróbata
+    slug: acrobata
 connected:
 - name: Joliette
   slug: joliette
+  via:
+  - Fernando Obregón
+- name: Acróbata
+  slug: acrobata
   via:
   - Fernando Obregón
 sources:

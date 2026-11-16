@@ -113,7 +113,7 @@ members:
   - name: Jenny Piccolo
     slug: null
   - name: Мятеж
-    slug: null
+    slug: myatezh
 - name: Scott Aaron Dombrowski
   id: discogs:2309562
   status: former
@@ -133,6 +133,10 @@ connected:
   - Chris Story
 - name: Yaphet Kotto
   slug: yaphet-kotto
+  via:
+  - Chris Story
+- name: Мятеж
+  slug: myatezh
   via:
   - Chris Story
 sources:

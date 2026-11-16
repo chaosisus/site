@@ -84,7 +84,7 @@ members:
   - name: Jebediah Springfield
     slug: null
   - name: dim
-    slug: null
+    slug: dim
   - name: Tie Die
     slug: null
   - name: Novelty Foxtrot
@@ -99,6 +99,10 @@ connected:
   slug: under-a-sky-so-blue
   via:
   - Oliver Vitale
+- name: dim
+  slug: dim
+  via:
+  - Brian Perez-Canto
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/hokkyokusaiken

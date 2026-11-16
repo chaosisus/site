@@ -124,7 +124,7 @@ members:
   - name: Her Breath on Glass
     slug: her-breath-on-glass
   - name: The Saddest Landscape
-    slug: null
+    slug: the-saddest-landscape
   - name: mute.
     slug: null
 - name: Stephen Pierce
@@ -209,6 +209,10 @@ connected:
   slug: wolves
   via:
   - Andy Skelly
+- name: The Saddest Landscape
+  slug: the-saddest-landscape
+  via:
+  - Andy Maddox
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Last+Forty+Seconds

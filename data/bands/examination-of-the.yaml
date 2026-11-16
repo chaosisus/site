@@ -182,7 +182,7 @@ members:
   - name: The Spirit of Versailles
     slug: the-spirit-of-versailles
   - name: Saqqara
-    slug: null
+    slug: saqqara
 - name: Dustin Bushon
   id: discogs:1556399
   status: current
@@ -227,6 +227,10 @@ connected:
   slug: in-loving-memory
   via:
   - Tanner Olson
+- name: SAQQARA
+  slug: saqqara
+  via:
+  - Tim Jewell
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Examination+of+the...

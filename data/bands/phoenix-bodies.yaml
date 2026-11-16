@@ -117,11 +117,27 @@ releases:
     width: 500
     height: 500
   listen:
-    url: https://initrecords.bandcamp.com/album/phoenix-bodies-tyranny-of-shaw-split
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=-Kk835Fuczw
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 1415846728
+      type: youtube
+      video: -Kk835Fuczw
+    tracks:
+    - title: 'Shikari – Nieuwe Politiek #1'
+      start: 0
+      side: A
+    - title: Shikari – Tijd Was Ons Niet Zo Goed Gezind
+      start: 113
+      side: A
+    - title: Phoenix Bodies – Old Balls
+      start: 244
+      side: B
+    - title: Phoenix Bodies – Pardon My Emoticon
+      start: 324
+      side: B
+    - title: Phoenix Bodies – Toxic Shock Value Meal
+      start: 405
+      side: B
   source: https://musicbrainz.org/release-group/fc599a30-d5ab-3177-8050-af563598536c
   with_links:
   - name: Shikari
@@ -135,12 +151,7 @@ releases:
     url: https://coverartarchive.org/release/6ec79078-1606-47f8-9a11-ca6fd0ed139a/42488986464-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://initrecords.bandcamp.com/album/phoenix-bodies-tyranny-of-shaw-split
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1415846728
+  listen: null
   source: https://musicbrainz.org/release-group/6aebaf41-d091-436e-bbd2-d41c787ed88a
   with_links:
   - name: The Dream Is Dead

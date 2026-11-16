@@ -131,7 +131,7 @@ members:
   years: null
   also:
   - name: Old Soul
-    slug: null
+    slug: old-soul
 - name: Nick Magnell
   id: discogs:6528167
   status: current
@@ -141,7 +141,7 @@ members:
   years: null
   also:
   - name: Old Soul
-    slug: null
+    slug: old-soul
 - name: Jimmy Stellwagon
   id: discogs:7582488
   status: current
@@ -150,7 +150,7 @@ members:
   years: null
   also:
   - name: Old Soul
-    slug: null
+    slug: old-soul
   - name: All Hype
     slug: null
   - name: Under Anchor
@@ -164,7 +164,13 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Old Soul
+  slug: old-soul
+  via:
+  - Mikey Baugher
+  - Nick Magnell
+  - Jimmy Stellwagon
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/NIBOOWIN

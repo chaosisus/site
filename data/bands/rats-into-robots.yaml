@@ -84,7 +84,13 @@ releases:
   source: https://www.youtube.com/watch?v=ZMgmkBIzTG0
 live: []
 members: []
-connected: []
+connected:
+- name: To Dream of Autumn
+  slug: to-dream-of-autumn
+  via:
+  - Ryan Whalen
+  - Adam Ritchey
+  - Adam Lowe
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/rats+into+robots

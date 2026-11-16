@@ -319,8 +319,13 @@ members:
   - name: Idle Minds
     slug: null
   - name: The World At A Glance
-    slug: null
-connected: []
+    slug: the-world-at-a-glance
+connected:
+- name: The World At A Glance
+  slug: the-world-at-a-glance
+  via:
+  - Scott McLatchie
+  - Reece Prain
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/03bcb12b-47ff-4814-8896-0b6049a1eb7b

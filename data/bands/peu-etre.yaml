@@ -180,7 +180,7 @@ members:
   - name: Carther Matha
     slug: carther-matha
   - name: '2138'
-    slug: null
+    slug: '2138'
   - name: Aguirre
     slug: null
   - name: Alcatraz
@@ -206,7 +206,7 @@ members:
   - name: Alcatraz
     slug: null
   - name: Rachel
-    slug: null
+    slug: rachel
 - name: Sébastien Janouin
   id: discogs:1699768
   status: current
@@ -233,6 +233,14 @@ connected:
   slug: amanda-woodward
   via:
   - Gérome Desmaison
+- name: '2138'
+  slug: '2138'
+  via:
+  - Gérome Desmaison
+- name: Rachel
+  slug: rachel
+  via:
+  - Laurent Daudin
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Peu+%C3%8Atre

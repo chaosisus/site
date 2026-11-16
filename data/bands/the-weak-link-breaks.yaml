@@ -51,7 +51,11 @@ releases:
     slug: jonah
 live: []
 members: []
-connected: []
+connected:
+- name: Sleepytime Trio
+  slug: sleepytime-trio
+  via:
+  - Jason Wood
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Weak+Link+Breaks

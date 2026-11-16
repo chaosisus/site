@@ -214,7 +214,7 @@ members:
   years: null
   also:
   - name: Rats Into Robots
-    slug: null
+    slug: rats-into-robots
 - name: Adam Ritchey
   id: discogs:2173908
   status: current
@@ -223,7 +223,7 @@ members:
   years: null
   also:
   - name: Rats Into Robots
-    slug: null
+    slug: rats-into-robots
 - name: Adam Lowe
   id: discogs:2173909
   status: current
@@ -234,12 +234,18 @@ members:
   - name: Feci Dal Signore
     slug: null
   - name: Rats Into Robots
-    slug: null
+    slug: rats-into-robots
   - name: The Last Plan
     slug: null
   - name: The Black Antler
     slug: null
-connected: []
+connected:
+- name: Rats Into Robots
+  slug: rats-into-robots
+  via:
+  - Ryan Whalen
+  - Adam Ritchey
+  - Adam Lowe
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/To+Dream+of+Autumn

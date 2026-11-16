@@ -107,6 +107,8 @@ members:
     slug: suffix
   - name: GHOLA
     slug: ghola
+  - name: Lautrec
+    slug: lautrec
 connected:
 - name: GHOLA
   slug: ghola
@@ -122,6 +124,10 @@ connected:
   - Erik Anderson
 - name: Suffix
   slug: suffix
+  via:
+  - Erik Anderson
+- name: Lautrec
+  slug: lautrec
   via:
   - Erik Anderson
 sources:

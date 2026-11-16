@@ -124,6 +124,8 @@ members:
   also:
   - name: Gas Up Yr Hearse!
     slug: gas-up-yr-hearse
+  - name: Kelut
+    slug: kelut
 - name: Matt Smith
   id: discogs:7746164
   status: current
@@ -153,6 +155,10 @@ connected:
   slug: majorel
   via:
   - Thomas Carney
+- name: Kelut
+  slug: kelut
+  via:
+  - Ryan Hill
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Yusuke

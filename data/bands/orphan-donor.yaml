@@ -186,7 +186,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: King Slender
+    slug: king-slender
 - name: Kevin Moris
   id: null
   status: current
@@ -215,7 +217,11 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Damioriezol
+    slug: damioriezol
+  - name: Nostra Monte
+    slug: nostra-monte
 - name: Jared Stimpfl
   id: null
   status: current
@@ -223,7 +229,19 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Damioriezol
+  slug: damioriezol
+  via:
+  - Chris Pandolfo
+- name: King Slender
+  slug: king-slender
+  via:
+  - TJ Schilling
+- name: Nostra Monte
+  slug: nostra-monte
+  via:
+  - Chris Pandolfo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/orphan+donor

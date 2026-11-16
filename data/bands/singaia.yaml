@@ -126,7 +126,7 @@ members:
   - name: Sanctions
     slug: null
   - name: The Baldwin Mass Suicide
-    slug: null
+    slug: the-baldwin-mass-suicide
 connected:
 - name: Arsen aka König der Monster
   slug: arsen-aka-konig-der-monster
@@ -154,6 +154,10 @@ connected:
   slug: the-apoplexy-twist-orchestra
   via:
   - Lars Ulbrich
+- name: The Baldwin Mass Suicide
+  slug: the-baldwin-mass-suicide
+  via:
+  - Ryan Lewis
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Singaia

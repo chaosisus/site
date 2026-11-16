@@ -144,13 +144,7 @@ releases:
     url: https://i.discogs.com/FyaUcttk_XFp2KfjkQBPQyWajEjMkfhLhnriBZ5MW9M/rs:fit/g:sm/q:90/h:291/w:293/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjU4/MTMtMTMwMjk4NzI5/NC5wbmc.jpeg
     width: 293
     height: 291
-  listen:
-    url: https://coalsessions.bandcamp.com/album/split-w-with-love
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3494636774
-    source: editor
+  listen: null
   source: https://www.discogs.com/release/2625813-With-Love-Climatizado-Split-LP
   with_links:
   - name: Climatizado
@@ -164,13 +158,7 @@ releases:
     url: https://f4.bcbits.com/img/a3505213517_10.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://coalsessions.bandcamp.com/album/split-w-with-love
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3494636774
-      track: 679777566
+  listen: null
   source: https://www.discogs.com/release/1510198-With-Love-HK-5-With-Love-HK
   with_links:
   - name: HK

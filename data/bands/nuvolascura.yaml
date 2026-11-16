@@ -178,7 +178,7 @@ members:
   years: null
   also:
   - name: Vril
-    slug: null
+    slug: vril
 - name: Dominick Larocca
   id: discogs:5850536
   status: current
@@ -188,7 +188,7 @@ members:
   - name: Letters To Catalonia
     slug: letters-to-catalonia
   - name: Vril
-    slug: null
+    slug: vril
   - name: SeeYouSpaceCowboy
     slug: null
   - name: Staining The Twilight Black
@@ -208,7 +208,7 @@ members:
   - name: Ghost Spirit
     slug: ghost-spirit
   - name: Vril
-    slug: null
+    slug: vril
 - name: Daniel Torres
   id: discogs:11765207
   status: current
@@ -233,6 +233,12 @@ connected:
   slug: heritage-unit
   via:
   - Taylor Jewell
+- name: Vril
+  slug: vril
+  via:
+  - Taylor Jewell
+  - Dominick Larocca
+  - Erica Shultz
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/88f06f5f-4470-4448-ae6c-7e40b786f516

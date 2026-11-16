@@ -199,6 +199,8 @@ members:
     slug: stormlight
   - name: inosuke
     slug: inosuke
+  - name: GHOLA
+    slug: ghola
 - name: Hannah Rosner
   id: discogs:4631970
   status: current
@@ -207,7 +209,7 @@ members:
   years: null
   also:
   - name: Ten Thousand Leagues
-    slug: null
+    slug: ten-thousand-leagues
 - name: Jake Norris
   id: discogs:2848410
   status: current
@@ -232,7 +234,35 @@ members:
     slug: null
   - name: Ambulance! Ambulance!
     slug: null
-connected: []
+connected:
+- name: FICTION LIKE NON-FICTION
+  slug: fiction-like-non-fiction
+  via:
+  - Mac Haertl
+- name: GHOLA
+  slug: ghola
+  via:
+  - Erik Anderson
+- name: inosuke
+  slug: inosuke
+  via:
+  - Erik Anderson
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Erik Anderson
+- name: Stormlight
+  slug: stormlight
+  via:
+  - Erik Anderson
+- name: Suffix
+  slug: suffix
+  via:
+  - Erik Anderson
+- name: Ten Thousand Leagues
+  slug: ten-thousand-leagues
+  via:
+  - Hannah Rosner
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0e94d622-e214-41e8-8ae3-f3772a9623db

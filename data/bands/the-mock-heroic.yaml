@@ -123,7 +123,7 @@ members:
   years: null
   also:
   - name: We Close Our Eyes
-    slug: null
+    slug: we-close-our-eyes
   - name: Long Live
     slug: null
 - name: Conor Rickford
@@ -161,7 +161,7 @@ members:
   years: null
   also:
   - name: We Close Our Eyes
-    slug: null
+    slug: we-close-our-eyes
   - name: Long Live
     slug: null
 connected:
@@ -169,6 +169,11 @@ connected:
   slug: am-i-dead-yet
   via:
   - Thomas Hunter
+- name: We Close Our Eyes
+  slug: we-close-our-eyes
+  via:
+  - Jop
+  - Oliver Milk
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Mock+Heroic

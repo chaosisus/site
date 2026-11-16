@@ -40,7 +40,15 @@ releases:
   source: https://thisiscollusion.bandcamp.com/album/fall-of-the-parthenon
 live: []
 members: []
-connected: []
+connected:
+- name: Dramacoma
+  slug: dramacoma
+  via:
+  - Mohd Saffiuddin Bin Md Isa
+- name: Virginia On Duty
+  slug: virginia-on-duty
+  via:
+  - Mohd Saffiuddin Bin Md Isa
 sources:
 - label: Bandcamp
   url: https://thisiscollusion.bandcamp.com

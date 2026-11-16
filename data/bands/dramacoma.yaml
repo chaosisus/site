@@ -67,7 +67,15 @@ members:
     slug: virginia-on-duty
   - name: Collusion
     slug: collusion
-connected: []
+connected:
+- name: Collusion
+  slug: collusion
+  via:
+  - Mohd Saffiuddin Bin Md Isa
+- name: Virginia On Duty
+  slug: virginia-on-duty
+  via:
+  - Mohd Saffiuddin Bin Md Isa
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Dramacoma

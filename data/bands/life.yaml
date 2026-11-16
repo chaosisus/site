@@ -232,6 +232,8 @@ members:
     slug: letterstoyou
   - name: youreyesinmine
     slug: youreyesinmine
+  - name: rpg'97
+    slug: rpg-97
 connected:
 - name: Euclid C Finder
   slug: euclid-c-finder
@@ -243,6 +245,10 @@ connected:
   - Damian Ojeda
 - name: youreyesinmine
   slug: youreyesinmine
+  via:
+  - Damian Ojeda
+- name: rpg'97
+  slug: rpg-97
   via:
   - Damian Ojeda
 sources:

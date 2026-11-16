@@ -202,7 +202,7 @@ members:
   - name: Makara
     slug: makara
   - name: (Nineteen) Nineteen
-    slug: null
+    slug: nineteen-nineteen
 connected:
 - name: Joshua Fit For Battle
   slug: joshua-fit-for-battle
@@ -226,6 +226,10 @@ connected:
   slug: you-and-i
   via:
   - Jon Marinari
+- name: (Nineteen) Nineteen
+  slug: nineteen-nineteen
+  via:
+  - Kerry-Jo Pries
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Welcome+the+Plague+Year

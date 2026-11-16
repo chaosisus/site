@@ -314,7 +314,7 @@ members:
   - name: Tolerance
     slug: null
   - name: Brain Fever
-    slug: null
+    slug: brain-fever
 - name: Ben Roth
   id: discogs:2848769
   status: current
@@ -407,7 +407,7 @@ members:
   - name: Watermark 6000
     slug: null
   - name: Brain Fever
-    slug: null
+    slug: brain-fever
   - name: Last To Go
     slug: null
   - name: Icepick
@@ -431,6 +431,11 @@ connected:
   slug: the-end-of-the-century-party
   via:
   - B. Rousse
+- name: Brain Fever
+  slug: brain-fever
+  via:
+  - Chris Bickel
+  - Steve Kosiba
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/5e5e85c7-2cc3-4894-b344-4249ed16c335

@@ -176,8 +176,12 @@ members:
   years: null
   also:
   - name: Noire
-    slug: null
-connected: []
+    slug: noire
+connected:
+- name: Noire
+  slug: noire
+  via:
+  - Angelo Dunkel
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Nosotros,+La+Miseria

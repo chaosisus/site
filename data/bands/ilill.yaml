@@ -39,7 +39,8 @@ releases:
   type: split
   year: 2016
   with:
-  - rûth
+  - '5000'
+  - rûth
   - istilah
   cover:
     url: https://f4.bcbits.com/img/a3822774638_10.jpg
@@ -54,7 +55,9 @@ releases:
       track: 1424321673
   source: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
   with_links:
-  - name: rûth
+  - name: '5000'
+    slug: '5000'
+  - name: rûth
     slug: ruth
   - name: istilah
     slug: istilah

@@ -128,7 +128,7 @@ members:
   - name: inosuke
     slug: inosuke
   - name: Lautrec
-    slug: null
+    slug: lautrec
   - name: GHOLA
     slug: ghola
 connected:
@@ -162,6 +162,10 @@ connected:
   - Erik Anderson
 - name: Suffix
   slug: suffix
+  via:
+  - Erik Anderson
+- name: Lautrec
+  slug: lautrec
   via:
   - Erik Anderson
 sources:

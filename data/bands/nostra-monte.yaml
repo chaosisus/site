@@ -66,6 +66,8 @@ members:
   also:
   - name: Damioriezol
     slug: damioriezol
+  - name: Orphan Donor
+    slug: orphan-donor
 - name: Anthony Seng
   id: null
   status: former
@@ -78,6 +80,10 @@ connected:
   slug: damioriezol
   via:
   - George Belaires
+  - Chris Pandolfo
+- name: Orphan Donor
+  slug: orphan-donor
+  via:
   - Chris Pandolfo
 sources:
 - label: Last.fm

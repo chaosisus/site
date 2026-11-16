@@ -152,7 +152,23 @@ releases:
     slug: carl-johnson
 live: []
 members: []
-connected: []
+connected:
+- name: Makara
+  slug: makara
+  via:
+  - Chris Story
+- name: Shahrazad
+  slug: shahrazad
+  via:
+  - Chris Story
+- name: The Anasazi
+  slug: the-anasazi
+  via:
+  - Chris Story
+- name: Yaphet Kotto
+  slug: yaphet-kotto
+  via:
+  - Chris Story
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/+noredirect/%D0%9C%D1%8F%D1%82%D0%B5%D0%B6

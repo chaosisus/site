@@ -88,7 +88,11 @@ members:
   - vocals
   - guitar
   years: null
-  also: []
+  also:
+  - name: Joliette
+    slug: joliette
+  - name: Naïveté
+    slug: naivete
 - name: Rodrigo Palma
   id: null
   status: current
@@ -96,7 +100,15 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Joliette
+  slug: joliette
+  via:
+  - Fernando Obregón
+- name: Naïveté
+  slug: naivete
+  via:
+  - Fernando Obregón
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Acr%C3%B3bata

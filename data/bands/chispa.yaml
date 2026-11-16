@@ -182,7 +182,14 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Loxiran
+  slug: loxiran
+  via:
+  - Oliver Koch
+  - Dennis Becker
+  - Norman Kolodziej
+  - Thomas Troeger
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/890684-Chispa

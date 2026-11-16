@@ -76,7 +76,7 @@ members:
   years: null
   also:
   - name: Words A Game
-    slug: null
+    slug: words-a-game
   - name: Moxa
     slug: null
   - name: Han Gan
@@ -99,7 +99,11 @@ members:
   also:
   - name: The Accidental Parade
     slug: null
-connected: []
+connected:
+- name: Words A Game
+  slug: words-a-game
+  via:
+  - Brian Nicewander
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Fire+is+Fatal

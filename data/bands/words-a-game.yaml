@@ -118,7 +118,15 @@ members:
   also:
   - name: Owltian Mia
     slug: null
-connected: []
+connected:
+- name: Fire Is Fatal
+  slug: fire-is-fatal
+  via:
+  - Brian Nicewander
+- name: The Candyland Carcrash
+  slug: the-candyland-carcrash
+  via:
+  - Jayson Bautista
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3eba4dcd-aba0-4e8e-b5b0-0e45aee41838

@@ -170,7 +170,7 @@ members:
   - name: Jenny Piccolo
     slug: null
   - name: Мятеж
-    slug: null
+    slug: myatezh
 - name: Kerry-Jo Pries
   id: discogs:1581663
   status: current
@@ -181,7 +181,7 @@ members:
   - name: Welcome the Plague Year
     slug: welcome-the-plague-year
   - name: (Nineteen) Nineteen
-    slug: null
+    slug: nineteen-nineteen
 - name: Matt Driscoll
   id: discogs:2154859
   status: current
@@ -217,6 +217,14 @@ connected:
   - Kerry-Jo Pries
 - name: Yaphet Kotto
   slug: yaphet-kotto
+  via:
+  - Chris Story
+- name: (Nineteen) Nineteen
+  slug: nineteen-nineteen
+  via:
+  - Kerry-Jo Pries
+- name: Мятеж
+  slug: myatezh
   via:
   - Chris Story
 sources:

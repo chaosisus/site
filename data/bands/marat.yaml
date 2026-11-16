@@ -67,7 +67,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Shikari
+    slug: shikari
 - name: Wouter
   id: null
   status: former
@@ -86,7 +88,7 @@ connected:
 - name: Shikari
   slug: shikari
   via:
-  - Maurice van der Es
+  - Maurice
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Marat

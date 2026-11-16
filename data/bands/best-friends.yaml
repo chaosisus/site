@@ -83,7 +83,11 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Enkephalin
+  slug: enkephalin
+  via:
+  - Scott Monaghan
 sources:
 - label: Bandcamp
   url: https://xbestfriendsx.bandcamp.com

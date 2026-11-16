@@ -245,7 +245,7 @@ members:
   - name: Criacuervos
     slug: null
   - name: Tenemos Explosivos
-    slug: null
+    slug: tenemos-explosivos
   - name: La Mosca Travesti
     slug: null
   - name: Illuminati
@@ -350,7 +350,7 @@ members:
   - name: Libra
     slug: null
   - name: Abril
-    slug: null
+    slug: abril
 - name: Eduardo Román
   id: discogs:6432493
   status: former
@@ -385,7 +385,15 @@ members:
     slug: null
   - name: Distancia
     slug: null
-connected: []
+connected:
+- name: Abril
+  slug: abril
+  via:
+  - Gabriel Oporto
+- name: Tenemos Explosivos
+  slug: tenemos-explosivos
+  via:
+  - Juan José Sánchez
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/986b2618-646a-41ca-b424-4bcfd72c2306

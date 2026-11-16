@@ -131,7 +131,21 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Orchid
+  slug: orchid
+  via:
+  - Geoff Garlock
+  - Jayson Green
+- name: Ritual Mess
+  slug: ritual-mess
+  via:
+  - Geoff Garlock
+  - Jayson Green
+- name: Violent Bullshit
+  slug: violent-bullshit
+  via:
+  - Jayson Green
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/All+I+Ask...

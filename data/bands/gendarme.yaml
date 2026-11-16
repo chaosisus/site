@@ -132,6 +132,18 @@ members:
     slug: olse
   - name: Vólan
     slug: null
+  - name: Diving Into The Wall
+    slug: diving-into-the-wall
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+  - name: Marschak
+    slug: marschak
+  - name: Pro'Spect
+    slug: pro-spect
+  - name: SHOT TWICE
+    slug: shot-twice
+  - name: The Bride of Changes
+    slug: the-bride-of-changes
 - name: Игорь Рысев
   id: mb:b9cc26ad-3278-49c1-93d1-484726a172f0
   status: current
@@ -139,7 +151,35 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: Diving Into The Wall
+  slug: diving-into-the-wall
+  via:
+  - Евгений Овчаренко
+- name: Every Time She Lied
+  slug: every-time-she-lied
+  via:
+  - Евгений Овчаренко
+- name: Marschak
+  slug: marschak
+  via:
+  - Евгений Овчаренко
+- name: Olše
+  slug: olse
+  via:
+  - Евгений Овчаренко
+- name: Pro'Spect
+  slug: pro-spect
+  via:
+  - Евгений Овчаренко
+- name: SHOT TWICE
+  slug: shot-twice
+  via:
+  - Евгений Овчаренко
+- name: The Bride of Changes
+  slug: the-bride-of-changes
+  via:
+  - Евгений Овчаренко
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/e041baa0-ad56-47f3-8289-9a6f4431eabd

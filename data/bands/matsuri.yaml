@@ -141,7 +141,7 @@ members:
   - name: no tongue
     slug: no-tongue
   - name: Ten Thousand Leagues
-    slug: null
+    slug: ten-thousand-leagues
 - name: Tomm Nguyen
   id: discogs:6573796
   status: current
@@ -212,6 +212,10 @@ connected:
   - Andrew Yeung
 - name: no tongue
   slug: no-tongue
+  via:
+  - Andrew Yeung
+- name: Ten Thousand Leagues
+  slug: ten-thousand-leagues
   via:
   - Andrew Yeung
 sources:

@@ -302,7 +302,7 @@ members:
   - name: Saligia
     slug: saligia
   - name: Vorwärts Schöner Weltenkotzer
-    slug: null
+    slug: vorwarts-schoner-weltenkotzer
 connected:
 - name: The Apoplexy Twist Orchestra
   slug: the-apoplexy-twist-orchestra
@@ -346,6 +346,10 @@ connected:
   slug: republic-of-dreams
   via:
   - Lars Ulbrich
+- name: Vorwärts Schöner Weltenkotzer
+  slug: vorwarts-schoner-weltenkotzer
+  via:
+  - Nils Jasper
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1735834-Resurrectionists

@@ -102,13 +102,13 @@ members:
   - name: Song of Zarathustra
     slug: song-of-zarathustra
   - name: The Infinity Dive
-    slug: null
+    slug: the-infinity-dive
   - name: Bravo Team
     slug: null
   - name: The Book Of Right On
     slug: null
   - name: (Nineteen) Nineteen
-    slug: null
+    slug: nineteen-nineteen
 - name: Mark Shaw
   id: discogs:1532012
   status: current
@@ -139,6 +139,14 @@ connected:
   slug: vi-som-alskade-varandra-sa-mycket
   via:
   - Mark Shaw
+- name: (Nineteen) Nineteen
+  slug: nineteen-nineteen
+  via:
+  - Mark Jorgensen
+- name: The Infinity Dive
+  slug: the-infinity-dive
+  via:
+  - Mark Jorgensen
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Khayembii+Communiqu%C3%A9

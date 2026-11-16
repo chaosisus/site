@@ -94,7 +94,7 @@ members:
   - name: Alaskan
     slug: null
   - name: Hamilton
-    slug: null
+    slug: hamilton
   - name: Rough House
     slug: null
   - name: Stay Here
@@ -111,7 +111,11 @@ members:
     slug: null
   - name: They Grieve
     slug: null
-connected: []
+connected:
+- name: Hamilton
+  slug: hamilton
+  via:
+  - Gary Thibert
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2761342-Sartre-2

@@ -76,7 +76,7 @@ members:
   - name: Five O'Clock Heroes
     slug: null
   - name: Take Down Your Art
-    slug: null
+    slug: take-down-your-art
 - name: Benn Roe
   id: discogs:1678343
   status: current
@@ -86,9 +86,9 @@ members:
   - name: A Petal Fallen
     slug: a-petal-fallen
   - name: Take Down Your Art
-    slug: null
+    slug: take-down-your-art
   - name: Pyramids
-    slug: null
+    slug: pyramids
   - name: In First Person
     slug: null
 connected:
@@ -104,6 +104,15 @@ connected:
   slug: welcome-the-plague-year
   via:
   - Larry Everett
+- name: Take Down Your Art
+  slug: take-down-your-art
+  via:
+  - Teddy Griffith
+  - Benn Roe
+- name: Pyramids
+  slug: pyramids
+  via:
+  - Benn Roe
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/the+Holy+Fucking+Spirit

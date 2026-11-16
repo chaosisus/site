@@ -188,7 +188,11 @@ members:
   also:
   - name: Target For Aggression
     slug: null
-connected: []
+connected:
+- name: Stop It!!
+  slug: stop-it
+  via:
+  - Jeff Grant
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Flashbulb+Memory

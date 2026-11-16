@@ -117,7 +117,7 @@ members:
   - name: Letters In Binary
     slug: null
   - name: Best Friends!
-    slug: null
+    slug: best-friends
   - name: Slam Wedgehouse
     slug: null
   - name: +HIRS+
@@ -158,7 +158,11 @@ members:
   also:
   - name: Rocket! Go! Now!
     slug: null
-connected: []
+connected:
+- name: Best Friends
+  slug: best-friends
+  via:
+  - Scott Monaghan
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Enkephalin

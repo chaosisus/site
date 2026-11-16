@@ -71,7 +71,16 @@ releases:
     slug: former-members-of-alfonsin
 live: []
 members: []
-connected: []
+connected:
+- name: Yaphet Kotto
+  slug: yaphet-kotto
+  via:
+  - Mag Delana
+  - Jose Palafox
+- name: Swing Kids
+  slug: swing-kids
+  via:
+  - Jose Palafox
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Bread+and+Circuits

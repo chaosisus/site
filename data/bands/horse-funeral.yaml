@@ -113,8 +113,14 @@ members:
   roles:
   - guitar
   years: null
-  also: []
-connected: []
+  also:
+  - name: neofyte
+    slug: neofyte
+connected:
+- name: neofyte
+  slug: neofyte
+  via:
+  - Natalie Wright
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/.HORSE+FUNERAL.

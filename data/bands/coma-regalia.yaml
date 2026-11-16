@@ -106,11 +106,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-laeirs-split-7
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 329806278
+      album: 158256315
   source: https://musicbrainz.org/release-group/4e3bbbfc-8da2-4ce8-9822-b0a6cd01eea0
   with_links:
   - name: Laeirs
@@ -125,11 +125,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-marital-roles-split-cassette
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 329806278
+      album: 1235803401
   source: https://musicbrainz.org/release-group/156efd4b-b05e-4a3a-89c8-521d1911446e
   with_links:
   - name: Marital Roles
@@ -144,11 +144,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-vowel-split-7
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 329806278
+      album: 3867385138
   source: https://musicbrainz.org/release-group/90428354-502c-43af-a921-c08733c44034
   with_links:
   - name: VOWEL
@@ -343,12 +343,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=1LFEzmIGwAQ
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 428409662
-    source: editor
+      type: youtube
+      video: 1LFEzmIGwAQ
   source: https://musicbrainz.org/release-group/4edd7649-eb1b-4a4c-98a6-a3b5b4cb3772
   with_links:
   - name: We Had a Deal
@@ -363,12 +362,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+    url: https://middlemanrecords.bandcamp.com/album/foxmoulder-coma-regalia-split-5
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 428409662
-    source: editor
+      album: 3167270292
   source: https://musicbrainz.org/release-group/036b5fa3-6aba-4bfd-ab12-7dda548fc360
   with_links:
   - name: Foxmoulder
@@ -380,7 +378,6 @@ releases:
   - Marcy
   - Mothlight
   - Flesh Born
-  - Middle-Man Records
   cover:
     url: https://f4.bcbits.com/img/a4067545197_10.jpg
     width: 1200
@@ -400,8 +397,6 @@ releases:
     slug: gothlight
   - name: Flesh Born
     slug: flesh-born
-  - name: Middle-Man Records
-    slug: null
 - title: Split
   type: split
   year: 2015
@@ -541,12 +536,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=_dkYlWIW0Ww
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 837322586
-    source: editor
+      type: youtube
+      video: _dkYlWIW0Ww
   source: https://musicbrainz.org/release-group/768468fb-0e73-4d9b-83e5-7b7cc044b6f8
   with_links:
   - name: Det är därför vi bygger städer
@@ -561,12 +555,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=TqS8u-vz4Iw
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 837322586
-    source: editor
+      type: youtube
+      video: TqS8u-vz4Iw
   source: https://musicbrainz.org/release-group/bf3996d6-9c46-4d83-bc7f-8762f74c336f
   with_links:
   - name: Gillian Carter
@@ -1125,7 +1118,11 @@ members:
   - name: Dance And Destroy
     slug: null
   - name: Deracine
-    slug: null
+    slug: deracine
+  - name: All These Fucking Eyes
+    slug: all-these-fucking-eyes
+  - name: Static Intervals
+    slug: static-intervals
 - name: Mark Stanton Pritchard
   id: discogs:3073794
   status: current
@@ -1234,6 +1231,14 @@ connected:
   - Shawn Michael Decker
 - name: The Longer We Stray From The Light
   slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Michael Decker
+- name: All These Fucking Eyes
+  slug: all-these-fucking-eyes
+  via:
+  - Shawn Michael Decker
+- name: Static Intervals
+  slug: static-intervals
   via:
   - Shawn Michael Decker
 sources:

@@ -148,7 +148,7 @@ members:
   - name: Regret, The Informer
     slug: null
   - name: Bad Dinner
-    slug: null
+    slug: bad-dinner
   - name: Sports
     slug: null
   - name: Horseboy
@@ -187,7 +187,11 @@ members:
     slug: null
   - name: Pear'n
     slug: null
-connected: []
+connected:
+- name: Bad Dinner
+  slug: bad-dinner
+  via:
+  - Stephen Pellerito
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Big+Water

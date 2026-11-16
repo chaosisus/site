@@ -139,7 +139,7 @@ members:
   - name: Cheeseburger
     slug: null
   - name: All I Ask
-    slug: null
+    slug: all-i-ask
 - name: Andrew Reuland
   id: discogs:931786
   status: current
@@ -176,6 +176,10 @@ connected:
   - Jayson Green
 - name: Ritual Mess
   slug: ritual-mess
+  via:
+  - Jayson Green
+- name: All I Ask
+  slug: all-i-ask
   via:
   - Jayson Green
 sources:

@@ -146,7 +146,7 @@ members:
   - name: Lecture
     slug: null
   - name: Stevan Flipovic
-    slug: null
+    slug: stevan-flipovic
   - name: Truth We Defend
     slug: null
   - name: Neglected
@@ -157,7 +157,11 @@ members:
     slug: null
   - name: Bliss
     slug: null
-connected: []
+connected:
+- name: Stevan Flipovic
+  slug: stevan-flipovic
+  via:
+  - Ugur Yildirim
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Noisy+Sins+of+the+Insect

@@ -115,7 +115,15 @@ members:
     slug: null
   - name: Postcards
     slug: null
-connected: []
+connected:
+- name: Catalyst
+  slug: catalyst
+  via:
+  - Eric Smith
+- name: Eliza Battle
+  slug: eliza-battle
+  via:
+  - James Hoffer
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/the+Human+Timebomb

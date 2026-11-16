@@ -80,23 +80,27 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: BRITO
+    slug: brito
 - name: Eelco
   id: null
   status: former
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Grinding Halt
+    slug: grinding-halt
 connected:
 - name: BRITO
   slug: brito
   via:
-  - Ariën Siertsema
+  - Ariën
 - name: Grinding Halt
   slug: grinding-halt
   via:
-  - Eelco Braad
+  - Eelco
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/AttackRobotAttack

@@ -257,10 +257,17 @@ connected:
 - name: The Names of Our Friends
   slug: the-names-of-our-friends
   via:
-  - hellena
   - Hellena
 - name: For Your Health
   slug: for-your-health
+  via:
+  - Rosa Delgado
+- name: Clavel
+  slug: clavel
+  via:
+  - Rosa Delgado
+- name: flowersforpersephone
+  slug: flowersforpersephone
   via:
   - Rosa Delgado
 sources:

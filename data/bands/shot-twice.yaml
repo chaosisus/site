@@ -122,6 +122,9 @@ connected:
   via:
   - Роман Саенко
   - Михаил Сердюков
+  - Руслан Гончаренко
+  - Михаил Карякин
+  - Дмитрий Глухов
 - name: Every Time She Lied
   slug: every-time-she-lied
   via:
@@ -132,6 +135,10 @@ connected:
   via:
   - Вадим Брайдов
   - Роман Саенко
+- name: Gendarme
+  slug: gendarme
+  via:
+  - Евгений Овчаренко
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/SHOT+TWICE

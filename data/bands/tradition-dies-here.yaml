@@ -99,7 +99,11 @@ members:
     slug: null
   - name: Rashōmon
     slug: null
-connected: []
+connected:
+- name: Amalgamation
+  slug: amalgamation
+  via:
+  - Pat Vogel
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Tradition+Dies+Here

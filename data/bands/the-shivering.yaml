@@ -167,7 +167,7 @@ members:
   years: null
   also:
   - name: Full Service Quartet
-    slug: null
+    slug: full-service-quartet
   - name: Sint
     slug: null
 - name: Reid Ashbaugh
@@ -176,7 +176,11 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Full Service Quartet
+  slug: full-service-quartet
+  via:
+  - Mark Dober
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Shivering

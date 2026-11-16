@@ -59,7 +59,19 @@ members:
     slug: vivre-sa-vie
   - name: totem skin
     slug: totem-skin
-connected: []
+connected:
+- name: Janice Miner
+  slug: janice-miner
+  via:
+  - Tobias Backman
+- name: Totem Skin
+  slug: totem-skin
+  via:
+  - Jonna Wiberg
+- name: Vivre Sa Vie
+  slug: vivre-sa-vie
+  via:
+  - Jonna Wiberg
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/b904f5cb-5cc9-44cc-af16-c540399843fc

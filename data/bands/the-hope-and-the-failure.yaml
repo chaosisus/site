@@ -76,7 +76,7 @@ members:
   years: null
   also:
   - name: Heart On My Sleeve
-    slug: null
+    slug: heart-on-my-sleeve
 - name: Chris
   id: null
   status: current
@@ -105,7 +105,11 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Heart On My Sleeve
+  slug: heart-on-my-sleeve
+  via:
+  - Ina
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/923d099f-7fe0-4c22-bf8c-186a0751d128

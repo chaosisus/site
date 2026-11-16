@@ -486,7 +486,7 @@ members:
   - name: Cheeseburger
     slug: null
   - name: All I Ask
-    slug: null
+    slug: all-i-ask
 - name: Will Killingsworth
   id: discogs:495765
   status: current
@@ -559,7 +559,7 @@ members:
   - name: Panthers
     slug: null
   - name: All I Ask
-    slug: null
+    slug: all-i-ask
   - name: Low Estate
     slug: null
 connected:
@@ -585,6 +585,11 @@ connected:
   slug: wolves
   via:
   - Brad Wallace
+- name: All I Ask
+  slug: all-i-ask
+  via:
+  - Geoff Garlock
+  - Jayson Green
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/6cba59a1-6fa4-4d6c-acaf-451c46281d15

@@ -172,7 +172,28 @@ members:
     slug: null
   - name: coherence
     slug: null
-connected: []
+connected:
+- name: Moldar
+  slug: moldar
+  via:
+  - 陳保明
+  - Andrew Yeung
+- name: Heritage Unit
+  slug: heritage-unit
+  via:
+  - 陳保明
+- name: Lautrec
+  slug: lautrec
+  via:
+  - Hannah Rosner
+- name: Matsuri
+  slug: matsuri
+  via:
+  - Andrew Yeung
+- name: no tongue
+  slug: no-tongue
+  via:
+  - Andrew Yeung
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/59caa230-5b3e-4a2c-88f4-42b7acd31eec

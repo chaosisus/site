@@ -133,19 +133,14 @@ releases:
     slug: the-244gl
 - title: Split
   type: split
-  year: 2003
+  year: 2002
   with:
   - Funeral Diner
   cover:
     url: https://i.discogs.com/COiaQcxamzGXMamkj3bY5OlWKWocwUPtk9e8mc0YjdU/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTU0/MjQtMTY5NzA5NDgy/NC0yNzk1LmpwZWc.jpeg
     width: 592
     height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=vc1BrfQKlXc
-    platform: youtube
-    embed:
-      type: youtube
-      video: vc1BrfQKlXc
+  listen: null
   source: https://www.discogs.com/master/537519-Zann-Funeral-Diner-A-Split-Seven-Inch
   with_links:
   - name: Funeral Diner

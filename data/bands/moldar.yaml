@@ -127,7 +127,7 @@ members:
   - name: Summer Vacation
     slug: null
   - name: Ten Thousand Leagues
-    slug: null
+    slug: ten-thousand-leagues
   - name: Winter Break
     slug: null
 - name: Andrew Yeung
@@ -141,7 +141,7 @@ members:
   - name: no tongue
     slug: no-tongue
   - name: Ten Thousand Leagues
-    slug: null
+    slug: ten-thousand-leagues
 - name: Bryan
   id: discogs:11868812
   status: current
@@ -160,6 +160,11 @@ connected:
 - name: no tongue
   slug: no-tongue
   via:
+  - Andrew Yeung
+- name: Ten Thousand Leagues
+  slug: ten-thousand-leagues
+  via:
+  - Mark Chen
   - Andrew Yeung
 sources:
 - label: Last.fm

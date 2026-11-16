@@ -57,6 +57,8 @@ members:
   also:
   - name: Soastasphrenas
     slug: soastasphrenas
+  - name: MπΤΜΚ (ΜPTMK)
+    slug: m-ptmk
 - name: Markos
   id: null
   status: unknown
@@ -80,6 +82,10 @@ connected:
   - Alex M
   - Markos
   - Chris
+- name: MπΤΜΚ (ΜPTMK)
+  slug: m-ptmk
+  via:
+  - Alex M
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/7fe69fcc-feeb-4f58-9af7-e607187e0d73

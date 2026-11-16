@@ -108,7 +108,6 @@ releases:
   year: 2025
   with:
   - Ясность
-  - Lucidity
   cover:
     url: https://i.discogs.com/C_npXH0nJgUC03dgV75oQHDaxbj8kKM7TvvBWkuuCzs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzY5/OTM1LTE3NjQxOTAx/NzYtNzQ1Ni5qcGVn.jpeg
     width: 600
@@ -132,8 +131,6 @@ releases:
   with_links:
   - name: Ясность
     slug: yasnost
-  - name: Lucidity
-    slug: null
 live: []
 members:
 - name: Jesse
@@ -154,7 +151,7 @@ members:
   - name: Coma Of Eris
     slug: coma-of-eris
   - name: Karoshi
-    slug: null
+    slug: karoshi
   - name: Dawn
     slug: null
   - name: Meka
@@ -166,7 +163,7 @@ members:
   - name: Marj!
     slug: null
   - name: Sightblinder
-    slug: null
+    slug: sightblinder
   - name: Lowry
     slug: null
   - name: Biological Fathers
@@ -179,7 +176,7 @@ members:
   years: null
   also:
   - name: Old Soul
-    slug: null
+    slug: old-soul
   - name: Cloud Rat
     slug: null
 - name: David Norman
@@ -193,6 +190,8 @@ members:
     slug: the-world-that-summer
   - name: Coma Of Eris
     slug: coma-of-eris
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
 connected:
 - name: Coma Of Eris
   slug: coma-of-eris
@@ -203,6 +202,7 @@ connected:
   slug: apostles-of-eris
   via:
   - Jesse
+  - David Norman
 - name: Biological Fathers
   slug: biological-fathers
   via:
@@ -219,6 +219,18 @@ connected:
   slug: the-world-that-summer
   via:
   - David Norman
+- name: Karoshi
+  slug: karoshi
+  via:
+  - Jesse
+- name: Old Soul
+  slug: old-soul
+  via:
+  - Adrian Lee Manges
+- name: Sightblinder
+  slug: sightblinder
+  via:
+  - Jesse
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/OUR+FUTURE+IS+AN+ABSOLUTE+SHADOW

@@ -78,7 +78,7 @@ members:
   - name: Summer Vacation
     slug: null
   - name: Ten Thousand Leagues
-    slug: null
+    slug: ten-thousand-leagues
   - name: Winter Break
     slug: null
 - name: Omar Romero
@@ -106,7 +106,7 @@ members:
   - name: Nuvolascura
     slug: nuvolascura
   - name: Vril
-    slug: null
+    slug: vril
 connected:
 - name: Elle
   slug: elle
@@ -126,6 +126,14 @@ connected:
   - Mark Chen
 - name: Nuvolascura
   slug: nuvolascura
+  via:
+  - Taylor Jewell
+- name: Ten Thousand Leagues
+  slug: ten-thousand-leagues
+  via:
+  - Mark Chen
+- name: Vril
+  slug: vril
   via:
   - Taylor Jewell
 sources:

@@ -234,7 +234,9 @@ members:
   - guitar
   - bass
   years: null
-  also: []
+  also:
+  - name: Angkor Wat
+    slug: angkor-wat
 - name: Azael
   id: null
   status: former
@@ -246,7 +248,7 @@ connected:
 - name: Angkor Wat
   slug: angkor-wat
   via:
-  - Sajid Ñopo
+  - Sajid
   - Jorge Murguía
 - name: Eris I Disnomia
   slug: eris-i-disnomia

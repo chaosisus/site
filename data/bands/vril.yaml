@@ -155,7 +155,30 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Nuvolascura
+  slug: nuvolascura
+  via:
+  - Taylor Jewell
+  - Dominick Larocca
+  - Erica Shultz
+- name: Letters To Catalonia
+  slug: letters-to-catalonia
+  via:
+  - Taylor Jewell
+  - Dominick Larocca
+- name: Elle
+  slug: elle
+  via:
+  - Taylor Jewell
+- name: Ghost Spirit
+  slug: ghost-spirit
+  via:
+  - Taylor Jewell
+- name: Heritage Unit
+  slug: heritage-unit
+  via:
+  - Taylor Jewell
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/4464020-Vril-8

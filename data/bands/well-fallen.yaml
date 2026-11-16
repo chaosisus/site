@@ -103,9 +103,15 @@ members:
   also:
   - name: ANTLR
     slug: antlr
+  - name: Reverie
+    slug: reverie
 connected:
 - name: ANTLR
   slug: antlr
+  via:
+  - Jack Waechter
+- name: Reverie
+  slug: reverie
   via:
   - Jack Waechter
 sources:

@@ -175,12 +175,16 @@ members:
   years: null
   also:
   - name: Trono de Sangre
-    slug: null
+    slug: trono-de-sangre
   - name: Afilador
     slug: null
   - name: Okomo
     slug: null
-connected: []
+connected:
+- name: Trono de sangre
+  slug: trono-de-sangre
+  via:
+  - Héctor Ngomo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Gone+With+the+Pain

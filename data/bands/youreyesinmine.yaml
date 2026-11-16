@@ -68,7 +68,7 @@ members:
   - name: Kaskaskia
     slug: null
   - name: Rpg'97
-    slug: null
+    slug: rpg-97
 - name: Nathan Carr
   id: discogs:17488150
   status: current
@@ -82,6 +82,10 @@ connected:
   - Damian Ojeda
 - name: Life
   slug: life
+  via:
+  - Damian Ojeda
+- name: rpg'97
+  slug: rpg-97
   via:
   - Damian Ojeda
 sources:

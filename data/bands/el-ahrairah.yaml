@@ -59,7 +59,12 @@ releases:
   source: https://www.youtube.com/watch?v=CpqoDnWlv3U
 live: []
 members: []
-connected: []
+connected:
+- name: Stop It!!
+  slug: stop-it
+  via:
+  - Brendan Trache
+  - Tyler Dunaway
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/14016583-El-Ahrairah-2

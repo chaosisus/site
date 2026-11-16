@@ -194,7 +194,7 @@ members:
   - name: as a sketch pad
     slug: null
   - name: soccer.
-    slug: null
+    slug: soccer
 - name: Koki Higuchi
   id: discogs:5812330
   status: current
@@ -227,6 +227,10 @@ connected:
   slug: gensenkan
   via:
   - Yohei Kamiyama
+- name: Soccer.
+  slug: soccer
+  via:
+  - Kou Nakagawa
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/sans+visage

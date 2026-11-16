@@ -94,7 +94,7 @@ members:
   - name: Undone
     slug: undone
   - name: Finger Print
-    slug: null
+    slug: finger-print
   - name: Year Of No Light
     slug: null
   - name: Inertie
@@ -121,13 +121,13 @@ members:
   - name: Knut
     slug: null
   - name: Finger Print
-    slug: null
+    slug: finger-print
   - name: Ananda
     slug: null
   - name: Chère Catastrophe
     slug: null
   - name: L'Invention de Morel
-    slug: null
+    slug: l-invention-de-morel
 - name: Jérome Bessout
   id: discogs:1222622
   status: current
@@ -137,7 +137,7 @@ members:
   years: null
   also:
   - name: Finger Print
-    slug: null
+    slug: finger-print
   - name: Ananda
     slug: null
   - name: Chère Catastrophe
@@ -147,6 +147,16 @@ connected:
   slug: undone
   via:
   - Christophe Mora
+- name: Finger Print
+  slug: finger-print
+  via:
+  - Christophe Mora
+  - Thomas Guillanton
+  - Jérome Bessout
+- name: L'Invention de Morel
+  slug: l-invention-de-morel
+  via:
+  - Thomas Guillanton
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Jasemine

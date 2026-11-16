@@ -135,7 +135,7 @@ members:
   - name: Jenny Piccolo
     slug: null
   - name: Мятеж
-    slug: null
+    slug: myatezh
 - name: Casey Watson
   id: discogs:1579612
   status: current
@@ -177,6 +177,10 @@ connected:
   - James Fuhring
 - name: Shahrazad
   slug: shahrazad
+  via:
+  - Chris Story
+- name: Мятеж
+  slug: myatezh
   via:
   - Chris Story
 sources:

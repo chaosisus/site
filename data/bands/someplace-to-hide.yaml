@@ -116,7 +116,7 @@ members:
   - name: Destroyer Destroyer
     slug: null
   - name: Komarov
-    slug: null
+    slug: komarov
   - name: Paintscratcher
     slug: null
   - name: Convert
@@ -151,6 +151,10 @@ connected:
   slug: steeples
   via:
   - James Hammontree
+- name: Komarov
+  slug: komarov
+  via:
+  - Jamie Schnetzler
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Someplace+to+Hide

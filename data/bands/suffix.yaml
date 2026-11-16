@@ -110,7 +110,7 @@ members:
   - name: inosuke
     slug: inosuke
   - name: Lautrec
-    slug: null
+    slug: lautrec
   - name: GHOLA
     slug: ghola
 - name: Reese Dueringer
@@ -136,6 +136,10 @@ connected:
   - Erik Anderson
 - name: Stormlight
   slug: stormlight
+  via:
+  - Erik Anderson
+- name: Lautrec
+  slug: lautrec
   via:
   - Erik Anderson
 sources:

@@ -72,7 +72,11 @@ members:
     slug: null
   - name: Old Gods Defied
     slug: null
-connected: []
+connected:
+- name: the Human Timebomb
+  slug: the-human-timebomb
+  via:
+  - James Hoffer
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/eliza+battle

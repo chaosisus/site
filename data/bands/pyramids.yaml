@@ -153,8 +153,26 @@ members:
   status: former
   roles: []
   years: null
-  also: []
-connected: []
+  also:
+  - name: the Holy Fucking Spirit
+    slug: the-holy-fucking-spirit
+  - name: Take Down Your Art
+    slug: take-down-your-art
+  - name: A Petal Fallen
+    slug: a-petal-fallen
+connected:
+- name: A Petal Fallen
+  slug: a-petal-fallen
+  via:
+  - Benn Roe
+- name: Take Down Your Art
+  slug: take-down-your-art
+  via:
+  - Benn Roe
+- name: the Holy Fucking Spirit
+  slug: the-holy-fucking-spirit
+  via:
+  - Benn Roe
 sources:
 - label: Bandcamp
   url: https://pyramidsofphiladelphia.bandcamp.com

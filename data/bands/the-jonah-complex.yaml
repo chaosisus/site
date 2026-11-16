@@ -101,7 +101,9 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: A Days Refrain
+    slug: a-days-refrain
 - name: Rob Ross
   id: discogs:2554019
   status: current
@@ -110,7 +112,9 @@ members:
   - bass
   - vocals
   years: null
-  also: []
+  also:
+  - name: Capacities
+    slug: capacities
 - name: Lauren
   id: discogs:5301619
   status: current
@@ -118,7 +122,15 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: A Days Refrain
+  slug: a-days-refrain
+  via:
+  - Matt Roche
+- name: Capacities
+  slug: capacities
+  via:
+  - Rob Ross
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/4748997-The-Jonah-Complex

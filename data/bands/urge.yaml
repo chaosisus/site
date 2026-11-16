@@ -44,7 +44,11 @@ releases:
   with_links: []
 live: []
 members: []
-connected: []
+connected:
+- name: Sed Non Satiata
+  slug: sed-non-satiata
+  via:
+  - Simon Chaubard
 sources:
 - label: Bandcamp
   url: https://urgescreamo.bandcamp.com

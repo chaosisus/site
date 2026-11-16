@@ -118,7 +118,7 @@ members:
   - name: Samarra
     slug: samarra
   - name: Listless
-    slug: null
+    slug: listless
 - name: Charlie Perris
   id: discogs:3453332
   status: current
@@ -162,6 +162,10 @@ connected:
   - Mitchie Shue
 - name: Samarra
   slug: samarra
+  via:
+  - Mitchie Shue
+- name: Listless
+  slug: listless
   via:
   - Mitchie Shue
 sources:

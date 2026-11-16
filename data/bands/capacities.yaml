@@ -226,6 +226,8 @@ members:
     slug: null
   - name: The Punch Line
     slug: null
+  - name: The Jonah Complex
+    slug: the-jonah-complex
 - name: Eric Mauro
   id: discogs:2860393
   status: current
@@ -239,7 +241,7 @@ members:
   - name: Burial Dance
     slug: burial-dance
   - name: The Saddest Landscape
-    slug: null
+    slug: the-saddest-landscape
   - name: mute.
     slug: null
   - name: Birth Screams
@@ -296,6 +298,14 @@ connected:
   slug: you-and-i
   via:
   - Tom Schlatter
+- name: The Jonah Complex
+  slug: the-jonah-complex
+  via:
+  - Rob Ross
+- name: The Saddest Landscape
+  slug: the-saddest-landscape
+  via:
+  - Eric Mauro
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Capacities

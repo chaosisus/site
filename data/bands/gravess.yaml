@@ -100,6 +100,8 @@ members:
   also:
   - name: Bloom Dream
     slug: bloom-dream
+  - name: iwan
+    slug: iwan
 - name: Emma Arevalo
   id: discogs:13119495
   status: current
@@ -143,6 +145,10 @@ connected:
   slug: fingerswoventogether
   via:
   - Amy Anez
+- name: iwan
+  slug: iwan
+  via:
+  - Franky Reyes
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Gravess

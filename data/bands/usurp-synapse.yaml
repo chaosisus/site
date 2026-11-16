@@ -530,7 +530,7 @@ members:
   - name: Rep Seki
     slug: null
   - name: The Drago Miette
-    slug: null
+    slug: the-drago-miette
   - name: Memory Map
     slug: null
   - name: Prayer Breakfast
@@ -596,7 +596,7 @@ members:
   - name: Addleds
     slug: null
   - name: (Nineteen) Nineteen
-    slug: null
+    slug: nineteen-nineteen
 - name: Jeremy King
   id: discogs:518140
   status: former
@@ -679,6 +679,14 @@ connected:
   slug: the-state-secedes
   via:
   - Antonio Leiriao
+- name: (Nineteen) Nineteen
+  slug: nineteen-nineteen
+  via:
+  - Tony Dryer
+- name: The Drago Miette
+  slug: the-drago-miette
+  via:
+  - Mike Dixon
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0655221a-d92f-4eee-a555-b36fab7c682c

@@ -80,7 +80,11 @@ releases:
     slug: null
 live: []
 members: []
-connected: []
+connected:
+- name: Words A Game
+  slug: words-a-game
+  via:
+  - Jayson Bautista
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Candyland+Carcrash

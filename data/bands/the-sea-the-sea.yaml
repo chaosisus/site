@@ -131,7 +131,15 @@ members:
   also:
   - name: Bev. Clone
     slug: bev-clone
-connected: []
+connected:
+- name: bev.clone
+  slug: bev-clone
+  via:
+  - Tom Jenkins
+- name: King Slender
+  slug: king-slender
+  via:
+  - Jeremy Gourneau
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1928569-The-Sea-The-Sea

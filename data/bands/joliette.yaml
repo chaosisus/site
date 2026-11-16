@@ -298,6 +298,8 @@ members:
   also:
   - name: Naïveté
     slug: naivete
+  - name: Acróbata
+    slug: acrobata
 - name: Juan Pablo Castillo
   id: null
   status: current
@@ -320,7 +322,9 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Tenemos Explosivos
+    slug: tenemos-explosivos
 connected:
 - name: Le·Mat
   slug: le-mat
@@ -338,6 +342,14 @@ connected:
   slug: te-lloraria-un-puto-rio
   via:
   - Azael Gonzalez
+- name: Acróbata
+  slug: acrobata
+  via:
+  - Fernando Obregón
+- name: Tenemos Explosivos
+  slug: tenemos-explosivos
+  via:
+  - Matías Acuña
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Joliette

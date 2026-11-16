@@ -121,7 +121,11 @@ releases:
   source: https://www.discogs.com/release/3486839-Dove-12-plus-Speak-For-Myself-Throw-Imagination-Into-The-Confusion
 live: []
 members: []
-connected: []
+connected:
+- name: Envy
+  slug: envy
+  via:
+  - Dairoku Seki
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2674540-Dove-12

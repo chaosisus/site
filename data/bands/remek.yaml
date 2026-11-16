@@ -236,7 +236,12 @@ members:
     slug: null
   - name: CEP
     slug: null
-connected: []
+connected:
+- name: Lakmé
+  slug: lakme
+  via:
+  - Honza
+  - Marek Zeman
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/902b62d5-2370-4da1-a245-74c1c252f20a

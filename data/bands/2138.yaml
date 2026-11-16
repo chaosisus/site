@@ -123,7 +123,29 @@ members:
     slug: null
   - name: Turbo Panda
     slug: null
-connected: []
+connected:
+- name: Amanda Woodward
+  slug: amanda-woodward
+  via:
+  - Antoine Goubard
+  - Gérome Desmaison
+  - Pierre Goubard
+- name: Aussitôt Mort
+  slug: aussitot-mort
+  via:
+  - Pierre Goubard
+- name: Carther Matha
+  slug: carther-matha
+  via:
+  - Gérome Desmaison
+- name: Peu Être
+  slug: peu-etre
+  via:
+  - Gérome Desmaison
+- name: Season
+  slug: season
+  via:
+  - Pierre Goubard
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/2138

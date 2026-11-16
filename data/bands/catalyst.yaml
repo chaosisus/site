@@ -237,7 +237,11 @@ live:
     type: youtube
     video: OyaOGwsAvPc
 members: []
-connected: []
+connected:
+- name: the Human Timebomb
+  slug: the-human-timebomb
+  via:
+  - Eric Smith
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/d7394672-b8a5-45a0-97ec-87af45f53a67

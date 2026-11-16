@@ -80,6 +80,8 @@ members:
   also:
   - name: Longmay
     slug: longmay
+  - name: Gossamer
+    slug: gossamer
 - name: Riley Pike
   id: null
   status: current
@@ -100,9 +102,16 @@ members:
   also:
   - name: Longmay
     slug: longmay
+  - name: Gossamer
+    slug: gossamer
 connected:
 - name: Longmay
   slug: longmay
+  via:
+  - Jack Heneghan
+  - Damon Dooley
+- name: Gossamer
+  slug: gossamer
   via:
   - Jack Heneghan
   - Damon Dooley

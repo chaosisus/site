@@ -109,7 +109,7 @@ members:
   - name: Burial Dance
     slug: burial-dance
   - name: The Saddest Landscape
-    slug: null
+    slug: the-saddest-landscape
   - name: mute.
     slug: null
   - name: Birth Screams
@@ -221,6 +221,10 @@ connected:
   slug: you-and-i
   via:
   - Tom Schlatter
+- name: The Saddest Landscape
+  slug: the-saddest-landscape
+  via:
+  - Eric Mauro
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/9a639827-804e-4b86-b706-4960893fcdef

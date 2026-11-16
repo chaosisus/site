@@ -57,7 +57,11 @@ releases:
   source: https://www.youtube.com/watch?v=3e9H_p7FplM
 live: []
 members: []
-connected: []
+connected:
+- name: Heroin
+  slug: heroin
+  via:
+  - Ron Johnson
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Second+Story+Window

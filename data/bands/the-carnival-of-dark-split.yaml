@@ -133,7 +133,7 @@ members:
   years: null
   also:
   - name: The Sun
-    slug: null
+    slug: the-sun
   - name: Cut Back
     slug: null
 connected:
@@ -141,6 +141,10 @@ connected:
   slug: bonescratch
   via:
   - Hiromichi Kanno
+- name: The Sun
+  slug: the-sun
+  via:
+  - Takahiro Gotoh
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Carnival+Of+Dark-Split

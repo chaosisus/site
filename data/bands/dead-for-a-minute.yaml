@@ -153,7 +153,7 @@ members:
   - name: Strong As Ten
     slug: null
   - name: Hyacinth
-    slug: null
+    slug: hyacinth
   - name: Meny Hellkin
     slug: null
   - name: The Sioux
@@ -173,7 +173,7 @@ members:
   - name: Strong As Ten
     slug: null
   - name: Hyacinth
-    slug: null
+    slug: hyacinth
   - name: Meny Hellkin
     slug: null
   - name: Laurent Boyau
@@ -192,7 +192,12 @@ members:
     slug: null
   - name: Loth
     slug: null
-connected: []
+connected:
+- name: Hyacinth
+  slug: hyacinth
+  via:
+  - Fabien Simon
+  - Florian Schall
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Dead+for+a+Minute

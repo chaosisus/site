@@ -81,7 +81,11 @@ members:
     slug: null
   - name: Bliss
     slug: null
-connected: []
+connected:
+- name: Noisy Sins of the Insect
+  slug: noisy-sins-of-the-insect
+  via:
+  - Ugur Yildirim
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Stevan+Flipovic

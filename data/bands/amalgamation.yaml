@@ -203,7 +203,7 @@ members:
   - name: Crispus Attucks
     slug: null
   - name: Tradition Dies Here
-    slug: null
+    slug: tradition-dies-here
   - name: Lotus Fucker
     slug: null
   - name: Sick Fix
@@ -297,7 +297,11 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: Tradition Dies Here
+  slug: tradition-dies-here
+  via:
+  - Pat Vogel
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/826776-Amalgamation

@@ -120,7 +120,11 @@ live:
     type: youtube
     video: _NwVuxs2CI8
 members: []
-connected: []
+connected:
+- name: Sans Visage
+  slug: sans-visage
+  via:
+  - Kou Nakagawa
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Soccer.

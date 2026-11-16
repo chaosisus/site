@@ -203,7 +203,7 @@ members:
   - name: Towers
     slug: null
   - name: D'amore
-    slug: null
+    slug: d-amore
   - name: Kick Rocks
     slug: null
   - name: A Million Fucking Towers
@@ -241,6 +241,10 @@ members:
 connected:
 - name: Recent Ancestors
   slug: recent-ancestors
+  via:
+  - Craig Woods
+- name: d'amore
+  slug: d-amore
   via:
   - Craig Woods
 sources:

@@ -214,7 +214,7 @@ members:
   - name: Altar Of Complaints
     slug: null
   - name: Sightblinder
-    slug: null
+    slug: sightblinder
 connected:
 - name: Cease Upon The Capitol
   slug: cease-upon-the-capitol
@@ -232,7 +232,10 @@ connected:
   slug: endamori
   via:
   - Sean Conley
-  - sean conley
+- name: Sightblinder
+  slug: sightblinder
+  via:
+  - Roy Batts
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Dolcim

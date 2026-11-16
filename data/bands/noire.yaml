@@ -88,7 +88,11 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Nosotros, La Miseria
+  slug: nosotros-la-miseria
+  via:
+  - Angelo Dunkel
 sources:
 - label: Bandcamp
   url: https://noirenoire.bandcamp.com

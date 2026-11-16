@@ -158,7 +158,15 @@ releases:
     slug: null
 live: []
 members: []
-connected: []
+connected:
+- name: Black Film Dance
+  slug: black-film-dance
+  via:
+  - Morikazu Higuchi
+- name: The Carnival Of Dark-Split
+  slug: the-carnival-of-dark-split
+  via:
+  - Takahiro Gotoh
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/4146937-The-Sun-15

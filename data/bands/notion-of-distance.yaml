@@ -110,6 +110,8 @@ members:
     slug: null
   - name: NY in 64
     slug: null
+  - name: Metastatic
+    slug: metastatic
 - name: Chris Woodford
   id: mb:6e51fea0-28c4-426c-9a1f-3c59302f657e
   status: current
@@ -197,6 +199,10 @@ connected:
   - Thomas Schlatter
 - name: You and I
   slug: you-and-i
+  via:
+  - Thomas Schlatter
+- name: Metastatic
+  slug: metastatic
   via:
   - Thomas Schlatter
 sources:

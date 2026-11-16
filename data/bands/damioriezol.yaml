@@ -94,6 +94,8 @@ members:
   also:
   - name: Nostra Monte
     slug: nostra-monte
+  - name: Orphan Donor
+    slug: orphan-donor
 - name: Joey Iacona
   id: null
   status: former
@@ -114,6 +116,11 @@ connected:
   slug: storm-the-bastille
   via:
   - Joey Iacona
+  - Joseph Eduardo Iacona
+- name: Orphan Donor
+  slug: orphan-donor
+  via:
+  - Chris Pandolfo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Damioriezol

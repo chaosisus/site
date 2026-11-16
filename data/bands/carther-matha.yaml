@@ -81,7 +81,7 @@ members:
   - name: Peu Être
     slug: peu-etre
   - name: '2138'
-    slug: null
+    slug: '2138'
   - name: Aguirre
     slug: null
   - name: Alcatraz
@@ -97,7 +97,7 @@ members:
   years: null
   also:
   - name: Rachel
-    slug: null
+    slug: rachel
 - name: Sébastien Janouin
   id: discogs:1699768
   status: current
@@ -121,7 +121,7 @@ members:
   years: null
   also:
   - name: Rachel
-    slug: null
+    slug: rachel
   - name: Albany Academy
     slug: null
 connected:
@@ -132,6 +132,15 @@ connected:
   - Sébastien Janouin
 - name: Amanda Woodward
   slug: amanda-woodward
+  via:
+  - Gérome Desmaison
+- name: Rachel
+  slug: rachel
+  via:
+  - Eric Surmont
+  - Antoine De Lassée
+- name: '2138'
+  slug: '2138'
   via:
   - Gérome Desmaison
 sources:

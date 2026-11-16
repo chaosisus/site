@@ -189,7 +189,7 @@ members:
   - name: Amon Duul III
     slug: null
   - name: Bluebird
-    slug: null
+    slug: bluebird
   - name: Impact Stain
     slug: null
 - name: Al Charity
@@ -266,7 +266,11 @@ members:
   also:
   - name: The Squints
     slug: null
-connected: []
+connected:
+- name: bluebird
+  slug: bluebird
+  via:
+  - Danny Costa
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2173716-Dawn-Treader

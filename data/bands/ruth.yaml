@@ -34,6 +34,7 @@ releases:
   type: split
   year: 2016
   with:
+  - '5000'
   - ilill
   - istilah
   cover:
@@ -49,6 +50,8 @@ releases:
       track: 1424321673
   source: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
   with_links:
+  - name: '5000'
+    slug: '5000'
   - name: ilill
     slug: ilill
   - name: istilah

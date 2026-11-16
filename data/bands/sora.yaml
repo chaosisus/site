@@ -149,7 +149,11 @@ releases:
   source: https://www.discogs.com/release/4488696-Sora-10-灯台の上で待つ
 live: []
 members: []
-connected: []
+connected:
+- name: Killie
+  slug: killie
+  via:
+  - Kenta Uchida
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2443270-Sora-10

@@ -222,8 +222,12 @@ members:
   years: null
   also:
   - name: Osceola
-    slug: null
-connected: []
+    slug: osceola
+connected:
+- name: Osceola
+  slug: osceola
+  via:
+  - Mike Young
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Tunes+for+Bears+to+Dance+To

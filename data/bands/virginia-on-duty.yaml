@@ -257,10 +257,18 @@ members:
   years: null
   also:
   - name: Dramacoma
-    slug: null
+    slug: dramacoma
   - name: Collusion
-    slug: null
-connected: []
+    slug: collusion
+connected:
+- name: Collusion
+  slug: collusion
+  via:
+  - Mohd Saffiuddin Bin Md Isa
+- name: Dramacoma
+  slug: dramacoma
+  via:
+  - Mohd Saffiuddin Bin Md Isa
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2564919-Virginia-On-Duty

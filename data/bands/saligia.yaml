@@ -125,7 +125,7 @@ members:
   - name: Resurrectionists
     slug: resurrectionists
   - name: Vorwärts Schöner Weltenkotzer
-    slug: null
+    slug: vorwarts-schoner-weltenkotzer
 connected:
 - name: Resurrectionists
   slug: resurrectionists
@@ -148,6 +148,10 @@ connected:
   slug: the-apoplexy-twist-orchestra
   via:
   - Lars Ulbrich
+- name: Vorwärts Schöner Weltenkotzer
+  slug: vorwarts-schoner-weltenkotzer
+  via:
+  - Nils Jasper
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2100395-Saligia

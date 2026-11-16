@@ -253,7 +253,7 @@ members:
   - name: Saviours
     slug: null
   - name: Bread and Circuits
-    slug: null
+    slug: bread-and-circuits
   - name: Seventeen Queen
     slug: null
   - name: Middle-Aged Queers
@@ -364,7 +364,7 @@ members:
   - name: Jenny Piccolo
     slug: null
   - name: Мятеж
-    slug: null
+    slug: myatezh
 - name: Paul Cameron
   id: discogs:3571945
   status: former
@@ -399,7 +399,7 @@ members:
   - name: Manumission
     slug: null
   - name: Bread and Circuits
-    slug: null
+    slug: bread-and-circuits
   - name: Baader Brains
     slug: null
   - name: ++++
@@ -451,6 +451,15 @@ connected:
   slug: swing-kids
   via:
   - Jose Palafox
+- name: Bread And Circuits
+  slug: bread-and-circuits
+  via:
+  - Mag Delana
+  - Jose Palafox
+- name: Мятеж
+  slug: myatezh
+  via:
+  - Chris Story
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3e1051e0-140c-40b1-b77e-c058a9c6aa57

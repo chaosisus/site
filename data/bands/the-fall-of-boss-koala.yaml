@@ -98,7 +98,7 @@ members:
   years: null
   also:
   - name: Archives
-    slug: null
+    slug: archives
   - name: Bonehouse
     slug: null
   - name: The Won Over
@@ -115,7 +115,11 @@ members:
   also:
   - name: The Won Over
     slug: null
-connected: []
+connected:
+- name: Archives
+  slug: archives
+  via:
+  - Owen McLaughlin
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Fall+of+Boss+Koala

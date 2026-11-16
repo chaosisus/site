@@ -172,7 +172,7 @@ members:
   years: null
   also:
   - name: Saqqara
-    slug: null
+    slug: saqqara
 - name: Adam Jones
   id: discogs:1551410
   status: current
@@ -181,7 +181,7 @@ members:
   years: null
   also:
   - name: Saqqara
-    slug: null
+    slug: saqqara
 - name: Tim Munce
   id: discogs:1564192
   status: current
@@ -219,7 +219,17 @@ members:
   also:
   - name: The Spirit Of Versailles
     slug: the-spirit-of-versailles
-connected: []
+connected:
+- name: SAQQARA
+  slug: saqqara
+  via:
+  - Matt Buol
+  - Adam Jones
+- name: The Spirit of Versailles
+  slug: the-spirit-of-versailles
+  via:
+  - Eric Evenson
+  - Matt McFarland
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1544912-Caligari-4

@@ -100,7 +100,11 @@ releases:
     slug: suis-la-lune
 live: []
 members: []
-connected: []
+connected:
+- name: Tunes for Bears to Dance To
+  slug: tunes-for-bears-to-dance-to
+  via:
+  - Mike Young
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Osceola

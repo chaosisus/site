@@ -42,7 +42,11 @@ releases:
   with_links: []
 live: []
 members: []
-connected: []
+connected:
+- name: Schematic of a Waking Life
+  slug: schematic-of-a-waking-life
+  via:
+  - Ross Menze
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/My+First+Step+Toward+Failure

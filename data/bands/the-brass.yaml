@@ -92,7 +92,9 @@ members:
   - vocals
   - guitar
   years: null
-  also: []
+  also:
+  - name: The Saddest Landscape
+    slug: the-saddest-landscape
 - name: Jon Ellis
   id: null
   status: current
@@ -116,7 +118,11 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: The Saddest Landscape
+  slug: the-saddest-landscape
+  via:
+  - Jason Rosenthal
 sources:
 - label: Bandcamp
   url: https://thebrass.bandcamp.com

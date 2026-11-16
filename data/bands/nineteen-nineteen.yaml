@@ -69,7 +69,7 @@ members:
   years: null
   also:
   - name: The Infinity Dive
-    slug: null
+    slug: the-infinity-dive
   - name: Song Of Zarathustra
     slug: song-of-zarathustra
   - name: The Khayembii Communiqué
@@ -118,7 +118,7 @@ members:
   years: null
   also:
   - name: The Infinity Dive
-    slug: null
+    slug: the-infinity-dive
   - name: mil mascaras
     slug: null
 - name: Seth Johnson
@@ -129,7 +129,7 @@ members:
   years: null
   also:
   - name: The Infinity Dive
-    slug: null
+    slug: the-infinity-dive
   - name: Samus Aran
     slug: null
   - name: The Book of Dead Names
@@ -143,7 +143,37 @@ members:
   also:
   - name: Line Dot Star
     slug: null
-connected: []
+connected:
+- name: The Infinity Dive
+  slug: the-infinity-dive
+  via:
+  - Mark Jorgensen
+  - Ian Casey
+  - Seth Johnson
+- name: Book of Dead Names
+  slug: book-of-dead-names
+  via:
+  - Seth Johnson
+- name: Makara
+  slug: makara
+  via:
+  - Kerry-Jo Pries
+- name: Song of Zarathustra
+  slug: song-of-zarathustra
+  via:
+  - Mark Jorgensen
+- name: The Khayembii Communiqué
+  slug: the-khayembii-communique
+  via:
+  - Mark Jorgensen
+- name: Usurp Synapse
+  slug: usurp-synapse
+  via:
+  - Tony Dryer
+- name: Welcome the Plague Year
+  slug: welcome-the-plague-year
+  via:
+  - Kerry-Jo Pries
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/3857788-Nineteen-Nineteen

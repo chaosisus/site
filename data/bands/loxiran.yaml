@@ -64,7 +64,7 @@ members:
   - name: Enfold
     slug: null
   - name: Chispa
-    slug: null
+    slug: chispa
   - name: Linsay
     slug: null
 - name: Dennis Becker
@@ -85,7 +85,7 @@ members:
   - name: Lebensreform
     slug: null
   - name: Chispa
-    slug: null
+    slug: chispa
 - name: Norman Kolodziej
   id: discogs:737177
   status: current
@@ -98,7 +98,7 @@ members:
   - name: Dos Stilettos
     slug: null
   - name: Chispa
-    slug: null
+    slug: chispa
   - name: Engrave
     slug: null
   - name: Mehrkorn 64
@@ -113,7 +113,7 @@ members:
   years: null
   also:
   - name: Chispa
-    slug: null
+    slug: chispa
   - name: Just Went Black
     slug: null
 - name: Tobias Wichura
@@ -123,7 +123,14 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Chispa
+  slug: chispa
+  via:
+  - Oliver Koch
+  - Dennis Becker
+  - Norman Kolodziej
+  - Thomas Troeger
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Loxiran

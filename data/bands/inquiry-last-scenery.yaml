@@ -83,7 +83,6 @@ releases:
       seconds: 35.81
     - title: Collapse - TERSANJUNG 13
       seconds: 34.59
-    source: editor
   source: https://www.discogs.com/release/11081923-Tersanjung13-Inquiry-Last-Scenery-Tersanjung13-Inquiry-Last-Scenery
   with_links:
   - name: Tersanjung13
@@ -168,12 +167,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://karatekidsrnhc.bandcamp.com/album/split-w-inquiry-last-scenery
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=sDGN1mYbRlE
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 839190605
-    source: editor
+      type: youtube
+      video: sDGN1mYbRlE
   source: https://www.discogs.com/release/5685484-Inquiry-Last-Scenery-Sete-Star-Sept-Inquiry-Last-Scenery-Sete-Star-Sept
   with_links:
   - name: Sete Star Sept

@@ -191,7 +191,7 @@ members:
   years: null
   also:
   - name: Bev. Clone
-    slug: null
+    slug: bev-clone
   - name: Bombs Lullabye
     slug: null
   - name: My Own Pine Box
@@ -205,7 +205,7 @@ members:
   years: null
   also:
   - name: Inso Grey
-    slug: null
+    slug: inso-grey
   - name: He Taught Me Lies
     slug: null
   - name: My Own Pine Box
@@ -227,7 +227,7 @@ members:
   years: null
   also:
   - name: Bev. Clone
-    slug: null
+    slug: bev-clone
   - name: Bombs Lullabye
     slug: null
   - name: My Own Pine Box
@@ -244,6 +244,10 @@ connected:
   slug: constatine-sankathi
   via:
   - Joe Mattson
+- name: Inso Grey
+  slug: inso-grey
+  via:
+  - Adam Kuthe
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Agna+Moraine%27s+Autobiography

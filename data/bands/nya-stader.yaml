@@ -65,11 +65,11 @@ members:
   - name: Lessener
     slug: lessener
   - name: The Saddest Landscape
-    slug: null
+    slug: the-saddest-landscape
   - name: Districts
     slug: null
   - name: Ken Burns
-    slug: null
+    slug: ken-burns
   - name: Caffeine Patch
     slug: null
 - name: Måns Järneström
@@ -121,6 +121,14 @@ connected:
   - Måns Järneström
 - name: Lessener
   slug: lessener
+  via:
+  - Mike Van Buren
+- name: Ken Burns
+  slug: ken-burns
+  via:
+  - Mike Van Buren
+- name: The Saddest Landscape
+  slug: the-saddest-landscape
   via:
   - Mike Van Buren
 sources:

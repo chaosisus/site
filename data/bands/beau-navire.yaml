@@ -120,11 +120,16 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://beaunavire.bandcamp.com/album/suffix-split-7
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=xA0HcvZB1Yw
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 3832191510
+      type: youtube
+      video: xA0HcvZB1Yw
+    tracks:
+    - title: Adobe Homes – I Don't Think I'm Glory Bound, Bound, Bound
+      start: 0
+    - title: Beau Navire – Eyelids
+      start: 88
   source: https://musicbrainz.org/release-group/6b337c24-c90a-4aa8-8be0-d11e22cb04c5
   with_links:
   - name: Adobe Homes

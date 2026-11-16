@@ -181,7 +181,7 @@ members:
   years: null
   also:
   - name: Black Film Dance
-    slug: null
+    slug: black-film-dance
   - name: Discotortion
     slug: null
 - name: Hiromichi Kanno
@@ -201,6 +201,10 @@ connected:
   slug: the-carnival-of-dark-split
   via:
   - Hiromichi Kanno
+- name: Black Film Dance
+  slug: black-film-dance
+  via:
+  - Satoshi Chikada
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Bonescratch

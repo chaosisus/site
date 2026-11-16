@@ -53,7 +53,11 @@ releases:
   source: https://www.youtube.com/watch?v=b9sWf4i1_BA
 live: []
 members: []
-connected: []
+connected:
+- name: Age Sixteen
+  slug: age-sixteen
+  via:
+  - Angel Marcloid
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Pansori

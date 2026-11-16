@@ -74,7 +74,7 @@ members:
   - name: What of Us
     slug: what-of-us
   - name: The Saddest Landscape
-    slug: null
+    slug: the-saddest-landscape
   - name: mute.
     slug: null
   - name: Birth Screams
@@ -125,6 +125,10 @@ connected:
   - Ross Hamilton
 - name: Capacities
   slug: capacities
+  via:
+  - Eric Mauro
+- name: The Saddest Landscape
+  slug: the-saddest-landscape
   via:
   - Eric Mauro
 sources:

@@ -198,7 +198,9 @@ members:
   - drums
   - vocals
   years: null
-  also: []
+  also:
+  - name: The Jonah Complex
+    slug: the-jonah-complex
 connected:
 - name: lorrrel
   slug: lorrrel
@@ -212,6 +214,10 @@ connected:
   slug: vacant-position
   via:
   - Sean Andrews
+- name: The Jonah Complex
+  slug: the-jonah-complex
+  via:
+  - Matt Roche
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/A+Days+Refrain

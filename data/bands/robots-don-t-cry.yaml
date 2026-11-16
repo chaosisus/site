@@ -129,7 +129,17 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Eyes Of Verotika
+  slug: eyes-of-verotika
+  via:
+  - Chris Kelley
+  - Scott Hillabrand
+- name: Living Conditions
+  slug: living-conditions
+  via:
+  - Eric Brouillette
+  - Scott Hillabrand
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/3464515-Robots-Dont-Cry

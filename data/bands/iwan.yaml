@@ -85,6 +85,8 @@ members:
   also:
   - name: Bloom Dream
     slug: bloom-dream
+  - name: Gravess
+    slug: gravess
 connected:
 - name: Bloom Dream
   slug: bloom-dream
@@ -98,6 +100,10 @@ connected:
   slug: ghola
   via:
   - Justin Orr
+- name: Gravess
+  slug: gravess
+  via:
+  - Franky Reyes
 sources:
 - label: Bandcamp
   url: https://iwan.bandcamp.com

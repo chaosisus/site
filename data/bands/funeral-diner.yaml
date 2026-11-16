@@ -42,7 +42,6 @@ releases:
   type: split
   year: 1999
   with:
-  - Nexus Six
   - Nexus 6
   cover:
     url: https://coverartarchive.org/release/e560f5f5-4c51-4f9a-a5a4-bf72b98c0734/20411406654-1200.jpg
@@ -77,8 +76,6 @@ releases:
       start: 2052
   source: https://musicbrainz.org/release-group/8b49e06a-469a-3b2e-a53f-5a698d4f419b
   with_links:
-  - name: Nexus Six
-    slug: null
   - name: Nexus 6
     slug: null
 - title: The World of the Forms
@@ -141,38 +138,6 @@ releases:
   with_links:
   - name: The Shivering
     slug: the-shivering
-- title: Split
-  type: split
-  year: 2002
-  with:
-  - Raein
-  - Zann
-  cover:
-    url: https://coverartarchive.org/release/80792d0c-b918-4338-9068-30b584039682/43255872787-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=a1OQyuxYj4Q
-    platform: youtube
-    embed:
-      type: youtube
-      video: a1OQyuxYj4Q
-    tracks:
-    - title: Raein – This Life My Cage
-      start: 0
-      side: A
-    - title: Raein – On Air
-      start: 139
-      side: A
-    - title: Funeral Diner – Welcome To My Book Collection
-      start: 339
-      side: B
-  source: https://musicbrainz.org/release-group/ba23873e-65b0-4bd3-ae71-93bbc777286e
-  with_links:
-  - name: Raein
-    slug: raein
-  - name: Zann
-    slug: zann
 - title: Difference of Potential
   type: lp
   year: 2002
@@ -206,6 +171,20 @@ releases:
       start: 1754
   source: https://musicbrainz.org/release-group/4bf2ab1e-2ce2-3d5a-8c17-72374261d575
   with_links: []
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Zann
+  cover:
+    url: https://i.discogs.com/COiaQcxamzGXMamkj3bY5OlWKWocwUPtk9e8mc0YjdU/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTU0/MjQtMTY5NzA5NDgy/NC0yNzk1LmpwZWc.jpeg
+    width: 592
+    height: 600
+  listen: null
+  source: https://www.discogs.com/master/537519-Zann-Funeral-Diner-A-Split-Seven-Inch
+  with_links:
+  - name: Zann
+    slug: zann
 - title: The Wicked
   type: ep
   year: 2002
@@ -231,44 +210,6 @@ releases:
       seconds: 191
   source: https://musicbrainz.org/release-group/f616561f-fe4b-3bad-836c-fb43534a3fae
   with_links: []
-- title: Split
-  type: split
-  year: 2003
-  with:
-  - Zann
-  cover:
-    url: https://i.discogs.com/COiaQcxamzGXMamkj3bY5OlWKWocwUPtk9e8mc0YjdU/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTU0/MjQtMTY5NzA5NDgy/NC0yNzk1LmpwZWc.jpeg
-    width: 592
-    height: 600
-  listen:
-    url: https://www.youtube.com/watch?v=vc1BrfQKlXc
-    platform: youtube
-    embed:
-      type: youtube
-      video: vc1BrfQKlXc
-  source: https://www.discogs.com/master/537519-Zann-Funeral-Diner-A-Split-Seven-Inch
-  with_links:
-  - name: Zann
-    slug: zann
-- title: Split
-  type: split
-  year: 2003
-  with:
-  - Dead City
-  cover:
-    url: https://coverartarchive.org/release/e253a746-a828-4d3a-b7c2-c3e616577dcf/41925083384-1200.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=PIkp_OaucB0
-    platform: youtube
-    embed:
-      type: youtube
-      video: PIkp_OaucB0
-  source: https://musicbrainz.org/release-group/407f12e6-993b-4d8c-be89-fd3435211bb3
-  with_links:
-  - name: Dead City
-    slug: null
 - title: Music Inspired By Rites Of Spring Part One
   type: split
   year: 2003
@@ -290,6 +231,54 @@ releases:
     slug: the-saddest-landscape
 - title: Split
   type: split
+  year: 2003
+  with:
+  - Dead City
+  cover:
+    url: https://coverartarchive.org/release/e253a746-a828-4d3a-b7c2-c3e616577dcf/41925083384-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=PIkp_OaucB0
+    platform: youtube
+    embed:
+      type: youtube
+      video: PIkp_OaucB0
+  source: https://musicbrainz.org/release-group/407f12e6-993b-4d8c-be89-fd3435211bb3
+  with_links:
+  - name: Dead City
+    slug: null
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Raein
+  cover:
+    url: https://coverartarchive.org/release/32eada85-a5fd-4a99-8567-29e5ebd5a942/41925335235-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=a1OQyuxYj4Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: a1OQyuxYj4Q
+    tracks:
+    - title: Raein – This Life My Cage
+      start: 0
+      side: A
+    - title: Raein – On Air
+      start: 139
+      side: A
+    - title: Funeral Diner – Welcome To My Book Collection
+      start: 339
+      side: B
+  source: https://musicbrainz.org/release-group/ba23873e-65b0-4bd3-ae71-93bbc777286e
+  with_links:
+  - name: Raein
+    slug: raein
+- title: Split
+  type: split
   year: 2004
   with:
   - Evylock
@@ -297,23 +286,7 @@ releases:
     url: https://coverartarchive.org/release/7aa1822c-4f7a-4794-9146-e00b128b65ce/43570059946-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch_videos?video_ids=HKIMXagzsAE,EMZQ3Puetfs,jZA6NjyyYHc
-    platform: youtube
-    embed:
-      type: youtube
-      video: HKIMXagzsAE
-      videos:
-      - HKIMXagzsAE
-      - EMZQ3Puetfs
-      - jZA6NjyyYHc
-    tracks:
-    - title: Evylock - The Photograph of the Earth As Seen From The Cosmos [Evylock/Funeral Diner split, 2004]
-      seconds: 242
-    - title: A True Triumph of Man vs. Machine
-      seconds: 412
-    - title: A True Triumph Of Man Vs. Machine
-      seconds: 413
+  listen: null
   source: https://www.discogs.com/master/353584-Evylock-Funeral-Diner-I-Just-Want-To-Feel-This-Way-Forever
   with_links:
   - name: Evylock
@@ -426,6 +399,23 @@ releases:
       start: 378
   source: https://musicbrainz.org/release-group/e697d3aa-91d0-4a66-bb96-3827d4b20e2e
   with_links: []
+- title: doors open
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3630388962_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vendetta-records.bandcamp.com/album/doors-open
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2266119582
+      track: 1289890093
+  source: https://vendetta-records.bandcamp.com/album/doors-open
+  with_links: []
 - title: Split
   type: split
   year: 2007
@@ -452,23 +442,6 @@ releases:
   with_links:
   - name: Ampere
     slug: ampere
-- title: doors open
-  type: ep
-  year: 2007
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a3630388962_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://vendetta-records.bandcamp.com/album/doors-open
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 2266119582
-      track: 1289890093
-  source: https://vendetta-records.bandcamp.com/album/doors-open
-  with_links: []
 live:
 - title: '[hate5six] Funeral Diner - April 18, 2005'
   url: https://www.youtube.com/watch?v=qJLgHy4ZLxc

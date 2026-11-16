@@ -79,6 +79,10 @@ members:
     slug: majorel
   - name: Our Future Is An Absolute Shadow
     slug: our-future-is-an-absolute-shadow
+  - name: Sightblinder
+    slug: sightblinder
+  - name: Karoshi
+    slug: karoshi
 - name: Lucio Oquendo
   id: null
   status: current
@@ -125,6 +129,14 @@ connected:
   - Jesse Mowery
 - name: Our Future Is An Absolute Shadow
   slug: our-future-is-an-absolute-shadow
+  via:
+  - Jesse Mowery
+- name: Karoshi
+  slug: karoshi
+  via:
+  - Jesse Mowery
+- name: Sightblinder
+  slug: sightblinder
   via:
   - Jesse Mowery
 sources:

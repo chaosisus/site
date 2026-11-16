@@ -67,6 +67,8 @@ members:
   also:
   - name: Examination Of The...
     slug: examination-of-the
+  - name: The Spirit of Versailles
+    slug: the-spirit-of-versailles
 - name: Matt Buol
   id: discogs:1551408
   status: current
@@ -86,7 +88,20 @@ members:
   also:
   - name: Caligari
     slug: caligari
-connected: []
+connected:
+- name: CALIGARI
+  slug: caligari
+  via:
+  - Matt Buol
+  - Adam Jones
+- name: Examination of the...
+  slug: examination-of-the
+  via:
+  - Tim Jewell
+- name: The Spirit of Versailles
+  slug: the-spirit-of-versailles
+  via:
+  - Tim Jewell
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1551409-Saqqara

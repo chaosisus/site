@@ -106,7 +106,13 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Age Sixteen
+    slug: age-sixteen
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Ostraca
+    slug: ostraca
 - name: Erich
   id: null
   status: former
@@ -127,29 +133,37 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: .gif from god
+    slug: gif-from-god
+  - name: 60659-c
+    slug: 60659-c
+  - name: Caust
+    slug: caust
 connected:
 - name: .gif from god
   slug: gif-from-god
   via:
-  - John Crogan
-  - Chris Morgan
+  - John
+  - Chris
 - name: 60659-c
   slug: 60659-c
   via:
+  - Chris
   - Christopher Morgan
 - name: Age Sixteen
   slug: age-sixteen
   via:
-  - John Crogan
+  - John
 - name: Caust
   slug: caust
   via:
+  - Chris
   - Christopher Morgan
 - name: Ostraca
   slug: ostraca
   via:
-  - John Crogan
+  - John
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Kaoru+Nagisa

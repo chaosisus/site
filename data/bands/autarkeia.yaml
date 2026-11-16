@@ -51,7 +51,6 @@ releases:
     embed:
       type: bandcamp
       album: 1799101146
-    source: editor
   source: https://www.discogs.com/master/696382-Autarkeia-Autarkeia
   with_links: []
 - title: Split
@@ -83,11 +82,11 @@ releases:
     width: 350
     height: 350
   listen:
-    url: https://ifbrecords.bandcamp.com/album/split-7
+    url: https://city17records.bandcamp.com/album/autarkeia-me-and-goliath-split-12
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3938925791
+      album: 1220370090
   source: https://www.discogs.com/release/6057729-Autarkeia-Me-And-Goliath-Autarkeia-Me-And-Goliath
   with_links:
   - name: Me And Goliath

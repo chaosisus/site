@@ -265,7 +265,7 @@ members:
   - name: Samarra
     slug: samarra
   - name: Listless
-    slug: null
+    slug: listless
 connected:
 - name: Caust
   slug: caust
@@ -300,6 +300,10 @@ connected:
   - Mitchie Shue
 - name: Truman
   slug: truman
+  via:
+  - Mitchie Shue
+- name: Listless
+  slug: listless
   via:
   - Mitchie Shue
 sources:

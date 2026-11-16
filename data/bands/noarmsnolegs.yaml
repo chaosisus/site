@@ -50,7 +50,11 @@ releases:
   source: https://www.youtube.com/watch?v=h5ckXJu4HWg
 live: []
 members: []
-connected: []
+connected:
+- name: They Found My Naked Corpse Face Down in the Snow
+  slug: they-found-my-naked-corpse-face-down-in-the-snow
+  via:
+  - Gerald Lewis
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Noarmsnolegs

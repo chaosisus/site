@@ -44,7 +44,11 @@ releases:
   source: https://abrilabrilabril.bandcamp.com/album/abril
 live: []
 members: []
-connected: []
+connected:
+- name: Asamblea Internacional del Fuego
+  slug: asamblea-internacional-del-fuego
+  via:
+  - Gabriel Oporto
 sources:
 - label: Bandcamp
   url: https://abrilabrilabril.bandcamp.com

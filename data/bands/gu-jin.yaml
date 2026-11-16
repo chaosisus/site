@@ -79,7 +79,11 @@ members:
   also:
   - name: moreru
     slug: moreru
-connected: []
+connected:
+- name: Moreru
+  slug: moreru
+  via:
+  - コジマアツヲ
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/%E5%81%B6%E4%BA%BA

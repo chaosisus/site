@@ -72,7 +72,11 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: Clean
+    slug: clean
+  - name: Amok
+    slug: amok
 - name: Krešo Žerjav
   id: null
   status: current
@@ -80,15 +84,29 @@ members:
   - bass
   - vocals
   years: null
-  also: []
+  also:
+  - name: Clean
+    slug: clean
 - name: Neven Kamenski
   id: null
   status: current
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: Clean
+    slug: clean
+connected:
+- name: Clean
+  slug: clean
+  via:
+  - Ivan Jakić
+  - Neven Kamenski
+  - Krešo Žerjav
+- name: Amok
+  slug: amok
+  via:
+  - Ivan Jakić
 sources:
 - label: Bandcamp
   url: https://nikad.bandcamp.com

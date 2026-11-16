@@ -63,7 +63,11 @@ members:
   also:
   - name: Enoch Ardon
     slug: enoch-ardon
-connected: []
+connected:
+- name: Enoch Ardon
+  slug: enoch-ardon
+  via:
+  - Miguel Ángel Garzo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/anevilforeachman

@@ -87,7 +87,21 @@ releases:
   source: https://www.youtube.com/watch?v=fSbkxuWCvko
 live: []
 members: []
-connected: []
+connected:
+- name: Jasemine
+  slug: jasemine
+  via:
+  - Christophe Mora
+  - Thomas Guillanton
+  - Jérome Bessout
+- name: L'Invention de Morel
+  slug: l-invention-de-morel
+  via:
+  - Thomas Guillanton
+- name: Undone
+  slug: undone
+  via:
+  - Christophe Mora
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/313199-Finger-Print

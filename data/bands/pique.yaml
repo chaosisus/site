@@ -60,10 +60,8 @@ releases:
   year: 2019
   with:
   - Au bout de mes lèvres
-  - a paramount
-  - a love supreme
+  - a paramount, a love supreme
   - wild heart
-  - APALS
   cover:
     url: https://f4.bcbits.com/img/a1949119098_10.jpg
     width: 1200
@@ -79,14 +77,10 @@ releases:
   with_links:
   - name: Au bout de mes lèvres
     slug: au-bout-de-mes-levres
-  - name: a paramount
-    slug: null
-  - name: a love supreme
-    slug: null
+  - name: a paramount, a love supreme
+    slug: a-paramount-a-love-supreme
   - name: wild heart
     slug: wild-heart
-  - name: APALS
-    slug: null
 - title: Split
   type: split
   year: 2019

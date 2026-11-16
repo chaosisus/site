@@ -118,14 +118,18 @@ members:
   years: null
   also:
   - name: Lautrec
-    slug: null
+    slug: lautrec
   - name: Coping
     slug: null
   - name: Torture Love
     slug: null
   - name: Ambulance! Ambulance!
     slug: null
-connected: []
+connected:
+- name: Lautrec
+  slug: lautrec
+  via:
+  - Mac Haertl
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/FICTION+LIKE+NON-FICTION

@@ -177,7 +177,17 @@ members:
     slug: null
   - name: Our Future Is An Absolute Shadow
     slug: our-future-is-an-absolute-shadow
-connected: []
+connected:
+- name: Niboowin
+  slug: niboowin
+  via:
+  - Mikey Baugher
+  - Nick Magnell
+  - Jimmy Stellwagon
+- name: Our Future Is An Absolute Shadow
+  slug: our-future-is-an-absolute-shadow
+  via:
+  - Adrian Lee Manges
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/83a0a1ab-6e01-4456-add3-aaecd3d58298

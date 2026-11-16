@@ -55,7 +55,11 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Big Water
+  slug: big-water
+  via:
+  - Stephen Pellerito
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Bad+Dinner

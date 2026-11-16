@@ -115,7 +115,25 @@ releases:
   source: https://www.youtube.com/watch?v=VLDg2DWIf1Q
 live: []
 members: []
-connected: []
+connected:
+- name: (Nineteen) Nineteen
+  slug: nineteen-nineteen
+  via:
+  - Mark Jorgensen
+  - Ian Casey
+  - Seth Johnson
+- name: Book of Dead Names
+  slug: book-of-dead-names
+  via:
+  - Andy Richardson
+- name: Song of Zarathustra
+  slug: song-of-zarathustra
+  via:
+  - Mark Jorgensen
+- name: The Khayembii Communiqué
+  slug: the-khayembii-communique
+  via:
+  - Mark Jorgensen
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Infinity+Dive

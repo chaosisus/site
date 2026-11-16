@@ -148,7 +148,7 @@ members:
   - name: NEW RUINS
     slug: new-ruins
   - name: Grief
-    slug: null
+    slug: grief
   - name: Glint
     slug: null
   - name: One Track Mind
@@ -186,7 +186,6 @@ connected:
   slug: bluebird
   via:
   - Dylan Chew
-  - dylan chew
 - name: heiße
   slug: heisse
   via:
@@ -203,6 +202,10 @@ connected:
   slug: pilot-episode
   via:
   - Dylan Chew
+- name: Grief
+  slug: grief
+  via:
+  - Alex Moore
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8c14d1f9-f196-43d3-9276-214874ee8a27

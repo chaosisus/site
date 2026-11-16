@@ -112,7 +112,11 @@ members:
     slug: null
   - name: Yessirs
     slug: null
-connected: []
+connected:
+- name: .HORSE FUNERAL.
+  slug: horse-funeral
+  via:
+  - Natalie Wright
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/NeoFyte

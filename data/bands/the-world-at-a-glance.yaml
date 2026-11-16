@@ -269,7 +269,12 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Diploid
+  slug: diploid
+  via:
+  - Scott McLatchie
+  - Reece Prain
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+World+At+A+Glance

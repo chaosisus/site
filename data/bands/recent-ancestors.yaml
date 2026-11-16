@@ -59,7 +59,7 @@ members:
   - name: Towers
     slug: null
   - name: D'amore
-    slug: null
+    slug: d-amore
   - name: Kick Rocks
     slug: null
   - name: A Million Fucking Towers
@@ -81,6 +81,10 @@ members:
 connected:
 - name: Fall On Deaf Years
   slug: fall-on-deaf-years
+  via:
+  - Craig Woods
+- name: d'amore
+  slug: d-amore
   via:
   - Craig Woods
 sources:

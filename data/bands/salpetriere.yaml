@@ -65,7 +65,12 @@ releases:
   source: https://www.youtube.com/watch?v=6r1Cnv4UEII
 live: []
 members: []
-connected: []
+connected:
+- name: Marschak
+  slug: marschak
+  via:
+  - Timur Enaliev
+  - Даша
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Salpetriere

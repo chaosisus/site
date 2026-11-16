@@ -91,6 +91,8 @@ members:
     slug: frail-hands
   - name: heiße
     slug: heisse
+  - name: Grief
+    slug: grief
 - name: Nick Jones
   id: null
   status: current
@@ -129,6 +131,10 @@ connected:
   - Alex Moore
 - name: heiße
   slug: heisse
+  via:
+  - Alex Moore
+- name: Grief
+  slug: grief
   via:
   - Alex Moore
 sources:

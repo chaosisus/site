@@ -164,7 +164,11 @@ members:
     slug: null
   - name: Espirit De L'Esclier
     slug: null
-connected: []
+connected:
+- name: d'amore
+  slug: d-amore
+  via:
+  - Matt Gibbs
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/7239911-Within-Arms-Reach

@@ -107,7 +107,7 @@ members:
   - name: Operation Latte Thunder
     slug: null
   - name: El-Ahrairah
-    slug: null
+    slug: el-ahrairah
 - name: Jeff Grant
   id: discogs:2910852
   status: current
@@ -119,7 +119,7 @@ members:
   - name: Pink Razors
     slug: null
   - name: Flashbulb Memory
-    slug: null
+    slug: flashbulb-memory
   - name: Food
     slug: null
   - name: Target For Aggression
@@ -137,12 +137,21 @@ members:
   years: null
   also:
   - name: El-Ahrairah
-    slug: null
+    slug: el-ahrairah
 connected:
 - name: City of Caterpillar
   slug: city-of-caterpillar
   via:
   - Adam Juresko
+- name: El-Ahrairah
+  slug: el-ahrairah
+  via:
+  - Brendan Trache
+  - Tyler Dunaway
+- name: Flashbulb Memory
+  slug: flashbulb-memory
+  via:
+  - Jeff Grant
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Stop+It!!

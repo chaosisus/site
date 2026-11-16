@@ -104,8 +104,14 @@ members:
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: The Jhai Alai
+    slug: the-jhai-alai
+connected:
+- name: The Jhai Alai
+  slug: the-jhai-alai
+  via:
+  - Ronny
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Kindread

@@ -121,7 +121,7 @@ members:
   - name: Panthers
     slug: null
   - name: All I Ask
-    slug: null
+    slug: all-i-ask
   - name: Low Estate
     slug: null
 - name: Jayson Green
@@ -140,7 +140,7 @@ members:
   - name: Cheeseburger
     slug: null
   - name: All I Ask
-    slug: null
+    slug: all-i-ask
 - name: Andy Skelly
   id: discogs:1332032
   status: current
@@ -193,6 +193,11 @@ connected:
   slug: wolves
   via:
   - Andy Skelly
+- name: All I Ask
+  slug: all-i-ask
+  via:
+  - Geoff Garlock
+  - Jayson Green
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Ritual+Mess

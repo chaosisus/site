@@ -82,7 +82,19 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: letterstoyou
+  slug: letterstoyou
+  via:
+  - Damián Antón Ojeda
+- name: Life
+  slug: life
+  via:
+  - Damian Ojeda
+- name: youreyesinmine
+  slug: youreyesinmine
+  via:
+  - Damian Ojeda
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/rpg%2797

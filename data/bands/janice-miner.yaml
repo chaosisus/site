@@ -55,7 +55,7 @@ members:
   - name: Vivre sa vie
     slug: vivre-sa-vie
   - name: To Languish
-    slug: null
+    slug: to-languish
 - name: Jacob Osborn
   id: null
   status: current
@@ -66,7 +66,16 @@ members:
   also:
   - name: Vivre sa vie
     slug: vivre-sa-vie
-connected: []
+connected:
+- name: Vivre Sa Vie
+  slug: vivre-sa-vie
+  via:
+  - Tobias Backman
+  - Jacob Osborn
+- name: To Languish
+  slug: to-languish
+  via:
+  - Tobias Backman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Janice_Miner

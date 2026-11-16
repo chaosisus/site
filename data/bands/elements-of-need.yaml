@@ -172,7 +172,7 @@ members:
   - name: Pusswhip Banggang
     slug: null
   - name: The Gangplansisteele Quartet
-    slug: null
+    slug: the-gangplansisteele-quartet
 - name: Dave Moylan
   id: discogs:1167527
   status: current
@@ -182,7 +182,7 @@ members:
   - name: North
     slug: null
   - name: The Gangplansisteele Quartet
-    slug: null
+    slug: the-gangplansisteele-quartet
 - name: Fred Coldwell
   id: discogs:2828423
   status: current
@@ -200,7 +200,7 @@ members:
   years: null
   also:
   - name: The Gangplansisteele Quartet
-    slug: null
+    slug: the-gangplansisteele-quartet
 - name: Paul Havelin
   id: discogs:15864926
   status: current
@@ -209,7 +209,13 @@ members:
   also:
   - name: Introspect
     slug: null
-connected: []
+connected:
+- name: The Gangplansisteele Quartet
+  slug: the-gangplansisteele-quartet
+  via:
+  - Eric Wareheim
+  - Dave Moylan
+  - Jessica Wareheim
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Elements+of+Need

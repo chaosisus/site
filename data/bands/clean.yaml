@@ -99,7 +99,7 @@ members:
   - name: Nikad
     slug: nikad
   - name: Amok
-    slug: null
+    slug: amok
   - name: Senata Fox
     slug: null
   - name: Ponor
@@ -151,6 +151,10 @@ connected:
   - Ivan Jakić
   - Neven Kamenski
   - Krešo Žerjav
+- name: Amok
+  slug: amok
+  via:
+  - Ivan Jakić
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2323913-Clean-8

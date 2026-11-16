@@ -321,7 +321,7 @@ members:
   years: null
   also:
   - name: Caligari
-    slug: null
+    slug: caligari
 - name: B.J. Anderson
   id: discogs:1544891
   status: current
@@ -339,7 +339,7 @@ members:
   - name: Examination of the...
     slug: examination-of-the
   - name: Saqqara
-    slug: null
+    slug: saqqara
 - name: John Thies
   id: discogs:1551411
   status: current
@@ -378,7 +378,7 @@ members:
   years: null
   also:
   - name: Caligari
-    slug: null
+    slug: caligari
 connected:
 - name: Examination of the...
   slug: examination-of-the
@@ -393,6 +393,15 @@ connected:
   slug: in-loving-memory
   via:
   - T.G. Olson
+- name: CALIGARI
+  slug: caligari
+  via:
+  - Eric Evenson
+  - Matt McFarland
+- name: SAQQARA
+  slug: saqqara
+  via:
+  - Tim Jewell
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/2a54302e-89e5-4046-9453-eb911661c55e

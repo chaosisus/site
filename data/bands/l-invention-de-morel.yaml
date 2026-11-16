@@ -72,7 +72,7 @@ members:
   - name: Knut
     slug: null
   - name: Finger Print
-    slug: null
+    slug: finger-print
   - name: Ananda
     slug: null
   - name: Jasemine
@@ -107,7 +107,15 @@ members:
   also:
   - name: Carmina
     slug: null
-connected: []
+connected:
+- name: Finger Print
+  slug: finger-print
+  via:
+  - Thomas Guillanton
+- name: Jasemine
+  slug: jasemine
+  via:
+  - Thomas Guillanton
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/l%27invention+de+morel

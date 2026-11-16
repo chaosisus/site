@@ -378,11 +378,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://envy.bandcamp.com/album/split-thursday-envy
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=1nMTduEjtjU
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 3427178845
+      type: youtube
+      video: 1nMTduEjtjU
   source: https://musicbrainz.org/release-group/285cb8d4-2939-4aa0-8466-12ca9c9e5746
   with_links:
   - name: Jesu
@@ -449,20 +449,7 @@ releases:
     url: https://i.discogs.com/_zV8j-vU634UCSzy0dX07enVjcDyyIjItDRSbu984Fo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTIy/NTU2LTE1NzY5MjE4/MDEtMTM4Mi5qcGVn.jpeg
     width: 600
     height: 600
-  listen:
-    url: https://www.youtube.com/watch_videos?video_ids=aahn28pkLwk,p6uY5xG9nng
-    platform: youtube
-    embed:
-      type: youtube
-      video: aahn28pkLwk
-      videos:
-      - aahn28pkLwk
-      - p6uY5xG9nng
-    tracks:
-    - title: '"A step in the morning glow" Official MV'
-      seconds: 433
-    - title: envy “ A faint new world” Official Music Video
-      seconds: 325
+  listen: null
   source: https://musicbrainz.org/release-group/aec5abf1-ab31-4798-a0d1-fd79431e5590
   with_links: []
 - title: The Fallen Crimson
@@ -672,7 +659,7 @@ members:
   - name: Smelling Cunts
     slug: null
   - name: Dove
-    slug: null
+    slug: dove
   - name: Speak For Myself
     slug: null
   - name: Storm Of Void
@@ -694,6 +681,10 @@ connected:
   slug: this-time-we-will-not-promise-and-forgive
   via:
   - Tsuyoshi Yoshitake
+- name: Dove
+  slug: dove
+  via:
+  - Dairoku Seki
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8c4519da-59e7-44b5-868d-350dffb30b51

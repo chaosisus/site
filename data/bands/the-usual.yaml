@@ -114,13 +114,15 @@ members:
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Eyelet
+    slug: eyelet
 connected:
 - name: Eyelet
   slug: eyelet
   via:
   - Matt Redenbo
-  - Tony Ivosevich
+  - Tony
   - Guyton Cade
 sources:
 - label: Last.fm

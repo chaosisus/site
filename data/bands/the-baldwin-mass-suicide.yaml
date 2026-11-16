@@ -82,7 +82,15 @@ members:
     slug: null
   - name: Singaia
     slug: singaia
-connected: []
+connected:
+- name: Cease Upon The Capitol
+  slug: cease-upon-the-capitol
+  via:
+  - Ryan Lewis
+- name: Singaia
+  slug: singaia
+  via:
+  - Ryan Lewis
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/the+baldwin+mass+suicide

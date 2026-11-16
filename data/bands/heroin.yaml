@@ -175,7 +175,7 @@ members:
   years: null
   also:
   - name: Second Story Window
-    slug: null
+    slug: second-story-window
 - name: Aaron Montaigne
   id: discogs:544693
   status: former
@@ -206,6 +206,10 @@ connected:
   slug: clikatat-ikatowi
   via:
   - Scott Bartoloni
+- name: Second Story Window
+  slug: second-story-window
+  via:
+  - Ron Johnson
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/b0731d32-dbee-43fe-93df-5c9cef923eb4

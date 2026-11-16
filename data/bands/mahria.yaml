@@ -211,7 +211,11 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Watcher
+    slug: watcher
+  - name: Rayleigh
+    slug: rayleigh
 - name: DURELL SMITH
   id: null
   status: current
@@ -272,13 +276,16 @@ connected:
   slug: rayleigh
   via:
   - MICHAEL WAGNER
+  - PAUL M
   - Paul Maas
-  - Michael Wagner
 - name: Obroa-Skai
   slug: obroa-skai
   via:
   - DURELL SMITH
-  - Durell Smith
+- name: Watcher
+  slug: watcher
+  via:
+  - PAUL M
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Mahria

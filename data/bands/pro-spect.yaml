@@ -127,6 +127,9 @@ connected:
   - Дмитрий Тащилин
   - Александр Вершинин
   - Михаил Сердюков
+  - Руслан Гончаренко
+  - Михаил Карякин
+  - Дмитрий Глухов
 - name: Every Time She Lied
   slug: every-time-she-lied
   via:
@@ -145,6 +148,10 @@ connected:
   - Вадим Брайдов
   - Дмитрий Тащилин
   - Александр Вершинин
+- name: Gendarme
+  slug: gendarme
+  via:
+  - Евгений Овчаренко
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/38edd72b-5029-4bb0-a0ef-4d00e7b48c6d

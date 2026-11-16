@@ -189,7 +189,7 @@ members:
   - name: Nuvolascura
     slug: nuvolascura
   - name: Vril
-    slug: null
+    slug: vril
 connected:
 - name: Elle
   slug: elle
@@ -219,6 +219,10 @@ connected:
   slug: tower-of-silence
   via:
   - Alex Bigman
+- name: Vril
+  slug: vril
+  via:
+  - Taylor Jewell
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Ghost+Spirit

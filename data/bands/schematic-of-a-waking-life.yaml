@@ -221,7 +221,11 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: My First Step Toward Failure
+  slug: my-first-step-toward-failure
+  via:
+  - Ross Menze
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Schematic+of+a+Waking+Life

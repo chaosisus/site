@@ -103,7 +103,7 @@ members:
   - name: Woven Bones
     slug: null
   - name: Father Figure
-    slug: null
+    slug: father-figure
 - name: David Turbeville
   id: discogs:5467322
   status: current
@@ -154,7 +154,11 @@ members:
     slug: null
   - name: Distance Management
     slug: null
-connected: []
+connected:
+- name: Father Figure
+  slug: father-figure
+  via:
+  - Curtis Brown
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Cowboys+Became+Folk+Heroes

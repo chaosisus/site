@@ -264,7 +264,7 @@ members:
   - name: Bambule
     slug: null
   - name: Mononoke
-    slug: null
+    slug: mononoke
 - name: Björn Rave
   id: discogs:1649108
   status: current
@@ -345,6 +345,10 @@ connected:
   slug: singaia
   via:
   - Lars Ulbrich
+- name: Mononoke
+  slug: mononoke
+  via:
+  - Fabian Frense
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Apoplexy+Twist+Orchestra

@@ -147,7 +147,9 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
 connected:
 - name: Summons To Yomi
   slug: summons-to-yomi

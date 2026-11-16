@@ -83,7 +83,11 @@ members:
   - name: Dance And Destroy
     slug: null
   - name: Deracine
-    slug: null
+    slug: deracine
+  - name: All These Fucking Eyes
+    slug: all-these-fucking-eyes
+  - name: Static Intervals
+    slug: static-intervals
 - name: Alex Eaton
   id: discogs:6930492
   status: current
@@ -139,6 +143,14 @@ connected:
   - Shawn Michael Decker
 - name: The Longer We Stray From The Light
   slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Michael Decker
+- name: All These Fucking Eyes
+  slug: all-these-fucking-eyes
+  via:
+  - Shawn Michael Decker
+- name: Static Intervals
+  slug: static-intervals
   via:
   - Shawn Michael Decker
 sources:

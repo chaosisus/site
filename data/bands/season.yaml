@@ -119,7 +119,7 @@ members:
   - name: Amanda Woodward
     slug: amanda-woodward
   - name: '2138'
-    slug: null
+    slug: '2138'
   - name: End It
     slug: null
   - name: Cemented Minds
@@ -139,7 +139,6 @@ connected:
 - name: Soar
   slug: soar
   via:
-  - sandro cargnelli
   - Sandro Cargnelli
 - name: Amanda Woodward
   slug: amanda-woodward
@@ -147,6 +146,10 @@ connected:
   - Pierre Goubard
 - name: Aussitôt Mort
   slug: aussitot-mort
+  via:
+  - Pierre Goubard
+- name: '2138'
+  slug: '2138'
   via:
   - Pierre Goubard
 sources:

@@ -43,7 +43,15 @@ releases:
   source: https://www.youtube.com/watch?v=TLWZkPLU4Q8
 live: []
 members: []
-connected: []
+connected:
+- name: Resurrectionists
+  slug: resurrectionists
+  via:
+  - Nils Jasper
+- name: Saligia
+  slug: saligia
+  via:
+  - Nils Jasper
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Vorw%C3%A4rts+Sch%C3%B6ner+Weltenkotzer

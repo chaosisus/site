@@ -166,7 +166,11 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: hokkyokusaiken
+    slug: hokkyokusaiken
+  - name: Thesamedeepwaterasyou
+    slug: thesamedeepwaterasyou
 - name: Colin
   id: null
   status: current
@@ -174,7 +178,19 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Breed
+  slug: breed
+  via:
+  - Igor Mihovilović
+- name: hokkyokusaiken
+  slug: hokkyokusaiken
+  via:
+  - Brian
+- name: Thesamedeepwaterasyou
+  slug: thesamedeepwaterasyou
+  via:
+  - Brian
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/9c0c7bba-effa-4f02-a73a-e48eeb4d54e4

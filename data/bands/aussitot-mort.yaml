@@ -272,7 +272,7 @@ members:
   - name: Season
     slug: season
   - name: '2138'
-    slug: null
+    slug: '2138'
   - name: End It
     slug: null
   - name: Cemented Minds
@@ -303,6 +303,10 @@ connected:
   - Antoine Grezel
 - name: Season
   slug: season
+  via:
+  - Pierre Goubard
+- name: '2138'
+  slug: '2138'
   via:
   - Pierre Goubard
 sources:

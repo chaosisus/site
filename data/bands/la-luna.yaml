@@ -78,14 +78,18 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Brain Fever
+    slug: brain-fever
 - name: Nicolas Field
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Brain Fever
+    slug: brain-fever
 - name: Alex Kurth
   id: null
   status: current

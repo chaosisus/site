@@ -229,7 +229,7 @@ members:
   - name: Manumission
     slug: null
   - name: Bread and Circuits
-    slug: null
+    slug: bread-and-circuits
   - name: Baader Brains
     slug: null
   - name: ++++
@@ -287,6 +287,10 @@ connected:
   - Jimmy LaValle
 - name: Yaphet Kotto
   slug: yaphet-kotto
+  via:
+  - Jose Palafox
+- name: Bread And Circuits
+  slug: bread-and-circuits
   via:
   - Jose Palafox
 sources:

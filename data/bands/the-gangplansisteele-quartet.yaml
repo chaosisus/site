@@ -47,7 +47,13 @@ releases:
   source: https://www.youtube.com/watch?v=v98vRdvjFj0
 live: []
 members: []
-connected: []
+connected:
+- name: Elements of Need
+  slug: elements-of-need
+  via:
+  - Eric Wareheim
+  - Dave Moylan
+  - Jessica Wareheim
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/the+gangplansisteele+quartet

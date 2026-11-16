@@ -104,7 +104,7 @@ members:
   - name: NEW RUINS
     slug: new-ruins
   - name: Grief
-    slug: null
+    slug: grief
   - name: Glint
     slug: null
   - name: One Track Mind
@@ -120,6 +120,14 @@ connected:
   slug: new-ruins
   via:
   - Alex Moore
+- name: Grief
+  slug: grief
+  via:
+  - Alex Moore
+- name: Hyena
+  slug: hyena
+  via:
+  - Alfonso Álvarez Suárez
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/weak.

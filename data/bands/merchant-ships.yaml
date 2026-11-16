@@ -177,13 +177,17 @@ members:
   years: 2008–2009, 2010
   also:
   - name: Hive Mind
-    slug: null
+    slug: hive-mind
 connected:
 - name: William Bonney
   slug: william-bonney
   via:
   - Jack Senff
   - Michael Gerstein
+- name: Hive Mind
+  slug: hive-mind
+  via:
+  - Dwayne Robinson
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/a40f57c9-76cb-43ae-a80a-df6bf91abb1e

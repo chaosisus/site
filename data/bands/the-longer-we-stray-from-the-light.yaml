@@ -95,6 +95,10 @@ members:
     slug: notion-of-distance
   - name: Plague Walker
     slug: plague-walker
+  - name: All These Fucking Eyes
+    slug: all-these-fucking-eyes
+  - name: Static Intervals
+    slug: static-intervals
 - name: Chris Moore
   id: null
   status: former
@@ -148,6 +152,14 @@ connected:
   - Shawn Decker
 - name: Plague Walker
   slug: plague-walker
+  via:
+  - Shawn Decker
+- name: All These Fucking Eyes
+  slug: all-these-fucking-eyes
+  via:
+  - Shawn Decker
+- name: Static Intervals
+  slug: static-intervals
   via:
   - Shawn Decker
 sources:

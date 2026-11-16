@@ -101,7 +101,7 @@ members:
   - name: Anma
     slug: null
   - name: The Sun
-    slug: null
+    slug: the-sun
   - name: Cut Back
     slug: null
 - name: Shinjiro
@@ -126,7 +126,15 @@ members:
     slug: null
   - name: Aeroscream
     slug: null
-connected: []
+connected:
+- name: Bonescratch
+  slug: bonescratch
+  via:
+  - Satoshi Chikada
+- name: The Sun
+  slug: the-sun
+  via:
+  - Morikazu Higuchi
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Black+Film+Dance

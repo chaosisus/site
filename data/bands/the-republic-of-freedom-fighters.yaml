@@ -140,7 +140,13 @@ releases:
   source: https://www.youtube.com/watch?v=CoTPDj35P40
 live: []
 members: []
-connected: []
+connected:
+- name: Breakwater
+  slug: breakwater
+  via:
+  - Jode Shortreed
+  - Steve Simard
+  - Carey Mercer
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Republic+of+Freedom+Fighters

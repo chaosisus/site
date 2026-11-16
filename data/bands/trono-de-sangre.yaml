@@ -202,7 +202,11 @@ members:
   also:
   - name: Left In The Wake
     slug: null
-connected: []
+connected:
+- name: Gone With the Pain
+  slug: gone-with-the-pain
+  via:
+  - Héctor Ngomo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Trono+de+sangre

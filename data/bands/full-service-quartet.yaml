@@ -47,5 +47,9 @@ releases:
   source: https://www.youtube.com/watch?v=hGAyuzo6yqE
 live: []
 members: []
-connected: []
+connected:
+- name: The Shivering
+  slug: the-shivering
+  via:
+  - Mark Dober
 sources: []

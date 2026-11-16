@@ -61,7 +61,16 @@ releases:
     slug: young-mountain
 live: []
 members: []
-connected: []
+connected:
+- name: Janice Miner
+  slug: janice-miner
+  via:
+  - Tobias Backman
+  - Jacob Osborn
+- name: To Languish
+  slug: to-languish
+  via:
+  - Jonna Wiberg
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Vivre+sa+vie

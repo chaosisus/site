@@ -180,7 +180,7 @@ members:
   - name: Nuvolascura
     slug: nuvolascura
   - name: Vril
-    slug: null
+    slug: vril
 connected:
 - name: Beau Navire
   slug: beau-navire
@@ -224,6 +224,10 @@ connected:
   slug: stormlight
   via:
   - Sean Leary
+- name: Vril
+  slug: vril
+  via:
+  - Taylor Jewell
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/e874ea20-c90c-47a1-9627-af841db77151

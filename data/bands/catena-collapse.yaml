@@ -177,7 +177,7 @@ members:
   years: null
   also:
   - name: The Birds Are Spies, They Report To The Trees
-    slug: null
+    slug: the-birds-are-spies-they-report-to-the-trees
   - name: Wits End
     slug: null
   - name: Water Rats
@@ -187,7 +187,9 @@ members:
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: The Birds Are Spies, They Report to the Trees
+    slug: the-birds-are-spies-they-report-to-the-trees
 - name: Øyvind Øverås Moland
   id: discogs:1483938
   status: current
@@ -211,8 +213,14 @@ members:
   years: null
   also:
   - name: The Birds Are Spies, They Report To The Trees
-    slug: null
-connected: []
+    slug: the-birds-are-spies-they-report-to-the-trees
+connected:
+- name: The Birds Are Spies, They Report to the Trees
+  slug: the-birds-are-spies-they-report-to-the-trees
+  via:
+  - Kjetil Holstad
+  - Kim Espen Johansen
+  - Henning Kleiven
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3186270d-7862-480c-8975-8a3fc9b16038

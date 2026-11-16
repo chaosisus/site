@@ -106,7 +106,7 @@ members:
   - name: Snowing
     slug: null
   - name: Storm the Bastille
-    slug: null
+    slug: storm-the-bastille
 - name: Matthew Christopher Wirick
   id: discogs:2349957
   status: current
@@ -120,6 +120,7 @@ connected:
   slug: storm-the-bastille
   via:
   - Matthew Christopher Wirick
+  - Hate Vacation
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/79db1552-9f1b-42fe-94a0-4b1c131e0fbb

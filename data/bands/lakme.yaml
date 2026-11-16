@@ -238,7 +238,7 @@ members:
   years: null
   also:
   - name: Remek
-    slug: null
+    slug: remek
   - name: Bugmen
     slug: null
   - name: Gattaca
@@ -263,7 +263,7 @@ members:
   years: null
   also:
   - name: Remek
-    slug: null
+    slug: remek
   - name: '!úl..'
     slug: null
   - name: Marnost
@@ -282,7 +282,12 @@ members:
     slug: null
   - name: CEP
     slug: null
-connected: []
+connected:
+- name: Remek
+  slug: remek
+  via:
+  - Honza
+  - Marek Zeman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Lakm%C3%A9

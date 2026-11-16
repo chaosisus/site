@@ -74,7 +74,9 @@ members:
   - guitar
   - bass
   years: null
-  also: []
+  also:
+  - name: The Civil War in France
+    slug: the-civil-war-in-france
 - name: James Champion
   id: null
   status: former

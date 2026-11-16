@@ -87,7 +87,15 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Truman
+    slug: truman
+  - name: Listless
+    slug: listless
+  - name: page of concrete
+    slug: page-of-concrete
 - name: Benson
   id: null
   status: current
@@ -108,11 +116,19 @@ connected:
 - name: .gif from god
   slug: gif-from-god
   via:
-  - Mitchie Shue
+  - Mitchie
 - name: Truman
   slug: truman
   via:
-  - Mitchie Shue
+  - Mitchie
+- name: Listless
+  slug: listless
+  via:
+  - Mitchie
+- name: page of concrete
+  slug: page-of-concrete
+  via:
+  - Mitchie
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Samarra

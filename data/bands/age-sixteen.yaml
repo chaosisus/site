@@ -125,7 +125,7 @@ members:
   - name: Batcomputer
     slug: null
   - name: Pansori
-    slug: null
+    slug: pansori
   - name: Widow's Bath
     slug: null
   - name: OK Putrid
@@ -194,6 +194,10 @@ connected:
   slug: tigerscout
   via:
   - Colin Campbell
+- name: Pansori
+  slug: pansori
+  via:
+  - Angel Marcloid
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3aa97b3a-a5c7-42b2-84bb-fb88e1216142

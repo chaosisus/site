@@ -144,7 +144,7 @@ members:
   years: 2018–present
   also:
   - name: 偶人
-    slug: null
+    slug: gu-jin
 - name: Michiru Yumesaki
   id: discogs:10816843
   status: current
@@ -205,6 +205,10 @@ connected:
   slug: sheoldred
   via:
   - Dex
+- name: 偶人
+  slug: gu-jin
+  via:
+  - Atsuwo Kojima
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/5b0b6c1b-aef4-47c0-8cee-203223dee319

@@ -75,7 +75,15 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Kontrapunkt
+  slug: kontrapunkt
+  via:
+  - Nils Bigge
+- name: The Apoplexy Twist Orchestra
+  slug: the-apoplexy-twist-orchestra
+  via:
+  - Fabian Frense
 sources:
 - label: Bandcamp
   url: https://mononokecwb.bandcamp.com

@@ -250,7 +250,7 @@ members:
   years: null
   also:
   - name: Sora
-    slug: null
+    slug: sora
 - name: Yuta Nakajima
   id: discogs:1307888
   status: current
@@ -288,6 +288,10 @@ connected:
   slug: this-time-we-will-not-promise-and-forgive
   via:
   - Tsuyoshi Yoshitake
+- name: Sora
+  slug: sora
+  via:
+  - Kenta Uchida
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/killie

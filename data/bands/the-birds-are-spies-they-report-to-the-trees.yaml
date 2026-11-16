@@ -140,7 +140,13 @@ members:
   also:
   - name: Catena Collapse
     slug: catena-collapse
-connected: []
+connected:
+- name: Catena Collapse
+  slug: catena-collapse
+  via:
+  - Kjetil Holstad
+  - Kim Espen Johansen
+  - Henning Kleiven
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Birds+Are+Spies,+They+Report+to+the+Trees

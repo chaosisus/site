@@ -75,6 +75,8 @@ members:
     slug: stormlight
   - name: Suffix
     slug: suffix
+  - name: Lautrec
+    slug: lautrec
 - name: Issey Suzuki
   id: person:issey-suzuki
   status: current
@@ -143,6 +145,10 @@ connected:
   - Erik Anderson
 - name: Suffix
   slug: suffix
+  via:
+  - Erik Anderson
+- name: Lautrec
+  slug: lautrec
   via:
   - Erik Anderson
 sources:

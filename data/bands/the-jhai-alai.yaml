@@ -108,7 +108,7 @@ members:
   - name: Plainsunset
     slug: null
   - name: Kindread
-    slug: null
+    slug: kindread
 - name: Yamani
   id: discogs:6766089
   status: current
@@ -123,7 +123,11 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Kindread
+  slug: kindread
+  via:
+  - Ronny Laily
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0cdaadf9-731d-44b1-942c-b719750cdcce

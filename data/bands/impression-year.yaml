@@ -100,13 +100,23 @@ members:
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: Colours Octave
+    slug: colours-octave
+  - name: Halal
+    slug: halal
 - name: Suffi
   id: null
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: The Monaco Heartattack
+    slug: the-monaco-heartattack
+  - name: Colours Octave
+    slug: colours-octave
+  - name: Halal
+    slug: halal
 - name: Faizal
   id: null
   status: former
@@ -130,12 +140,12 @@ connected:
   slug: colours-octave
   via:
   - Suffi
-  - Taufiq Hussein
+  - Taufiq
 - name: Halal
   slug: halal
   via:
   - Suffi
-  - Taufiq Hussein
+  - Taufiq
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Impression+Year

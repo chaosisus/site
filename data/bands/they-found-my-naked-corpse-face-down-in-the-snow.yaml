@@ -187,8 +187,12 @@ members:
   - name: Everyday Objects
     slug: null
   - name: Noarmsnolegs
-    slug: null
-connected: []
+    slug: noarmsnolegs
+connected:
+- name: Noarmsnolegs
+  slug: noarmsnolegs
+  via:
+  - Gerald Lewis
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/They+Found+My+Naked+Corpse+Face+Down+in+the+Snow

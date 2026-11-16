@@ -53,9 +53,15 @@ members:
   also:
   - name: soastasphrenas
     slug: soastasphrenas
+  - name: Spoiled
+    slug: spoiled
 connected:
 - name: soastasphrenas
   slug: soastasphrenas
+  via:
+  - Alex M
+- name: Spoiled
+  slug: spoiled
   via:
   - Alex M
 sources:
