@@ -20,7 +20,7 @@ status_note: 'latest record: Split (2017)'
 periods: null
 description: Hive Mind was a screamo and grindcore band from Bloomington, Indiana, featuring Cory Lamping, Steve Garcia, Decker Cavosie and Dwayne Robinson.
 description_source:
-  label: hivemindin.bandcamp.com (summary)
+  label: Bandcamp
   url: https://hivemindin.bandcamp.com/album/hive-mind
 photo:
   url: https://idioteq.com/wp-content/uploads/2016/05/HIVE-MIND1.jpg
@@ -113,6 +113,4 @@ sources:
 - label: Discogs
   url: https://www.discogs.com/artist/5335810-Hive-Mind-2
 - label: Bandcamp
-  url: https://hivemindin.bandcamp.com
-- label: hivemindin.bandcamp.com (summary)
   url: https://hivemindin.bandcamp.com
