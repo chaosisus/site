@@ -107,7 +107,7 @@ members:
   - name: Refined
     slug: null
   - name: ORISKA (collective)
-    slug: null
+    slug: oriska
 - name: Will Bliss
   id: discogs:4299206
   status: current
@@ -145,6 +145,10 @@ connected:
   slug: the-spirit-of-versailles
   via:
   - Tanner Olson
+- name: Oriska
+  slug: oriska
+  via:
+  - Rusty Steele
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Eclipse+of+Eden

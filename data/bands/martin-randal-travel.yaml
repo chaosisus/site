@@ -1,0 +1,119 @@
+name: Martin Randal Travel
+slug: martin-randal-travel
+aka: []
+genres:
+- screamo
+tags:
+- metalcore
+country: United Kingdom
+country_code: GB
+city: Birmingham
+region: England
+geo:
+  lat: 52.4862
+  lon: -1.8904
+formed: 2023
+formed_basis: first_release
+ended: 2024
+status: inactive
+status_basis: source
+periods:
+- - 2023
+  - 2024
+description: Screamo from Birmingham.
+description_source:
+  label: Bandcamp
+  url: https://martinrandaltravel.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0037174990_0.jpg
+  width: 612
+  height: 612
+  page: https://martinrandaltravel.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://martinrandaltravel.bandcamp.com
+releases:
+- title: Three Song Demo
+  type: ep
+  year: 2023
+  source: https://martinrandaltravel.bandcamp.com/album/three-song-demo
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a2437738115_0.jpg
+  listen:
+    url: https://martinrandaltravel.bandcamp.com/album/three-song-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1792350995
+      track: 2075962921
+  with: []
+- title: Summer Tour '24
+  type: ep
+  year: 2024
+  source: https://martinrandaltravel.bandcamp.com/album/summer-tour-24-2
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a2851159665_0.jpg
+  listen:
+    url: https://martinrandaltravel.bandcamp.com/album/summer-tour-24-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3133608635
+      track: 2825152068
+  with: []
+- title: Split
+  type: split
+  year: 2025
+  source: https://tombtreetapes.bandcamp.com/album/split-10
+  with_links:
+  - name: Sulfur
+    slug: sulfur
+  cover:
+    url: https://f4.bcbits.com/img/a2720349524_0.jpg
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/split-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3687503585
+      track: 3057588969
+  with:
+  - Sulfur
+live: []
+members:
+- name: Abi
+  id: null
+  roles:
+  - bass
+  status: unknown
+  years: null
+  also: []
+- name: Adam
+  id: null
+  roles:
+  - drums
+  status: unknown
+  years: null
+  also: []
+- name: Kush
+  id: null
+  roles:
+  - vocals
+  - guitar
+  status: unknown
+  years: null
+  also: []
+- name: Matt
+  id: null
+  roles:
+  - guitar
+  status: unknown
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://martinrandaltravel.bandcamp.com

@@ -228,7 +228,7 @@ members:
   - name: Refined
     slug: null
   - name: ORISKA (collective)
-    slug: null
+    slug: oriska
 - name: Will Bliss
   id: discogs:4299206
   status: current
@@ -256,6 +256,10 @@ connected:
   via:
   - Joe Carrington
   - Brian Dingeman
+- name: Oriska
+  slug: oriska
+  via:
+  - Rusty Steele
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Dispensing+of+False+Halos

@@ -1,0 +1,90 @@
+name: Tethered to Doubt
+slug: tethered-to-doubt
+aka: []
+genres:
+- screamo
+tags:
+- black metal
+- blackgaze
+- sludge
+- noise
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo:
+  lat: 30.2672
+  lon: -97.7431
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: Austin band blending screamo, black metal, sludge and noise.
+description_source:
+  label: Not Just A Phase
+  url: https://www.notjustaphase.net/covers/tetheredtodoubt
+photo:
+  url: https://f4.bcbits.com/img/0044129045_0.jpg
+  width: 1200
+  height: 801
+  page: https://tetheredtodoubtatx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://tetheredtodoubtatx.bandcamp.com
+releases:
+- title: disavowal
+  type: ep
+  year: 2024
+  source: https://tetheredtodoubtatx.bandcamp.com/album/disavowal
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a1509852030_0.jpg
+  listen:
+    url: https://tetheredtodoubtatx.bandcamp.com/album/disavowal
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 300712657
+      track: 9668945
+  with: []
+live: []
+members:
+- name: Ben
+  id: null
+  roles:
+  - vocals
+  - guitar
+  - samples
+  status: current
+  years: null
+  also: []
+- name: Zoe
+  id: null
+  roles:
+  - bass
+  status: current
+  years: null
+  also: []
+- name: Josh
+  id: null
+  roles:
+  - drums
+  status: current
+  years: null
+  also: []
+- name: Aires
+  id: null
+  roles:
+  - drums
+  status: former
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://tetheredtodoubtatx.bandcamp.com

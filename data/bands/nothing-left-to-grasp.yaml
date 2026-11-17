@@ -44,6 +44,19 @@ releases:
     embed:
       type: youtube
       video: pqZ7AT41cyU
+    tracks:
+    - title: Zeit Der Sonne
+      start: 0
+      side: A
+    - title: Flüstern
+      start: 233
+      side: A
+    - title: Krank
+      start: 438
+      side: B
+    - title: Grenouille
+      start: 649
+      side: B
   source: https://www.youtube.com/watch?v=pqZ7AT41cyU
 live: []
 members: []

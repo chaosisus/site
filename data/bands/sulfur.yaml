@@ -1,0 +1,73 @@
+name: Sulfur
+slug: sulfur
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United Kingdom
+country_code: GB
+city: Newcastle upon Tyne
+region: England
+geo:
+  lat: 54.9783
+  lon: -1.6178
+formed: 2024
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: []
+description: Screamo and emoviolence from Newcastle upon Tyne.
+description_source:
+  label: Bandcamp
+  url: https://sulfur-hc.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0038119398_0.jpg
+  width: 1900
+  height: 525
+  page: https://sulfur-hc.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://sulfur-hc.bandcamp.com
+releases:
+- title: demo '24
+  type: ep
+  year: 2024
+  source: https://sulfur-hc.bandcamp.com/album/demo-24
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a0442404250_0.jpg
+  listen:
+    url: https://sulfur-hc.bandcamp.com/album/demo-24
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3147743817
+      track: 3062996589
+  with: []
+- title: Split
+  type: split
+  year: 2025
+  source: https://tombtreetapes.bandcamp.com/album/split-10
+  with_links:
+  - name: Martin Randal Travel
+    slug: martin-randal-travel
+  cover:
+    url: https://f4.bcbits.com/img/a2720349524_0.jpg
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/split-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3687503585
+      track: 3057588969
+  with:
+  - Martin Randal Travel
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://sulfur-hc.bandcamp.com

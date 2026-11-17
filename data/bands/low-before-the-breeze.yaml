@@ -1,0 +1,154 @@
+name: Low Before the Breeze
+slug: low-before-the-breeze
+aka: []
+genres:
+- screamo
+tags:
+- blackened hardcore
+- blackgaze
+country: United States
+country_code: US
+city: Atlanta
+region: Georgia
+geo:
+  lat: 33.749
+  lon: -84.388
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Heavy four-piece from Atlanta, Georgia.
+description_source:
+  label: Bandcamp
+  url: https://lowbeforethebreeze.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0036982985_0.jpg
+  width: 900
+  height: 1200
+  page: https://lowbeforethebreeze.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lowbeforethebreeze.bandcamp.com
+releases:
+- title: various raptures - demo
+  type: ep
+  year: 2022
+  source: https://lowbeforethebreeze.bandcamp.com/album/various-raptures-demo
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a1558259164_0.jpg
+  listen:
+    url: https://lowbeforethebreeze.bandcamp.com/album/various-raptures-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 242187870
+      track: 2903500751
+  with: []
+- title: That Which Still Aches
+  type: split
+  year: 2022
+  source: https://lowbeforethebreeze.bandcamp.com/album/that-which-still-aches
+  with_links:
+  - name: Less Dead
+    slug: null
+  cover:
+    url: https://f4.bcbits.com/img/a2438935422_0.jpg
+  listen: null
+  with:
+  - Less Dead
+- title: It Kindly Bent Around Me
+  type: ep
+  year: 2024
+  source: https://lowbeforethebreeze.bandcamp.com/album/it-kindly-bent-around-me
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a0019106847_0.jpg
+  listen:
+    url: https://lowbeforethebreeze.bandcamp.com/album/it-kindly-bent-around-me
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4059674379
+      track: 2302524182
+  with: []
+- title: A Hole Beneath the Home We Shared
+  type: lp
+  year: 2025
+  source: https://lowbeforethebreeze.bandcamp.com/album/a-hole-beneath-the-home-we-shared-2
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a1898928468_0.jpg
+  listen:
+    url: https://lowbeforethebreeze.bandcamp.com/album/a-hole-beneath-the-home-we-shared-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1631120496
+      track: 632952747
+  with: []
+live: []
+members:
+- name: Andrew Spann
+  id: null
+  roles:
+  - vocals
+  - guitar
+  - electronics
+  status: current
+  years: null
+  also:
+  - name: .22LR
+    slug: 22lr
+- name: Jonathan Balsamo
+  id: null
+  roles:
+  - drums
+  status: current
+  years: null
+  also: []
+- name: Jonathan Kemp
+  id: null
+  roles:
+  - guitar
+  - backing vocals
+  status: current
+  years: null
+  also: []
+- name: Dennis Maganda
+  id: null
+  roles:
+  - bass
+  status: current
+  years: null
+  also: []
+- name: Chris Kingsbury
+  id: null
+  roles:
+  - bass
+  status: former
+  years: null
+  also:
+  - name: .22LR
+    slug: 22lr
+- name: Travis Miller
+  id: null
+  roles:
+  - bass
+  status: former
+  years: null
+  also: []
+connected:
+- name: .22LR
+  slug: 22lr
+  via:
+  - Chris Kingsbury
+  - Andrew Spann
+sources:
+- label: Bandcamp
+  url: https://lowbeforethebreeze.bandcamp.com

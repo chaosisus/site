@@ -1,0 +1,153 @@
+name: Oriska
+slug: oriska
+aka:
+- ORISKA (collective)
+genres:
+- screamo
+tags:
+- post-metal
+- doom metal
+- black metal
+country: United States
+country_code: US
+city: Fargo
+region: North Dakota
+geo:
+  lat: 46.8772
+  lon: -96.7898
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2023
+  - null
+description: Fargo-based collective blending doom, post-metal and screamo.
+description_source:
+  label: Bandcamp
+  url: https://initrecords.bandcamp.com/album/oriska
+photo:
+  url: https://f4.bcbits.com/img/0037219979_0.jpg
+  width: 1200
+  height: 650
+  page: https://oriskacollective.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://oriskacollective.bandcamp.com
+- label: website
+  url: https://www.oriska.live/
+releases:
+- title: Demo
+  type: ep
+  year: 2024
+  source: https://oriskacollective.bandcamp.com/album/demo-2
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a0147995539_0.jpg
+  listen:
+    url: https://oriskacollective.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1665068259
+      track: 1628099890
+  with: []
+- title: S/T
+  type: lp
+  year: 2024
+  source: https://oriskacollective.bandcamp.com/album/s-t
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a3122406035_0.jpg
+  listen:
+    url: https://oriskacollective.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2227408559
+      track: 1447940905
+  with: []
+live: []
+members:
+- name: Rusty Steele
+  id: discogs:4299205
+  roles:
+  - vocals
+  - keys
+  status: current
+  years: null
+  also:
+  - name: Dispensing of False Halos
+    slug: dispensing-of-false-halos
+  - name: Eclipse of Eden
+    slug: eclipse-of-eden
+  - name: Battlefields
+    slug: null
+- name: Clint Kliewer
+  id: null
+  roles:
+  - guitar
+  - vocals
+  status: current
+  years: null
+  also: []
+- name: Mathew Ricigliano
+  id: null
+  roles:
+  - guitar
+  - vocals
+  status: current
+  years: null
+  also:
+  - name: Battlefields
+    slug: null
+- name: BJ Moore
+  id: null
+  roles:
+  - guitar
+  status: current
+  years: null
+  also: []
+- name: Brandon Schiwal
+  id: null
+  roles:
+  - bass
+  status: current
+  years: null
+  also: []
+- name: Ethan Ekeland
+  id: null
+  roles:
+  - bass
+  status: current
+  years: null
+  also: []
+- name: Steven Smedshammer
+  id: null
+  roles:
+  - cello
+  - steel guitar
+  status: current
+  years: null
+  also: []
+- name: JR Anderson
+  id: null
+  roles:
+  - drums
+  status: former
+  years: null
+  also: []
+connected:
+- name: Dispensing of False Halos
+  slug: dispensing-of-false-halos
+  via:
+  - Rusty Steele
+- name: Eclipse of Eden
+  slug: eclipse-of-eden
+  via:
+  - Rusty Steele
+sources:
+- label: Bandcamp
+  url: https://oriskacollective.bandcamp.com

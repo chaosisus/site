@@ -1,0 +1,59 @@
+name: solace
+slug: solace
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: New York
+region: New York
+geo:
+  lat: 40.7128
+  lon: -74.006
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'Latest documented release: solace (2024).'
+periods:
+- - 2024
+  - null
+description: Screamo band from New York City.
+description_source:
+  label: Bandcamp
+  url: https://solacescreamo.bandcamp.com
+photo:
+  url: https://images.squarespace-cdn.com/content/v1/5f15f820ac77da2f756546ef/899782cc-0be2-4c87-b80b-1581301ceff7/1000014107.png
+  width: 1170
+  height: 1107
+  page: https://www.notjustaphase.net/articles/ldve68ecki24du0e8di53fco0xs671
+  credit: '@tiretracksonherdeadlawn'
+links:
+- label: bandcamp
+  url: https://solacescreamo.bandcamp.com
+releases:
+- title: solace
+  type: ep
+  year: 2024
+  source: https://solacescreamo.bandcamp.com/album/solace
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a2111378357_0.jpg
+  listen:
+    url: https://solacescreamo.bandcamp.com/album/solace
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2052463089
+      track: 2025137781
+  with: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://solacescreamo.bandcamp.com
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/fe9ab749-1218-4fde-afc1-7dc981b46c9b

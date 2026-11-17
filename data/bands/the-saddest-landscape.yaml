@@ -166,6 +166,13 @@ releases:
     embed:
       type: youtube
       video: Y_GtGgKNxdM
+    tracks:
+    - title: Eternity Is Lost On The Dying
+      start: 0
+      side: A
+    - title: John And Jimmy (Modern Life is War)
+      start: 256
+      side: B
   source: https://musicbrainz.org/release-group/eb57879c-8d1e-4f84-9249-aaa7d7a2fb45
   with_links: []
 - title: Split

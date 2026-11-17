@@ -124,13 +124,17 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Low Before the Breeze
+    slug: low-before-the-breeze
 - name: Andrew Spann
   id: null
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: Low Before the Breeze
+    slug: low-before-the-breeze
 - name: Atlanta
   id: null
   status: former
@@ -148,6 +152,11 @@ connected:
   slug: slow-fire-pistol
   via:
   - Ben Jordan
+- name: Low Before the Breeze
+  slug: low-before-the-breeze
+  via:
+  - Chris Kingsbury
+  - Andrew Spann
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/.22LR
