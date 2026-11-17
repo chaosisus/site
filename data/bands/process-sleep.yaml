@@ -73,6 +73,36 @@ live:
   embed:
     type: youtube
     video: N_15MStvRpM
+- title: process // sleep - “wherever you think belong, you probably don’t” (live at ourfest)
+  url: https://www.youtube.com/watch?v=9XPoCq0S2q8
+  channel: Process // Sleep
+  kind: live_song
+  year: 2025
+  seconds: 207
+  views: 98
+  embed:
+    type: youtube
+    video: 9XPoCq0S2q8
+- title: process sleep (NC) at silverstream
+  url: https://www.youtube.com/watch?v=zo9dfdzozkY
+  channel: Hilda M
+  kind: full_set
+  year: 2025
+  seconds: 2224
+  views: 44
+  embed:
+    type: youtube
+    video: zo9dfdzozkY
+- title: Process // Sleep (5/28/2026)
+  url: https://www.youtube.com/watch?v=WfcGayT3Bxk
+  channel: Cypress
+  kind: full_set
+  year: 2026
+  seconds: 1158
+  views: 58
+  embed:
+    type: youtube
+    video: WfcGayT3Bxk
 members:
 - name: Jackson Chang
   id: discogs:13624354

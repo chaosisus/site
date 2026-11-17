@@ -307,7 +307,17 @@ releases:
       type: bandcamp
       album: 3716793347
   source: https://diploid.bandcamp.com/album/mantra
-live: []
+live:
+- title: Diploid (live at Fluff Fest 2023)
+  url: https://www.youtube.com/watch?v=t0jBH7zNKJA
+  channel: Aclys
+  kind: full_set
+  year: 2023
+  seconds: 1070
+  views: 90
+  embed:
+    type: youtube
+    video: t0jBH7zNKJA
 members:
 - name: Scott McLatchie
   id: discogs:2890644

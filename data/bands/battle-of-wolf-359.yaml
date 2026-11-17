@@ -159,7 +159,17 @@ releases:
   with_links:
   - name: Resurrectionists
     slug: resurrectionists
-live: []
+live:
+- title: Battle of Wolf 359 - 08/02/2010 - O'Brien's - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=T4yJ3SRJDgY
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2010
+  seconds: 1554
+  views: 617
+  embed:
+    type: youtube
+    video: T4yJ3SRJDgY
 members:
 - name: Chris
   id: discogs:5744389

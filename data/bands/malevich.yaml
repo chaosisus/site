@@ -136,7 +136,17 @@ releases:
       type: bandcamp
       album: 3929532277
   source: https://malevichatlanta.bandcamp.com/album/under-a-gilded-sun
-live: []
+live:
+- title: Malevich 'Under a Gilded Sun' Release Show August 23 2025 @ The Earl in Atlanta
+  url: https://www.youtube.com/watch?v=-NGcdAtucKE
+  channel: Church Road Records
+  kind: full_set
+  year: 2025
+  seconds: 2524
+  views: 208
+  embed:
+    type: youtube
+    video: -NGcdAtucKE
 members: []
 connected: []
 sources:

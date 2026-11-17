@@ -117,7 +117,17 @@ releases:
     slug: our-future-is-an-absolute-shadow
   - name: Burial Etiquette
     slug: burial-etiquette
-live: []
+live:
+- title: ZBR Fest 2019 Day 1 - 11 ELLE - Dust
+  url: https://www.youtube.com/watch?v=SzaZ9wabua0
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2019
+  seconds: 336
+  views: 218
+  embed:
+    type: youtube
+    video: SzaZ9wabua0
 members:
 - name: Sean Leary
   id: discogs:2014543

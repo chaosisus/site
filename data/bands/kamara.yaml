@@ -127,7 +127,17 @@ releases:
     - title: School Dance
       seconds: 212.0
   source: https://honeysucklerecords.bandcamp.com/album/the-sound-of-gefle-1998-2001
-live: []
+live:
+- title: Kamara - Live @ Berlin, DE 12.10.2026 [FULL SET]
+  url: https://www.youtube.com/watch?v=e2eNE6QHoNA
+  channel: Boring Emo
+  kind: full_set
+  year: 2026
+  seconds: 2255
+  views: 162
+  embed:
+    type: youtube
+    video: e2eNE6QHoNA
 members:
 - name: Ralf Kuja-Halkola
   id: discogs:623656

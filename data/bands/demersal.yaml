@@ -189,6 +189,16 @@ live:
   embed:
     type: youtube
     video: UScsqlpjg2I
+- title: Demersal - "Jeg Ved Ikke Hvor Det Er" (Live at Roskilde Festival 2026)
+  url: https://www.youtube.com/watch?v=HOHr8biJU7s
+  channel: Demersal Band
+  kind: live_song
+  year: 2026
+  seconds: 329
+  views: 966
+  embed:
+    type: youtube
+    video: HOHr8biJU7s
 members:
 - name: Jonas Maigaard
   id: discogs:9737677

@@ -177,7 +177,17 @@ releases:
     slug: portia
   - name: Ümit
     slug: umit
-live: []
+live:
+- title: LÖRI - New Friends Fest '25
+  url: https://www.youtube.com/watch?v=M4SQhxzP6xQ
+  channel: New Friends TV
+  kind: full_set
+  year: 2025
+  seconds: 2160
+  views: 205
+  embed:
+    type: youtube
+    video: M4SQhxzP6xQ
 members:
 - name: Hugo
   id: discogs:3343380

@@ -85,7 +85,17 @@ releases:
       track: 3277459631
   source: https://worstdays.bandcamp.com/album/sleep-paralysis
   with_links: []
-live: []
+live:
+- title: ZBR Fest pre show - 10 - WORST DAYS - Full Set
+  url: https://www.youtube.com/watch?v=40lBaJFAMmw
+  channel: Zegema Beach Records
+  kind: full_set
+  year: 2017
+  seconds: 1226
+  views: 58
+  embed:
+    type: youtube
+    video: 40lBaJFAMmw
 members:
 - name: Josh Marsie
   id: discogs:3245819

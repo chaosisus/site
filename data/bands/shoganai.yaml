@@ -44,7 +44,17 @@ releases:
       type: bandcamp
       album: 834635805
   source: https://zegemabeachrecords.bandcamp.com/album/shoganai
-live: []
+live:
+- title: SHOGANAI at ZBR FEST 2025, Chicago IL
+  url: https://www.youtube.com/watch?v=Why8CL7hQ1Y
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2025
+  seconds: 180
+  views: 166
+  embed:
+    type: youtube
+    video: Why8CL7hQ1Y
 members:
 - name: Matt Gonzalez
   id: null

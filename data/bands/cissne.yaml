@@ -71,7 +71,17 @@ releases:
   with_links:
   - name: Adiós Cometa
     slug: null
-live: []
+live:
+- title: '[Agp Studio] Cissné on February 14,2026'
+  url: https://www.youtube.com/watch?v=LhSontzyB9Y
+  channel: Agp Studio
+  kind: full_set
+  year: 2026
+  seconds: 1691
+  views: 12653
+  embed:
+    type: youtube
+    video: LhSontzyB9Y
 members:
 - name: Support
   id: null

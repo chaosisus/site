@@ -51,7 +51,17 @@ releases:
       track: 704427508
   source: https://zegemabeachrecords.bandcamp.com/album/anthesis
   with_links: []
-live: []
+live:
+- title: MAU - Restrain (live at ZBR Fest 2026)
+  url: https://www.youtube.com/watch?v=xTjWBEizeVI
+  channel: Zegema Beach Records
+  kind: live_song
+  year: 2026
+  seconds: 259
+  views: 217
+  embed:
+    type: youtube
+    video: xTjWBEizeVI
 members:
 - name: Ben Truong
   id: null
