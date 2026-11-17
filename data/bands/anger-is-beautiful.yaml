@@ -91,7 +91,7 @@ releases:
   - name: Racebannon
     slug: racebannon
   - name: Zann
-    slug: zann
+    slug: null
 - title: Split
   type: split
   year: 2002
@@ -110,7 +110,7 @@ releases:
   source: https://www.discogs.com/release/1725703-Zann-vs-Anger-Is-Beautiful-Split
   with_links:
   - name: Zann
-    slug: zann
+    slug: null
 live: []
 members:
 - name: René Tränker
