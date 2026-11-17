@@ -506,7 +506,6 @@ html:not(.js) .filters, html:not(.js) .filters-toggle { display: none; }
   letter-spacing: .1em;
   text-transform: none;
 }
-.rtabs [role="tab"]:first-child { margin-left: -8px; }
 .rtabs [role="tab"]:hover { color: var(--ink); }
 .rtabs [aria-selected="true"], .rtabs [aria-selected="true"]:hover { background: var(--ink); color: var(--bg); }
 .rtabs .n { font-weight: 400; opacity: .75; }

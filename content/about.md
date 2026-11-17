@@ -35,6 +35,7 @@ These blogs, YouTube channels and communities help us find bands, piece together
 - [This Endless Breath](https://thisendlessbreath.blogspot.com/)
 - [Open Mind/Saturated Brain](https://openmindsaturatedbrain.blogspot.com/)
 - [Miss the Stars](https://www.missthestars.com/)
+- [Not Just A Phase](https://www.notjustaphase.net/)
 - [Chug Life](https://itsachugknocklife.blogspot.com/)
 - [Sanitized Japan](https://sanitizedjapan.blogspot.com/)
 
