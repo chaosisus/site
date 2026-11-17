@@ -5,6 +5,7 @@
 
   const search = document.getElementById("q");
   const main = document.getElementById("catalogue");
+  const about = document.getElementById("about-page");
   const bar = document.querySelector(".bar");
   const filters = document.getElementById("filters");
   const toggle = document.querySelector(".filters-toggle");
@@ -383,7 +384,7 @@
     }
     const query = next.toString();
     if (!history.state || !history.state.panel) {
-      history.replaceState(null, "", location.pathname + (query ? `?${query}` : ""));
+      history.replaceState(history.state, "", location.pathname + (query ? `?${query}` : "") + location.hash);
     }
     list.dispatchEvent(new Event("filtered"));
   }
@@ -420,9 +421,14 @@
     });
   }
 
-  search.form.addEventListener("submit", (event) => event.preventDefault());
+  search.form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (root.dataset.view === "about") setView("grid", true);
+    apply();
+  });
   let typing = 0;
   search.addEventListener("input", () => {
+    if (root.dataset.view === "about") setView("grid", true);
     state.q = search.value;
     showAll = false;
     if (topReset) topReset.hidden = !state.q && !groups.some((g) => state[g]) && !state.sort && !state.dir;
@@ -440,16 +446,32 @@
   }
 
   const viewButtons = document.querySelectorAll(".view button[data-view]");
-  function setView(view) {
+  function setView(view, push = false) {
+    const previous = root.dataset.view;
     root.dataset.view = view;
     viewButtons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
+    document.title = view === "about" && about ? about.dataset.title : main.dataset.title || document.title;
+    if (push && about) {
+      const url = new URL(view === "about" ? about.dataset.url : main.dataset.url, location.href);
+      url.search = location.search;
+      if (url.pathname !== location.pathname) {
+        history.replaceState({ ...history.state, view: previous }, "", location.href);
+        history.pushState({ view }, "", url);
+        window.scrollTo(0, 0);
+      } else {
+        if (!/^#(?:grid|list|map|saved|about)$/.test(location.hash)) url.hash = location.hash;
+        history.replaceState({ ...history.state, view }, "", url);
+      }
+    }
   }
   viewButtons.forEach((button) => button.addEventListener("click", () => {
-    setView(button.dataset.view);
+    setView(button.dataset.view, true);
     apply();
-    try { localStorage.setItem("view", button.dataset.view); } catch (e) {}
+    if (button.dataset.view !== "about") {
+      try { localStorage.setItem("view", button.dataset.view); } catch (e) {}
+    }
   }));
-  setView(["list", "map", "saved"].includes(root.dataset.view) ? root.dataset.view : "grid");
+  setView(["list", "map", "saved", "about"].includes(root.dataset.view) ? root.dataset.view : "grid");
   document.addEventListener('saved:change', apply);
 
   const panel = document.getElementById("panel");
@@ -462,7 +484,7 @@
   let wanted = "";
   const pages = new Map();
   const forms = new Map();
-  const indexTitle = document.title;
+  const indexTitle = main.dataset.title || document.title;
   let opener = null;
 
   function load(url) {
@@ -504,6 +526,7 @@
     if (current) opener = current.el;
     panel.hidden = scrim.hidden = false;
     bar.inert = main.inert = true;
+    if (about) about.inert = true;
     root.classList.add("panel-open");
     panel.scrollTop = 0;
     syncNav();
@@ -554,11 +577,13 @@
   });
 
   function close() {
+    wanted = "";
     if (panel.hidden) return;
     panel.hidden = scrim.hidden = true;
     bar.inert = main.inert = false;
+    if (about) about.inert = false;
     root.classList.remove("panel-open");
-    document.title = indexTitle;
+    document.title = root.dataset.view === "about" && about ? about.dataset.title : indexTitle;
     if (opener) {
       opener.classList.remove("is-open");
       opener.focus();
@@ -598,7 +623,34 @@
 
   window.addEventListener("popstate", (event) => {
     if (event.state && event.state.panel) open(event.state.panel, false);
-    else close();
+    else {
+      close();
+      if (about) setView(location.pathname === about.dataset.url ? "about" : event.state?.view || "grid");
+      apply();
+      if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
+  });
+  // About links use the current document so the player's media keeps running.
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (!about || !link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.hasAttribute("download") || (link.target && link.target !== "_self")) return;
+    const url = new URL(link.href);
+    if (url.origin !== location.origin) return;
+    const toAbout = url.pathname === about.dataset.url;
+    const fromAbout = link.closest(".about") && url.pathname === main.dataset.url;
+    if (!toAbout && !fromAbout) return;
+    event.preventDefault();
+    close();
+    const view = toAbout ? "about" : ["grid", "list", "map", "saved"].includes(url.hash.slice(1)) ? url.hash.slice(1) : "grid";
+    history.replaceState({ ...history.state, view: root.dataset.view }, "", location.href);
+    setView(view);
+    url.search = location.search;
+    history.pushState({ view }, "", url);
+    apply();
+    const heading = toAbout ? about.querySelector("h1") : null;
+    heading?.focus({ preventScroll: true });
+    if (toAbout && url.hash) document.getElementById(url.hash.slice(1))?.scrollIntoView();
+    else window.scrollTo(0, 0);
   });
   const arrival = params.get("open");
   const target = arrival && /^\/bands\/[\w%.\-]+\/$/.test(arrival) ? new URL(arrival, location.origin) : null;
@@ -616,7 +668,7 @@
       state.q = search.value = "";
       state.sort = "";
       state.dir = "";
-      setView("grid");
+      setView("grid", true);
       history.replaceState(null, "", location.pathname);
       apply();
       window.scrollTo({ top: 0 });

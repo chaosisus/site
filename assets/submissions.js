@@ -58,7 +58,7 @@
     root.className = "addband";
     root.innerHTML = `
       <h2 id="profile-name">add a band</h2>
-      <p class="addband-note">please, only submit <strong>screamo</strong> bands with releases and stream links (bandcamp or youtube only)</p>
+      <p class="addband-note">please submit <a href="/about/#add-a-band"><strong>screamo</strong></a> bands with releases and playable streams.</p>
       <p class="addband-success" role="status" tabindex="-1" hidden></p>
       <form>
         <div hidden aria-hidden="true"><label for="add-website">website</label><input id="add-website" name="_website" type="text" tabindex="-1" autocomplete="off"></div>
@@ -117,9 +117,13 @@
           form.reset();
           dup.hidden = true;
           out.textContent = "";
-          success.replaceChildren(document.createTextNode("thanks, the band was submitted and it will be manually reviewed"), document.createElement("br"));
+          success.replaceChildren(document.createTextNode("thanks, your submitted band will be manually reviewed "));
           const note = document.createElement("em");
-          note.textContent = "note: the band might not be approved if it's not related to screamo scene or has no valid streams, if you disagree or have any corrections please send an email to hey@chaosis.us";
+          note.append("(if you don't see it later, please ");
+          const policy = document.createElement("a");
+          policy.href = "/about/#add-a-band";
+          policy.textContent = "read here";
+          note.append(policy, ")");
           success.append(note);
           success.hidden = false;
           body.closest('.panel').scrollTop = 0;
