@@ -1,0 +1,61 @@
+name: Yesterday Once More
+slug: yesterday-once-more
+aka: []
+genres:
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: Birmingham
+region: England
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: []
+description: Birmingham screamo with members of Snooker and Martin Randal Travel.
+description_source:
+  label: starsasmirrors
+  url: https://www.youtube.com/watch?v=QR50wvQZ2Mc
+photo: null
+links: []
+releases:
+- title: Demo
+  type: ep
+  year: 2024
+  source: https://www.youtube.com/watch?v=QR50wvQZ2Mc
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/QR50wvQZ2Mc/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=QR50wvQZ2Mc
+    platform: youtube
+    embed:
+      type: youtube
+      video: QR50wvQZ2Mc
+    tracks:
+    - title: one
+      start: 0
+    - title: two
+      start: 34
+    - title: three
+      start: 87
+    - title: four
+      start: 100
+    - title: five
+      start: 120
+    - title: six
+      start: 131
+    - title: seven
+      start: 225
+    - title: eight
+      start: 272
+  with_links: []
+live: []
+members: []
+connected: []
+sources: []
