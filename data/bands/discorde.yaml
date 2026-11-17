@@ -21,7 +21,14 @@ status_note: 'latest record: La Messe Est Dite (2013)'
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/discorde-1e8b0de50f24f78c.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=C80TEEOw7Qc&t=218s
+  credit: Minotaur ΔΣΦ
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://discorde.bandcamp.com

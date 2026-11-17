@@ -21,7 +21,14 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://i0.wp.com/rockbloggen.se/wp-content/uploads/2026/03/Pixie-seawynde.jpg?resize=650%2C488&ssl=1
+  width: 650
+  height: 488
+  page: https://rockbloggen.se/nyheter/herdagger-myriada-och-pixie-seawynde-kafe-44-stockholm-2026-02-26/
+  credit: Rockbloggen / Ingela Manlig (article author)
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://pixieseawynde.bandcamp.com

@@ -22,7 +22,14 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://idioteq.com/wp-content/uploads/2025/01/ATERSTOD-5-min.jpg
+  width: 1200
+  height: 1627
+  page: https://idioteq.com/swedish-and-german-screamo-unites-on-the-newest-split-from-aterstod-and-meisel/
+  credit: idioteq.com
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://aterstod.bandcamp.com

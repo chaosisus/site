@@ -20,7 +20,14 @@ description: Afsa is a screamo band from Singapore.
 description_source:
   label: Bandcamp
   url: https://afsa.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/afsa-322864debdc21857.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=yZv7j3fJz98&t=36s
+  credit: AFSA
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://afsa.bandcamp.com

@@ -24,7 +24,14 @@ description: American hardcore band from Philadelphia, Pennsylvania, United Stat
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/382341-Balboa-5
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/balboa-805b1dae001dc7f1.jpg
+  width: 640
+  height: 480
+  page: https://www.youtube.com/watch?v=7xg2tJ2pjJU&t=37s
+  credit: Forge Again Records
+  license: Not stated
+  reviewed: true
 links:
 - label: discogs
   url: https://www.discogs.com/artist/382341-Balboa-5

@@ -22,7 +22,14 @@ description: Screamo del oeste since 2017
 description_source:
   label: Bandcamp
   url: https://desphogve.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/desphogve-2b0e10c7c7cf28a2.jpg
+  width: 640
+  height: 352
+  page: https://www.youtube.com/watch?v=4n06rRqkJIY&t=38s
+  credit: Luca
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://desphogve.bandcamp.com

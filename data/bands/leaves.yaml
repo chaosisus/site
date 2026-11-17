@@ -24,7 +24,14 @@ description: Screamo from Jena, Germany
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/.leaves/+wiki
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/leaves-b9524af98894f183.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=J5siTdWP44c&t=1015s
+  credit: leaves punx
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://leaveshc.bandcamp.com

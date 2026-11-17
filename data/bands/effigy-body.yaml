@@ -18,12 +18,7 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f9c947de9c0b4f1e08c37c2adc84b933.jpg
-  width: 1242
-  height: 1242
-  page: https://www.last.fm/music/effigy+body
-  credit: Last.fm
+photo: null
 links:
 - label: bandcamp
   url: https://effigybody.bandcamp.com

@@ -20,7 +20,14 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://i0.wp.com/seancarnage.com/wp-content/uploads/2022/01/oblongata-chris-warped-4.jpg?fit=960%2C652&ssl=1
+  width: 960
+  height: 652
+  page: https://seancarnage.com/oblongata-destroys-chris-warped-records/
+  credit: Sean Carnage
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://oblongata216330.bandcamp.com

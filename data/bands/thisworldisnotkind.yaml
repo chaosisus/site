@@ -26,7 +26,14 @@ description: Midwest Coast screamo.
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/thisworldisnotkind/+wiki
-photo: null
+photo:
+  url: https://images.squarespace-cdn.com/content/v1/5f15f820ac77da2f756546ef/01544964-f1c2-4106-b0c9-f732ec8be501/DSCF5093.jpg
+  width: 2500
+  height: 3750
+  page: https://www.notjustaphase.net/articles/thisworldisnotkind
+  credit: '@ghostfinder.jpg'
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://twinkscreamo.bandcamp.com

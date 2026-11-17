@@ -23,7 +23,14 @@ description: Seesaw is a hardcore/screamo band from Milan, Italy. They released 
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/Seesaw/+wiki
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/seesaw-1c30d1c35ca12ef8.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=mb4n5FEO0dE&t=70s
+  credit: See saw
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://seesaw.bandcamp.com

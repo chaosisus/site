@@ -23,7 +23,14 @@ description: Hardcore/screamo band out of Asheville, NC.
 description_source:
   label: Bandcamp
   url: https://forgetme.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/forget-me-95b4e442b48fb19b.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=2-tTLO0zpSc&t=50s
+  credit: christopher stinnett
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://forgetme.bandcamp.com

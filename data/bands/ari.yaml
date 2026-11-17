@@ -23,7 +23,14 @@ description: Ari is a screamo band from Bordeaux, France.
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/Ari/+wiki
-photo: null
+photo:
+  url: https://tchacc.fr/wp-content/uploads/2024/04/Ari_01-scaled.jpg
+  width: 2560
+  height: 1080
+  page: https://tchacc.fr/nos-talents/ari/
+  credit: '@stef_curiclifephotography'
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://ariscreamo.bandcamp.com

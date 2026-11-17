@@ -17,12 +17,7 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f5ac3efaf7619955a0d71c41a8fe7673.jpg
-  width: 1200
-  height: 1200
-  page: https://www.last.fm/music/wooden+lamb
-  credit: Last.fm
+photo: null
 links:
 - label: bandcamp
   url: https://woodenlamb.bandcamp.com

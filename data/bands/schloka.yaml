@@ -23,7 +23,14 @@ description: Malaysian hardcore band from Kuala Lumpur.
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/3900165-Schloka
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/schloka-6a2ffe64a8824349.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=gf2i_48967Y&t=185s
+  credit: Khairin Syafiq
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://schloka.bandcamp.com

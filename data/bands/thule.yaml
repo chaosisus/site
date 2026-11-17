@@ -20,7 +20,14 @@ description: Post-metal and emoviolence band from Toluca, Mexico.
 description_source:
   label: Bandcamp
   url: https://bosquedetule.bandcamp.com
-photo: null
+photo:
+  url: https://f4.bcbits.com/img/0025785032_10.jpg
+  width: 1200
+  height: 800
+  page: https://bosquedetule.bandcamp.com
+  credit: Artist profile
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://bosquedetule.bandcamp.com

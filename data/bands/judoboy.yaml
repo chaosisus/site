@@ -20,11 +20,13 @@ periods: null
 description: null
 description_source: null
 photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/08107898197d47d6c70ed64375ef1e92.jpg
-  width: 401
-  height: 350
-  page: https://www.last.fm/music/judoboy
-  credit: Last.fm
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/judoboy-99f942bc0f85f864.jpg
+  width: 235
+  height: 251
+  page: https://www.disagreement.net/concerts/030315liberationday.html
+  credit: www.disagreement.net
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://judoboy.bandcamp.com

@@ -20,11 +20,13 @@ description_source:
   label: Bandcamp
   url: https://gardenwallskramz.bandcamp.com
 photo:
-  url: https://f4.bcbits.com/img/0041947862_10.jpg
-  width: 1024
-  height: 497
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/garden-walls-e7a0d197727cde13.jpg
+  width: 700
+  height: 700
   page: https://gardenwallskramz.bandcamp.com
-  credit: Bandcamp
+  credit: gardenwallskramz.bandcamp.com
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://gardenwallskramz.bandcamp.com

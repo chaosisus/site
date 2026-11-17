@@ -19,7 +19,14 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/edward-abbey-d836e879fa5a77fa.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=_7IywbqMigI&t=1093s
+  credit: Rishabhd_mp3
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://edwardabbey.bandcamp.com

@@ -19,12 +19,7 @@ status_note: 'latest record: demo (2026)'
 periods: null
 description: null
 description_source: null
-photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/89e1c898832fe4fb98c6d95c64d801e3.jpg
-  width: 150
-  height: 150
-  page: https://www.last.fm/music/Livyatan
-  credit: Last.fm
+photo: null
 links:
 - label: bandcamp
   url: https://livyatansass.bandcamp.com

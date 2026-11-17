@@ -21,11 +21,13 @@ periods: null
 description: null
 description_source: null
 photo:
-  url: https://f4.bcbits.com/img/0039645979_10.jpg
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/goodbye-dragon-inn-3f0a82e28116e37d.jpg
   width: 1200
   height: 1200
   page: https://goodbyedragoninnhc.bandcamp.com
-  credit: Bandcamp
+  credit: goodbyedragoninnhc.bandcamp.com
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://goodbyedragoninnhc.bandcamp.com

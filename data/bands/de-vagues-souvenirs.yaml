@@ -18,7 +18,14 @@ status_note: 'latest record: Demo (2025)'
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/de-vagues-souvenirs-c4ef382c46d2e100.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=WOZGFeIZcSs&t=548s
+  credit: Bruno Guézennec
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://devaguessouvenirs.bandcamp.com

@@ -22,7 +22,14 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://substackcdn.com/image/fetch/$s_!x5lT!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe524afd8-8fd8-429e-a3cd-f1addb8ec870_1600x1200.jpeg
+  width: 1456
+  height: 1092
+  page: https://normalcanadianwoman.substack.com/p/ncw-interviews-and-always
+  credit: normalcanadianwoman.substack.com
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://andalways.bandcamp.com

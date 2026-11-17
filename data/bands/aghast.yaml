@@ -23,7 +23,14 @@ description: French screamo punk band from Tarbes.
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/1469808-Aghast-4
-photo: null
+photo:
+  url: https://www.metalorgie.com/media/cache/band_hero/images/band/picture/Aghast.jpg
+  width: 1280
+  height: 959
+  page: https://www.metalorgie.com/groupe/Aghast
+  credit: Metalorgie
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://aghast1.bandcamp.com

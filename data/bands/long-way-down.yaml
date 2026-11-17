@@ -26,7 +26,14 @@ description: southeast screamo.
 description_source:
   label: Bandcamp
   url: https://longwaydown912.bandcamp.com
-photo: null
+photo:
+  url: https://images.squarespace-cdn.com/content/v1/5f15f820ac77da2f756546ef/ab78cbab-4779-4590-9235-5ef66f0c6af2/lwd4.jpg
+  width: 2048
+  height: 1536
+  page: https://www.notjustaphase.net/articles/long.way.down
+  credit: '@thurstontakespictures'
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://longwaydown912.bandcamp.com

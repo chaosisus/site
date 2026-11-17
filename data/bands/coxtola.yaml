@@ -23,7 +23,14 @@ description: Italian emo-punk band from the Sondrio area, Valtellina, near Milan
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/4293648-coXtola
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/coxtola-8d552b6b6ad52db1.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=S55NgMNr280&t=941s
+  credit: coxtola
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://coxtola.bandcamp.com

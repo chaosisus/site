@@ -20,7 +20,14 @@ description: Band from Calgary, Alberta, formed in 2009. Self-titled cassette re
 description_source:
   label: Bandcamp
   url: https://telfyrcalgary.bandcamp.com
-photo: null
+photo:
+  url: https://f4.bcbits.com/img/0000038475_10.jpg
+  width: 600
+  height: 600
+  page: https://telfyrcalgary.bandcamp.com
+  credit: Artist profile
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://telfyrcalgary.bandcamp.com

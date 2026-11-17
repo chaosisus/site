@@ -21,7 +21,14 @@ description: Rusk Remo - emo band from Tomsk, Russia.
 description_source:
   label: Bandcamp
   url: https://ruskremo.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/rusk-remo-41ca9ea2dc75da6c.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=BjrFx83bdu8&t=198s
+  credit: ggwlf
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://ruskremo.bandcamp.com

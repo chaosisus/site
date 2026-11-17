@@ -21,7 +21,14 @@ description: minneapolis lipstick core
 description_source:
   label: Bandcamp
   url: https://palmercommalaura.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/palmer-comma-laura-b5e3e650ef7ab2a7.jpg
+  width: 854
+  height: 480
+  page: https://www.youtube.com/watch?v=B32SsCZTPhA&t=420s
+  credit: loudfarter
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://palmercommalaura.bandcamp.com

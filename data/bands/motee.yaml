@@ -20,7 +20,14 @@ status_basis: source
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://f4.bcbits.com/img/0047835808_10.jpg
+  width: 1105
+  height: 647
+  page: https://moteeband.bandcamp.com
+  credit: Artist profile
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://moteeband.bandcamp.com

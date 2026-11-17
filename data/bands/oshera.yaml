@@ -26,11 +26,13 @@ description_source:
   label: Bandcamp
   url: https://oshera.bandcamp.com
 photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/8a4a38371f9b0b8b194cc35eb3c66754.jpg
-  width: 538
-  height: 640
-  page: https://www.last.fm/music/Oshera
-  credit: Last.fm
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/oshera-3331c4245541a64c.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=vWKCWf2RI7g&t=1290s
+  credit: Conor
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://oshera.bandcamp.com

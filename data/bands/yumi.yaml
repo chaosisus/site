@@ -19,7 +19,14 @@ description: Yumi is a screamo band from Singapore.
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/Yumi/+wiki
-photo: null
+photo:
+  url: https://www.idioteq.com/wp-content/uploads/2014/10/YUMI-band.jpg
+  width: 636
+  height: 424
+  page: https://idioteq.com/singapore-screamo-punks-yumi-streaming-their-debut-lp/
+  credit: idioteq.com
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://yumisg.bandcamp.com

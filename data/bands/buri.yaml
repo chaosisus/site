@@ -20,7 +20,14 @@ status_note: 'latest record: Розпач І Докори (2024)'
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/buri-9754994ab497d5d2.jpg
+  width: 986
+  height: 720
+  page: https://www.youtube.com/watch?v=BigwC3FqWFM&t=426s
+  credit: Defendry Archives
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://buri.bandcamp.com

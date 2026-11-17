@@ -20,7 +20,14 @@ status_note: 'latest record: 2026 Demo (2026)'
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/je-souhaite-d5487970ebc70cf8.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=UGp8CrND4nk&t=1009s
+  credit: Wombstone Grindcore
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://jesouhaite.bandcamp.com

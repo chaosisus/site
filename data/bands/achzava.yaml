@@ -20,7 +20,14 @@ status_note: 'latest record: viel besser als gestern (2016)'
 periods: null
 description: null
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/achzava-b644c3050d39f8fd.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=yM4XFboUMAw&t=127s
+  credit: achzava achzava
+  license: Not stated
+  reviewed: true
 links:
 - label: bandcamp
   url: https://achzava.bandcamp.com
