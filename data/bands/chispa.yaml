@@ -85,7 +85,7 @@ releases:
   source: https://www.discogs.com/release/2703277-Enfold-Chispa-Enfold-Chispa
   with_links:
   - name: Enfold
-    slug: null
+    slug: enfold
 - title: Obstinator
   type: ep
   year: 1999
@@ -125,7 +125,7 @@ members:
   - name: Marr
     slug: null
   - name: Enfold
-    slug: null
+    slug: enfold
   - name: Loxiran
     slug: loxiran
   - name: Linsay
@@ -190,6 +190,10 @@ connected:
   - Dennis Becker
   - Norman Kolodziej
   - Thomas Troeger
+- name: Enfold
+  slug: enfold
+  via:
+  - Oliver Koch
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/890684-Chispa

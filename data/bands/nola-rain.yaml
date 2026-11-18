@@ -1,0 +1,57 @@
+name: NOLA RAIN
+slug: nola-rain
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: NOLA RAIN play screamo and post-hardcore from Berlin. Their five-track EP neon love includes the earlier single home ain’t never home.
+description_source:
+  label: Bandcamp
+  url: https://nolarain.bandcamp.com/album/neon-love
+photo:
+  url: https://f4.bcbits.com/img/0047748271_10.jpg
+  width: 1200
+  height: 1151
+  page: https://nolarain.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nolarain.bandcamp.com
+releases:
+- title: neon love
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0638209721_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nolarain.bandcamp.com/album/neon-love
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3164931832
+  source: https://nolarain.bandcamp.com/album/neon-love
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Nola+Rain
+- label: Bandcamp
+  url: https://nolarain.bandcamp.com

@@ -1,0 +1,115 @@
+name: Meraine
+slug: meraine
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- noise
+country: Germany
+country_code: DE
+city: Lüdenscheid
+region: North Rhine-Westphalia
+geo:
+  lat: 51.2198
+  lon: 7.6295
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Meraine formed in Lüdenscheid from the remaining members of Akela. They followed their demo with a self-titled album that combines atmospheric passages with faster, rougher hardcore.
+description_source:
+  label: Moment of Collapse Records
+  url: https://shop.momentofcollapse.com/products/meraine-meraine-cd
+photo:
+  url: https://f4.bcbits.com/img/0008500369_10.jpg
+  width: 1200
+  height: 800
+  page: https://meraine.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://meraine.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://i.discogs.com/hXKM8-Ub2qU-b3RHHcs62lrFckVJBJIPxGlg__9NsFQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTI2/NDEtMTQ1MTUwOTY0/NS01MTY3LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/7912641-Meraine-Demo
+- title: Meraine
+  type: lp
+  year: 2016
+  cover:
+    url: https://f4.bcbits.com/img/a1775461130_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meraine.bandcamp.com/album/meraine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 575643765
+    tracks:
+    - title: Empathy
+      seconds: 191.827
+    - title: Teeth
+      seconds: 106.187
+    - title: Entropy
+      seconds: 119.533
+    - title: Limbs
+      seconds: 124.507
+    - title: Rusted Veins
+      seconds: 157.813
+    - title: Black Raven
+      seconds: 199.0
+    - title: Floatage
+      seconds: 127.547
+    - title: Abandon
+      seconds: 365.627
+    - title: Marrow
+      seconds: 341.267
+  source: https://meraine.bandcamp.com/album/meraine
+  with: []
+live: []
+members:
+- name: Jan
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Akela
+    slug: null
+- name: Simon
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Akela
+    slug: null
+- name: Joti
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Akela
+    slug: null
+- name: Flo
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Akela
+    slug: null
+connected: []
+sources:
+- label: Bandcamp
+  url: https://meraine.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/4794641-Meraine

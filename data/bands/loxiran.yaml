@@ -62,7 +62,7 @@ members:
   - name: Marr
     slug: null
   - name: Enfold
-    slug: null
+    slug: enfold
   - name: Chispa
     slug: chispa
   - name: Linsay
@@ -131,6 +131,10 @@ connected:
   - Dennis Becker
   - Norman Kolodziej
   - Thomas Troeger
+- name: Enfold
+  slug: enfold
+  via:
+  - Oliver Koch
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Loxiran
