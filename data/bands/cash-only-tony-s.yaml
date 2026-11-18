@@ -33,30 +33,38 @@ links:
 - label: bandcamp
   url: https://cashonlytonys.bandcamp.com
 releases:
-- title: Left Hand Exercise
-  type: ep
-  year: 2023
+- title: demo
+  type: lp
+  year: 2025
   with: []
   cover:
-    url: https://i.discogs.com/1YGezsblagBgD84yBQtqL1WmjKqTcaGY4Mu9eF8DY8I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzU4/Mzk0LTE3NDUxNTk4/MjctMTYxMi5qcGVn.jpeg
-    width: 500
-    height: 500
+    url: https://i.ytimg.com/vi/YEyUpkSdc5I/maxresdefault.jpg
+    width: 1280
+    height: 720
   listen:
-    url: https://www.youtube.com/watch?v=TgSsDNw29ec
+    url: https://www.youtube.com/playlist?list=OLAK5uy_muDdNF_nOyq-HRKpxTOHn0nIqOgwxKoYA
     platform: youtube
     embed:
       type: youtube
-      video: TgSsDNw29ec
+      playlist: OLAK5uy_muDdNF_nOyq-HRKpxTOHn0nIqOgwxKoYA
     tracks:
-    - title: Albert Gay
-      start: 0
-    - title: Scott Song
-      start: 177
+    - title: 'Medic Non-Emergency: Unit PA Dead On Set'
+      seconds: 124
+    - title: Mackin' At Maria
+      seconds: 69
+    - title: Fuck Maria
+      seconds: 146
+    - title: Which Chipmunk Is Getting The Best Head? (Obviously It's Theodore!)
+      seconds: 161
+    - title: 7 Leaf Clover
+      seconds: 234
+    - title: Rosa
+      seconds: 86
+    - title: xDANNYx
+      seconds: 181
     - title: Seymour Waits For Fry
-      start: 365
-    - title: $10 Burger, Tots, 2 Beer
-      start: 558
-  source: https://www.discogs.com/release/33758394-Cash-Only-Tonys-Left-Hand-Exercise
+      seconds: 217
+  source: https://www.youtube.com/playlist?list=OLAK5uy_muDdNF_nOyq-HRKpxTOHn0nIqOgwxKoYA
   with_links: []
 - title: Split
   type: split
