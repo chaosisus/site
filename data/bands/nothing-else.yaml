@@ -79,47 +79,7 @@ releases:
     slug: null
   - name: Plaintive
     slug: null
-live:
-- title: Nothing Else - Peyton Allen (LIVE) | Young Saints Conference 2019
-  url: https://www.youtube.com/watch?v=BmpSesuhiwY
-  channel: Young Saints
-  kind: full_set
-  year: 2019
-  seconds: 726
-  views: 1003042
-  embed:
-    type: youtube
-    video: BmpSesuhiwY
-- title: Nothing Else | The Altar Sessions | Rick Pino & Abbie Gamboa
-  url: https://www.youtube.com/watch?v=tdeZaWVugMw
-  channel: Watershed Music Group
-  kind: session
-  year: 2024
-  seconds: 556
-  views: 279064
-  embed:
-    type: youtube
-    video: tdeZaWVugMw
-- title: Nothing Else (LIVE) Full Set | Prayer Room Legacy Nashville
-  url: https://www.youtube.com/watch?v=83WEax-kuCI
-  channel: Legacy Nashville
-  kind: full_set
-  year: 2021
-  seconds: 3676
-  views: 78561
-  embed:
-    type: youtube
-    video: 83WEax-kuCI
-- title: Nothing Else (Acoustic) - UPPERROOM Prayer Set
-  url: https://www.youtube.com/watch?v=4MUsYPaA3GY
-  channel: Upperroom Worship Moments
-  kind: full_set
-  year: 2024
-  seconds: 2439
-  views: 6685
-  embed:
-    type: youtube
-    video: 4MUsYPaA3GY
+live: []
 members: []
 connected: []
 sources:

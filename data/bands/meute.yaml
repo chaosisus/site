@@ -90,37 +90,7 @@ releases:
   with_links:
   - name: PVST
     slug: null
-live:
-- title: MEUTE - Full Performance (Live on KEXP)
-  url: https://www.youtube.com/watch?v=2OF-xpiZlGU
-  channel: KEXP
-  kind: session
-  year: 2025
-  seconds: 1915
-  views: 351180
-  embed:
-    type: youtube
-    video: 2OF-xpiZlGU
-- title: MEUTE - LoCKeDoWN2 (Live on KEXP)
-  url: https://www.youtube.com/watch?v=3MVBoIZGf-E
-  channel: KEXP
-  kind: session
-  year: 2025
-  seconds: 469
-  views: 23163
-  embed:
-    type: youtube
-    video: 3MVBoIZGf-E
-- title: MEUTE - Rooftop Session [Full Length]
-  url: https://www.youtube.com/watch?v=7FVC11hQNWE
-  channel: MEUTE
-  kind: session
-  year: 2020
-  seconds: 2180
-  views: 2483227
-  embed:
-    type: youtube
-    video: 7FVC11hQNWE
+live: []
 members:
 - name: Jipé
   id: null

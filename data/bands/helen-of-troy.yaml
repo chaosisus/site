@@ -154,27 +154,7 @@ releases:
       video: 2B9IyXzlP2M
   source: https://www.discogs.com/release/2245975-Helen-Of-Troy-2-For-All-Who-Have-Sailed-Foreign-Seas
   with_links: []
-live:
-- title: Helen of Troy (1957) - Full Movie in English / Greek Mythology
-  url: https://www.youtube.com/watch?v=peT3VOxaxHw
-  channel: Movie Snack
-  kind: full_set
-  year: 2025
-  seconds: 10481
-  views: 81685
-  embed:
-    type: youtube
-    video: peT3VOxaxHw
-- title: Helen of Troy at King's College London
-  url: https://www.youtube.com/watch?v=rhMdcTcKiZU
-  channel: Bettany Hughes
-  kind: full_set
-  year: 2013
-  seconds: 2679
-  views: 32895
-  embed:
-    type: youtube
-    video: rhMdcTcKiZU
+live: []
 members:
 - name: Sean Miller
   id: discogs:1484695

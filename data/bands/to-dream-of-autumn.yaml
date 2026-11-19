@@ -180,17 +180,7 @@ releases:
   with_links:
   - name: Bright Calm Blue
     slug: bright-calm-blue
-live:
-- title: To Dream of Autumn - Live on WNYU (2000)
-  url: https://www.youtube.com/watch?v=vCjw1jkBjlE
-  channel: strickenofficeworker
-  kind: full_set
-  year: 2000
-  seconds: 1773
-  views: 145
-  embed:
-    type: youtube
-    video: vCjw1jkBjlE
+live: []
 members:
 - name: Adam Heathcott
   id: discogs:531146

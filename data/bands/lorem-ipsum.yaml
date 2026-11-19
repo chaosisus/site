@@ -84,63 +84,7 @@ releases:
       track: 1834328948
   source: https://loremipsumtrio.bandcamp.com/album/m-me-quand-ta-main-quittera-la-mienne
   with_links: []
-live:
-- title: LOREM IPSUM - BACKYARD ON THE MOON - Audio Set - SVEN SACHS
-  url: https://www.youtube.com/watch?v=S8iZvF-Lw6E
-  channel: 360° SOUND PROJECT
-  kind: full_set
-  year: 2021
-  seconds: 4793
-  views: 844
-  embed:
-    type: youtube
-    video: S8iZvF-Lw6E
-- title: Lorem Ipsum live at Alternative FM
-  url: https://www.youtube.com/watch?v=nN-VihP_AxQ
-  channel: Lorem Ipsum
-  kind: full_set
-  year: 2022
-  seconds: 1017
-  views: 245
-  embed:
-    type: youtube
-    video: nN-VihP_AxQ
-- title: Lorem Ipsum Live session Test
-  url: https://www.youtube.com/watch?v=qbfDqmzbTYc
-  channel: Ashiful Islam (Ashik)
-  kind: session
-  year: 2020
-  seconds: 1742
-  views: 8
-  embed:
-    type: youtube
-    video: qbfDqmzbTYc
-- title: "Lorem ipsum's Live broadcast \U0001F534 #asmr #satisfying"
-  url: https://www.youtube.com/watch?v=q-oeWUlX_bk
-  channel: Lorem ipsum
-  kind: full_set
-  year: 2026
-  seconds: 7771
-  views: 5
-  embed: null
-- title: Lorem ipsum's Live broadcast
-  url: https://www.youtube.com/watch?v=Lx47JqNv3I0
-  channel: Lorem ipsum
-  kind: full_set
-  year: 2026
-  seconds: 6205
-  views: 1
-  embed: null
-- title: Lorem Ipsum -  Sheela Na Gig (@ PX Live)
-  url: https://www.youtube.com/watch?v=g8XXifb90yQ
-  channel: Lorem Ipsum
-  kind: live_song
-  year: 2020
-  seconds: 202
-  views: 642
-  embed:
-    type: youtube
-    video: g8XXifb90yQ
+live: []
 members:
 - name: Maxime Dufossé
   id: discogs:7023469

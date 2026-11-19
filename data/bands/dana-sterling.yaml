@@ -53,27 +53,7 @@ releases:
       track: 1906340850
   source: https://dontpanicitsadistro.bandcamp.com/album/departure
   with_links: []
-live:
-- title: Dana Sterling Live Stream
-  url: https://www.youtube.com/watch?v=vtF5V1LAyn4
-  channel: Dana Sterling
-  kind: full_set
-  year: 2025
-  seconds: 1860
-  views: 7
-  embed:
-    type: youtube
-    video: vtF5V1LAyn4
-- title: Dana Sterling Live Stream
-  url: https://www.youtube.com/watch?v=ldRU8rj3RQY
-  channel: Dana Sterling
-  kind: live_song
-  year: 2025
-  seconds: 361
-  views: 5
-  embed:
-    type: youtube
-    video: ldRU8rj3RQY
+live: []
 members: []
 connected: []
 sources:

@@ -140,27 +140,7 @@ releases:
   with_links:
   - name: Jeromes Dream
     slug: jeromes-dream
-live:
-- title: Amalgamation | One Shot - 1 | Advance Accounts | CA Inter May 2025 | CA Rakesh Kalra
-  url: https://www.youtube.com/watch?v=XJdot8oqJ1U
-  channel: Unacademy CA Intermediate Group 1 & Group 2
-  kind: full_set
-  year: 2025
-  seconds: 3102
-  views: 14695
-  embed:
-    type: youtube
-    video: XJdot8oqJ1U
-- title: Amalgamation "Resurrected" live at  Space Theatre, San Francisco
-  url: https://www.youtube.com/watch?v=YB5_czQyKOs
-  channel: Amalgamation
-  kind: live_song
-  year: 2019
-  seconds: 88
-  views: 370
-  embed:
-    type: youtube
-    video: YB5_czQyKOs
+live: []
 members:
 - name: Jacob Long
   id: discogs:604577

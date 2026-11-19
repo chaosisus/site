@@ -66,17 +66,7 @@ releases:
       track: 2699898021
   source: https://sweetheartsmusic.bandcamp.com/album/ep2
   with_links: []
-live:
-- title: QMF Freeza presents Sweethearts Live Stream
-  url: https://www.youtube.com/watch?v=NKJ0Rp6N6SM
-  channel: Sweethearts band
-  kind: full_set
-  year: 2021
-  seconds: 3670
-  views: 1552
-  embed:
-    type: youtube
-    video: NKJ0Rp6N6SM
+live: []
 members:
 - name: Doug Bartholomew
   id: null

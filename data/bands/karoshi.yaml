@@ -99,37 +99,7 @@ releases:
       track: 2990215209
   source: https://karoshicrust.bandcamp.com/album/finale
   with_links: []
-live:
-- title: Karoshi Live at Into the Music
-  url: https://www.youtube.com/watch?v=iT1qwWuNW4A
-  channel: Bartment
-  kind: full_set
-  year: 2019
-  seconds: 851
-  views: 244
-  embed:
-    type: youtube
-    video: iT1qwWuNW4A
-- title: Karoshi Live at Punk Club 248
-  url: https://www.youtube.com/watch?v=xsITIg1REUk
-  channel: Bartment
-  kind: full_set
-  year: 2016
-  seconds: 791
-  views: 391
-  embed:
-    type: youtube
-    video: xsITIg1REUk
-- title: Karoshi Live in Winnipeg, Canada 12/10/23
-  url: https://www.youtube.com/watch?v=Mzyv2kWpf2A
-  channel: Bartment
-  kind: full_set
-  year: 2023
-  seconds: 1272
-  views: 124
-  embed:
-    type: youtube
-    video: Mzyv2kWpf2A
+live: []
 members: []
 connected:
 - name: Apostles Of Eris

@@ -121,27 +121,7 @@ releases:
   with_links:
   - name: They Found My Naked Corpse Face Down In The Snow
     slug: they-found-my-naked-corpse-face-down-in-the-snow
-live:
-- title: Occam's Razor Live Feed
-  url: https://www.youtube.com/watch?v=QDSF1env9xE
-  channel: Occam's Razor Food & Canning
-  kind: full_set
-  year: 2026
-  seconds: 2127
-  views: 6
-  embed:
-    type: youtube
-    video: QDSF1env9xE
-- title: Occam's Razor Live Feed
-  url: https://www.youtube.com/watch?v=dtkKpoEOmRU
-  channel: Occam's Razor Food & Canning
-  kind: full_set
-  year: 2026
-  seconds: 2573
-  views: 4
-  embed:
-    type: youtube
-    video: dtkKpoEOmRU
+live: []
 members:
 - name: Mikey O'Connell
   id: discogs:2516379
