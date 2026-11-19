@@ -90,7 +90,13 @@ live:
   embed:
     type: youtube
     video: Aw4LJELyH30
-members: []
+members:
+- name: Oleh Tarasov
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

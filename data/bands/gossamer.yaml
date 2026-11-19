@@ -67,7 +67,45 @@ releases:
   source: https://gossamerskramz.bandcamp.com/album/everything-that-meant-anything-has-lost-all-meaning
   with_links: []
 live: []
-members: []
+members:
+- name: Rebecca Hammond
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Nicole Squires
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Liam Ryan
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Jack Heneghan
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Kuronuma
+    slug: kuronuma
+  - name: Longmay
+    slug: longmay
+- name: Damon Dooley
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Kuronuma
+    slug: kuronuma
+  - name: Longmay
+    slug: longmay
 connected:
 - name: Longmay
   slug: longmay

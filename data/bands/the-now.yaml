@@ -93,7 +93,8 @@ members:
 - name: Dave Turtzo
   id: discogs:681944
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Tornado Of Knives

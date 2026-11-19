@@ -100,13 +100,17 @@ members:
 - name: Nicholas M
   id: discogs:108589
   status: current
-  roles: []
+  roles:
+  - bass
+  - guitar
   years: null
   also: []
 - name: Stephen Pierce
   id: discogs:1332029
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Ampere
@@ -122,7 +126,8 @@ members:
 - name: Robbie Rose
   id: discogs:6839369
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: How to Beat A Dead Horse

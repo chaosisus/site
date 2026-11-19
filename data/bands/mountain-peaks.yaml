@@ -72,7 +72,38 @@ live:
   embed:
     type: youtube
     video: uJzrlB4E1d0
-members: []
+members:
+- name: Luke Wojciechowski
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Tim Burden
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Emma Thomas
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Laurence
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

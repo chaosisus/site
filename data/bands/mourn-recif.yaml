@@ -102,7 +102,38 @@ live:
   embed:
     type: youtube
     video: szRO8gbCIf0
-members: []
+members:
+- name: Jason
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Branden
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: David
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ron
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -171,6 +171,8 @@ members:
     slug: null
   - name: Мятеж
     slug: myatezh
+  - name: MRTEX
+    slug: mrtex
 - name: Kerry-Jo Pries
   id: discogs:1581663
   status: current
@@ -225,6 +227,10 @@ connected:
   - Kerry-Jo Pries
 - name: Мятеж
   slug: myatezh
+  via:
+  - Chris Story
+- name: MRTEX
+  slug: mrtex
   via:
   - Chris Story
 sources:

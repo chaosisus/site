@@ -85,7 +85,30 @@ releases:
   source: https://www.discogs.com/release/24688937-Aillis-Myth-As-Violence
   with_links: []
 live: []
-members: []
+members:
+- name: Akhyar Bagaskara
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Fikri Suryatama
+  id: null
+  status: current
+  roles:
+  - bass
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Haris Suryadinata
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

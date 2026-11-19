@@ -196,7 +196,11 @@ members:
     slug: null
   - name: Animal Traps
     slug: null
-connected: []
+connected:
+- name: Black Line Fever
+  slug: black-line-fever
+  via:
+  - Jordan Perryman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Love+Like...+Electrocution

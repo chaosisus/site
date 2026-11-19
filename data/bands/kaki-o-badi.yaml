@@ -147,6 +147,8 @@ members:
     slug: all-these-fucking-eyes
   - name: Static Intervals
     slug: static-intervals
+  - name: Ephemera
+    slug: ephemera
 - name: Tommy Maher
   id: discogs:7088232
   status: current
@@ -202,6 +204,10 @@ connected:
   - Shawn Michael Decker
 - name: Static Intervals
   slug: static-intervals
+  via:
+  - Shawn Michael Decker
+- name: Ephemera
+  slug: ephemera
   via:
   - Shawn Michael Decker
 sources:

@@ -114,6 +114,8 @@ members:
     slug: null
   - name: Мятеж
     slug: myatezh
+  - name: MRTEX
+    slug: mrtex
 - name: Scott Aaron Dombrowski
   id: discogs:2309562
   status: former
@@ -137,6 +139,10 @@ connected:
   - Chris Story
 - name: Мятеж
   slug: myatezh
+  via:
+  - Chris Story
+- name: MRTEX
+  slug: mrtex
   via:
   - Chris Story
 sources:

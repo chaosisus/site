@@ -59,7 +59,37 @@ releases:
       side: B
   source: https://www.youtube.com/watch?v=pqZ7AT41cyU
 live: []
-members: []
+members:
+- name: Marco Walzel
+  id: discogs:1245458
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Markus Hofko
+  id: discogs:2141601
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Simon Czermak
+  id: discogs:4552386
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Nina Hille
+  id: discogs:4552387
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Ralf Bamberger
+  id: discogs:4552388
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

@@ -146,7 +146,38 @@ releases:
   - name: Carl Johnson
     slug: carl-johnson
 live: []
-members: []
+members:
+- name: Dave Norman
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: MRtex
+    slug: mrtex
+- name: Chris Story
+  id: discogs:1303823
+  status: current
+  roles:
+  - guitar
+  - bass
+  - programming
+  - electronics
+  years: null
+  also:
+  - name: The Anasazi
+    slug: the-anasazi
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: Jenny Piccolo
+    slug: null
+  - name: Makara
+    slug: makara
+  - name: Shahrazad
+    slug: shahrazad
+  - name: MRTEX
+    slug: mrtex
 connected:
 - name: Makara
   slug: makara
@@ -164,6 +195,11 @@ connected:
   slug: yaphet-kotto
   via:
   - Chris Story
+- name: MRTEX
+  slug: mrtex
+  via:
+  - Chris Story
+  - Dave Norman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/+noredirect/%D0%9C%D1%8F%D1%82%D0%B5%D0%B6

@@ -82,7 +82,43 @@ releases:
   source: https://mcdla.bandcamp.com/album/razones-para-el-olvido
   with_links: []
 live: []
-members: []
+members:
+- name: Arturo López
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jaime Vega
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dumas Ayala
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Omar Rodríguez
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Richard Ojeda
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

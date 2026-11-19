@@ -113,8 +113,28 @@ releases:
   - name: Cementerio de Luciérnagas
     slug: cementerio-de-luciernagas
 live: []
-members: []
-connected: []
+members:
+- name: Fernando
+  id: null
+  status: current
+  roles:
+  - instruments
+  - vocals
+  years: null
+  also:
+  - name: Retratos de heroína
+    slug: retratos-de-heroina
+  - name: Nepugia
+    slug: nepugia
+connected:
+- name: Retratos de heroína
+  slug: retratos-de-heroina
+  via:
+  - Fernando
+- name: Nepugia
+  slug: nepugia
+  via:
+  - Fernando
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Dear+Diary,+This+is+From+My+Teenage+Angst+to+My+Adult+Self

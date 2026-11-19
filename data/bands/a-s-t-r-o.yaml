@@ -51,7 +51,23 @@ releases:
   source: https://astrocrust.bandcamp.com/album/from-my-window
   with_links: []
 live: []
-members: []
+members:
+- name: Romain Donet
+  id: discogs:3942054
+  status: former
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Valentin Valère
+  id: discogs:6006212
+  status: former
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

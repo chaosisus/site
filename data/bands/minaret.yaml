@@ -119,7 +119,70 @@ live:
   embed:
     type: youtube
     video: R2WNiX9RD3w
-members: []
+members:
+- name: Sergey
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Oleg
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Timur
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Stanislav Dudnik
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Artemy
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mikhail
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Vyacheslav
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kirill
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Yegor
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

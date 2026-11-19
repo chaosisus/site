@@ -108,7 +108,31 @@ releases:
   source: https://battleroyalekc.bandcamp.com/album/shit-show
   with_links: []
 live: []
-members: []
+members:
+- name: Sam Hutchinson
+  id: discogs:2663785
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Dakota Shipp
+  id: discogs:3926887
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Josh Holloway
+  id: discogs:3928137
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Dalton Jones
+  id: discogs:3928138
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

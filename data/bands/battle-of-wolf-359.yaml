@@ -191,7 +191,8 @@ members:
 - name: Derek Ludwig
   id: discogs:5744390
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Lich

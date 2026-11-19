@@ -79,7 +79,57 @@ releases:
   - name: Seraphim
     slug: null
 live: []
-members: []
+members:
+- name: Jayson Bautista
+  id: discogs:1176347
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Words A Game
+    slug: words-a-game
+  - name: Crash Smash Explode
+    slug: null
+  - name: Owltian Mia
+    slug: null
+  - name: '1888'
+    slug: null
+  - name: Ursa Minor
+    slug: null
+- name: Adam Rangel
+  id: discogs:4844409
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Owltian Mia
+    slug: null
+  - name: Emberscent
+    slug: null
+- name: Jason Shipman
+  id: discogs:4844410
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Channel
+    slug: null
+- name: Brad Rosenberg
+  id: discogs:4844411
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: '1888'
+    slug: null
+- name: Brian Collins
+  id: discogs:4844412
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Channel
+    slug: null
 connected:
 - name: Words A Game
   slug: words-a-game

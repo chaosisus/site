@@ -114,7 +114,70 @@ releases:
       video: VLDg2DWIf1Q
   source: https://www.youtube.com/watch?v=VLDg2DWIf1Q
 live: []
-members: []
+members:
+- name: Mark Jorgensen
+  id: discogs:1176343
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Song Of Zarathustra
+    slug: song-of-zarathustra
+  - name: The Khayembii Communiqué
+    slug: the-khayembii-communique
+  - name: Bravo Team
+    slug: null
+  - name: The Book Of Right On
+    slug: null
+  - name: (Nineteen) Nineteen
+    slug: nineteen-nineteen
+- name: Andy Richardson
+  id: discogs:1584145
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: The Book Of Dead Names
+    slug: book-of-dead-names
+  - name: The Crush
+    slug: null
+  - name: Start.Destruct
+    slug: null
+- name: Josh
+  id: discogs:2275518
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ian Casey
+  id: discogs:4337587
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: (Nineteen) Nineteen
+    slug: nineteen-nineteen
+  - name: mil mascaras
+    slug: null
+- name: Seth Johnson
+  id: discogs:4337588
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: (Nineteen) Nineteen
+    slug: nineteen-nineteen
+  - name: Samus Aran
+    slug: null
+  - name: Book of Dead Names
+    slug: book-of-dead-names
 connected:
 - name: (Nineteen) Nineteen
   slug: nineteen-nineteen
@@ -126,6 +189,7 @@ connected:
   slug: book-of-dead-names
   via:
   - Andy Richardson
+  - Seth Johnson
 - name: Song of Zarathustra
   slug: song-of-zarathustra
   via:

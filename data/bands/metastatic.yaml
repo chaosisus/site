@@ -80,6 +80,8 @@ members:
     slug: static-intervals
   - name: WORN THROUGH
     slug: worn-through
+  - name: Felony for Existing
+    slug: felony-for-existing
 connected:
 - name: '...and no one knew'
   slug: and-no-one-knew
@@ -146,6 +148,10 @@ connected:
   slug: notion-of-distance
   via:
   - Thomas Schlatter
+- name: Felony for Existing
+  slug: felony-for-existing
+  via:
+  - Edie Quinn
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Metastatic

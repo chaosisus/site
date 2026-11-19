@@ -76,7 +76,31 @@ live:
   embed:
     type: youtube
     video: fknUR43vJ_8
-members: []
+members:
+- name: Jompi Myren
+  roles:
+  - drums
+  - vocals
+  status: former
+  id: null
+  years: null
+  also: []
+- name: Noppers Myren
+  roles:
+  - guitar
+  - vocals
+  status: former
+  id: null
+  years: null
+  also: []
+- name: Erik Fossmo
+  roles:
+  - bass
+  - vocals
+  status: former
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

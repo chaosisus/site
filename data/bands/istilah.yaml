@@ -103,7 +103,8 @@ members:
 - name: Amatos
   id: discogs:6169930
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Sjanse
@@ -112,15 +113,45 @@ members:
     slug: pathos
   - name: RATAA
     slug: null
+- name: Hazwan
+  roles:
+  - bass
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Shahrin
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also:
+  - name: SiFulan
+    slug: sifulan
+- name: Wei Xiang
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also:
+  - name: Pathos
+    slug: pathos
 connected:
 - name: Pathos
   slug: pathos
   via:
   - Amatos
+  - Wei Xiang
 - name: Sjanse
   slug: sjanse
   via:
   - Amatos
+- name: SiFulan
+  slug: sifulan
+  via:
+  - Shahrin
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Istilah

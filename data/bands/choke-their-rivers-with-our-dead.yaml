@@ -154,8 +154,10 @@ members:
 - name: Russell Ellis
   id: discogs:892648
   status: current
-  roles: []
-  years: null
+  roles:
+  - drums
+  - vocals
+  years: 2003–2004
   also:
   - name: Mitchell
     slug: null
@@ -176,7 +178,7 @@ members:
   roles:
   - bass
   - vocals
-  years: null
+  years: 2001–2002
   also:
   - name: Mitchell
     slug: null
@@ -187,7 +189,7 @@ members:
   status: former
   roles:
   - percussion
-  years: null
+  years: 2001–2002
   also:
   - name: Naptaker
     slug: null

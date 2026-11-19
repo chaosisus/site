@@ -45,7 +45,25 @@ releases:
   source: https://middlemanrecords.bandcamp.com/album/tired-device
   with_links: []
 live: []
-members: []
+members:
+- name: Ryann
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Steph
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Edie
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

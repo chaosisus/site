@@ -84,7 +84,9 @@ members:
 - name: Matt Elbows
   id: discogs:5585952
   status: current
-  roles: []
+  roles:
+  - guitar
+  - drums
   years: null
   also:
   - name: Think Don't Pray
@@ -94,11 +96,19 @@ members:
 - name: Samantha Trees
   id: discogs:5585953
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Self Rule
     slug: null
+- name: Ethan
+  roles:
+  - bass
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

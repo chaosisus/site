@@ -118,6 +118,8 @@ members:
     slug: all-these-fucking-eyes
   - name: Static Intervals
     slug: static-intervals
+  - name: Ephemera
+    slug: ephemera
 connected:
 - name: Body Of Wasps
   slug: body-of-wasps
@@ -165,6 +167,10 @@ connected:
   - Shawn Michael Decker
 - name: Static Intervals
   slug: static-intervals
+  via:
+  - Shawn Michael Decker
+- name: Ephemera
+  slug: ephemera
   via:
   - Shawn Michael Decker
 sources:

@@ -116,7 +116,26 @@ live:
   embed:
     type: youtube
     video: 260Lk1bzfSk
-members: []
+members:
+- name: Colin Blaze
+  roles:
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Blake Mawhorter
+  roles: []
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Christin Preuss
+  roles: []
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

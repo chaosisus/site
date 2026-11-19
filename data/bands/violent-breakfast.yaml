@@ -206,6 +206,13 @@ members:
   also:
   - name: Chambers
     slug: null
+- name: Marco
+  roles:
+  - guitar
+  status: unknown
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

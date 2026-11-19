@@ -129,7 +129,31 @@ members:
   also:
   - name: Tapestry
     slug: null
-connected: []
+- name: Shahrin
+  roles: []
+  status: current
+  id: null
+  years: null
+  also:
+  - name: istilah
+    slug: istilah
+- name: Sha'ari
+  roles: []
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Hazwan
+  roles: []
+  status: current
+  id: null
+  years: null
+  also: []
+connected:
+- name: istilah
+  slug: istilah
+  via:
+  - Shahrin
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/SiFulan

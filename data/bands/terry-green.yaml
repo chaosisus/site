@@ -172,8 +172,55 @@ live:
   embed:
     type: youtube
     video: 948u_9xMxSM
-members: []
-connected: []
+members:
+- name: Adam Furukawa
+  id: discogs:11538554
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Tower of Silence
+    slug: tower-of-silence
+- name: Adrian Mysliwiec
+  id: discogs:3635336
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Louis Bursey
+  id: discogs:11538551
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Marcelle
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matt Farfal
+  id: discogs:11538557
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gonzalo Arriola
+  id: discogs:15996657
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Tower of Silence
+  slug: tower-of-silence
+  via:
+  - Adam Furukawa
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Terry+Green

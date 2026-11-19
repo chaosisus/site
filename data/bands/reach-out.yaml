@@ -80,7 +80,37 @@ releases:
       side: B
   source: https://www.youtube.com/watch?v=WHCWuqn0LKw
 live: []
-members: []
+members:
+- name: Mike Martinez
+  id: discogs:362690
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Mikel Garmendia
+  id: discogs:587408
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Bob Beck
+  id: discogs:4423777
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Philip Scott
+  id: discogs:4423778
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Stacey Iguchi
+  id: discogs:4423779
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

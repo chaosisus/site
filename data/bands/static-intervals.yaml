@@ -74,6 +74,8 @@ members:
     slug: metastatic
   - name: WORN THROUGH
     slug: worn-through
+  - name: Felony for Existing
+    slug: felony-for-existing
 connected:
 - name: Déraciné
   slug: deracine
@@ -144,6 +146,14 @@ connected:
   slug: the-longer-we-stray-from-the-light
   via:
   - Shawn Decker
+- name: Ephemera
+  slug: ephemera
+  via:
+  - Shawn Michael Decker
+- name: Felony for Existing
+  slug: felony-for-existing
+  via:
+  - Edie Quinn
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Static+Intervals

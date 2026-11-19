@@ -127,7 +127,8 @@ members:
 - name: Mikey Baugher
   id: discogs:5296303
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Old Soul

@@ -148,12 +148,34 @@ members:
   roles:
   - bass
   - vocals
-  years: null
+  years: 2006–2012
   also:
   - name: AttackRobotAttack
     slug: attackrobotattack
   - name: We Are The Harvest
     slug: null
+- name: Pascal Kamphuis
+  roles:
+  - vocals
+  - guitar
+  status: current
+  id: null
+  years: 2006–2012
+  also: []
+- name: Johannes Töppers
+  roles:
+  - drums
+  status: current
+  id: null
+  years: 2011–2012
+  also: []
+- name: Maarten van der Werf
+  roles:
+  - drums
+  status: former
+  id: null
+  years: 2006–2010
+  also: []
 connected:
 - name: AttackRobotAttack
   slug: attackrobotattack

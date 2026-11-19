@@ -113,7 +113,8 @@ members:
 - name: Mike Kenway
   id: discogs:5431118
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Park Jefferson
@@ -127,7 +128,8 @@ members:
 - name: Jack Senff
   id: discogs:5801155
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Merchant Ships
@@ -139,7 +141,8 @@ members:
 - name: Josh Miller
   id: discogs:6030972
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Forget The Times
@@ -151,7 +154,8 @@ members:
 - name: Michael Gerstein
   id: discogs:8114109
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Merchant Ships
@@ -181,7 +185,8 @@ members:
 - name: Ethan Coad
   id: discogs:11532035
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected:

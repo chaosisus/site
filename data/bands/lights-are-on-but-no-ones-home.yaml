@@ -43,7 +43,13 @@ releases:
   source: https://lightsareonbutnooneshome.bandcamp.com/album/lights-are-on-but-ones-home-self-titled
   with_links: []
 live: []
-members: []
+members:
+- name: Eduardo Espitia
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

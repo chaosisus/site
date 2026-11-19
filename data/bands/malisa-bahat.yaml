@@ -159,7 +159,35 @@ live:
   embed:
     type: youtube
     video: kwxVxexRodQ
-members: []
+members:
+- name: Jakov Geček
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sanjin Gojković
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tomislav Crnković
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Denis Bilonić
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

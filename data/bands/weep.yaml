@@ -112,7 +112,14 @@ releases:
       album: 3096707949
   source: https://weep.bandcamp.com/album/the-constant-strain-of-life
 live: []
-members: []
+members:
+- name: Cerastes
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

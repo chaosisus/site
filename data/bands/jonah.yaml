@@ -106,7 +106,42 @@ releases:
   - name: The Weak Link Breaks
     slug: the-weak-link-breaks
 live: []
-members: []
+members:
+- name: Carl Rousseau
+  id: discogs:4639990
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Hubert Pelletier
+  id: discogs:4639988
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Olivier Maguire
+  id: discogs:1809856
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Olivier Roberge
+  id: discogs:4639989
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Simon Valiquette
+  id: discogs:4639991
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

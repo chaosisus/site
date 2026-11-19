@@ -57,7 +57,7 @@ members:
   status: current
   roles:
   - drums
-  years: null
+  years: 2005–2006
   also:
   - name: Sun Worship
     slug: null
@@ -110,8 +110,9 @@ members:
 - name: Forster
   id: discogs:11445479
   status: former
-  roles: []
-  years: null
+  roles:
+  - drums
+  years: 2004–2005
   also: []
 connected:
 - name: Eaves

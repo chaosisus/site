@@ -211,13 +211,15 @@ members:
 - name: Bianca Quiñones
   id: discogs:8085317
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Carlos Zamora
   id: discogs:8085318
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Discretions
@@ -225,13 +227,15 @@ members:
 - name: Cesar Bernal
   id: discogs:8085319
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Alex Vazquez
   id: discogs:8085316
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Ruptures

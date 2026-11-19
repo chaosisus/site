@@ -44,7 +44,29 @@ releases:
   source: https://lesdisquesrabat-joie.bandcamp.com/album/rj039-cluse-s-t
   with_links: []
 live: []
-members: []
+members:
+- name: Maxime Gagné
+  id: null
+  status: current
+  roles:
+  - bass
+  - drums
+  years: null
+  also: []
+- name: David Caron Proulx
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mathieu Drolet Duguay
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

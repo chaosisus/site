@@ -77,7 +77,72 @@ releases:
   - name: Plunger
     slug: null
 live: []
-members: []
+members:
+- name: Matt Werth
+  id: discogs:421672
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Aspera Ad Astra
+    slug: null
+  - name: Aspera
+    slug: null
+  - name: Favourite Sons
+    slug: null
+  - name: Nerve Generator
+    slug: null
+  - name: The Divine Hook-Up
+    slug: null
+  - name: Ricochet Rocket!
+    slug: null
+  - name: Revolver Red
+    slug: null
+- name: Clay Simmons
+  id: discogs:1471820
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Hundred Years War
+    slug: null
+  - name: Shake Ray Turbine
+    slug: null
+- name: Jonathan Lovett
+  id: discogs:1471854
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Chris Horne
+  id: discogs:2392767
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Crown Of Glory
+    slug: null
+  - name: Generation Of Vipers
+    slug: null
+- name: Dustin Clark
+  id: discogs:1412219
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Soophie Nun Squad
+    slug: null
+  - name: Shake Ray Turbine
+    slug: null
+  - name: The Insides
+    slug: null
+  - name: California
+    slug: null
 connected: []
 sources:
 - label: Last.fm

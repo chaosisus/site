@@ -67,7 +67,16 @@ releases:
   source: https://igotmytopsurgeryatclaires.bandcamp.com/album/tremors
   with_links: []
 live: []
-members: []
+members:
+- name: Serenity Claire
+  roles:
+  - guitar
+  - synthesizer
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

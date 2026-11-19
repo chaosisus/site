@@ -140,12 +140,16 @@ members:
     slug: null
   - name: Meat Shirt
     slug: null
+  - name: THEFLYINGWORKER !
+    slug: theflyingworker
 - name: Felix
   id: discogs:1546977
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: THEFLYINGWORKER !
+    slug: theflyingworker
 - name: Thomas
   id: discogs:1751708
   status: current
@@ -154,6 +158,8 @@ members:
   also:
   - name: Passion Armée
     slug: null
+  - name: THEFLYINGWORKER !
+    slug: theflyingworker
 - name: Yann Le Fur
   id: discogs:1970339
   status: current
@@ -162,17 +168,29 @@ members:
   also:
   - name: Kiss The Bottle
     slug: null
+  - name: THEFLYINGWORKER !
+    slug: theflyingworker
 - name: Manu
   id: discogs:6314797
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: THEFLYINGWORKER !
+    slug: theflyingworker
 connected:
 - name: Baron Noir
   slug: baron-noir
   via:
   - Hugues Le Corre
+- name: THEFLYINGWORKER !
+  slug: theflyingworker
+  via:
+  - Hugues Le Corre
+  - Felix
+  - Thomas
+  - Yann Le Fur
+  - Manu
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Flying+Worker!

@@ -275,20 +275,23 @@ members:
 - name: Enrico Maule
   id: discogs:4744777
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Francesco Santolin
   id: discogs:4744774
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Riccardo Ballan
   id: discogs:4744773
   status: current
-  roles: []
-  years: null
+  roles:
+  - guitar
+  years: 2011–2012
   also: []
 - name: John Lume
   id: null
@@ -315,19 +318,22 @@ members:
 - name: Luca Danieli
   id: discogs:4222327
   status: current
-  roles: []
-  years: null
+  roles:
+  - guitar
+  years: joined 2013
   also: []
 - name: Filippo Ranghiero
   id: discogs:4744776
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Stefano Santagiuliana
   id: discogs:4744775
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected:

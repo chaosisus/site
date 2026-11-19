@@ -145,7 +145,44 @@ releases:
       start: 560
   source: https://www.youtube.com/watch?v=EWAYNEuFZYc
 live: []
-members: []
+members:
+- name: Nate Flanigan
+  id: discogs:2364514
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dave Moore
+  id: discogs:2364515
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mike Carriere
+  id: discogs:2364516
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Short Con
+    slug: null
+- name: Matt Mannherz
+  id: discogs:2364517
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rich Leiter
+  id: discogs:2364518
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

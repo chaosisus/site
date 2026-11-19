@@ -129,7 +129,25 @@ live:
   seconds: 3052
   views: 180
   embed: null
-members: []
+members:
+- name: Tommy Norin
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Daniel Loefgren
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Sebastian Stralucke
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

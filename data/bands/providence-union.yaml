@@ -82,7 +82,23 @@ releases:
       album: 3688598942
   source: https://stickfigurerecordings.bandcamp.com/album/die-me-infinity-4
 live: []
-members: []
+members:
+- name: Andrew Burr
+  id: discogs:1598714
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Woven Bones
+    slug: null
+- name: Chris Coello
+  id: discogs:2415439
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Bottom Of The Hudson
+    slug: null
 connected: []
 sources:
 - label: Last.fm

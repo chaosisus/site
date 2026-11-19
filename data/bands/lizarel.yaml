@@ -109,6 +109,8 @@ members:
     slug: all-these-fucking-eyes
   - name: Static Intervals
     slug: static-intervals
+  - name: Ephemera
+    slug: ephemera
 connected:
 - name: Notion of Distance
   slug: notion-of-distance
@@ -193,6 +195,10 @@ connected:
   - Tom Schlatter
 - name: Static Intervals
   slug: static-intervals
+  via:
+  - Shawn Decker
+- name: Ephemera
+  slug: ephemera
   via:
   - Shawn Decker
 sources:

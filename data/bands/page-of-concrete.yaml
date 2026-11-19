@@ -70,7 +70,21 @@ releases:
   - name: Skullkid
     slug: null
 live: []
-members: []
+members:
+- name: Mitchie Shue
+  id: discogs:5065729
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Truman
+    slug: truman
+  - name: Samarra
+    slug: samarra
+  - name: Listless
+    slug: listless
 connected:
 - name: .gif from god
   slug: gif-from-god
@@ -83,7 +97,11 @@ connected:
 - name: Samarra
   slug: samarra
   via:
-  - Mitchie
+  - Mitchie Shue
+- name: Listless
+  slug: listless
+  via:
+  - Mitchie Shue
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/page+of+concrete

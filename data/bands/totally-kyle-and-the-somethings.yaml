@@ -48,7 +48,35 @@ releases:
   source: https://totallykyleandthesomethings.bandcamp.com/album/growing-up-and-stuff
   with_links: []
 live: []
-members: []
+members:
+- name: Matt
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Spencer
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Trevor
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dylan
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

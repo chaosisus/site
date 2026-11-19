@@ -57,7 +57,8 @@ members:
 - name: Drew Button
   id: discogs:1302139
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Lye By Mistake
@@ -74,25 +75,29 @@ members:
 - name: Bryan
   id: discogs:16416838
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Chris Sommer
   id: discogs:16416841
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Matt Tenney
   id: discogs:16416844
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Shagy
   id: discogs:16416847
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected: []

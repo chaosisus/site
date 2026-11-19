@@ -99,8 +99,27 @@ releases:
   source: https://www.discogs.com/release/30121742-Nepugia-Lo-Que-No-Vi-Venir
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Fernando Forbattle
+  roles:
+  - vocals
+  status: former
+  id: null
+  years: null
+  also:
+  - name: Retratos de heroína
+    slug: retratos-de-heroina
+  - name: Dear Diary, This is From My Teenage Angst to My Adult Self
+    slug: dear-diary-this-is-from-my-teenage-angst-to-my-adult-self
+connected:
+- name: Dear Diary, This is From My Teenage Angst to My Adult Self
+  slug: dear-diary-this-is-from-my-teenage-angst-to-my-adult-self
+  via:
+  - Fernando Forbattle
+- name: Retratos de heroína
+  slug: retratos-de-heroina
+  via:
+  - Fernando Forbattle
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Nepugia

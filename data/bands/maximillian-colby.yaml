@@ -122,7 +122,8 @@ members:
 - name: Drew Ringo
   id: discogs:1265909
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Sleepytime Trio
@@ -134,7 +135,8 @@ members:
 - name: David NeSmith
   id: discogs:1265910
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Sleepytime Trio

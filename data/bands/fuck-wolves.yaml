@@ -140,7 +140,50 @@ releases:
   source: https://fuckwolves.bandcamp.com/album/jetzt-ist-nicht-jetzt-jetzt-ist-immer
   with_links: []
 live: []
-members: []
+members:
+- name: Christian Bost
+  id: discogs:684814
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Seven Bowls Of Wrath
+    slug: null
+  - name: Impressions
+    slug: null
+  - name: Katyn
+    slug: null
+- name: Sven Werner
+  id: discogs:2301486
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Tobias Leubner
+  id: discogs:5026165
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Luis Gerken
+  id: discogs:5026180
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Aaron O'Neill
+  id: discogs:5026181
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Timo Dimmig
+  id: discogs:5026183
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

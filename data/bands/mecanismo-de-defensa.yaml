@@ -49,7 +49,29 @@ releases:
   - name: El Sueño de Alicia
     slug: null
 live: []
-members: []
+members:
+- name: Damían Pino
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Brian Coss
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Claudio Contreras
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

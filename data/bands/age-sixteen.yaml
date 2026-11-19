@@ -166,7 +166,8 @@ members:
 - name: Colin Campbell
   id: discogs:5657993
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Tigerscout

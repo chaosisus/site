@@ -70,7 +70,13 @@ releases:
   source: https://barque.bandcamp.com/album/pyre-builders
   with_links: []
 live: []
-members: []
+members:
+- name: Antoine
+  id: discogs:7507137
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

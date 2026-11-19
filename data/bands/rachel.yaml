@@ -65,7 +65,43 @@ releases:
       video: MHVH4oxnZVg
   source: https://www.youtube.com/watch?v=MHVH4oxnZVg
 live: []
-members: []
+members:
+- name: Laurent Daudin
+  id: discogs:1280265
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Peu Être
+    slug: peu-etre
+- name: Eric Surmont
+  id: discogs:1578031
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Carther Matha
+    slug: carther-matha
+- name: Sébastien Fouet
+  id: discogs:1578035
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Antoine De Lassée
+  id: discogs:1699769
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Carther Matha
+    slug: carther-matha
+- name: Nicolas Marilleau
+  id: discogs:1699770
+  status: former
+  roles: []
+  years: null
+  also: []
 connected:
 - name: Carther Matha
   slug: carther-matha

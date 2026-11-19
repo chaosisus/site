@@ -68,7 +68,47 @@ releases:
   - name: Sue
     slug: null
 live: []
-members: []
+members:
+- name: Anya Sweeney
+  id: discogs:18301404
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Colby Holbrook
+  id: discogs:18301407
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Briana Sweeney
+  id: discogs:18301410
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Matt L'oranger
+  id: discogs:18301941
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Peter Rouvalis
+  id: discogs:18306045
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Logan
+  id: discogs:18326463
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

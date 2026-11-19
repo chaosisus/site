@@ -126,7 +126,31 @@ releases:
   source: https://deraindiy.bandcamp.com/album/des-couleurs-au-del-du-regard-humain
   with_links: []
 live: []
-members: []
+members:
+- name: Ele
+  roles:
+  - guitar
+  - bass
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: André
+  roles:
+  - guitar
+  - drums
+  status: unknown
+  id: null
+  years: null
+  also: []
+- name: Manuel
+  roles:
+  - vocals
+  status: unknown
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

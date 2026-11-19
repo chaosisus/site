@@ -99,7 +99,15 @@ releases:
   - name: Suis La Lune
     slug: suis-la-lune
 live: []
-members: []
+members:
+- name: Mike Young
+  id: discogs:11056904
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Tunes for Bears to Dance To
+    slug: tunes-for-bears-to-dance-to
 connected:
 - name: Tunes for Bears to Dance To
   slug: tunes-for-bears-to-dance-to

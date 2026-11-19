@@ -43,7 +43,18 @@ releases:
   source: https://swallowtails.bandcamp.com/album/the-truth-about-bridget
   with_links: []
 live: []
-members: []
+members:
+- name: Jens Ulrich
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - electronics
+  - programming
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -45,7 +45,14 @@ releases:
       album: 1813422809
   source: https://relampagosrelampagos.bandcamp.com/album/temporada-de-tormentas
 live: []
-members: []
+members:
+- name: Carlos Morales
+  id: discogs:14048554
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -53,7 +53,50 @@ releases:
   source: https://thearchivistlabel.bandcamp.com/album/when-back-are-turned-knives-are-pulled-expanded-edition
   with_links: []
 live: []
-members: []
+members:
+- name: Ben Koller
+  id: discogs:664793
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: United Nations
+    slug: united-nations
+  - name: Bastian
+    slug: bastian
+- name: Zac Davis
+  id: discogs:777386
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Hassan I Sabbah
+    slug: hassan-i-sabbah
+- name: Evan Plante
+  id: discogs:1243817
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Bastian
+    slug: bastian
+- name: Justin Conlon
+  id: discogs:1243819
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Pat Masterson
+  id: discogs:1243821
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected:
 - name: Hassan I Sabbah
   slug: hassan-i-sabbah
@@ -67,6 +110,7 @@ connected:
   slug: bastian
   via:
   - Ben Koller
+  - Evan Plante
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/716315-Forcefedglass

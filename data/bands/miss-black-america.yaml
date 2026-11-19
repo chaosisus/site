@@ -44,8 +44,26 @@ releases:
   source: https://missblackamerica.bandcamp.com/album/miss-black-america
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Chris VanderLaan
+  id: discogs:2117920
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: The corta vita
+    slug: the-corta-vita
+  - name: The Day After Tomorrow Band
+    slug: the-day-after-tomorrow-band
+connected:
+- name: The corta vita
+  slug: the-corta-vita
+  via:
+  - Chris VanderLaan
+- name: The Day After Tomorrow Band
+  slug: the-day-after-tomorrow-band
+  via:
+  - Chris VanderLaan
 sources:
 - label: Bandcamp
   url: https://missblackamerica.bandcamp.com

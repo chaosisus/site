@@ -40,10 +40,48 @@ releases:
       album: 3016392348
   source: https://insogrey.bandcamp.com/album/demo
 live: []
-members: []
+members:
+- name: Marisa
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dusty
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Andy
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Adam
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Agna Moraine's Autobiography
+    slug: agna-moraine-s-autobiography
+- name: Andrea
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected:
 - name: Agna Moraine's Autobiography
   slug: agna-moraine-s-autobiography
   via:
-  - Adam Kuthe
+  - Adam
 sources: []

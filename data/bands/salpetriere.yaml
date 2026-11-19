@@ -64,7 +64,51 @@ releases:
       side: B
   source: https://www.youtube.com/watch?v=6r1Cnv4UEII
 live: []
-members: []
+members:
+- name: Alex Lubomudrov
+  id: discogs:1259238
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ricochet
+    slug: null
+  - name: No Copies
+    slug: null
+  - name: Montfaucon
+    slug: null
+- name: Timur Enaliev
+  id: discogs:10309429
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Loa Loa
+    slug: null
+  - name: Ricochet
+    slug: null
+  - name: Ярче 1000 Солнц
+    slug: null
+  - name: Marschak
+    slug: marschak
+  - name: Особые Условия
+    slug: null
+  - name: Squat Tag Banda
+    slug: null
+  - name: Затмим
+    slug: null
+- name: Даша
+  id: discogs:3533330
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Ricochet
+    slug: null
+  - name: Marschak
+    slug: marschak
+  - name: Enola
+    slug: null
 connected:
 - name: Marschak
   slug: marschak

@@ -148,7 +148,25 @@ releases:
       video: 4hjO7d-6bSk
   source: https://www.discogs.com/release/4488696-Sora-10-灯台の上で待つ
 live: []
-members: []
+members:
+- name: Kenta Uchida
+  id: discogs:1307885
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Killie
+    slug: killie
+- name: Noriyoshi Mitamura
+  id: discogs:2443153
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected:
 - name: Killie
   slug: killie

@@ -69,7 +69,9 @@ members:
 - name: Jose
   id: discogs:2025432
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also:
   - name: Biko

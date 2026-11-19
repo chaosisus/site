@@ -42,7 +42,13 @@ releases:
   source: https://razorhead2.bandcamp.com/album/lets-party
   with_links: []
 live: []
-members: []
+members:
+- name: Robin Estrada
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

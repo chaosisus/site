@@ -93,7 +93,8 @@ members:
 - name: Ryan Wolfe
   id: discogs:757059
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Facedowninshit
@@ -107,7 +108,8 @@ members:
 - name: Waylon Riffs
   id: discogs:757062
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Facedowninshit

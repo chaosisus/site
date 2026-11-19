@@ -49,7 +49,22 @@ releases:
   source: https://oshira.bandcamp.com/album/vor-gine
   with_links: []
 live: []
-members: []
+members:
+- name: Manuel Espinoza
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Ashel
+  roles:
+  - guitar
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

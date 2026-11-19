@@ -90,7 +90,25 @@ releases:
   source: https://gratherway.bandcamp.com/album/gw-ii
   with_links: []
 live: []
-members: []
+members:
+- name: Dillon
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jared
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Josiah
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

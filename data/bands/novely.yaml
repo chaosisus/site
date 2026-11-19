@@ -137,7 +137,14 @@ live:
   embed:
     type: youtube
     video: qHjNSViiHTg
-members: []
+members:
+- name: Clayton Pendergrass
+  id: discogs:11087129
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

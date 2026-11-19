@@ -53,7 +53,29 @@ releases:
   - name: Fear So Frail
     slug: null
 live: []
-members: []
+members:
+- name: Thad
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Victor
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Fred
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

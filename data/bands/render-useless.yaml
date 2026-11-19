@@ -105,7 +105,39 @@ releases:
   - name: Miracle Of 86
     slug: null
 live: []
-members: []
+members:
+- name: Paul Block
+  id: discogs:2426443
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Benjamin Cherry
+  id: discogs:3122625
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Jason Beddows
+  id: discogs:3122626
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jeremy Riishede
+  id: discogs:3122627
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Thin Milks
+    slug: null
 connected: []
 sources:
 - label: Last.fm

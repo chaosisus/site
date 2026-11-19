@@ -41,7 +41,24 @@ releases:
       album: 4120317263
   source: https://thisisaplacefordeadpeople.bandcamp.com/album/demo-2018
 live: []
-members: []
+members:
+- name: Max
+  id: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  - programming
+  - backing vocals
+  years: null
+  also: []
+- name: Harry
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

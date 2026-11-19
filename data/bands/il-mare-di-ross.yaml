@@ -158,6 +158,20 @@ members:
   also:
   - name: Ubiquity
     slug: null
+- name: Alberto
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Andrea
+  roles:
+  - bass
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

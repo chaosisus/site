@@ -87,7 +87,18 @@ releases:
   source: https://givemethegun.bandcamp.com/album/worm-oh-its-a-dreadful-life
   with_links: []
 live: []
-members: []
+members:
+- name: Stefan
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  - drums
+  - noise
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

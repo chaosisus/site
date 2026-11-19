@@ -43,7 +43,13 @@ releases:
   source: https://whatitis666.bandcamp.com/album/it-is
   with_links: []
 live: []
-members: []
+members:
+- name: Garrett Dobos
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

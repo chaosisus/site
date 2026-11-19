@@ -64,7 +64,37 @@ releases:
       album: 3874010229
   source: https://oliverglennrecords.bandcamp.com/album/for-the-hearing-of-my-heart
 live: []
-members: []
+members:
+- name: Lake
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Joey
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Joe
+  id: null
+  status: former
+  roles:
+  - drums
+  - trumpet
+  years: null
+  also: []
+- name: Logan
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -76,7 +76,73 @@ releases:
       album: 660807690
   source: https://bopphallalumniassoc.bandcamp.com/album/senneval
 live: []
-members: []
+members:
+- name: Brian Everett
+  id: discogs:9924025
+  status: former
+  roles:
+  - drums
+  - guitar
+  years: null
+  also:
+  - name: Box The Compass
+    slug: null
+- name: Jim Heally
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Michael Strozier
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jason Caddell
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Walter Richter
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kevin Small
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Matt Alexander
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aaron Padron
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Punk Jeremy
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

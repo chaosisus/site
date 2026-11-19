@@ -39,7 +39,17 @@ releases:
       album: 1886804837
   source: https://thisiscollusion.bandcamp.com/album/fall-of-the-parthenon
 live: []
-members: []
+members:
+- name: Mohd Saffiuddin Bin Md Isa
+  id: discogs:9486349
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Dramacoma
+    slug: dramacoma
+  - name: Virginia On Duty
+    slug: virginia-on-duty
 connected:
 - name: Dramacoma
   slug: dramacoma

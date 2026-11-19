@@ -158,7 +158,30 @@ live:
   embed:
     type: youtube
     video: cAh7uKhcGR0
-members: []
+members:
+- name: Arnas
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Justina
+  id: null
+  status: former
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Andrea
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

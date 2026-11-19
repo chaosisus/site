@@ -81,7 +81,33 @@ releases:
   - name: Virginia On Duty
     slug: virginia-on-duty
 live: []
-members: []
+members:
+- name: Wall Probo
+  id: discogs:6169820
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Sjanse
+    slug: sjanse
+  - name: Zainichi!
+    slug: zainichi
+- name: Syed Hafiz
+  id: discogs:6169892
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Amatos
+  id: discogs:6169930
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: istilah
+    slug: istilah
+  - name: Sjanse
+    slug: sjanse
 connected:
 - name: Sjanse
   slug: sjanse
@@ -92,6 +118,7 @@ connected:
   slug: istilah
   via:
   - Amatos
+  - Wei Xiang
 - name: Zainichi!
   slug: zainichi
   via:

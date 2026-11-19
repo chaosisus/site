@@ -64,8 +64,20 @@ releases:
   source: https://964pinocchio.bandcamp.com/album/maximum-panic-explosion
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Filip Stojiljković
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Eva Ras
+    slug: eva-ras
+connected:
+- name: Eva Ras
+  slug: eva-ras
+  via:
+  - Filip Stojiljković
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/964+Pinocchio

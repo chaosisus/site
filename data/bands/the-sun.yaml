@@ -157,7 +157,49 @@ releases:
   - name: My Chord
     slug: null
 live: []
-members: []
+members:
+- name: Ikuya Terui
+  id: discogs:1672026
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Toshiyuki Isai
+  id: discogs:3166007
+  status: former
+  roles:
+  - guitar
+  - glockenspiel
+  - keyboards
+  years: null
+  also: []
+- name: Morikazu Higuchi
+  id: discogs:3270023
+  status: former
+  roles:
+  - vocals
+  - keyboards
+  years: null
+  also:
+  - name: Black Film Dance
+    slug: black-film-dance
+- name: Takahiro Gotoh
+  id: discogs:3461239
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Carnival Of Dark-Split
+    slug: the-carnival-of-dark-split
+- name: Tomo Sato
+  id: discogs:5498174
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected:
 - name: Black Film Dance
   slug: black-film-dance

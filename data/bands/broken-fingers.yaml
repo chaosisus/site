@@ -86,7 +86,37 @@ releases:
   source: https://broken-fingers.bandcamp.com/album/ego
   with_links: []
 live: []
-members: []
+members:
+- name: Nick Hackas
+  id: discogs:5814065
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Nick-Orfeas Chairetis
+  id: discogs:6736488
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Argyris Ekmek
+  id: discogs:8818234
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Haris Chairetis
+  id: discogs:8818417
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

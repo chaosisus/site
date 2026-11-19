@@ -80,7 +80,9 @@ members:
 - name: Rosa Delgado
   id: discogs:8227148
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Clavel

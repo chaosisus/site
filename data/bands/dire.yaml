@@ -45,7 +45,37 @@ releases:
       album: 549295815
   source: https://dire2.bandcamp.com/album/dire
 live: []
-members: []
+members:
+- name: Mikey Espinosa
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Scotty Turner
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Saga
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Evan Pawley
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

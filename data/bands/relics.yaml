@@ -74,7 +74,9 @@ members:
 - name: Matt Swift
   id: discogs:1492461
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Vaccine
@@ -88,7 +90,9 @@ members:
 - name: Michael Iampietro
   id: discogs:2272374
   status: current
-  roles: []
+  roles:
+  - drums
+  - vocals
   years: null
   also:
   - name: Sobriety High
@@ -102,7 +106,9 @@ members:
 - name: Therrien Dolby
   id: discogs:2272375
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Wasteland

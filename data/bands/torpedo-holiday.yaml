@@ -107,7 +107,43 @@ releases:
   source: https://wearethedaughters.bandcamp.com/album/watd08-kura-o
   with_links: []
 live: []
-members: []
+members:
+- name: Jan
+  id: discogs:12435349
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Migal
+    slug: migal
+- name: Nico Thiel
+  id: discogs:12435352
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Migal
+    slug: migal
+- name: Richie
+  id: discogs:12435355
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Migal
+    slug: migal
+- name: Hannes
+  id: discogs:12435370
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Tobi
+  id: discogs:12435373
+  status: former
+  roles: []
+  years: null
+  also: []
 connected:
 - name: Migal
   slug: migal

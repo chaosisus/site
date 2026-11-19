@@ -56,7 +56,37 @@ releases:
   - name: MRTEX
     slug: mrtex
 live: []
-members: []
+members:
+- name: Billy Carnes
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nick Decker
+  id: null
+  status: former
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Robbie Hansen
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: June Jollay
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

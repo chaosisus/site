@@ -39,7 +39,21 @@ releases:
       album: 1210060246
   source: https://shantoshanto.bandcamp.com/album/canciones-tiernas-para-personas-tiernas
 live: []
-members: []
+members:
+- name: Jonny
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Cri
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

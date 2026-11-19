@@ -80,6 +80,8 @@ members:
   also:
   - name: Under A Sky So Blue
     slug: under-a-sky-so-blue
+  - name: Malevich
+    slug: malevich
 - name: Richard Hunsinger
   id: null
   status: current
@@ -113,6 +115,10 @@ members:
 connected:
 - name: Under A Sky So Blue
   slug: under-a-sky-so-blue
+  via:
+  - Joseph Turner
+- name: Malevich
+  slug: malevich
   via:
   - Joseph Turner
 sources:

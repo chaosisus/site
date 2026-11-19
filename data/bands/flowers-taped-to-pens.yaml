@@ -167,7 +167,11 @@ members:
   - drums
   - bass
   years: null
-  also: []
+  also:
+  - name: Meryl Streaker
+    slug: meryl-streaker
+  - name: Nayru
+    slug: nayru
 - name: Silas Smith
   id: discogs:5016873
   status: current
@@ -220,6 +224,11 @@ connected:
   via:
   - Silas Smith
   - Connie Sgarbossa
+  - Erik Jensen
+- name: Nayru
+  slug: nayru
+  via:
+  - Erik Jensen
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/1deba8c6-0bb9-44b1-a4f2-7216f9f109eb

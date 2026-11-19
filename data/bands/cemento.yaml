@@ -70,7 +70,43 @@ releases:
   source: https://cemento.bandcamp.com/album/speranza
   with_links: []
 live: []
-members: []
+members:
+- name: Ivan
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ruben
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mezza
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Serpico
+  id: null
+  status: former
+  roles:
+  - bass
+  - guitar
+  years: null
+  also: []
+- name: Nik
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

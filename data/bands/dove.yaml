@@ -120,7 +120,45 @@ releases:
       video: apmin8LHvuk
   source: https://www.discogs.com/release/3486839-Dove-12-plus-Speak-For-Myself-Throw-Imagination-Into-The-Confusion
 live: []
-members: []
+members:
+- name: Dairoku Seki
+  id: discogs:706417
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Envy
+    slug: envy
+- name: Yamane Satoshi
+  id: discogs:1316403
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Yamazaki Hirokazu
+  id: discogs:1316406
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kawai Ryo
+  id: discogs:6203576
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Hanawa Yoshiyuki
+  id: discogs:6203577
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected:
 - name: Envy
   slug: envy

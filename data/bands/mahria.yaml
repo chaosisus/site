@@ -183,29 +183,21 @@ live:
     type: youtube
     video: 8sEIl6iL6qQ
 members:
-- name: CORBY BURNETT
+- name: Corby Burnett
   id: null
   status: current
   roles:
   - vocals
   years: null
   also: []
-- name: Feed Dogs
-  id: null
-  status: current
-  roles:
-  - vocals
-  - guitar
-  years: null
-  also: []
-- name: STACY BURNETT
+- name: Stacy Burnett
   id: null
   status: current
   roles:
   - bass
   years: null
   also: []
-- name: PAUL M
+- name: Paul Maas
   id: null
   status: current
   roles:
@@ -216,7 +208,7 @@ members:
     slug: watcher
   - name: Rayleigh
     slug: rayleigh
-- name: DURELL SMITH
+- name: Durell Smith
   id: null
   status: current
   roles:
@@ -225,7 +217,7 @@ members:
   also:
   - name: Obroa-Skai
     slug: obroa-skai
-- name: MICHAEL WAGNER
+- name: Michael Wagner
   id: null
   status: current
   roles:
@@ -234,58 +226,20 @@ members:
   also:
   - name: Rayleigh
     slug: rayleigh
-- name: Prince Bunny
-  id: null
-  status: current
-  roles:
-  - synthesizer
-  years: null
-  also: []
-- name: Truster
-  id: null
-  status: current
-  roles:
-  - vocals
-  - guitar
-  years: null
-  also: []
-- name: Rayleigh
-  id: null
-  status: current
-  roles:
-  - guitar
-  - vocals
-  years: null
-  also: []
-- name: Obroa-Skai
-  id: null
-  status: current
-  roles:
-  - drums
-  years: null
-  also: []
-- name: Falsehood
-  id: null
-  status: current
-  roles:
-  - drums
-  years: null
-  also: []
 connected:
 - name: Rayleigh
   slug: rayleigh
   via:
-  - MICHAEL WAGNER
-  - PAUL M
+  - Michael Wagner
   - Paul Maas
 - name: Obroa-Skai
   slug: obroa-skai
   via:
-  - DURELL SMITH
+  - Durell Smith
 - name: Watcher
   slug: watcher
   via:
-  - PAUL M
+  - Paul Maas
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Mahria

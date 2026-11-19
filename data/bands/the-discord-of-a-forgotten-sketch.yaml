@@ -217,7 +217,26 @@ releases:
   - name: Virginia On Duty
     slug: virginia-on-duty
 live: []
-members: []
+members:
+- name: Julien Paradis
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Max
+  roles: []
+  status: former
+  id: null
+  years: null
+  also: []
+- name: Fa
+  roles: []
+  status: former
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

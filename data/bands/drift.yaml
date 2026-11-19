@@ -78,7 +78,59 @@ releases:
   - name: Jonah
     slug: jonah
 live: []
-members: []
+members:
+- name: Alexandre Légaré
+  id: discogs:764845
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Born Dead Icons
+    slug: null
+  - name: The Black Hand
+    slug: null
+  - name: Saturation
+    slug: null
+  - name: Complications
+    slug: null
+  - name: Mönster
+    slug: null
+  - name: Sanction A
+    slug: null
+- name: Francis Lavoie
+  id: discogs:1281463
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Born Dead Icons
+    slug: null
+  - name: The Black Hand
+    slug: null
+  - name: Complications
+    slug: null
+  - name: Sanction A
+    slug: null
+- name: Philippe Légaré
+  id: discogs:1281464
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Born Dead Icons
+    slug: null
+- name: Vincent Porier
+  id: discogs:1281465
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Dominic Pageau
+  id: discogs:1281470
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

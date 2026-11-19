@@ -142,7 +142,36 @@ releases:
       album: 3986596212
   source: https://skinners.bandcamp.com/album/skinners-ii
 live: []
-members: []
+members:
+- name: Shea
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Larry
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Cuben
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rick
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

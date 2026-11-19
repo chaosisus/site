@@ -108,7 +108,8 @@ members:
 - name: Suffi
   id: null
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: The Monaco Heartattack

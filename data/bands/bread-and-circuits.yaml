@@ -70,7 +70,55 @@ releases:
   - name: Former Members Of Alfonsín
     slug: former-members-of-alfonsin
 live: []
-members: []
+members:
+- name: Sarah Kirsch
+  id: discogs:9498337
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: 1998–1999
+  also:
+  - name: Torches To Rome
+    slug: torches-to-rome
+  - name: Please Inform the Captain This is a Hijack
+    slug: null
+- name: Jose Palafox
+  id: discogs:684388
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Struggle
+    slug: null
+  - name: Swing Kids
+    slug: swing-kids
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+- name: Mag Delana
+  id: discogs:780438
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+- name: Chuck Shackelford
+  id: discogs:684386
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Molly Cameron
+  id: discogs:4249507
+  status: former
+  roles: []
+  years: null
+  also: []
 connected:
 - name: Yaphet Kotto
   slug: yaphet-kotto
@@ -81,6 +129,10 @@ connected:
   slug: swing-kids
   via:
   - Jose Palafox
+- name: Torches To Rome
+  slug: torches-to-rome
+  via:
+  - Sarah Kirsch
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Bread+and+Circuits

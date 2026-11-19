@@ -125,8 +125,22 @@ releases:
   - name: Apostles Of Eris
     slug: apostles-of-eris
 live: []
-members: []
-connected: []
+members:
+- name: Sammy Gurule
+  id: null
+  status: current
+  roles:
+  - instruments
+  - vocals
+  years: null
+  also:
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
+connected:
+- name: Apostles Of Eris
+  slug: apostles-of-eris
+  via:
+  - Sammy Gurule
 sources:
 - label: Bandcamp
   url: https://warrenofohms.bandcamp.com

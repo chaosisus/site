@@ -52,7 +52,43 @@ releases:
   - name: Republic of Freedom Fighters
     slug: the-republic-of-freedom-fighters
 live: []
-members: []
+members:
+- name: Cutler
+  id: discogs:3623289
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Lynn Williams
+  id: discogs:4388983
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Sam Bain
+  id: discogs:13166196
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Jason Ashe
+  id: discogs:13166199
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: T.J. Blackburn
+  id: discogs:13166202
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Philippe Jean
+  id: discogs:13166205
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

@@ -80,7 +80,7 @@ members:
   id: discogs:614646
   status: current
   roles: []
-  years: null
+  years: founded 1995
   also:
   - name: The Black Hand
     slug: null
@@ -90,25 +90,26 @@ members:
   id: discogs:1780763
   status: current
   roles: []
-  years: null
+  years: founded 1995
   also: []
 - name: Ugo Desgreniers
   id: discogs:4096765
   status: current
-  roles: []
-  years: null
+  roles:
+  - guitar
+  years: founded 1995
   also: []
 - name: Jean-Pierre Dionne
   id: discogs:4096766
   status: current
   roles: []
-  years: null
+  years: founded 1995
   also: []
 - name: Seb Phillibert
   id: discogs:4096768
   status: current
   roles: []
-  years: null
+  years: founded 1995
   also: []
 connected: []
 sources:

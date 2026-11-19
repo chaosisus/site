@@ -83,7 +83,129 @@ releases:
   - name: Voice Of The Unheard
     slug: null
 live: []
-members: []
+members:
+- name: Gabriel Bergman Lahovary
+  id: discogs:4747675
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Heart On My Sleeve
+    slug: heart-on-my-sleeve
+  - name: Followed By 37 Seconds of Happiness
+    slug: followed-by-37-seconds-of-happiness
+- name: Johan Dyrssen
+  id: discogs:2801136
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Trembling Hands
+    slug: trembling-hands
+- name: Shawn Michael Decker
+  id: discogs:3073793
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Body Of Wasps
+    slug: body-of-wasps
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Déraciné
+    slug: deracine
+  - name: Grave of Errors
+    slug: grave-of-errors
+  - name: Hex Lariat
+    slug: hex-lariat
+  - name: It Kills Me
+    slug: it-kills-me
+  - name: kaki.o.badi
+    slug: kaki-o-badi
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Plague Walker
+    slug: plague-walker
+  - name: The Longer We Stray From The Light
+    slug: the-longer-we-stray-from-the-light
+  - name: All These Fucking Eyes
+    slug: all-these-fucking-eyes
+  - name: Static Intervals
+    slug: static-intervals
+- name: Sebastian Engström
+  id: discogs:3963521
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Jazzbrunch
+    slug: jazzbrunch
+- name: Henrik Dahlqvist
+  id: discogs:3963522
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Arvid Ringborg
+  id: discogs:4085501
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Jazzbrunch
+    slug: jazzbrunch
+  - name: Vi som älskade varandra så mycket
+    slug: vi-som-alskade-varandra-sa-mycket
+- name: Emil Lundblad
+  id: discogs:4156966
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Daniel Thorisson
+  id: discogs:4747673
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Karl Nilsson
+  id: discogs:4747674
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mattias Musikka
+  id: discogs:4747676
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Vivien
+  id: discogs:4747677
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tomas Persson
+  id: discogs:4747678
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected:
 - name: Jazzbrunch
   slug: jazzbrunch
@@ -106,6 +228,58 @@ connected:
   slug: heart-on-my-sleeve
   via:
   - Gabriel Bergman Lahovary
+- name: All These Fucking Eyes
+  slug: all-these-fucking-eyes
+  via:
+  - Shawn Michael Decker
+- name: Body Of Wasps
+  slug: body-of-wasps
+  via:
+  - Shawn Michael Decker
+- name: Coma Regalia
+  slug: coma-regalia
+  via:
+  - Shawn Michael Decker
+- name: Déraciné
+  slug: deracine
+  via:
+  - Shawn Michael Decker
+- name: Grave of Errors
+  slug: grave-of-errors
+  via:
+  - Shawn Michael Decker
+- name: Hex Lariat
+  slug: hex-lariat
+  via:
+  - Shawn Michael Decker
+- name: It Kills Me
+  slug: it-kills-me
+  via:
+  - Shawn Michael Decker
+- name: kaki.o.badi
+  slug: kaki-o-badi
+  via:
+  - Shawn Michael Decker
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Shawn Michael Decker
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Shawn Michael Decker
+- name: Plague Walker
+  slug: plague-walker
+  via:
+  - Shawn Michael Decker
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Shawn Michael Decker
+- name: The Longer We Stray From The Light
+  slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Michael Decker
 sources:
 - label: Bandcamp
   url: https://ephemeraproject.bandcamp.com

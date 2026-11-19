@@ -78,7 +78,23 @@ releases:
   - name: Flesh Born
     slug: flesh-born
 live: []
-members: []
+members:
+- name: Thomas Carney
+  id: discogs:5503506
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: 60659-c
+    slug: 60659-c
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: Majorel
+    slug: majorel
+  - name: Yusuke
+    slug: yusuke
 connected:
 - name: 60659-c
   slug: 60659-c
@@ -94,6 +110,10 @@ connected:
   - Thomas Carney
 - name: Majorel
   slug: majorel
+  via:
+  - Thomas Carney
+- name: Yusuke
+  slug: yusuke
   via:
   - Thomas Carney
 sources:

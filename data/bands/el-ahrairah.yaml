@@ -58,7 +58,69 @@ releases:
       start: 490
   source: https://www.youtube.com/watch?v=CpqoDnWlv3U
 live: []
-members: []
+members:
+- name: Brendan Trache
+  id: discogs:1315735
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Municipal Waste
+    slug: null
+  - name: Sweat Lodge
+    slug: null
+  - name: Stop It!!
+    slug: stop-it
+  - name: Brainworms
+    slug: null
+  - name: Flesh Eating Creeps
+    slug: null
+  - name: Operation Latte Thunder
+    slug: null
+- name: Ryan McLennan
+  id: discogs:2261406
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Food
+    slug: null
+  - name: Wilderness Medicine
+    slug: null
+- name: Tyler Dunaway
+  id: discogs:4279019
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Stop It!!
+    slug: stop-it
+- name: Edward Max Fendley
+  id: discogs:6249404
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jon Zanin
+  id: discogs:14451839
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Churl
+    slug: null
+- name: Bryan Litchfield
+  id: discogs:14466794
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected:
 - name: Stop It!!
   slug: stop-it

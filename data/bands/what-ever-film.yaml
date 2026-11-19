@@ -108,7 +108,45 @@ releases:
   listen: null
   source: https://www.discogs.com/release/11321353-What-Ever-Film-フミシメテススメ
 live: []
-members: []
+members:
+- name: Makoto Kadowaki
+  id: discogs:2747318
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Yuka Ishiyama
+  id: discogs:5783625
+  status: former
+  roles:
+  - drums
+  - saxophone
+  years: null
+  also: []
+- name: Takashi Saijo
+  id: discogs:5783627
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Yoshihiro Kaneko
+  id: discogs:5783629
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Hideki Sato
+  id: discogs:6076633
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

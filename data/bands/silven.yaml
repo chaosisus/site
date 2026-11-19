@@ -56,7 +56,42 @@ releases:
   - name: Rosacade
     slug: rosacade
 live: []
-members: []
+members:
+- name: Colin Delfgauw
+  roles:
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Alex Perez
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Gabriel Jones
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Trevor Buskard
+  roles:
+  - bass
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Evan Arraut
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

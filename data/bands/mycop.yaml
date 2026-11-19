@@ -89,7 +89,31 @@ releases:
   - name: Gagarin
     slug: null
 live: []
-members: []
+members:
+- name: Radim Studený
+  id: discogs:5664137
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Karel Jančík
+  id: discogs:6102491
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Rajtche
+  id: discogs:6105703
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Ondřej
+  id: discogs:6105709
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

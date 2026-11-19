@@ -102,7 +102,35 @@ releases:
   source: https://adabana.bandcamp.com/album/cape-light
   with_links: []
 live: []
-members: []
+members:
+- name: Ichikawa
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sugawara
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aoki
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Murakami
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

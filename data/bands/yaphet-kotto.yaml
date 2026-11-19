@@ -365,6 +365,8 @@ members:
     slug: null
   - name: Мятеж
     slug: myatezh
+  - name: MRTEX
+    slug: mrtex
 - name: Paul Cameron
   id: discogs:3571945
   status: former
@@ -458,6 +460,10 @@ connected:
   - Jose Palafox
 - name: Мятеж
   slug: myatezh
+  via:
+  - Chris Story
+- name: MRTEX
+  slug: mrtex
   via:
   - Chris Story
 sources:

@@ -73,7 +73,49 @@ live:
   embed:
     type: youtube
     video: 4UKfLj8Vlo4
-members: []
+members:
+- name: Adam Losander
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Bradley Farina
+  id: null
+  status: current
+  roles:
+  - backing vocals
+  years: null
+  also: []
+- name: Jake Mateos
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mykey Quezada
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Joaquine Cequena
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Brandon Pape
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

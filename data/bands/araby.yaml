@@ -68,8 +68,32 @@ releases:
   source: https://araby.bandcamp.com/album/greetings-from
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Alex Bucik
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Travis Dupuis
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Foxmoulder
+    slug: foxmoulder
+  - name: Respire
+    slug: respire
+connected:
+- name: Foxmoulder
+  slug: foxmoulder
+  via:
+  - Travis Dupuis
+- name: Respire
+  slug: respire
+  via:
+  - Travis Dupuis
 sources:
 - label: Bandcamp
   url: https://araby.bandcamp.com

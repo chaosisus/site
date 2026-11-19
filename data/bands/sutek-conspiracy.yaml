@@ -306,7 +306,7 @@ members:
   status: current
   roles:
   - vocals
-  years: null
+  years: 2001–2002
   also:
   - name: End Me
     slug: null
@@ -368,8 +368,9 @@ members:
 - name: Joe
   id: discogs:1105628
   status: former
-  roles: []
-  years: null
+  roles:
+  - vocals
+  years: 1999–2001
   also: []
 connected: []
 sources:

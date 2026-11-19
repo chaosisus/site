@@ -94,7 +94,8 @@ members:
 - name: Owen McLaughlin
   id: discogs:1217912
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Archives
@@ -110,7 +111,9 @@ members:
 - name: Paul Byrne
   id: discogs:5256847
   status: current
-  roles: []
+  roles:
+  - bass
+  - backing vocals
   years: null
   also:
   - name: The Won Over

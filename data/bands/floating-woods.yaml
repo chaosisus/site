@@ -109,7 +109,35 @@ releases:
   - name: mirin bide
     slug: mirin-bide
 live: []
-members: []
+members:
+- name: Florian
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Pascal
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Moritz
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tobias
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

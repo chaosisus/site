@@ -75,7 +75,51 @@ releases:
       start: 389
   source: https://www.youtube.com/watch?v=Ur37h3OtxUM
 live: []
-members: []
+members:
+- name: Burt Taggart
+  id: discogs:2672018
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Chino Horde
+    slug: null
+  - name: The Big Cats
+    slug: null
+- name: Shannon Yarbrough
+  id: discogs:3153603
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Go Fast
+    slug: null
+  - name: The Big Cats
+    slug: null
+  - name: Rusty James
+    slug: null
+- name: Graham Cobb
+  id: discogs:3153604
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Il Libretina
+    slug: null
+- name: Andy Conrad
+  id: discogs:4175393
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: 12 Ft. 6
+    slug: null
+  - name: The Numbskulz
+    slug: null
+  - name: Smoke Up Johnny
+    slug: null
+  - name: Quisp
+    slug: null
 connected: []
 sources:
 - label: Last.fm

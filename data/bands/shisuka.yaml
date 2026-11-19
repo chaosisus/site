@@ -38,7 +38,30 @@ releases:
       album: 1818392932
   source: https://shisukashishukashisuka.bandcamp.com/album/se-puede-morir-sin-haber-nacido
 live: []
-members: []
+members:
+- name: Nacho Martínez
+  roles:
+  - guitar
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Pepe Hinojo
+  roles:
+  - bass
+  - synthesizer
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Bruno Acosta
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

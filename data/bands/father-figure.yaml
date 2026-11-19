@@ -125,7 +125,9 @@ members:
 - name: Miles DeBruin
   id: discogs:2712802
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Flesh Born
@@ -155,7 +157,9 @@ members:
 - name: Parker Lawson
   id: discogs:2712804
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Flesh Born
@@ -185,7 +189,8 @@ members:
 - name: Tommy Rabon
   id: discogs:4810672
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Innards

@@ -75,6 +75,8 @@ members:
     slug: metastatic
   - name: Static Intervals
     slug: static-intervals
+  - name: Felony for Existing
+    slug: felony-for-existing
 connected:
 - name: '...and no one knew'
   slug: and-no-one-knew
@@ -102,6 +104,10 @@ connected:
   - Edie Quinn
 - name: Static Intervals
   slug: static-intervals
+  via:
+  - Edie Quinn
+- name: Felony for Existing
+  slug: felony-for-existing
   via:
   - Edie Quinn
 sources:

@@ -90,7 +90,8 @@ members:
 - name: Fabian Schulz
   id: discogs:4577721
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Reasonist

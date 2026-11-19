@@ -86,7 +86,8 @@ members:
 - name: Hugues Le Corre
   id: discogs:1466190
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: The Flying Worker!
@@ -103,12 +104,14 @@ members:
     slug: null
   - name: Meat Shirt
     slug: null
+  - name: THEFLYINGWORKER !
+    slug: theflyingworker
 - name: Julien Lefort
   id: discogs:3654757
-  status: current
+  status: former
   roles:
   - vocals
-  years: null
+  years: left 2006
   also:
   - name: Judoboy
     slug: judoboy
@@ -129,10 +132,10 @@ members:
   also: []
 - name: Wahiba
   id: discogs:16333735
-  status: current
+  status: former
   roles:
   - guitar
-  years: null
+  years: left 2006
   also: []
 connected:
 - name: Judoboy
@@ -141,6 +144,10 @@ connected:
   - Julien Lefort
 - name: The Flying Worker!
   slug: the-flying-worker
+  via:
+  - Hugues Le Corre
+- name: THEFLYINGWORKER !
+  slug: theflyingworker
   via:
   - Hugues Le Corre
 sources:

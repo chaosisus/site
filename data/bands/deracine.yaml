@@ -99,6 +99,8 @@ members:
     slug: lizarel
   - name: The Longer We Stray From The Light
     slug: the-longer-we-stray-from-the-light
+  - name: Ephemera
+    slug: ephemera
 - name: Adam Ciresi
   id: discogs:3005735
   status: current
@@ -149,6 +151,8 @@ members:
     slug: static-intervals
   - name: WORN THROUGH
     slug: worn-through
+  - name: Felony for Existing
+    slug: felony-for-existing
 connected:
 - name: Static Intervals
   slug: static-intervals
@@ -233,6 +237,14 @@ connected:
   - Shawn Michael Decker
 - name: WORN THROUGH
   slug: worn-through
+  via:
+  - Edie Quinn
+- name: Ephemera
+  slug: ephemera
+  via:
+  - Shawn Michael Decker
+- name: Felony for Existing
+  slug: felony-for-existing
   via:
   - Edie Quinn
 sources:

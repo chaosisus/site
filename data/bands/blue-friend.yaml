@@ -162,7 +162,37 @@ live:
   embed:
     type: youtube
     video: FKWfSSPPq14
-members: []
+members:
+- name: Sho Tokura
+  id: discogs:2758137
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Ben
+  id: discogs:5018368
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Ryutaro Fujiishi
+  id: discogs:6077561
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Ryuta Suzuki
+  id: discogs:6077562
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Tomoyuki Bryan Watanabe
+  id: discogs:6077563
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -225,7 +225,8 @@ members:
 - name: Milouze
   id: discogs:1156358
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Mexican Stand-Off
@@ -243,7 +244,7 @@ members:
   status: current
   roles:
   - cello
-  years: null
+  years: 2008–2013
   also:
   - name: Karysun
     slug: null
@@ -254,8 +255,9 @@ members:
 - name: Cédric Suriré
   id: discogs:2136596
   status: current
-  roles: []
-  years: null
+  roles:
+  - guitar
+  years: 2005–2007
   also:
   - name: None.ID
     slug: null
@@ -264,8 +266,9 @@ members:
 - name: Pierre Goubard
   id: discogs:1202019
   status: former
-  roles: []
-  years: null
+  roles:
+  - bass
+  years: 2005–2008
   also:
   - name: Amanda Woodward
     slug: amanda-woodward
@@ -280,8 +283,10 @@ members:
 - name: Antoine Grezel
   id: discogs:2049120
   status: former
-  roles: []
-  years: null
+  roles:
+  - drums
+  - vocals
+  years: 2005–2012
   also:
   - name: Amanda Woodward
     slug: amanda-woodward
@@ -292,7 +297,8 @@ members:
 - name: Greg Lemière
   id: discogs:2137161
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected:

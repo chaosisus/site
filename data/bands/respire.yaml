@@ -222,6 +222,8 @@ members:
     slug: foxmoulder
   - name: Homage
     slug: null
+  - name: Araby
+    slug: araby
 - name: Egin Kongoli
   id: discogs:5497483
   status: current
@@ -315,6 +317,10 @@ connected:
   slug: votive
   via:
   - Rohan Lilauwala
+- name: Araby
+  slug: araby
+  via:
+  - Travis Dupuis
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/48df7d36-b5b1-4509-8f28-13a5397091b3

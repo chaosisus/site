@@ -307,7 +307,7 @@ live:
     type: youtube
     video: n7L5b0KV8qQ
 members:
-- name: Filip Stojiljkovic
+- name: Filip Stojiljković
   id: null
   status: former
   roles:
@@ -315,14 +315,14 @@ members:
   - guitar
   - drums
   years: null
-  also: []
-- name: Serbia
-  id: null
-  status: former
-  roles: []
-  years: null
-  also: []
-connected: []
+  also:
+  - name: 964 Pinocchio
+    slug: 964-pinocchio
+connected:
+- name: 964 Pinocchio
+  slug: 964-pinocchio
+  via:
+  - Filip Stojiljković
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Eva+Ras

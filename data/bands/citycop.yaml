@@ -313,7 +313,8 @@ members:
 - name: Shane Sehmer
   id: discogs:8989390
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: I Hate It Too

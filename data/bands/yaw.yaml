@@ -84,7 +84,35 @@ releases:
   source: https://radixrecords.bandcamp.com/album/malda-2
   with_links: []
 live: []
-members: []
+members:
+- name: Gartxot Unsain
+  id: discogs:8254838
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jon Iñaki Benito Urteaga
+  id: discogs:8410935
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Xabier Gorritxo
+  id: discogs:8717836
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Xabier Duo
+  id: discogs:8717839
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

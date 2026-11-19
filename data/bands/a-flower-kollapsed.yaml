@@ -128,13 +128,35 @@ members:
 - name: Riccardo Mazza
   id: discogs:1544315
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Orfanado
     slug: null
   - name: Lettera 22
     slug: null
+- name: Carlo Fellet
+  roles:
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Andrea De Longhi
+  roles:
+  - bass
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Matteo Mazza
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

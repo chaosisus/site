@@ -66,7 +66,8 @@ members:
 - name: Thomas Mims
   id: discogs:1058715
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Serrate
@@ -78,7 +79,8 @@ members:
 - name: Adam Gross
   id: discogs:3061956
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Forget Me.

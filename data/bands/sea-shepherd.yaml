@@ -84,7 +84,35 @@ releases:
   listen: null
   source: https://www.discogs.com/release/16111893-Sea-Shepherd-What-About-Love-
 live: []
-members: []
+members:
+- name: Guillaume Caouissin
+  id: discogs:1628802
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Bumpy
+  id: discogs:1972321
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Franck Le Poder
+  id: discogs:1985935
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Paul Da Silva
+  id: discogs:10970753
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

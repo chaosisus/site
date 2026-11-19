@@ -65,12 +65,40 @@ releases:
       video: 1rI3qP-9nic
   source: https://www.discogs.com/master/981673-TorchesToRome-TorchesToRome
 live: []
-members: []
+members:
+- name: Steve Chamberlain
+  id: discogs:1512751
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Aaron Lee Schlieve
+  id: discogs:2159614
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Portraits of Past
+    slug: portraits-of-past
+- name: Sarah Kirsch
+  id: discogs:9498337
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: 1995–1996
+  also:
+  - name: Bread And Circuits
+    slug: bread-and-circuits
 connected:
 - name: Portraits of Past
   slug: portraits-of-past
   via:
   - Aaron Lee Schlieve
+- name: Bread And Circuits
+  slug: bread-and-circuits
+  via:
+  - Sarah Kirsch
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Torches+To+Rome

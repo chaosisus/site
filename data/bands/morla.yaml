@@ -77,7 +77,13 @@ live:
   embed:
     type: youtube
     video: WGkncgm352s
-members: []
+members:
+- name: Jöran Krause
+  id: discogs:1248318
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

@@ -59,7 +59,47 @@ releases:
       video: QbRbZ71e8t8
   source: https://www.youtube.com/watch?v=QbRbZ71e8t8
 live: []
-members: []
+members:
+- name: Mike Brandenburg
+  id: discogs:2779793
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: End Of A Year
+    slug: null
+- name: Justin Bourgeois
+  id: discogs:14823802
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Eric Busta
+  id: discogs:1469785
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: End Of A Year
+    slug: null
+  - name: Self Defense Family
+    slug: null
+  - name: Comforter
+    slug: null
+- name: Dick Rhee
+  id: discogs:6164698
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: The Assailant
+    slug: null
+  - name: At War With Shadows
+    slug: null
 connected: []
 sources:
 - label: Last.fm

@@ -140,7 +140,9 @@ members:
   - bass
   - vocals
   years: null
-  also: []
+  also:
+  - name: All My Wishes Were Thrown Down a Well and Should Die There
+    slug: all-my-wishes-were-thrown-down-a-well-and-should-die-there
 - name: Julian Loya
   id: discogs:5826250
   status: former
@@ -173,6 +175,10 @@ connected:
   via:
   - Taylor Jewell
   - Dominick Larocca
+- name: All My Wishes Were Thrown Down a Well and Should Die There
+  slug: all-my-wishes-were-thrown-down-a-well-and-should-die-there
+  via:
+  - Pj Myers
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Letters+To+Catalonia

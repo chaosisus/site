@@ -79,6 +79,8 @@ members:
     slug: lizarel
   - name: The Longer We Stray From The Light
     slug: the-longer-we-stray-from-the-light
+  - name: Ephemera
+    slug: ephemera
 - name: Thomas Schlatter
   id: discogs:294017
   status: current
@@ -205,6 +207,10 @@ connected:
   slug: metastatic
   via:
   - Thomas Schlatter
+- name: Ephemera
+  slug: ephemera
+  via:
+  - Shawn Michael Decker
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/702e6e6a-2523-4721-99f9-77b3fefad0c1

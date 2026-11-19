@@ -65,7 +65,9 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Terry Green
+    slug: terry-green
 - name: Rohan Lilauwala
   id: discogs:5497486
   status: current
@@ -105,6 +107,10 @@ connected:
   slug: votive
   via:
   - Rohan Lilauwala
+- name: Terry Green
+  slug: terry-green
+  via:
+  - Adam Furukawa
 sources:
 - label: Bandcamp
   url: https://towerof.bandcamp.com

@@ -102,7 +102,15 @@ live:
     type: youtube
     video: Zo6FOxd_U9g
 members: []
-connected: []
+connected:
+- name: Flowers Taped to Pens
+  slug: flowers-taped-to-pens
+  via:
+  - Erik Jensen
+- name: Meryl Streaker
+  slug: meryl-streaker
+  via:
+  - Erik Jensen
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Nayru

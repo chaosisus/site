@@ -78,7 +78,46 @@ live:
   embed:
     type: youtube
     video: cuKDDHNsWQQ
-members: []
+members:
+- name: Lee Il Woo
+  id: discogs:2972236
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Combative Post
+    slug: null
+  - name: Jambinai
+    slug: null
+- name: Sung Siyeong
+  id: discogs:16660379
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Kim Hyeongsub
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Park Jungjun
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ryu Myeonghun
+  id: discogs:3731150
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

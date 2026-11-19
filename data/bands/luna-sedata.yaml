@@ -80,7 +80,31 @@ releases:
   - name: no hay futuro
     slug: null
 live: []
-members: []
+members:
+- name: Víctor Medina
+  roles:
+  - guitar
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Serena Cuevas
+  roles:
+  - bass
+  - backing vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Mauricio Becerril
+  roles:
+  - drums
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

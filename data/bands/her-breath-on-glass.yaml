@@ -358,7 +358,8 @@ members:
 - name: Josh G
   id: discogs:2566851
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected:

@@ -99,6 +99,8 @@ members:
     slug: all-these-fucking-eyes
   - name: Static Intervals
     slug: static-intervals
+  - name: Ephemera
+    slug: ephemera
 - name: Chris Moore
   id: null
   status: former
@@ -160,6 +162,10 @@ connected:
   - Shawn Decker
 - name: Static Intervals
   slug: static-intervals
+  via:
+  - Shawn Decker
+- name: Ephemera
+  slug: ephemera
   via:
   - Shawn Decker
 sources:

@@ -257,7 +257,32 @@ releases:
   - name: Quiet Fear
     slug: quiet-fear
 live: []
-members: []
+members:
+- name: Lucas
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Tara
+    slug: null
+- name: Scarlett
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Johao
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

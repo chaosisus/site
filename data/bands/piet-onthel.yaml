@@ -267,11 +267,40 @@ live:
     type: youtube
     video: kK8qXxZO29o
 members:
-- name: David Norman
+- name: Mashi Mierul
   id: null
   status: current
   roles:
-  - electronics
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Qid
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Iba
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Farid
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Apis
+  id: null
+  status: current
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

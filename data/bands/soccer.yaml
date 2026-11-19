@@ -119,7 +119,15 @@ live:
   embed:
     type: youtube
     video: _NwVuxs2CI8
-members: []
+members:
+- name: Taiyo Kinoshita
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected:
 - name: Sans Visage
   slug: sans-visage

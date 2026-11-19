@@ -181,6 +181,8 @@ members:
     slug: respire
   - name: Homage
     slug: null
+  - name: Araby
+    slug: araby
 - name: Darren Scarfo
   id: discogs:5497484
   status: current
@@ -230,6 +232,10 @@ connected:
   slug: votive
   via:
   - Rohan Lilauwala
+- name: Araby
+  slug: araby
+  via:
+  - Travis Dupuis
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Foxmoulder

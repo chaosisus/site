@@ -76,7 +76,44 @@ releases:
   - name: hudsult
     slug: hudsult
 live: []
-members: []
+members:
+- name: Sylvia
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Evelyn
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Cim-Heloïse
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Axel
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nico
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

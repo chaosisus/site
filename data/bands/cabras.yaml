@@ -92,25 +92,30 @@ members:
 - name: Carlos Proaño
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also: []
 - name: Adrián Vélez
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Juan José Araujo
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Xavier Rendón
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Paul Espinoza

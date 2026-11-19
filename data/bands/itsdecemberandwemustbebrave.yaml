@@ -44,7 +44,15 @@ releases:
   source: https://idwmbb.bandcamp.com/album/i-have-no-fears-these-wounds-arent-meant-to-heal
   with_links: []
 live: []
-members: []
+members:
+- name: Matthew Kosloff
+  roles:
+  - guitar
+  - lyrics
+  status: former
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

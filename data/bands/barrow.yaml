@@ -133,7 +133,8 @@ members:
 - name: Matt Doran
   id: discogs:2427742
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: My Epic
@@ -141,7 +142,8 @@ members:
 - name: Corey Doran
   id: discogs:3252327
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: To Speak Of Wolves
@@ -161,7 +163,8 @@ members:
 - name: Tyler Ingram
   id: discogs:9257887
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected: []

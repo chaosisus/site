@@ -83,7 +83,57 @@ releases:
   source: https://controcantiproduzioni.bandcamp.com/album/ancora
   with_links: []
 live: []
-members: []
+members:
+- name: Sergio Savini
+  id: discogs:3733366
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Michael Barletta
+  id: discogs:3733368
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Storm{O}
+    slug: storm-o
+- name: Luca Sorbini
+  id: discogs:3733369
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Daniele Castellano
+  id: discogs:3733370
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Marco Ricciotti
+  id: discogs:3733371
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Luca Zamagna
+  id: discogs:5155592
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tommaso Gavioli
+  id: discogs:5155594
+  status: current
+  roles: []
+  years: null
+  also: []
 connected:
 - name: Storm{O}
   slug: storm-o

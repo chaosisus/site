@@ -184,14 +184,14 @@ members:
   roles:
   - bass
   - vocals
-  years: null
+  years: 1999–2004
   also: []
 - name: Marcos
   id: discogs:6899588
   status: current
   roles:
   - drums
-  years: null
+  years: 1999–2004
   also: []
 - name: Pablo C. Ursusson
   id: discogs:6748019
@@ -199,7 +199,7 @@ members:
   roles:
   - guitar
   - vocals
-  years: null
+  years: 1999–2004
   also:
   - name: Machetazo
     slug: null
@@ -216,8 +216,9 @@ members:
 - name: Antón Pena
   id: discogs:11094143
   status: current
-  roles: []
-  years: null
+  roles:
+  - vocals
+  years: 1999–2001
   also: []
 - name: Javier Novelle
   id: discogs:11094149
@@ -232,7 +233,7 @@ members:
   roles:
   - vocals
   - guitar
-  years: null
+  years: 2001–2002, 2004
   also: []
 - name: Javivi
   id: mb:8a06e0ec-d41a-4ed2-9111-f14350400be3

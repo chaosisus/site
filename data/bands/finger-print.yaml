@@ -86,7 +86,72 @@ releases:
       start: 622
   source: https://www.youtube.com/watch?v=fSbkxuWCvko
 live: []
-members: []
+members:
+- name: Christophe Mora
+  id: discogs:1086558
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Year Of No Light
+    slug: null
+  - name: Inertie
+    slug: null
+  - name: Undone
+    slug: undone
+  - name: Daymare
+    slug: null
+  - name: Jasemine
+    slug: jasemine
+  - name: Kiss The Bottle
+    slug: null
+  - name: G-77
+    slug: null
+  - name: Ire
+    slug: null
+  - name: Demain Les Chiens
+    slug: null
+  - name: Naciste Con Voz
+    slug: null
+- name: Thomas Guillanton
+  id: discogs:1222620
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Knut
+    slug: null
+  - name: Ananda
+    slug: null
+  - name: Jasemine
+    slug: jasemine
+  - name: Chère Catastrophe
+    slug: null
+  - name: L'Invention de Morel
+    slug: l-invention-de-morel
+- name: Jérome Bessout
+  id: discogs:1222622
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ananda
+    slug: null
+  - name: Jasemine
+    slug: jasemine
+  - name: Chère Catastrophe
+    slug: null
+- name: Nicolas Fisseau
+  id: discogs:1222623
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected:
 - name: Jasemine
   slug: jasemine

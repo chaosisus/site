@@ -82,7 +82,13 @@ releases:
       album: 709832588
   source: https://telfyrcalgary.bandcamp.com/album/glories-and-laments
 live: []
-members: []
+members:
+- name: Will Bjorndahl
+  id: discogs:4781773
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

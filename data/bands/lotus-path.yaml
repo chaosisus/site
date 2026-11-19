@@ -57,7 +57,31 @@ live:
   embed:
     type: youtube
     video: jyxOkwrdBqw
-members: []
+members:
+- name: Rey
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: James Witte-Cook
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Chrizi
+  id: null
+  status: current
+  roles:
+  - drums
+  - backing vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

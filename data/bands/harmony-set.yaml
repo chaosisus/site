@@ -62,7 +62,8 @@ members:
 - name: Gibby Miller
   id: discogs:257106
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Louderbach
@@ -74,7 +75,8 @@ members:
 - name: Jesse Van Diest
   id: discogs:1050638
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: American Nightmare

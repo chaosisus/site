@@ -103,8 +103,62 @@ live:
   embed:
     type: youtube
     video: vRNVAfudBRs
-members: []
-connected: []
+members:
+- name: Hugues Le Corre
+  id: discogs:1466190
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Baron Noir
+    slug: baron-noir
+  - name: The Flying Worker!
+    slug: the-flying-worker
+- name: Felix
+  id: discogs:1546977
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: The Flying Worker!
+    slug: the-flying-worker
+- name: Thomas
+  id: discogs:1751708
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: The Flying Worker!
+    slug: the-flying-worker
+- name: Yann Le Fur
+  id: discogs:1970339
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: The Flying Worker!
+    slug: the-flying-worker
+- name: Manu
+  id: discogs:6314797
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: The Flying Worker!
+    slug: the-flying-worker
+connected:
+- name: The Flying Worker!
+  slug: the-flying-worker
+  via:
+  - Hugues Le Corre
+  - Felix
+  - Thomas
+  - Yann Le Fur
+  - Manu
+- name: Baron Noir
+  slug: baron-noir
+  via:
+  - Hugues Le Corre
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/THEFLYINGWORKER+%21

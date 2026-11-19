@@ -192,7 +192,8 @@ members:
 - name: Mike Ramounet
   id: discogs:1280264
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Alcatraz

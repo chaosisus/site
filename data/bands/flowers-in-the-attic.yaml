@@ -126,7 +126,30 @@ releases:
       album: 2094208273
   source: https://theresflowersintheattic.bandcamp.com/album/adventures-in-the-skin-trade
 live: []
-members: []
+members:
+- name: Garrett Rojas
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: James Beveridge
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Nathan Helton
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -67,7 +67,29 @@ releases:
   source: https://zoicband.bandcamp.com/album/animal-life-ep
   with_links: []
 live: []
-members: []
+members:
+- name: Israel Irvine
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  - bass
+  - drums
+  years: null
+  also: []
+- name: Ross Gray
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Cameron Bledsoe
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

@@ -45,7 +45,42 @@ releases:
   source: https://curbhead.bandcamp.com/album/curbhead
   with_links: []
 live: []
-members: []
+members:
+- name: Daniel Allgood
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Kate Horn
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Ben Lilly
+  roles:
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Elijah Kibler
+  roles:
+  - bass
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Killian Horigan
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

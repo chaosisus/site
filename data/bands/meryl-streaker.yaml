@@ -121,17 +121,34 @@ members:
     slug: flowers-taped-to-pens
   - name: René Descartes
     slug: rene-descartes
+- name: Erik Jensen
+  roles:
+  - guitar
+  - vocals
+  status: current
+  id: discogs:995709
+  years: null
+  also:
+  - name: Nayru
+    slug: nayru
+  - name: Flowers Taped to Pens
+    slug: flowers-taped-to-pens
 connected:
 - name: Flowers Taped to Pens
   slug: flowers-taped-to-pens
   via:
   - Silas Smith
   - Connie Sgarbossa
+  - Erik Jensen
 - name: René Descartes
   slug: rene-descartes
   via:
   - Connie Sgarbossa
   - Silas Smith
+- name: Nayru
+  slug: nayru
+  via:
+  - Erik Jensen
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Meryl+Streaker

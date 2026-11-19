@@ -35,7 +35,32 @@ releases:
     platform: bandcamp
   source: https://arbores.bandcamp.com/track/destru-r
 live: []
-members: []
+members:
+- name: Javi
+  id: null
+  status: current
+  roles:
+  - drums
+  - synthesizer
+  years: null
+  also: []
+- name: Esteban
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Melo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -68,6 +68,8 @@ members:
     slug: static-intervals
   - name: WORN THROUGH
     slug: worn-through
+  - name: Felony for Existing
+    slug: felony-for-existing
 - name: David Norman
   id: discogs:6321191
   status: current
@@ -248,6 +250,10 @@ connected:
   slug: sightblinder
   via:
   - Jesse Mowery
+- name: Felony for Existing
+  slug: felony-for-existing
+  via:
+  - Edie Quinn
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Coma+of+Eris

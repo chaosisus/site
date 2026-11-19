@@ -89,7 +89,30 @@ releases:
   source: https://erichfriedrecords.bandcamp.com/album/spontaneity-vs-conscious-action
   with_links: []
 live: []
-members: []
+members:
+- name: Fran
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Alex O
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Flo
+  id: null
+  status: current
+  roles:
+  - drums
+  - piano
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

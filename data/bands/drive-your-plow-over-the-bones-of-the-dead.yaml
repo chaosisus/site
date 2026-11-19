@@ -116,7 +116,15 @@ live:
   embed:
     type: youtube
     video: ea3oxoKzqBo
-members: []
+members:
+- name: KG
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

@@ -67,7 +67,29 @@ releases:
   source: https://buri.bandcamp.com/album/--2
   with_links: []
 live: []
-members: []
+members:
+- name: Дмитро
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Рома
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Вадим
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

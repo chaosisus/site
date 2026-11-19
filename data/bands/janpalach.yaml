@@ -120,7 +120,35 @@ live:
   embed:
     type: youtube
     video: zTTRX19wiMQ
-members: []
+members:
+- name: Denys
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Illya
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Vova
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Artem
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

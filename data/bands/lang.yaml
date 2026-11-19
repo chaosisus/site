@@ -110,7 +110,31 @@ releases:
   - name: 遠来
     slug: null
 live: []
-members: []
+members:
+- name: Hideo Wada
+  id: discogs:5225791
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Keigo Yuda
+  id: discogs:5225787
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Yutaro Oota
+  id: discogs:5225789
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Takayoshi Terai
+  id: discogs:5225790
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

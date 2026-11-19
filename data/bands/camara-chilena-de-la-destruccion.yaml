@@ -51,7 +51,35 @@ releases:
   - name: La Estrategia del Caracol
     slug: null
 live: []
-members: []
+members:
+- name: Antonio Rebolledo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: David Pérez
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Diego Chacón
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Pablo Villouta
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

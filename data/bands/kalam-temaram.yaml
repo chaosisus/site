@@ -43,7 +43,43 @@ releases:
       album: 813303197
   source: https://kalamtemaram.bandcamp.com/album/torehan-kecamuk-di-ujung-kalam
 live: []
-members: []
+members:
+- name: Dave Levi
+  roles:
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Helmi Akbar
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Jepp
+  roles:
+  - guitar
+  - backing vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Alo Sekar
+  roles:
+  - bass
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Adun Ramadan
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

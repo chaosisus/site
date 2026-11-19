@@ -83,7 +83,36 @@ releases:
   listen: null
   source: https://www.discogs.com/release/12047002-Creep-9-2song-demo
 live: []
-members: []
+members:
+- name: Moritake Shima
+  id: discogs:2444686
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Toshiki Kichijo
+  id: discogs:2444690
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Itaru Fujita
+  id: discogs:3299441
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Toshirou Takada
+  id: discogs:3299443
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

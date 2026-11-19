@@ -144,7 +144,35 @@ live:
   embed:
     type: youtube
     video: rh05dUEzcVU
-members: []
+members:
+- name: Tieu
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Max
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bast
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Simon
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

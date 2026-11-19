@@ -46,8 +46,63 @@ releases:
       video: _dRLI-YcZuk
   source: https://www.youtube.com/watch?v=_dRLI-YcZuk
 live: []
-members: []
-connected: []
+members:
+- name: Chris VanderLaan
+  id: discogs:2117920
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: The Buzzing Bees
+    slug: null
+  - name: Baby Control
+    slug: null
+  - name: The Got To Get Got
+    slug: null
+  - name: The Corta Vita
+    slug: the-corta-vita
+  - name: Miss Black America
+    slug: miss-black-america
+  - name: Slow Kids Playing Fast
+    slug: null
+  - name: Animal Names
+    slug: null
+- name: Shane Murphy
+  id: discogs:2805863
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: The Buzzing Bees
+    slug: null
+  - name: The Shane Murphy Trio
+    slug: null
+  - name: Anbot Rodroid
+    slug: null
+- name: Peter Pivovarov
+  id: discogs:2805866
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Buzzing Bees
+    slug: null
+  - name: Slow Kids Playing Fast
+    slug: null
+connected:
+- name: Miss Black America
+  slug: miss-black-america
+  via:
+  - Chris VanderLaan
+- name: The corta vita
+  slug: the-corta-vita
+  via:
+  - Chris VanderLaan
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+day+after+tomorrow+band

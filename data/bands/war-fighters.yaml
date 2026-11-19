@@ -48,7 +48,35 @@ releases:
   source: https://paskarecords.bandcamp.com/album/serenading-the-scars-of-wisdom
   with_links: []
 live: []
-members: []
+members:
+- name: Alif Brillian
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Fafa Fitralandi
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mahardika Gandhi
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ayiz
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

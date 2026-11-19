@@ -144,7 +144,8 @@ members:
 - name: Nick Magnell
   id: discogs:6528167
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Niboowin

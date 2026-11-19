@@ -188,7 +188,8 @@ members:
 - name: Erik Hopp
   id: discogs:1131459
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Snake Apartment
@@ -196,7 +197,8 @@ members:
 - name: Andy Skelly
   id: discogs:1332032
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Ampere
@@ -214,7 +216,9 @@ members:
 - name: Brad Wallace
   id: discogs:1444925
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Transistor Transistor
@@ -230,7 +234,9 @@ members:
 - name: Tim Glowik
   id: discogs:4093126
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 connected:

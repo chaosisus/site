@@ -103,13 +103,17 @@ members:
 - name: Adam Gerhold
   id: discogs:11367815
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Tim Bemis
   id: discogs:11368049
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 connected: []

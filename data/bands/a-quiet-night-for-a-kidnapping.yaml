@@ -72,7 +72,35 @@ releases:
   source: https://thecatlinelm.bandcamp.com/album/a-quiet-night-for-a-kidnapping-demo
   with_links: []
 live: []
-members: []
+members:
+- name: Arch
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Brian
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Greg
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Adam
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

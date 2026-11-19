@@ -65,17 +65,41 @@ live:
   embed:
     type: youtube
     video: 9sDgJ2khyq0
-members: []
+members:
+- name: Chris
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Robots Don't Cry
+    slug: robots-don-t-cry
+- name: Aaron
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Scott
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Living Conditions
+    slug: living-conditions
+  - name: Robots Don't Cry
+    slug: robots-don-t-cry
 connected:
 - name: Living Conditions
   slug: living-conditions
   via:
-  - Scott Hillabrand
+  - Scott
 - name: Robots Don't Cry
   slug: robots-don-t-cry
   via:
-  - Chris Kelley
-  - Scott Hillabrand
+  - Chris
+  - Scott
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Eyes+Of+Verotika

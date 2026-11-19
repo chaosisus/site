@@ -131,7 +131,29 @@ live:
   embed:
     type: youtube
     video: ruY1X1QszeE
-members: []
+members:
+- name: Xavier Trudeau
+  id: discogs:7851912
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Michael Guglia
+  id: discogs:10667950
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: sleeping field
+    slug: sleeping-field
+- name: Doro Samson-Valdez
+  id: discogs:16442011
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: dianacrawls
+    slug: dianacrawls
 connected:
 - name: dianacrawls
   slug: dianacrawls

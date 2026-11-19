@@ -93,7 +93,37 @@ releases:
   source: https://paskarecords.bandcamp.com/album/memoar
   with_links: []
 live: []
-members: []
+members:
+- name: Rizal Malewa
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Indra Gumelar
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aqsal Rofi
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Yunando
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

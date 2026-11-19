@@ -82,7 +82,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Forcefedglass
+    slug: forcefedglass
 - name: Nate Moore
   id: null
   status: current
@@ -105,6 +107,7 @@ connected:
   slug: forcefedglass
   via:
   - Ben Koller
+  - Evan Plante
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Bastian

@@ -330,6 +330,39 @@ members:
     slug: null
   - name: The World At A Glance
     slug: the-world-at-a-glance
+- name: Mariam Benjemaa
+  roles:
+  - guitar
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Reece Prain
+  roles:
+  - bass
+  - vocals
+  status: current
+  id: discogs:2890642
+  years: null
+  also:
+  - name: The World At A Glance
+    slug: the-world-at-a-glance
+- name: Scarlett Shred
+  roles:
+  - drums
+  - backing vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Dan New
+  roles:
+  - drums
+  status: former
+  id: null
+  years: null
+  also: []
 connected:
 - name: The World At A Glance
   slug: the-world-at-a-glance

@@ -136,7 +136,42 @@ live:
   embed:
     type: youtube
     video: mhAEYFNRF2s
-members: []
+members:
+- name: Jinbo
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sam
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Joe
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gao
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Chal
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

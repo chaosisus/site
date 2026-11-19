@@ -46,7 +46,14 @@ releases:
   source: https://wickedgame.bandcamp.com/album/s-t
   with_links: []
 live: []
-members: []
+members:
+- name: Rosina
+  id: null
+  status: current
+  roles:
+  - lyrics
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

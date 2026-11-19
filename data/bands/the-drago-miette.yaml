@@ -48,7 +48,37 @@ releases:
       start: 477
   source: https://www.youtube.com/watch?v=WzUL5hjdeL0
 live: []
-members: []
+members:
+- name: Mike Dixon
+  id: discogs:868543
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rapider Than Horsepower
+    slug: null
+  - name: Mt. Gigantic
+    slug: null
+  - name: Rep Seki
+    slug: null
+  - name: Usurp Synapse
+    slug: usurp-synapse
+  - name: Memory Map
+    slug: null
+  - name: Prayer Breakfast
+    slug: null
+  - name: Candidate
+    slug: null
+  - name: The D.K.G. Sleep Trio
+    slug: null
+  - name: Bat Manors
+    slug: null
+  - name: Holiday Band
+    slug: null
+  - name: Homecomings
+    slug: null
+  - name: The Older Siblings
+    slug: null
 connected:
 - name: Usurp Synapse
   slug: usurp-synapse

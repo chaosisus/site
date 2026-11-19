@@ -89,7 +89,35 @@ releases:
   - name: The World In Broken Glass
     slug: null
 live: []
-members: []
+members:
+- name: Drew
+  roles:
+  - drums
+  status: unknown
+  id: null
+  years: null
+  also: []
+- name: Nick
+  roles:
+  - guitar
+  status: unknown
+  id: null
+  years: null
+  also: []
+- name: Jesus
+  roles:
+  - bass
+  status: unknown
+  id: null
+  years: null
+  also: []
+- name: illily
+  roles:
+  - vocals
+  status: unknown
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

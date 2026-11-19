@@ -131,7 +131,32 @@ releases:
       start: 12558
   source: https://www.youtube.com/watch?v=er4fn47dr7o
 live: []
-members: []
+members:
+- name: Josh Phelps
+  id: discogs:2614850
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Zaq Phelps
+  id: discogs:2614851
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Jeff France
+  id: discogs:3106162
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Pankration
+    slug: null
+  - name: Ghost Cut
+    slug: null
 connected: []
 sources:
 - label: Last.fm

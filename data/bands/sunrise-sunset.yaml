@@ -81,7 +81,8 @@ members:
 - name: Paul Orzech
   id: discogs:12203488
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

@@ -107,14 +107,18 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Kelut
+    slug: kelut
 - name: Tony Smith
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Kelut
+    slug: kelut
 - name: Ryan Hill
   id: null
   status: current
@@ -159,6 +163,12 @@ connected:
   slug: kelut
   via:
   - Ryan Hill
+  - Tony Smith
+  - Tyler Berchtold
+- name: GOTHLIGHT
+  slug: gothlight
+  via:
+  - Thomas Carney
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Yusuke

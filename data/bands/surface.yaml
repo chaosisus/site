@@ -45,7 +45,66 @@ releases:
       video: VwvkFcd_VeA
   source: https://www.youtube.com/watch?v=VwvkFcd_VeA
 live: []
-members: []
+members:
+- name: Scott Miller
+  id: discogs:1552307
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Cattle Decapitation
+    slug: null
+  - name: Pro-Death
+    slug: null
+  - name: Al Qaeda
+    slug: null
+  - name: Bruant des Marais
+    slug: null
+  - name: Circle Of Eyes
+    slug: null
+  - name: Sutekh Hexen
+    slug: null
+  - name: Skog
+    slug: null
+  - name: Deathstench
+    slug: null
+  - name: Death Monk
+    slug: null
+  - name: B.S.T.V. Trio
+    slug: null
+  - name: Slurred Oath
+    slug: null
+  - name: Sheep Ditch
+    slug: null
+- name: Nate
+  id: discogs:3157672
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Rob
+  id: discogs:3157676
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jason Cook
+  id: discogs:4963712
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ryan Slater
+  id: discogs:4963713
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

@@ -87,7 +87,19 @@ releases:
   - name: Gillian Carter
     slug: gillian-carter
 live: []
-members: []
+members:
+- name: Logan Rivera
+  id: discogs:3883299
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Gillian Carter
+    slug: gillian-carter
+  - name: The Caution Children
+    slug: the-caution-children
 connected:
 - name: Gillian Carter
   slug: gillian-carter

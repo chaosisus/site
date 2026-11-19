@@ -174,7 +174,9 @@ members:
 - name: George Milner
   id: discogs:7890650
   status: current
-  roles: []
+  roles:
+  - drums
+  - vocals
   years: null
   also:
   - name: Pet Library

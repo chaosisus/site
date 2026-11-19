@@ -200,7 +200,11 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Dear Diary, This is From My Teenage Angst to My Adult Self
+    slug: dear-diary-this-is-from-my-teenage-angst-to-my-adult-self
+  - name: Nepugia
+    slug: nepugia
 - name: César
   id: null
   status: current
@@ -231,7 +235,15 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Dear Diary, This is From My Teenage Angst to My Adult Self
+  slug: dear-diary-this-is-from-my-teenage-angst-to-my-adult-self
+  via:
+  - Fernando
+- name: Nepugia
+  slug: nepugia
+  via:
+  - Fernando
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/6eddf639-6d7f-4cb8-86ec-f93ddc631c47

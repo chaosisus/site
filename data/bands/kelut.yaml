@@ -53,7 +53,45 @@ releases:
   - name: Mrtex
     slug: mrtex
 live: []
-members: []
+members:
+- name: Ryan Hill
+  id: discogs:7746125
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+  - name: Yusuke
+    slug: yusuke
+- name: Tony Smith
+  id: discogs:7746126
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Yusuke
+    slug: yusuke
+- name: Tyler Berchtold
+  id: discogs:7746127
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Yusuke
+    slug: yusuke
+- name: Scott Fuller
+  id: discogs:7746191
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Miles Fowler
+  id: discogs:7746192
+  status: former
+  roles: []
+  years: null
+  also: []
 connected:
 - name: Gas Up Yr Hearse!
   slug: gas-up-yr-hearse
@@ -63,6 +101,8 @@ connected:
   slug: yusuke
   via:
   - Ryan Hill
+  - Tony Smith
+  - Tyler Berchtold
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Kelut

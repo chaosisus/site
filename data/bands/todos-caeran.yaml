@@ -228,7 +228,14 @@ releases:
   source: https://dogknightsproductions.bandcamp.com/album/dk050-todos-caer-n-town-of-cats-12-lp
   with_links: []
 live: []
-members: []
+members:
+- name: Joey
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

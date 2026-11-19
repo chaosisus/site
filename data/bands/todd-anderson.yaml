@@ -85,7 +85,50 @@ releases:
   source: https://todd-anderson.bandcamp.com/album/die-stille-schreit-nicht-mehr
   with_links: []
 live: []
-members: []
+members:
+- name: Daniel Bubel
+  id: discogs:2788153
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Thomas Blöcher
+  id: discogs:2788155
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Florian Seebauer
+  id: discogs:2788156
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Marco Seeger
+  id: discogs:2788721
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alexander Gockel
+  id: discogs:7270476
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Thomas Pitzer
+  id: discogs:17233225
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

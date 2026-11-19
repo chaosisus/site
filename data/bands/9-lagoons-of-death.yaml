@@ -126,7 +126,13 @@ releases:
   source: https://labelofgoods.bandcamp.com/album/it-never-seems-to-end
   with_links: []
 live: []
-members: []
+members:
+- name: Rob Conti
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

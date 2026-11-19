@@ -202,7 +202,8 @@ members:
 - name: Kyle Lemstrom
   id: discogs:13642948
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected:

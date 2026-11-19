@@ -110,15 +110,18 @@ members:
   roles:
   - drums
   - vocals
-  years: null
+  years: 2014–2015
   also:
   - name: Nakusa
     slug: nakusa
+  - name: Malevich
+    slug: malevich
 - name: Oliver Vitale
   id: discogs:5341198
   status: current
-  roles: []
-  years: null
+  roles:
+  - drums
+  years: 2016–2017
   also:
   - name: Thesamedeepwaterasyou
     slug: thesamedeepwaterasyou
@@ -167,6 +170,10 @@ connected:
   slug: thesamedeepwaterasyou
   via:
   - Oliver Vitale
+- name: Malevich
+  slug: malevich
+  via:
+  - Joseph Turner
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Under+A+Sky+So+Blue

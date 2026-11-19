@@ -55,19 +55,24 @@ members:
 - name: Laura
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: Daniel
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Basil
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Ikigai

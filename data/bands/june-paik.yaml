@@ -171,25 +171,29 @@ members:
 - name: Sebastian
   id: discogs:5116260
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Daniel
   id: discogs:5116261
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Ulli
   id: discogs:5116262
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Patrick Geiger
   id: discogs:13668982
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

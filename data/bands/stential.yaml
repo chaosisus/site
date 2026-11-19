@@ -79,7 +79,20 @@ releases:
       album: 2796612546
   source: https://stential.bandcamp.com/album/solving-for-self-through-long-division
 live: []
-members: []
+members:
+- name: Kris Beck
+  roles:
+  - lyrics
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Harry Pomeroy
+  roles: []
+  status: current
+  id: null
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -88,8 +88,70 @@ releases:
       start: 877
   source: https://www.discogs.com/release/3147637-The-Black-Line-Fever-The-Black-Line-Fever
 live: []
-members: []
-connected: []
+members:
+- name: yOshi
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Killie
+    slug: killie
+- name: Jordan Perryman
+  id: discogs:2444651
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Love Like... Electrocution
+    slug: love-like-electrocution
+- name: Itaru Sayashi
+  id: discogs:2444650
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Paul Ford
+  id: discogs:2444652
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tim McCann
+  id: discogs:2444649
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Yasu
+  id: discogs:2636730
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ben
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Killie
+  slug: killie
+  via:
+  - yOshi
+- name: Love Like... Electrocution
+  slug: love-like-electrocution
+  via:
+  - Jordan Perryman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/black+line+fever

@@ -72,7 +72,8 @@ members:
 - name: Filip Gašić
   id: discogs:3091761
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Technicolor Lies
@@ -80,7 +81,8 @@ members:
 - name: Stefan Slavković
   id: discogs:3606397
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Young Husbands
@@ -88,7 +90,9 @@ members:
 - name: Kosta Jovanović
   id: discogs:3606398
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Yobo

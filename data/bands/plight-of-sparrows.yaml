@@ -44,7 +44,13 @@ releases:
   source: https://plightofsparrows.bandcamp.com/album/talking-to-ghosts
   with_links: []
 live: []
-members: []
+members:
+- name: Dylan Gregor
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

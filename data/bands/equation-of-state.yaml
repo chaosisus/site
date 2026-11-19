@@ -85,7 +85,77 @@ releases:
       start: 1695
   source: https://www.youtube.com/watch?v=RhFZB20Ah28
 live: []
-members: []
+members:
+- name: Jon Hutt
+  id: discogs:1432679
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: INSTRUMENTS
+    slug: null
+  - name: The Motes
+    slug: null
+  - name: Death By Nostalgia
+    slug: null
+- name: Philip Clark
+  id: discogs:2030158
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rotator
+    slug: null
+  - name: 9 Volt Sound System
+    slug: null
+  - name: A/V
+    slug: null
+  - name: Catch 23
+    slug: null
+  - name: Somersault
+    slug: null
+- name: Mackenzie Ogilvie
+  id: discogs:2206792
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Plan
+    slug: null
+  - name: Led By Regret
+    slug: null
+  - name: The Breakup
+    slug: null
+  - name: FYM
+    slug: null
+  - name: Thundrah
+    slug: null
+- name: Ian Hart
+  id: discogs:3431150
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Chitz
+    slug: null
+  - name: Useless Solution
+    slug: null
+  - name: No Offense
+    slug: null
+  - name: Risky Business
+    slug: null
+  - name: Envision
+    slug: null
+  - name: Word On The Street
+    slug: null
+- name: Selwyn Sharples
+  id: discogs:3901335
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: FYM
+    slug: null
 connected: []
 sources:
 - label: Last.fm

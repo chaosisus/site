@@ -82,7 +82,14 @@ releases:
   - name: Nausae
     slug: null
 live: []
-members: []
+members:
+- name: Opi
+  id: discogs:7123629
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

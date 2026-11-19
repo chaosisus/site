@@ -134,8 +134,33 @@ live:
   embed:
     type: youtube
     video: Zi-WLgWaSVo
-members: []
-connected: []
+members:
+- name: Ian Cairncross
+  id: discogs:5472622
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jerrin Foote
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: PJ Myers
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Letters To Catalonia
+    slug: letters-to-catalonia
+connected:
+- name: Letters To Catalonia
+  slug: letters-to-catalonia
+  via:
+  - PJ Myers
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/All+My+Wishes+Were+Thrown+Down+a+Well+and+Should+Die+There

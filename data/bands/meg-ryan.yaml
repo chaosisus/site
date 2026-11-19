@@ -84,7 +84,39 @@ live:
   embed:
     type: youtube
     video: z9dWXedpgYk
-members: []
+members:
+- name: Jared Grabowski
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Braeden Coy
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Owen Brown
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Zach Russell
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

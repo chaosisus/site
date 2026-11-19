@@ -46,7 +46,47 @@ releases:
       start: 290
   source: https://www.youtube.com/watch?v=v98vRdvjFj0
 live: []
-members: []
+members:
+- name: Eric Wareheim
+  id: discogs:1079390
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ink & Dagger
+    slug: null
+  - name: Casey And His Brother
+    slug: null
+  - name: Tim And Eric
+    slug: null
+  - name: Introspect
+    slug: null
+  - name: Elements Of Need
+    slug: elements-of-need
+  - name: 12 Tone System
+    slug: null
+  - name: I Am Heaven
+    slug: null
+  - name: Pusswhip Banggang
+    slug: null
+- name: Dave Moylan
+  id: discogs:1167527
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Elements Of Need
+    slug: elements-of-need
+  - name: North
+    slug: null
+- name: Jessica Wareheim
+  id: discogs:5489967
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Elements Of Need
+    slug: elements-of-need
 connected:
 - name: Elements of Need
   slug: elements-of-need

@@ -46,7 +46,44 @@ releases:
   source: https://9amygdalae.bandcamp.com/album/it-never-entered-my-mind-ep
   with_links: []
 live: []
-members: []
+members:
+- name: Seven
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bobby
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jetra
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Evan
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Brandon
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

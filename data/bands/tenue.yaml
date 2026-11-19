@@ -148,7 +148,30 @@ live:
   embed:
     type: youtube
     video: nrTX7jEmuok
-members: []
+members:
+- name: Daniel
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Miguel
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Álex
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

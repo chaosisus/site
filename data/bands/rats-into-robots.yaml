@@ -83,7 +83,31 @@ releases:
       video: ZMgmkBIzTG0
   source: https://www.youtube.com/watch?v=ZMgmkBIzTG0
 live: []
-members: []
+members:
+- name: Ryan Whalen
+  id: discogs:2173907
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: To Dream of Autumn
+    slug: to-dream-of-autumn
+- name: Adam Ritchey
+  id: discogs:2173908
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: To Dream of Autumn
+    slug: to-dream-of-autumn
+- name: Adam Lowe
+  id: discogs:2173909
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: To Dream of Autumn
+    slug: to-dream-of-autumn
 connected:
 - name: To Dream of Autumn
   slug: to-dream-of-autumn

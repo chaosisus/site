@@ -84,44 +84,58 @@ members:
 - name: Tico
   id: discogs:12988098
   status: current
-  roles: []
-  years: null
+  roles:
+  - guitar
+  - vocals
+  years: 2007–2008
   also: []
 - name: Guilherme Mazzaro
   id: discogs:12988161
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: André Duarte
   id: discogs:12991887
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Pedro Paulo
   id: discogs:12991899
   status: current
-  roles: []
-  years: null
+  roles:
+  - drums
+  - vocals
+  years: 2005–2008
   also: []
 - name: Christian Bueno
   id: discogs:12991890
   status: former
-  roles: []
-  years: null
+  roles:
+  - guitar
+  - vocals
+  years: 2006–2007
   also: []
 - name: Laergele
   id: discogs:12991893
   status: former
-  roles: []
-  years: null
+  roles:
+  - guitar
+  - vocals
+  years: '2006'
   also: []
 - name: Mirzan Duarte
   id: discogs:12991896
   status: former
-  roles: []
-  years: null
+  roles:
+  - drums
+  - vocals
+  years: '2005'
   also: []
 connected: []
 sources:

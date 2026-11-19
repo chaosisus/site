@@ -51,7 +51,8 @@ members:
 - name: Khoa Anh Phạm
   id: discogs:7264751
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Ashbel

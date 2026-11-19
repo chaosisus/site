@@ -134,31 +134,37 @@ members:
 - name: Corey King
   id: discogs:5122932
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Molefi Ramos
   id: discogs:5122933
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Brian Lutz
   id: discogs:5122934
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Christian Powers
   id: discogs:5122935
   status: current
-  roles: []
+  roles:
+  - synthesizer
   years: null
   also: []
 - name: Harry Godwin
   id: discogs:5122936
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected: []

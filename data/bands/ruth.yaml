@@ -67,7 +67,31 @@ live:
   embed:
     type: youtube
     video: J-OiVpWz8To
-members: []
+members:
+- name: Darul
+  id: discogs:5018363
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Sjanse
+    slug: sjanse
+  - name: Zainichi!
+    slug: zainichi
+- name: Izuan
+  id: discogs:7179934
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Shafiq Agoes Djaja
+  id: discogs:8274360
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Naedr
+    slug: naedr
 connected:
 - name: Naedr
   slug: naedr

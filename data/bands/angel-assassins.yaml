@@ -63,7 +63,47 @@ releases:
       start: 348
   source: https://www.youtube.com/watch?v=OU6Q8qjwiqY
 live: []
-members: []
+members:
+- name: Michael Talbott
+  id: discogs:1388814
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Eric Shea And The High Deserters
+    slug: null
+  - name: Mover
+    slug: null
+- name: BJ Rubin
+  id: discogs:1562597
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: The Dialectic
+    slug: null
+- name: Julian Myers
+  id: discogs:2050426
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Subpoena The Past
+    slug: null
+  - name: Ghost Orchids
+    slug: null
+  - name: Barcode
+    slug: null
+- name: Steven Oberman
+  id: discogs:7875091
+  status: current
+  roles:
+  - percussion
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

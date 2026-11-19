@@ -86,7 +86,50 @@ live:
   embed:
     type: youtube
     video: 9pBcnIDrhyQ
-members: []
+members:
+- name: Okta
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Aryo
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Wisang
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bogex
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aan
+  id: null
+  status: former
+  roles:
+  - keyboards
+  - synthesizer
+  years: null
+  also: []
+- name: Kewz
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

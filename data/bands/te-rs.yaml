@@ -71,7 +71,13 @@ releases:
   - name: Tempano
     slug: tempano
 live: []
-members: []
+members:
+- name: Stefan
+  id: discogs:11831942
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

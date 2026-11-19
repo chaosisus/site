@@ -136,6 +136,8 @@ members:
     slug: null
   - name: Мятеж
     slug: myatezh
+  - name: MRTEX
+    slug: mrtex
 - name: Casey Watson
   id: discogs:1579612
   status: current
@@ -181,6 +183,10 @@ connected:
   - Chris Story
 - name: Мятеж
   slug: myatezh
+  via:
+  - Chris Story
+- name: MRTEX
+  slug: mrtex
   via:
   - Chris Story
 sources:

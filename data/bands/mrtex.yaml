@@ -117,8 +117,54 @@ releases:
   - name: Mutiny
     slug: null
 live: []
-members: []
-connected: []
+members:
+- name: Dave Norman
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Мятеж
+    slug: myatezh
+- name: Chris Story
+  id: discogs:1303823
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Makara
+    slug: makara
+  - name: Мятеж
+    slug: myatezh
+  - name: Shahrazad
+    slug: shahrazad
+  - name: The Anasazi
+    slug: the-anasazi
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+connected:
+- name: Мятеж
+  slug: myatezh
+  via:
+  - Chris Story
+  - Dave Norman
+- name: Makara
+  slug: makara
+  via:
+  - Chris Story
+- name: Shahrazad
+  slug: shahrazad
+  via:
+  - Chris Story
+- name: The Anasazi
+  slug: the-anasazi
+  via:
+  - Chris Story
+- name: Yaphet Kotto
+  slug: yaphet-kotto
+  via:
+  - Chris Story
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/MRTEX

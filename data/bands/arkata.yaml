@@ -88,7 +88,53 @@ releases:
       start: 924
   source: https://www.youtube.com/watch?v=bXUSR2WWPCU
 live: []
-members: []
+members:
+- name: Scott Bunn
+  id: discogs:10264486
+  status: current
+  roles:
+  - backing vocals
+  years: null
+  also:
+  - name: VENNS
+    slug: null
+- name: Jill M
+  id: discogs:10264489
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Joseph
+  id: discogs:10264594
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tye Thomas
+  id: discogs:11783951
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: You Call Yourselves Soldiers
+    slug: null
+  - name: Attlee
+    slug: null
+- name: Rob Polifroni
+  id: discogs:11783984
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Setback
+    slug: null
+  - name: Freestyle
+    slug: null
+  - name: Losing Streak
+    slug: null
 connected: []
 sources:
 - label: Discogs

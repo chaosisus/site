@@ -50,7 +50,15 @@ releases:
   source: https://moteeband.bandcamp.com/album/with-time
   with_links: []
 live: []
-members: []
+members:
+- name: David Soiseth
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Victor Shores
+    slug: null
 connected: []
 sources:
 - label: Last.fm

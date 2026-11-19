@@ -147,8 +147,61 @@ live:
   embed:
     type: youtube
     video: -NGcdAtucKE
-members: []
-connected: []
+members:
+- name: Sasha Schilbrack-Cole
+  id: discogs:3412930
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Josh McIntyre
+  id: discogs:5364571
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Connor Ray
+  id: discogs:7884949
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - piano
+  - synthesizer
+  years: null
+  also: []
+- name: Daniel DeSimone
+  id: discogs:5031530
+  status: current
+  roles:
+  - bass
+  - vocals
+  - synthesizer
+  years: null
+  also: []
+- name: Joseph Turner
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Nakusa
+    slug: nakusa
+  - name: Under A Sky So Blue
+    slug: under-a-sky-so-blue
+connected:
+- name: Nakusa
+  slug: nakusa
+  via:
+  - Joseph Turner
+- name: Under A Sky So Blue
+  slug: under-a-sky-so-blue
+  via:
+  - Joseph Turner
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Malevich

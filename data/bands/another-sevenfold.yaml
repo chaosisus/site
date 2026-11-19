@@ -76,19 +76,23 @@ members:
 - name: Joseph Matthew
   id: discogs:12252892
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: William Daniel
   id: discogs:12252895
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: James Daniel
   id: discogs:12252898
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected: []

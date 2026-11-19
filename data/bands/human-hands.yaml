@@ -283,7 +283,25 @@ releases:
   - name: the blue period
     slug: null
 live: []
-members: []
+members:
+- name: Chaz Hewitt
+  id: discogs:5671660
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Clyde
+  id: discogs:15103142
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Rob
+  id: discogs:16817221
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

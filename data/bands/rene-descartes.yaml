@@ -107,6 +107,21 @@ members:
     slug: flowers-taped-to-pens
   - name: Meryl Streaker
     slug: meryl-streaker
+- name: Jay
+  roles:
+  - bass
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Jonathan
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also: []
 connected:
 - name: Flowers Taped to Pens
   slug: flowers-taped-to-pens

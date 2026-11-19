@@ -106,7 +106,42 @@ releases:
       start: 340
   source: https://www.youtube.com/watch?v=bk8epB-J-As
 live: []
-members: []
+members:
+- name: Travis Fristoe
+  id: discogs:2580632
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: True Feedback Story
+    slug: null
+  - name: Reactionary 3
+    slug: null
+  - name: Die Hoffnung
+    slug: null
+- name: Dan Higgins
+  id: discogs:3348722
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Joel Waring
+  id: discogs:3348724
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Scott Zabriskie
+  id: discogs:3348725
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

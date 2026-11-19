@@ -82,13 +82,15 @@ members:
 - name: Paul Garcia
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Israel Juarez
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Sebastián Serrato
@@ -100,19 +102,22 @@ members:
 - name: Santiago Morett
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Jorge Esquivias
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Aldo Zepeda
   id: null
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected: []

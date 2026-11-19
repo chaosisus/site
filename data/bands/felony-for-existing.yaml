@@ -61,8 +61,72 @@ releases:
   source: https://middlemanrecords.bandcamp.com/album/ii
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Michaela McLaughlin
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Edie Quinn
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - keyboards
+  years: null
+  also:
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: '...and no one knew'
+    slug: and-no-one-knew
+  - name: birthsite
+    slug: birthsite
+  - name: Déraciné
+    slug: deracine
+  - name: It's All Quiet Here
+    slug: it-s-all-quiet-here
+  - name: Metastatic
+    slug: metastatic
+  - name: Static Intervals
+    slug: static-intervals
+  - name: WORN THROUGH
+    slug: worn-through
+connected:
+- name: '...and no one knew'
+  slug: and-no-one-knew
+  via:
+  - Edie Quinn
+- name: birthsite
+  slug: birthsite
+  via:
+  - Edie Quinn
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Edie Quinn
+- name: Déraciné
+  slug: deracine
+  via:
+  - Edie Quinn
+- name: It's All Quiet Here
+  slug: it-s-all-quiet-here
+  via:
+  - Edie Quinn
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Edie Quinn
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Edie Quinn
+- name: WORN THROUGH
+  slug: worn-through
+  via:
+  - Edie Quinn
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Felony+for+Existing

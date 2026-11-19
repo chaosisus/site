@@ -93,25 +93,29 @@ members:
 - name: Diego Palomino
   id: discogs:5132339
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Juan Astorga
   id: discogs:13881136
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Ian Poulsen
   id: discogs:13881139
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Felipe Egas
   id: discogs:13881145
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Leandro Fuenzalida

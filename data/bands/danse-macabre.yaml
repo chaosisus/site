@@ -196,7 +196,8 @@ members:
 - name: Stefan Weyer
   id: discogs:2263768
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Quattro Stagioni
@@ -216,8 +217,9 @@ members:
 - name: Tobias Hauptmann
   id: discogs:9902419
   status: current
-  roles: []
-  years: null
+  roles:
+  - guitar
+  years: 2001–2006
   also: []
 - name: Benjamin Rosenbaum
   id: discogs:11347142
@@ -230,7 +232,8 @@ members:
 - name: Philipp Lorig
   id: discogs:11347145
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

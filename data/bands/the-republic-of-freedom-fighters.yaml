@@ -139,7 +139,53 @@ releases:
       start: 1634
   source: https://www.youtube.com/watch?v=CoTPDj35P40
 live: []
-members: []
+members:
+- name: Carey Mercer
+  id: discogs:605694
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Swan Lake
+    slug: null
+  - name: Frog Eyes
+    slug: null
+  - name: Breakwater
+    slug: breakwater
+  - name: Blackout Beach
+    slug: null
+  - name: Blue Pine
+    slug: null
+  - name: Soft Plastics
+    slug: null
+- name: Steve Simard
+  id: discogs:1177481
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Atlas Strategic
+    slug: null
+  - name: Breakwater
+    slug: breakwater
+- name: Jode Shortreed
+  id: discogs:1361783
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Honeysuckle Serontina
+    slug: null
+  - name: Breakwater
+    slug: breakwater
+  - name: Letters To The Lord Himself
+    slug: null
+- name: Reg Lech
+  id: discogs:3790396
+  status: current
+  roles: []
+  years: null
+  also: []
 connected:
 - name: Breakwater
   slug: breakwater

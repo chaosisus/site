@@ -149,7 +149,29 @@ releases:
   source: https://lizardshavepersonalities.bandcamp.com/album/lizards-have-personalities
   with_links: []
 live: []
-members: []
+members:
+- name: Mae M.
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Paul W.
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Petra L.
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

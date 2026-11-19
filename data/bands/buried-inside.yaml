@@ -61,7 +61,51 @@ releases:
       start: 1206
   source: https://www.youtube.com/watch?v=Vf1B2m9SqPU
 live: []
-members: []
+members:
+- name: Steve Martin
+  id: discogs:413884
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Mike Godbout
+  id: discogs:418541
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Andrew Tweedy
+  id: discogs:418542
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Nick Shaw
+  id: discogs:418545
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matias Palacios-Hardy
+  id: discogs:418547
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Emmanuel Sayer
+  id: discogs:1385380
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

@@ -82,8 +82,57 @@ live:
   embed:
     type: youtube
     video: suNQNqCzl84
-members: []
-connected: []
+members:
+- name: Chris VanderLaan
+  id: discogs:2117920
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Miss Black America
+    slug: miss-black-america
+  - name: The Day After Tomorrow Band
+    slug: the-day-after-tomorrow-band
+- name: Tyson Lennox
+  id: discogs:2568838
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jordan Lane
+  id: discogs:2568839
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Stephen Glasgow
+  id: discogs:2568840
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Glenn Alderson
+  id: discogs:2568841
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Miss Black America
+  slug: miss-black-america
+  via:
+  - Chris VanderLaan
+- name: The Day After Tomorrow Band
+  slug: the-day-after-tomorrow-band
+  via:
+  - Chris VanderLaan
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Corta+Vita

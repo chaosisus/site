@@ -93,7 +93,8 @@ members:
 - name: Dirk
   id: discogs:1339052
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Only for the Sake of Aching
