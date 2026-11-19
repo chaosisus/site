@@ -18,8 +18,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Split (2009)'
 periods: null
-description: null
-description_source: null
+description: Thomas Saves the Day was a screamo band from Russia.
+description_source:
+  label: MusicBrainz
+  url: https://musicbrainz.org/release/a080f8e4-a1a3-45c3-a0f0-8e6f2b580ff7/details
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c801e32e2f9149e69ce65dc861970042.jpg
   width: 604

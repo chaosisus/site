@@ -16,8 +16,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Dispirited (2014)'
 periods: null
-description: null
-description_source: null
+description: Hardcore band from Manchester, New Hampshire.
+description_source:
+  label: Bandcamp
+  url: https://dispiritednh.bandcamp.com
 photo:
   url: https://f4.bcbits.com/img/0003659671_10.jpg
   width: 1200

@@ -16,8 +16,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: Mayakovsky was a four-piece from New Brunswick, New Jersey.
+description_source:
+  label: Bandcamp
+  url: https://mayakovskynj.bandcamp.com/album/mayakovsky
 photo:
   url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/mayakovsky-003e77f45f4c4233.jpg
   width: 1280

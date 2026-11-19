@@ -22,8 +22,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: 僅カナ灯火 (2020)'
 periods: null
-description: null
-description_source: null
+description: Band from Tokyo, Japan.
+description_source:
+  label: Bandcamp
+  url: https://agak.bandcamp.com/music
 photo: null
 links:
 - label: bandcamp

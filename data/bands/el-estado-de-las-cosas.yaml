@@ -19,8 +19,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: El Estado de las Cosas play skramz from Buenos Aires, Argentina.
+description_source:
+  label: Bandcamp
+  url: https://elestadodelascosas.bandcamp.com
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7f426e368235bc7a37614e95a3d09fdf.jpg
   width: 4160

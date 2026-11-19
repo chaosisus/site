@@ -18,8 +18,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: Echoes of Amara is a screamo band from Las Vegas, Nevada.
+description_source:
+  label: Bandcamp
+  url: https://echoesofamara.bandcamp.com
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/9d25dbe5f4889ff3771025f546198e4f.jpg
   width: 1080

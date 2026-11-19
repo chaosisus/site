@@ -20,8 +20,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: maree is a post-hardcore band from Siegen and Hadamar, Germany.
+description_source:
+  label: Bandcamp
+  url: https://mareeband.bandcamp.com
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ce22c3fd03ea8c9c31619152b7f707a8.jpg
   width: 1200

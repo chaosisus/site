@@ -19,8 +19,10 @@ status: active
 status_basis: last_release
 status_note: 'latest record: II (2023)'
 periods: null
-description: null
-description_source: null
+description: Felony for Existing is an Indiana recording project.
+description_source:
+  label: Bandcamp
+  url: https://middlemanrecords.bandcamp.com/album/ii
 photo: null
 links:
 - label: discogs

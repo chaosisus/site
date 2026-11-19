@@ -20,8 +20,10 @@ status_basis: source
 periods:
 - - 2020
   - 2022
-description: null
-description_source: null
+description: Linwood came from Nashville, Tennessee.
+description_source:
+  label: Bandcamp
+  url: https://linwoodband.bandcamp.com/
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5fd2ff585afa2a949f1f19bf5b7e85e0.jpg
   width: 943

@@ -19,8 +19,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Romança a les bèsties (2020)'
 periods: null
-description: null
-description_source: null
+description: ENZE came from Torelló, Catalonia.
+description_source:
+  label: Bandcamp
+  url: https://enze.bandcamp.com/album/incendis
 photo:
   url: https://f4.bcbits.com/img/0018330833_10.jpg
   width: 963

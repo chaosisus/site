@@ -15,8 +15,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: Hmara is a punk band that played shows in Haifa.
+description_source:
+  label: Bandcamp
+  url: https://hmarapunx.bandcamp.com
 photo:
   url: https://f4.bcbits.com/img/0040589111_10.jpg
   width: 640

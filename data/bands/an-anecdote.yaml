@@ -20,8 +20,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Split (2015)'
 periods: null
-description: null
-description_source: null
+description: Band from Gothenburg, Sweden.
+description_source:
+  label: Bandcamp
+  url: https://ananecdote.bandcamp.com/album/ep15
 photo:
   url: https://f4.bcbits.com/img/0005202718_10.jpg
   width: 960

@@ -21,8 +21,10 @@ status: active
 status_basis: source
 status_note: null
 periods: null
-description: null
-description_source: null
+description: 5000 are from Tokyo, Japan.
+description_source:
+  label: Bandcamp
+  url: https://5000tokyo.bandcamp.com/album/-
 photo:
   url: https://i.discogs.com/a9YdUToyC8Y5f_MDMza5evCRyaHJ3JCO0DoT-f4X6DU/rs:fit/g:sm/q:90/h:412/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2Mzk4/MDEtMTUwMDE5Mzcx/Ny01ODQ2LmpwZWc.jpeg
   width: 599

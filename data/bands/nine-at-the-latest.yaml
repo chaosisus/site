@@ -17,8 +17,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: nine at the latest is a screamo band from Atlanta.
+description_source:
+  label: Bandcamp
+  url: https://nineatthelatest.bandcamp.com/music
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0d0f25a2f1db72563f3c2d965b76b5a0.jpg
   width: 1080

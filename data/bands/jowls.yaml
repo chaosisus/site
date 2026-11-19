@@ -17,8 +17,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Split (2011)'
 periods: null
-description: null
-description_source: null
+description: Jowls were a Grand Rapids trio.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Jowls/+wiki
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/89cd1a8bbb1d4312874696ce53a6cb35.jpg
   width: 900

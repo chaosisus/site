@@ -19,7 +19,7 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Coronaria (2018)'
 periods: null
-description: null
+description: Anemone played screamo in Regina, Canada.
 description_source: null
 photo:
   url: https://f4.bcbits.com/img/0012407453_10.jpg
@@ -31,25 +31,6 @@ links:
 - label: bandcamp
   url: https://anemone1.bandcamp.com
 releases:
-- title: Split
-  type: split
-  year: 2009
-  with:
-  - Taciturn
-  cover:
-    url: https://i.discogs.com/yuei1IZEnc7MBpnpKzMMgrkOFvBzPQDz3M3C4r0BkOA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzgy/MzAtMTIzNjM1MDgx/NC5qcGVn.jpeg
-    width: 400
-    height: 400
-  listen:
-    url: https://hiddenrainbows.bandcamp.com/album/taciturn-anemone-split
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1268849584
-  source: https://hiddenrainbows.bandcamp.com/album/taciturn-anemone-split
-  with_links:
-  - name: Taciturn
-    slug: taciturn
 - title: Coronaria
   type: lp
   year: 2018
@@ -84,17 +65,7 @@ releases:
       track: 2438523172
   source: https://anemone1.bandcamp.com/album/nemorosa
   with_links: []
-live:
-- title: Anemone on Audiotree Live (Full Session)
-  url: https://www.youtube.com/watch?v=JP_tIdteD74
-  channel: Audiotree
-  kind: session
-  year: 2019
-  seconds: 1960
-  views: 13352
-  embed:
-    type: youtube
-    video: JP_tIdteD74
+live: []
 members:
 - name: Cruz Anderson
   id: null

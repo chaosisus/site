@@ -17,8 +17,10 @@ status: active
 status_basis: last_release
 status_note: 'latest record: Case bruciate demo (2025)'
 periods: null
-description: null
-description_source: null
+description: Cortesia is a band from Pesaro, Italy.
+description_source:
+  label: Bandcamp
+  url: https://cortesialaband.bandcamp.com/music
 photo:
   url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/cortesia-cf1b74138ffaea94.jpg
   width: 700

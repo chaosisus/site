@@ -19,8 +19,10 @@ status: active
 status_basis: last_release
 status_note: 'latest record: Call Me Names (2021)'
 periods: null
-description: null
-description_source: null
+description: Invertebrats is a screamo band from Billings, Montana.
+description_source:
+  label: Bandcamp
+  url: https://invertebrats.bandcamp.com/music
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3a6e6dd197183480924198131302cc86.jpg
   width: 5146

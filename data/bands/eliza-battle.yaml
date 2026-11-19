@@ -18,8 +18,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Like Leaves (2020)'
 periods: null
-description: null
-description_source: null
+description: Five-piece band from Richmond, Virginia.
+description_source:
+  label: Bandcamp
+  url: https://elizabattleva.bandcamp.com
 photo:
   url: https://f4.bcbits.com/img/0016760408_10.jpg
   width: 720

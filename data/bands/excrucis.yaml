@@ -22,8 +22,10 @@ status_note: null
 periods:
 - - 2023
   - 2024
-description: null
-description_source: null
+description: Excrucis was a band from Chicago.
+description_source:
+  label: Bandcamp
+  url: https://excrucis.bandcamp.com/music
 photo:
   url: https://f4.bcbits.com/img/0035578722_10.jpg
   width: 1200

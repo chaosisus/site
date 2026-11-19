@@ -18,8 +18,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Split (2020)'
 periods: null
-description: null
-description_source: null
+description: Withered Crops are from St. John's, Newfoundland and Labrador.
+description_source:
+  label: Bandcamp
+  url: https://witheredcrops.bandcamp.com/album/withered-crops-monroe
 photo: null
 links:
 - label: bandcamp

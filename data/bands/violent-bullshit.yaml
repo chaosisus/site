@@ -20,8 +20,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Into The Murk (2019)'
 periods: null
-description: null
-description_source: null
+description: Hardcore band.
+description_source:
+  label: Bandcamp
+  url: https://violentbullshit.bandcamp.com/music
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5a1cbafe70044057b0ad7ec1779cd311.jpg
   width: 640

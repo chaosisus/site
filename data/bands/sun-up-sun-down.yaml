@@ -19,8 +19,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Split (2020)'
 periods: null
-description: null
-description_source: null
+description: Screamo band from Edmonton, Alberta.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/6879745-Sun-Up-Sun-Down
 photo:
   url: https://f4.bcbits.com/img/0019300600_10.jpg
   width: 648

@@ -1,6 +1,7 @@
 name: 9amygdalae
 slug: 9amygdalae
-aka: []
+aka:
+- It Never Entered My Mind
 genres:
 - emoviolence
 - screamo
@@ -13,16 +14,18 @@ region: Pennsylvania
 geo:
   lat: 39.9524
   lon: -75.1636
-formed: 2026
+formed: 2025
 formed_basis: source
 ended: null
 status: active
 status_basis: source
 periods:
-- - 2026
+- - 2025
   - null
-description: null
-description_source: null
+description: 9amygdalae is a screamo band from Philadelphia that formed in 2025 as it never entered my mind and changed its name in 2026.
+description_source:
+  label: Bandcamp
+  url: https://9amygdalae.bandcamp.com/album/a-demonstration-a-metamorphosis
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b6490a84cd3c61c5fa5523ccc07ca48e.jpg
   width: 1179
@@ -49,6 +52,23 @@ releases:
       album: 1470064691
       track: 2416940780
   source: https://9amygdalae.bandcamp.com/album/a-demonstration-a-metamorphosis
+  with_links: []
+- title: EP
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1596267381_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://9amygdalae.bandcamp.com/album/it-never-entered-my-mind-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2092682339
+      track: 3946301502
+  source: https://9amygdalae.bandcamp.com/album/it-never-entered-my-mind-ep
   with_links: []
 live: []
 members:

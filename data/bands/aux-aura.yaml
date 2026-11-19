@@ -19,8 +19,10 @@ status: active
 status_basis: last_release
 status_note: 'latest record: aux_aura (2023)'
 periods: null
-description: null
-description_source: null
+description: aux.aura describes its music as heavy, technical and built around screamed vocals.
+description_source:
+  label: Bandcamp
+  url: https://auxaura.bandcamp.com/music
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/2205c9136a4aeb484960f4dc796e743a.jpg
   width: 900

@@ -20,8 +20,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Guillemet (2013)'
 periods: null
-description: null
-description_source: null
+description: Guillemet came from Chicago, Illinois.
+description_source:
+  label: Bandcamp
+  url: https://guillemet.bandcamp.com/album/guillemet
 photo:
   url: https://f4.bcbits.com/img/0000053562_10.jpg
   width: 1200

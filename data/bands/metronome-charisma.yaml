@@ -19,8 +19,10 @@ ended: null
 status: inactive
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: Metronome Charisma was a band from Bordeaux, France, active from 2002 to 2005. Members went on to play in Year of No Light.
+description_source:
+  label: Bandcamp
+  url: https://metronomecharisma.bandcamp.com
 photo:
   url: https://f4.bcbits.com/img/0000566873_10.jpg
   width: 600

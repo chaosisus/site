@@ -22,8 +22,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Euth (2018)'
 periods: null
-description: null
-description_source: null
+description: Euth is a Wyoming band that calls its sound false grind.
+description_source:
+  label: Bandcamp
+  url: https://euthgroup.bandcamp.com/music
 photo:
   url: https://f4.bcbits.com/img/0013269658_10.jpg
   width: 1200

@@ -14,37 +14,22 @@ region: New York
 geo:
   lat: 40.8499
   lon: -73.8664
-formed: 2016
+formed: 2024
 formed_basis: first_release
 ended: null
 status: active
 status_basis: last_release
 status_note: 'latest record: Tempest A - D (2024)'
 periods: null
-description: null
-description_source: null
+description: Tempest! is a project from New York City.
+description_source:
+  label: Bandcamp
+  url: https://tempestnyc.bandcamp.com/album/tempest-a-d
 photo: null
 links:
 - label: bandcamp
   url: https://tempestnyc.bandcamp.com
 releases:
-- title: s/t
-  type: lp
-  year: 2016
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a0734110809_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://ifbrecords.bandcamp.com/album/s-t-lp
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 556810662
-      track: 1306909800
-  source: https://ifbrecords.bandcamp.com/album/s-t-lp
-  with_links: []
 - title: Tempest A - D
   type: ep
   year: 2024

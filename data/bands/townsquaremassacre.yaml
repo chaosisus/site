@@ -18,8 +18,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: townsquaremassacre is a band from Minneapolis.
+description_source:
+  label: Bandcamp
+  url: https://townsquaremassacre.bandcamp.com/album/the-short-life-of-a-sound
 photo:
   url: https://i.ytimg.com/vi/GRlZi1jh5cc/maxresdefault.jpg
   width: 1280

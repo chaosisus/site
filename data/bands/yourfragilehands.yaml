@@ -8,11 +8,9 @@ tags:
 - emo
 country: United States
 country_code: US
-city: Los Angeles
+city: Orange County
 region: California
-geo:
-  lat: 34.0522
-  lon: -118.2437
+geo: null
 formed: 2024
 formed_basis: first_release
 ended: null
@@ -20,8 +18,10 @@ status: active
 status_basis: last_release
 status_note: 'latest record: yourfragilehands (2026)'
 periods: null
-description: null
-description_source: null
+description: yourfragilehands is an emo band from Orange County, California.
+description_source:
+  label: Far From Home Records
+  url: https://www.farfromhomerecords.com/product/yourfragilehands-st
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a7dd12eb5ec783aceea1038ec645b9c5.jpg
   width: 865

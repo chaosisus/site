@@ -15,9 +15,9 @@ formed_basis: first_release
 ended: null
 status: inactive
 status_basis: last_release
-status_note: 'latest record: Busca y Captura (1999)'
+status_note: 'latest record: Busca y Captura (2001)'
 periods: null
-description: null
+description: Screamo and emoviolence from Spain.
 description_source: null
 photo:
   url: https://f4.bcbits.com/img/0042024507_10.jpg
@@ -31,7 +31,7 @@ links:
 releases:
 - title: Busca y Captura
   type: ep
-  year: 1999
+  year: 2001
   with: []
   cover:
     url: https://f4.bcbits.com/img/a0606287015_10.jpg
@@ -46,6 +46,16 @@ releases:
       track: 4172345235
   source: https://12aullidos.bandcamp.com/album/busca-y-captura
   with_links: []
+- title: The Discography Album
+  type: comp
+  year: 2025
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a3241061107_0.jpg
+    width: 1200
+    height: 1200
+  source: https://12aullidos.bandcamp.com/album/the-discography-album-3
 live: []
 members:
 - name: Rafael Ponce

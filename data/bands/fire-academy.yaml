@@ -18,8 +18,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Split (2013)'
 periods: null
-description: null
-description_source: null
+description: Fire Academy came from Iowa.
+description_source:
+  label: Bandcamp
+  url: https://fireacademy.bandcamp.com/album/demo
 photo: null
 links:
 - label: bandcamp

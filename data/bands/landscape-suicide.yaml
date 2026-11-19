@@ -17,8 +17,10 @@ status: active
 status_basis: last_release
 status_note: 'latest record: Demo (2026)'
 periods: null
-description: null
-description_source: null
+description: Screamo band from Hyvinkää and Riihimäki, Finland.
+description_source:
+  label: Bandcamp
+  url: https://landscapesuicidefin.bandcamp.com
 photo:
   url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/landscape-suicide-a74d3d715c5755f5.jpg
   width: 900

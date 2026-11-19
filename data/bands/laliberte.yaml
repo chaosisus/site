@@ -19,8 +19,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: Laliberté are from Chicago.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lalibert%C3%A9/+wiki
 photo:
   url: https://f4.bcbits.com/img/0044939427_10.jpg
   width: 864

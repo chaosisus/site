@@ -20,8 +20,10 @@ status_basis: source
 periods:
 - - 2022
   - null
-description: null
-description_source: null
+description: OLTH is a five-piece emoviolence band from New York.
+description_source:
+  label: Bandcamp
+  url: https://olth.bandcamp.com/
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7f27612c090d3ac46d353a6016591d1a.jpg
   width: 4592

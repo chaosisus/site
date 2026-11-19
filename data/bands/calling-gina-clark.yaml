@@ -22,8 +22,10 @@ status_basis: source
 periods:
 - - 1999
   - 2004
-description: null
-description_source: null
+description: Calling Gina Clark formed in Lübeck, Germany, in 1999.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Calling+Gina+Clark/+wiki
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/45930c545a1e44f687c46696be6b1bd5.png
   width: 468

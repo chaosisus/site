@@ -16,8 +16,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: EVERTHINE (2015)'
 periods: null
-description: null
-description_source: null
+description: Becalm came from South Australia.
+description_source:
+  label: Bandcamp
+  url: https://becalm.bandcamp.com/album/everthine-ep
 photo:
   url: https://f4.bcbits.com/img/0005306811_10.jpg
   width: 1200

@@ -9,32 +9,50 @@ tags:
 - emo
 country: United States
 country_code: US
-city: Muncie
-region: Indiana
+city: Kennesaw
+region: Georgia
 geo:
-  lat: 40.1934
-  lon: -85.3864
+  lat: 34.0234
+  lon: -84.6155
 formed: 2023
 formed_basis: source
-ended: null
-status: active
-status_basis: last_release
-status_note: 'latest record: We Just Came Back From Winter Break (And Sound So Good) (2026)'
+ended: 2025
+status: inactive
+status_basis: source
+status_note: null
 periods:
 - - 2023
-  - null
-description: null
-description_source: null
+  - 2025
+description: /hospitality/ was a five-piece screamo band from Kennesaw, Georgia, active from 2023 to 2025.
+description_source:
+  label: Bandcamp
+  url: https://slashhospitalityslash.bandcamp.com/
 photo:
-  url: https://f4.bcbits.com/img/0042895676_10.jpg
+  url: https://f4.bcbits.com/img/0036392693_0.jpg
   width: 1200
-  height: 800
-  page: https://hospitality420.bandcamp.com
+  height: 1200
+  page: https://slashhospitalityslash.bandcamp.com/
   credit: Bandcamp
 links:
 - label: bandcamp
-  url: https://hospitality420.bandcamp.com
+  url: https://slashhospitalityslash.bandcamp.com/
 releases:
+- title: Live at SBC
+  type: ep
+  year: 2023
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a0580050659_0.jpg
+    width: 1200
+    height: 1200
+  source: https://slashhospitalityslash.bandcamp.com/album/live-at-sbc
+  listen:
+    url: https://slashhospitalityslash.bandcamp.com/album/live-at-sbc
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3940511255
 - title: And When I Close My Eyes, I'm Still Spinning
   type: lp
   year: 2024
@@ -52,132 +70,17 @@ releases:
       track: 4047581985
   source: https://oliverglennrecords.bandcamp.com/album/and-when-i-close-my-eyes-im-still-spinning
   with_links: []
-- title: Big Ahh Bong
-  type: ep
-  year: 2025
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a1661775893_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://hospitality420.bandcamp.com/album/big-ahh-bong
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3680403001
-      track: 323266610
-  source: https://hospitality420.bandcamp.com/album/big-ahh-bong
-  with_links: []
-- title: PMSG
-  type: ep
-  year: 2025
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a2289847525_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://hospitality420.bandcamp.com/album/pmsg
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 2290693326
-      track: 258355847
-  source: https://hospitality420.bandcamp.com/album/pmsg
-  with_links: []
-- title: Sadness Is A Foreign Concept
-  type: ep
-  year: 2026
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a1057954321_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://hospitality420.bandcamp.com/album/sadness-is-a-foreign-concept
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 539283937
-      track: 2819144828
-  source: https://hospitality420.bandcamp.com/album/sadness-is-a-foreign-concept
-  with_links: []
-- title: The Friendly Entertainment of Strangers
-  type: ep
-  year: 2026
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a3650950376_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://hospitality420.bandcamp.com/album/the-friendly-entertainment-of-strangers
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 2734055162
-      track: 2625827288
-  source: https://hospitality420.bandcamp.com/album/the-friendly-entertainment-of-strangers
-  with_links: []
-- title: We Are Complex Jazz Musicians, We Are Hospitality Big Band
-  type: ep
-  year: 2026
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a2806786050_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://hospitality420.bandcamp.com/album/we-are-complex-jazz-musicians-we-are-hospitality-big-band
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3777560053
-      track: 2391499395
-  source: https://hospitality420.bandcamp.com/album/we-are-complex-jazz-musicians-we-are-hospitality-big-band
-  with_links: []
-- title: We Just Came Back From Winter Break (And Sound So Good)
-  type: ep
-  year: 2026
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a0455967186_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://hospitality420.bandcamp.com/album/we-just-came-back-from-winter-break-and-sound-so-good
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 729951493
-      track: 1922013099
-  source: https://hospitality420.bandcamp.com/album/we-just-came-back-from-winter-break-and-sound-so-good
-  with_links: []
 live: []
 members:
-- name: Sam Hensley
+- name: Jack Morris
   id: null
   status: current
   roles:
-  - drums
-  years: null
-  also: []
-- name: Jesse Plew
-  id: null
-  status: current
-  roles:
-  - bass
-  years: null
-  also: []
-- name: Andrew Snakez
-  id: null
-  status: current
-  roles:
+  - vocals
   - guitar
   years: null
   also: []
-- name: Jack Tobias
+- name: Justin McPhillips
   id: null
   status: current
   roles:
@@ -185,53 +88,32 @@ members:
   - vocals
   years: null
   also: []
-- name: Asher Harris
+- name: Jaden Stubbs
   id: null
-  status: former
-  roles:
-  - backing vocals
-  years: null
-  also: []
-- name: Jesse Plum
-  id: null
-  status: former
-  roles:
-  - bass
-  years: null
-  also: []
-- name: Jaden
-  id: null
-  status: former
+  status: current
   roles:
   - guitar
+  - vocals
   years: null
   also: []
-- name: Justin
+- name: Alex Valverde
   id: null
-  status: former
-  roles:
-  - guitar
-  years: null
-  also: []
-- name: Alex
-  id: null
-  status: former
+  status: current
   roles:
   - bass
+  - vocals
   years: null
   also: []
-- name: Dan
+- name: Dan Csenar
   id: null
-  status: former
+  status: current
   roles:
   - drums
   years: null
   also: []
 connected: []
 sources:
-- label: Last.fm
-  url: https://www.last.fm/music/%2Fhospitality%2F
 - label: Bandcamp
-  url: https://hospitality420.bandcamp.com
+  url: https://slashhospitalityslash.bandcamp.com/
 - label: Discogs
   url: https://www.discogs.com/artist/12867350-hospitality

@@ -19,8 +19,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: Concrete Island is a skramz band from Seattle, Washington.
+description_source:
+  label: Bandcamp
+  url: https://concreteislandband.bandcamp.com
 photo:
   url: https://i.ytimg.com/vi/W8fjyOPXGGo/maxresdefault.jpg
   width: 1280

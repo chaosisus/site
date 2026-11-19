@@ -18,8 +18,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: Sawamura No Hitter is a band from Chicago.
+description_source:
+  label: Bandcamp
+  url: https://nohitter.bandcamp.com/music
 photo:
   url: https://i.ytimg.com/vi/qrCN-5qB0yo/maxresdefault.jpg
   width: 1280

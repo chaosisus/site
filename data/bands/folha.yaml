@@ -18,8 +18,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: FOLHA is a Brazilian four-piece.
+description_source:
+  label: Bandcamp
+  url: https://folha.bandcamp.com/album/exsicata
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3046ae1362b3d8e8e603115fa1a00ae4.jpg
   width: 1080

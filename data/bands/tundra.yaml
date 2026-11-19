@@ -18,8 +18,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: 01746 (2015)'
 periods: null
-description: null
-description_source: null
+description: Tundra previously played under the name Pvt.
+description_source:
+  label: Bandcamp
+  url: https://abandcalledtundra.bandcamp.com
 photo: null
 links:
 - label: bandcamp

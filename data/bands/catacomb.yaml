@@ -18,8 +18,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: null
-description_source: null
+description: Catacomb is a screamo band from Nashville, Tennessee.
+description_source:
+  label: Bandcamp
+  url: https://catacombtn.bandcamp.com/music
 photo:
   url: https://i.discogs.com/I6mm9PKf69nbZHOSjS3j4-MhnwqrV_EVo3xUTMyoMT0/rs:fit/g:sm/q:90/h:351/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NDAw/MjMyLTE3NzI1NzMx/NTgtNjU3NS5wbmc.jpeg
   width: 493
