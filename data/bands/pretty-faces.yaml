@@ -111,7 +111,7 @@ members:
   years: null
   also:
   - name: Bravo Fucking Bravo
-    slug: null
+    slug: bravo-fucking-bravo
   - name: Luau
     slug: null
   - name: Consumer
@@ -151,7 +151,11 @@ members:
   also:
   - name: Christians & Lions
     slug: null
-connected: []
+connected:
+- name: Bravo Fucking Bravo
+  slug: bravo-fucking-bravo
+  via:
+  - Myke Cameron
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Pretty+Faces

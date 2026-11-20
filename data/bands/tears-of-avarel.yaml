@@ -85,7 +85,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Shallows and Flats
+    slug: shallows-and-flats
 - name: Bob Desaulniers
   id: null
   status: former
@@ -114,7 +116,12 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Shallows and Flats
+  slug: shallows-and-flats
+  via:
+  - Derek Mabra
+  - Doug B
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8a1004af-31b0-40f0-944b-333ead3e4066

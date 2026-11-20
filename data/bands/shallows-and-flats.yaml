@@ -1,0 +1,116 @@
+name: Shallows and Flats
+slug: shallows-and-flats
+aka: []
+genres:
+- screamo
+tags:
+- grind
+- mathy
+country: United States
+country_code: US
+city: null
+region: New Hampshire
+geo: null
+formed: 2002
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods: null
+description: New Hampshire band whose early-2000s recordings mixed screamo and mathcore.
+description_source:
+  label: Catalogue copy
+  url: https://www.youtube.com/watch?v=ff-FmLLMEtQ
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/bb4e4d10b877e9b6aec96ec97bef9a88.jpg
+  width: 640
+  height: 426
+  page: https://www.last.fm/music/Shallows+and+Flats/+images/bb4e4d10b877e9b6aec96ec97bef9a88
+  credit: Last.fm
+  uploaded_at: '2023-01-23'
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/14300169-Shallows-And-Flats
+releases:
+- title: Come Sail Away
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/JC3hLP2uU0WkvsmdGt6aY-X47CPhnuLYXP6aRjv4mr8/rs:fit/g:sm/q:90/h:600/w:572/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDgx/Mzk5LTE3MTA3OTYz/MzAtMzAwMC5qcGVn.jpeg
+    width: 572
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=SvJc7C6Zc-s
+    platform: youtube
+    embed:
+      type: youtube
+      video: SvJc7C6Zc-s
+    tracks:
+    - title: Corrupt
+      start: 0
+    - title: Epilogue
+      start: 87
+  source: https://www.discogs.com/release/30081399-Shallows-And-Flats-Come-Sail-Away
+live: []
+members:
+- name: Matt Lacasse
+  id: discogs:693963
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Bury Your Dead
+    slug: null
+- name: Derek Mabra
+  id: discogs:2325533
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Black My Heart
+    slug: null
+  - name: The:Enclitic
+    slug: null
+  - name: Tears Of Avarel
+    slug: tears-of-avarel
+- name: Markus Blanchard
+  id: discogs:13586527
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Au Pair
+    slug: null
+- name: Doug B
+  id: discogs:14317775
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Tears Of Avarel
+    slug: tears-of-avarel
+- name: Josh
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Tears of Avarel
+  slug: tears-of-avarel
+  via:
+  - Derek Mabra
+  - Doug B
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Shallows+and+Flats
+- label: Discogs
+  url: https://www.discogs.com/artist/14300169-Shallows-And-Flats

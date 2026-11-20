@@ -1,0 +1,91 @@
+name: goblinviolence
+slug: goblinviolence
+aka: []
+genres:
+- screamo
+tags: []
+country: Australia
+country_code: AU
+city: Sydney
+region: null
+geo:
+  lat: -33.8678
+  lon: 151.2073
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Sydney five-piece that brings screamo and mathcore into its metalcore.
+description_source:
+  label: Catalogue copy
+  url: https://goblinviolence.bandcamp.com/album/a-bullet-waits-for-you
+photo:
+  url: https://f4.bcbits.com/img/0044050726_10.jpg
+  width: 1200
+  height: 750
+  page: https://goblinviolence.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://goblinviolence.bandcamp.com
+releases:
+- title: A Bullet Waits For You
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3719589189_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://goblinviolence.bandcamp.com/album/a-bullet-waits-for-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2690321962
+  source: https://goblinviolence.bandcamp.com/album/a-bullet-waits-for-you
+live: []
+members:
+- name: Bill
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Sebastian
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Seth
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aiden
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Thom
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/goblinviolence
+- label: Bandcamp
+  url: https://goblinviolence.bandcamp.com

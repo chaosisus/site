@@ -115,10 +115,14 @@ members:
   years: null
   also:
   - name: Bravo Fucking Bravo
-    slug: null
+    slug: bravo-fucking-bravo
   - name: Bedroom Eyes
     slug: null
-connected: []
+connected:
+- name: Bravo Fucking Bravo
+  slug: bravo-fucking-bravo
+  via:
+  - Rob Skelly
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2590804-Alessa-3

@@ -261,10 +261,14 @@ members:
   years: null
   also:
   - name: Bravo Fucking Bravo
-    slug: null
+    slug: bravo-fucking-bravo
   - name: Culture Abuse
     slug: null
-connected: []
+connected:
+- name: Bravo Fucking Bravo
+  slug: bravo-fucking-bravo
+  via:
+  - John McCarthy
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0a09fdbb-f948-43a5-b28a-107f7610fb4d

@@ -1,0 +1,139 @@
+name: Bravo Fucking Bravo
+slug: bravo-fucking-bravo
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New Hampshire
+geo: null
+formed: 2003
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: New Hampshire screamo band that blended fast, jagged hardcore with melodic guitar.
+description_source:
+  label: Catalogue copy
+  url: https://www.shootmeagain.com/interviews/11_bravofuckingbravo
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a1db02c33faa4436bf264e618d35c8ec.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Bravo+Fucking+Bravo/+images/a1db02c33faa4436bf264e618d35c8ec
+  credit: Last.fm
+  uploaded_at: '2009-06-13'
+links:
+- label: bandcamp
+  url: https://bravofuckingbravo.bandcamp.com
+releases:
+- title: I
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3099935674_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bravofuckingbravo.bandcamp.com/album/i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2772539035
+  source: https://bravofuckingbravo.bandcamp.com/album/i
+- title: II
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2437577826_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bravofuckingbravo.bandcamp.com/album/ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 249121766
+  source: https://bravofuckingbravo.bandcamp.com/album/ii
+live: []
+members:
+- name: Rob Skelly
+  id: discogs:1483767
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Alessa
+    slug: alessa
+  - name: Bedroom Eyes
+    slug: null
+- name: Jake Quarrell
+  id: discogs:1483768
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also:
+  - name: Raw Blow
+    slug: null
+- name: John McCarthy
+  id: discogs:1483769
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: Culture Abuse
+    slug: null
+  - name: L'Antietam
+    slug: l-antietam
+- name: Myke Cameron
+  id: discogs:1483770
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Pretty Faces
+    slug: pretty-faces
+  - name: Luau
+    slug: null
+  - name: Consumer
+    slug: null
+- name: Steve Benson
+  id: discogs:1483772
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Alessa
+  slug: alessa
+  via:
+  - Rob Skelly
+- name: L'Antietam
+  slug: l-antietam
+  via:
+  - John McCarthy
+- name: Pretty Faces
+  slug: pretty-faces
+  via:
+  - Myke Cameron
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Bravo+Fucking+Bravo
+- label: Discogs
+  url: https://www.discogs.com/artist/1483771-Bravo-Fucking-Bravo
+- label: Bandcamp
+  url: https://bravofuckingbravo.bandcamp.com

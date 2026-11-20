@@ -49,7 +49,11 @@ releases:
   source: https://cptpirx.bandcamp.com/album/1
 live: []
 members: []
-connected: []
+connected:
+- name: buffout
+  slug: buffout
+  via:
+  - Beni
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/bc3cae1c-64c4-4e16-bbd8-e51e76725a9f

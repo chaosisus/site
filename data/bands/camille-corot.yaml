@@ -87,7 +87,12 @@ live:
     type: youtube
     video: YKZTa_rMIR8
 members: []
-connected: []
+connected:
+- name: buffout
+  slug: buffout
+  via:
+  - Levi
+  - Beni
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Camille+Corot

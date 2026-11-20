@@ -1,0 +1,100 @@
+name: buffout
+slug: buffout
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Hungary
+country_code: HU
+city: Budapest
+region: null
+geo:
+  lat: 47.4984
+  lon: 19.0404
+formed: 2019
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Budapest screamo trio with guitar, drums and vocals. Their early songs used programmed drums before Beni joined in 2020.
+description_source:
+  label: Catalogue copy
+  url: https://nuskull.hu/index.php/interjuk/csinaljatok-zenekart-ne-dj-zgessetek-interju-a-buffout-zenekarral
+photo:
+  url: https://nuskull.hu/uploads/2022/05/278134664_434749638419895_7433188992345366970_n-400x600.jpg
+  page: https://nuskull.hu/index.php/interjuk/csinaljatok-zenekart-ne-dj-zgessetek-interju-a-buffout-zenekarral
+  credit: NuSkull
+  width: 400
+  height: 600
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/17977287-Buffout
+releases:
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - season of mists
+  cover:
+    url: https://f4.bcbits.com/img/a0951633273_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://seasonofmists.bandcamp.com/album/buffout-season-of-mists-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1516656137
+  source: https://seasonofmists.bandcamp.com/album/buffout-season-of-mists-split
+  with_links:
+  - name: season of mists
+    slug: season-of-mists
+live: []
+members:
+- name: Richárd Zistler
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Levi
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: camille corot
+    slug: camille-corot
+  - name: Tű
+    slug: null
+- name: Beni
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: camille corot
+    slug: camille-corot
+  - name: Cpt. Pirx
+    slug: cpt-pirx
+connected:
+- name: camille corot
+  slug: camille-corot
+  via:
+  - Levi
+  - Beni
+- name: cpt.pirx
+  slug: cpt-pirx
+  via:
+  - Beni
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Buffout
+- label: Discogs
+  url: https://www.discogs.com/artist/17977287-Buffout

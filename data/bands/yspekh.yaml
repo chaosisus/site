@@ -1,0 +1,178 @@
+name: YСПЕХ!
+slug: yspekh
+aka:
+- YCПЕХ!
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Kyrgyzstan
+country_code: KG
+city: Bishkek
+region: null
+geo:
+  lat: 42.87
+  lon: 74.59
+formed: 2014
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2022)'
+periods: null
+description: Screamo/Emoviolence band from Bishkek, Kyrgyzstan.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Y%D0%A1%D0%9F%D0%95%D0%A5%21/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0030531373_10.jpg
+  width: 1200
+  height: 675
+  page: https://uspeh.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://uspeh.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - EIRGA
+  cover:
+    url: https://f4.bcbits.com/img/a1432284314_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://uspeh.bandcamp.com/album/split-w-eirga
+  with_links:
+  - name: EIRGA
+    slug: eirga
+- title: Уят
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3181497514_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uspeh.bandcamp.com/album/ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2162379338
+  source: https://uspeh.bandcamp.com/album/ep
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Tarkovsky
+  cover:
+    url: https://f4.bcbits.com/img/a3635167176_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://leadriversrecords.bandcamp.com/album/y-tarkovsky-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3929901042
+  source: https://uspeh.bandcamp.com/album/split-w-tarkovsky
+  with_links:
+  - name: Tarkovsky
+    slug: tarkovsky
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - CARL JOHNSON
+  cover:
+    url: https://f4.bcbits.com/img/a2805976120_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://polarxsummer.bandcamp.com/album/carl-johnson-yc
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3776079834
+  source: https://uspeh.bandcamp.com/album/split-w-carl-johnson
+  with_links:
+  - name: CARL JOHNSON
+    slug: carl-johnson
+- title: Кечир мени
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0823179175_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uspeh.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1498257227
+  source: https://uspeh.bandcamp.com/album/-
+- title: Split
+  type: split
+  year: 2022
+  with:
+  - Sano Ex Machina
+  cover:
+    url: https://f4.bcbits.com/img/a0548344616_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uspeh.bandcamp.com/album/split-w-sano-ex-machina
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3610136565
+  source: https://uspeh.bandcamp.com/album/split-w-sano-ex-machina
+  with_links:
+  - name: Sano Ex Machina
+    slug: sano-ex-machina
+live: []
+members:
+- name: Аселька
+  id: discogs:18508221
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Акылай
+  id: discogs:18508227
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Полина
+  id: discogs:18508233
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Никита
+  id: discogs:18508239
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Улан
+  id: discogs:18508242
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Y%D0%A1%D0%9F%D0%95%D0%A5%21
+- label: Discogs
+  url: https://www.discogs.com/artist/4230145-YСПЕХ!
+- label: Bandcamp
+  url: https://uspeh.bandcamp.com

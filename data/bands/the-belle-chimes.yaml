@@ -1,0 +1,59 @@
+name: the belle chimes
+slug: the-belle-chimes
+aka: []
+genres:
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: null
+region: Scotland
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Scottish screamo project by Sean Beattie and Ewan Cameron.
+description_source:
+  label: Catalogue copy
+  url: https://thebellechimes.bandcamp.com/album/demo
+photo: null
+links:
+- label: bandcamp
+  url: https://thebellechimes.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0755794535_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thebellechimes.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2207033406
+  source: https://thebellechimes.bandcamp.com/album/demo
+live: []
+members:
+- name: Sean Beattie
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ewan Cameron
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://thebellechimes.bandcamp.com

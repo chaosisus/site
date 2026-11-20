@@ -192,15 +192,15 @@ releases:
     width: 600
     height: 566
   listen:
-    url: https://uspeh.bandcamp.com/album/split-w-tarkovsky
+    url: https://leadriversrecords.bandcamp.com/album/y-tarkovsky-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2865680870
+      album: 3929901042
   source: https://uspeh.bandcamp.com/album/split-w-tarkovsky
   with_links:
   - name: YСПЕХ!
-    slug: null
+    slug: yspekh
 - title: Умер
   type: ep
   year: 2016
