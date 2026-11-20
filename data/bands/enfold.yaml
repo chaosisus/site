@@ -304,7 +304,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Hybris
+    slug: hybris
 - name: Sören Schlichthaber
   id: discogs:1737219
   status: former
@@ -326,6 +328,10 @@ connected:
   slug: loxiran
   via:
   - Oliver Koch
+- name: Hybris
+  slug: hybris
+  via:
+  - Philipp Heidemann
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/734816-Enfold

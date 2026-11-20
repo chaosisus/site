@@ -1,0 +1,179 @@
+name: Hybris
+slug: hybris
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Bielefeld
+region: North Rhine-Westphalia
+geo:
+  lat: 52.0302
+  lon: 8.5325
+formed: 1998
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 1998
+  - 2003
+description: Hybris played screamo in Bielefeld with a sound close to Uranus. They released a demo and a self-titled 7-inch. Members went on to play in The Now-Denial.
+description_source:
+  label: Bandcamp
+  url: https://graanrepubliekrecords.bandcamp.com/album/discography-lp
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1231895-Hybris-4
+releases:
+- title: Demo
+  type: ep
+  year: null
+  cover:
+    url: https://i.discogs.com/_tQGU-2MgWrsXe38GSYiqPq7Ayj324NQw9LzOPih13Q/rs:fit/g:sm/q:90/h:445/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODIz/ODUtMTc3NTE5OTE2/NC0xMDAwLmpwZWc.jpeg
+    width: 600
+    height: 445
+  listen: null
+  source: https://www.discogs.com/release/3082385-Hybris-4-Hybris
+  with: []
+- title: Hybris
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/NW-0m8yLWkx9K-ZHxQJeofsPSwRtGkUUek-ekC_wfeI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzQ0/MTQtMTQxMzY5NzE3/My0zMjc1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Y_oj30EzU-g
+    platform: youtube
+    embed:
+      type: youtube
+      video: Y_oj30EzU-g
+    tracks:
+    - title: To Remember Why
+      start: 0
+      side: A
+    - title: Portraits Defining
+      start: 165
+      side: A
+    - title: Authority Figure
+      start: 280
+      side: B
+    - title: The Collective Myopia
+      start: 387
+      side: B
+    - title: Sediment
+      start: 496
+      side: B
+  source: https://www.discogs.com/release/1474414-Hybris-4-Hybris
+- title: Discography
+  type: comp
+  year: 2010
+  cover:
+    url: https://f4.bcbits.com/img/a2419916315_10.jpg
+    width: 624
+    height: 624
+  listen:
+    url: https://graanrepubliekrecords.bandcamp.com/album/discography-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3635512311
+    tracks:
+    - title: Anatomy of the Pioneers
+      seconds: 126.293
+    - title: Burials
+      seconds: 162.187
+    - title: Echo Plain
+      seconds: 114.467
+    - title: Grateful
+      seconds: 140.72
+    - title: Cowboy not Coward
+      seconds: 115.973
+    - title: Rolltreppe
+      seconds: 97.12
+    - title: Engineered and Build
+      seconds: 125.613
+    - title: To Remember Why
+      seconds: 163.627
+    - title: Portraits Defining
+      seconds: 112.733
+    - title: Authority Figure
+      seconds: 105.56
+    - title: The Collective Myopia
+      seconds: 109.373
+    - title: Sediment
+      seconds: 118.507
+  source: https://graanrepubliekrecords.bandcamp.com/album/discography-lp
+  with: []
+live: []
+members:
+- name: Philipp Heidemann
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Enfold
+    slug: enfold
+  - name: The Now-Denial
+    slug: null
+  - name: 125, Rue Montmartre
+    slug: null
+  - name: EA80
+    slug: null
+  - name: Hocus
+    slug: null
+  - name: Nightslug
+    slug: null
+  - name: Entropy
+    slug: null
+  - name: タイフーン
+    slug: null
+  id: discogs:1218157
+- name: Daniel Postrak
+  status: current
+  roles: []
+  years: null
+  also: []
+  id: discogs:2399008
+- name: Philip Hausmeier
+  status: current
+  roles: []
+  years: null
+  also: []
+  id: discogs:2399010
+- name: Jens Aschemeier
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: The Now-Denial
+    slug: null
+  - name: Doomtown
+    slug: null
+  - name: Union of Sleep
+    slug: null
+  - name: Nightslug
+    slug: null
+  - name: Morast
+    slug: null
+  id: discogs:3453854
+- name: Uwe Matull
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Kassiopeia
+    slug: null
+  id: discogs:6396353
+connected:
+- name: Enfold
+  slug: enfold
+  via:
+  - Philipp Heidemann
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1231895-Hybris-4

@@ -1,0 +1,185 @@
+name: Tempers Rise
+slug: tempers-rise
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Netherlands
+country_code: NL
+city: Amsterdam
+region: North Holland
+geo:
+  lat: 52.3676
+  lon: 4.9041
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Tempers Rise played fast, noisy screamo in Amsterdam. They released a 7-inch on Wasted Youth Power and a split LP with Groningen’s Los Asesinos de la Superficialidad.
+description_source:
+  label: Bandcamp
+  url: https://graanrepubliekrecords.bandcamp.com/album/tempers-rise-los-asesinos-de-la-superficialidad-split
+photo:
+  url: https://i.discogs.com/J8mlWTvnqp_SNO0Ac75S15SO1_YQh3AFVCpx-E3XpAc/rs:fit/g:sm/q:90/h:241/w:283/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyOTg5/MTEtMTY1OTk4MDUy/Mi03MTc5LmdpZg.jpeg
+  width: 283
+  height: 241
+  page: https://www.discogs.com/artist/1298911-Tempers-Rise
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1298911-Tempers-Rise
+releases:
+- title: My Bout With Depression Lasted 5 Chambers.
+  type: ep
+  year: 2001
+  cover:
+    url: https://i.discogs.com/zNh1Uv7OzCRuwStKyURXmyow1hRG_hbE9JpUvx-ioQc/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDcx/MDgtMTI4ODM4MTI2/My5qcGVn.jpeg
+    width: 600
+    height: 591
+  listen:
+    url: https://www.youtube.com/watch?v=E3ezb_Ywxtk
+    platform: youtube
+    embed:
+      type: youtube
+      video: E3ezb_Ywxtk
+    tracks:
+    - title: Value Reinforcement
+      start: 0
+      side: A
+    - title: Roadkill Stagnation
+      start: 63
+      side: A
+    - title: What's So Fucking Funny
+      start: 182
+      side: A
+    - title: Mr, Career Opportunities
+      start: 238
+      side: A
+    - title: Myth Of Consistancy
+      start: 378
+      side: B
+    - title: Discussion At Work / Split Second Thoughts
+      start: 575
+      side: B
+    - title: Between Song Slanter
+      start: 628
+      side: B
+  source: https://www.discogs.com/release/2507108-Tempers-Rise-My-Bout-With-Depression-Lasted-5-Chambers
+  with: []
+- title: Split
+  type: split
+  year: 2002
+  cover:
+    url: https://f4.bcbits.com/img/a244042168_10.jpg
+    width: 400
+    height: 400
+  listen:
+    url: https://graanrepubliekrecords.bandcamp.com/album/tempers-rise-los-asesinos-de-la-superficialidad-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 901342825
+    tracks:
+    - title: Intro
+      seconds: 22.2667
+      side: Tempers Rise
+    - title: 3rd Party Program
+      seconds: 121.133
+      side: Tempers Rise
+    - title: Down At The Pantry
+      seconds: 45.3733
+      side: Tempers Rise
+    - title: First Rule Is No Rule
+      seconds: 146.08
+      side: Tempers Rise
+    - title: Poker Face
+      seconds: 19.3867
+      side: Tempers Rise
+    - title: Rendevous With Meathook Culture
+      seconds: 46.24
+      side: Tempers Rise
+    - title: Dysfunctional; I´m Not A Tool
+      seconds: 29.4
+      side: Tempers Rise
+    - title: Lost Years Prophecy
+      seconds: 50.9067
+      side: Tempers Rise
+    - title: Still Miserable On The Job
+      seconds: 68.6133
+      side: Tempers Rise
+    - title: Intermezzo
+      seconds: 80.0133
+      side: Tempers Rise
+    - title: Shitting On Your Own Nest
+      seconds: 188.0
+      side: Tempers Rise
+    - title: Outro
+      seconds: 405.813
+      side: Tempers Rise
+    - title: Manifesto II
+      seconds: 108.68
+      side: Los Asesinos de la Superficialidad
+    - title: Us Liars
+      seconds: 139.56
+      side: Los Asesinos de la Superficialidad
+    - title: To Be In Love
+      seconds: 107.947
+      side: Los Asesinos de la Superficialidad
+    - title: Condiciòn II
+      seconds: 203.267
+      side: Los Asesinos de la Superficialidad
+    - title: Pérdida
+      seconds: 69.68
+      side: Los Asesinos de la Superficialidad
+    - title: Luchas Abstractas
+      seconds: 114.613
+      side: Los Asesinos de la Superficialidad
+    - title: Inexistência
+      seconds: 108.027
+      side: Los Asesinos de la Superficialidad
+  source: https://graanrepubliekrecords.bandcamp.com/album/tempers-rise-los-asesinos-de-la-superficialidad-split
+  with:
+  - Los Asesinos de la Superficialidad
+  with_links:
+  - name: Los Asesinos de la Superficialidad
+    slug: null
+live: []
+members:
+- name: Geert-Jan
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Betercore
+    slug: null
+  - name: Beer for Breakfast
+    slug: null
+  - name: Vitamin X
+    slug: null
+  id: discogs:772461
+- name: Roger NBH
+  status: current
+  roles:
+  - electronics
+  years: null
+  also: []
+  id: discogs:1830149
+- name: Frits
+  status: current
+  roles: []
+  years: null
+  also: []
+  id: discogs:2244802
+- name: Harald Brosselt
+  status: current
+  roles: []
+  years: null
+  also: []
+  id: discogs:2373195
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1298911-Tempers-Rise
