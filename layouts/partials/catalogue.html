@@ -66,7 +66,15 @@
   {{- end }}
   <div class="bands" id="bands" data-index="{{ "search.json" | relURL }}">
     <div class="list-head" aria-hidden="true"><span></span><span>band</span><span>from</span><span>years</span><span>status</span></div>
-    {{- range $bands }}{{ partial "band-item.html" . }}{{ end }}
+    {{- /* Match the initial popularity view, with bands without photos last. */ -}}
+    {{- $cards := slice -}}
+    {{- range $bands -}}
+      {{- $rank := int ((index hugo.Data.popularity .Params.slug).rank | default 2147483647) -}}
+      {{- $cards = $cards | append (dict "page" . "rank" $rank "photoless" (cond (not .Params.photo) 1 0)) -}}
+    {{- end -}}
+    {{- range $i, $card := sort (sort $cards "rank") "photoless" }}
+      {{- partial "band-item.html" (dict "page" $card.page "first" (eq $i 0)) -}}
+    {{- end }}
   </div>
   {{- if $bands }}
   <p class="empty" id="empty" hidden>no bands match. <button class="reset" type="button">clear search and filters</button></p>

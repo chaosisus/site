@@ -1,9 +1,9 @@
 {{- $photo := dict -}}
 {{- with .photo }}{{ if and (reflect.IsMap .) .url }}{{ $photo = . }}{{ end }}{{ end -}}
 {{- if $photo.url -}}
-{{- $img := partial "image.html" (dict "url" $photo.url "width" $photo.width) -}}
+{{- $img := partial "image.html" (dict "url" $photo.url "width" $photo.width "card" true) -}}
 
-<span class="photo"><img src="{{ $img.src }}"{{ if ne $img.src $photo.url }} data-full="{{ $photo.url }}"{{ end }}{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 760px) 50vw, (max-width: 1080px) 33vw, 320px"{{ end }} alt=""{{ with $photo.width }} width="{{ . }}"{{ end }}{{ with $photo.height }} height="{{ . }}"{{ end }} loading="lazy" decoding="async"></span>
+<span class="photo"><img src="{{ $img.src }}"{{ if or $img.srcset (ne $img.src $photo.url) }} data-full="{{ $photo.url }}"{{ end }}{{ with $img.srcset }} srcset="{{ . }}" sizes="auto, (max-width: 760px) 50vw, (max-width: 1080px) 33vw, 320px"{{ end }} alt=""{{ with $photo.width }} width="{{ . }}"{{ end }}{{ with $photo.height }} height="{{ . }}"{{ end }} {{ if .first }}fetchpriority="high" {{ end }}loading="lazy" decoding="async"></span>
 {{- else -}}
 {{ partial "flyer.html" (dict "name" .name) }}
 {{- end -}}

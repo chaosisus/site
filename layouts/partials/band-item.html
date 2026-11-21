@@ -1,3 +1,4 @@
+{{- with .page -}}
 {{- $name := .Params.name | default .Title -}}
 {{- $status := lower (string (.Params.status | default "")) -}}
 {{- $decade := partial "band-formation-decade.html" . -}}
@@ -6,7 +7,7 @@
 {{- $added := index hugo.Data.added .Params.slug | default "" -}}
 {{- $rank := "" }}{{ with index hugo.Data.popularity .Params.slug }}{{ with .rank }}{{ $rank = . }}{{ end }}{{ end -}}
 <a class="band" href="{{ .RelPermalink }}" data-names="{{ delimit $names "|" }}" data-country="{{ lower (.Params.country | default "") }}" data-formed="{{ with $decade }}{{ . }}{{ end }}"{{ with .Params.formed }} data-year="{{ . }}"{{ end }} data-status="{{ $status }}"{{ with $added }} data-added="{{ . }}"{{ end }}{{ with $rank }} data-rank="{{ . }}"{{ end }}{{ with .Params.geo }} data-geo="{{ .lat }},{{ .lon }}"{{ end }}{{ if not .Params.photo }} data-nophoto{{ end }}>
-  {{ partial "photo.html" (dict "photo" .Params.photo "name" $name) }}
+  {{ partial "photo.html" (dict "photo" .Params.photo "name" $name "first" $.first) }}
   <span class="name" style="--nl:{{ partial "name-length.html" $name }}">{{ $name }}</span>
   <span class="from">{{ partial "place.html" . | default "—" }}</span>
   {{- $tip := cond (eq .Params.formed_basis "first_release") ` title="formation year estimated from the first known release"` "" }}
@@ -15,3 +16,4 @@
   {{- $likely := eq .Params.status_basis "last_release" }}{{ $quote := .Params.status_note | default "" }}
   {{ partial "status.html" (dict "status" $status "likely" $likely "quote" $quote) }}
 </a>
+{{- end -}}

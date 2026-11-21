@@ -4,13 +4,16 @@
 {{- $width := int (.width | default 0) -}}
 {{- $small := $url -}}
 {{- $large := "" -}}
+{{- $thumbs := "" -}}
 {{- $sw := 0 }}{{ $lw := 0 -}}
 {{- if findRE `^https://f\d+\.bcbits\.com/img/[\w]+_\d+\.(jpg|png)$` $url -}}
   
+  {{- if .card }}{{ $thumbs = printf "%s 100w, %s 150w, " (replaceRE `_\d+\.(jpg|png)$` "_3.$1" $url) (replaceRE `_\d+\.(jpg|png)$` "_7.$1" $url) }}{{ end -}}
   {{- if $fit }}{{ $small = replaceRE `_\d+\.(jpg|png)$` "_25.$1" $url }}
   {{- else }}{{ $small = replaceRE `_\d+\.(jpg|png)$` "_2.$1" $url }}{{ $large = replaceRE `_\d+\.(jpg|png)$` "_16.$1" $url }}{{ $sw = 350 }}{{ $lw = 700 }}{{ end -}}
 {{- else if findRE `^https://lastfm-img\.freetls\.fastly\.net/i/u/[^/]+/[\w.]+$` $url -}}
   
+  {{- if .card }}{{ $thumbs = printf "%s 64w, %s 174w, " (replaceRE `/i/u/[^/]+/` "/i/u/64s/" $url) (replaceRE `/i/u/[^/]+/` "/i/u/174s/" $url) }}{{ end -}}
   {{- if $fit }}{{ $small = replaceRE `/i/u/[^/]+/` "/i/u/770x0/" $url }}
   {{- else }}{{ $small = replaceRE `/i/u/[^/]+/` "/i/u/300x300/" $url }}{{ $large = replaceRE `/i/u/[^/]+/` "/i/u/500x500/" $url }}{{ $sw = 300 }}{{ $lw = 500 }}{{ end -}}
 {{- else if findRE `^https://coverartarchive\.org/release/[\w-]+/\d+-(1200|500|250)\.jpg$` $url -}}
@@ -27,5 +30,5 @@
   {{- end -}}
 {{- end -}}
 {{- $srcset := "" -}}
-{{- if and $large (ne $small $url) }}{{ $srcset = printf "%s %dw, %s %dw" $small $sw $large $lw }}{{ end -}}
+{{- if and $large (or $thumbs (ne $small $url)) }}{{ $srcset = printf "%s%s %dw, %s %dw" $thumbs $small $sw $large $lw }}{{ end -}}
 {{- return dict "src" $small "srcset" $srcset -}}
