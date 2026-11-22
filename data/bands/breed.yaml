@@ -110,10 +110,11 @@ members:
     slug: null
   - name: Sivi
     slug: null
-  - name: Dim
-    slug: dim
   - name: Stražarni Lopov I Dobri Ljudi
     slug: null
+  - name: Dim
+    slug: null
+    unlinked: true
 - name: Vinko Madirazza Ravlić
   id: discogs:1817043
   status: current
@@ -145,11 +146,7 @@ members:
   also:
   - name: Justin's Johnson
     slug: null
-connected:
-- name: dim
-  slug: dim
-  via:
-  - Igor Mihovilović
+connected: []
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1576766-Breed-3

@@ -127,7 +127,8 @@ members:
 - name: Francisco Ogrodnik
   id: discogs:7672680
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Merhan Karimi

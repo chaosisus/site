@@ -135,7 +135,10 @@ members:
 - name: Gab Teixeira
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
+  - programming
   years: null
   also: []
 connected: []

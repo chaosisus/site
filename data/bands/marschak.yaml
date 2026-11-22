@@ -166,18 +166,6 @@ members:
   roles: []
   years: 2004–2006
   also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
   - name: Loa Loa
     slug: null
   - name: Panihida
@@ -191,75 +179,16 @@ members:
   - vocals
   years: 2001–2004
   also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
   - name: Unconform
     slug: null
   - name: What Are You Waiting For?
     slug: null
 connected:
-- name: Olše
-  slug: olse
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-- name: Pro'Spect
-  slug: pro-spect
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Дмитрий Тащилин
-  - Александр Вершинин
-- name: Diving Into The Wall
-  slug: diving-into-the-wall
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-  - Дмитрий Глухов
-- name: Every Time She Lied
-  slug: every-time-she-lied
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Имам Шахбанов
-- name: SHOT TWICE
-  slug: shot-twice
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Роман Саенко
-- name: The Bride of Changes
-  slug: the-bride-of-changes
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Вадим Брайдов
 - name: Salpetriere
   slug: salpetriere
   via:
   - Timur Enaliev
   - Даша
-- name: Gendarme
-  slug: gendarme
-  via:
-  - Евгений Овчаренко
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0c9b07fc-1bc3-4b56-a9d9-04e08b823445

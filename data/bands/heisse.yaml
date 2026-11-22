@@ -103,14 +103,15 @@ members:
     slug: frail-hands
   - name: NEW RUINS
     slug: new-ruins
-  - name: Grief
-    slug: grief
   - name: Glint
     slug: null
   - name: One Track Mind
     slug: null
   - name: heavenscoldhands
     slug: null
+  - name: Grief
+    slug: null
+    unlinked: true
 connected:
 - name: FRAIL HANDS
   slug: frail-hands
@@ -120,14 +121,6 @@ connected:
   slug: new-ruins
   via:
   - Alex Moore
-- name: Grief
-  slug: grief
-  via:
-  - Alex Moore
-- name: Hyena
-  slug: hyena
-  via:
-  - Alfonso Álvarez Suárez
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/weak.

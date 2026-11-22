@@ -56,12 +56,13 @@ members:
   roles: []
   years: null
   also:
-  - name: The Catalyst
-    slug: catalyst
   - name: Jackiechan
     slug: null
   - name: End You
     slug: null
+  - name: The Catalyst
+    slug: null
+    unlinked: true
 - name: James Hoffer
   id: discogs:2293671
   status: current
@@ -116,10 +117,6 @@ members:
   - name: Postcards
     slug: null
 connected:
-- name: Catalyst
-  slug: catalyst
-  via:
-  - Eric Smith
 - name: Eliza Battle
   slug: eliza-battle
   via:

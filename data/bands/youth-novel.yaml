@@ -146,7 +146,8 @@ members:
 - name: Andrew Coughlin
   id: discogs:14446094
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Heavenly Blue

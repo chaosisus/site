@@ -68,13 +68,21 @@ members:
   years: null
   also: []
 - name: Michael Van Buren
-  id: null
+  id: discogs:1646527
   status: current
   roles:
   - bass
   - vocals
   years: null
-  also: []
+  also:
+  - name: Callow
+    slug: callow
+  - name: Lessener
+    slug: lessener
+  - name: Nya Städer
+    slug: nya-stader
+  - name: The Saddest Landscape
+    slug: the-saddest-landscape
 - name: Andrew Menz
   id: null
   status: current
@@ -86,19 +94,19 @@ connected:
 - name: Callow
   slug: callow
   via:
-  - Mike Van Buren
+  - Michael Van Buren
 - name: Lessener
   slug: lessener
   via:
-  - Mike Van Buren
+  - Michael Van Buren
 - name: Nya Städer
   slug: nya-stader
   via:
-  - Mike Van Buren
+  - Michael Van Buren
 - name: The Saddest Landscape
   slug: the-saddest-landscape
   via:
-  - Mike Van Buren
+  - Michael Van Buren
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Ken+Burns

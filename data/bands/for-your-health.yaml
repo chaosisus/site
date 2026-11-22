@@ -221,8 +221,6 @@ members:
   also:
   - name: Clavel
     slug: clavel
-  - name: Senza
-    slug: senza
   - name: Gøssip
     slug: null
   - name: Big Time Sniper
@@ -261,7 +259,7 @@ members:
     slug: null
 - name: Johnny DeBorde
   id: discogs:7540935
-  status: former
+  status: current
   roles:
   - bass
   years: 2018–present
@@ -280,6 +278,13 @@ members:
   - drums
   years: 2019–2023
   also: []
+- name: Archie Falandys
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected:
 - name: Clavel
   slug: clavel
@@ -287,10 +292,6 @@ connected:
   - Rosa Delgado
 - name: flowersforpersephone
   slug: flowersforpersephone
-  via:
-  - Rosa Delgado
-- name: Senza
-  slug: senza
   via:
   - Rosa Delgado
 sources:

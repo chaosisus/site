@@ -238,6 +238,17 @@ members:
   - bass
   years: null
   also: []
+- name: Mark Shaw
+  id: discogs:1532012
+  status: current
+  roles:
+  - guitar
+  years: 2013–present
+  also:
+  - name: Song of Zarathustra
+    slug: song-of-zarathustra
+  - name: The Khayembii Communiqué
+    slug: the-khayembii-communique
 connected:
 - name: Jazzbrunch
   slug: jazzbrunch

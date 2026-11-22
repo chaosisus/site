@@ -100,8 +100,6 @@ members:
     slug: flowersforpersephone
   - name: For Your Health
     slug: for-your-health
-  - name: Senza
-    slug: senza
 - name: Edward
   id: null
   status: former
@@ -146,10 +144,6 @@ connected:
   - Rosa Delgado
 - name: For Your Health
   slug: for-your-health
-  via:
-  - Rosa Delgado
-- name: Senza
-  slug: senza
   via:
   - Rosa Delgado
 sources:

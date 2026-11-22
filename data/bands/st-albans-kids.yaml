@@ -211,7 +211,8 @@ members:
 - name: Lachlan Vercoe
   id: discogs:2749161
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Naked On The Vague

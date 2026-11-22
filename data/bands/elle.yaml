@@ -148,7 +148,8 @@ members:
 - name: Kris Udekwu
   id: discogs:2307554
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Beau Navire
@@ -178,7 +179,8 @@ members:
 - name: Taylor Jewell
   id: discogs:5850537
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Letters To Catalonia

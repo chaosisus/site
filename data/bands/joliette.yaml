@@ -325,6 +325,15 @@ members:
   also:
   - name: Tenemos Explosivos
     slug: tenemos-explosivos
+- name: Azael González
+  id: discogs:2307926
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Te Lloraría Un Puto Río
+    slug: te-lloraria-un-puto-rio
 connected:
 - name: Le·Mat
   slug: le-mat
@@ -341,7 +350,7 @@ connected:
 - name: Te Lloraría Un Puto Río
   slug: te-lloraria-un-puto-rio
   via:
-  - Azael Gonzalez
+  - Azael González
 - name: Acróbata
   slug: acrobata
   via:

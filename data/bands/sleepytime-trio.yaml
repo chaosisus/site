@@ -224,26 +224,12 @@ members:
     slug: null
   - name: Supine To Sit
     slug: null
-- name: Jason Wood
-  id: discogs:958042
-  status: current
-  roles: []
-  years: null
-  also:
-  - name: Engine Down
-    slug: null
-  - name: The Weak Link Breaks
-    slug: the-weak-link-breaks
 connected:
 - name: Maximillian Colby
   slug: maximillian-colby
   via:
   - David NeSmith
   - Drew Ringo
-- name: The Weak Link Breaks
-  slug: the-weak-link-breaks
-  via:
-  - Jason Wood
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/d9f25711-8e79-4567-89e4-4be1335d258e

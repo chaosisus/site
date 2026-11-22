@@ -135,14 +135,8 @@ members:
   - instruments
   - vocals
   years: null
-  also:
-  - name: Apostles Of Eris
-    slug: apostles-of-eris
-connected:
-- name: Apostles Of Eris
-  slug: apostles-of-eris
-  via:
-  - Sammy Gurule
+  also: []
+connected: []
 sources:
 - label: Bandcamp
   url: https://warrenofohms.bandcamp.com

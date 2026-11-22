@@ -113,7 +113,8 @@ members:
 - name: Travis Fitzgerald
   id: discogs:4070914
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Youth Funeral
@@ -121,7 +122,8 @@ members:
 - name: Jake Letizia
   id: discogs:5838901
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Lessener

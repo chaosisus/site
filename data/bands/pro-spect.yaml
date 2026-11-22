@@ -69,18 +69,6 @@ members:
   roles: []
   years: null
   also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
   - name: Aurora
     slug: null
 - name: Александр Вершинин
@@ -90,68 +78,9 @@ members:
   - drums
   years: null
   also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
   - name: Show Me a Dinosaur
     slug: null
-connected:
-- name: Olše
-  slug: olse
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Дмитрий Тащилин
-  - Александр Вершинин
-- name: Marschak
-  slug: marschak
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Дмитрий Тащилин
-  - Александр Вершинин
-- name: Diving Into The Wall
-  slug: diving-into-the-wall
-  via:
-  - Дмитрий Тащилин
-  - Александр Вершинин
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-  - Дмитрий Глухов
-- name: Every Time She Lied
-  slug: every-time-she-lied
-  via:
-  - Дмитрий Тащилин
-  - Александр Вершинин
-  - Имам Шахбанов
-- name: SHOT TWICE
-  slug: shot-twice
-  via:
-  - Дмитрий Тащилин
-  - Александр Вершинин
-  - Роман Саенко
-- name: The Bride of Changes
-  slug: the-bride-of-changes
-  via:
-  - Вадим Брайдов
-  - Дмитрий Тащилин
-  - Александр Вершинин
-- name: Gendarme
-  slug: gendarme
-  via:
-  - Евгений Овчаренко
+connected: []
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/38edd72b-5029-4bb0-a0ef-4d00e7b48c6d

@@ -112,62 +112,8 @@ members:
   roles:
   - vocals
   years: null
-  also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-connected:
-- name: Olše
-  slug: olse
-  via:
-  - Вадим Брайдов
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-- name: Marschak
-  slug: marschak
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Вадим Брайдов
-- name: Pro'Spect
-  slug: pro-spect
-  via:
-  - Вадим Брайдов
-  - Дмитрий Тащилин
-  - Александр Вершинин
-- name: Diving Into The Wall
-  slug: diving-into-the-wall
-  via:
-  - Вадим Брайдов
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-  - Дмитрий Глухов
-- name: Every Time She Lied
-  slug: every-time-she-lied
-  via:
-  - Вадим Брайдов
-  - Имам Шахбанов
-- name: SHOT TWICE
-  slug: shot-twice
-  via:
-  - Вадим Брайдов
-  - Роман Саенко
-- name: Gendarme
-  slug: gendarme
-  via:
-  - Евгений Овчаренко
+  also: []
+connected: []
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/0fa61d39-b50b-4c8e-98ca-aec9d8dc828d

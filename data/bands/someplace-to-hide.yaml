@@ -115,14 +115,15 @@ members:
   also:
   - name: Destroyer Destroyer
     slug: null
-  - name: Komarov
-    slug: komarov
   - name: Paintscratcher
     slug: null
   - name: Convert
     slug: null
   - name: Viduus
     slug: null
+  - name: Komarov
+    slug: null
+    unlinked: true
 - name: Noah Taylor
   id: discogs:9376867
   status: current
@@ -151,10 +152,6 @@ connected:
   slug: steeples
   via:
   - James Hammontree
-- name: Komarov
-  slug: komarov
-  via:
-  - Jamie Schnetzler
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Someplace+to+Hide

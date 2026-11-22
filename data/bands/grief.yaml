@@ -54,19 +54,7 @@ releases:
   with_links: []
 live: []
 members: []
-connected:
-- name: FRAIL HANDS
-  slug: frail-hands
-  via:
-  - Alex Moore
-- name: heiße
-  slug: heisse
-  via:
-  - Alex Moore
-- name: NEW RUINS
-  slug: new-ruins
-  via:
-  - Alex Moore
+connected: []
 sources:
 - label: Bandcamp
   url: https://grief1.bandcamp.com

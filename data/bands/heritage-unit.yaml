@@ -70,7 +70,9 @@ members:
 - name: Mark Chen
   id: discogs:2572484
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Moldar
@@ -94,7 +96,9 @@ members:
 - name: Taylor Jewell
   id: discogs:5850537
   status: current
-  roles: []
+  roles:
+  - drums
+  - vocals
   years: null
   also:
   - name: Letters To Catalonia
@@ -107,6 +111,14 @@ members:
     slug: nuvolascura
   - name: Vril
     slug: vril
+- name: Randall Avilez
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected:
 - name: Elle
   slug: elle

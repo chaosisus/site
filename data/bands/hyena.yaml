@@ -65,7 +65,8 @@ members:
   - name: Wild Animals
     slug: null
   - name: Weak
-    slug: heisse
+    slug: null
+    unlinked: true
 - name: Victoria Fernández-Oruña
   id: discogs:5870043
   status: current
@@ -75,10 +76,6 @@ members:
 connected:
 - name: Enoch Ardon
   slug: enoch-ardon
-  via:
-  - Alfonso Álvarez Suárez
-- name: heiße
-  slug: heisse
   via:
   - Alfonso Álvarez Suárez
 sources:

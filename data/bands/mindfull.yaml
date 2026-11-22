@@ -107,13 +107,18 @@ members:
 - name: Jay
   id: null
   status: current
-  roles: []
+  roles:
+  - synthesizer
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Gavin
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Maeve
@@ -125,7 +130,9 @@ members:
 - name: Andrew
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
+  - vocals
   years: null
   also: []
 connected: []

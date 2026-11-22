@@ -59,19 +59,7 @@ members:
   - guitar
   - vocals
   years: null
-  also:
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
+  also: []
 - name: Руслан Гончаренко
   id: null
   status: current
@@ -79,115 +67,22 @@ members:
   - guitar
   - vocals
   years: null
-  also:
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
+  also: []
 - name: Михаил Карякин
   id: null
   status: current
   roles:
   - bass
   years: null
-  also:
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
+  also: []
 - name: Дмитрий Глухов
   id: null
   status: current
   roles:
   - drums
   years: null
-  also:
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
-connected:
-- name: Olše
-  slug: olse
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Дмитрий Глухов
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-- name: Marschak
-  slug: marschak
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Дмитрий Глухов
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-- name: Pro'Spect
-  slug: pro-spect
-  via:
-  - Дмитрий Тащилин
-  - Александр Вершинин
-  - Дмитрий Глухов
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-- name: Every Time She Lied
-  slug: every-time-she-lied
-  via:
-  - Имам Шахбанов
-  - Дмитрий Глухов
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-- name: SHOT TWICE
-  slug: shot-twice
-  via:
-  - Роман Саенко
-  - Дмитрий Глухов
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-- name: The Bride of Changes
-  slug: the-bride-of-changes
-  via:
-  - Вадим Брайдов
-  - Дмитрий Глухов
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-- name: Gendarme
-  slug: gendarme
-  via:
-  - Евгений Овчаренко
+  also: []
+connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Diving+Into+The+Wall

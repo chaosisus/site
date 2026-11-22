@@ -116,8 +116,6 @@ members:
   also:
   - name: Letters In Binary
     slug: null
-  - name: Best Friends!
-    slug: best-friends
   - name: Slam Wedgehouse
     slug: null
   - name: +HIRS+
@@ -128,6 +126,9 @@ members:
     slug: null
   - name: Rocket! Go! Now!
     slug: null
+  - name: Best Friends!
+    slug: null
+    unlinked: true
 - name: Dan Mason
   id: discogs:5690275
   status: current
@@ -158,11 +159,7 @@ members:
   also:
   - name: Rocket! Go! Now!
     slug: null
-connected:
-- name: Best Friends
-  slug: best-friends
-  via:
-  - Scott Monaghan
+connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Enkephalin

@@ -198,7 +198,10 @@ members:
 - name: Eva Hammersla
   id: discogs:9634936
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
+  - bass
   years: null
   also:
   - name: Denim Hat Trick

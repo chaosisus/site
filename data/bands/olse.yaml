@@ -80,18 +80,6 @@ members:
   roles: []
   years: null
   also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
   - name: Veresk
     slug: null
 - name: Вадим Чеповский
@@ -99,37 +87,13 @@ members:
   status: current
   roles: []
   years: null
-  also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
+  also: []
 - name: Евгений Овчаренко
   id: mb:44533384-a02e-4dd9-b53a-21f3b32e2a92
   status: current
   roles: []
   years: null
   also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
   - name: Vólan
     slug: null
   - name: Gendarme
@@ -139,73 +103,8 @@ members:
   status: current
   roles: []
   years: null
-  also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: SHOT TWICE
-    slug: shot-twice
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
+  also: []
 connected:
-- name: Marschak
-  slug: marschak
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-- name: Pro'Spect
-  slug: pro-spect
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Дмитрий Тащилин
-  - Александр Вершинин
-- name: Diving Into The Wall
-  slug: diving-into-the-wall
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-  - Дмитрий Глухов
-- name: Every Time She Lied
-  slug: every-time-she-lied
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Имам Шахбанов
-- name: SHOT TWICE
-  slug: shot-twice
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Роман Саенко
-- name: The Bride of Changes
-  slug: the-bride-of-changes
-  via:
-  - Вадим Брайдов
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
 - name: Gendarme
   slug: gendarme
   via:

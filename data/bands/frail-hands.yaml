@@ -147,14 +147,15 @@ members:
     slug: heisse
   - name: NEW RUINS
     slug: new-ruins
-  - name: Grief
-    slug: grief
   - name: Glint
     slug: null
   - name: One Track Mind
     slug: null
   - name: heavenscoldhands
     slug: null
+  - name: Grief
+    slug: null
+    unlinked: true
 - name: Tom Burke
   id: discogs:7160463
   status: current
@@ -202,10 +203,6 @@ connected:
   slug: pilot-episode
   via:
   - Dylan Chew
-- name: Grief
-  slug: grief
-  via:
-  - Alex Moore
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8c14d1f9-f196-43d3-9276-214874ee8a27

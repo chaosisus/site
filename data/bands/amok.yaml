@@ -42,15 +42,7 @@ releases:
   source: https://www.youtube.com/watch?v=wGEv1t9uuBI
 live: []
 members: []
-connected:
-- name: Clean
-  slug: clean
-  via:
-  - Ivan Jakić
-- name: Nikad
-  slug: nikad
-  via:
-  - Ivan Jakić
+connected: []
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/6502390-Amok-35

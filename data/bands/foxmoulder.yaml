@@ -174,7 +174,8 @@ members:
 - name: Travis Dupuis
   id: discogs:5497480
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Respire
@@ -186,7 +187,8 @@ members:
 - name: Darren Scarfo
   id: discogs:5497484
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Respire

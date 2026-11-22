@@ -135,14 +135,15 @@ members:
   - vocals
   years: null
   also:
-  - name: Malatesta
-    slug: malatesta
   - name: Ringo Starwars
     slug: null
   - name: Tanning Bats
     slug: null
   - name: Big Eater
     slug: null
+  - name: Malatesta
+    slug: null
+    unlinked: true
 - name: Daniel Schönfeld
   id: discogs:1469801
   status: current
@@ -166,11 +167,7 @@ members:
   - vocals
   years: null
   also: []
-connected:
-- name: Malatesta
-  slug: malatesta
-  via:
-  - Robert Karoly Müller
+connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/syn%2Aerror

@@ -182,7 +182,8 @@ members:
 - name: Dominick Larocca
   id: discogs:5850536
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Letters To Catalonia
@@ -196,7 +197,8 @@ members:
 - name: Taylor Jewell
   id: discogs:5850537
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Letters To Catalonia
@@ -212,7 +214,8 @@ members:
 - name: Daniel Torres
   id: discogs:11765207
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected:

@@ -105,7 +105,9 @@ members:
 - name: Jack Waechter
   id: discogs:15411138
   status: current
-  roles: []
+  roles:
+  - instruments
+  - vocals
   years: null
   also:
   - name: ANTLR

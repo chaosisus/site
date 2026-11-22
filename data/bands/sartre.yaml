@@ -93,14 +93,15 @@ members:
     slug: null
   - name: Alaskan
     slug: null
-  - name: Hamilton
-    slug: hamilton
   - name: Rough House
     slug: null
   - name: Stay Here
     slug: null
   - name: They Grieve
     slug: null
+  - name: Hamilton
+    slug: null
+    unlinked: true
 - name: Deniz Guvenc
   id: discogs:2878466
   status: current
@@ -111,11 +112,7 @@ members:
     slug: null
   - name: They Grieve
     slug: null
-connected:
-- name: Hamilton
-  slug: hamilton
-  via:
-  - Gary Thibert
+connected: []
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/2761342-Sartre-2

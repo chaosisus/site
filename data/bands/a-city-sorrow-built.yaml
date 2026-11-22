@@ -142,7 +142,9 @@ members:
 - name: I Wayan Agus Mariana Saputra
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
+  - vocals
   years: null
   also: []
 - name: I Kadek Adi Suryawan

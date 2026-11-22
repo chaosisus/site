@@ -56,7 +56,8 @@ members:
 - name: Christopher Morgan
   id: discogs:4220365
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Caust
@@ -110,7 +111,6 @@ connected:
   slug: kaoru-nagisa
   via:
   - Christopher Morgan
-  - Chris
 - name: Majorel
   slug: majorel
   via:

@@ -144,7 +144,8 @@ members:
 - name: Eric McManus
   id: discogs:681941
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Tornado Of Knives
@@ -194,7 +195,8 @@ members:
 - name: Jonathan Hodges
   id: discogs:2919626
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Turmoil

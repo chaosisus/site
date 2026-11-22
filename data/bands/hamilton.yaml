@@ -226,11 +226,7 @@ members:
     slug: null
   - name: Cielos
     slug: null
-connected:
-- name: Sartre
-  slug: sartre
-  via:
-  - Gary Thibert
+connected: []
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/954041bd-a382-455f-9cb2-1fb74d53ce33

@@ -102,7 +102,10 @@ members:
 - name: Sean Leary
   id: discogs:2014543
   status: current
-  roles: []
+  roles:
+  - guitar
+  - bass
+  - vocals
   years: null
   also:
   - name: Jeromes Dream
@@ -118,7 +121,8 @@ members:
 - name: Erik Anderson
   id: discogs:8229940
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Suffix

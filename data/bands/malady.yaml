@@ -69,7 +69,8 @@ members:
 - name: Chris Taylor
   id: discogs:359446
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Pg.99
@@ -87,7 +88,8 @@ members:
 - name: Jeff Kane
   id: discogs:826819
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: City of Caterpillar
@@ -107,7 +109,8 @@ members:
 - name: Jonathan Moore
   id: discogs:925865
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Pg.99
@@ -119,7 +122,8 @@ members:
 - name: Kevin Longendyke
   id: discogs:1133422
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: City of Caterpillar
@@ -135,7 +139,8 @@ members:
 - name: Johnny Ward
   id: discogs:1457250
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Pg.99

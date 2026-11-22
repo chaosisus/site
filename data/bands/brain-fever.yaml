@@ -119,7 +119,9 @@ members:
 - name: Nicolas Field
   id: discogs:4182565
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: La Luna
@@ -131,7 +133,8 @@ members:
 - name: Vanessa Gloux
   id: discogs:4633814
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: La Luna
@@ -148,11 +151,6 @@ connected:
   via:
   - Nicolas Field
   - Vanessa Gloux
-- name: In/Humanity
-  slug: in-humanity
-  via:
-  - Chris Bickel
-  - Steve Kosiba
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Brain+Fever

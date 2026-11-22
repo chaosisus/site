@@ -80,18 +80,6 @@ members:
   roles: []
   years: null
   also:
-  - name: Diving Into The Wall
-    slug: diving-into-the-wall
-  - name: Every Time She Lied
-    slug: every-time-she-lied
-  - name: Marschak
-    slug: marschak
-  - name: Olše
-    slug: olse
-  - name: Pro'Spect
-    slug: pro-spect
-  - name: The Bride of Changes
-    slug: the-bride-of-changes
   - name: Kevin Carter's Apology
     slug: null
   - name: НОВО
@@ -102,49 +90,7 @@ members:
   id: null
   years: null
   also: []
-connected:
-- name: Olše
-  slug: olse
-  via:
-  - Владислав Баранцев
-  - Вадим Чеповский
-  - Евгений Овчаренко
-  - Валерий Тихомиров
-  - Роман Саенко
-- name: Marschak
-  slug: marschak
-  via:
-  - Мыкита Цветок
-  - Андрей Скворцов
-  - Роман Саенко
-- name: Pro'Spect
-  slug: pro-spect
-  via:
-  - Дмитрий Тащилин
-  - Александр Вершинин
-  - Роман Саенко
-- name: Diving Into The Wall
-  slug: diving-into-the-wall
-  via:
-  - Роман Саенко
-  - Михаил Сердюков
-  - Руслан Гончаренко
-  - Михаил Карякин
-  - Дмитрий Глухов
-- name: Every Time She Lied
-  slug: every-time-she-lied
-  via:
-  - Имам Шахбанов
-  - Роман Саенко
-- name: The Bride of Changes
-  slug: the-bride-of-changes
-  via:
-  - Вадим Брайдов
-  - Роман Саенко
-- name: Gendarme
-  slug: gendarme
-  via:
-  - Евгений Овчаренко
+connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/SHOT+TWICE

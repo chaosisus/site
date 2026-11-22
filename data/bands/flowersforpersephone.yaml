@@ -89,8 +89,6 @@ members:
   also:
   - name: Clavel
     slug: clavel
-  - name: Senza
-    slug: senza
   - name: For Your Health
     slug: for-your-health
   - name: Gøssip
@@ -104,10 +102,6 @@ connected:
   - Rosa Delgado
 - name: For Your Health
   slug: for-your-health
-  via:
-  - Rosa Delgado
-- name: Senza
-  slug: senza
   via:
   - Rosa Delgado
 sources:

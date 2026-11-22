@@ -142,7 +142,8 @@ members:
 - name: Maya Chun
   id: discogs:5237185
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Youth Novel
@@ -154,7 +155,8 @@ members:
 - name: Jon Riley
   id: discogs:14446091
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Youth Novel
@@ -162,7 +164,8 @@ members:
 - name: Andrew Coughlin
   id: discogs:14446094
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Youth Novel
@@ -172,7 +175,8 @@ members:
 - name: Juno Parsons
   id: discogs:14446100
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Mover Shaker

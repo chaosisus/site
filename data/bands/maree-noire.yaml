@@ -141,7 +141,8 @@ members:
 - name: Michael Guglia
   id: discogs:10667950
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: sleeping field
