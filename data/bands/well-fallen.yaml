@@ -20,7 +20,14 @@ status_basis: source
 periods: null
 description: Solo screamo project from Chesterton, Indiana, by Jack, formerly of ANTLR.
 description_source: null
-photo: null
+photo:
+  url: https://drive.google.com/thumbnail?id=1yT3mO_J3AbzkeMQixU4vmsvljbO5CJKG&sz=w1000
+  width: 1000
+  height: 669
+  page: https://drive.google.com/file/d/1yT3mO_J3AbzkeMQixU4vmsvljbO5CJKG/view
+  credit: Form submission (subject unconfirmed)
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://wellfallen.bandcamp.com

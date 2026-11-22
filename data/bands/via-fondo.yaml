@@ -84,7 +84,9 @@ members:
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: Sininen
+    slug: sininen
 - name: Simon
   id: null
   status: former
@@ -92,11 +94,13 @@ members:
   years: null
   also: []
 - name: Gustaa
-  id: null
+  id: person:via-fondo-sininen-gustav
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: Sininen
+    slug: sininen
 - name: Karl N
   id: null
   status: former
@@ -109,7 +113,12 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Sininen
+  slug: sininen
+  via:
+  - Elina
+  - Gustaa
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Via+Fondo

@@ -65,6 +65,41 @@ releases:
   with_links:
   - name: Lasik
     slug: null
+- title: Crows Caw Loudly
+  year: 2025
+  type: ep
+  cover:
+    url: https://f4.bcbits.com/img/a0516900582_10.jpg
+    width: 1200
+    height: 1199
+  listen:
+    url: https://longsloperecords.bandcamp.com/album/crows-caw-loudly-crows-caw-loudly-ls-015
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3773314364
+  source: https://longsloperecords.bandcamp.com/album/crows-caw-loudly-crows-caw-loudly-ls-015
+  with: []
+  with_links: []
+- title: Split
+  year: 2026
+  type: split
+  cover:
+    url: https://f4.bcbits.com/img/a1540163517_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longsloperecords.bandcamp.com/album/epoxy-crows-caw-loudly-split-ls-016
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 124421440
+  source: https://longsloperecords.bandcamp.com/album/epoxy-crows-caw-loudly-split-ls-016
+  with:
+  - Epoxy
+  with_links:
+  - name: Epoxy
+    slug: null
 live: []
 members:
 - name: Ryohei Nagasaka

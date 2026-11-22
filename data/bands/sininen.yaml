@@ -60,14 +60,18 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: Via Fondo
+    slug: via-fondo
 - name: Gustav
-  id: null
+  id: person:via-fondo-sininen-gustav
   status: current
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Via Fondo
+    slug: via-fondo
 - name: Jonas
   id: null
   status: current
@@ -75,7 +79,12 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Via Fondo
+  slug: via-fondo
+  via:
+  - Elina
+  - Gustav
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/sininen

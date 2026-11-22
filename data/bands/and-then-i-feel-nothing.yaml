@@ -137,8 +137,14 @@ members:
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: Erai
+    slug: erai
+connected:
+- name: Erai
+  slug: erai
+  via:
+  - Rouven
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/%E2%80%A6and+then+I+feel+nothing

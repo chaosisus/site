@@ -12,18 +12,36 @@ country_code: JP
 city: Muroran
 region: null
 geo: null
-formed: 2025
+formed: 2023
 formed_basis: first_release
 ended: null
 status: active
 status_basis: last_release
-status_note: 'latest record: Split (2025)'
+status_note: 'latest record: 2024/2025 (2026)'
 periods: null
 description: Tokkan, a screamo band from Muroran, Japan.
 description_source: null
 photo: null
-links: []
+links:
+- label: bandcamp
+  url: https://tokkan.bandcamp.com
 releases:
+- title: 5songs
+  year: 2023
+  type: ep
+  cover:
+    url: https://f4.bcbits.com/img/a2109647453_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tokkan.bandcamp.com/album/5songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2288055111
+  source: https://tokkan.bandcamp.com/album/5songs
+  with: []
+  with_links: []
 - title: Split
   type: split
   year: 2025
@@ -56,9 +74,27 @@ releases:
   with_links:
   - name: Retratos de heroína
     slug: retratos-de-heroina
+- title: 2024/2025
+  year: 2026
+  type: ep
+  cover:
+    url: https://f4.bcbits.com/img/a0359790481_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tokkan.bandcamp.com/album/2024-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1387115267
+  source: https://tokkan.bandcamp.com/album/2024-2025
+  with: []
+  with_links: []
 live: []
 members: []
 connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/tokkan
+- label: Bandcamp
+  url: https://tokkan.bandcamp.com

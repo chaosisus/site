@@ -45,8 +45,20 @@ releases:
   source: https://espiraskramz.bandcamp.com/album/demo
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Fede
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Chevalier
+    slug: chevalier
+connected:
+- name: Chevalier
+  slug: chevalier
+  via:
+  - Fede
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/%C3%88spira

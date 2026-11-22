@@ -125,8 +125,48 @@ live:
   embed:
     type: youtube
     video: b9NzPR-LL54
-members: []
-connected: []
+members:
+- name: Lore
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Pesca
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Reverie
+    slug: reverie
+- name: Fede
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Èspira
+    slug: espira
+- name: Samu
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Èspira
+  slug: espira
+  via:
+  - Fede
+- name: Reverie
+  slug: reverie
+  via:
+  - Pesca
 sources:
 - label: Bandcamp
   url: https://chevalieremoviolence.bandcamp.com

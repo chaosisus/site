@@ -15,11 +15,13 @@ geo:
   lon: 13.4105
 formed: 2017
 formed_basis: first_release
-ended: null
-status: active
-status_basis: last_release
-status_note: 'latest record: Split (2022)'
-periods: null
+ended: 2024
+status: inactive
+status_basis: source
+status_note: null
+periods:
+- - 2017
+  - 2024
 description: Erai is a band from Berlin.
 description_source:
   label: Discogs
@@ -130,7 +132,9 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: …and then I feel nothing
+    slug: and-then-i-feel-nothing
 - name: Martin Thiele
   id: discogs:5866777
   status: current
@@ -165,7 +169,11 @@ members:
   also:
   - name: Seek Nothing
     slug: null
-connected: []
+connected:
+- name: …and then I feel nothing
+  slug: and-then-i-feel-nothing
+  via:
+  - Rouven
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/6147312-Erai

@@ -55,7 +55,7 @@ live: []
 members:
 - name: Nat Heck
   id: discogs:13613038
-  status: current
+  status: former
   roles:
   - vocals
   - bass
@@ -71,6 +71,20 @@ members:
   also: []
 - name: AJ Martinez
   id: discogs:13613032
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jeremiah Baker
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Donnie Larkan
+  id: null
   status: current
   roles:
   - drums

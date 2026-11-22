@@ -67,7 +67,15 @@ releases:
   - name: PUT PÙRANA
     slug: put-purana
 live: []
-members: []
+members:
+- name: Pesca
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Chevalier
+    slug: chevalier
 connected:
 - name: ANTLR
   slug: antlr
@@ -77,6 +85,10 @@ connected:
   slug: well-fallen
   via:
   - Jack Waechter
+- name: Chevalier
+  slug: chevalier
+  via:
+  - Pesca
 sources:
 - label: Bandcamp
   url: https://reverie2019.bandcamp.com

@@ -10,7 +10,7 @@ country_code: JP
 city: null
 region: Gunma
 geo: null
-formed: 2025
+formed: 2015
 formed_basis: first_release
 ended: null
 status: active
@@ -30,6 +30,57 @@ links:
 - label: bandcamp
   url: https://ixtab-jnc.bandcamp.com
 releases:
+- title: honogurai mizuno sokokara
+  year: 2015
+  type: ep
+  cover:
+    url: https://f4.bcbits.com/img/a1143053245_10.jpg
+    width: 1173
+    height: 1200
+  listen:
+    url: https://fukuinrecord.bandcamp.com/album/honogurai-mizuno-sokokara
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 597587615
+  source: https://fukuinrecord.bandcamp.com/album/honogurai-mizuno-sokokara
+  with: []
+  with_links: []
+- title: PEST TOUR 2016 SPLIT
+  year: 2016
+  type: split
+  cover:
+    url: https://f4.bcbits.com/img/a3158386745_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fukuinrecord.bandcamp.com/album/pest-tour-2016-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 455237586
+  source: https://fukuinrecord.bandcamp.com/album/pest-tour-2016-split
+  with:
+  - 猿芝居
+  with_links:
+  - name: 猿芝居
+    slug: null
+- title: Ixtab
+  year: 2022
+  type: ep
+  cover:
+    url: https://f4.bcbits.com/img/a4189525412_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longsloperecords.bandcamp.com/album/ixtab-ixtab-ls-005
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3899120363
+  source: https://longsloperecords.bandcamp.com/album/ixtab-ixtab-ls-005
+  with: []
+  with_links: []
 - title: 差出人不明のXX
   type: ep
   year: 2025

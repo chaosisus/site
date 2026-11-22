@@ -14,7 +14,7 @@ region: null
 geo:
   lat: 52.5244
   lon: 13.4105
-formed: 2026
+formed: 2024
 formed_basis: first_release
 ended: null
 status: active
@@ -34,6 +34,22 @@ links:
 - label: bandcamp
   url: https://kkrryycceekk.bandcamp.com
 releases:
+- title: demotape
+  year: 2024
+  type: ep
+  cover:
+    url: https://f4.bcbits.com/img/a3316267602_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kkrryycceekk.bandcamp.com/album/demotape-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3325603743
+  source: https://kkrryycceekk.bandcamp.com/album/demotape-2
+  with: []
+  with_links: []
 - title: Die Affen von Gibraltar
   type: ep
   year: 2026

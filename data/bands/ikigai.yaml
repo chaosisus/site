@@ -10,7 +10,7 @@ country_code: CH
 city: null
 region: null
 geo: null
-formed: 2025
+formed: 2023
 formed_basis: first_release
 ended: null
 status: active
@@ -27,9 +27,25 @@ photo:
   page: https://www.discogs.com/artist/13316967-Ikigai-3
   credit: Discogs
 links:
-- label: discogs
-  url: https://www.discogs.com/artist/13316967-Ikigai-3
+- label: bandcamp
+  url: https://ikigai-emoviolence.bandcamp.com
 releases:
+- title: Ikigai
+  year: 2023
+  type: ep
+  cover:
+    url: https://f4.bcbits.com/img/a0349664643_10.jpg
+    width: 1200
+    height: 1172
+  listen:
+    url: https://ikigai-emoviolence.bandcamp.com/album/ikigai
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 549926730
+  source: https://ikigai-emoviolence.bandcamp.com/album/ikigai
+  with: []
+  with_links: []
 - title: STAGNATING
   type: split
   year: 2025
@@ -69,6 +85,21 @@ members:
   also:
   - name: emes
     slug: emes
+- name: Joel
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Miguel
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected:
 - name: emes
   slug: emes
@@ -77,3 +108,5 @@ connected:
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/13316967-Ikigai-3
+- label: Bandcamp
+  url: https://ikigai-emoviolence.bandcamp.com
