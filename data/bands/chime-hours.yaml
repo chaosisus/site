@@ -22,11 +22,12 @@ periods: null
 description: Screamo from Newcastle upon Tyne, United Kingdom.
 description_source: null
 photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d8396b55160447bb8941060ddcfca3bc.jpg
-  width: 600
-  height: 450
-  page: https://www.last.fm/music/Chime+Hours/+images/d8396b55160447bb8941060ddcfca3bc
-  credit: Last.fm
+  url: https://i.ytimg.com/vi/HmPUQSCk_Bo/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=HmPUQSCk_Bo
+  credit: Zegema Beach Records
+  reviewed: true
 links:
 - label: bandcamp
   url: https://chimehoursdiy.bandcamp.com

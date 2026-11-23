@@ -26,11 +26,12 @@ description_source:
   label: Bandcamp
   url: https://gatecrash1.bandcamp.com
 photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3544f59b12cf49869a924397ae72be78.jpg
-  width: 676
-  height: 545
-  page: https://www.last.fm/music/Gatecrash
-  credit: Last.fm
+  url: https://i.ytimg.com/vi/dzL5TQoOQaI/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=dzL5TQoOQaI
+  credit: Gatecrash
+  reviewed: true
 links:
 - label: bandcamp
   url: https://gatecrash1.bandcamp.com
