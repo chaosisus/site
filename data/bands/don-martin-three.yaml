@@ -43,6 +43,17 @@ releases:
     embed:
       type: youtube
       video: EmMLPI4Ave8
+    tracks:
+    - start: 0
+      title: Untitled (1)
+    - start: 290
+      title: Untitled (2)
+    - start: 491
+      title: Untitled (3)
+    - start: 671
+      title: Untitled (4)
+    - start: 894
+      title: Untitled (5)
   source: https://www.youtube.com/watch?v=EmMLPI4Ave8
 live: []
 members:

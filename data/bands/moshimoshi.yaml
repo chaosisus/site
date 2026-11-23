@@ -41,8 +41,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=HzM-9p-zlLY
-    platform: youtube
+    url: https://allthatplazz.bandcamp.com/album/moshimoshi-i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 58509823
   source: https://www.discogs.com/master/2808956-moshimoshi-moshimoshi-I
 - title: GREEN
   type: lp

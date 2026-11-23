@@ -43,6 +43,19 @@ releases:
   listen:
     url: https://www.youtube.com/watch?v=vpmhFHW-d6M
     platform: youtube
+    tracks:
+    - title: Nature
+      start: 0
+    - title: Bfd
+      start: 301
+    - title: Draw
+      start: 394
+    - title: Down It Down Downed
+      start: 888
+    - title: Escape
+      start: 1174
+    - title: I'm Walts
+      start: 1497
   source: https://www.discogs.com/master/3114327-Black-Film-Dance-Johns-Lp
 - title: Split
   type: split

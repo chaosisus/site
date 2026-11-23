@@ -57,6 +57,11 @@ releases:
     embed:
       type: youtube
       video: Idk0cJDq0FE
+    tracks:
+    - start: 0
+      title: The Saddest Landscape - Spring
+    - start: 144
+      title: Funeral Diner - Deeper Than Inside
   source: https://musicbrainz.org/release-group/fa7a690f-01b3-4912-b2c7-afd51267392f
   with_links:
   - name: Funeral Diner

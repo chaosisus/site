@@ -60,6 +60,13 @@ releases:
     embed:
       type: youtube
       video: G7sdeGirnv8
+    tracks:
+    - start: 0
+      title: Iconoclast - Old New Song
+    - start: 100
+      title: Iconoclast - New Song
+    - start: 219
+      title: Merel - The Guest
   source: https://www.youtube.com/watch?v=G7sdeGirnv8
   with_links:
   - name: Merel
