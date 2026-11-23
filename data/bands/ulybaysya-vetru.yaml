@@ -1,0 +1,142 @@
+name: Улыбайся Ветру
+slug: ulybaysya-vetru
+aka:
+- Smile to the Wind
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Saint Petersburg
+region: null
+geo:
+  lat: 59.9386
+  lon: 30.3141
+formed: 2012
+formed_basis: source
+ended: 2019
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2019
+description: Улыбайся Ветру played chaotic, mathy screamo in Saint Petersburg, Russia.
+description_source: null
+photo:
+  url: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7d/7e/b8/7d7eb882-ca3b-ba32-29b9-5fb3ecf79640/pr_source.png/1000x1000bb.png
+  width: 800
+  height: 800
+  page: https://music.apple.com/us/artist/ulybaysya-vetru/1358449569
+  credit: Apple Music
+links:
+- label: bandcamp
+  url: https://smiletothewind.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Маяк
+  cover:
+    url: https://f4.bcbits.com/img/a2970238849_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadexratrecords.bandcamp.com/album/split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2214366472
+  source: https://smiletothewind.bandcamp.com/album/split-w
+  with_links:
+  - name: Маяк
+    slug: mayak
+- title: Моменты
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3790655960_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://smiletothewind.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2937437125
+  source: https://smiletothewind.bandcamp.com/album/-
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Øjne
+  cover:
+    url: https://f4.bcbits.com/img/a4184934913_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/jne
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 227122611
+  source: https://smiletothewind.bandcamp.com/album/split-w-jne
+  with_links:
+  - name: Øjne
+    slug: jne
+- title: Иллюзии
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3791464913_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://smiletothewind.bandcamp.com/album/--2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1261420630
+  source: https://smiletothewind.bandcamp.com/album/--2
+live: []
+members:
+- name: Artemy
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Minaret
+    slug: minaret
+- name: Ruslan
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alexey
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Minaret
+  slug: minaret
+  via:
+  - Artemy
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/cf888c1d-70cf-4f88-86d6-f898d4e42f28
+- label: Last.fm
+  url: https://www.last.fm/music/+noredirect/%D0%A3%D0%BB%D1%8B%D0%B1%D0%B0%D0%B9%D1%81%D1%8F+%D0%B2%D0%B5%D1%82%D1%80%D1%83
+- label: Bandcamp
+  url: https://smiletothewind.bandcamp.com

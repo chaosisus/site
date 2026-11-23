@@ -1,0 +1,177 @@
+name: Keava
+slug: keava
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+- post-hardcore
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2012
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Afterlight (2019)'
+periods: null
+description: Keava blended screamo and post-rock in Moscow, Russia.
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0007195598_10.jpg
+  width: 1200
+  height: 929
+  page: https://keava.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://keava.bandcamp.com
+releases:
+- title: Вечно усталым и спящим
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2933600208_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://keava.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 495901659
+  source: https://keava.bandcamp.com/album/-
+- title: '''2014'
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1298689562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://keava.bandcamp.com/album/2014
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3367609007
+  source: https://keava.bandcamp.com/album/2014
+- title: svet moí
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3911756241_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wintersearecords.bandcamp.com/album/svet-mo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1808900751
+  source: https://wintersearecords.bandcamp.com/album/svet-mo
+- title: Afterlight
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1008198019_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://keava.bandcamp.com/album/afterlight
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2103055629
+  source: https://keava.bandcamp.com/album/afterlight
+live:
+- title: Keava — Live @ Смена 2.0 20/12/2019
+  url: https://www.youtube.com/watch?v=lIFMtKVeFRE
+  channel: Апокриф
+  kind: full_set
+  year: 2019
+  seconds: 2637
+  views: 509
+  embed:
+    type: youtube
+    video: lIFMtKVeFRE
+- title: Keava - 2016.04.23 - live in Vermel', Moscow
+  url: https://www.youtube.com/watch?v=utf58PJ_rWg
+  channel: Physion
+  kind: full_set
+  year: 2016
+  seconds: 1734
+  views: 250
+  embed:
+    type: youtube
+    video: utf58PJ_rWg
+- title: Keava live Шоколадная Фабрика
+  url: https://www.youtube.com/watch?v=nobcQNAMhK8
+  channel: Igor Volf
+  kind: full_set
+  year: 2012
+  seconds: 1612
+  views: 464
+  embed:
+    type: youtube
+    video: nobcQNAMhK8
+- title: Keava - 2013.06.22 - live in "Seven" club, Moscow [Posthysteria fest.]
+  url: https://www.youtube.com/watch?v=81Ih-5svXN0
+  channel: Антон Родионов
+  kind: full_set
+  year: 2013
+  seconds: 1754
+  views: 163
+  embed:
+    type: youtube
+    video: 81Ih-5svXN0
+members:
+- name: Alex Zh
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Andrew
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alex Y
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dasha
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Vadim
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Keava
+- label: Bandcamp
+  url: https://keava.bandcamp.com

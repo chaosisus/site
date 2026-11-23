@@ -79,8 +79,12 @@ members:
   years: null
   also:
   - name: Маяк
-    slug: null
-connected: []
+    slug: mayak
+connected:
+- name: МАЯК
+  slug: mayak
+  via:
+  - Имам Шахбанов
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/66de89c7-10f5-490a-aec0-3e2bdfbadac4

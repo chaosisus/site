@@ -79,8 +79,13 @@ members:
   years: null
   also:
   - name: Маяк
-    slug: null
-connected: []
+    slug: mayak
+connected:
+- name: МАЯК
+  slug: mayak
+  via:
+  - Stanislav Fedyakov
+  - Roman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/My+Son,+My+Home+and+My+Tree

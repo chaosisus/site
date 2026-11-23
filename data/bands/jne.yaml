@@ -64,15 +64,15 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://ojne.bandcamp.com/album/jne-split
+    url: https://zegemabeachrecords.bandcamp.com/album/jne
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3507732254
+      album: 227122611
   source: https://ojne.bandcamp.com/album/jne-split
   with_links:
   - name: Улыбайся Ветру
-    slug: null
+    slug: ulybaysya-vetru
 - title: Split
   type: split
   year: 2015

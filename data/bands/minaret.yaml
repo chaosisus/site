@@ -154,7 +154,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Улыбайся Ветру
+    slug: ulybaysya-vetru
 - name: Mikhail
   id: null
   status: former
@@ -183,7 +185,11 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Улыбайся Ветру
+  slug: ulybaysya-vetru
+  via:
+  - Artemy
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/3613310-Minaret-2

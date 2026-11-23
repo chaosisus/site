@@ -1,0 +1,183 @@
+name: МАЯК
+slug: mayak
+aka:
+- Маяк
+- Mayak
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: null
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Cрыв (Sryv) (2020)'
+periods: null
+description: МАЯК played screamo and emo in Moscow, Russia.
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0018681818_0.jpg
+  width: 853
+  height: 853
+  page: https://mayakband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://mayakband.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Улыбайся Ветру
+  cover:
+    url: https://f4.bcbits.com/img/a3067375624_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sadexratrecords.bandcamp.com/album/split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2214366472
+  source: https://mayakband.bandcamp.com/album/split-7-w
+  with_links:
+  - name: Улыбайся Ветру
+    slug: ulybaysya-vetru
+- title: МАЯК / MAYAK
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2310873646_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mayakband.bandcamp.com/album/mayak
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 16860036
+  source: https://mayakband.bandcamp.com/album/mayak
+- title: Искусство приводить себя в беспорядок (The Art Of Not Feeling Fine)
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2351977717_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mayakband.bandcamp.com/album/the-art-of-not-feeling-fine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2190125058
+  source: https://mayakband.bandcamp.com/album/the-art-of-not-feeling-fine
+- title: Бетонное море / Ржавая шпага (Concrete sea / Rusty sword)
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3575086099_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mayakband.bandcamp.com/album/concrete-sea-rusty-sword
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3411340683
+  source: https://mayakband.bandcamp.com/album/concrete-sea-rusty-sword
+- title: Cрыв (Sryv)
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0494625595_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mayakband.bandcamp.com/album/c-sryv
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3098747808
+  source: https://mayakband.bandcamp.com/album/c-sryv
+live: []
+members:
+- name: Имам Шахбанов
+  id: mb:c7fd58a4-6ad9-4bc8-8bbb-43bba14bd961
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Every Time She Lied
+    slug: every-time-she-lied
+- name: Nikita
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Yura
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Yulik
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Roman
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: My Son, My Home and My Tree
+    slug: my-son-my-home-and-my-tree
+- name: Stanislav Fedyakov
+  id: discogs:9710506
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: My Son, My Home and My Tree
+    slug: my-son-my-home-and-my-tree
+connected:
+- name: My Son, My Home and My Tree
+  slug: my-son-my-home-and-my-tree
+  via:
+  - Stanislav Fedyakov
+  - Roman
+- name: Every Time She Lied
+  slug: every-time-she-lied
+  via:
+  - Имам Шахбанов
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4468bd28-8554-4531-aaa0-0fbce46f5384
+- label: Last.fm
+  url: https://www.last.fm/music/+noredirect/%D0%9C%D0%B0%D1%8F%D0%BA
+- label: Discogs
+  url: https://www.discogs.com/artist/3501819-Маяк-2
+- label: Bandcamp
+  url: https://mayakband.bandcamp.com

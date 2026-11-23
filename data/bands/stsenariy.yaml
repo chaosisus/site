@@ -1,0 +1,137 @@
+name: Сценарий
+slug: stsenariy
+aka:
+- сценарий
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Belarus
+country_code: BY
+city: Minsk
+region: null
+geo:
+  lat: 53.9002
+  lon: 27.5665
+formed: 2013
+formed_basis: source
+ended: 2015
+status: inactive
+status_basis: source
+periods: null
+description: Сценарий played screamo and emoviolence in Minsk, Belarus.
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0003626046_0.jpg
+  width: 1280
+  height: 853
+  page: https://scenarioemo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://scenarioemo.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3004012847_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://scenarioemo.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3132826937
+  source: https://scenarioemo.bandcamp.com/album/demo
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - ксилема
+  cover:
+    url: https://f4.bcbits.com/img/a2513622709_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://scenarioemo.bandcamp.com/album/split-w
+  with_links:
+  - name: ксилема
+    slug: null
+- title: Self-titled
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1834372896_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://scenarioemo.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3667485941
+  source: https://scenarioemo.bandcamp.com/album/self-titled
+live: []
+members:
+- name: Лёша
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Кирилл
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Саша
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Sen Deni
+    slug: sen-deni
+- name: Ксюша
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Том
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Stas
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Sen Deni
+    slug: sen-deni
+connected:
+- name: Sen Deni
+  slug: sen-deni
+  via:
+  - Саша
+  - Stas
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/+noredirect/%D0%A1%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B9
+- label: Bandcamp
+  url: https://scenarioemo.bandcamp.com

@@ -127,7 +127,9 @@ members:
   - bass
   - vocals
   years: null
-  also: []
+  also:
+  - name: Сценарий
+    slug: stsenariy
 - name: Andrew
   id: null
   status: former
@@ -135,7 +137,12 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Сценарий
+  slug: stsenariy
+  via:
+  - Саша
+  - Stas
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Sen+Deni
