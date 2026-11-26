@@ -1,0 +1,131 @@
+name: Stitching
+slug: stitching
+aka:
+- '- Stitching'
+- stitching
+genres:
+- emo
+tags:
+- emo
+- mathy
+country: United States
+country_code: US
+city: Phoenix
+region: Arizona
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Stitching are an emo band from Phoenix, Arizona.
+description_source:
+  label: Bandcamp
+  url: https://stitchingband.bandcamp.com/album/stitching
+photo:
+  url: https://f4.bcbits.com/img/0039066132_10.jpg
+  width: 1200
+  height: 1182
+  page: https://stitchingband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://stitchingband.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - My Friend, My Urn
+  cover:
+    url: https://f4.bcbits.com/img/a0591833922_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stitchingband.bandcamp.com/album/split-with-my-friend-my-urn
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 227436529
+  source: https://stitchingband.bandcamp.com/album/split-with-my-friend-my-urn
+  with_links:
+  - name: My Friend, My Urn
+    slug: my-friend-my-urn
+- title: stitching
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0347086450_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stitchingband.bandcamp.com/album/stitching
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1629612324
+  source: https://stitchingband.bandcamp.com/album/stitching
+- title: live on kxlu
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2376797439_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stitchingband.bandcamp.com/album/live-on-kxlu
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3947080553
+  source: https://stitchingband.bandcamp.com/album/live-on-kxlu
+live: []
+members:
+- name: Aimée
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Cheyenne
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Foster
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kaden
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ajay
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Stitching
+- label: Discogs
+  url: https://www.discogs.com/artist/16046154-Stitching
+- label: Bandcamp
+  url: https://stitchingband.bandcamp.com

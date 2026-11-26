@@ -146,7 +146,7 @@ members:
   years: 2003–2006, 2012–2013
   also:
   - name: Una Temporada en el Infierno
-    slug: null
+    slug: una-temporada-en-el-infierno
 - name: Gustavo Aracena
   id: discogs:9168160
   status: current
@@ -155,7 +155,7 @@ members:
   years: 2003–2006, 2012–2013
   also:
   - name: Una Temporada en el Infierno
-    slug: null
+    slug: una-temporada-en-el-infierno
 - name: Carlos Yévenes Guerra
   id: discogs:17348608
   status: current
@@ -188,7 +188,12 @@ members:
   - guitar
   years: 2004–2006, 2012–2013
   also: []
-connected: []
+connected:
+- name: Una Temporada en el Infierno
+  slug: una-temporada-en-el-infierno
+  via:
+  - Mauricio Romero
+  - Gustavo Aracena
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3b1fa47a-2db9-47d0-a2c8-cde407aa5210

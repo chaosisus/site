@@ -1,0 +1,81 @@
+name: Bosque
+slug: bosque
+aka: []
+genres:
+- screamo
+tags: []
+country: Chile
+country_code: CL
+city: Santiago
+region: null
+geo: null
+formed: 2011
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Incandescente (2015)'
+periods: null
+description: Bosque are a four-piece from Santiago, Chile. Their music combines screamo and post-rock.
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0006254933_10.jpg
+  width: 675
+  height: 1200
+  page: https://indomitobosque.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://indomitobosque.bandcamp.com
+releases:
+- title: Historias sobre la distancia.
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0217061621_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://indomitobosque.bandcamp.com/album/historias-sobre-la-distancia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2485106006
+  source: https://indomitobosque.bandcamp.com/album/historias-sobre-la-distancia
+- title: Retazos
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4192716143_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://indomitobosque.bandcamp.com/album/retazos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4167605609
+  source: https://indomitobosque.bandcamp.com/album/retazos
+- title: Incandescente
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3167452115_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://indomitobosque.bandcamp.com/album/incandescente
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 560325542
+  source: https://indomitobosque.bandcamp.com/album/incandescente
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://indomitobosque.bandcamp.com

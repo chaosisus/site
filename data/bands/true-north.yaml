@@ -217,7 +217,7 @@ members:
   years: null
   also:
   - name: Twelve Hour Turn
-    slug: null
+    slug: twelve-hour-turn
   - name: Shelflife
     slug: null
   - name: RØBES
@@ -309,6 +309,10 @@ connected:
   slug: i-hate-myself
   via:
   - Ryan Murphy
+- name: Twelve Hour Turn
+  slug: twelve-hour-turn
+  via:
+  - Dave Diem
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1814200-True-North-2

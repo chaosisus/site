@@ -1,0 +1,94 @@
+name: A Recorded Dawn
+slug: a-recorded-dawn
+aka:
+- A RECORDED DAWN
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Victoria
+region: British Columbia
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: A Recorded Dawn play screamo in Victoria, British Columbia.
+description_source:
+  label: Zegema Beach Records
+  url: https://www.zegemabeachrecords.com/zegema-beach-releases/josh
+photo:
+  url: https://f4.bcbits.com/img/0038849386_10.jpg
+  width: 828
+  height: 548
+  page: https://a-recorded-dawn.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://a-recorded-dawn.bandcamp.com
+releases:
+- title: Faceless Vignettes, Withered Outlines
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3588285570_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://a-recorded-dawn.bandcamp.com/album/faceless-vignettes-withered-outlines
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2801959187
+  source: https://a-recorded-dawn.bandcamp.com/album/faceless-vignettes-withered-outlines
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Mourn Recif
+  cover:
+    url: https://f4.bcbits.com/img/a3863476060_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/mourn-recif-x-a-recorded-dawn-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2196499679
+  source: https://a-recorded-dawn.bandcamp.com/album/split-ep-with-mourn-recif
+  with_links:
+  - name: Mourn Recif
+    slug: mourn-recif
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Hose
+  cover:
+    url: https://f4.bcbits.com/img/a2066199630_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://a-recorded-dawn.bandcamp.com/album/split-lp-with-hose
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 84690805
+  source: https://a-recorded-dawn.bandcamp.com/album/split-lp-with-hose
+  with_links:
+  - name: Hose
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/A+Recorded+Dawn
+- label: Bandcamp
+  url: https://a-recorded-dawn.bandcamp.com

@@ -1,0 +1,224 @@
+name: Twelve Hour Turn
+slug: twelve-hour-turn
+aka:
+- TWELVE HOUR TURN
+- Twelve hour turn
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Jacksonville
+region: Florida
+geo:
+  lat: 30.3322
+  lon: -81.6556
+formed: 1996
+formed_basis: source
+ended: 2002
+status: inactive
+status_basis: source
+periods:
+- - 1996
+  - 2002
+description: Twelve Hour Turn were a band from Jacksonville, Florida, active from 1996 to 2002.
+description_source:
+  label: Bandcamp
+  url: https://twelvehourturn.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0027224911_10.jpg
+  width: 1200
+  height: 806
+  page: https://twelvehourturn.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://twelvehourturn.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - I HATE MYSELF
+  cover:
+    url: https://f4.bcbits.com/img/a3988666631_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://twelvehourturn.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3627287690
+  source: https://twelvehourturn.bandcamp.com/album/split
+  with_links:
+  - name: I HATE MYSELF
+    slug: i-hate-myself
+- title: Split 7" Record(ing)
+  type: split
+  year: 1998
+  with:
+  - Engine Down
+  cover:
+    url: https://i.discogs.com/rpitDJhcoZi-FNLUyyqstgNz73Os9biQk_nxfB9ppTc/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODI4/MjItMTY2MjU4NTk2/Ny01OTM1LmpwZWc.jpeg
+    width: 591
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=pbBRssS7Ti0
+    platform: youtube
+    embed:
+      type: youtube
+      video: pbBRssS7Ti0
+  source: https://www.discogs.com/master/337140-Engine-Down-Twelve-Hour-Turn-Split-7-Recording
+  with_links:
+  - name: Engine Down
+    slug: null
+- title: The Victory of Flight
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3091280185_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://twelvehourturn.bandcamp.com/album/the-victory-of-flight
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1580153021
+  source: https://noidearecords.bandcamp.com/album/the-victory-of-flight
+- title: Bend Break Spill
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2935061620_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://twelvehourturn.bandcamp.com/album/bend-break-spill
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 460659417
+  source: https://noidearecords.bandcamp.com/album/bend-break-spill
+- title: Perfect Progress, Perfect Destruction
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1934819198_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://twelvehourturn.bandcamp.com/album/perfect-progress-perfect-destruction
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2783168141
+  source: https://twelvehourturn.bandcamp.com/album/perfect-progress-perfect-destruction
+live:
+- title: Twelve Hour Turn - Market Street Pub - Gainesville, FL - July 28, 2000
+  url: https://www.youtube.com/watch?v=WpUYUyGI8zM
+  channel: Badorties
+  kind: full_set
+  year: 2000
+  seconds: 1282
+  views: 706
+  embed:
+    type: youtube
+    video: WpUYUyGI8zM
+- title: Twelve Hour Turn - Live at Magnifico House 02/24/1999 (FULL SET)
+  url: https://www.youtube.com/watch?v=wlzBePU1grM
+  channel: steve
+  kind: full_set
+  year: 1999
+  seconds: 1377
+  views: 566
+  embed:
+    type: youtube
+    video: wlzBePU1grM
+- title: Twelve Hour Turn - Live At WNYU '98 [Jacksonville, FL Emo / Hardcore]
+  url: https://www.youtube.com/watch?v=RDWeWc0kyO0
+  channel: MrMattsPunkRips
+  kind: full_set
+  year: 1998
+  seconds: 1252
+  views: 275
+  embed:
+    type: youtube
+    video: RDWeWc0kyO0
+members:
+- name: Rich Diem
+  id: discogs:826772
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Tubers
+    slug: null
+  - name: Shelflife
+    slug: null
+  - name: Solid Pony
+    slug: null
+  - name: The Skorts
+    slug: null
+  - name: Telepathic Lines
+    slug: null
+- name: Dave Diem
+  id: discogs:826785
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: True North
+    slug: true-north
+  - name: Shelflife
+    slug: null
+  - name: RØBES
+    slug: null
+  - name: LAPêCHE
+    slug: null
+- name: John Magnifico
+  id: discogs:826792
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Old Growth
+    slug: null
+  - name: Effort
+    slug: null
+  - name: Boom Said Thunder
+    slug: null
+- name: Matt Oliver
+  id: discogs:826822
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Danava
+    slug: null
+  - name: Effort
+    slug: null
+  - name: The Volume Four
+    slug: null
+connected:
+- name: TRUE NORTH
+  slug: true-north
+  via:
+  - Dave Diem
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/334388-Twelve-Hour-Turn
+- label: Bandcamp
+  url: https://twelvehourturn.bandcamp.com

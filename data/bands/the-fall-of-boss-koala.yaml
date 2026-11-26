@@ -98,8 +98,6 @@ members:
   - guitar
   years: null
   also:
-  - name: Archives
-    slug: archives
   - name: Bonehouse
     slug: null
   - name: The Won Over
@@ -108,6 +106,8 @@ members:
     slug: null
   - name: Please, Believe!
     slug: null
+  - name: Archives
+    slug: archives-dundee
 - name: Paul Byrne
   id: discogs:5256847
   status: current
@@ -120,7 +120,7 @@ members:
     slug: null
 connected:
 - name: Archives
-  slug: archives
+  slug: archives-dundee
   via:
   - Owen McLaughlin
 sources:

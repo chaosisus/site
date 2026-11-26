@@ -1,0 +1,139 @@
+name: Archives
+slug: archives-dundee
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+country: United Kingdom
+country_code: GB
+city: Dundee
+region: Scotland
+geo:
+  lat: 56.4691
+  lon: -2.9749
+formed: 2006
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods: null
+description: Archives were a screamo band from Dundee, Scotland, with a post-rock sound.
+description_source:
+  label: 7Degrees Records
+  url: https://www.7degrees-records.de/shop/cd/a-cd/
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1217913-Archives-2
+releases:
+- title: Demo
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/Dsp2sPJv6fJ0sOXo9WqmZi_YxhGhiZ2oVrPQhYpQCbo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTYx/MDctMTY4NDUxMjM1/Ni0yODExLmpwZWc.jpeg
+    width: 600
+    height: 594
+  listen:
+    url: https://www.youtube.com/watch?v=wolEwyxKVic
+    platform: youtube
+    embed:
+      type: youtube
+      video: wolEwyxKVic
+    tracks:
+    - title: Whats With All The Burtal Honesty?
+      start: 0
+    - title: Breaking Bread With Models And Martyrs
+      start: 229
+    - title: Divine Circuitry
+      start: 701
+  source: https://www.discogs.com/release/1456107-Archives-2-Demo-2007
+- title: Decline
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/d2jk740GVjyCs5PaSGkfHOXrsU0yaSmsgrqS8lWbk3k/rs:fit/g:sm/q:90/h:449/w:453/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjE3/MTgtMTMxMzUxNjE1/My5qcGVn.jpeg
+    width: 453
+    height: 449
+  listen:
+    url: https://www.youtube.com/watch?v=YiytjaPwK90
+    platform: youtube
+    embed:
+      type: youtube
+      video: YiytjaPwK90
+    tracks:
+    - title: Skvotter
+      start: 0
+    - title: A Sharp Increase In Decline
+      start: 432
+    - title: Victory Gin
+      start: 674
+    - title: What's With All The Brutal Honesty?
+      start: 916
+    - title: Including The Mezzanine
+      start: 1151
+    - title: Divine Circuitry
+      start: 1510
+  source: https://www.discogs.com/release/2721718-Archives-2-Decline
+live: []
+members:
+- name: Iain Carmichael
+  id: discogs:1217909
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Bonehouse
+    slug: null
+  - name: Year At Sea
+    slug: null
+  - name: Please, Believe!
+    slug: null
+- name: David Macaffer
+  id: discogs:1217910
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Avast!
+    slug: null
+  - name: Bonehouse
+    slug: null
+  - name: A Written Apology
+    slug: null
+- name: Owen McLaughlin
+  id: discogs:1217912
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Bonehouse
+    slug: null
+  - name: The Fall Of Boss Koala
+    slug: the-fall-of-boss-koala
+  - name: The Won Over
+    slug: null
+  - name: Year At Sea
+    slug: null
+  - name: Please, Believe!
+    slug: null
+- name: Bobby Simpson
+  id: discogs:2131955
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: The Fall of Boss Koala
+  slug: the-fall-of-boss-koala
+  via:
+  - Owen McLaughlin
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1217913-Archives-2

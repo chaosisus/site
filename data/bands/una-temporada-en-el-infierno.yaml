@@ -1,0 +1,92 @@
+name: Una Temporada en el Infierno
+slug: una-temporada-en-el-infierno
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: Chile
+country_code: CL
+city: Talcahuano
+region: null
+geo: null
+formed: 2001
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2003
+description: Una Temporada En El Infierno is a screamo band from Chile.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Una+Temporada+En+El+Infierno/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/72a0797840ce0767f8e6b6d5f9fb770a.jpg
+  width: 1000
+  height: 560
+  page: https://www.last.fm/music/Una+Temporada+En+El+Infierno/+images/72a0797840ce0767f8e6b6d5f9fb770a
+  credit: Last.fm
+  uploaded_at: '2024-01-08'
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/8087412-Una-Temporada-en-el-Infierno
+releases:
+- title: Demo
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/9L5HZFBF0PA/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=9L5HZFBF0PA
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9L5HZFBF0PA
+    tracks:
+    - title: Estructuras
+      start: 0
+    - title: Orden de importancia
+      start: 90
+    - title: Guerras
+      start: 270
+    - title: No es solo tuyo
+      start: 450
+    - title: No habrán animales libres si el hombre no lo es
+      start: 523
+    - title: Vive tus sueños (Extracto de Demian)
+      start: 664
+  source: https://www.discogs.com/release/15782369-Una-Temporada-en-el-Infierno-Demo
+live: []
+members:
+- name: Mauricio Chispa
+  id: discogs:4205471
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Subir En Busca Del Aire
+    slug: subir-en-busca-del-aire
+- name: Gustavo Aracena
+  id: discogs:9168160
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Subir En Busca Del Aire
+    slug: subir-en-busca-del-aire
+connected:
+- name: Subir en Busca del Aire
+  slug: subir-en-busca-del-aire
+  via:
+  - Mauricio Chispa
+  - Gustavo Aracena
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Una+Temporada+En+El+Infierno
+- label: Discogs
+  url: https://www.discogs.com/artist/8087412-Una-Temporada-en-el-Infierno
