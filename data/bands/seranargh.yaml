@@ -74,8 +74,14 @@ members:
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: Hayat
+    slug: hayat
+connected:
+- name: Hayat
+  slug: hayat
+  via:
+  - Peng
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Seranargh

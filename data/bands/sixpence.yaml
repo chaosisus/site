@@ -105,6 +105,8 @@ members:
     slug: null
   - name: New Money
     slug: null
+  - name: Inertials
+    slug: inertials
 - name: Jesper Andersen
   id: discogs:9432313
   status: current
@@ -112,7 +114,9 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: Inertials
+    slug: inertials
 - name: Janus Schumacher
   id: discogs:9601042
   status: current
@@ -120,7 +124,12 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Inertials
+  slug: inertials
+  via:
+  - Simon Tornby
+  - Jesper Andersen
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1220439-Sixpence

@@ -21,10 +21,8 @@ status_basis: source
 periods:
 - - 2016
   - null
-description: Massa Nera is a screamo band from New Jersey formed in 2016. They have worked with Parking Lot Records and Middle-Man Records.
-description_source:
-  label: Last.fm
-  url: https://www.last.fm/music/Massa+Nera/+wiki
+description: Massa Nera is a screamo band from New Jersey formed in 2016. They have worked with Parking Lot Records, Middle-Man Records, and Persistent Vision Records.
+description_source: null
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/04c51c0509eb856afba649c4db61a01d.jpg
   width: 1080
@@ -282,7 +280,9 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: Lacrima
+    slug: null
 - name: Mark Boulanger
   id: null
   status: current
@@ -325,7 +325,9 @@ members:
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Kristeva
+    slug: null
 connected:
 - name: DIM INTO DROSS
   slug: dim-into-dross

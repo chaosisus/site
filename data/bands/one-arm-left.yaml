@@ -1,0 +1,86 @@
+name: one arm left
+slug: one-arm-left
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- crust
+country: United Kingdom
+country_code: GB
+city: Manchester / Liverpool
+region: null
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: one arm left play emoviolence, skramz and neocrust with theremin. They are based in Manchester and Liverpool.
+description_source:
+  label: Bandcamp
+  url: https://onearmleft.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0048687580_10.jpg
+  page: https://onearmleft.bandcamp.com
+  credit: Bandcamp
+  width: 1200
+  height: 800
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://onearmleft.bandcamp.com
+releases:
+- title: live at guac n' roll demo
+  year: 2026
+  type: ep
+  source: https://onearmleft.bandcamp.com/album/live-at-guac-n-roll-demo
+  cover:
+    url: https://f4.bcbits.com/img/a1174081870_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://onearmleft.bandcamp.com/album/live-at-guac-n-roll-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3665018790
+  with_links: []
+  with: []
+live: []
+members:
+- name: Fili
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Jack
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Chris
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Bal
+  id: null
+  status: current
+  roles:
+  - vocals
+  - noise
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://onearmleft.bandcamp.com

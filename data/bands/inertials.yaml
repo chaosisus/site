@@ -49,8 +49,29 @@ releases:
   source: https://shoverec.bandcamp.com/album/listen-between-states
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Simon Tornby
+  id: discogs:1695820
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Sixpence
+    slug: sixpence
+- name: Jesper Andersen
+  id: discogs:9432313
+  status: unknown
+  roles: []
+  years: null
+  also:
+  - name: Sixpence
+    slug: sixpence
+connected:
+- name: Sixpence
+  slug: sixpence
+  via:
+  - Simon Tornby
+  - Jesper Andersen
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/INERTIALS

@@ -74,8 +74,14 @@ members:
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: Seranargh
+    slug: seranargh
+connected:
+- name: Seranargh
+  slug: seranargh
+  via:
+  - Peng
 sources:
 - label: Bandcamp
   url: https://hayat.bandcamp.com
