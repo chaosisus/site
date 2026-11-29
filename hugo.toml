@@ -14,5 +14,11 @@ disableKinds = ["taxonomy", "term", "RSS"]
   isPlainText = true
   notAlternative = true
 
+[outputFormats.appjson]
+  mediaType = "application/json"
+  baseName = "app"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["HTML", "searchjson"]
+  home = ["HTML", "searchjson", "appjson"]
