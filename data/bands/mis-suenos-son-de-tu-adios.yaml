@@ -29,11 +29,12 @@ description_source:
   label: Last.fm
   url: https://www.last.fm/music/mis+sue%C3%B1os+son+de+tu+adi%C3%B3s/+wiki
 photo:
-  url: https://f4.bcbits.com/img/0040618584_10.jpg
-  width: 1200
-  height: 900
-  page: https://mssdta.bandcamp.com
-  credit: Bandcamp
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/db4791f881090a9fbe016bc7bbecaa03.jpg
+  width: 1080
+  height: 811
+  page: https://www.last.fm/music/mis+sue%C3%B1os+son+de+tu+adi%C3%B3s/+images/db4791f881090a9fbe016bc7bbecaa03
+  credit: Last.fm
+  uploaded_at: '2024-04-14'
 links:
 - label: bandcamp
   url: https://mssdta.bandcamp.com
@@ -276,13 +277,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://mssdta.bandcamp.com/album/letterstoyou-mis-sue-os-son-de-tu-adi-s-recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=KAyJN1jhuLA
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 2277311457
-      track: 3286464211
-  source: https://mssdta.bandcamp.com/album/letterstoyou-mis-sue-os-son-de-tu-adi-s-recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+      type: youtube
+      video: KAyJN1jhuLA
+  source: https://www.youtube.com/watch?v=KAyJN1jhuLA
   with_links:
   - name: letterstoyou
     slug: letterstoyou

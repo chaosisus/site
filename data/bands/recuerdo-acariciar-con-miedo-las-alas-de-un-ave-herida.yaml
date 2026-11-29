@@ -160,13 +160,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://racmladuah.bandcamp.com/album/split
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=KAyJN1jhuLA
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 2473100568
-      track: 4029793915
-  source: https://racmladuah.bandcamp.com/album/split
+      type: youtube
+      video: KAyJN1jhuLA
+  source: https://www.youtube.com/watch?v=KAyJN1jhuLA
   with_links:
   - name: letterstoyou
     slug: letterstoyou

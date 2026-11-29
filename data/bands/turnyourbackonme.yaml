@@ -43,22 +43,12 @@ releases:
     width: 593
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_nSclm0zVTwhD1U-2c6nGIYHNhnURY_7jc
-    platform: youtube
+    url: https://turnyourbackonme.bandcamp.com/album/turnyoubackonme
+    platform: bandcamp
     embed:
-      type: youtube
-      playlist: OLAK5uy_nSclm0zVTwhD1U-2c6nGIYHNhnURY_7jc
-    tracks:
-    - title: Second Chance
-      seconds: 342
-    - title: Late Nite Text
-      seconds: 204
-    - title: Apology to a Dying World
-      seconds: 256
-    - title: Murder
-      seconds: 191
-    - title: Normal
-      seconds: 180
+      type: bandcamp
+      album: 2429235832
+      track: 2223502610
   source: https://www.discogs.com/release/37707222-turnyourbackonme-turnyourbackonme
   with_links: []
 live:

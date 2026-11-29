@@ -164,13 +164,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://mssdta.bandcamp.com/album/letterstoyou-mis-sue-os-son-de-tu-adi-s-recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=KAyJN1jhuLA
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 2277311457
-      track: 3286464211
-  source: https://mssdta.bandcamp.com/album/letterstoyou-mis-sue-os-son-de-tu-adi-s-recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+      type: youtube
+      video: KAyJN1jhuLA
+  source: https://www.youtube.com/watch?v=KAyJN1jhuLA
   with_links:
   - name: mis sueños son de tu adiós
     slug: mis-suenos-son-de-tu-adios

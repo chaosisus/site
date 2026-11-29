@@ -121,8 +121,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=ZRwMLMy2VVI
-    platform: youtube
+    url: https://celesteband.bandcamp.com/album/infid-le-s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2579732395
+      track: 155195881
   source: https://www.discogs.com/master/1244876-Celeste-4-Infidèles
   with_links: []
 - title: Assassine(s)
