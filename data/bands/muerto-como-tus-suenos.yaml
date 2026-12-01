@@ -1,0 +1,70 @@
+name: muerto como tus sueños
+slug: muerto-como-tus-suenos
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United Kingdom
+country_code: GB
+city: London
+region: null
+geo:
+  lat: 51.5085
+  lon: -0.1257
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence band from London.
+description_source:
+  label: Bandcamp
+  url: https://incorrectiveconsciousness.bandcamp.com/album/lingering-threads-of-a-home-no-more
+photo: null
+links:
+- label: instagram
+  url: https://www.instagram.com/muertoisdead_/
+releases:
+- title: Lingering Threads Of A Home No More
+  type: single
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0476321488_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://incorrectiveconsciousness.bandcamp.com/album/lingering-threads-of-a-home-no-more
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4236139364
+  source: https://incorrectiveconsciousness.bandcamp.com/album/lingering-threads-of-a-home-no-more
+  with_links: []
+live: []
+members:
+- name: Nevo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Hazel
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Luis
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources: []

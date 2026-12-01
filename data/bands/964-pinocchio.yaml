@@ -6,13 +6,11 @@ genres:
 - screamo
 tags:
 - mathy
-country: Japan
-country_code: JP
-city: Tokyo
+country: null
+country_code: null
+city: null
 region: null
-geo:
-  lat: 35.6895
-  lon: 139.6917
+geo: null
 formed: 2017
 formed_basis: first_release
 ended: null
@@ -20,10 +18,10 @@ status: inactive
 status_basis: last_release
 status_note: 'latest record: Maximum Panic Explosion (2018)'
 periods: null
-description: Tokyo, Japan emoviolence band
+description: Emoviolence project with a disputed location. In 2018, Bethari publicly disputed its reported Japanese origin and disavowed a split featuring the project.
 description_source:
-  label: Discogs
-  url: https://www.discogs.com/artist/6872804-964-Pinocchio
+  label: Unite Asia
+  url: https://uniteasia.org/?p=30300
 photo: null
 links:
 - label: bandcamp

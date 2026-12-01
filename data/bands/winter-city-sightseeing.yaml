@@ -1,0 +1,55 @@
+name: Winter City Sightseeing
+slug: winter-city-sightseeing
+aka: []
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Turin
+region: null
+geo:
+  lat: 45.0705
+  lon: 7.6868
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo and Midwest emo band from Turin, Italy.
+description_source:
+  label: Bandcamp
+  url: https://wintercitysightseeing.bandcamp.com/album/s-t-demos
+photo:
+  url: https://f4.bcbits.com/img/0048633024_10.jpg
+  width: 1170
+  height: 1170
+  page: https://wintercitysightseeing.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://wintercitysightseeing.bandcamp.com
+releases:
+- title: S/T DEMOS
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1327657382_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wintercitysightseeing.bandcamp.com/album/s-t-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4100330080
+  source: https://wintercitysightseeing.bandcamp.com/album/s-t-demos
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://wintercitysightseeing.bandcamp.com

@@ -1,0 +1,66 @@
+name: Sailboats
+slug: sailboats
+aka:
+- Behind Trees
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Berkeley
+region: California
+geo:
+  lat: 37.8716
+  lon: -122.2728
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Screamo trio from Berkeley, California.
+description_source:
+  label: deadseapianorolls
+  url: https://deadseapianorolls.gitlab.io/entries/sailboats/
+photo:
+  url: https://deadseapianorolls.gitlab.io/entries/sailboats/band.png
+  width: 400
+  height: 300
+  page: https://deadseapianorolls.gitlab.io/entries/sailboats/
+  credit: deadseapianorolls
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/15684966-Sailboats-2
+releases:
+- title: Demo
+  type: ep
+  year: 2003
+  with: []
+  with_links: []
+  cover:
+    url: https://i.discogs.com/CcGKlmDNxByl330dDmrhnrRA9xPbcrgvJ8VXjLKv8tY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjEw/NTUyLTE3NDAxNzY1/MjAtMTExMy5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=8OY-eo2gfhs,4SweOuuYrtU
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8OY-eo2gfhs
+      videos:
+      - 8OY-eo2gfhs
+      - 4SweOuuYrtU
+    tracks:
+    - title: Behind Trees
+      seconds: 151
+    - title: '2'
+      seconds: 120
+  source: https://www.discogs.com/release/33210552-Sailboats-Sailboats
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15684966-Sailboats-2
