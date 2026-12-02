@@ -1,0 +1,76 @@
+name: rasëns
+slug: rasens
+aka: []
+genres:
+- screamo
+tags: []
+country: Latvia
+country_code: LV
+city: Liepāja
+region: null
+geo:
+  lat: 56.5047
+  lon: 21.0109
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Latvian emo and screamo band.
+description_source:
+  label: HappeningNext
+  url: https://happeningnext.com/event/lawn-fight-swe-midwest-emo-keitam%C4%ABns-ras%C3%ABns-eid3a0e546nb1
+photo: null
+links:
+- label: instagram
+  url: https://www.instagram.com/rasensband/
+releases:
+- title: изнутри
+  type: single
+  year: 2026
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/kWJrkWxV_OY/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=kWJrkWxV_OY
+    platform: youtube
+    embed:
+      type: youtube
+      video: kWJrkWxV_OY
+  source: https://www.youtube.com/watch?v=kWJrkWxV_OY
+  with_links: []
+live: []
+members:
+- name: Adriana Vaganova
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Artemijs Gutenko
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Vladislavs Davidenko
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mihails Fiļipovskihs
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources: []

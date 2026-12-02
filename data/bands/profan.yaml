@@ -1,0 +1,162 @@
+name: Profan
+slug: profan
+aka: []
+genres: []
+tags: []
+country: Germany
+country_code: DE
+city: Leverkusen
+region: null
+geo:
+  lat: 51.0303
+  lon: 6.9843
+formed: 1994
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Hardcore band from Leverkusen, Germany.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/403843-Profan-2
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/403843-Profan-2
+releases:
+- title: Das Leben Hat Nur Einen Frühling
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/5m1rcALO8NdWR8wNIzPEtws5AqG8geJqyku2IIn-ptE/rs:fit/g:sm/q:90/h:600/w:413/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NzUw/MDctMTM3NTExODI0/MS03MTkxLmpwZWc.jpeg
+    width: 413
+    height: 599
+  listen: null
+  source: https://www.discogs.com/release/4775007
+  with_links: []
+- title: Profan
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/3H1XVO-GABGUOrUNbUxURpCb6A0lWqFM5ELiS-vIrk8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDI0/MS0xMzc1MTkxNjMw/LTQzOTYuanBlZw.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=U2vEzHASXKs
+    platform: youtube
+    embed:
+      type: youtube
+      video: U2vEzHASXKs
+  source: https://www.discogs.com/release/570241
+  with_links: []
+- title: Sündentreibhaus
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/ARLp-AT8U6v2xZYSxJSS8ZNQjx5QbhOvQpazyKedpCY/rs:fit/g:sm/q:90/h:461/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzA1/MzgtMTcxMzgxMzM2/MC0yOTA1LnBuZw.jpeg
+    width: 599
+    height: 461
+  listen:
+    url: https://www.youtube.com/watch?v=Fz3AC7DSHF0
+    platform: youtube
+    embed:
+      type: youtube
+      video: Fz3AC7DSHF0
+    tracks:
+    - title: Axis Mundi
+      start: 0
+    - title: Diorama
+      start: 302
+    - title: Dyonysos
+      start: 982
+    - title: Die Goldene Mitte
+      start: 1450
+    - title: Hasswerk
+      start: 1645
+    - title: Profanation
+      start: 2269
+    - title: Faust Gottes
+      start: 2706
+  source: https://www.discogs.com/release/4130538
+  with_links: []
+- title: Reset
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/w3AVvkhy5WqTEQ_4MAmhpaCpjuAKSV22uirQAFvsJJI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzAw/MTYtMTM5MzYxNTk2/Ny0zMzI0LmpwZWc.jpeg
+    width: 600
+    height: 593
+  listen: null
+  source: https://www.discogs.com/release/3330016
+  with_links: []
+- title: Demo Juni 2001
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/QeyV7YtUd6q_zmh1C0e8arj3g3gHHhYd8IQ_RuH9cgo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODMz/Mjg0LTE1ODI0NzI1/MzMtOTY0My5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/14833284
+  with_links: []
+live: []
+members:
+- name: Gunnar Brandl
+  id: discogs:4326025
+  status: former
+  roles:
+  - vocals
+  years: 1995-1999
+  also: []
+- name: Christian Steinbach
+  id: discogs:2568464
+  status: former
+  roles:
+  - vocals
+  years: 1998-2002
+  also: []
+- name: Christian Eggert
+  id: discogs:2568466
+  status: former
+  roles:
+  - guitar
+  years: 1995-2002
+  also: []
+- name: Ansgar Hase
+  id: discogs:4326026
+  status: former
+  roles:
+  - guitar
+  years: 1995-1998
+  also: []
+- name: Holger Janßen
+  id: discogs:2568465
+  status: former
+  roles:
+  - guitar
+  years: 1998-2002
+  also: []
+- name: Carsten Strohn
+  id: discogs:4326024
+  status: former
+  roles:
+  - bass
+  years: 1995-2002
+  also: []
+- name: Dominik Reichel
+  id: discogs:2568463
+  status: former
+  roles:
+  - drums
+  years: 1995-2002
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/403843-Profan-2

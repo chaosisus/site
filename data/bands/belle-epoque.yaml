@@ -1,0 +1,136 @@
+name: Belle Epoque
+slug: belle-epoque
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: France
+country_code: FR
+city: Versailles
+region: Île-de-France
+geo:
+  lat: 48.8036
+  lon: 2.1342
+formed: 2002
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods: null
+description: French screamo band from the Versailles area.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1949212-Belle-Epoque-2
+photo:
+  url: https://i.discogs.com/r89tHkDD0CIHTr7Fy2QhWdCPh9RKS6PcPFvMwlCBlp8/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5NDky/MTItMTM2NDU0NTQ3/MC04MjIyLmpwZWc.jpeg
+  width: 600
+  height: 450
+  page: https://www.discogs.com/artist/1949212-Belle-Epoque-2
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1949212-Belle-Epoque-2
+releases:
+- title: Demo
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/jYB59c32JLtIvtpTKGDc9DX3BzYIYMZmrwQPTL-UPQE/rs:fit/g:sm/q:90/h:300/w:298/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTcx/ODctMTMzOTE1NDY3/NS00NTMzLmpwZWc.jpeg
+    width: 298
+    height: 300
+  listen:
+    url: https://www.youtube.com/watch?v=6wg3ASbcyRw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6wg3ASbcyRw
+    tracks:
+    - title: De beaux lendemains
+      start: 0
+    - title: Privé(e) de vie
+      start: 332
+    - title: Hier, si loin
+      start: 549
+    - title: La vérité occultée
+      start: 787
+  source: https://www.discogs.com/master/544029
+  with_links: []
+- title: À la dérive
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3922621487_0.jpg
+    width: 1400
+    height: 1400
+  listen:
+    url: https://rejuvenationrecords.bandcamp.com/album/reju008-belle-epoque-a-la-d-rive
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2835837750
+      track: 2261467545
+  source: https://rejuvenationrecords.bandcamp.com/album/reju008-belle-epoque-a-la-d-rive
+  with_links: []
+- title: Le Chant des Muets / Le Souvenir des Vivants
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/MkXBKLaqkJ3kcNoNRVYwZRZcJzBaCtVUR557JVIQXuk/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjk0/MTctMTc2NTg4MjU4/MC05NTYxLmpwZWc.jpeg
+    width: 596
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=sUCQIqXi-Xc
+    platform: youtube
+    embed:
+      type: youtube
+      video: sUCQIqXi-Xc
+  source: https://www.discogs.com/release/2929417
+  with_links: []
+live: []
+members:
+- name: Florent Jedrzejewski
+  id: discogs:2531375
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Catleya
+    slug: null
+- name: Cyril Delattre
+  id: discogs:2579852
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Revok
+    slug: null
+  - name: Do You Compute
+    slug: null
+- name: Morgan Laignel
+  id: discogs:2580109
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Ars Nova
+    slug: null
+- name: Hervé Corre
+  id: discogs:2580111
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Sébastien Milliard
+  id: discogs:2580110
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1949212-Belle-Epoque-2
