@@ -1,0 +1,132 @@
+name: I Have Dreams
+slug: i-have-dreams
+aka:
+- I have dreams
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Tallahassee
+region: Florida
+geo:
+  lat: 30.4383
+  lon: -84.2807
+formed: 1998
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Screamo and emo band from Tallahassee, Florida, formed in 1998 by members of New Ethic.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3471079-I-Have-Dreams
+photo:
+  url: https://i.discogs.com/898bT0ciD3e8xQuYXvogaaKIn-5jUPpxjC6rBd-qQ_I/rs:fit/g:sm/q:90/h:501/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0NzEw/NzktMTU0MjEyOTM0/NC0xMjIwLmpwZWc.jpeg
+  width: 600
+  height: 501
+  page: https://www.discogs.com/artist/3471079-I-Have-Dreams
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3471079
+releases:
+- title: Three Days ’Til Christmas
+  type: ep
+  year: 1999
+  cover:
+    url: https://i.discogs.com/0R09dMUhBp5PN1ygBULF1rHWOyM9VgbobJGoO9HRx8k/rs:fit/g:sm/q:90/h:600/w:552/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Mjcx/ODgtMTQzOTY1OTk3/Mi0yMzU2LmpwZWc.jpeg
+    width: 552
+    height: 600
+  source: https://www.discogs.com/release/4927188
+  listen:
+    url: https://www.youtube.com/watch?v=4pgyi-vnuAo
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4pgyi-vnuAo
+    tracks:
+    - title: Three Days 'Til Christmas
+      start: 0
+    - title: Countless Rooftops
+      start: 209
+    - title: In Good Hands
+      start: 393
+    - title: I Don't Imagine You And I Anymore
+      start: 560
+    - title: Thank You So Much For Having The Courage To Help A Friend Change His Life For The Better
+      start: 733
+  with: []
+  with_links: []
+live: []
+members:
+- name: Clayton Rychlik
+  id: discogs:2128725
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Of Montreal
+    slug: null
+  - name: New Ethic
+    slug: null
+  - name: A New Kind Of American Saint
+    slug: null
+  - name: Locate S,1
+    slug: null
+- name: Mike Hanson
+  id: discogs:4259041
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: New Ethic
+    slug: null
+  - name: Goodbye Love
+    slug: null
+- name: Allen Compton
+  id: discogs:4259042
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: New Ethic
+    slug: null
+  - name: A New Kind Of American Saint
+    slug: null
+- name: Mike Peters
+  id: discogs:4259043
+  status: former
+  roles:
+  - vocals
+  years: 1998–1999
+  also:
+  - name: Poison The Well
+    slug: null
+  - name: Brother's Keeper
+    slug: null
+  - name: Slowdance
+    slug: null
+  - name: A New Kind Of American Saint
+    slug: null
+- name: Ben Seals
+  id: discogs:4259040
+  status: former
+  roles:
+  - bass
+  years: 1998–1999
+  also:
+  - name: New Ethic
+    slug: null
+  - name: A New Kind Of American Saint
+    slug: null
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/2d110257-5e60-4d09-8c07-40896f7ddb8b
+- label: Discogs
+  url: https://www.discogs.com/artist/3471079-I-Have-Dreams

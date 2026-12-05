@@ -318,9 +318,15 @@ members:
   also:
   - name: 964 Pinocchio
     slug: 964-pinocchio
+  - name: Sueisntfine
+    slug: sueisntfine
 connected:
 - name: 964 Pinocchio
   slug: 964-pinocchio
+  via:
+  - Filip Stojiljković
+- name: Sueisntfine
+  slug: sueisntfine
   via:
   - Filip Stojiljković
 sources:

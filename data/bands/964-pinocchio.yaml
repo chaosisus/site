@@ -71,9 +71,15 @@ members:
   also:
   - name: Eva Ras
     slug: eva-ras
+  - name: Sueisntfine
+    slug: sueisntfine
 connected:
 - name: Eva Ras
   slug: eva-ras
+  via:
+  - Filip Stojiljković
+- name: Sueisntfine
+  slug: sueisntfine
   via:
   - Filip Stojiljković
 sources:
