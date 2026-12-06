@@ -34,6 +34,7 @@ These blogs, YouTube channels and communities help us find bands, piece together
 - [Sophie's Floorboard](https://sophiesfloorboard.blogspot.com/)
 - [This Endless Breath](https://thisendlessbreath.blogspot.com/)
 - [Open Mind/Saturated Brain](https://openmindsaturatedbrain.blogspot.com/)
+- [Dekonstrukcija Yugoviolence](https://dekonstrukcijayugoviolence.blogspot.com/)
 - [Miss the Stars](https://www.missthestars.com/)
 - [Not Just A Phase](https://www.notjustaphase.net/)
 - [Chug Life](https://itsachugknocklife.blogspot.com/)
