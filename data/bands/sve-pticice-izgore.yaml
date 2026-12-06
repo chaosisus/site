@@ -1,0 +1,88 @@
+name: Sve Ptičice Izgore
+slug: sve-pticice-izgore
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Croatia
+country_code: HR
+city: Zagreb
+region: null
+geo:
+  lat: 45.8144
+  lon: 15.978
+formed: 2017
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: VIVEKD (2017)'
+periods: null
+description: Sve Ptičice Izgore is a post-hardcore band from Zagreb, Croatia.
+description_source:
+  label: Bandcamp
+  url: https://svepticiceizgore.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0011550686_10.jpg
+  width: 532
+  height: 547
+  page: https://svepticiceizgore.bandcamp.com/album/vivekd
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://svepticiceizgore.bandcamp.com
+releases:
+- title: VIVEKD
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3734827778_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://svepticiceizgore.bandcamp.com/album/vivekd
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 577145801
+  source: https://svepticiceizgore.bandcamp.com/album/vivekd
+  with_links: []
+live: []
+members:
+- name: Vice
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ivan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Igor
+  id: null
+  status: current
+  roles:
+  - bass
+  - electronics
+  years: null
+  also: []
+- name: Hrvoje
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Sve+Pti%C4%8Dice+Izgore
+- label: Bandcamp
+  url: https://svepticiceizgore.bandcamp.com

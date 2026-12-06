@@ -1,0 +1,62 @@
+name: Stepa
+slug: stepa
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Slovenia
+country_code: SI
+city: Novo Mesto
+region: null
+geo:
+  lat: 45.804
+  lon: 15.1689
+formed: 2020
+formed_basis: first_release
+ended: 2020
+status: inactive
+status_basis: source
+periods: null
+description: Short-lived Novo Mesto band whose recordings mix emoviolence, mathcore and grindcore.
+description_source:
+  label: Dekonstrukcija Yugoviolence
+  url: https://dekonstrukcijayugoviolence.blogspot.com/2026/09/10-slovenian-bands-to-look-into.html
+photo:
+  url: https://f4.bcbits.com/img/0022946974_10.jpg
+  width: 721
+  height: 405
+  page: https://stepacore.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://stepacore.bandcamp.com
+releases:
+- title: Stepa
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1956429894_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://stepacore.bandcamp.com/album/stepa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2100918707
+  source: https://stepacore.bandcamp.com/album/stepa
+  with_links: []
+live: []
+members:
+- name: Želo
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://stepacore.bandcamp.com

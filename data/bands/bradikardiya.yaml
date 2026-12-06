@@ -1,0 +1,69 @@
+name: брадикардия
+slug: bradikardiya
+aka: []
+genres:
+- emoviolence
+tags:
+- emo
+country: Serbia
+country_code: RS
+city: Vršac
+region: null
+geo:
+  lat: 45.1167
+  lon: 21.3036
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: брадикардия (2024)'
+periods: null
+description: Emoviolence project started by Gavrilo in Vršac. Filip joined for the self-titled EP.
+description_source:
+  label: Dekonstrukcija Yugoviolence
+  url: https://dekonstrukcijayugoviolence.blogspot.com/2026/09/blog-post.html
+photo: null
+links:
+- label: bandcamp
+  url: https://bradikardija.bandcamp.com
+releases:
+- title: брадикардия
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0137210222_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bradikardija.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1265492652
+  source: https://bradikardija.bandcamp.com/album/-
+  with_links: []
+live: []
+members:
+- name: Gavrilo
+  id: null
+  roles:
+  - guitar
+  - vocals
+  status: unknown
+  years: null
+  also: []
+- name: Filip
+  id: null
+  roles:
+  - drums
+  - bass
+  - vocals
+  status: unknown
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://bradikardija.bandcamp.com

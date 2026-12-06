@@ -143,7 +143,7 @@ members:
   - name: Trainwreck
     slug: trainwreck
   - name: I Not Dance
-    slug: null
+    slug: i-not-dance
   - name: Glasses
     slug: null
   - name: Six Year Plan
@@ -167,6 +167,10 @@ members:
 connected:
 - name: Trainwreck
   slug: trainwreck
+  via:
+  - Benjamin Krasemann
+- name: I Not Dance
+  slug: i-not-dance
   via:
   - Benjamin Krasemann
 sources:

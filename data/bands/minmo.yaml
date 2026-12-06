@@ -1,0 +1,68 @@
+name: .minmo
+slug: minmo
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Serbia
+country_code: RS
+city: Belgrade
+region: null
+geo:
+  lat: 44.804
+  lon: 20.4651
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: demo (2022)'
+periods: null
+description: Belgrade emoviolence project that began in 2022 and released two demos.
+description_source:
+  label: Dekonstrukcija Yugoviolence
+  url: https://dekonstrukcijayugoviolence.blogspot.com/2023/07/minmo.html
+photo: null
+links:
+- label: bandcamp
+  url: https://minmo.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2022
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a0062706645_10.jpg
+  source: https://minmo.bandcamp.com/album/demo
+  listen:
+    url: https://minmo.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3302674244
+- title: demo 2
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2189894523_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://minmo.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1174207163
+  source: https://minmo.bandcamp.com/album/demo-2
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/12806846-minmo
+- label: Bandcamp
+  url: https://minmo.bandcamp.com
