@@ -14,10 +14,14 @@ geo:
   lon: 9.7471
 formed: 2005
 formed_basis: source
-ended: 2019
-status: inactive
+ended: null
+status: active
 status_basis: source
-periods: null
+periods:
+- - 2005
+  - 2019
+- - null
+  - null
 description: Screamo trio from Bregenz, Austria, formed in 2005 by brothers Manuel and Bernhard Duengler. Their music also drew on post-hardcore and post-rock.
 description_source:
   label: Open Mind / Saturated Brain

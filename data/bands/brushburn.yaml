@@ -13,8 +13,8 @@ region: Pennsylvania
 geo:
   lat: 40.5173
   lon: -75.7774
-formed: 2026
-formed_basis: first_release
+formed: 2024
+formed_basis: source
 ended: null
 status: active
 status_basis: source
@@ -80,11 +80,11 @@ members:
   - vocals
   years: null
   also:
-  - name: Dead... On Arrival
-    slug: dead-on-arrival
   - name: Flip The Switch
     slug: null
   - name: Joystick Fury
+    slug: null
+  - name: On The Ground
     slug: null
 - name: Eli Schlappich
   id: discogs:14232622
@@ -96,6 +96,8 @@ members:
   - name: Joystick Fury
     slug: null
   - name: Lady Bird
+    slug: null
+  - name: On The Ground
     slug: null
 - name: June Conrad
   id: discogs:15301812
@@ -119,11 +121,7 @@ members:
     slug: null
   - name: Rotting Fruit
     slug: null
-connected:
-- name: Dead... On Arrival
-  slug: dead-on-arrival
-  via:
-  - Nathan Gammons
+connected: []
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/brushburn
