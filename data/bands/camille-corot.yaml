@@ -93,6 +93,10 @@ connected:
   via:
   - Levi
   - Beni
+- name: tű
+  slug: tu
+  via:
+  - Levi
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Camille+Corot

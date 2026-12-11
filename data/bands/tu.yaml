@@ -1,0 +1,75 @@
+name: tű
+slug: tu
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Hungary
+country_code: HU
+city: Budapest
+region: null
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Tű play screamo with a post-hardcore edge.
+description_source:
+  label: Kronos Mortus
+  url: https://kronosmortus.com/koncert/nature-morte-tu-shum/
+photo: null
+links:
+- label: bandcamp
+  url: https://tulevelek.bandcamp.com
+releases:
+- title: "\U0001D68A \U0001D69C\U0001D6A3\U0001D68Á\U0001D695\U0001D68A\U0001D694\U0001D68A\U0001D69D \U0001D69C\U0001D6A3\U0001D698̈\U0001D69F\U0001D692\U0001D694 \U0001D68A \U0001D699\U0001D68Á\U0001D69B\U0001D694\U0001D68Á\U0001D694"
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4180442248_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tulevelek.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1919409201
+  source: https://tulevelek.bandcamp.com/album/-
+live: []
+members:
+- name: Levi
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: camille corot
+    slug: camille-corot
+  - name: buffout
+    slug: buffout
+- name: Marci
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: buffout
+  slug: buffout
+  via:
+  - Levi
+- name: camille corot
+  slug: camille-corot
+  via:
+  - Levi
+sources:
+- label: Bandcamp
+  url: https://tulevelek.bandcamp.com

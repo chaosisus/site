@@ -71,7 +71,7 @@ members:
   - name: camille corot
     slug: camille-corot
   - name: Tű
-    slug: null
+    slug: tu
 - name: Beni
   id: null
   status: current
@@ -93,6 +93,10 @@ connected:
   slug: cpt-pirx
   via:
   - Beni
+- name: tű
+  slug: tu
+  via:
+  - Levi
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Buffout
