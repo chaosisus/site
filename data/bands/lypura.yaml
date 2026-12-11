@@ -122,7 +122,9 @@ members:
   - bass
   - vocals
   years: null
-  also: []
+  also:
+  - name: Juvenalis
+    slug: juvenalis
 - name: David Bastong
   id: discogs:15832919
   status: current
@@ -133,11 +135,18 @@ members:
   also:
   - name: Meißel
     slug: meissel
+  - name: Juvenalis
+    slug: juvenalis
 connected:
 - name: Meißel
   slug: meissel
   via:
   - Daniel Baumgartner
+  - David Bastong
+- name: Juvenalis
+  slug: juvenalis
+  via:
+  - Sebastian Wiemer
   - David Bastong
 sources:
 - label: Last.fm

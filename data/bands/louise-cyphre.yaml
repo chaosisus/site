@@ -229,7 +229,7 @@ members:
   - name: Disco Inferno
     slug: null
   - name: Killed By Malaise
-    slug: null
+    slug: killed-by-malaise
   - name: Amygdal
     slug: null
   - name: Refuse The Statement
@@ -299,6 +299,10 @@ connected:
   slug: tristan-tzara
   via:
   - Sven Haertig
+- name: Killed by Malaise
+  slug: killed-by-malaise
+  via:
+  - Benjamin Riedl
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/424f741f-c939-4cd7-b29b-9628a57681dd

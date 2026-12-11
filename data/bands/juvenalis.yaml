@@ -1,0 +1,129 @@
+name: Juvenalis
+slug: juvenalis
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Karlsruhe
+region: null
+geo: null
+formed: 2010
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Juvenalis mixed post-hardcore with post-rock, German-language vocals and electronic soundscapes. The Karlsruhe band included former members of Storm the Shore.
+description_source:
+  label: Ox Fanzine
+  url: https://juvenalis.bandcamp.com/album/schattenspiel
+photo:
+  url: https://f4.bcbits.com/img/0000070099_10.jpg
+  width: 1200
+  height: 413
+  page: https://juvenalis.bandcamp.com/album/schattenspiel
+  credit: null
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://juvenalis.bandcamp.com
+releases:
+- title: Schattenspiel
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3171042878_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://juvenalis.bandcamp.com/album/schattenspiel
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2276552961
+  source: https://juvenalis.bandcamp.com/album/schattenspiel
+- title: Stadtgespräche
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1892319765_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://juvenalis.bandcamp.com/album/stadtgespr-che-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2381090270
+  source: https://juvenalis.bandcamp.com/album/stadtgespr-che-ep
+live: []
+members:
+- name: Marco
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sebastian Wiemer
+  id: discogs:15832916
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Lypurá
+    slug: lypura
+- name: Michi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jan
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Chris
+  id: null
+  status: current
+  roles:
+  - electronics
+  years: null
+  also: []
+- name: David Bastong
+  id: discogs:15832919
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Lypurá
+    slug: lypura
+  - name: Meißel
+    slug: meissel
+connected:
+- name: Lypurá
+  slug: lypura
+  via:
+  - Sebastian Wiemer
+  - David Bastong
+- name: Meißel
+  slug: meissel
+  via:
+  - David Bastong
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/17349454-Juvenalis
+- label: Bandcamp
+  url: https://juvenalis.bandcamp.com

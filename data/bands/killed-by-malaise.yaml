@@ -1,0 +1,139 @@
+name: Killed by Malaise
+slug: killed-by-malaise
+aka:
+- Killed By Malaise
+genres:
+- emo
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Saarbrücken
+region: Saarland
+geo: null
+formed: 2001
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2003
+description: Killed By Malaise were a screamo band from Saarbrücken, active from 2001 to 2003. Their songs mixed melodic guitar passages and clean singing with bursts of screamed hardcore.
+description_source:
+  label: OPENmind/SATURATEDbrain
+  url: https://openmindsaturatedbrain.blogspot.com/2015/08/killed-by-malaise.html
+photo:
+  url: https://i.discogs.com/EXssPfs8e8GBfFR_p7S6lQ4ZEJFRSGtv9JTIH9mGwXg/rs:fit/g:sm/q:90/h:240/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY2OTAz/NC0xNTgxODY4MDA3/LTEyMzQuZ2lm.jpeg
+  width: 320
+  height: 240
+  page: https://www.discogs.com/artist/669034-Killed-By-Malaise
+  credit: null
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/669034-Killed-By-Malaise
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Danse Macabre
+  cover:
+    url: https://i.discogs.com/Jhsyvi1mMn-Q7vvfz0px0PLocJq8V2Wm6tTDV1YA21k/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzI2/NzUtMTQxNjMyNDM5/Ny0xMTY1LmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=5gWpPKs2BmE
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5gWpPKs2BmE
+    tracks:
+    - title: Danse Macabre – Le Zero et L'Infini
+      start: 0
+    - title: Danse Macabre – Sekunden Rhetorik
+      start: 117
+    - title: Danse Macabre – My insurrection drama
+      start: 184
+    - title: Killed By Malaise – Endzeit Erwachen
+      start: 260
+  source: https://www.discogs.com/master/426708-Danse-Macabre-9-Killed-By-Malaise-Danse-Macabre-Killed-By-Malaise
+  with_links:
+  - name: Danse Macabre
+    slug: danse-macabre
+- title: 20.01-03
+  type: comp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/CHtUJ7cyTgNDks1vP131zn-dYuJ6CH0vMhbFgbnLhJM/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMzUw/My0xMjkyNDE3Mjc1/LmpwZWc.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/watch?v=CuMnx6GeHpI
+    platform: youtube
+    embed:
+      type: youtube
+      video: CuMnx6GeHpI
+    tracks:
+    - title: Stop Pushing The Repeat Button
+      start: 0
+    - title: Bestandsaufnahme
+      start: 244
+    - title: Eigenleben
+      start: 380
+    - title: Der Schatten
+      start: 670
+    - title: Irrgarten
+      start: 940
+    - title: All My Passion
+      start: 1149
+    - title: One Day Hero
+      start: 1416
+    - title: Endzeit Erwachen
+      start: 1678
+    - title: Vier
+      start: 2015
+    - title: Save & Blame
+      start: 2174
+  source: https://www.discogs.com/release/833503
+live: []
+members:
+- name: Benjamin Riedl
+  id: discogs:1060118
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Louise Cyphre
+    slug: louise-cyphre
+- name: Timo Schilb
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Epilogue
+    slug: null
+- name: Michael
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Matthias
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Louise Cyphre
+  slug: louise-cyphre
+  via:
+  - Benjamin Riedl
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/669034-Killed-By-Malaise

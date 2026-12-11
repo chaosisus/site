@@ -137,11 +137,17 @@ members:
   also:
   - name: Lypurá
     slug: lypura
+  - name: Juvenalis
+    slug: juvenalis
 connected:
 - name: Lypurá
   slug: lypura
   via:
   - Daniel Baumgartner
+  - David Bastong
+- name: Juvenalis
+  slug: juvenalis
+  via:
   - David Bastong
 sources:
 - label: Last.fm
