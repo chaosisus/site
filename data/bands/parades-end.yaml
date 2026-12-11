@@ -61,10 +61,18 @@ releases:
       type: youtube
       video: Bh2muwvWg_s
     tracks:
+    - title: By Frost Come Fire
+      start: 0
+      side: A
+    - title: Vanishing Like The Fear In Our Eyes
+      start: 196
+      side: A
     - title: Age Old Story
       start: 385
+      side: B
     - title: Death Of The Fittest
       start: 575
+      side: B
   source: https://www.youtube.com/watch?v=Bh2muwvWg_s
   with_links:
   - name: Sky falls down

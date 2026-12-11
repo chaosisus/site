@@ -322,12 +322,36 @@ releases:
       type: youtube
       video: xjKv9X3tMRY
     tracks:
+    - title: The Fall
+      start: 0
+      side: A
+    - title: Tracing
+      start: 213
+      side: A
+    - title: Momentary Loss Of Breath
+      start: 327
+      side: A
+    - title: Define Silence
+      start: 532
+      side: B
+    - title: Carpet Of Gold/Carpet Of Bombs
+      start: 680
+      side: B
+    - title: Our Histories Have Burned Holes In Your Flag
+      start: 903
+      side: B
     - title: A Far-Off Reason
       start: 997
+      side: C
     - title: Signal
       start: 1361
+      side: C
     - title: An Adventure Of Silence And Purpose
       start: 1497
+      side: C
+    - title: Untitled
+      start: 1865
+      side: D
   source: https://musicbrainz.org/release-group/80849210-8af9-36cb-8729-3855ccb06f35
   with_links:
   - name: Yaphet Kotto

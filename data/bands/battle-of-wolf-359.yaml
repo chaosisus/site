@@ -156,12 +156,30 @@ releases:
       type: youtube
       video: pfT2WyOxaPg
     tracks:
+    - title: Schein und Lüge
+      start: 0
+      side: A
+    - title: Momentaufnahme
+      start: 60
+      side: A
+    - title: In Der Stille
+      start: 111
+      side: A
+    - title: Traumtänzer
+      start: 204
+      side: A
+    - title: xx
+      start: 275
+      side: A
     - title: Rimba
       start: 403
+      side: B
     - title: Born Into Fire
       start: 536
+      side: B
     - title: Union
       start: 764
+      side: B
   source: https://www.discogs.com/master/1191454-Resurrectionists-Battle-Of-Wolf-359-Resurrectionists-Battle-Of-Wolf-359
   with_links:
   - name: Resurrectionists

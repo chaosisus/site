@@ -194,16 +194,33 @@ releases:
       type: youtube
       video: Xk6OkyKpO5I
     tracks:
+    - title: Verloren Bij Aanvang
+      start: 0
+      side: A
+    - title: God Zij Geprezen
+      start: 191
+      side: A
+    - title: Overwegingen
+      start: 268
+      side: A
+    - title: Nooit Te Stoppen
+      start: 359
+      side: A
     - title: Laut, Langsam
       start: 544
+      side: B
     - title: Rendezvous With Tommy Gun
       start: 654
+      side: B
     - title: 1000 Und Eine Nacht Der Lebenden Toten
       start: 736
+      side: B
     - title: Poor Little Boy Stuffed In Drag
       start: 840
+      side: B
     - title: The Negative Energy Spectrum
       start: 892
+      side: B
   source: https://musicbrainz.org/release-group/bf34235f-7ee3-4903-80cb-a1aa1630f42c
   with_links:
   - name: Shikari

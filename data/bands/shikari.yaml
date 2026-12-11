@@ -140,12 +140,39 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://shikari-nl.bandcamp.com/album/shikari-louise-cyphre-split-9
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=Xk6OkyKpO5I
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 405140269
-      track: 2520023767
+      type: youtube
+      video: Xk6OkyKpO5I
+    tracks:
+    - title: Verloren Bij Aanvang
+      start: 0
+      side: A
+    - title: God Zij Geprezen
+      start: 191
+      side: A
+    - title: Overwegingen
+      start: 268
+      side: A
+    - title: Nooit Te Stoppen
+      start: 359
+      side: A
+    - title: Laut, Langsam
+      start: 544
+      side: B
+    - title: Rendezvous With Tommy Gun
+      start: 654
+      side: B
+    - title: 1000 Und Eine Nacht Der Lebenden Toten
+      start: 736
+      side: B
+    - title: Poor Little Boy Stuffed In Drag
+      start: 840
+      side: B
+    - title: The Negative Energy Spectrum
+      start: 892
+      side: B
   source: https://shikari-nl.bandcamp.com/album/shikari-louise-cyphre-split-9
   with_links:
   - name: Louise Cyphre
