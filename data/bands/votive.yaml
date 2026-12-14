@@ -130,7 +130,7 @@ members:
   years: null
   also:
   - name: Portrayal of Guilt
-    slug: portrayal-of-guilt
+    slug: null
   - name: Statuette
     slug: statuette
   - name: Lyed
@@ -167,10 +167,6 @@ connected:
   slug: gas-up-yr-hearse
   via:
   - Kyle Rotta
-- name: Portrayal of Guilt
-  slug: portrayal-of-guilt
-  via:
-  - Blake Given
 - name: Respire
   slug: respire
   via:

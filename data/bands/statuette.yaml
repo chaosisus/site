@@ -97,7 +97,7 @@ members:
   years: null
   also:
   - name: Portrayal of Guilt
-    slug: portrayal-of-guilt
+    slug: null
   - name: Votive
     slug: votive
 - name: Elliot Gonzalez
@@ -137,10 +137,6 @@ members:
   years: null
   also: []
 connected:
-- name: Portrayal of Guilt
-  slug: portrayal-of-guilt
-  via:
-  - Blake Given
 - name: Votive
   slug: votive
   via:
