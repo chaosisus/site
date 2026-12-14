@@ -1,0 +1,64 @@
+name: hank azaria
+slug: hank-azaria
+aka: []
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: null
+region: Nova Scotia
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Noise screamo from Nova Scotia.
+description_source:
+  label: Bandcamp
+  url: https://hank902azaria.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://hank902azaria.bandcamp.com
+releases:
+- title: Hank Azaria
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0858964175_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hank902azaria.bandcamp.com/album/hank-azaria
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 122342213
+  source: https://hank902azaria.bandcamp.com/album/hank-azaria
+live: []
+members:
+- name: Maury
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Azul
+  id: null
+  status: current
+  roles:
+  - drums
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://hank902azaria.bandcamp.com
