@@ -44,6 +44,15 @@ releases:
     embed:
       type: youtube
       video: SXfo8S7tbsY
+    tracks:
+    - title: Sphere
+      start: 0
+    - title: Drought
+      start: 136
+    - title: Love
+      start: 346
+    - title: Dreamer
+      start: 440
   source: https://www.youtube.com/watch?v=SXfo8S7tbsY
 - title: Split
   type: split
@@ -61,16 +70,16 @@ releases:
       type: youtube
       video: Bh2muwvWg_s
     tracks:
-    - title: By Frost Come Fire
+    - title: Sky falls down - By Frost Come Fire
       start: 0
       side: A
-    - title: Vanishing Like The Fear In Our Eyes
+    - title: Sky falls down - Vanishing Like The Fear In Our Eyes
       start: 196
       side: A
-    - title: Age Old Story
+    - title: Parades End - Age Old Story
       start: 385
       side: B
-    - title: Death Of The Fittest
+    - title: Parades End - Death Of The Fittest
       start: 575
       side: B
   source: https://www.youtube.com/watch?v=Bh2muwvWg_s

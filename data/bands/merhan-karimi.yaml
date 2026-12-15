@@ -49,6 +49,13 @@ releases:
     embed:
       type: youtube
       video: hhCb6mQP7jA
+    tracks:
+    - title: Intro
+      start: 0
+    - title: Desistir
+      start: 255
+    - title: Bajo La Luz De La Hipótesis
+      start: 522
   source: https://www.discogs.com/release/34705974-Merhan-Karimi-Mini-CD
   with_links: []
 - title: Coda

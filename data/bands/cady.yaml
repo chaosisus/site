@@ -78,12 +78,34 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://cadyheron.bandcamp.com/album/cady-majorel-coma-regalia-agak-split-10
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=0ikYbPOiK7g
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 4279484018
-      track: 4132765609
+      type: youtube
+      video: 0ikYbPOiK7g
+    tracks:
+    - title: CADY - Diamond Dust
+      start: 0
+    - title: CADY - Beyond Being Seen
+      start: 131
+    - title: Majorel - Negation
+      start: 298
+    - title: Majorel - Surrounded By Heartbeats
+      start: 434
+    - title: Majorel - Behind Glass
+      start: 565
+    - title: Agak - 焦燥
+      start: 697
+    - title: Agak - 衝動
+      start: 808
+    - title: Agak - 選択
+      start: 895
+    - title: Coma Regalia - Avalon
+      start: 1093
+    - title: Coma Regalia - Edara
+      start: 1157
+    - title: Coma Regalia - Pangea
+      start: 1326
   source: https://cadyheron.bandcamp.com/album/cady-majorel-coma-regalia-agak-split-10
   with_links:
   - name: MAJOREL

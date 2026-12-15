@@ -117,6 +117,15 @@ releases:
     embed:
       type: youtube
       video: QK6nCwBMoQA
+    tracks:
+    - title: Pg.99 - A Noise Piece / Mary Get Your Knife
+      start: 0
+    - title: Pg.99 - The Longer Now
+      start: 113
+    - title: Reactor No. 7 - Secret Of The Woods
+      start: 304
+    - title: Reactor No. 7 - Openings
+      start: 504
   source: https://musicbrainz.org/release-group/b4c90aca-a858-3bdb-a017-aea2be338cf3
   with_links:
   - name: Reactor No. 7
@@ -217,11 +226,22 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=fax5k67OQQA
+    url: https://www.youtube.com/watch?v=tDG6yQKcb6s
     platform: youtube
     embed:
       type: youtube
-      video: fax5k67OQQA
+      video: tDG6yQKcb6s
+    tracks:
+    - title: Process Is Dead - Your Life, A Real Page Turner
+      start: 0
+    - title: Process Is Dead - Poison The Cake
+      start: 113
+    - title: Pg.99 - The Sobering Moment Of One Single Violin
+      start: 281
+    - title: Pg.99 - You And Your Lumbering Body Of Death
+      start: 439
+    - title: Pg.99 - Goin' South
+      start: 480
   source: https://musicbrainz.org/release-group/19a7a0e7-9f26-3f60-af6a-154a2edb8ea5
   with_links:
   - name: Process Is Dead
@@ -296,13 +316,13 @@ releases:
       type: youtube
       video: 2cPIUxoWCRs
     tracks:
-    - title: circle takes the square – patchwork neurology
+    - title: circle takes the square - patchwork neurology
       start: 0
-    - title: circle takes the square – we're sustained by the corpse of a fallen constellation
+    - title: circle takes the square - we're sustained by the corpse of a fallen constellation
       start: 196
-    - title: pg.99 – goodbye face
+    - title: pg.99 - goodbye face
       start: 364
-    - title: pg.99 – calm song
+    - title: pg.99 - calm song
       start: 616
   source: https://musicbrainz.org/release-group/d348f54f-7273-3658-b414-990282e4168c
   with_links:

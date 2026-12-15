@@ -121,7 +121,6 @@ releases:
   year: 2019
   with:
   - Piet Onthel
-  - Karloff
   cover:
     url: https://f4.bcbits.com/img/a0183416057_10.jpg
     width: 1200
@@ -137,8 +136,6 @@ releases:
   with_links:
   - name: Piet Onthel
     slug: piet-onthel
-  - name: Karloff
-    slug: karloff
 - title: Split
   type: split
   year: 2019
@@ -199,19 +196,19 @@ releases:
       type: youtube
       video: WnVhNhIDFtE
     tracks:
-    - title: Amitié – Oh, How The Birds Sing
+    - title: Amitié - Oh, How The Birds Sing
       start: 0
-    - title: Amitié – In The Event Of Calamity, We Run And Hide
+    - title: Amitié - In The Event Of Calamity, We Run And Hide
       start: 87
-    - title: Mirin Bide – I
+    - title: Mirin Bide - I
       start: 190
-    - title: Mirin Bide – II
+    - title: Mirin Bide - II
       start: 287
-    - title: Mirin Bide – III
+    - title: Mirin Bide - III
       start: 406
-    - title: Quiet Fear – Serpents
+    - title: Quiet Fear - Serpents
       start: 464
-    - title: Quiet Fear – Mil quinientos
+    - title: Quiet Fear - Mil quinientos
       start: 629
   source: https://amitiemo.bandcamp.com/album/split-w-mirin-bide-and-quiet-fear
   with_links:
@@ -246,11 +243,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=9fwlT5uU8m8
-    platform: youtube
+    url: https://amitiemo.bandcamp.com/track/stress-dreams-ft-pierce-jordan-of-soul-glo
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 9fwlT5uU8m8
+      type: bandcamp
+      track: 1747168403
   source: https://musicbrainz.org/release-group/d6c806ba-716b-4a31-aea4-a012a9d77286
   with_links:
   - name: Pierce Jordan

@@ -45,6 +45,13 @@ releases:
     embed:
       type: youtube
       video: myf7hW3_gX8
+    tracks:
+    - title: Grace Period
+      start: 0
+    - title: Jerm's Bookbag
+      start: 213
+    - title: Goat
+      start: 332
   source: https://www.youtube.com/watch?v=myf7hW3_gX8
   with_links: []
 live: []

@@ -60,12 +60,34 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://agak.bandcamp.com/album/desolate-hands-move-the-hour-4-way-split
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=0ikYbPOiK7g
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 2185554359
-      track: 3441342303
+      type: youtube
+      video: 0ikYbPOiK7g
+    tracks:
+    - title: CADY - Diamond Dust
+      start: 0
+    - title: CADY - Beyond Being Seen
+      start: 131
+    - title: Majorel - Negation
+      start: 298
+    - title: Majorel - Surrounded By Heartbeats
+      start: 434
+    - title: Majorel - Behind Glass
+      start: 565
+    - title: Agak - 焦燥
+      start: 697
+    - title: Agak - 衝動
+      start: 808
+    - title: Agak - 選択
+      start: 895
+    - title: Coma Regalia - Avalon
+      start: 1093
+    - title: Coma Regalia - Edara
+      start: 1157
+    - title: Coma Regalia - Pangea
+      start: 1326
   source: https://agak.bandcamp.com/album/desolate-hands-move-the-hour-4-way-split
   with_links:
   - name: CADY

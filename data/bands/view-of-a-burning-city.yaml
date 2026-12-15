@@ -47,6 +47,31 @@ releases:
     embed:
       type: youtube
       video: X_Tl9IZ3Kkg
+    tracks:
+    - title: Track 1
+      start: 0
+    - title: Track 2
+      start: 115
+    - title: Track 3
+      start: 449
+    - title: Track 4
+      start: 698
+    - title: Track 5
+      start: 926
+    - title: Track 6
+      start: 960
+    - title: Track 7
+      start: 1253
+    - title: Track 8
+      start: 1273
+    - title: Track 9
+      start: 1529
+    - title: Track 10
+      start: 1560
+    - title: Track 11
+      start: 1775
+    - title: Track 12
+      start: 2150
   source: https://www.youtube.com/watch?v=X_Tl9IZ3Kkg
   with_links: []
 live:

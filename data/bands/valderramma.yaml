@@ -49,6 +49,19 @@ releases:
     embed:
       type: youtube
       video: KtRw0xxS0gE
+    tracks:
+    - title: Intro
+      start: 0
+    - title: Déjala al aire
+      start: 137
+    - title: Métrica
+      start: 243
+    - title: Estreno de 1999
+      start: 334
+    - title: Amputar
+      start: 381
+    - title: Simba
+      start: 510
   source: https://valderramma.bandcamp.com/album/cinco-canciones
   with_links: []
 - title: Hombres con Corazón de Mujer

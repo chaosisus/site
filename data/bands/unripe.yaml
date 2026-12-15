@@ -47,6 +47,11 @@ releases:
     embed:
       type: youtube
       video: Y1zmyzU0q8k
+    tracks:
+    - title: A Faint Sound of Her Feelings
+      start: 0
+    - title: Resound Room
+      start: 440
   source: https://www.youtube.com/watch?v=Y1zmyzU0q8k
 - title: absolute dual resistance
   type: split
@@ -63,6 +68,17 @@ releases:
     embed:
       type: youtube
       video: QJPS3ZOJQyA
+    tracks:
+    - title: The Cops Are Inside Us - Parade Of Machine
+      start: 0
+    - title: The Cops Are Inside Us - Discribe a Arc
+      start: 319
+    - title: The Cops Are Inside Us - Collage
+      start: 524
+    - title: Unripe - Line-Scene “Sight”
+      start: 783
+    - title: Unripe - Line-Scene “Blind”
+      start: 1372
   source: https://www.youtube.com/watch?v=QJPS3ZOJQyA
   with_links:
   - name: The Cops Are Inside Us

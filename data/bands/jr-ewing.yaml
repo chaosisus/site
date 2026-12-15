@@ -49,6 +49,15 @@ releases:
     embed:
       type: youtube
       video: c9QkuwUWyHE
+    tracks:
+    - title: Part Time Forever
+      start: 0
+    - title: Monument
+      start: 78
+    - title: Hate Me Tender
+      start: 231
+    - title: See Me Through
+      start: 478
   source: https://musicbrainz.org/release-group/52290132-535e-4bd7-9314-32d26ef76eff
   with_links: []
 - title: Never Fails
@@ -91,6 +100,11 @@ releases:
     embed:
       type: youtube
       video: TSmKxTGfcRo
+    tracks:
+    - title: JR Ewing - Clockwork Notes
+      start: 0
+    - title: Break - Number One
+      start: 352
   source: https://musicbrainz.org/release-group/f4ea6d4f-1122-4c5b-bcc3-eb75b926108c
   with_links:
   - name: Break
@@ -240,6 +254,15 @@ releases:
     embed:
       type: youtube
       video: oO2Y-2yygbs
+    tracks:
+    - title: This Machine Kills - Take Back the Night
+      start: 0
+    - title: This Machine Kills - Booby Traps
+      start: 192
+    - title: JR Ewing - Panic
+      start: 302
+    - title: JR Ewing - Holiday Narcotic
+      start: 455
   source: https://musicbrainz.org/release-group/4569bafb-d43b-3613-b625-0beed812c63f
   with_links:
   - name: This Machine Kills

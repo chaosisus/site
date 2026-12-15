@@ -49,6 +49,11 @@ releases:
     embed:
       type: youtube
       video: e9RDqzln1xE
+    tracks:
+    - title: Shit, I Better Listen To Emo
+      start: 0
+    - title: Pay No Attention to the Man Behind the Curtain
+      start: 70
   source: https://www.youtube.com/watch?v=e9RDqzln1xE
   with_links: []
 - title: Business Card Cdr Demo
@@ -65,6 +70,11 @@ releases:
     embed:
       type: youtube
       video: e9RDqzln1xE
+    tracks:
+    - title: Shit, I Better Listen To Emo
+      start: 0
+    - title: Pay No Attention to the Man Behind the Curtain
+      start: 70
   source: https://www.discogs.com/release/14429727-Occams-Razor-4-Business-Card-Cdr-Demo
   with_links: []
 - title: Split
@@ -82,6 +92,13 @@ releases:
     embed:
       type: youtube
       video: Zj5wmgqtCDo
+    tracks:
+    - title: Lachance - The Ballad Of Wailin' Willy
+      start: 0
+    - title: Occam's Razor - Pay No Attention To The Man Behind The Curtain
+      start: 393
+    - title: Occam's Razor - Stopwatch
+      start: 525
   source: https://www.discogs.com/master/802131-Lachance-Occams-Razor-4-Lachance-Occams-Razor
   with_links:
   - name: Lachance
@@ -95,11 +112,22 @@ releases:
     width: 500
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=otW8CycHGNI
+    url: https://www.youtube.com/watch?v=o6jtPH2Kt6c
     platform: youtube
     embed:
       type: youtube
-      video: otW8CycHGNI
+      video: o6jtPH2Kt6c
+    tracks:
+    - title: Prerequisite
+      start: 0
+    - title: Vol.001
+      start: 135
+    - title: Cloaks
+      start: 198
+    - title: Day Dreamer
+      start: 359
+    - title: Untitled
+      start: 621
   source: https://www.discogs.com/master/419311-Occams-Razor-4-Letters-From-The-Slave-Auction
   with_links: []
 - title: Split
@@ -117,6 +145,21 @@ releases:
     embed:
       type: youtube
       video: EUH2icVoPc0
+    tracks:
+    - title: Occam's Razor - Untitled
+      start: 0
+    - title: Occam's Razor - Fat Of The Land
+      start: 147
+    - title: They Found My Naked Corpse Face Down In The Snow - I'm A Fufufufufucking Lililililililibrarian! (You Should Never Hurt The Feelings Of A Brutal Killer)
+      start: 276
+    - title: They Found My Naked Corpse Face Down In The Snow - Jawbreaker Jo-Jo-Jackson, The Central Avenue Sledgehammer
+      start: 314
+    - title: 'They Found My Naked Corpse Face Down In The Snow - 10:59 P.M.: Nutra Sweet Weapons Of Mass Destruction'
+      start: 368
+    - title: They Found My Naked Corpse Face Down In The Snow - Meteor (5 Or 6 Pounds Of Vanity Fat)
+      start: 432
+    - title: They Found My Naked Corpse Face Down In The Snow - My Boyfriend Says He Has A Disease Called "Blue Balls" And He'll Die If I Won't Have Sex With Him
+      start: 512
   source: https://www.discogs.com/master/802150-Occams-Razor-4-They-Found-My-Naked-Corpse-Face-Down-In-The-Snow-Occams-Razor-They-Found-My-Naked-Cor
   with_links:
   - name: They Found My Naked Corpse Face Down In The Snow

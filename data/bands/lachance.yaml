@@ -47,6 +47,13 @@ releases:
     embed:
       type: youtube
       video: Zj5wmgqtCDo
+    tracks:
+    - title: Lachance - The Ballad Of Wailin' Willy
+      start: 0
+    - title: Occam's Razor - Pay No Attention To The Man Behind The Curtain
+      start: 393
+    - title: Occam's Razor - Stopwatch
+      start: 525
   source: https://www.youtube.com/watch?v=Zj5wmgqtCDo
   with_links:
   - name: Occam's Razor

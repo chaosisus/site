@@ -44,11 +44,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=hn06G1aaJgE
-    platform: youtube
+    url: https://meanstoanend.bandcamp.com/album/winter-demo-2011
+    platform: bandcamp
     embed:
-      type: youtube
-      video: hn06G1aaJgE
+      type: bandcamp
+      album: 3728510738
   source: https://meanstoanend.bandcamp.com/album/winter-demo-2011
 - title: '...and all the colors have faded to gray'
   type: lp

@@ -82,13 +82,13 @@ releases:
       type: youtube
       video: efLgUinFWvc
     tracks:
-    - title: The Pine – Rainclouds
+    - title: The Pine - Rainclouds
       start: 0
       side: A
-    - title: The Pine – Down Below
+    - title: The Pine - Down Below
       start: 162
       side: A
-    - title: B The Saddest Landscape – Weighing Out The Desirables
+    - title: The Saddest Landscape - Weighing Out The Desirables
       start: 310
   source: https://musicbrainz.org/release-group/419ab031-5644-44ce-8edc-d412f311e201
   with_links:
@@ -196,9 +196,9 @@ releases:
       type: youtube
       playlist: OLAK5uy_mFDMTZfHSnJwgbpqYt7KJAO1CeYZNeCEo
     tracks:
-    - title: August, 1980
+    - title: Trophy Scars - August, 1980
       seconds: 339
-    - title: So Lightly Thrown
+    - title: The Saddest Landscape - So Lightly Thrown
       seconds: 282
   source: https://musicbrainz.org/release-group/8a8068dc-6b6f-497e-a87a-dfc9209485c3
   with_links:
@@ -224,31 +224,31 @@ releases:
       type: youtube
       playlist: OLAK5uy_nICjzig6fkpOAUlwY8E-DYKpXMb7OfnnM
     tracks:
-    - title: In a Deep Hole with Clay and Remorse
+    - title: Suis La Lune - In a Deep Hole with Clay and Remorse
       seconds: 218
-    - title: Postlude to 5 Years of Hurting
+    - title: Suis La Lune - Postlude to 5 Years of Hurting
       seconds: 261
-    - title: The Actress and the Funeral
+    - title: The Saddest Landscape - The Actress and the Funeral
       seconds: 109
-    - title: The Temptation That Is You (Forgiveness Version)
+    - title: The Saddest Landscape - The Temptation That Is You (Forgiveness Version)
       seconds: 451
-    - title: Always Giving Parties to Cover the Silence
+    - title: Captain, Your Ship Is Sinking - Always Giving Parties to Cover the Silence
       seconds: 380
-    - title: Apa Yangtinggal Hanyalah Kiasan
+    - title: Kias Fansuri - Apa Yangtinggal Hanyalah Kiasan
       seconds: 78
-    - title: Kabus Ribut Datang Menjemput
+    - title: Kias Fansuri - Kabus Ribut Datang Menjemput
       seconds: 149
-    - title: Satira Politik Dunia
+    - title: Kias Fansuri - Satira Politik Dunia
       seconds: 226
-    - title: Hati Plastik, Nafsu Serakah
+    - title: Kias Fansuri - Hati Plastik, Nafsu Serakah
       seconds: 320
-    - title: Qu’ils crèvent enfin …
+    - title: Isaïah - Qu’ils crèvent enfin …
       seconds: 199
-    - title: … Et nous laissent décider
+    - title: Isaïah - … Et nous laissent décider
       seconds: 151
-    - title: Missing a Warm Light
+    - title: Adorno - Missing a Warm Light
       seconds: 154
-    - title: Connections
+    - title: Adorno - Connections
       seconds: 192
   source: https://musicbrainz.org/release-group/2cb33d06-de1b-4743-9f82-1325b43fa33d
   with_links:
@@ -278,9 +278,9 @@ releases:
       type: youtube
       playlist: OLAK5uy_kNBEg1ybaSbeFSv5wU-aqIdZNMvNW4bn8
     tracks:
-    - title: Death Becomes Us
+    - title: The Saddest Landscape - Death Becomes Us
       seconds: 202
-    - title: Pianos Become The Teeth - New Normal
+    - title: Pianos Become the Teeth - New Normal
       seconds: 207
   source: https://musicbrainz.org/release-group/71d9046e-2033-432a-a749-4567e10871c8
   with_links:
@@ -301,6 +301,11 @@ releases:
     embed:
       type: youtube
       video: LX3OSKpJFSs
+    tracks:
+    - title: If Footmen Tire You, What Will Horses Do? - Mise-en-scène
+      start: 0
+    - title: The Saddest Landscape - Raisans (Dinosaur Jr. cover)
+      start: 282
   source: https://musicbrainz.org/release-group/731d5d92-1b4c-4677-8841-e98791203771
   with_links:
   - name: If Footmen Tire You, What Will Horses Do?
@@ -459,13 +464,13 @@ releases:
       - 02 - Pet Symmetry - Go Outside_ Stare At The Sun.mp3
       - 03 - The Saddest Landscape - All Grace Intact.mp3
     tracks:
-    - title: Cereal Killer
+    - title: Pet Symmetry - Cereal Killer
       seconds: 64.032
       side: Pet Symmetry
-    - title: 'Go Outside: Stare At The Sun'
+    - title: 'Pet Symmetry - Go Outside: Stare At The Sun'
       seconds: 120.12
       side: Pet Symmetry
-    - title: All Grace Intact
+    - title: The Saddest Landscape - All Grace Intact
       seconds: 311.873
       side: The Saddest Landscape
     source: editor
@@ -500,11 +505,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=T3DgmzA7sqM
-    platform: youtube
+    url: https://thesaddestlandscape.bandcamp.com/track/the-invisible-hurt-lp-version
+    platform: bandcamp
     embed:
-      type: youtube
-      video: T3DgmzA7sqM
+      type: bandcamp
+      track: 866781531
   source: https://musicbrainz.org/release-group/abf1a452-68b7-4f3d-91f9-957b88491d35
   with_links:
   - name: Julien Baker

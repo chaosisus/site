@@ -58,6 +58,15 @@ releases:
     embed:
       type: youtube
       video: Qzp68KYuAxE
+    tracks:
+    - title: Intro
+      start: 0
+    - title: Root Beer & Running Shoes
+      start: 129
+    - title: St. Anthony
+      start: 402
+    - title: Steeplechase
+      start: 740
   source: https://www.discogs.com/master/1376064-Hour-Of-The-Star-Hour-Of-The-Star
 - title: A Tour Of The Planets / As Darkness Fall
   type: split

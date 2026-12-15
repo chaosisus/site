@@ -105,11 +105,11 @@ releases:
     width: 400
     height: 400
   listen:
-    url: https://www.youtube.com/watch?v=OR2US2XJrQg
-    platform: youtube
+    url: https://celesteband.bandcamp.com/album/animale-s-2
+    platform: bandcamp
     embed:
-      type: youtube
-      video: OR2US2XJrQg
+      type: bandcamp
+      album: 324732206
   source: https://www.discogs.com/master/614673-Celeste-4-Animales
   with_links: []
 - title: Infidèle(s)

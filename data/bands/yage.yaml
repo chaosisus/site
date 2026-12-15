@@ -48,6 +48,15 @@ releases:
     embed:
       type: youtube
       video: 3TnOb1zqs7s
+    tracks:
+    - title: '127'
+      start: 0
+    - title: Ist Es Weg
+      start: 191
+    - title: Herz
+      start: 383
+    - title: Need To Be Filled
+      start: 564
   source: https://www.discogs.com/master/743953-Yage-4-Yage
   with_links: []
 - title: 3.-17. October 1984
@@ -101,9 +110,9 @@ releases:
       type: youtube
       video: miKhGQN3jf0
     tracks:
-    - title: Translocaton Experience
+    - title: Engrave - Translocaton Experience
       start: 0
-    - title: Selbstzerfleischung
+    - title: Engrave - Selbstzerfleischung
       start: 123
   source: https://www.discogs.com/master/798604-Yage-4-Engrave-2-Yage-Engrave
   with_links:
@@ -198,11 +207,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=QvUYpVmGrt4
-    platform: youtube
+    url: https://laagoniadevivir.bandcamp.com/album/ladv152-yage-anders-leben-lp-reissue
+    platform: bandcamp
     embed:
-      type: youtube
-      video: QvUYpVmGrt4
+      type: bandcamp
+      album: 2531508561
   source: https://www.discogs.com/master/244368-Yage-4-Anders-Leben
   with_links: []
 live: []

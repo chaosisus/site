@@ -67,6 +67,11 @@ releases:
     embed:
       type: youtube
       video: yPnKHvT6rP0
+    tracks:
+    - title: The Critic - Comprehension
+      start: 0
+    - title: Ten And Two - Hope Is A Dangerous Thing
+      start: 217
   source: https://www.youtube.com/watch?v=yPnKHvT6rP0
   with_links:
   - name: The Critic

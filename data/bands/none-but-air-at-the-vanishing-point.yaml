@@ -69,6 +69,19 @@ releases:
     embed:
       type: youtube
       video: SsHVIvhl4Cc
+    tracks:
+    - title: 終幕
+      start: 0
+    - title: 憧憬 I
+      start: 405
+    - title: 回想
+      start: 537
+    - title: 憧憬 II
+      start: 981
+    - title: 閉鎖
+      start: 1145
+    - title: 六月、雨と相反する
+      start: 1465
   source: https://furtherplatonix.bandcamp.com/album/self-titled
   original: true
   dated: editor

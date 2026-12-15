@@ -43,11 +43,11 @@ releases:
     width: 600
     height: 450
   listen:
-    url: https://www.youtube.com/watch?v=aPHEZBp0jC0
-    platform: youtube
+    url: https://akallabethwolves.bandcamp.com/album/s-t-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: aPHEZBp0jC0
+      type: bandcamp
+      album: 3628107612
   source: https://www.discogs.com/release/8248032-Akallabêth-Demo
 - title: Split
   type: split
@@ -74,25 +74,22 @@ releases:
   with:
   - Healing Powers
   - Trueth
-  - Asthenia
   cover:
     url: https://f4.bcbits.com/img/a2646300942_10.jpg
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=R1ZqBwy_49k
-    platform: youtube
+    url: https://wolftowndiy.bandcamp.com/album/split-12
+    platform: bandcamp
     embed:
-      type: youtube
-      video: R1ZqBwy_49k
+      type: bandcamp
+      album: 1092555616
   source: https://wolftowndiy.bandcamp.com/album/split-12
   with_links:
   - name: Healing Powers
     slug: healing-powers
   - name: Trueth
     slug: trueth
-  - name: Asthenia
-    slug: asthenia
 live: []
 members:
 - name: Rory Butterworth

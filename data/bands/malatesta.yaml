@@ -43,11 +43,11 @@ releases:
     width: 569
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=2FJwJ7h7oMI
-    platform: youtube
+    url: https://malatestapunk.bandcamp.com/album/self-titled
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 2FJwJ7h7oMI
+      type: bandcamp
+      album: 1346133611
   source: https://www.discogs.com/release/15684399-Malatesta-3-Malatesta
   with_links: []
 - title: Unter Tage

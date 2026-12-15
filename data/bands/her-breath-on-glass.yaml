@@ -71,11 +71,24 @@ releases:
     width: 575
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=kMIyYALxf0I
+    url: https://www.youtube.com/watch?v=fxgJcTgVyPI
     platform: youtube
     embed:
       type: youtube
-      video: kMIyYALxf0I
+      video: fxgJcTgVyPI
+    tracks:
+    - title: Dirty Is Pretty
+      start: 0
+    - title: You Have Her Eyes
+      start: 82
+    - title: The Kiss Before The Crash
+      start: 271
+    - title: Scars On Porcelain (Theta)
+      start: 661
+    - title: Take It On The Mouth
+      start: 846
+    - title: A Casket To Call Our Own
+      start: 1067
   source: https://www.discogs.com/release/1694390-Her-Breath-On-Glass-Building-Monuments-To-Survival
   with_links: []
 - title: Split
@@ -118,23 +131,23 @@ releases:
       type: youtube
       video: CEY97c1CXJw
     tracks:
-    - title: Championship – An unexpected parcel
+    - title: Championship - An unexpected parcel
       start: 0
-    - title: Championship – String or twine
+    - title: Championship - String or twine
       start: 113
-    - title: Championship – Protruding wires
+    - title: Championship - Protruding wires
       start: 330
-    - title: Championship – Excessive postage
+    - title: Championship - Excessive postage
       start: 578
-    - title: Championship – No return address
+    - title: Championship - No return address
       start: 815
-    - title: Her Breath On Glass – Our love is ours to define
+    - title: Her Breath On Glass - Our love is ours to define
       start: 1024
-    - title: Her Breath On Glass – Having it out with distance
+    - title: Her Breath On Glass - Having it out with distance
       start: 1460
-    - title: Her Breath On Glass – The Desperate things i blame on you
+    - title: Her Breath On Glass - The Desperate things i blame on you
       start: 1752
-    - title: Her Breath On Glass – Ballerinas for hearts
+    - title: Her Breath On Glass - Ballerinas for hearts
       start: 2065
   source: https://www.discogs.com/master/299508-Her-Breath-On-Glass-Championship-A-Split-LP
   with_links:
@@ -156,17 +169,17 @@ releases:
       type: youtube
       video: LKCJl8G3gPw
     tracks:
-    - title: her breath on glass – dying is an art
+    - title: her breath on glass - dying is an art
       start: 0
-    - title: her breath on glass – my sweet recovery
+    - title: her breath on glass - my sweet recovery
       start: 113
-    - title: khere – un fiore
+    - title: khere - un fiore
       start: 474
-    - title: khere – intermittenza
+    - title: khere - intermittenza
       start: 613
-    - title: khere – misantrope a due
+    - title: khere - misantrope a due
       start: 701
-    - title: khere – papalagi
+    - title: khere - papalagi
       start: 797
   source: https://www.discogs.com/master/367186-Her-Breath-On-Glass-Khere-Her-Breath-On-Glass-Khere
   with_links:
@@ -244,13 +257,13 @@ releases:
       - 02 - The Brass - Sleep, City, Sleep.mp3
       - 03 - Her Breath On Glass - Memories Of A Life On Fire (Fallen Ash Version).mp3
     tracks:
-    - title: Triggers
+    - title: The Brass - Triggers
       seconds: 179.015
       side: The Brass
-    - title: Sleep, City, Sleep
+    - title: The Brass - Sleep, City, Sleep
       seconds: 157.431
       side: The Brass
-    - title: Memories Of A Life On Fire (Fallen Ash Version)
+    - title: Her Breath On Glass - Memories Of A Life On Fire (Fallen Ash Version)
       seconds: 182.579
       side: Her Breath On Glass
     source: editor
@@ -275,16 +288,16 @@ releases:
       type: youtube
       video: jBCc4MyX-G0
     tracks:
-    - title: I Found Myself In Austin, Texas – Too Late
+    - title: I Found Myself In Austin, Texas - Too Late
       start: 0
       side: A
-    - title: Bail – Travérse Part I
+    - title: Bail - Travérse Part I
       start: 289
       side: A
-    - title: Bail – Travérse Part II
+    - title: Bail - Travérse Part II
       start: 398
       side: B
-    - title: Her Breath On Glass – Deprecious, It Will Be Like We Were Never Here
+    - title: Her Breath On Glass - Deprecious, It Will Be Like We Were Never Here
       start: 534
       side: B
   source: https://www.discogs.com/master/612259-I-Found-Myself-In-Austin-Texas-Bail-Her-Breath-On-Glass-Leave-Nothing-But-Footprints-Take-Nothing-Bu

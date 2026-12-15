@@ -77,11 +77,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=m0jG2IWbrqE
-    platform: youtube
+    url: https://ktcdomesticproductions.bandcamp.com/album/hiperestesia
+    platform: bandcamp
     embed:
-      type: youtube
-      video: m0jG2IWbrqE
+      type: bandcamp
+      album: 260088886
   source: https://ktcdomesticproductions.bandcamp.com/album/hiperestesia
   with_links: []
 - title: la lluvia no cesará

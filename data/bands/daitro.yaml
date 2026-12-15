@@ -54,6 +54,13 @@ releases:
     embed:
       type: youtube
       video: uL7onddq0_M
+    tracks:
+    - title: Codec
+      start: 0
+    - title: WTC
+      start: 295
+    - title: Redrum
+      start: 387
   source: https://musicbrainz.org/release-group/a0fc3628-a80b-3db4-bee9-3b82a7bdb440
   with_links: []
 - title: Des cendres, je me consumme

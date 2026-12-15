@@ -39,11 +39,11 @@ releases:
     width: 480
     height: 360
   listen:
-    url: https://www.youtube.com/watch?v=hoLXamwTRME
-    platform: youtube
+    url: https://nema-hc.bandcamp.com/album/bring-our-curses-home
+    platform: bandcamp
     embed:
-      type: youtube
-      video: hoLXamwTRME
+      type: bandcamp
+      album: 413837287
   source: https://www.youtube.com/watch?v=hoLXamwTRME
 live: []
 members: []

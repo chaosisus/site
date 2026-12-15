@@ -90,12 +90,20 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://elejedelmalisfuckingdead.bandcamp.com/album/el-eje-del-m-l-heads-and-heads-split-7
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=-7kcHd_TD0c
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 306877883
-      track: 2012566401
+      type: youtube
+      video: -7kcHd_TD0c
+    tracks:
+    - title: El Eje Del Mäl - Pájaros Comen, Pájaros Muerden, Pájaros Callan
+      start: 0
+    - title: El Eje Del Mäl - Una Casa Está Ardiendo
+      start: 136
+    - title: Heads And Heads - 45 Grados
+      start: 294
+    - title: Heads And Heads - Los Buenos Chicos
+      start: 484
   source: https://elejedelmalisfuckingdead.bandcamp.com/album/el-eje-del-m-l-heads-and-heads-split-7
   with_links:
   - name: Heads and heads

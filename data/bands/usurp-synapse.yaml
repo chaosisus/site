@@ -115,13 +115,13 @@ releases:
       type: youtube
       video: sLRjkivONww
     tracks:
-    - title: A Circle Of Thank Yous
+    - title: Usurp Synapse - A Circle Of Thank Yous
       start: 0
-    - title: Carebear Stare
+    - title: Usurp Synapse - Carebear Stare
       start: 55
-    - title: My Spidey Sense In Going Fucking Nuts
+    - title: Usurp Synapse - My Spidey Sense In Going Fucking Nuts
       start: 141
-    - title: Robocop Is A Fragrance
+    - title: Usurp Synapse - Robocop Is A Fragrance
       start: 246
   source: https://musicbrainz.org/release-group/029c1d24-1758-4ac2-bf41-ad6fbe835e67
   with_links:
@@ -176,25 +176,25 @@ releases:
       type: youtube
       video: CGjl8SZOqDI
     tracks:
-    - title: Remember the Sea of Tranquility
+    - title: Jeromes Dream - Remember the Sea of Tranquility
       start: 0
       side: A
-    - title: Taking Care of Terrific
+    - title: Jeromes Dream - Taking Care of Terrific
       start: 93
       side: A
-    - title: What I Learned at This Year's Optometry Convention
+    - title: Jeromes Dream - What I Learned at This Year's Optometry Convention
       start: 174
       side: A
-    - title: Untitled (1)
+    - title: Usurp Synapse - Untitled (1)
       start: 307
       side: B
-    - title: Untitled (2)
+    - title: Usurp Synapse - Untitled (2)
       start: 356
       side: B
-    - title: Untitled (3)
+    - title: Usurp Synapse - Untitled (3)
       start: 383
       side: B
-    - title: Untitled (4)
+    - title: Usurp Synapse - Untitled (4)
       start: 494
       side: B
   source: https://musicbrainz.org/release-group/5e56bcd9-8ea8-4755-b76a-42843e205240
@@ -246,6 +246,13 @@ releases:
     embed:
       type: youtube
       video: tytAds4GbPQ
+    tracks:
+    - title: Usurp Synapse - Murder Was The Case They Gave Me
+      start: 0
+    - title: Usurp Synapse - Born Different
+      start: 65
+    - title: Rep Seki - Cipher In The Snow
+      start: 129
   source: https://musicbrainz.org/release-group/e80ebbaf-f96d-4a1d-b0d2-75cf1f0f02b1
   with_links:
   - name: Rep Seki
@@ -266,23 +273,23 @@ releases:
       type: youtube
       video: rGYpLIBOkeU
     tracks:
-    - title: Usurp Synapse – Come and get it mole
+    - title: Usurp Synapse - Come and get it mole
       start: 0
-    - title: Usurp Synapse – Doin' the backwards
+    - title: Usurp Synapse - Doin' the backwards
       start: 74
-    - title: Usurp Synapse – We shoot from the hip
+    - title: Usurp Synapse - We shoot from the hip
       start: 116
-    - title: Usurp Synapse – Live it! live it!
+    - title: Usurp Synapse - Live it! live it!
       start: 172
-    - title: Usurp Synapse – Here's 100$ Seniorita
+    - title: Usurp Synapse - Here's 100$ Seniorita
       start: 192
-    - title: Usurp Synapse – Keith Sweat
+    - title: Usurp Synapse - Keith Sweat
       start: 232
-    - title: Neil Perry – September 15th, City Lights, And The Clouds That Suck Them Dry
+    - title: Neil Perry - September 15th, City Lights, And The Clouds That Suck Them Dry
       start: 281
-    - title: Neil Perry – I Bought This Southern Rap Compilation And All I Got Is This Lousy High Hat
+    - title: Neil Perry - I Bought This Southern Rap Compilation And All I Got Is This Lousy High Hat
       start: 380
-    - title: Neil Perry – Josh's Dream Party; Beer, Girls, And A Computer
+    - title: Neil Perry - Josh's Dream Party; Beer, Girls, And A Computer
       start: 440
   source: https://musicbrainz.org/release-group/bbb3f50a-e2e8-40cf-a663-313447449fec
   with_links:
@@ -347,11 +354,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=eqJTnd6cIOk
-    platform: youtube
+    url: https://usurpsynapse.bandcamp.com/album/a-vile-contamina
+    platform: bandcamp
     embed:
-      type: youtube
-      video: eqJTnd6cIOk
+      type: bandcamp
+      album: 4216579503
   source: https://musicbrainz.org/release-group/9190f7e6-182c-4ece-ad1a-176ee4f8b260
   with_links: []
 - title: AssIIAss

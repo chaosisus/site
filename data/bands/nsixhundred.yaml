@@ -92,12 +92,11 @@ releases:
     width: 600
     height: 368
   listen:
-    url: https://www.youtube.com/watch?v=n56DW3fkMgM
-    platform: youtube
+    url: https://nsixhundred.bandcamp.com/album/two-song-tour-demo-2025
+    platform: bandcamp
     embed:
-      type: youtube
-      video: n56DW3fkMgM
-    source: editor
+      type: bandcamp
+      album: 915892759
   source: https://www.discogs.com/release/37776111-nsixhundred-Two-Songs
   with_links: []
 - title: Discography '24-'25

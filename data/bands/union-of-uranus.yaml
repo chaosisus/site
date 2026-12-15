@@ -72,11 +72,18 @@ releases:
     width: 600
     height: 575
   listen:
-    url: https://www.youtube.com/watch?v=SHH0huZ-12M
+    url: https://www.youtube.com/watch?v=95heYWGSoyI
     platform: youtube
     embed:
       type: youtube
-      video: SHH0huZ-12M
+      video: 95heYWGSoyI
+    tracks:
+    - title: Uranus - Believer
+      start: 0
+    - title: Immoral Squad - Book
+      start: 320
+    - title: Immoral Squad - Endless Road
+      start: 464
   source: https://www.discogs.com/master/169345-Uranus-IS-Uranus-IS
   with_links:
   - name: Immoral Squad
@@ -124,27 +131,27 @@ releases:
       type: youtube
       video: GCrWZkhCma4
     tracks:
-    - title: His Hero Is Gone -- Friendly Fire
+    - title: His Hero Is Gone - Friendly Fire
       start: 0
-    - title: His Hero Is Gone -- Fool's Gold
+    - title: His Hero Is Gone - Fool's Gold
       start: 55
-    - title: His Hero Is Gone -- Scare Tactic
+    - title: His Hero Is Gone - Scare Tactic
       start: 110
-    - title: His Hero Is Gone -- Sound The Alarm
+    - title: His Hero Is Gone - Sound The Alarm
       start: 214
-    - title: His Hero Is Gone -- Becoming Soil
+    - title: His Hero Is Gone - Becoming Soil
       start: 270
-    - title: His Hero Is Gone -- Raise The Curtain
+    - title: His Hero Is Gone - Raise The Curtain
       start: 347
-    - title: Uranus -- Equilibrate
+    - title: Uranus - Equilibrate
       start: 541
-    - title: Uranus -- Weight Of Tomorrow
+    - title: Uranus - Weight Of Tomorrow
       start: 773
-    - title: Uranus -- Backhand
+    - title: Uranus - Backhand
       start: 999
-    - title: Uranus -- One Eye Strengthens
+    - title: Uranus - One Eye Strengthens
       start: 1179
-    - title: Uranus -- Pressure (Negative Approach)
+    - title: Uranus - Pressure (Negative Approach)
       start: 1353
   source: https://www.discogs.com/master/553035-His-Hero-Is-Gone-Uranus-Split-EP
   with_links:

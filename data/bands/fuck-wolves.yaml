@@ -43,11 +43,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=HN9oDlVHDnQ
-    platform: youtube
+    url: https://fuckwolves.bandcamp.com/album/demo
+    platform: bandcamp
     embed:
-      type: youtube
-      video: HN9oDlVHDnQ
+      type: bandcamp
+      album: 1497116736
   source: https://fuckwolves.bandcamp.com/album/demo
 - title: Split
   type: split

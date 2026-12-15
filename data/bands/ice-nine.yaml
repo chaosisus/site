@@ -70,6 +70,19 @@ releases:
     embed:
       type: youtube
       video: smia40xBYgE
+    tracks:
+    - title: Surreal
+      start: 0
+    - title: City Son
+      start: 109
+    - title: Aspirin vs. Me
+      start: 199
+    - title: One Dollar Man
+      start: 329
+    - title: Walk Me Crutch
+      start: 433
+    - title: Forthcoming
+      start: 564
   source: https://www.youtube.com/watch?v=smia40xBYgE
 - title: Split
   type: split

@@ -112,11 +112,40 @@ releases:
     width: 600
     height: 597
   listen:
-    url: https://www.youtube.com/watch?v=YQ4oGXaVzu8
-    platform: youtube
+    url: https://archive.org/details/Gameness_AmenRa_Gantz_Vuur_splitCD
+    platform: archive
     embed:
-      type: youtube
-      video: YQ4oGXaVzu8
+      type: archive
+      item: Gameness_AmenRa_Gantz_Vuur_splitCD
+      files:
+      - 01-GAMENESS-ressucite.mp3
+      - 02-GAMENESS-immobile_destine.mp3
+      - 03-AMENRA-promise.mp3
+      - 04-AMENRA-offerande.mp3
+      - 05-GANTZ-hors_condition.mp3
+      - 06-GANTZ-porte_par_le_vide.mp3
+      - 07-VUUR-state_one.mp3
+      - 08-VUUR-dying_breed.mp3
+      - 09-VUUR-bitter.mp3
+    tracks:
+    - title: Gameness - Ressuscites Et Remeurs
+      seconds: 382.82
+    - title: Gameness - Immobile Destinée
+      seconds: 227.16
+    - title: Amenra - A Promise To Make
+      seconds: 255.79
+    - title: Amenra - Offerande .This Is The Body Of Christ.
+      seconds: 239.41
+    - title: Gantz - Hors Condition .La Mélodie Du Chaos.
+      seconds: 427.36
+    - title: Gantz - Porté Par Le Vide
+      seconds: 308.09
+    - title: Vuur - State One
+      seconds: 118.36
+    - title: Vuur - Dying Breed
+      seconds: 187.01
+    - title: Vuur - Bitter
+      seconds: 116.66
   source: https://www.discogs.com/release/797818-Gameness-Amen-Ra-Gantz-Vuur-Gameness-Amen-Ra-Gantz-Vuur
   with_links:
   - name: Gameness

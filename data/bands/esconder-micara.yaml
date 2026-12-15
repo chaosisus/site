@@ -94,11 +94,11 @@ releases:
     width: 600
     height: 450
   listen:
-    url: https://www.youtube.com/watch?v=qpbI6WA0Zis
-    platform: youtube
+    url: https://imperecederodiscos.bandcamp.com/album/fantasmas-de-puerto-pr-ncipe-single-2021
+    platform: bandcamp
     embed:
-      type: youtube
-      video: qpbI6WA0Zis
+      type: bandcamp
+      album: 1639338089
   source: https://www.discogs.com/release/18603904-Esconder-Micara-Fantasmas-de-Puerto-Príncipe
   with_links: []
 - title: Split

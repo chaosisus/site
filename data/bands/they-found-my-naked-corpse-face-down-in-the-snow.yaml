@@ -96,6 +96,21 @@ releases:
     embed:
       type: youtube
       video: EUH2icVoPc0
+    tracks:
+    - title: Occam's Razor - Untitled
+      start: 0
+    - title: Occam's Razor - Fat Of The Land
+      start: 147
+    - title: They Found My Naked Corpse Face Down In The Snow - I'm A Fufufufufucking Lililililililibrarian! (You Should Never Hurt The Feelings Of A Brutal Killer)
+      start: 276
+    - title: They Found My Naked Corpse Face Down In The Snow - Jawbreaker Jo-Jo-Jackson, The Central Avenue Sledgehammer
+      start: 314
+    - title: 'They Found My Naked Corpse Face Down In The Snow - 10:59 P.M.: Nutra Sweet Weapons Of Mass Destruction'
+      start: 368
+    - title: They Found My Naked Corpse Face Down In The Snow - Meteor (5 Or 6 Pounds Of Vanity Fat)
+      start: 432
+    - title: They Found My Naked Corpse Face Down In The Snow - My Boyfriend Says He Has A Disease Called "Blue Balls" And He'll Die If I Won't Have Sex With Him
+      start: 512
   source: https://www.discogs.com/master/802150-Occams-Razor-4-They-Found-My-Naked-Corpse-Face-Down-In-The-Snow-Occams-Razor-They-Found-My-Naked-Cor
   with_links:
   - name: Occam's Razor
@@ -105,23 +120,35 @@ releases:
   year: 2004
   with:
   - This Ride Home
-  - Occam's Razor
   cover:
     url: https://i.discogs.com/g_9y9xk7xh9cG9vjbX6KzQBuOm8vS0rsjTv3PgfZtWg/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMjY0/ODYtMTU0ODcxMjM0/NS0yMDU5LmpwZWc.jpeg
     width: 600
     height: 584
   listen:
-    url: https://www.youtube.com/watch?v=EUH2icVoPc0
+    url: https://www.youtube.com/watch?v=oj5Bw1QophQ
     platform: youtube
     embed:
       type: youtube
-      video: EUH2icVoPc0
+      video: oj5Bw1QophQ
+    tracks:
+    - title: They Found My Naked Corpse Face Down In The Snow - To Quone Something
+      start: 0
+    - title: 'They Found My Naked Corpse Face Down In The Snow - Very Dull: The Gravedigger''s Business, And He Hanged Himself. Part 2.'
+      start: 152
+    - title: 'They Found My Naked Corpse Face Down In The Snow - I''m Your Huckleberry:'
+      start: 254
+    - title: This Ride Home - Aspirations Through Mid-Life Crisis
+      start: 304
+    - title: This Ride Home - Intermission
+      start: 363
+    - title: This Ride Home - From You To Me And Me To You
+      start: 405
+    - title: This Ride Home - Listen To Whats Going On In The Background
+      start: 458
   source: https://www.discogs.com/master/801946-They-Found-My-Naked-Corpse-Face-Down-In-The-Snow-This-Ride-Home-Split
   with_links:
   - name: This Ride Home
     slug: null
-  - name: Occam's Razor
-    slug: occam-s-razor
 - title: Split
   type: split
   year: 2004

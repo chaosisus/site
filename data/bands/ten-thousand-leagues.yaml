@@ -86,11 +86,11 @@ releases:
     width: 600
     height: 450
   listen:
-    url: https://www.youtube.com/watch?v=VjtYE9U4X7k
-    platform: youtube
+    url: https://tenthousandleagues.bandcamp.com/album/ten-thousand-leagues-2
+    platform: bandcamp
     embed:
-      type: youtube
-      video: VjtYE9U4X7k
+      type: bandcamp
+      album: 1965283792
   source: https://musicbrainz.org/release-group/8628cd73-0eb6-4520-b7b1-e16e9ea752e8
 - title: Ten Thousand Leagues
   type: ep
@@ -98,11 +98,11 @@ releases:
   with: []
   cover: null
   listen:
-    url: https://www.youtube.com/watch?v=VjtYE9U4X7k
-    platform: youtube
+    url: https://tenthousandleagues.bandcamp.com/album/ten-thousand-leagues-2
+    platform: bandcamp
     embed:
-      type: youtube
-      video: VjtYE9U4X7k
+      type: bandcamp
+      album: 1965283792
   source: https://www.youtube.com/watch?v=VjtYE9U4X7k
 live: []
 members:

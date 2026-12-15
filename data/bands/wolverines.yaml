@@ -42,6 +42,13 @@ releases:
     embed:
       type: youtube
       video: Wc16QswYp8c
+    tracks:
+    - title: Henry McCoy
+      start: 0
+    - title: Remy
+      start: 172
+    - title: Summers
+      start: 449
   source: https://www.youtube.com/watch?v=Wc16QswYp8c
 - title: Split
   type: split
@@ -58,6 +65,27 @@ releases:
     embed:
       type: youtube
       video: NUtyAONmBH4
+    tracks:
+    - title: Wolverines - Jubilation
+      start: 0
+    - title: Wolverines - Xavier
+      start: 139
+    - title: Wolverines - Remy
+      start: 231
+    - title: Wolverines - Rasputin
+      start: 506
+    - title: Wolverines - Summers
+      start: 643
+    - title: The Sibling Project - Contest
+      start: 893
+    - title: The Sibling Project - The Old Glow
+      start: 1069
+    - title: The Sibling Project - Facin' It
+      start: 1284
+    - title: The Sibling Project - Soft Spot
+      start: 1478
+    - title: The Sibling Project - Propeller and Merriment
+      start: 1665
   source: https://www.youtube.com/watch?v=NUtyAONmBH4
   with_links:
   - name: The Sibling Project

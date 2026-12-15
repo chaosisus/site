@@ -53,11 +53,11 @@ releases:
     width: 598
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=FiGEASHROJw
-    platform: youtube
+    url: https://tenzenmen.bandcamp.com/album/4-way-split-tape
+    platform: bandcamp
     embed:
-      type: youtube
-      video: FiGEASHROJw
+      type: bandcamp
+      album: 2897204335
   source: https://www.discogs.com/master/2623589-Inquiry-Last-Scenery-Bethari-Mar-Negro-Poetry-Of-Torch-Split-Tape
   with_links:
   - name: Inquiry Last Scenery

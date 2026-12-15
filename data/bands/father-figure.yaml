@@ -111,11 +111,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=wWZI5HdOPpM
-    platform: youtube
+    url: https://toofargonerecords.bandcamp.com/album/father-figure-marcy-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: wWZI5HdOPpM
+      type: bandcamp
+      album: 1328821627
   source: https://www.discogs.com/master/1084221-Father-Figure-Marcy-3-Father-Figure-Marcy
   with_links:
   - name: Marcy

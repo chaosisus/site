@@ -81,7 +81,7 @@ releases:
     tracks:
     - title: Balboa - The north.wmv
       seconds: 158
-    - title: Dur Comme La Banalité
+    - title: Aussitôt Mort - Dur Comme La Banalité
       seconds: 231
   source: https://musicbrainz.org/release-group/e0604601-5e68-418f-a4ee-26e86e9f80fb
   with_links:
@@ -135,13 +135,13 @@ releases:
       type: youtube
       playlist: OLAK5uy_nYvPaFKaDmM7Z1SlASmfWtnkwMwRpxPlg
     tracks:
-    - title: Lost Title
+    - title: heaven in her arms - Lost Title
       seconds: 167
-    - title: Inversion Operation
+    - title: heaven in her arms - Inversion Operation
       seconds: 332
-    - title: Une defaite a la piaule
+    - title: Aussitôt Mort - Une defaite a la piaule
       seconds: 382
-    - title: Supraliminaire
+    - title: Aussitôt Mort - Supraliminaire
       seconds: 364
   source: https://musicbrainz.org/release-group/7a5cd5b7-9ba4-473d-b14c-5c3f7363b9bb
   with_links:
@@ -157,11 +157,11 @@ releases:
     width: 600
     height: 585
   listen:
-    url: https://www.youtube.com/watch?v=fIFSxJUWXX0
-    platform: youtube
+    url: https://sieveandsandrecords.bandcamp.com/album/split-7-aussit-t-mort-the-catalyst
+    platform: bandcamp
     embed:
-      type: youtube
-      video: fIFSxJUWXX0
+      type: bandcamp
+      album: 1247483559
   source: https://musicbrainz.org/release-group/9f3f111b-cf04-4a70-9c77-9b72694fb128
   with_links:
   - name: The Catalyst

@@ -45,6 +45,11 @@ releases:
     embed:
       type: youtube
       video: XXjx1IvgCEQ
+    tracks:
+    - title: best friend never
+      start: 0
+    - title: last night
+      start: 295
   source: https://www.youtube.com/watch?v=XXjx1IvgCEQ
   with_links: []
 - title: demo
@@ -61,6 +66,15 @@ releases:
     embed:
       type: youtube
       video: rfhwgccO-y0
+    tracks:
+    - title: Song 3
+      start: 0
+    - title: Song 1
+      start: 241
+    - title: Best Friends Never Turn Away
+      start: 574
+    - title: Song 4
+      start: 871
   source: https://www.youtube.com/watch?v=rfhwgccO-y0
   with_links: []
 live: []

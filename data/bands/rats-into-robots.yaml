@@ -54,13 +54,13 @@ releases:
       - 02 - Rats Into Robots - Pretext For War.mp3
       - 03 - Rats Into Robots - Froze In A Maze.mp3
     tracks:
-    - title: A Notre Temps (A Toast To Errors)
+    - title: Textbook Traitors - A Notre Temps (A Toast To Errors)
       seconds: 261.3
       side: Textbook Traitors
-    - title: Pretext For War
+    - title: Rats Into Robots - Pretext For War
       seconds: 234.95
       side: Rats Into Robots
-    - title: Froze In A Maze
+    - title: Rats Into Robots - Froze In A Maze
       seconds: 115.93
       side: Rats Into Robots
   source: https://archive.org/details/chaosis-textbook-traitors-rats-into-robots-split-2003
@@ -81,6 +81,25 @@ releases:
     embed:
       type: youtube
       video: ZMgmkBIzTG0
+    tracks:
+    - title: '...'
+      start: 0
+    - title: A Union Of Dead Janitors
+      start: 125
+    - title: These Snakes Will Strangle You
+      start: 275
+    - title: The Finite Universe
+      start: 611
+    - title: The Thickness Of The Ice
+      start: 778
+    - title: Plurality Is Not To Be Assumed Without Necessity
+      start: 1037
+    - title: The Fuse
+      start: 1106
+    - title: The Strength Of The Base Of The Pillar
+      start: 1325
+    - title: And So On
+      start: 1411
   source: https://www.youtube.com/watch?v=ZMgmkBIzTG0
 live: []
 members:

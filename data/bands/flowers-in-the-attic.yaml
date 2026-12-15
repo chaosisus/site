@@ -39,11 +39,20 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://reptilianrecords.bandcamp.com/album/flowers-in-the-attic
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=VTYQJX9o4Rk
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 1626650253
+      type: youtube
+      video: VTYQJX9o4Rk
+    tracks:
+    - title: Flowers In The Attic - Nameless & Faceless
+      start: 0
+    - title: Flowers In The Attic - I Hate New York
+      start: 137
+    - title: Roma Delenda Est - All Points West
+      start: 257
+    - title: Roma Delenda Est - Burn The Bodies And Spread The Ashes
+      start: 434
   source: https://reptilianrecords.bandcamp.com/album/flowers-in-the-attic
   with_links:
   - name: Roma Delenda Est
@@ -57,11 +66,11 @@ releases:
     width: 1280
     height: 720
   listen:
-    url: https://www.youtube.com/watch?v=L2iaddvU1pg
-    platform: youtube
+    url: https://reptilianrecords.bandcamp.com/album/flowers-in-the-attic
+    platform: bandcamp
     embed:
-      type: youtube
-      video: L2iaddvU1pg
+      type: bandcamp
+      album: 1626650253
   source: https://www.youtube.com/watch?v=L2iaddvU1pg
 - title: human
   type: ep

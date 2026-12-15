@@ -48,6 +48,17 @@ releases:
     embed:
       type: youtube
       video: maNLltWVPNc
+    tracks:
+    - title: Young Arsenal
+      start: 0
+    - title: Torches to Rome
+      start: 179
+    - title: This Is Not a Step
+      start: 336
+    - title: Life Led Idle
+      start: 460
+    - title: '5'
+      start: 533
   source: https://www.youtube.com/watch?v=maNLltWVPNc
 - title: Torches★To★Rome
   type: lp
@@ -63,6 +74,23 @@ releases:
     embed:
       type: youtube
       video: 1rI3qP-9nic
+    tracks:
+    - title: Mass For The Dead
+      start: 0
+    - title: Young Arsenal
+      start: 135
+    - title: Life Led Idle
+      start: 297
+    - title: This Is Not A Step
+      start: 373
+    - title: Torches To Rome
+      start: 506
+    - title: The Guards Are Itchy
+      start: 657
+    - title: Idle Heroes
+      start: 789
+    - title: Numbered Days
+      start: 901
   source: https://www.discogs.com/master/981673-TorchesToRome-TorchesToRome
 live: []
 members:

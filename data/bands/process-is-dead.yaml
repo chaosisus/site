@@ -79,11 +79,22 @@ releases:
     width: 600
     height: 589
   listen:
-    url: https://www.youtube.com/watch?v=fax5k67OQQA
+    url: https://www.youtube.com/watch?v=tDG6yQKcb6s
     platform: youtube
     embed:
       type: youtube
-      video: fax5k67OQQA
+      video: tDG6yQKcb6s
+    tracks:
+    - title: Process Is Dead - Your Life, A Real Page Turner
+      start: 0
+    - title: Process Is Dead - Poison The Cake
+      start: 113
+    - title: Pg.99 - The Sobering Moment Of One Single Violin
+      start: 281
+    - title: Pg.99 - You And Your Lumbering Body Of Death
+      start: 439
+    - title: Pg.99 - Goin' South
+      start: 480
   source: https://www.discogs.com/master/384627-Pg99-Process-Is-Dead-Document-6
   with_links:
   - name: Pg.99

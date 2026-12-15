@@ -63,27 +63,27 @@ releases:
       - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/10 Solely Dependent - INQUIRY LAST SCENERY.mp3
       - media/user/SCRAPE/test/2016-01-tersanjung-13-inquiry-last-scenery/extracted/tersanjung 13 Inquiry Last Century split/11 Collapse - TERSANJUNG 13.mp3
     tracks:
-    - title: Land Of The Dead - TERSANJUNG 13
+    - title: TERSANJUNG 13 - Land Of The Dead
       seconds: 23.64
-    - title: Confuse - INQUIRY LAST SCENERY
+    - title: INQUIRY LAST SCENERY - Confuse
       seconds: 72.72
-    - title: Global Warming - TERSANJUNG 13
+    - title: TERSANJUNG 13 - Global Warming
       seconds: 84.77
-    - title: Behind The Mask - INQUIRY LAST SCENERY
+    - title: INQUIRY LAST SCENERY - Behind The Mask
       seconds: 78.21
-    - title: Pro Inul Grindcore - TERSANJUNG 13
+    - title: TERSANJUNG 13 - Pro Inul Grindcore
       seconds: 51.72
-    - title: Smash The Walls - INQUIRY LAST SCENERY
+    - title: INQUIRY LAST SCENERY - Smash The Walls
       seconds: 35.6
-    - title: Freaky Circle Pit - TERSANJUNG 13
+    - title: TERSANJUNG 13 - Freaky Circle Pit
       seconds: 96.21
-    - title: Sastra Pemberontakan - INQUIRY LAST SCENERY
+    - title: INQUIRY LAST SCENERY - Sastra Pemberontakan
       seconds: 31.76
-    - title: Jangan Lakukan Dirumah - TERSANJUNG 13
+    - title: TERSANJUNG 13 - Jangan Lakukan Dirumah
       seconds: 123.95
-    - title: Solely Dependent - INQUIRY LAST SCENERY
+    - title: INQUIRY LAST SCENERY - Solely Dependent
       seconds: 35.81
-    - title: Collapse - TERSANJUNG 13
+    - title: TERSANJUNG 13 - Collapse
       seconds: 34.59
   source: https://www.discogs.com/release/11081923-Tersanjung13-Inquiry-Last-Scenery-Tersanjung13-Inquiry-Last-Scenery
   with_links:
@@ -180,11 +180,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=sDGN1mYbRlE
-    platform: youtube
+    url: https://quietstilldead.bandcamp.com/album/qsd022-inquiry-last-scenery-sete-star-sept-split-tape
+    platform: bandcamp
     embed:
-      type: youtube
-      video: sDGN1mYbRlE
+      type: bandcamp
+      album: 4212172437
   source: https://www.discogs.com/release/5685484-Inquiry-Last-Scenery-Sete-Star-Sept-Inquiry-Last-Scenery-Sete-Star-Sept
   with_links:
   - name: Sete Star Sept
@@ -284,11 +284,11 @@ releases:
     width: 598
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=FiGEASHROJw
-    platform: youtube
+    url: https://tenzenmen.bandcamp.com/album/4-way-split-tape
+    platform: bandcamp
     embed:
-      type: youtube
-      video: FiGEASHROJw
+      type: bandcamp
+      album: 2897204335
   source: https://www.discogs.com/master/2623589-Inquiry-Last-Scenery-Bethari-Mar-Negro-Poetry-Of-Torch-Split-Tape
   with_links:
   - name: Bethari

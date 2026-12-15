@@ -46,6 +46,17 @@ releases:
     embed:
       type: youtube
       video: VQ2iXe-vNGY
+    tracks:
+    - title: Helen Of Troy - Mascara
+      start: 0
+    - title: Helen Of Troy - Oceana
+      start: 240
+    - title: Kobra Khan - KonSTELLAtionen
+      start: 417
+    - title: Kobra Khan - Set Free
+      start: 499
+    - title: Kobra Khan - Song 3
+      start: 607
   source: https://www.discogs.com/release/2540478-Helen-Of-Troy-2-Kobra-Khan-A-Split-Release
   with_links:
   - name: Kobra Khan
@@ -89,11 +100,11 @@ releases:
       type: youtube
       video: 35ugviEK0Iw
     tracks:
-    - title: Fork And Knife– Thanks For The Seconds
+    - title: Fork And Knife - Thanks For The Seconds
       start: 0
-    - title: Fork And Knife– Hot Straight And Normal
+    - title: Fork And Knife - Hot Straight And Normal
       start: 119
-    - title: Helen Of Troy (2)– The Sailors Have Taken Over The Ship
+    - title: Helen of Troy - The Sailors Have Taken Over The Ship
       start: 286
   source: https://www.discogs.com/release/2895118-Fork-And-Knife-Helen-Of-Troy-2-Fork-And-Knife-Helen-Of-Troy
   with_links:
@@ -122,17 +133,17 @@ releases:
       - ElBNa5FZ6q8
       - FcAg-FSD-J8
     tracks:
-    - title: Glory Everlasting
+    - title: Helen Of Troy - Glory Everlasting
       seconds: 251
-    - title: Abaddon
+    - title: Helen Of Troy - Abaddon
       seconds: 322
-    - title: Obsolete Navigational Instruments
+    - title: Helen Of Troy - Obsolete Navigational Instruments
       seconds: 193
-    - title: Sewage Ain't Sexy
+    - title: Racebannon - Sewage Ain't Sexy
       seconds: 411
-    - title: Yr Mom's a Ninja
+    - title: Racebannon - Yr Mom's a Ninja
       seconds: 322
-    - title: Heavy and Awkward
+    - title: Racebannon - Heavy and Awkward
       seconds: 600
   source: https://www.discogs.com/release/3508889-Racebannon-Helen-Of-Troy-Insound-Tour-Support-Series-No-25
   with_links:
@@ -147,11 +158,12 @@ releases:
     width: 200
     height: 200
   listen:
-    url: https://www.youtube.com/watch?v=2B9IyXzlP2M
-    platform: youtube
+    url: https://helenoftroy1.bandcamp.com/album/helen-of-troy-discography-pt-i
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 2B9IyXzlP2M
+      type: bandcamp
+      album: 2134605399
+      track: 1981487382
   source: https://www.discogs.com/release/2245975-Helen-Of-Troy-2-For-All-Who-Have-Sailed-Foreign-Seas
   with_links: []
 live: []

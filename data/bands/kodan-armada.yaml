@@ -53,13 +53,13 @@ releases:
       type: youtube
       video: 6wc9-DaqFlQ
     tracks:
-    - title: Kodan Armada – No Has Never Had Three Letters
+    - title: Kodan Armada - No Has Never Had Three Letters
       start: 0
       side: A
-    - title: Kodan Armada – Bullshit Buffet
+    - title: Kodan Armada - Bullshit Buffet
       start: 300
       side: A
-    - title: B Montcalm – I Stopped Believing In Existence
+    - title: Montcalm - I Stopped Believing In Existence
       start: 357
   source: https://www.discogs.com/master/911573-Kodan-Armada-Montcalm-A-Split-7
   with_links:
@@ -106,11 +106,16 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=BkbuyyX2Y6g
+    url: https://www.youtube.com/watch?v=ndQ7NP4kNKY
     platform: youtube
     embed:
       type: youtube
-      video: BkbuyyX2Y6g
+      video: ndQ7NP4kNKY
+    tracks:
+    - title: Kodan Armada - Kodan Armada Gave Me The Clap
+      start: 0
+    - title: Pretty Faces - Pretty Faces... Broke My Shit Up
+      start: 370
   source: https://musicbrainz.org/release-group/590ba139-9322-4d87-8ce6-5e5daa2afaf0
   with_links:
   - name: Pretty Faces
@@ -131,10 +136,10 @@ releases:
       type: youtube
       video: c4GboftWq10
     tracks:
-    - title: What's Yr Damage?– Mourning Against
+    - title: What's Yr Damage? - Mourning Against
       start: 0
       side: A
-    - title: Kodan Armada– Iwishididnthatemyself.com
+    - title: Kodan Armada - Iwishididnthatemyself.com
       start: 234
       side: B
   source: https://musicbrainz.org/release-group/2ca0c93e-ff9d-4424-83a4-04fa56cfe7a1

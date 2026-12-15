@@ -43,11 +43,11 @@ releases:
     width: 599
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=iuHkgC4lt_Q
-    platform: youtube
+    url: https://paperwingsrecords.bandcamp.com/album/i-hate-my-friends
+    platform: bandcamp
     embed:
-      type: youtube
-      video: iuHkgC4lt_Q
+      type: bandcamp
+      album: 3668701589
   source: https://www.discogs.com/release/35387128-I-Hate-My-Friends-I-Hate-My-Friends
   with_links: []
 - title: Split

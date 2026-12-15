@@ -68,6 +68,27 @@ releases:
     embed:
       type: youtube
       video: gXvItznyncY
+    tracks:
+    - title: Cowboys Are Indians - There Is No Safe Way To Fly
+      start: 0
+    - title: Cowboys Are Indians - Robots
+      start: 129
+    - title: Cowboys Are Indians - To Have...Oh, And Hold On
+      start: 253
+    - title: Cowboys Are Indians - Hey, Man
+      start: 398
+    - title: Cowboys Are Indians - Hiatus (Countdown)
+      start: 568
+    - title: Cowboys Are Indians - Hiatus (Countdown) No Fade!
+      start: 884
+    - title: Cassettes On Fire - Barney
+      start: 1381
+    - title: Cassettes On Fire - Hazel
+      start: 1506
+    - title: Cassettes On Fire - This Is Self Evaluating
+      start: 1781
+    - title: Cassettes On Fire - I Wanted To Be An Astronaut
+      start: 1923
   source: https://www.discogs.com/release/7702235-Cowboys-Are-Indians-Cassettes-On-Fire-Cowboys-Are-Indians-Cassettes-On-Fire
   with_links:
   - name: Cassettes On Fire
@@ -81,11 +102,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=fF275ynrSQc
-    platform: youtube
+    url: https://cowboysareindiansnh.bandcamp.com/album/constantly-fucked
+    platform: bandcamp
     embed:
-      type: youtube
-      video: fF275ynrSQc
+      type: bandcamp
+      album: 1847261241
   source: https://www.youtube.com/watch?v=fF275ynrSQc
   with_links: []
 live:

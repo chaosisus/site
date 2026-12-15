@@ -81,6 +81,21 @@ releases:
     embed:
       type: youtube
       video: 6Gq0xi0SaD8
+    tracks:
+    - title: Usurp Synapse - I'm A Fufufucking Vavavampire
+      start: 0
+    - title: Usurp Synapse - What Would You Say If I Told You I Love You
+      start: 45
+    - title: Usurp Synapse - Static Instrumental
+      start: 64
+    - title: Usurp Synapse - I Was Born With A Hard-On
+      start: 122
+    - title: Usurp Synapse - Upenya
+      start: 162
+    - title: Index For Potential Suicide - A Bag Of Mustard And Water
+      start: 220
+    - title: Index For Potential Suicide - Number 4
+      start: 371
   source: https://www.discogs.com/master/105481-Index-For-Potential-Suicide-Usurp-Synapse-Index-For-Potential-Suicide-Usurp-Synapse
   with_links:
   - name: Usurp Synapse
@@ -94,11 +109,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=-QgUisjIYUc
-    platform: youtube
+    url: https://foreignsounds.bandcamp.com/album/the-newest-youth-rebellion
+    platform: bandcamp
     embed:
-      type: youtube
-      video: -QgUisjIYUc
+      type: bandcamp
+      album: 2250372262
   source: https://www.discogs.com/master/262185-Index-For-Potential-Suicide-The-Newest-Youth-Rebellion
   with_links: []
 live: []

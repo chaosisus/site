@@ -43,6 +43,15 @@ releases:
     embed:
       type: youtube
       video: 0fZwAJSxbxg
+    tracks:
+    - title: Wits End
+      start: 0
+    - title: Nevermore
+      start: 181
+    - title: Medicine
+      start: 272
+    - title: Silence
+      start: 433
   source: https://www.youtube.com/watch?v=0fZwAJSxbxg
   with_links: []
 - title: Split
@@ -85,6 +94,15 @@ releases:
     embed:
       type: youtube
       video: D1glhf1d_4s
+    tracks:
+    - title: Grout Float
+      start: 0
+    - title: I Like You Less Than Apple Pie
+      start: 122
+    - title: Dreams Of Araby
+      start: 288
+    - title: In Adam's Fall
+      start: 389
   source: https://www.youtube.com/watch?v=D1glhf1d_4s
   with_links: []
 - title: Split
@@ -103,19 +121,19 @@ releases:
       type: youtube
       video: m0JWCeYKWHU
     tracks:
-    - title: Iconoclast – He Do The Police In Different Voices
+    - title: Iconoclast - He Do The Police In Different Voices
       start: 0
-    - title: Iconoclast – Tales Of Vicious Rabbit
+    - title: Iconoclast - Tales Of Vicious Rabbit
       start: 152
-    - title: Iconoclast – Ernie (White Noise)
+    - title: Iconoclast - Ernie (White Noise)
       start: 277
-    - title: Abyss – Untitled 1
+    - title: Abyss - Untitled 1
       start: 567
-    - title: Abyss – Untitled 2
+    - title: Abyss - Untitled 2
       start: 779
-    - title: Abyss – Untitled 3
+    - title: Abyss - Untitled 3
       start: 908
-    - title: Abyss – Untitled 4
+    - title: Abyss - Untitled 4
       start: 1083
   source: https://www.youtube.com/watch?v=m0JWCeYKWHU
   with_links:

@@ -48,6 +48,29 @@ releases:
     embed:
       type: youtube
       video: y_Zpi5ekPbM
+    tracks:
+    - title: Pression D'affection
+      start: 0
+    - title: L'eveil
+      start: 265
+    - title: Dépendance
+      start: 417
+    - title: Ma Volonté 16/12
+      start: 716
+    - title: Course À La Vie
+      start: 841
+    - title: Ainsi Soit-il
+      start: 989
+    - title: Le Sans Du Peuple
+      start: 1153
+    - title: Seul
+      start: 1306
+    - title: Ma Nature
+      start: 1569
+    - title: Racheep
+      start: 1802
+    - title: Kazoo
+      start: 2099
   source: https://www.youtube.com/watch?v=y_Zpi5ekPbM
 - title: '...Last Songs'
   type: ep
@@ -63,6 +86,15 @@ releases:
     embed:
       type: youtube
       video: MHVH4oxnZVg
+    tracks:
+    - title: L'École de la vie
+      start: 0
+    - title: Schisme
+      start: 205
+    - title: Au nom de tous les miens
+      start: 420
+    - title: Ma nature tome II
+      start: 614
   source: https://www.youtube.com/watch?v=MHVH4oxnZVg
 live: []
 members:

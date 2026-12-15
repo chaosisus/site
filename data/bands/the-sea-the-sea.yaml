@@ -48,6 +48,15 @@ releases:
     embed:
       type: youtube
       video: vPVCN_675gw
+    tracks:
+    - title: Dream Out Loud
+      start: 0
+    - title: I Wasn't What
+      start: 255
+    - title: Poppy
+      start: 366
+    - title: Scars
+      start: 635
   source: https://www.youtube.com/watch?v=vPVCN_675gw
 - title: demo
   type: ep
@@ -63,6 +72,13 @@ releases:
     embed:
       type: youtube
       video: 8xbN4KHUULI
+    tracks:
+    - title: Scars
+      start: 0
+    - title: Creeping Crawling Towards
+      start: 222
+    - title: Walk Alone
+      start: 456
   source: https://www.youtube.com/watch?v=8xbN4KHUULI
 - title: The Sea, The Sea
   type: ep
@@ -78,6 +94,13 @@ releases:
     embed:
       type: youtube
       video: 6SZzLNya-8Y
+    tracks:
+    - title: Pull My Teeth
+      start: 0
+    - title: Paperboy
+      start: 314
+    - title: Tempting the Archer
+      start: 536
   source: https://www.youtube.com/watch?v=6SZzLNya-8Y
 live: []
 members:

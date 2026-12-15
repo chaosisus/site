@@ -42,6 +42,15 @@ releases:
     embed:
       type: youtube
       video: TLWZkPLU4Q8
+    tracks:
+    - title: Kammerflimmern
+      start: 0
+    - title: Versteckspiel
+      start: 128
+    - title: Was es ist
+      start: 256
+    - title: Smalltalk ist nicht so
+      start: 359
   source: https://www.youtube.com/watch?v=TLWZkPLU4Q8
 live: []
 members: []

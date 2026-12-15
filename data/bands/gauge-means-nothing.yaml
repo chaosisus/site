@@ -52,9 +52,9 @@ releases:
       type: youtube
       playlist: PLcnxT-fTmmFl6AC6j_FRqgDgHwbg67hmz
     tracks:
-    - title: Right Hand
+    - title: Gauge Means Nothing - Right Hand
       seconds: 409
-    - title: Boku Wa Bikaiin [I'm Idealize Commissioner]
+    - title: Gauge Means Nothing - Boku Wa Bikaiin [I'm Idealize Commissioner]
       seconds: 309
     - title: Tiala - In Words
       seconds: 141
@@ -120,6 +120,9 @@ releases:
     embed:
       type: youtube
       video: SAtEV6Z_Bi8
+    tracks:
+    - title: The Last Song
+      start: 0
   source: https://www.discogs.com/release/27096495-Gauge-Means-Nothing-The-Last-Song
 live: []
 members:

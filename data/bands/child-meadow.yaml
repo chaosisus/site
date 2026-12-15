@@ -104,11 +104,9 @@ releases:
   - name: Remek
     slug: remek
 - title: It Hurts
-  type: split
+  type: lp
   year: 2016
-  with:
-  - Remek
-  - Paper plane crash
+  with: []
   cover:
     url: https://f4.bcbits.com/img/a1466422265_10.jpg
     width: 1200
@@ -121,11 +119,7 @@ releases:
       album: 792604028
       track: 2694693624
   source: https://ifbrecords.bandcamp.com/album/it-hurts
-  with_links:
-  - name: Remek
-    slug: remek
-  - name: Paper plane crash
-    slug: null
+  with_links: []
 - title: Split
   type: split
   year: 2017

@@ -44,6 +44,11 @@ releases:
     embed:
       type: youtube
       video: gQ7n8KmeG20
+    tracks:
+    - title: The Republic Of Freedom Fighters - Year Of The Rat
+      start: 0
+    - title: Render Useless - The Second Flight Of Icarus
+      start: 262
   source: https://www.youtube.com/watch?v=OoTE39q7OF4
   with_links:
   - name: Republic of Freedom Fighters
@@ -92,13 +97,13 @@ releases:
       type: youtube
       video: BD2fxYY42Mw
     tracks:
-    - title: Generation Gap
+    - title: Render Useless - Generation Gap
       start: 0
-    - title: True Colours
+    - title: Render Useless - True Colours
       start: 141
-    - title: Guard Rail
+    - title: Miracle Of 86 - Guard Rail
       start: 339
-    - title: Left of Center
+    - title: Miracle Of 86 - Left of Center
       start: 513
   source: https://www.youtube.com/watch?v=BD2fxYY42Mw
   with_links:

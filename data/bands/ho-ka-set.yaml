@@ -42,6 +42,11 @@ releases:
     embed:
       type: youtube
       video: x1_ARbkI5DQ
+    tracks:
+    - title: Madmartigan
+      start: 0
+    - title: Sickness and Health
+      start: 102
   source: https://www.youtube.com/watch?v=x1_ARbkI5DQ
 live: []
 members: []

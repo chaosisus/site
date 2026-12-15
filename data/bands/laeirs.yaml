@@ -122,11 +122,11 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=91TerRpFNCU
-    platform: youtube
+    url: https://sadexratrecords.bandcamp.com/album/split-ep-2
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 91TerRpFNCU
+      type: bandcamp
+      album: 2918629241
   source: https://www.discogs.com/master/876227-Minaret-2-Laeirs-Minaret-Laeirs
   with_links:
   - name: Minaret

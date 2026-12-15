@@ -41,6 +41,9 @@ releases:
     embed:
       type: youtube
       video: P81oCDs6NnQ
+    tracks:
+    - title: Gebaut Demo
+      start: 0
   source: https://www.youtube.com/watch?v=P81oCDs6NnQ
 - title: Adern
   type: ep

@@ -46,6 +46,15 @@ releases:
     embed:
       type: youtube
       video: 0zIjxOSwgGg
+    tracks:
+    - title: Infinite Indefinite
+      start: 0
+    - title: la Magnifique
+      start: 176
+    - title: Midnight Masquerade
+      start: 302
+    - title: Transition
+      start: 419
   source: https://www.youtube.com/watch?v=0zIjxOSwgGg
   with_links: []
 live: []

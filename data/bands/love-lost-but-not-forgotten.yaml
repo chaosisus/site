@@ -57,12 +57,20 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://thearchivistlabel.bandcamp.com/album/unfound-ep
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=XyqfEsPADls
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 33522967
-      track: 2400408497
+      type: youtube
+      video: XyqfEsPADls
+    tracks:
+    - title: Joshua Fit For Battle - Song 1
+      start: 0
+    - title: Love Lost But Not Forgotten - Drowned
+      start: 154
+    - title: Love Lost But Not Forgotten - Unfound
+      start: 334
+    - title: Joshua Fit For Battle - Song 3
+      start: 484
   source: https://thearchivistlabel.bandcamp.com/album/unfound-ep
   with_links:
   - name: Joshua Fit For Battle

@@ -44,6 +44,21 @@ releases:
     embed:
       type: youtube
       video: 4bCzqq6SuEQ
+    tracks:
+    - title: 'Summer: Insect Graveyard'
+      start: 0
+    - title: First Passing
+      start: 196
+    - title: 'Fall: Cancer'
+      start: 222
+    - title: Second Passing
+      start: 373
+    - title: 'Winter: Learn to Swim'
+      start: 415
+    - title: Third Passing
+      start: 566
+    - title: 'Spring: As the Hero'
+      start: 589
   source: https://www.youtube.com/watch?v=4bCzqq6SuEQ
 - title: SeaSons
   type: lp

@@ -36,6 +36,17 @@ releases:
     embed:
       type: youtube
       video: 9uExptUYN5U
+    tracks:
+    - title: Tugboat
+      start: 0
+    - title: Topic Of Cancer
+      start: 52
+    - title: Antietam
+      start: 277
+    - title: Anicin Awakening
+      start: 322
+    - title: Barrel
+      start: 395
   source: https://www.youtube.com/watch?v=9uExptUYN5U
 - title: Extra Gothic
   type: ep
@@ -51,6 +62,17 @@ releases:
     embed:
       type: youtube
       video: FY1hiba8YmQ
+    tracks:
+    - title: Anicin Awakening
+      start: 0
+    - title: Arsenic Kid
+      start: 94
+    - title: Antietam
+      start: 150
+    - title: '"Untitled"'
+      start: 178
+    - title: Topic Of Cancer
+      start: 266
   source: https://www.discogs.com/release/3708831-Kodiak-12-Extra-Gothic
   with_links: []
 live: []

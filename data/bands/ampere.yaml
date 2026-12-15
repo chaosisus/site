@@ -82,6 +82,21 @@ releases:
     embed:
       type: youtube
       video: RBKhFDQcae8
+    tracks:
+    - title: Wolves - 10
+      start: 0
+    - title: Wolves - 11
+      start: 153
+    - title: Ampere - My Favorite Movie
+      start: 366
+    - title: Ampere - What It's Like to Fly
+      start: 419
+    - title: Ampere - A New Dialect
+      start: 460
+    - title: Ampere - A Letter to a Friend
+      start: 524
+    - title: Ampere - Things I'd Rather Not Have Learned
+      start: 566
   source: https://musicbrainz.org/release-group/1d41ac81-5594-4350-bce5-574b33b80989
   with_links:
   - name: Wolves
@@ -123,11 +138,11 @@ releases:
       - Lz0kdIok5c4
       - UHTqyWXfaZ4
     tracks:
-    - title: Away From The Bright Lights
+    - title: Ampere - Away From The Bright Lights
       seconds: 50
-    - title: Your Still Life
+    - title: Ampere - Your Still Life
       seconds: 30
-    - title: Welcome The Plague Year - You Are My Economic Rival, And I Hate You
+    - title: Welcome the Plague Year - You Are My Economic Rival, And I Hate You
       seconds: 137
   source: https://musicbrainz.org/release-group/5ef7c7b6-059b-364f-a259-7eb0923bbaa3
   with_links:
@@ -169,23 +184,23 @@ releases:
       type: youtube
       video: 8KnRNAJCfSk
     tracks:
-    - title: Das Oath The Living End (Jesus And Mary Chain)
+    - title: Das Oath - The Living End (Jesus And Mary Chain)
       start: 0
-    - title: Das Oath Tourette's (Nirvana)
+    - title: Das Oath - Tourette's (Nirvana)
       start: 145
-    - title: Das Oath Wardance (Killing Joke)
+    - title: Das Oath - Wardance (Killing Joke)
       start: 232
-    - title: Das Oath Feel Like A Man (Negative FX)
+    - title: Das Oath - Feel Like A Man (Negative FX)
       start: 409
-    - title: Ampere Bit Part In A Bad Movie (Born Against)
+    - title: Ampere - Bit Part In A Bad Movie (Born Against)
       start: 536
-    - title: Ampere Money Stinks (DRI)
+    - title: Ampere - Money Stinks (DRI)
       start: 600
-    - title: Ampere Conspiring The Go Go (Antioch Arrow)
+    - title: Ampere - Conspiring The Go Go (Antioch Arrow)
       start: 648
-    - title: Ampere The Regulator (Bad Brains)
+    - title: Ampere - The Regulator (Bad Brains)
       start: 754
-    - title: Ampere Mr. Suit (Wire)
+    - title: Ampere - Mr. Suit (Wire)
       start: 824
   source: https://musicbrainz.org/release-group/3ff675af-0231-3371-a0ef-00a58c152524
   with_links:
@@ -233,11 +248,11 @@ releases:
       type: youtube
       video: Yf5WBw5LBAc
     tracks:
-    - title: Ampere – Secret Hallways
+    - title: Ampere - Secret Hallways
       start: 0
-    - title: Ampere – Sleepwalkers
+    - title: Ampere - Sleepwalkers
       start: 45
-    - title: Funeral Diner – I Was The Sword
+    - title: Funeral Diner - I Was The Sword
       start: 92
   source: https://musicbrainz.org/release-group/b31a007f-0786-40d6-80bd-0f6251f9b7db
   with_links:
@@ -258,6 +273,11 @@ releases:
     embed:
       type: youtube
       video: gMLKy0QizCE
+    tracks:
+    - title: Ampere - Abject Failure
+      start: 0
+    - title: Ringers - Dialtones
+      start: 67
   source: https://musicbrainz.org/release-group/cfb4c85f-6989-3cb6-81f5-705064fb02f7
   with_links:
   - name: Ringers

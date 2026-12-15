@@ -74,6 +74,15 @@ releases:
     embed:
       type: youtube
       video: OBp_jeknx1U
+    tracks:
+    - title: Beneath Low Flying Planes - Briefcase Stride
+      start: 0
+    - title: Beneath Low Flying Planes - Untitled
+      start: 98
+    - title: Arse Moreira - Breathe! It's Time to Forget
+      start: 335
+    - title: Arse Moreira - Still, We Fall
+      start: 454
   source: https://www.discogs.com/release/3640543-Arse-Moreira-Beneath-Low-Flying-Planes-Arse-Moreira-Beneath-Low-Flying-Planes
   with_links:
   - name: Beneath Low Flying Planes
@@ -88,11 +97,11 @@ releases:
     width: 600
     height: 599
   listen:
-    url: https://www.youtube.com/watch?v=MsL1FtvoL04
-    platform: youtube
+    url: https://momentofcollapserecords.bandcamp.com/album/resurrectionists-arse-moreira
+    platform: bandcamp
     embed:
-      type: youtube
-      video: MsL1FtvoL04
+      type: bandcamp
+      album: 2574399965
   source: https://www.discogs.com/master/1388804-Resurrectionists-Arse-Moreira-Resurrectionists-Arse-Moreira
   with_links:
   - name: Resurrectionists

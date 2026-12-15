@@ -43,11 +43,12 @@ releases:
     width: 357
     height: 361
   listen:
-    url: https://www.youtube.com/watch?v=iuQ-htIAzdY
-    platform: youtube
+    url: https://fsff.bandcamp.com/album/discography
+    platform: bandcamp
     embed:
-      type: youtube
-      video: iuQ-htIAzdY
+      type: bandcamp
+      album: 1725645173
+      track: 3842236831
   source: https://www.discogs.com/release/4104622-Five-Stars-For-Failure-Five-Stars-For-Failure
   with_links: []
 live:

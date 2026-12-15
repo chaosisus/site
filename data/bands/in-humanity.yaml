@@ -50,6 +50,15 @@ releases:
     embed:
       type: youtube
       video: mUO0DIZ0zNg
+    tracks:
+    - title: Children
+      start: 0
+    - title: She's So Misanthropic
+      start: 103
+    - title: Dead Sacred Cow
+      start: 197
+    - title: Slave to the Cursor
+      start: 313
   source: https://musicbrainz.org/release-group/e49cfc1f-c0e7-40f3-8145-1718ff61a0b8
   with_links: []
 - title: Gets Killed By Robots...
@@ -93,7 +102,7 @@ releases:
       type: youtube
       video: 2wkihyqEoIw
     tracks:
-    - title: A - Half Life - Let's Start Something
+    - title: Half Life - Let's Start Something
       start: 0
     - title: In/Humanity - Kill The Cop Inside
       start: 215
@@ -120,6 +129,15 @@ releases:
     embed:
       type: youtube
       video: Y55xae01zHI
+    tracks:
+    - title: In/Humanity - Bud Dwyer Superstar
+      start: 0
+    - title: In/Humanity - Nervous Laughter
+      start: 196
+    - title: Premonition - These Things Are A Drag
+      start: 454
+    - title: Premonition - I Am Not
+      start: 618
   source: https://musicbrainz.org/release-group/fa718ddc-38fc-4ad0-a1e0-fadbc9066546
   with_links:
   - name: Premonition
@@ -147,22 +165,22 @@ releases:
       - 05 - In-Humanity - Freedom De Las Machinas.mp3
       - 06 - In-Humanity - In-Humanity Is The Bastard.mp3
     tracks:
-    - title: Tinnitus
+    - title: Damad - Tinnitus
       seconds: 149.528
       side: Damad
-    - title: Slow Heal II
+    - title: Damad - Slow Heal II
       seconds: 248.297
       side: Damad
-    - title: Microcephalic Intro
+    - title: In/Humanity - Microcephalic Intro
       seconds: 44.725
       side: In-Humanity
-    - title: NOMPH
+    - title: In/Humanity - NOMPH
       seconds: 142.919
       side: In-Humanity
-    - title: Freedom De Las Machinas
+    - title: In/Humanity - Freedom De Las Machinas
       seconds: 177.296
       side: In-Humanity
-    - title: In-Humanity Is The Bastard
+    - title: In/Humanity - In-Humanity Is The Bastard
       seconds: 54.73
       side: In-Humanity
     source: editor
@@ -185,6 +203,17 @@ releases:
     embed:
       type: youtube
       video: Mlk2Z5K5VcE
+    tracks:
+    - title: Bonescratch - Adam
+      start: 0
+    - title: Bonescratch - This Isn't Me
+      start: 67
+    - title: Bonescratch - Nothing Case
+      start: 240
+    - title: In/Humanity - Dork Side Of The Farce
+      start: 323
+    - title: In/Humanity - We Shall Never Surrender
+      start: 407
   source: https://musicbrainz.org/release-group/5535468e-fb68-476f-b728-759fc60c9926
   with_links:
   - name: Bonescratch

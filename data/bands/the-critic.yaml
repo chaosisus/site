@@ -74,6 +74,15 @@ releases:
     embed:
       type: youtube
       video: ASeYaz2HQt0
+    tracks:
+    - title: Jersey Eyes
+      start: 0
+    - title: You've Lived A Life That Speaks Volumes For The Human Race
+      start: 150
+    - title: Elevators
+      start: 197
+    - title: Mia Wolf
+      start: 606
   source: https://www.discogs.com/release/3495278-Le-Critique-Excursion-DÉté
   with_links: []
 - title: The Critic
@@ -90,6 +99,17 @@ releases:
     embed:
       type: youtube
       video: S6uRJSMXM14
+    tracks:
+    - title: I Was A Metronome
+      start: 0
+    - title: This Is Apathetic. This Is The Test
+      start: 202
+    - title: Orange, MA
+      start: 513
+    - title: Retreat! Retreat!
+      start: 657
+    - title: The Truth About Dreaming
+      start: 930
   source: https://www.discogs.com/release/14604343-The-Critic-The-Critic
   with_links: []
 - title: Split Tour
@@ -107,6 +127,11 @@ releases:
     embed:
       type: youtube
       video: yPnKHvT6rP0
+    tracks:
+    - title: The Critic - Comprehension
+      start: 0
+    - title: Ten And Two - Hope Is A Dangerous Thing
+      start: 217
   source: https://www.discogs.com/release/3643544-The-Critic-Ten-And-Two-Split-Tour-7
   with_links:
   - name: Ten And Two

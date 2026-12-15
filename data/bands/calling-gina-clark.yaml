@@ -45,11 +45,11 @@ releases:
     width: 600
     height: 392
   listen:
-    url: https://www.youtube.com/watch?v=d9wsum_waCo
-    platform: youtube
+    url: https://callingginaclark.bandcamp.com/album/demo-tape
+    platform: bandcamp
     embed:
-      type: youtube
-      video: d9wsum_waCo
+      type: bandcamp
+      album: 3056540182
   source: https://www.discogs.com/release/3082320-CallingGinaClark-CallingGinaClark
   with_links: []
 - title: Bildung Der Erziehung

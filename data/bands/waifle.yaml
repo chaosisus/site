@@ -99,7 +99,7 @@ releases:
   type: split
   year: 1999
   with:
-  - The Anasazi–This Is A Party As Much As It Is A Funeral
+  - The Anasazi
   cover:
     url: https://i.ytimg.com/vi/azc13V-B6YI/maxresdefault.jpg
     width: 1280
@@ -110,10 +110,15 @@ releases:
     embed:
       type: youtube
       video: azc13V-B6YI
+    tracks:
+    - title: Waifle - Croaker Norge
+      start: 0
+    - title: The Anasazi - The Red Mercury Lesion Project
+      start: 112
   source: https://www.youtube.com/watch?v=azc13V-B6YI
   with_links:
-  - name: The Anasazi–This Is A Party As Much As It Is A Funeral
-    slug: null
+  - name: The Anasazi
+    slug: the-anasazi
 - title: And The Blood Will Come Down Like A Curtain
   type: ep
   year: 2000
@@ -165,9 +170,9 @@ releases:
       type: youtube
       video: tFqLep0CVs8
     tracks:
-    - title: Get The Kid With The Sideburns
+    - title: Waifle - Get The Kid With The Sideburns
       start: 0
-    - title: Hearts Divide
+    - title: Waifle - Hearts Divide
       start: 44
   source: https://www.youtube.com/watch?v=tFqLep0CVs8
   with_links:

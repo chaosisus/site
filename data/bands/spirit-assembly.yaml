@@ -46,6 +46,13 @@ releases:
     embed:
       type: youtube
       video: vXvB0bwRDh8
+    tracks:
+    - title: Equinox
+      start: 0
+    - title: It Wasn't Me
+      start: 287
+    - title: Pop Acculteration
+      start: 481
   source: https://musicbrainz.org/release-group/182a30a8-7f56-411c-9a85-312eddd556aa
 - title: Split
   type: split
@@ -62,6 +69,15 @@ releases:
     embed:
       type: youtube
       video: D7YspoVYZD0
+    tracks:
+    - title: Car vs. Driver - Peroxide
+      start: 0
+    - title: Car vs. Driver - You Win, Sucker
+      start: 158
+    - title: Spirit Assembly - In Order to Visualize
+      start: 286
+    - title: Spirit Assembly - Ingestion
+      start: 446
   source: https://musicbrainz.org/release-group/45690b67-03d0-4dac-b7d2-87d284d5dfb9
   with_links:
   - name: Car vs. Driver
@@ -80,6 +96,23 @@ releases:
     embed:
       type: youtube
       video: LxqS1szvCjs
+    tracks:
+    - title: Simple Transaction
+      start: 0
+    - title: Continuity Without Question
+      start: 209
+    - title: Nameless
+      start: 362
+    - title: Convention Invention
+      start: 590
+    - title: Self-Appointed Outcast
+      start: 710
+    - title: Pop Acculturation
+      start: 924
+    - title: Manmade
+      start: 1028
+    - title: Stain
+      start: 1165
   source: https://musicbrainz.org/release-group/065b7577-65a4-4179-871b-be53f969305b
 live:
 - title: Spirit Assembly "Pop Acculturation" live

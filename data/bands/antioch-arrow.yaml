@@ -51,6 +51,17 @@ releases:
     embed:
       type: youtube
       video: SnVA-ijtC4Y
+    tracks:
+    - title: Antioch Arrow - Stilts
+      start: 0
+    - title: Antioch Arrow - Time Square
+      start: 157
+    - title: Antioch Arrow - Fixed Orbit
+      start: 259
+    - title: Candle - Now Lost to Then
+      start: 394
+    - title: Candle - A Gain
+      start: 467
   source: https://musicbrainz.org/release-group/a205f5c7-93eb-3dc0-b420-15dee71bb6f4
   with_links:
   - name: Candle

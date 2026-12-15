@@ -39,11 +39,11 @@ releases:
     width: 480
     height: 360
   listen:
-    url: https://www.youtube.com/watch?v=hGAyuzo6yqE
-    platform: youtube
+    url: https://file13records.bandcamp.com/album/full-service-quartet
+    platform: bandcamp
     embed:
-      type: youtube
-      video: hGAyuzo6yqE
+      type: bandcamp
+      album: 17052831
   source: https://www.youtube.com/watch?v=hGAyuzo6yqE
 live: []
 members: []

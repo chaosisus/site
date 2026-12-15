@@ -53,6 +53,15 @@ releases:
     embed:
       type: youtube
       video: ZjlP9cik4vE
+    tracks:
+    - title: Knives And Greenwater - On Horsell Common
+      start: 0
+    - title: Knives And Greenwater - November 1992
+      start: 268
+    - title: Racebannon - On A Cloud Of Green Smoke
+      start: 473
+    - title: Racebannon - Jeff Seet
+      start: 671
   source: https://www.discogs.com/master/105538-Knives-And-Greenwater-Racebannon-Knives-And-Greenwater-Racebannon
   with_links:
   - name: Knives And Greenwater
@@ -145,13 +154,13 @@ releases:
       type: youtube
       video: KTD1iomKZd0
     tracks:
-    - title: "\U0001D42C\U0001D422\U0001D41D\U0001D41E \U0001D400 – Racebannon - Ookie"
+    - title: Racebannon - Ookie
       start: 0
-    - title: "\U0001D42C\U0001D422\U0001D41D\U0001D41E \U0001D401 – Mara'akate - No U In Accomodate"
+    - title: Mara'akate - No U In Accomodate
       start: 214
-    - title: "\U0001D42C\U0001D422\U0001D41D\U0001D41E \U0001D401 – Mara'akate - The Worst Kind"
+    - title: Mara'akate - The Worst Kind
       start: 292
-    - title: "\U0001D42C\U0001D422\U0001D41D\U0001D41E \U0001D401 – Mara'akate - Why And How"
+    - title: Mara'akate - Why And How
       start: 362
   source: https://musicbrainz.org/release-group/7741b6d8-0d7b-4290-8ac0-74935fe7e28d
   with_links:
@@ -172,6 +181,15 @@ releases:
     embed:
       type: youtube
       video: RiJitycElwI
+    tracks:
+    - title: 'The Disease - Whoops: Apocalypse'
+      start: 0
+    - title: The Disease - Yeah, Yeah
+      start: 72
+    - title: The Disease - I Want A Moustache, Damnit
+      start: 169
+    - title: Racebannon - What The Fuck Is A Chinese Downhill?
+      start: 268
   source: https://musicbrainz.org/release-group/5f58448d-17dd-49d2-ba91-644dfd04d23d
   with_links:
   - name: The Disease
@@ -199,7 +217,7 @@ releases:
     - title: Zann - Maschine Mensch
       start: 151
       side: A
-    - title: B Racebannon - The Myth of Monogamy
+    - title: Racebannon - The Myth of Monogamy
       start: 270
   source: https://musicbrainz.org/release-group/da80a2e6-c23e-42c8-bf63-99367c19301c
   with_links:
@@ -264,19 +282,19 @@ releases:
       type: youtube
       playlist: OLAK5uy_lKTZrC61cbQpInu_ezrU0vWQrHRkBVVhg
     tracks:
-    - title: I.
+    - title: Racebannon - I.
       seconds: 57
-    - title: II.
+    - title: Racebannon - II.
       seconds: 173
-    - title: III. (Make Me an Instrument of Worship)
+    - title: Racebannon - III. (Make Me an Instrument of Worship)
       seconds: 331
-    - title: IV.
+    - title: Racebannon - IV.
       seconds: 350
-    - title: V.
+    - title: Racebannon - V.
       seconds: 531
-    - title: VI.
+    - title: Racebannon - VI.
       seconds: 203
-    - title: VII.
+    - title: Racebannon - VII.
       seconds: 542
   source: https://musicbrainz.org/release-group/379292f9-a4a8-37b0-a6a1-2e594e5c941b
   with_links:
@@ -324,15 +342,15 @@ releases:
     tracks:
     - title: Helen Of Troy - Glory Everlasting
       seconds: 251
-    - title: Abaddon
+    - title: Helen Of Troy - Abaddon
       seconds: 322
-    - title: Obsolete Navigational Instruments
+    - title: Helen Of Troy - Obsolete Navigational Instruments
       seconds: 193
-    - title: Sewage Ain't Sexy
+    - title: Racebannon - Sewage Ain't Sexy
       seconds: 411
-    - title: Yr Mom's a Ninja
+    - title: Racebannon - Yr Mom's a Ninja
       seconds: 322
-    - title: Heavy and Awkward
+    - title: Racebannon - Heavy and Awkward
       seconds: 600
   source: https://musicbrainz.org/release-group/32042a64-e2a2-4548-a428-f7adf8b5f363
   with_links:
@@ -357,7 +375,7 @@ releases:
       - rO4CSKU5sxE
       - SB6B-XSQR2w
     tracks:
-    - title: The Killer
+    - title: Racebannon - The Killer
       seconds: 329
     - title: Majhas - Split with Racebannon [2005]
       seconds: 267
@@ -476,11 +494,11 @@ releases:
     width: 500
     height: 375
   listen:
-    url: https://www.youtube.com/watch?v=eNhpZMczF4g
-    platform: youtube
+    url: https://aurisapothecary.bandcamp.com/album/aax-068-unwanted-sounds
+    platform: bandcamp
     embed:
-      type: youtube
-      video: eNhpZMczF4g
+      type: bandcamp
+      album: 3735555024
   source: https://www.discogs.com/master/1294394-RCBNNN-Unwanted-Sounds
   with_links: []
 live:

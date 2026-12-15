@@ -45,11 +45,11 @@ releases:
     width: 204
     height: 200
   listen:
-    url: https://www.youtube.com/watch?v=J7tHsmOk3H8
-    platform: youtube
+    url: https://merkit.bandcamp.com/album/s-t-ep
+    platform: bandcamp
     embed:
-      type: youtube
-      video: J7tHsmOk3H8
+      type: bandcamp
+      album: 2771372251
   source: https://www.discogs.com/release/3016250-Merkit-Merkit
   with_links: []
 - title: Split
@@ -122,9 +122,9 @@ releases:
       - 197cFnYVszQ
       - J7tHsmOk3H8
     tracks:
-    - title: Hombrinus Dudes / Merkit Split [2008]
+    - title: Hombrinus Dudes - Split side
       seconds: 946
-    - title: Merkit side of the Hombrinus Dudes/MERKIT split LP
+    - title: Merkit - Split side
       seconds: 829
   source: https://www.discogs.com/release/3016343-Merkit-Hombrinus-Dudes-Merkit-Hombrinus-Dudes
   with_links:

@@ -88,6 +88,11 @@ releases:
     embed:
       type: youtube
       video: sUCQIqXi-Xc
+    tracks:
+    - title: Le Chant des Muets
+      start: 0
+    - title: Le Souvenir des Vivants
+      start: 265
   source: https://www.discogs.com/release/2929417
   with_links: []
 live: []

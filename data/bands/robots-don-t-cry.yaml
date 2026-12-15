@@ -67,11 +67,16 @@ releases:
     width: 600
     height: 569
   listen:
-    url: https://www.youtube.com/watch?v=K1ogb5drs7Y
+    url: https://www.youtube.com/watch?v=0LgaWU6paCo
     platform: youtube
     embed:
       type: youtube
-      video: K1ogb5drs7Y
+      video: 0LgaWU6paCo
+    tracks:
+    - title: Robots Don't Cry - Rickshaw Rickshaw Rickshaw
+      start: 0
+    - title: Shadows And The Silence - What Are We Vampires?
+      start: 296
   source: https://www.discogs.com/master/1745430-Shadows-And-The-Silence-Robots-Dont-Cry-Summer-Tour-7
   with_links:
   - name: Shadows And The Silence

@@ -88,12 +88,34 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://reversalofman.bandcamp.com/album/puritan-split
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=DQCXVCI4UsE
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 3835158801
-      track: 4037891916
+      type: youtube
+      video: DQCXVCI4UsE
+    tracks:
+    - title: Reversal Of Man - Pilot Gumby
+      start: 0
+    - title: Reversal Of Man - Theory Of Lamastra
+      start: 312
+    - title: Reversal Of Man - Slingshot
+      start: 460
+    - title: Reversal Of Man - Plaster Of Paris
+      start: 570
+    - title: Reversal Of Man - No Longer
+      start: 808
+    - title: Reversal Of Man - Roswell
+      start: 971
+    - title: Puritan - Never Meanin' No Harm
+      start: 1082
+    - title: Puritan - This Is Medicine
+      start: 1256
+    - title: Puritan - They Say 81
+      start: 1481
+    - title: Puritan - To Fall In Line...
+      start: 1690
+    - title: Puritan - From Inside A Carousel (Whispering)
+      start: 1892
   source: https://reversalofman.bandcamp.com/album/puritan-split
   with_links:
   - name: Puritan
@@ -205,64 +227,64 @@ releases:
       type: youtube
       video: xgeVVtTtX5Q
     tracks:
-    - title: Achicados
+    - title: Los Crudos - Achicados
       start: 0
       side: A
-    - title: En mi opinion
+    - title: Los Crudos - En mi opinion
       start: 61
       side: A
-    - title: No te debo nada
+    - title: Los Crudos - No te debo nada
       start: 138
       side: A
-    - title: Levantate!
+    - title: Los Crudos - Levantate!
       start: 192
       side: A
-    - title: La caida de latino america
+    - title: Los Crudos - La caida de latino america
       start: 258
       side: A
-    - title: Nos quieren como siempre
+    - title: Los Crudos - Nos quieren como siempre
       start: 352
       side: A
-    - title: No me vengan a salvar
+    - title: Los Crudos - No me vengan a salvar
       start: 382
       side: A
-    - title: Dejanos en paz
+    - title: Los Crudos - Dejanos en paz
       start: 436
       side: A
-    - title: Tierra de libertad?
+    - title: Los Crudos - Tierra de libertad?
       start: 499
       side: A
-    - title: Victorias y ganancias
+    - title: Los Crudos - Victorias y ganancias
       start: 565
       side: A
-    - title: Unidad prohibida
+    - title: Los Crudos - Unidad prohibida
       start: 627
       side: A
-    - title: The Lottery
+    - title: Reversal of Man - The Lottery
       start: 729
       side: B
-    - title: Dying On Cue
+    - title: Reversal of Man - Dying On Cue
       start: 823
       side: B
-    - title: Conjucture
+    - title: Reversal of Man - Conjucture
       start: 866
       side: B
-    - title: Hills Have Eyes
+    - title: Reversal of Man - Hills Have Eyes
       start: 917
       side: B
-    - title: Transfer Zounds
+    - title: Reversal of Man - Transfer Zounds
       start: 1018
       side: B
-    - title: Hand Me Complaints Please
+    - title: Reversal of Man - Hand Me Complaints Please
       start: 1055
       side: B
-    - title: Rubberneck Telepathy
+    - title: Reversal of Man - Rubberneck Telepathy
       start: 1152
       side: B
-    - title: Idle adolescents
+    - title: Reversal of Man - Idle adolescents
       start: 1220
       side: B
-    - title: Twenty Second Example of Repetitive Nature
+    - title: Reversal of Man - Twenty Second Example of Repetitive Nature
       start: 1281
       side: B
   source: https://www.discogs.com/release/2014015-Los-Crudos-Reversal-Of-Man-Los-Crudos-Reversal-Of-Man

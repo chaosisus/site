@@ -158,11 +158,11 @@ releases:
     width: 560
     height: 500
   listen:
-    url: https://www.youtube.com/watch?v=4hjO7d-6bSk
-    platform: youtube
+    url: https://stiffslack.bandcamp.com/album/-
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 4hjO7d-6bSk
+      type: bandcamp
+      album: 4011778053
   source: https://www.discogs.com/release/4488696-Sora-10-灯台の上で待つ
 live: []
 members:

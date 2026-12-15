@@ -65,11 +65,18 @@ releases:
     width: 591
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=pbBRssS7Ti0
+    url: https://www.youtube.com/watch?v=fT6GCCr04AE
     platform: youtube
     embed:
       type: youtube
-      video: pbBRssS7Ti0
+      video: fT6GCCr04AE
+    tracks:
+    - title: Twelve Hour Turn - Wide Awake
+      start: 0
+    - title: Twelve Hour Turn - Flowers For The Dead
+      start: 196
+    - title: Engine Down - Dead Letter
+      start: 324
   source: https://www.discogs.com/master/337140-Engine-Down-Twelve-Hour-Turn-Split-7-Recording
   with_links:
   - name: Engine Down

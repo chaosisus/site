@@ -46,6 +46,17 @@ releases:
     embed:
       type: youtube
       video: -yWkrFbGJAQ
+    tracks:
+    - title: Rentamerica - Ogoni Nine
+      start: 0
+    - title: Rentamerica - This Is Not Love
+      start: 112
+    - title: Rentamerica - Stop The War Against The Homeless
+      start: 241
+    - title: Polestar - Circle Of Life
+      start: 319
+    - title: Polestar - There Is Only Us
+      start: 535
   source: https://www.youtube.com/watch?v=-yWkrFbGJAQ
   with_links:
   - name: Polestar
@@ -66,22 +77,22 @@ releases:
       type: youtube
       video: O_BpdwACA3U
     tracks:
-    - title: Agna Moraine's Autobiography – Harvest Of Breath
+    - title: Agna Moraine's Autobiography - Harvest Of Breath
       start: 0
       side: A
-    - title: Agna Moraine's Autobiography – Uncharted Waters
+    - title: Agna Moraine's Autobiography - Uncharted Waters
       start: 92
       side: A
-    - title: Agna Moraine's Autobiography – Choking In The Rain
+    - title: Agna Moraine's Autobiography - Choking In The Rain
       start: 278
       side: A
-    - title: Rentamerica – A Child Dies
+    - title: Rentamerica - A Child Dies
       start: 367
       side: B
-    - title: Rentamerica – Border Control
+    - title: Rentamerica - Border Control
       start: 493
       side: B
-    - title: Rentamerica – 19 Years
+    - title: Rentamerica - 19 Years
       start: 609
       side: B
   source: https://www.youtube.com/watch?v=O_BpdwACA3U

@@ -112,9 +112,9 @@ releases:
       type: youtube
       video: EKUC-46e2r0
     tracks:
-    - title: Love Song - Fordirelifesake (The Cure cover)
+    - title: Fordirelifesake - Love Song (The Cure cover)
       start: 0
-    - title: That's Enough - Endzweck (SNUFF cover)
+    - title: Endzweck - That's Enough (SNUFF cover)
       start: 151
   source: https://musicbrainz.org/release-group/0658f5d9-08c8-4981-8f1f-46b3eaa22247
   with_links:
@@ -169,11 +169,11 @@ releases:
       - 2beWinzjDYY
       - JKC6pKjxjHA
     tracks:
-    - title: Box the Compass (Fill on eight)
+    - title: Box The Compass - Fill on eight
       seconds: 215
-    - title: Destination
+    - title: Endzweck - Destination
       seconds: 128
-    - title: Isolated will
+    - title: Endzweck - Isolated will
       seconds: 169
   source: https://www.discogs.com/release/2945747-Box-The-Compass-Endzweck-Box-The-Compass-Endzweck
   with_links:
@@ -275,6 +275,9 @@ releases:
     embed:
       type: youtube
       video: Tf8TPJ2LL7E
+    tracks:
+    - title: Endzweck / Last Alliance - Resistance
+      start: 0
   source: https://www.discogs.com/release/20057566-Endzweck-Last-Alliance-Endzweck-x-Last-Alliance
   with_links:
   - name: Last Alliance
@@ -334,6 +337,15 @@ releases:
       type: youtube
       video: F8IjLRqEHJ4
     source: editor
+    tracks:
+    - title: Apathetic Expression
+      start: 0
+    - title: Take Action
+      start: 163
+    - title: Knowledge
+      start: 298
+    - title: Drain Me
+      start: 471
   source: https://www.discogs.com/release/10572580-Endzweck-Tales-Of-The-Jazz-Age
 - title: All The Sad Young Men
   type: ep

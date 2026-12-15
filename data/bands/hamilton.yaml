@@ -77,6 +77,13 @@ releases:
     embed:
       type: youtube
       video: dTFtdL28CGo
+    tracks:
+    - title: Hamilton - Words for Anything
+      start: 0
+    - title: Hamilton - Alaska Ironclad
+      start: 111
+    - title: Paperback - Translator
+      start: 317
   source: https://www.discogs.com/release/5983969-Hamilton-11-Paperback-Split
   with_links:
   - name: Paperback

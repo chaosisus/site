@@ -58,11 +58,16 @@ releases:
     width: 588
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=BkbuyyX2Y6g
+    url: https://www.youtube.com/watch?v=ndQ7NP4kNKY
     platform: youtube
     embed:
       type: youtube
-      video: BkbuyyX2Y6g
+      video: ndQ7NP4kNKY
+    tracks:
+    - title: Kodan Armada - Kodan Armada Gave Me The Clap
+      start: 0
+    - title: Pretty Faces - Pretty Faces... Broke My Shit Up
+      start: 370
   source: https://www.discogs.com/release/3277486-Kodan-Armada-Pretty-Faces-Kodan-Armada-Pretty-Faces
   with_links:
   - name: Kodan Armada
@@ -82,6 +87,19 @@ releases:
     embed:
       type: youtube
       video: 7OUkPMxPwBE
+    tracks:
+    - title: How To Beat A Dead Horse - Liars Make Great Actors
+      start: 0
+    - title: How To Beat A Dead Horse - 1001 Pyramid Schemes For Ambulance Drivers
+      start: 175
+    - title: How To Beat A Dead Horse - Cocoon Of Grand Muses
+      start: 288
+    - title: Pretty Faces - Ugliness Is A Birth Defect
+      start: 475
+    - title: Pretty Faces - Prognosis Negative
+      start: 607
+    - title: Pretty Faces - One Night Only
+      start: 772
   source: https://www.discogs.com/master/2941417-How-To-Beat-A-Dead-Horse-Pretty-Faces-Pretty-Faces-How-To-Beat-A-Dead-Horse
   with_links:
   - name: How To Beat A Dead Horse

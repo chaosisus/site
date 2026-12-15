@@ -78,11 +78,11 @@ releases:
     width: 600
     height: 596
   listen:
-    url: https://www.youtube.com/watch?v=FZZbi87FGdQ
-    platform: youtube
+    url: https://rejuvenationrecords.bandcamp.com/album/reju022-brume-retina-hiro-split-10-lp
+    platform: bandcamp
     embed:
-      type: youtube
-      video: FZZbi87FGdQ
+      type: bandcamp
+      album: 2095745615
   source: https://www.discogs.com/master/127904-Brume-Retina-Hiro-17-Brume-Retina-Hiro
   with_links:
   - name: Hiro

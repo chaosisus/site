@@ -45,6 +45,13 @@ releases:
     embed:
       type: youtube
       video: YY4DgcXUz4k
+    tracks:
+    - title: Don't Use Hooks
+      start: 0
+    - title: Milk Drinker
+      start: 232
+    - title: Empty Battle
+      start: 380
   source: https://www.youtube.com/watch?v=YY4DgcXUz4k
 - title: Split
   type: split

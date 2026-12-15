@@ -47,11 +47,11 @@ releases:
     width: 600
     height: 585
   listen:
-    url: https://www.youtube.com/watch?v=fIFSxJUWXX0
-    platform: youtube
+    url: https://sieveandsandrecords.bandcamp.com/album/split-7-aussit-t-mort-the-catalyst
+    platform: bandcamp
     embed:
-      type: youtube
-      video: fIFSxJUWXX0
+      type: bandcamp
+      album: 1247483559
   source: https://musicbrainz.org/release-group/9f3f111b-cf04-4a70-9c77-9b72694fb128
   with_links:
   - name: Aussitôt Mort

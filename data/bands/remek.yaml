@@ -66,28 +66,6 @@ releases:
   year: 2012
   with:
   - Child Meadow
-  - Paperplanecrash
-  cover:
-    url: https://f4.bcbits.com/img/a2232943965_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://remekdiy.bandcamp.com/album/split-lp-w-child-meadow
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1492035287
-  source: https://remekdiy.bandcamp.com/album/split-lp-w-child-meadow
-  with_links:
-  - name: Child Meadow
-    slug: child-meadow
-  - name: Paperplanecrash
-    slug: null
-- title: Split
-  type: split
-  year: 2012
-  with:
-  - Child Meadow
   cover:
     url: https://f4.bcbits.com/img/a1084330926_10.jpg
     width: 1200
@@ -106,7 +84,6 @@ releases:
   type: split
   year: 2013
   with:
-  - Child Meadow
   - Paperplanecrash
   cover:
     url: https://f4.bcbits.com/img/a1477726004_10.jpg
@@ -120,8 +97,6 @@ releases:
       album: 3930054853
   source: https://remekdiy.bandcamp.com/album/split-lp-w-paperplanecrash
   with_links:
-  - name: Child Meadow
-    slug: child-meadow
   - name: Paperplanecrash
     slug: null
 - title: LP

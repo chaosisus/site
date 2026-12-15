@@ -51,6 +51,15 @@ releases:
     embed:
       type: youtube
       video: n04FPb_Xz9I
+    tracks:
+    - title: New Rocket
+      start: 0
+    - title: Crash Course
+      start: 192
+    - title: T-Minus 60 Years
+      start: 372
+    - title: Second Cousin
+      start: 546
   source: https://musicbrainz.org/release-group/e1b185c4-fdce-357a-8b6a-b7e2e9d5b4ac
   with_links: []
 - title: Split
@@ -137,6 +146,11 @@ releases:
     embed:
       type: youtube
       video: 2sOaF_7NMuE
+    tracks:
+    - title: Kerosene 454 - Some Walk
+      start: 0
+    - title: Angel Hair - Kisses
+      start: 225
   source: https://musicbrainz.org/release-group/d577ac9f-b52f-4c4e-bf99-a7c49dcaa776
   with_links:
   - name: Kerosene 454

@@ -50,6 +50,19 @@ releases:
     embed:
       type: youtube
       video: rhBi6zyLrO8
+    tracks:
+    - title: Untitled 1
+      start: 0
+    - title: Untitled 2
+      start: 239
+    - title: Untitled 3
+      start: 621
+    - title: Untitled 4
+      start: 863
+    - title: Its Opposite Day.. I Love You
+      start: 1048
+    - title: Untitled 6
+      start: 1367
   source: https://www.youtube.com/watch?v=rhBi6zyLrO8
 - title: Mustaphamond
   type: ep
@@ -65,6 +78,11 @@ releases:
     embed:
       type: youtube
       video: 1YtsI1uC6QM
+    tracks:
+    - title: Flammable Dreams for a Culture of Nightmares
+      start: 0
+    - title: It's Opposite Day I Love You
+      start: 224
   source: https://www.youtube.com/watch?v=1YtsI1uC6QM
 live: []
 members:

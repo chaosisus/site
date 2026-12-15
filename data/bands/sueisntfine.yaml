@@ -69,11 +69,11 @@ releases:
     width: 600
     height: 566
   listen:
-    url: https://www.youtube.com/watch?v=l-d0vCHXN5E
-    platform: youtube
+    url: https://blessmymadness.bandcamp.com/album/beat-the-babysitters-boyfriend-sueisntfine-blessmymadness-slavonian-violence-3-way-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: l-d0vCHXN5E
+      type: bandcamp
+      album: 733859093
   source: https://www.discogs.com/release/7227419-Sueisntfine-Beat-The-Babysitters-Boyfriend-Blessmymadness-Slavonian-Violence
   with_links:
   - name: Beat The Babysitter's Boyfriend

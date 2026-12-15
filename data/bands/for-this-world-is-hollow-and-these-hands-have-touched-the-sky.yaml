@@ -48,11 +48,11 @@ releases:
     width: 584
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=f5qqHdvW1mI
-    platform: youtube
+    url: https://partywoundz.bandcamp.com/album/far-away-friends
+    platform: bandcamp
     embed:
-      type: youtube
-      video: f5qqHdvW1mI
+      type: bandcamp
+      album: 1585850370
   source: https://www.discogs.com/release/9594655-Manbearpig-2-Nai-Harvest-Cavalcades-For-This-World-Is-Hollow-And-These-Hands-Have-Touched-The-Sky-Fa
   with_links:
   - name: Manbearpig

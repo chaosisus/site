@@ -40,6 +40,9 @@ releases:
     embed:
       type: youtube
       video: kWJrkWxV_OY
+    tracks:
+    - title: изнутри
+      start: 0
   source: https://www.youtube.com/watch?v=kWJrkWxV_OY
   with_links: []
 live: []

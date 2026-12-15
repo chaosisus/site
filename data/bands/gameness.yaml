@@ -83,19 +83,19 @@ releases:
       - 04 - Boog-ïa - Bruise.mp3
       - 05 - Boog-ïa - 49 Th Martyr.mp3
     tracks:
-    - title: No Need to Lie
+    - title: Gameness - No Need to Lie
       seconds: 203.001
       side: Gameness
-    - title: Servants Against Central Nervous System
+    - title: Gameness - Servants Against Central Nervous System
       seconds: 43.393
       side: Gameness
-    - title: Honor
+    - title: Gameness - Honor
       seconds: 199.553
       side: Gameness
-    - title: Bruise
+    - title: Boog-Ïa - Bruise
       seconds: 234.191
       side: Boog-ïa
-    - title: 49 Th Martyr
+    - title: Boog-Ïa - 49 Th Martyr
       seconds: 162.224
       side: Boog-ïa
     source: editor
@@ -219,11 +219,40 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=YQ4oGXaVzu8
-    platform: youtube
+    url: https://archive.org/details/Gameness_AmenRa_Gantz_Vuur_splitCD
+    platform: archive
     embed:
-      type: youtube
-      video: YQ4oGXaVzu8
+      type: archive
+      item: Gameness_AmenRa_Gantz_Vuur_splitCD
+      files:
+      - 01-GAMENESS-ressucite.mp3
+      - 02-GAMENESS-immobile_destine.mp3
+      - 03-AMENRA-promise.mp3
+      - 04-AMENRA-offerande.mp3
+      - 05-GANTZ-hors_condition.mp3
+      - 06-GANTZ-porte_par_le_vide.mp3
+      - 07-VUUR-state_one.mp3
+      - 08-VUUR-dying_breed.mp3
+      - 09-VUUR-bitter.mp3
+    tracks:
+    - title: Gameness - Ressuscites Et Remeurs
+      seconds: 382.82
+    - title: Gameness - Immobile Destinée
+      seconds: 227.16
+    - title: Amenra - A Promise To Make
+      seconds: 255.79
+    - title: Amenra - Offerande .This Is The Body Of Christ.
+      seconds: 239.41
+    - title: Gantz - Hors Condition .La Mélodie Du Chaos.
+      seconds: 427.36
+    - title: Gantz - Porté Par Le Vide
+      seconds: 308.09
+    - title: Vuur - State One
+      seconds: 118.36
+    - title: Vuur - Dying Breed
+      seconds: 187.01
+    - title: Vuur - Bitter
+      seconds: 116.66
   source: https://www.discogs.com/release/797818-Gameness-Amen-Ra-Gantz-Vuur-Gameness-Amen-Ra-Gantz-Vuur
   with_links:
   - name: Amenra

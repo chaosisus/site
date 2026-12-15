@@ -46,6 +46,11 @@ releases:
     embed:
       type: youtube
       video: At7aNZOvuBE
+    tracks:
+    - title: Ebola
+      start: 0
+    - title: Encountering Mountains
+      start: 224
   source: https://www.youtube.com/watch?v=At7aNZOvuBE
 - title: Demo Tracks
   type: ep
@@ -61,6 +66,11 @@ releases:
     embed:
       type: youtube
       video: htTsFvMPsfc
+    tracks:
+    - title: Fortabelse
+      start: 0
+    - title: Untitled
+      start: 222
   source: https://www.youtube.com/watch?v=htTsFvMPsfc
 live: []
 members: []
