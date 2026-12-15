@@ -163,12 +163,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://apostlesoferis.bandcamp.com/album/apostles-of-eris-pique-split
+    url: https://larry187.bandcamp.com/album/pique-apostles-of-eris
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2366897263
-      track: 822739484
+      album: 176616863
+      track: 3094912904
   source: https://apostlesoferis.bandcamp.com/album/apostles-of-eris-pique-split
   with_links:
   - name: Pique
@@ -223,11 +223,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://apostlesoferis.bandcamp.com/album/ennui-split
+    url: https://ennui631.bandcamp.com/album/ennui-apostles-of-eris
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1953415061
+      album: 2716534340
+      track: 3901046189
   source: https://apostlesoferis.bandcamp.com/album/ennui-split
   with_links:
   - name: Ennui

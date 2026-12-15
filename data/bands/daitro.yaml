@@ -159,11 +159,18 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://daitro.bandcamp.com/album/split-w-ampere
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=-o1NAC_e_rc
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 2919546222
+      type: youtube
+      video: -o1NAC_e_rc
+    tracks:
+    - start: 0
+      title: Ampere - Escapism
+    - start: 98
+      title: Ampere - Diffident Dissonance
+    - start: 163
+      title: Daïtro - La Substance Et La Matière
   source: https://daitro.bandcamp.com/album/split-w-ampere
   with_links:
   - name: Ampere

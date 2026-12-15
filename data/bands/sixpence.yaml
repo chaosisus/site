@@ -67,20 +67,18 @@ releases:
     width: 593
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=nUr3uob_gns
+    url: https://www.youtube.com/watch?v=3x9TFDfeIcc
     platform: youtube
     embed:
       type: youtube
-      video: nUr3uob_gns
+      video: 3x9TFDfeIcc
     tracks:
-    - title: A Sixpence – Prophecy
+    - title: Envy - Guilt
       start: 0
-    - title: Envy – Guilt
-      start: 305
-      side: B
-    - title: Envy – Castle Of Lies
-      start: 491
-      side: B
+    - title: Envy - Castle of lies
+      start: 181
+    - title: Sixpence - Prophecy
+      start: 384
   source: https://www.discogs.com/release/1458794-Envy-2-Sixpence-Envy-Sixpence
   with_links:
   - name: Envy

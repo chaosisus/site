@@ -60,11 +60,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://cienfuegos1.bandcamp.com/album/cienfuegos-de-carne-e-flor-split
+    url: https://decarneeflor.bandcamp.com/album/cienfuegos-de-carne-e-flor
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1991491379
+      album: 1046155207
+      track: 1648916391
   source: https://cienfuegos1.bandcamp.com/album/cienfuegos-de-carne-e-flor-split
   with_links:
   - name: De Carne e Flor

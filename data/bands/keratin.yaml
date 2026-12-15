@@ -63,12 +63,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://keratin.bandcamp.com/album/lack-four-way-split
+    url: https://middlemanrecords.bandcamp.com/album/lack
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 4121084587
-      track: 3911120505
+      album: 2753484206
+      track: 1480058412
   source: https://keratin.bandcamp.com/album/lack-four-way-split
   with_links:
   - name: Atameo

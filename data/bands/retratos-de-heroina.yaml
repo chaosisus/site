@@ -126,12 +126,24 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://retratosdeheroina.bandcamp.com/album/split-tokkan
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=OYCShg76fOM
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 377598236
-      track: 1398498126
+      type: youtube
+      video: OYCShg76fOM
+    tracks:
+    - title: Retratos de heroína – Tsuchimikado Kuon
+      start: 0
+    - title: Retratos de heroína – Yamamoto Naoko
+      start: 54
+    - title: Retratos de heroína – Akemi Homura
+      start: 156
+    - title: 吶喊 (Tokkan) – 6
+      start: 240
+    - title: 吶喊 (Tokkan) – 7
+      start: 341
+    - title: 吶喊 (Tokkan) – 8
+      start: 535
   source: https://retratosdeheroina.bandcamp.com/album/split-tokkan
   with_links:
   - name: tokkan

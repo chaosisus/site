@@ -79,11 +79,20 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://youthnovel.bandcamp.com/album/the-gentle-harm-of-tradition
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=LdRxydQ_Mjk
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 2372733316
+      type: youtube
+      video: LdRxydQ_Mjk
+    tracks:
+    - title: V
+      start: 0
+    - title: VI
+      start: 172
+    - title: Each Day A Gift
+      start: 359
+    - title: From Me To You
+      start: 446
   source: https://musicbrainz.org/release-group/330e2949-93f2-433e-858f-f1311a7ff1b5
   with_links:
   - name: Coma Regalia

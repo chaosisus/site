@@ -45,24 +45,24 @@ releases:
     width: 600
     height: 598
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_l7gP0LPBOL8hi6kROBE-9RlpUH9Vb3pqU
+    url: https://www.youtube.com/watch?v=ZLwKqcEnpdA
     platform: youtube
     embed:
       type: youtube
-      playlist: OLAK5uy_l7gP0LPBOL8hi6kROBE-9RlpUH9Vb3pqU
+      video: ZLwKqcEnpdA
     tracks:
     - title: the impression on the bed is the only thing holding me together
-      seconds: 197
+      start: 0
     - title: burn victim
-      seconds: 86
+      start: 196
     - title: biltmore
-      seconds: 184
+      start: 281
     - title: so help me god
-      seconds: 175
+      start: 464
     - title: untitled
-      seconds: 141
-    - title: trying to write a song that sounds like a painting looks
-      seconds: 185
+      start: 638
+    - title: trying to write a song about how a painting looks
+      start: 779
   source: https://www.discogs.com/master/4332642-agile-6-fingerswoventogether-Opposition-Dolls-3-way-split-
   with_links:
   - name: agile

@@ -127,11 +127,11 @@ releases:
     width: 500
     height: 500
   listen:
-    url: https://www.youtube.com/watch?v=hM_LTyH1F7M
-    platform: youtube
+    url: https://stonehengerecords.bandcamp.com/album/split-4
+    platform: bandcamp
     embed:
-      type: youtube
-      video: hM_LTyH1F7M
+      type: bandcamp
+      album: 1091424818
   source: https://musicbrainz.org/release-group/ce032506-eeda-3df7-a074-7cdd00c9699c
   with_links:
   - name: '1905'

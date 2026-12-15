@@ -94,12 +94,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://childmeadow.bandcamp.com/album/split-12-with-remek
+    url: https://winhteinrecords.bandcamp.com/album/remek-child-meadow
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2385376483
-      track: 2812481215
+      album: 2271750112
   source: https://childmeadow.bandcamp.com/album/split-12-with-remek
   with_links:
   - name: Remek

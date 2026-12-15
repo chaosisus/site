@@ -123,11 +123,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://eaglehaslanded.bandcamp.com/album/split-12-with-foxmoulder
+    url: https://boslevanrecords.bandcamp.com/album/br22-split-12
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 482599651
+      album: 135387180
+      track: 1134465471
   source: https://eaglehaslanded.bandcamp.com/album/split-12-with-foxmoulder
   with_links:
   - name: Foxmoulder

@@ -123,26 +123,11 @@ releases:
     width: 500
     height: 500
   listen:
-    url: https://www.youtube.com/watch?v=IsPVtiAsc4o
-    platform: youtube
+    url: https://twelvehourturn.bandcamp.com/album/split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: IsPVtiAsc4o
-    tracks:
-    - title: I hate myself – Fred Mertz was most likely a bad poet and a pervert
-      start: 0
-    - title: I hate myself – Song for all the young casanovas and casanovettes
-      start: 434
-    - title: I hate myself – Kamikaze
-      start: 726
-    - title: Twelve Hour Turn – Pennyloafer
-      start: 1286
-    - title: Twelve Hour Turn – Jack Bailey Vs. Mt. Airy, North Carolina
-      start: 1520
-    - title: Twelve Hour Turn – Call Chance
-      start: 1863
-    - title: Twelve Hour Turn – Clothesline
-      start: 2080
+      type: bandcamp
+      album: 3627287690
   source: https://musicbrainz.org/release-group/d0fc5081-81fc-3481-8edb-18df7223d39f
   with_links:
   - name: Twelve Hour Turn

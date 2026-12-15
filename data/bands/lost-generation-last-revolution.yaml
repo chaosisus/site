@@ -43,12 +43,22 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://lglr.bandcamp.com/album/split-w-aspergers
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=YEdLNlJRRqs
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 1226086117
-      track: 2770773522
+      type: youtube
+      video: YEdLNlJRRqs
+    tracks:
+    - title: Ryer In The Catch
+      start: 0
+    - title: Half-Dead Morning In The Yard
+      start: 35
+    - title: Recycled
+      start: 86
+    - title: Побег
+      start: 143
+    - title: Превращение
+      start: 295
   source: https://lglr.bandcamp.com/album/split-w-aspergers
   with_links:
   - name: Aspergers

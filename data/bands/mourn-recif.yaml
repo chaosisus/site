@@ -61,22 +61,11 @@ releases:
     width: 582
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=NsWQZXmi5cM
-    platform: youtube
+    url: https://zegemabeachrecords.bandcamp.com/album/mourn-recif-x-a-recorded-dawn-split
+    platform: bandcamp
     embed:
-      type: youtube
-      video: NsWQZXmi5cM
-    tracks:
-    - title: Our Kids Are Orchids
-      start: 0
-    - title: Twelves
-      start: 101
-    - title: Pyramids as a Weapon
-      start: 229
-    - title: An Entire Life for a Single Cause
-      start: 275
-    - title: Forgotten, at Last
-      start: 602
+      type: bandcamp
+      album: 2196499679
   source: https://www.discogs.com/release/37523565-Mourn-Recif-A-Recorded-Dawn-Mourn-Recif-X-A-Recorded-Dawn
   with_links:
   - name: A Recorded Dawn

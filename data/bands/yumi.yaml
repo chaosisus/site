@@ -58,11 +58,16 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://yumisg.bandcamp.com/album/split-7-with-heaven-in-her-arms-jp
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=0G--3IBet9g
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 2815966778
+      type: youtube
+      video: 0G--3IBet9g
+    tracks:
+    - title: 白夜の再結晶
+      start: 0
+    - title: Empty Circle
+      start: 414
   source: https://yumisg.bandcamp.com/album/split-7-with-heaven-in-her-arms-jp
   with_links:
   - name: Heaven In Her Arms

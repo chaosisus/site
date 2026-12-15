@@ -58,12 +58,24 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://lemat.bandcamp.com/album/le-mat-lord-snow-split
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=BB024AVYjt4
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 1581346828
-      track: 206435212
+      type: youtube
+      video: BB024AVYjt4
+    tracks:
+    - title: Lord Snow – El Spiritu De La Colmena
+      start: 0
+      side: A
+    - title: Lord Snow – Moloko Vellocet
+      start: 120
+      side: A
+    - title: Lemat – Saudade
+      start: 283
+      side: B
+    - title: Lemat – Temperance
+      start: 431
+      side: B
   source: https://lemat.bandcamp.com/album/le-mat-lord-snow-split
   with_links:
   - name: LORD SNOW

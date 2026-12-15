@@ -96,12 +96,26 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://aghast1.bandcamp.com/album/split-mcd-10-w-1000-travels-of-jawaharlal
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=_y7VYM_BxEo
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 3668261870
-      track: 2311235812
+      type: youtube
+      video: _y7VYM_BxEo
+    tracks:
+    - title: Aghast – Téléscope
+      start: 0
+    - title: Aghast – Oxygène
+      start: 152
+    - title: Aghast – Medium Is The Message
+      start: 363
+    - title: Aghast – My Friend Slobodane
+      start: 557
+    - title: 1000 Travels of Jawaharlal – Jibun Ga Tatteiru Tokoro (The Place I Stand)
+      start: 805
+    - title: 1000 Travels of Jawaharlal – Teo Nobaseba (Reach Out)
+      start: 980
+    - title: 1000 Travels of Jawaharlal – Orireba Iidake (Can Only Get Off)
+      start: 1150
   source: https://aghast1.bandcamp.com/album/split-mcd-10-w-1000-travels-of-jawaharlal
   with_links:
   - name: 1000 TRAVELS OF JAWAHARLAL

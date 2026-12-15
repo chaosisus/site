@@ -225,11 +225,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://raeinband.bandcamp.com/album/raein-loma-prieta-split
+    url: https://lomaprietaband.bandcamp.com/album/loma-prieta-raein-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1931265247
+      album: 3498396654
+      track: 4163410921
   source: https://raeinband.bandcamp.com/album/raein-loma-prieta-split
   with_links:
   - name: Loma Prieta

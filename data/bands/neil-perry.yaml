@@ -81,11 +81,57 @@ releases:
     width: 600
     height: 597
   listen:
-    url: https://www.youtube.com/watch?v=UsZ_Lt2somw
+    url: https://www.youtube.com/watch?v=yF4ORdPScOo
     platform: youtube
     embed:
       type: youtube
-      video: UsZ_Lt2somw
+      video: yF4ORdPScOo
+    tracks:
+    - title: Neil Perry - There Will Come Soft Rains
+      start: 0
+      side: A
+    - title: Neil Perry - You Can't Fight Jose Cuervo And Win
+      start: 82
+      side: A
+    - title: Neil Perry - Don't Even Try To Start A Honda Accord While It's In Drive
+      start: 124
+      side: A
+    - title: Neil Perry - Bluebook Bedtime Story
+      start: 158
+      side: A
+    - title: Neil Perry - Trips To Baltimore
+      start: 215
+      side: A
+    - title: Neil Perry - Friends That Fuck
+      start: 244
+      side: A
+    - title: Neil Perry - Luc Fucked The Prom Queen
+      start: 272
+      side: A
+    - title: Neil Perry - When My Favorite Sports Team Loses, It Makes Me Want To Hit My Girlfriend
+      start: 315
+      side: A
+    - title: Neil Perry - If This Is A Show About God I'm Gonna Kill You Mauro
+      start: 358
+      side: A
+    - title: A Satellite Crash - El Chupacabras
+      start: 429
+      side: B
+    - title: A Satellite Crash - I Renounce My Citizenship
+      start: 568
+      side: B
+    - title: A Satellite Crash - Spectre Of Monroe
+      start: 636
+      side: B
+    - title: A Satellite Crash - Love Song For J Alfred Prufrock
+      start: 827
+      side: B
+    - title: A Satellite Crash - Native Son
+      start: 1006
+      side: B
+    - title: A Satellite Crash - New Domino Theory
+      start: 1099
+      side: B
   source: https://www.discogs.com/master/1243865-Neil-Perry-2-A-Satellite-Crash-Split-LP
   with_links:
   - name: A Satellite Crash
@@ -157,11 +203,27 @@ releases:
     width: 600
     height: 595
   listen:
-    url: https://www.youtube.com/watch?v=OZ_qd2sIf5I
+    url: https://www.youtube.com/watch?v=KXYqpHFSJNc
     platform: youtube
     embed:
       type: youtube
-      video: OZ_qd2sIf5I
+      video: KXYqpHFSJNc
+    tracks:
+    - title: Neil Perry – Breathing With One Bad Lung
+      start: 0
+      side: A
+    - title: Neil Perry – There's A Fine Line Between Thrift Store And White Trash
+      start: 80
+      side: A
+    - title: Neil Perry – A Friend Is A Lesson To Be Learned
+      start: 139
+      side: A
+    - title: Kaospilot – 16.6.2000
+      start: 240
+      side: B
+    - title: Kaospilot – The Noise From The Bell Killed Me
+      start: 325
+      side: B
   source: https://www.discogs.com/master/346725-Neil-Perry-2-Kaospilot-Neil-Perry-Kaospilot
   with_links:
   - name: Kaospilot

@@ -80,11 +80,28 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://analena.bandcamp.com/album/its-never-too-late-to-split-up
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=jbA7HbF7n_s
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 1609603411
+      type: youtube
+      video: jbA7HbF7n_s
+    tracks:
+    - title: Analena - Starcrossed Logistics
+      start: 0
+    - title: Analena - The Metaphorical Approach
+      start: 229
+    - title: Analena - Ways of Seeing
+      start: 400
+    - title: Analena - Walker Between Worlds
+      start: 583
+    - title: Sensual Love - Planets Mistaken for Stars
+      start: 768
+    - title: Sensual Love - Hands Off My Flip-Flops
+      start: 995
+    - title: Sensual Love - Der Pfarrer
+      start: 1180
+    - title: Sensual Love - Freizügige Selbstkontrolle
+      start: 1438
   source: https://analena.bandcamp.com/album/its-never-too-late-to-split-up
   with_links:
   - name: Sensual Love

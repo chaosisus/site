@@ -786,22 +786,12 @@ releases:
     width: 600
     height: 450
   listen:
-    url: https://www.youtube.com/watch?v=JbntlUCJKqk
-    platform: youtube
+    url: https://burialetiquette.bandcamp.com/album/held-tight-in-fragile-embraces
+    platform: bandcamp
     embed:
-      type: youtube
-      video: JbntlUCJKqk
-    tracks:
-    - title: burial etiquette - gentle wings
-      start: 0
-    - title: burial etiquette - create tension
-      start: 264
-    - title: coma regalia - measure the weight
-      start: 385
-    - title: coma regalia - to merely speak
-      start: 521
-    - title: coma regalia - aesthetic contaminant
-      start: 650
+      type: bandcamp
+      album: 729759437
+      track: 3644007460
   source: https://www.discogs.com/master/1819160-Burial-Etiquette-Coma-Regalia-Held-Tight-In-Fragile-Embraces
   with_links:
   - name: Burial Etiquette

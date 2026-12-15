@@ -133,18 +133,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=R_28gwHcVtA
-    platform: youtube
+    url: https://thesaddestlandscape.bandcamp.com/album/split-ep
+    platform: bandcamp
     embed:
-      type: youtube
-      video: R_28gwHcVtA
-    tracks:
-    - title: Shifting My Clarity
-      start: 0
-    - title: No Funeral
-      start: 265
-    - title: Medication
-      start: 478
+      type: bandcamp
+      album: 2942171385
+      track: 3597938173
   source: https://musicbrainz.org/release-group/a55d37be-a55b-4658-8db7-8a6e7cb2bdfe
   with_links:
   - name: The Saddest Landscape

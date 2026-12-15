@@ -43,16 +43,16 @@ releases:
     width: 597
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=O54gKTPVUH8
+    url: https://www.youtube.com/watch?v=148IdexpluE
     platform: youtube
     embed:
       type: youtube
-      video: O54gKTPVUH8
+      video: 148IdexpluE
     tracks:
-    - title: Van Johnson - Spagator
+    - title: Van Johnson - Spabator
       start: 0
     - title: Kaospilot - Vivre Sa Vie
-      start: 243
+      start: 253
   source: https://www.discogs.com/master/202208-Van-Johnson-Kaospilot-Split-7
   with_links:
   - name: Kaospilot

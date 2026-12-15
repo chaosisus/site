@@ -65,11 +65,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=HNGPcIteFPU
-    platform: youtube
+    url: https://snagmke.bandcamp.com/album/split-with-swallows-nest
+    platform: bandcamp
     embed:
-      type: youtube
-      video: HNGPcIteFPU
+      type: bandcamp
+      album: 265796125
+      track: 1159387132
   source: https://musicbrainz.org/release-group/52a217e9-d492-4c32-b7af-b54c38cd94f7
   with_links:
   - name: Snag

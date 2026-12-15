@@ -93,31 +93,11 @@ releases:
     width: 544
     height: 544
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=pEqGyxMHXUI,8fmeLiM9F3I,CUle4vEF-Ts,ojQq6i9FCS0,NDNBlIkkmiA,hvDSCgbv02o
-    platform: youtube
+    url: https://forgeagainrecords.bandcamp.com/album/balboa-nitro-mega-prayer
+    platform: bandcamp
     embed:
-      type: youtube
-      video: pEqGyxMHXUI
-      videos:
-      - pEqGyxMHXUI
-      - 8fmeLiM9F3I
-      - CUle4vEF-Ts
-      - ojQq6i9FCS0
-      - NDNBlIkkmiA
-      - hvDSCgbv02o
-    tracks:
-    - title: Article 9
-      seconds: 271
-    - title: Filter
-      seconds: 424
-    - title: Heikousen
-      seconds: 346
-    - title: Skeleton Bay
-      seconds: 135
-    - title: Balboa - Renga
-      seconds: 220
-    - title: Rotgut
-      seconds: 270
+      type: bandcamp
+      album: 1935519175
   source: https://www.discogs.com/master/1216733-Balboa-5-Nitro-Mega-Prayer-Balboa-Nitro-Mega-Prayer
   with_links:
   - name: Balboa

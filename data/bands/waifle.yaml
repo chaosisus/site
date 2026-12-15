@@ -139,40 +139,12 @@ releases:
     width: 1280
     height: 720
   listen:
-    url: https://www.youtube.com/watch?v=shkbfIg6D3g
-    platform: youtube
+    url: https://pageninetynine.bandcamp.com/album/document-10-do-you-need-a-play-to-stay
+    platform: bandcamp
     embed:
-      type: youtube
-      video: shkbfIg6D3g
-    tracks:
-    - title: Waifle – Intro / A death at Willoughby Spit
-      start: 0
-    - title: Waifle – Calling you ten nights in a row
-      start: 180
-    - title: Waifle – Cold harbor
-      start: 340
-    - title: Waifle – Croaker norge
-      start: 530
-    - title: Waifle – Under a swarm of black birds
-      start: 628
-    - title: Waifle – Watch out for the button in the glovebox
-      start: 760
-    - title: Waifle – The most dreaded fate imaginable
-      start: 1010
-    - title: Waifle – Hook, line, and sinker
-      start: 1252
-    - title: Pg.99 – Intro
-      start: 1410
-    - title: Pg.99 – Comedy of christ
-      start: 1485
-    - title: Pg.99 – Punk rock in the wrong hands
-      start: 1570
-    - title: Pg.99 – We left as skeletons
-      start: 1743
-    - title: Pg.99 – In love with an apparition
-      start: 1843
-    - title: Pg.99 – Your face is a rape scene
-      start: 2057
+      type: bandcamp
+      album: 3855567580
+      track: 2358469738
   source: https://www.youtube.com/watch?v=shkbfIg6D3g
   with_links:
   - name: Pg.99

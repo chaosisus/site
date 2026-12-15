@@ -84,11 +84,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://frailbodyil.bandcamp.com/album/fixed
+    url: https://afond-dcale.bandcamp.com/album/afc-17-hymnes-aux-d-sarrois-de-la-peau
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3903599653
+      album: 1386893171
+      track: 662475966
   source: https://frailbodyil.bandcamp.com/album/fixed
   with_links:
   - name: Infant Island

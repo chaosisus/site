@@ -93,11 +93,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://lachicadelascamelias.bandcamp.com/album/humboldt-4-way-split
+    url: https://bsdj.bandcamp.com/album/4-way-split-humboldt
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2213130701
+      album: 3067202983
+      track: 2177029436
   source: https://lachicadelascamelias.bandcamp.com/album/humboldt-4-way-split
   with_links:
   - name: Derain

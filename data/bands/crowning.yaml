@@ -82,12 +82,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://crowningpool.bandcamp.com/album/mar-e-noire-split
+    url: https://mareenoiremtl.bandcamp.com/album/crowning-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3507064379
-      track: 1132806895
+      album: 1918225639
+      track: 3589435006
   source: https://crowningpool.bandcamp.com/album/mar-e-noire-split
   with_links:
   - name: Marée Noire
@@ -102,12 +102,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://crowningpool.bandcamp.com/album/swallows-nest-split
+    url: https://ifbrecords.bandcamp.com/album/crowning-swallows-nest-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2395306817
-      track: 3357608426
+      album: 864143810
+      track: 3349051914
   source: https://crowningpool.bandcamp.com/album/swallows-nest-split
   with_links:
   - name: Swallows Nest

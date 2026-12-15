@@ -44,11 +44,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://farahrud.bandcamp.com/album/split-with-baudelaire
+    url: https://baudelaire1.bandcamp.com/album/split-baudelaire-farah-rud
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 573593219
+      album: 2590574902
+      track: 704758307
   source: https://farahrud.bandcamp.com/album/split-with-baudelaire
   with_links:
   - name: Baudelaire

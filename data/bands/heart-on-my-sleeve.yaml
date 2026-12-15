@@ -113,11 +113,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://heartonmysleeve.bandcamp.com/album/split-with-totem-skin
+    url: https://dogknightsproductions.bandcamp.com/album/dk061-totem-skin-heart-on-my-sleeve-7-ep
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 4294606239
+      album: 2113712488
+      track: 823931801
   source: https://heartonmysleeve.bandcamp.com/album/split-with-totem-skin
   with_links:
   - name: Totem Skin

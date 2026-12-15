@@ -146,12 +146,20 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://inlovingmemory-screamo.bandcamp.com/album/widowdusk-in-loving-memory-split
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=gwbuszzV_LU
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 1286397299
-      track: 1624847336
+      type: youtube
+      video: gwbuszzV_LU
+    tracks:
+    - title: Widowdusk - Hurry up, we're late for Boston!
+      start: 0
+    - title: Widowdusk - Lil Petey on a roll
+      start: 159
+    - title: In Loving Memory - No Longer Dreaming
+      start: 253
+    - title: In Loving Memory - The Crushing Cadence
+      start: 349
   source: https://inlovingmemory-screamo.bandcamp.com/album/widowdusk-in-loving-memory-split
   with_links:
   - name: Widowdusk

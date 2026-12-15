@@ -64,12 +64,24 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://oppositiondolls.bandcamp.com/album/3-way-split-opposition-dolls-side
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=ZLwKqcEnpdA
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 4164179957
-      track: 3835980975
+      type: youtube
+      video: ZLwKqcEnpdA
+    tracks:
+    - title: the impression on the bed is the only thing holding me together
+      start: 0
+    - title: burn victim
+      start: 196
+    - title: biltmore
+      start: 281
+    - title: so help me god
+      start: 464
+    - title: untitled
+      start: 638
+    - title: trying to write a song about how a painting looks
+      start: 779
   source: https://oppositiondolls.bandcamp.com/album/3-way-split-opposition-dolls-side
   with_links:
   - name: Agile

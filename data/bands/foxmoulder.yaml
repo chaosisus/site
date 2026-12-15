@@ -83,11 +83,11 @@ releases:
     width: 600
     height: 532
   listen:
-    url: https://www.youtube.com/watch?v=K7niKZgEStg
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/foxmoulder-coma-regalia-split-5
+    platform: bandcamp
     embed:
-      type: youtube
-      video: K7niKZgEStg
+      type: bandcamp
+      album: 3167270292
   source: https://www.discogs.com/master/863960-Foxmoulder-Coma-Regalia-Foxmoulder-Coma-Regalia
   with_links:
   - name: Coma Regalia

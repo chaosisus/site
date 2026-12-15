@@ -178,12 +178,22 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://beaunavire.bandcamp.com/album/suffix-split-7
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=1wAfsZEEd00
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 3832191510
-      track: 3930742377
+      type: youtube
+      video: 1wAfsZEEd00
+    tracks:
+    - title: Suffix - Post Rock Is For Lovers
+      start: 0
+    - title: Suffix - Get Pitted!
+      start: 145
+    - title: Beau Navire - Space Heaters
+      start: 308
+    - title: Beau Navire - Scattered Trails
+      start: 358
+    - title: Beau Navire - Sanctus Locus
+      start: 429
   source: https://beaunavire.bandcamp.com/album/suffix-split-7
   with_links:
   - name: Suffix
