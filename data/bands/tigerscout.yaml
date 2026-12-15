@@ -98,7 +98,7 @@ members:
   years: null
   also:
   - name: For Her I Can Be A Hero
-    slug: null
+    slug: for-her-i-can-be-a-hero
 connected:
 - name: Age Sixteen
   slug: age-sixteen
@@ -108,6 +108,10 @@ connected:
   slug: sweethearts
   via:
   - Colin Campbell
+- name: For Her I Can Be A Hero
+  slug: for-her-i-can-be-a-hero
+  via:
+  - Zachariah Bauer
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Tigerscout

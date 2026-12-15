@@ -78,12 +78,16 @@ members:
   years: null
   also:
   - name: Burned Out Bright
-    slug: null
+    slug: burned-out-bright
   - name: Sleeping Ancient
     slug: null
   - name: Brimwylf
     slug: null
-connected: []
+connected:
+- name: Burned Out Bright
+  slug: burned-out-bright
+  via:
+  - Brent Bailey
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/f37c3628-4bde-4026-abb6-3ee5426b9657
