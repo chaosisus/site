@@ -121,24 +121,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=tVBw583w6zU
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/diploid-coma-regalia-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: tVBw583w6zU
-    tracks:
-    - title: Stolen
-      start: 0
-    - title: Preset
-      start: 106
-    - title: Disphoria
-      start: 176
-    - title: Exist
-      start: 318
-    - title: Evolve
-      start: 390
-    - title: Expire
-      start: 458
+      type: bandcamp
+      album: 733307734
   source: https://diploid.bandcamp.com/album/diploid-coma-regalia-split
   with_links:
   - name: Coma Regalia

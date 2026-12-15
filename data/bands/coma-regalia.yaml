@@ -292,11 +292,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=00ca3ah9zNw
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/greyscale-coma-regalia-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 00ca3ah9zNw
+      type: bandcamp
+      album: 4093516367
   source: https://musicbrainz.org/release-group/83bd7c61-428e-4e03-864f-093b4ddddf5c
   with_links:
   - name: Greyscale
@@ -343,11 +343,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=1LFEzmIGwAQ
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/we-had-a-deal-coma-regalia-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: 1LFEzmIGwAQ
+      type: bandcamp
+      album: 3016426662
   source: https://musicbrainz.org/release-group/4edd7649-eb1b-4a4c-98a6-a3b5b4cb3772
   with_links:
   - name: We Had a Deal
@@ -407,24 +407,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=tVBw583w6zU
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/diploid-coma-regalia-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: tVBw583w6zU
-    tracks:
-    - title: Stolen
-      start: 0
-    - title: Preset
-      start: 106
-    - title: Disphoria
-      start: 176
-    - title: Exist
-      start: 318
-    - title: Evolve
-      start: 390
-    - title: Expire
-      start: 458
+      type: bandcamp
+      album: 733307734
   source: https://musicbrainz.org/release-group/cf676863-9844-462b-ad1a-b438eb5aad6b
   with_links:
   - name: Diploid
@@ -536,11 +523,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=_dkYlWIW0Ww
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/det-r-d-rf-r-vi-bygger-st-der-coma-regalia-split-7
+    platform: bandcamp
     embed:
-      type: youtube
-      video: _dkYlWIW0Ww
+      type: bandcamp
+      album: 1259794191
   source: https://musicbrainz.org/release-group/768468fb-0e73-4d9b-83e5-7b7cc044b6f8
   with_links:
   - name: Det är därför vi bygger städer
@@ -555,11 +542,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch?v=TqS8u-vz4Iw
-    platform: youtube
+    url: https://middlemanrecords.bandcamp.com/album/gillian-carter-coma-regalia-6
+    platform: bandcamp
     embed:
-      type: youtube
-      video: TqS8u-vz4Iw
+      type: bandcamp
+      album: 2332432971
   source: https://musicbrainz.org/release-group/bf3996d6-9c46-4d83-bc7f-8762f74c336f
   with_links:
   - name: Gillian Carter

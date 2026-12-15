@@ -61,12 +61,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://greyscaletn.bandcamp.com/album/greyscale-coma-regalia-split-7
+    url: https://middlemanrecords.bandcamp.com/album/greyscale-coma-regalia-split-7
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 986214298
-      track: 1891318582
+      album: 4093516367
   source: https://greyscaletn.bandcamp.com/album/greyscale-coma-regalia-split-7
   with_links:
   - name: Coma Regalia
