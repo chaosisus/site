@@ -11,3 +11,4 @@
 <script src="{{ partialCached "asset.html" "map.js" "map.js" }}" data-css="{{ partialCached "asset.html" "map.css" "map.css" }}" defer></script>
 
 {{ partial "submissions-script.html" . }}
+{{ if site.GetPage "help-needed" }}<script src="{{ partialCached "asset.html" "help-needed.js" "help-needed.js" }}" defer></script>{{ end }}

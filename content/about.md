@@ -18,6 +18,8 @@ If you disagree with a decision about a submission, you can reach out to us via 
 
 ## submissions and corrections
 
+See [help needed](/help-needed/) for missing streams, band details and photos.
+
 To fix a detail of a band, open it and use **submit an issue**. To add a band, use the **add a band** button and fill out the form. You can also open a pull request on the [Codeberg repository](https://codeberg.org/chaosis/site).
 
 ## internet archive

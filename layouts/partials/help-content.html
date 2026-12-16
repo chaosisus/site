@@ -1,0 +1,76 @@
+{{- $lists := newScratch -}}
+{{- range sort (where site.RegularPages "Section" "bands") "Params.name" -}}
+  {{- $p := .Params -}}
+  {{- $band := dict "name" $p.name "slug" $p.slug "url" .RelPermalink "country" $p.country "place" (printf "%s %s" ($p.city | default "") ($p.region | default "")) -}}
+  {{- $missing := slice -}}
+  {{- $members := where $p.members "name" "!=" nil -}}
+  {{- $roles := slice -}}
+  {{- range $members -}}
+    {{- if not .roles }}{{ $roles = $roles | append .name }}{{ end -}}
+  {{- end -}}
+  {{- if not $members }}{{ $missing = $missing | append "members" }}{{ end -}}
+  {{- if $roles }}{{ $missing = $missing | append "roles" }}{{ end -}}
+  {{- if not (and (reflect.IsMap $p.photo) $p.photo.url) }}{{ $missing = $missing | append "photo" }}{{ end -}}
+  {{- if not (or $p.city $p.region) }}{{ $missing = $missing | append "location" }}{{ end -}}
+  {{- if $missing -}}
+    {{- $lists.Add "bands" (slice (merge $band (dict "missing" $missing "image" $p.photo "roles" (delimit $roles ", ")))) -}}
+  {{- end -}}
+  {{- range $p.releases -}}
+    {{- if and (reflect.IsMap .) (not (and (reflect.IsMap .listen) .listen.url)) -}}
+      {{- $title := .title | default "untitled" -}}
+      {{- $partners := slice -}}
+      {{- range .with -}}
+        {{- $partner := . -}}
+        {{- if reflect.IsMap . }}{{ $partner = .name }}{{ end -}}
+        {{- with $partner }}{{ $partners = $partners | append . }}{{ end -}}
+      {{- end -}}
+      {{- with $partners }}{{ $title = printf "%s (with %s)" $title (delimit . ", ") }}{{ end -}}
+      {{- with .year }}{{ $title = printf "%s (%v)" $title . }}{{ end -}}
+      {{- $lists.Add "releases" (slice (merge $band (dict "missing" (slice "stream") "image" .cover "record" $title))) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+  <h1 tabindex="-1">help needed</h1>
+  <p>The catalogue is still missing member names and roles, hometowns, band photos and stream links. Use the + buttons to help.</p>
+  <div class="needs-tools">
+    {{ range slice "bands" "releases" }}
+    <a class="add-link" href="#needs-{{ . }}">{{ . }} (<span>{{ len ($lists.Get . | default slice) }}</span>)</a>
+    {{ end }}
+    <label class="missing-filter" hidden>missing
+      <select class="add-link" id="missing-info">
+        <option value="">all</option>
+        <option value="members">members</option>
+        <option value="roles">member roles</option>
+        <option value="photo">photo</option>
+        <option value="location">location</option>
+      </select>
+    </label>
+    <button class="reset" type="button" hidden>clear filters</button>
+    {{ partial "layout-buttons.html" (slice "grid" "list") }}
+  </div>
+  {{ range slice "bands" "releases" }}
+  <section id="needs-{{ . }}">
+    <h2>{{ . }}</h2>
+    <p class="empty" hidden>no {{ . }} match.</p>
+    <ul>
+      {{ range $lists.Get . }}
+      <li data-place="{{ .place }} {{ .country }}" data-slug="{{ .slug }}" data-name="{{ .name }}" data-record="{{ .record | default "" }}">
+        {{ partial "photo.html" (dict "photo" .image "name" .name) }}
+        <div><a href="{{ .url }}">{{ .name }}</a><small>{{ .record | default .country }}</small>{{ with .roles }}<small class="needs-roles">roles missing for {{ . }}</small>{{ end }}</div>
+        <div class="needs-actions">
+          {{ range .missing }}<button class="add-link" type="button" data-need="{{ . }}">+ {{ . }}</button>{{ end }}
+        </div>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+  <dialog aria-labelledby="help-title">
+    <form class="form-box" id="help-form">
+      <h2 id="help-title"></h2>
+      <label for="help-note"></label>
+      <textarea id="help-note" name="note" rows="4" required></textarea>
+      <div><button type="submit">submit</button> <button type="button">close</button></div>
+      <span role="status"></span>
+    </form>
+  </dialog>

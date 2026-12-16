@@ -1,2 +1,6 @@
-{{ define "main" }}{{ partial "catalogue.html" . }}{{ partial "about.html" . }}{{ end }}
+{{ define "main" }}
+{{ partial "catalogue.html" . }}
+{{ partial "about.html" . }}
+{{ partial "help-needed.html" . }}
+{{ end }}
 {{ define "scripts" }}{{ partial "catalogue-scripts.html" . }}{{ end }}

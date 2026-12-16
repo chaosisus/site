@@ -2,9 +2,9 @@
   const FORMZERO = document.currentScript.dataset.formzeroEndpoint || "";
   const list = document.getElementById("bands");
   const body = document.querySelector("#panel .panel-body") || document.querySelector('.sheet');
-  if (!body && !document.getElementById('queue-profile')) return;
 
   async function send(payload) {
+    if (!FORMZERO) throw new Error("sending is unavailable right now.");
     const stop = new AbortController();
     const timer = setTimeout(() => stop.abort(), 20000);
     let response;
@@ -24,6 +24,8 @@
     const result = response.ok ? await response.json().catch(() => null) : null;
     if (!result || result.success !== true) throw new Error("couldn't send. try again.");
   }
+  if (!body && !document.getElementById("queue-profile")) return;
+
   const KINDS = [
     ["description", "title/description", ""],
     ["photo", "photo", ""],
@@ -222,7 +224,7 @@
     return details;
   }
 
-  window.bandSubmissions = { addForm, issueForm };
+  window.bandSubmissions = { addForm, issueForm, send };
   if (document.currentScript.dataset.decorate === 'false') return;
   const decorate = () => {
     const profile = body.querySelector('.profile');

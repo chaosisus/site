@@ -1,0 +1,8 @@
+{{- $direct := eq .Layout "help-needed" -}}
+{{- with site.GetPage "help-needed" }}
+{{- $content := partialCached "help-content.html" . -}}
+<main class="needs" data-url="{{ .RelPermalink }}" data-title="{{ site.Params.tabTitle }}: {{ .Title }}"
+  {{- if not $direct }} data-content="{{ (resources.FromString "help-content.html" (string $content) | fingerprint).RelPermalink }}"{{ end }}>
+  {{ if $direct }}{{ $content }}{{ else }}<p role="status">loading…</p>{{ end }}
+</main>
+{{- end }}

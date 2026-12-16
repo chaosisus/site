@@ -6,11 +6,12 @@
   const search = document.getElementById("q");
   const main = document.getElementById("catalogue");
   const about = document.getElementById("about-page");
+  const help = document.querySelector("main.needs");
   const bar = document.querySelector(".bar");
   const filters = document.getElementById("filters");
   const toggle = document.querySelector(".filters-toggle");
   const summary = document.querySelector(".filters-summary");
-  const resets = document.querySelectorAll(".reset");
+  const resets = main.querySelectorAll(".reset");
   const topReset = filters && filters.querySelector(".reset");
   const empty = document.getElementById("empty");
   const count = document.getElementById("result-count");
@@ -65,7 +66,9 @@
   const keys = ["q", ...groups, "sort", "dir"];
   const state = { q: "", country: "", formed: "", status: "", sort: "", dir: "" };
   const params = new URLSearchParams(location.search);
-  for (const key of keys) state[key] = params.get(key) || "";
+  if (root.dataset.view !== "help-needed") {
+    for (const key of keys) state[key] = params.get(key) || "";
+  }
   if (state.sort === "newest") { state.sort = "formed"; state.dir = "desc"; }
   if (!["az", "formed", "added"].includes(state.sort)) state.sort = "";
   if (!["asc", "desc"].includes(state.dir)) state.dir = "";
@@ -200,7 +203,7 @@
       button.title = selected ? `${descending() ? "descending" : "ascending"}, click to reverse` : "click to sort";
     });
   }
-  search.value = state.q;
+  search.value = root.dataset.view === "help-needed" ? params.get("q") || "" : state.q;
 
   const picks = [];
   if (cmore) {
@@ -383,7 +386,7 @@
       else next.delete(key);
     }
     const query = next.toString();
-    if (!history.state || !history.state.panel) {
+    if (root.dataset.view !== "help-needed" && !history.state?.panel) {
       history.replaceState(history.state, "", location.pathname + (query ? `?${query}` : "") + location.hash);
     }
     list.dispatchEvent(new Event("filtered"));
@@ -423,11 +426,13 @@
 
   search.form.addEventListener("submit", (event) => {
     event.preventDefault();
+    if (root.dataset.view === "help-needed") return;
     if (root.dataset.view === "about") setView("grid", true);
     apply();
   });
   let typing = 0;
   search.addEventListener("input", () => {
+    if (root.dataset.view === "help-needed") return;
     if (root.dataset.view === "about") setView("grid", true);
     state.q = search.value;
     showAll = false;
@@ -445,12 +450,27 @@
     });
   }
 
-  const viewButtons = document.querySelectorAll(".view button[data-view]");
+  const viewButtons = main.querySelectorAll(".view button[data-view]");
+  const navigation = document.querySelectorAll(".site-nav a");
+  let helpQuery = "";
+  let indexView = "grid";
   function setView(view, push = false) {
     const previous = root.dataset.view;
+    if (previous === "help-needed" && view !== previous) {
+      helpQuery = search.value;
+      search.value = state.q;
+    } else if (view === "help-needed" && view !== previous) {
+      search.value = helpQuery;
+    }
     root.dataset.view = view;
+    const page = ["saved", "about", "help-needed"].includes(view) ? view : "index";
+    if (page === "index") indexView = view;
+    navigation.forEach(link => {
+      if (link.dataset.page === page) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
     viewButtons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
-    document.title = view === "about" && about ? about.dataset.title : main.dataset.title || document.title;
+    document.title = view === "help-needed" ? help.dataset.title : view === "about" && about ? about.dataset.title : main.dataset.title || document.title;
     if (push && about) {
       const url = new URL(view === "about" ? about.dataset.url : main.dataset.url, location.href);
       url.search = location.search;
@@ -471,7 +491,7 @@
       try { localStorage.setItem("view", button.dataset.view); } catch (e) {}
     }
   }));
-  setView(["list", "map", "saved", "about"].includes(root.dataset.view) ? root.dataset.view : "grid");
+  setView(["list", "map", "saved", "about", "help-needed"].includes(root.dataset.view) ? root.dataset.view : "grid");
   document.addEventListener('saved:change', apply);
 
   const panel = document.getElementById("panel");
@@ -523,9 +543,12 @@
     currentUrl = url;
     const current = bands.find((b) => b.el.href === url);
     bands.forEach((b) => b.el.classList.toggle("is-open", b === current));
-    if (current) opener = current.el;
+    if (root.dataset.view === "help-needed") {
+      if (opener?.href !== url) opener = visible().find(link => link.href === url) || opener;
+    } else if (current) opener = current.el;
     panel.hidden = scrim.hidden = false;
     bar.inert = main.inert = true;
+    if (help) help.inert = main.inert;
     if (about) about.inert = true;
     root.classList.add("panel-open");
     panel.scrollTop = 0;
@@ -535,6 +558,16 @@
   }
 
   function visible() {
+    if (root.dataset.view === "help-needed") {
+      // A band can have several releases in the filtered results.
+      const links = help.querySelectorAll("section:not([hidden]) li:not([hidden]) a");
+      const seen = new Set();
+      return [...links].filter(link => {
+        if (seen.has(link.href)) return false;
+        seen.add(link.href);
+        return true;
+      });
+    }
     return [...list.querySelectorAll("a.band:not([hidden])")];
   }
 
@@ -581,12 +614,17 @@
     if (panel.hidden) return;
     panel.hidden = scrim.hidden = true;
     bar.inert = main.inert = false;
+    if (help) help.inert = main.inert;
     if (about) about.inert = false;
     root.classList.remove("panel-open");
-    document.title = root.dataset.view === "about" && about ? about.dataset.title : indexTitle;
+    document.title = root.dataset.view === "help-needed" ? help.dataset.title : root.dataset.view === "about" && about ? about.dataset.title : indexTitle;
     if (opener) {
       opener.classList.remove("is-open");
-      opener.focus();
+      // Browsers can reset focus after popstate restores the previous document state.
+      const link = opener;
+      requestAnimationFrame(() => {
+        if (panel.hidden && link.isConnected) link.focus();
+      });
     }
   }
 
@@ -624,30 +662,46 @@
   window.addEventListener("popstate", (event) => {
     if (event.state && event.state.panel) open(event.state.panel, false);
     else {
+      const closingPanel = !panel.hidden;
       close();
-      if (about) setView(location.pathname === about.dataset.url ? "about" : event.state?.view || "grid");
+      if (location.pathname === help?.dataset.url) {
+        setView("help-needed");
+        search.value = new URLSearchParams(location.search).get("q") || "";
+        help.dispatchEvent(new Event("show"));
+      } else if (about) {
+        setView(location.pathname === about.dataset.url ? "about" : event.state?.view || "grid");
+      }
       apply();
-      if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+      if (!closingPanel && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
     }
   });
-  // About links use the current document so the player's media keeps running.
+  // Site links use the current document so the player's media keeps running.
   document.addEventListener("click", (event) => {
     const link = event.target.closest("a");
     if (!about || !link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.hasAttribute("download") || (link.target && link.target !== "_self")) return;
     const url = new URL(link.href);
     if (url.origin !== location.origin) return;
+    if (link.closest(".needs li") && url.pathname.startsWith(main.dataset.url + "bands/")) {
+      event.preventDefault();
+      window.catalogue.open(link);
+      return;
+    }
+    const toHelp = url.pathname === help?.dataset.url;
+    if (toHelp && link.closest(".needs-tools")) return;
     const toAbout = url.pathname === about.dataset.url;
-    const fromAbout = link.closest(".about") && url.pathname === main.dataset.url;
-    if (!toAbout && !fromAbout) return;
+    const fromAbout = link.closest(".about, .site-nav") && url.pathname === main.dataset.url;
+    if (!toHelp && !toAbout && !fromAbout) return;
     event.preventDefault();
     close();
-    const view = toAbout ? "about" : ["grid", "list", "map", "saved"].includes(url.hash.slice(1)) ? url.hash.slice(1) : "grid";
+    const view = toHelp ? "help-needed" : link.dataset.page === "index" ? indexView : toAbout ? "about" : ["grid", "list", "map", "saved"].includes(url.hash.slice(1)) ? url.hash.slice(1) : "grid";
     history.replaceState({ ...history.state, view: root.dataset.view }, "", location.href);
     setView(view);
-    url.search = location.search;
+    if (link.dataset.page === "index") url.hash = view;
+    if (!toHelp && location.pathname !== help?.dataset.url) url.search = location.search;
     history.pushState({ view }, "", url);
     apply();
-    const heading = toAbout ? about.querySelector("h1") : null;
+    if (toHelp) help.dispatchEvent(new Event("show"));
+    const heading = (toHelp ? help : toAbout ? about : null)?.querySelector("h1");
     heading?.focus({ preventScroll: true });
     if (toAbout && url.hash) document.getElementById(url.hash.slice(1))?.scrollIntoView();
     else window.scrollTo(0, 0);
@@ -679,7 +733,7 @@
     if (event.key === "Escape" && !panel.hidden) {
       event.preventDefault();
       dismiss();
-    } else if (event.key === "/" && panel.hidden && !event.target.closest("input, textarea, [contenteditable]")) {
+    } else if (event.key === "/" && !document.querySelector("dialog[open]") && panel.hidden && !event.target.closest("input, textarea, select, [contenteditable]")) {
       event.preventDefault();
       search.focus();
       search.select();

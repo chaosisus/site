@@ -190,7 +190,7 @@
     requestAnimationFrame(() => { syncing = false; syncButtons(); });
   }).observe(document.body, { childList: true, subtree: true });
   if (list) list.addEventListener('filtered', render);
-  const savedCount = document.querySelector('.view [data-view="saved"] .saved-n');
+  const savedCount = document.querySelector('.site-nav [data-page="saved"] .saved-n');
   const countSaved = () => {
     if (!savedCount) return;
     savedCount.textContent = String(entries.length);

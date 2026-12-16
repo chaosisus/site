@@ -28,6 +28,8 @@ jobs:
         run: |
           hugo --gc
           test -s public/index.html
+          test -s public/help-needed/index.html
+          test -s public/help-content.*.html
       - name: Deploy
         uses: https://codeberg.org/git-pages/action@v2
         with:
