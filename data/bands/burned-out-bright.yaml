@@ -42,7 +42,25 @@ releases:
     url: https://i.discogs.com/8kPpwyapqa02y8CrW_hi0GPp2iShxD_5h_Qtz0xDclo/rs:fit/g:sm/q:90/h:380/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MDgz/OTMtMTQ1MTQyMDc4/Mi05NDcwLmpwZWc.jpeg
     width: 600
     height: 380
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=IDOg3-oI0EI
+    platform: youtube
+    embed:
+      type: youtube
+      video: IDOg3-oI0EI
+    tracks:
+    - title: Rise Over Run
+      start: 0
+    - title: Finally At Ease
+      start: 192
+    - title: The Stars Have Burned Out
+      start: 408
+    - title: In Memory
+      start: 677
+    - title: Sunrise, And The Day To Come
+      start: 917
+    - title: We Awake Disheartened
+      start: 1138
   source: https://www.discogs.com/release/7908393-Burned-Out-Bright-Burned-Out-Bright
   with_links: []
 - title: 10+25+03 The End.

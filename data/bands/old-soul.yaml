@@ -91,7 +91,25 @@ releases:
     url: https://f4.bcbits.com/img/a1762076718_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=AyND1cHjAqU
+    platform: youtube
+    embed:
+      type: youtube
+      video: AyND1cHjAqU
+    tracks:
+    - title: Old Soul - Wick
+      start: 0
+    - title: Old Soul - Tome
+      start: 455
+    - title: Old Soul - Perfectly Fucked (Love Lost But Not Forgotten Cover)
+      start: 837
+    - title: Lentic Waters - Compliments
+      start: 980
+    - title: Lentic Waters - 160 lbs. of Fury
+      start: 1330
+    - title: Lentic Waters - Asking For It?
+      start: 1442
   source: https://oldsoulband.bandcamp.com/album/old-soul-lentic-waters-split
   with_links:
   - name: Lentic Waters

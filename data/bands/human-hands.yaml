@@ -75,7 +75,17 @@ releases:
     url: https://f4.bcbits.com/img/a2148303708_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=cjgyRqOAZg8
+    platform: youtube
+    embed:
+      type: youtube
+      video: cjgyRqOAZg8
+    tracks:
+    - title: Human Hands - Building
+      start: 0
+    - title: Your Neighbour the Liar - John Slow
+      start: 374
   source: https://humanhands.bandcamp.com/album/split-7-w-your-neighbour-the-liar
   with_links:
   - name: your neighbour the liar
@@ -103,7 +113,23 @@ releases:
     url: https://f4.bcbits.com/img/a1080180339_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://www.youtube.com/watch?v=NdcrbdudHlQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: NdcrbdudHlQ
+    tracks:
+    - title: Human Hands - That Gives
+      start: 0
+    - title: Human Hands - Minutes
+      start: 303
+    - title: Verme - Montagna
+      start: 628
+    - title: Verme - Gatto Gatto Gatto
+      start: 809
+    - title: Verme - Risse Risse Risse
+      start: 951
   source: https://humanhands.bandcamp.com/album/split-tape-with-verme
   with_links:
   - name: verme
@@ -145,7 +171,12 @@ releases:
     url: https://f4.bcbits.com/img/a0378020564_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://adagio830-records.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1492771451
   source: https://humanhands.bandcamp.com/album/split-7-with-wits-end
   with_links:
   - name: wits end
