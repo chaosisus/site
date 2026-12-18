@@ -1,0 +1,138 @@
+name: Farrokh Bulsara
+slug: farrokh-bulsara
+aka:
+- farrokh bulsara
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Switzerland
+country_code: CH
+city: null
+region: null
+geo: null
+formed: 2013
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Farrokh Bulsara were a Swiss screamo band with a melodic, mid-1990s emocore sound.
+description_source:
+  label: Crossed Letters
+  url: https://crossedletters.wordpress.com/2018/03/11/farrokh-bulsara-nieder-mit-den-thujahecken-ape-must-not-kill-ape-records-markus-records/
+photo:
+  url: https://farrokhbulsaraband.wordpress.com/wp-content/uploads/2015/03/2015_02_27_roxy-6.jpg?w=1000
+  width: 1000
+  height: 666
+  page: https://farrokhbulsaraband.wordpress.com/2015/03/16/fotos-roxy/
+  credit: Nic (teknic.ch)
+  license: null
+  reviewed: true
+links:
+- label: official site
+  url: https://farrokhbulsaraband.wordpress.com/
+- label: bandcamp
+  url: https://farrokhbulsara.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3874942563_10.jpg
+    width: 988
+    height: 1200
+  listen:
+    url: https://farrokhbulsara.bandcamp.com/album/demo-2015-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1598825556
+  source: https://farrokhbulsara.bandcamp.com/album/demo-2015-2
+- title: Aussterben
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://i.discogs.com/GKRPRmxPzttBR5rJxttB6IPMOB3PbzItzj_CaEiTZzE/rs:fit/g:sm/q:90/h:600/w:398/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNzgz/NDAtMTQ2OTg5NjM2/Ni00MDU3LmpwZWc.jpeg
+    width: 398
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/8278340-Farrokh-Bulsara-Aussterben
+  with_links: []
+- title: Nieder mit den Thujahecken
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1612559260_10.jpg
+    width: 810
+    height: 1200
+  listen:
+    url: https://farrokhbulsara.bandcamp.com/album/nieder-mit-den-thujahecken-2017
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2082106403
+  source: https://farrokhbulsara.bandcamp.com/album/nieder-mit-den-thujahecken-2017
+live: []
+members:
+- name: Marianne Hofstetter
+  id: discogs:1760752
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Profax
+    slug: null
+  - name: Mr. Willis Of Ohio
+    slug: mr-willis-of-ohio
+  - name: Sundowner
+    slug: null
+  - name: Ferguson
+    slug: ferguson
+- name: Markus
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jörg
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Reto
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ennio
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: FERGUSON
+  slug: ferguson
+  via:
+  - Marianne Hofstetter
+- name: Mr. Willis of Ohio
+  slug: mr-willis-of-ohio
+  via:
+  - Marianne Hofstetter
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5159084-Farrokh-Bulsara
+- label: Bandcamp
+  url: https://farrokhbulsara.bandcamp.com

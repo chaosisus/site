@@ -54,15 +54,36 @@ members:
   - drums
   - vocals
   years: null
-  also: []
+  also:
+  - name: tall as trees
+    slug: tall-as-trees
+  - name: Kaywinnet
+    slug: kaywinnet
 - name: Marko
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
-connected: []
+  also:
+  - name: tall as trees
+    slug: tall-as-trees
+  - name: let's start with a forest level
+    slug: let-s-start-with-a-forest-level
+connected:
+- name: tall as trees
+  slug: tall-as-trees
+  via:
+  - Marko
+  - Sarah
+- name: Kaywinnet
+  slug: kaywinnet
+  via:
+  - Sarah
+- name: let's start with a forest level
+  slug: let-s-start-with-a-forest-level
+  via:
+  - Marko
 sources:
 - label: Bandcamp
   url: https://yonderworld.bandcamp.com

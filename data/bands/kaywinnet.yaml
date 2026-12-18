@@ -66,7 +66,11 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: yonder
+    slug: yonder
+  - name: tall as trees
+    slug: tall-as-trees
 - name: Christian
   id: discogs:6151820
   status: current
@@ -74,7 +78,15 @@ members:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: tall as trees
+  slug: tall-as-trees
+  via:
+  - Sarah
+- name: yonder
+  slug: yonder
+  via:
+  - Sarah
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Kaywinnet

@@ -69,8 +69,60 @@ releases:
   source: https://tallastrees.bandcamp.com/album/tat-sachen
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Andrea
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Christian
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Diana
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Marko
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: yonder
+    slug: yonder
+  - name: let's start with a forest level
+    slug: let-s-start-with-a-forest-level
+- name: Sarah
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: yonder
+    slug: yonder
+  - name: Kaywinnet
+    slug: kaywinnet
+connected:
+- name: yonder
+  slug: yonder
+  via:
+  - Marko
+  - Sarah
+- name: Kaywinnet
+  slug: kaywinnet
+  via:
+  - Sarah
+- name: let's start with a forest level
+  slug: let-s-start-with-a-forest-level
+  via:
+  - Marko
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/tall+as+trees

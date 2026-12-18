@@ -105,7 +105,7 @@ members:
   - name: Sundowner
     slug: null
   - name: Farrokh Bulsara
-    slug: null
+    slug: farrokh-bulsara
 - name: Christian Unsinn
   id: discogs:2576216
   status: current
@@ -133,6 +133,10 @@ members:
 connected:
 - name: Mr. Willis of Ohio
   slug: mr-willis-of-ohio
+  via:
+  - Marianne Hofstetter
+- name: Farrokh Bulsara
+  slug: farrokh-bulsara
   via:
   - Marianne Hofstetter
 sources:

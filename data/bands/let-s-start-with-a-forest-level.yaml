@@ -62,7 +62,11 @@ members:
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: yonder
+    slug: yonder
+  - name: tall as trees
+    slug: tall-as-trees
 - name: Marie
   id: null
   status: former
@@ -81,7 +85,15 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: tall as trees
+  slug: tall-as-trees
+  via:
+  - Marko
+- name: yonder
+  slug: yonder
+  via:
+  - Marko
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/let%27s+start+with+a+forest+level

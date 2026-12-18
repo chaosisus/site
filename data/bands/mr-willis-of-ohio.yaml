@@ -141,7 +141,7 @@ members:
   - name: Sundowner
     slug: null
   - name: Farrokh Bulsara
-    slug: null
+    slug: farrokh-bulsara
 - name: Andreas Gehringer
   id: discogs:1760753
   status: current
@@ -185,6 +185,10 @@ connected:
   - Stefan Schöne
 - name: FERGUSON
   slug: ferguson
+  via:
+  - Marianne Hofstetter
+- name: Farrokh Bulsara
+  slug: farrokh-bulsara
   via:
   - Marianne Hofstetter
 sources:
