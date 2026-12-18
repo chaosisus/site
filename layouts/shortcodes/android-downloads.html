@@ -1,0 +1,7 @@
+{{- $repo := "https://codeberg.org/chaosis/android" -}}
+{{- $app := dict "id" "us.chaosis.music" "url" $repo "author" "chaosis" "name" "chaos is...us" -}}
+<p>
+  <a href="{{ $repo }}/releases/download/v0.6/chaos-is-us-0.6.apk">Download the APK (23 MB)</a> ·
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/{{ $app | jsonify | urlquery }}">Get updates with Obtainium</a> ·
+  <a href="{{ $repo }}">Source code</a>
+</p>

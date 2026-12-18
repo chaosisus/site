@@ -8,6 +8,14 @@ chaos is\.\.\.us is a catalogue of screamo, emoviolence, emo-hardcore and emo-cr
 
 You can browse bands, explore their connections and listen to releases through Bandcamp, YouTube and archive.org.
 
+## android
+
+The Android app lets you play records with the screen off and download them for offline listening.
+
+{{< android-downloads >}}
+
+{{< android-screenshots >}}
+
 ## add a band
 
 We focus on the screamo/emo scene. We _might_ accept adjacent genres such as post-hardcore, crust, powerviolence, or mathcore if they mix with elements of screamo, essentialy screams need to be present. Please don't submit metalcore, mallcore, midwest emo, or emo/indie bands.
@@ -60,6 +68,8 @@ Thanks to the people behind them for documenting this music and keeping it avail
 The site is a static site built with [Hugo](https://gohugo.io/) and hosted on [Codeberg Pages](https://codeberg.org/chaosis/site). The add-a-band and issue forms run on [FormZero](https://github.com/BohdanPetryshyn/formzero), hosted on Cloudflare Workers. The code is open source, available on [Codeberg](https://codeberg.org/chaosis/site) under the MIT licence.
 
 ## licences
+
+The Android app's source code is licensed under [GPL-3.0-only](https://codeberg.org/chaosis/android/src/branch/main/LICENSE).
 
 The list of bands, with their places, years, statuses, releases and links, is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): use it for anything, no credit needed. This does not cover what other people made: descriptions keep the licence of their source, photos and covers belong to the bands, photographers and labels, and the music is the bands' own.
 

@@ -717,6 +717,17 @@ main.about { min-height: 70vh; padding-top: 36px; line-height: 1.6; }
 .about ul { padding-left: 18px; }
 .about li { margin-bottom: 6px; }
 .about a:hover { color: var(--ink); }
+.android-shots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 660px;
+  margin-top: 16px;
+}
+.android-shots img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+@media (max-width: 640px) {
+  .android-shots { gap: 6px; }
+}
 .about .back { margin-top: 36px; color: var(--muted); }
 @media (max-width: 600px) {
   .bar-in:has(.view) { grid-template-areas: "mark mark" "rule rule" "search search" "view view"; }

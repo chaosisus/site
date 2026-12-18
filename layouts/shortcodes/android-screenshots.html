@@ -1,0 +1,9 @@
+<div class="android-shots">
+  {{- range slice
+    (slice "discover" "Recently added bands and bands from the Americas")
+    (slice "orchid" "Orchid’s band page and discography")
+    (slice "search" "Band search with country, decade and status filters") }}
+    {{- $url := printf "android/%s.png" (index . 0) | relURL }}
+    <a href="{{ $url }}"><img src="{{ $url }}" alt="{{ index . 1 }}" loading="lazy" width="1080" height="1920"></a>
+  {{- end }}
+</div>
