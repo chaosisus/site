@@ -34,6 +34,24 @@ links:
 - label: bandcamp
   url: https://guillemet.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2011
+  cover:
+    url: https://f4.bcbits.com/img/a4282443689_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://guillemet.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3726002868
+      track: 1899425883
+    source: editor
+  source: https://guillemet.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: Guillemet
   type: ep
   year: 2013

@@ -9,7 +9,7 @@ country_code: US
 city: null
 region: Connecticut
 geo: null
-formed: 2015
+formed: 2012
 formed_basis: first_release
 ended: null
 status: inactive
@@ -23,6 +23,24 @@ links:
 - label: bandcamp
   url: https://deflatect.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2012
+  cover:
+    url: https://f4.bcbits.com/img/a4221494555_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deflatect.bandcamp.com/album/demo-2012
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3109824438
+      track: 179052997
+    source: editor
+  source: https://deflatect.bandcamp.com/album/demo-2012
+  with: []
+  with_links: []
 - title: You Can't Sleep This Off
   type: ep
   year: 2015

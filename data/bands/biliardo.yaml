@@ -33,6 +33,24 @@ links:
 - label: bandcamp
   url: https://biliardo.bandcamp.com
 releases:
+- title: Demo#1
+  type: ep
+  year: 2021
+  cover:
+    url: https://f4.bcbits.com/img/a3051820709_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://biliardo.bandcamp.com/album/demo-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 721790209
+      track: 1581571359
+    source: editor
+  source: https://biliardo.bandcamp.com/album/demo-1
+  with: []
+  with_links: []
 - title: 'Post Marked Stamps #4'
   type: split
   year: 2023

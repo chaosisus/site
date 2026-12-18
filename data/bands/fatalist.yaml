@@ -12,7 +12,7 @@ region: Colorado
 geo:
   lat: 39.7392
   lon: -104.9847
-formed: 2025
+formed: 2024
 formed_basis: first_release
 ended: null
 status: active
@@ -32,6 +32,24 @@ links:
 - label: bandcamp
   url: https://fatalistviolence.bandcamp.com
 releases:
+- title: summer demo
+  type: ep
+  year: 2024
+  cover:
+    url: https://f4.bcbits.com/img/a0536865263_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fatalistviolence.bandcamp.com/album/summer-demo-2024
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2507729923
+      track: 730248591
+    source: editor
+  source: https://fatalistviolence.bandcamp.com/album/summer-demo-2024
+  with: []
+  with_links: []
 - title: Fatalist
   type: lp
   year: 2025

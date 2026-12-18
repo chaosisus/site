@@ -36,6 +36,24 @@ links:
 - label: bandcamp
   url: https://jautajums.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2018
+  cover:
+    url: https://f4.bcbits.com/img/a2039685227_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jautajums.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4031698096
+      track: 2845639036
+    source: editor
+  source: https://jautajums.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: Hiperpoesie
   type: ep
   year: 2019

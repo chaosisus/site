@@ -11,7 +11,7 @@ region: Washington
 geo:
   lat: 47.6597
   lon: -117.4291
-formed: 2016
+formed: 2015
 formed_basis: first_release
 ended: null
 status: inactive
@@ -25,6 +25,24 @@ links:
 - label: bandcamp
   url: https://deformer509.bandcamp.com
 releases:
+- title: Demo '15
+  type: ep
+  year: 2015
+  cover:
+    url: https://f4.bcbits.com/img/a1038717290_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deformer509.bandcamp.com/album/demo-15
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 185782942
+      track: 1970338722
+    source: editor
+  source: https://deformer509.bandcamp.com/album/demo-15
+  with: []
+  with_links: []
 - title: Split
   type: split
   year: 2016

@@ -55,6 +55,23 @@ releases:
       track: 2517716701
   source: https://jeanscenecreamers.bandcamp.com/album/pique-lp
   with_links: []
+- title: Demo
+  type: ep
+  year: 2018
+  cover:
+    url: https://f4.bcbits.com/img/a2226348521_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pique420.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2871121016
+    source: editor
+  source: https://pique420.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: Split
   type: split
   year: 2019

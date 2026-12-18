@@ -40,6 +40,24 @@ links:
 - label: bandcamp
   url: https://combatwoundedveteran.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 1996
+  cover:
+    url: https://f4.bcbits.com/img/a0722299862_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://combatwoundedveteran.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2330098562
+      track: 2008937684
+    source: editor
+  source: https://combatwoundedveteran.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: 11 Song
   type: ep
   year: 1997

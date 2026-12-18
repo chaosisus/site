@@ -9,7 +9,7 @@ country_code: US
 city: Long Island
 region: New York
 geo: null
-formed: 2017
+formed: 2016
 formed_basis: first_release
 ended: null
 status: inactive
@@ -30,6 +30,24 @@ links:
 - label: bandcamp
   url: https://aspine.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2016
+  cover:
+    url: https://f4.bcbits.com/img/a0959130976_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aspine.bandcamp.com/album/demo-2016
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 251451315
+      track: 1856101678
+    source: editor
+  source: https://aspine.bandcamp.com/album/demo-2016
+  with: []
+  with_links: []
 - title: How Quickly It Can Change
   type: ep
   year: 2017

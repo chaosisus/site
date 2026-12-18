@@ -16,7 +16,7 @@ region: null
 geo:
   lat: -45.8742
   lon: 170.5036
-formed: 2019
+formed: 2016
 formed_basis: first_release
 ended: null
 status: inactive
@@ -30,6 +30,42 @@ links:
 - label: bandcamp
   url: https://raining.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2016
+  cover:
+    url: https://f4.bcbits.com/img/a1894506747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raining.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2227104103
+      track: 595304473
+    source: editor
+  source: https://raining.bandcamp.com/album/demo
+  with: []
+  with_links: []
+- title: demo ii
+  type: ep
+  year: 2017
+  cover:
+    url: https://f4.bcbits.com/img/a3799198536_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raining.bandcamp.com/album/demo-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2532047008
+      track: 2492010636
+    source: editor
+  source: https://raining.bandcamp.com/album/demo-ii
+  with: []
+  with_links: []
 - title: Split
   type: split
   year: 2019

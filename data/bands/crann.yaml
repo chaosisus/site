@@ -14,7 +14,7 @@ region: null
 geo:
   lat: 35.6895
   lon: 139.6917
-formed: 2025
+formed: 2023
 formed_basis: first_release
 ended: null
 status: active
@@ -34,6 +34,42 @@ links:
 - label: bandcamp
   url: https://crannmusic.bandcamp.com
 releases:
+- title: DEMO#1
+  type: ep
+  year: 2023
+  cover:
+    url: https://f4.bcbits.com/img/a2191519428_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crannmusic.bandcamp.com/album/demo-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1626527056
+      track: 3381805443
+    source: editor
+  source: https://crannmusic.bandcamp.com/album/demo-1
+  with: []
+  with_links: []
+- title: DEMO#2
+  type: ep
+  year: 2024
+  cover:
+    url: https://f4.bcbits.com/img/a3610339185_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://crannmusic.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4021588951
+      track: 3056451506
+    source: editor
+  source: https://crannmusic.bandcamp.com/album/demo-2
+  with: []
+  with_links: []
 - title: Split
   type: split
   year: 2025

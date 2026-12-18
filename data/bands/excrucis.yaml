@@ -53,6 +53,24 @@ releases:
       track: 3874467815
   source: https://tombtreetapes.bandcamp.com/album/excrucis
   with_links: []
+- title: Demo
+  type: ep
+  year: 2023
+  cover:
+    url: https://f4.bcbits.com/img/a0443127501_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://excrucis.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2524635161
+      track: 1608850019
+    source: editor
+  source: https://excrucis.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: There are Collectivities that Devour Souls
   type: lp
   year: 2024

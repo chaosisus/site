@@ -11,7 +11,7 @@ region: Michigan
 geo:
   lat: 42.9634
   lon: -85.6681
-formed: 2019
+formed: 2017
 formed_basis: first_release
 ended: null
 status: inactive
@@ -32,6 +32,24 @@ links:
 - label: bandcamp
   url: https://yakul.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2017
+  cover:
+    url: https://f4.bcbits.com/img/a4193255284_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yakul.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2661199804
+      track: 3456598113
+    source: editor
+  source: https://yakul.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: A Black Painting
   type: ep
   year: 2019

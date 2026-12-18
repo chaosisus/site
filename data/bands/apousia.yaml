@@ -11,7 +11,7 @@ country_code: BE
 city: null
 region: null
 geo: null
-formed: 2025
+formed: 2022
 formed_basis: first_release
 ended: null
 status: active
@@ -31,6 +31,24 @@ links:
 - label: bandcamp
   url: https://apousia.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2022
+  cover:
+    url: https://f4.bcbits.com/img/a0783995180_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://apousia.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3811994738
+      track: 328835669
+    source: editor
+  source: https://apousia.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: Stagnating
   type: split
   year: 2025

@@ -33,6 +33,24 @@ links:
 - label: bandcamp
   url: https://confluencetheband.bandcamp.com
 releases:
+- title: Demos
+  type: ep
+  year: 2021
+  cover:
+    url: https://f4.bcbits.com/img/a2529547791_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://confluencetheband.bandcamp.com/album/demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1931758210
+      track: 273193534
+    source: editor
+  source: https://confluencetheband.bandcamp.com/album/demos
+  with: []
+  with_links: []
 - title: Affirmations
   type: lp
   year: 2023

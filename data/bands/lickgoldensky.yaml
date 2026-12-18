@@ -32,6 +32,24 @@ links:
 - label: bandcamp
   url: https://lickgoldensky.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 1998
+  cover:
+    url: https://f4.bcbits.com/img/a0866998195_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lickgoldensky.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 366155010
+      track: 831760395
+    source: editor
+  source: https://lickgoldensky.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: Enjoy Terror
   type: lp
   year: 2000

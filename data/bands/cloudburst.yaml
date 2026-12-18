@@ -13,8 +13,8 @@ region: null
 geo:
   lat: -7.8014
   lon: 110.3647
-formed: 2017
-formed_basis: first_release
+formed: 2011
+formed_basis: source
 ended: null
 status: inactive
 status_basis: last_release
@@ -62,6 +62,24 @@ releases:
   with_links:
   - name: Acrimonie
     slug: acrimonie
+- title: DEAD DEMO
+  type: ep
+  year: 2014
+  cover:
+    url: https://f4.bcbits.com/img/a0976322231_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://burstingcloud.bandcamp.com/album/dead-demo-2014
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3892206419
+      track: 2669532043
+    source: editor
+  source: https://burstingcloud.bandcamp.com/album/dead-demo-2014
+  with: []
+  with_links: []
 - title: TRRC Crying of Broken Beauty
   type: lp
   year: 2017

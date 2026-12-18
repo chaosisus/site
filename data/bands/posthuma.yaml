@@ -51,6 +51,24 @@ releases:
       track: 3874482198
   source: https://posthuma.bandcamp.com/album/ruminating
   with_links: []
+- title: The Things I Can't Control / Keep Controlling Me (Demo)
+  type: ep
+  year: 2020
+  cover:
+    url: https://f4.bcbits.com/img/a0349864078_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://posthuma.bandcamp.com/album/the-things-i-cant-control-keep-controlling-me-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3320034418
+      track: 3948273622
+    source: editor
+  source: https://posthuma.bandcamp.com/album/the-things-i-cant-control-keep-controlling-me-demo
+  with: []
+  with_links: []
 live: []
 members:
 - name: Kyle

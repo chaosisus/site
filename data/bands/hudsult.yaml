@@ -34,6 +34,24 @@ links:
 - label: bandcamp
   url: https://hudsult-aarhus.bandcamp.com
 releases:
+- title: Aarhus V / Rough Dreamer (demo)
+  type: ep
+  year: 2023
+  cover:
+    url: https://f4.bcbits.com/img/a3826290559_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hudsult-aarhus.bandcamp.com/album/aarhus-v-rough-dreamer-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1978015543
+      track: 30183777
+    source: editor
+  source: https://hudsult-aarhus.bandcamp.com/album/aarhus-v-rough-dreamer-demo
+  with: []
+  with_links: []
 - title: Tit er jeg glad...
   type: ep
   year: 2024

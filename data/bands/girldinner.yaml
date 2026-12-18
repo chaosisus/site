@@ -12,7 +12,7 @@ region: Ontario
 geo:
   lat: 43.2501
   lon: -79.8496
-formed: 2026
+formed: 2023
 formed_basis: first_release
 ended: null
 status: active
@@ -32,6 +32,24 @@ links:
 - label: bandcamp
   url: https://girldinner.bandcamp.com
 releases:
+- title: Girl Demo
+  type: ep
+  year: 2023
+  cover:
+    url: https://f4.bcbits.com/img/a1021966660_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://girldinner.bandcamp.com/album/girl-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4114050783
+      track: 213646270
+    source: editor
+  source: https://girldinner.bandcamp.com/album/girl-demo
+  with: []
+  with_links: []
 - title: i saw my life flash before my eyes and i was dissapointed
   type: ep
   year: 2026

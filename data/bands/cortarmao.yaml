@@ -34,6 +34,24 @@ links:
 - label: bandcamp
   url: https://cortarmao.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2015
+  cover:
+    url: https://f4.bcbits.com/img/a2437324364_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cortarmao.bandcamp.com/album/demo-2015
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2215515658
+      track: 703668353
+    source: editor
+  source: https://cortarmao.bandcamp.com/album/demo-2015
+  with: []
+  with_links: []
 - title: Herzmaschine
   type: lp
   year: 2017

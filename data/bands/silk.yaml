@@ -36,6 +36,24 @@ links:
 - label: bandcamp
   url: https://hellosilky.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2023
+  cover:
+    url: https://f4.bcbits.com/img/a4264209450_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hellosilky.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1441480348
+      track: 2792384193
+    source: editor
+  source: https://hellosilky.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: A Fenestrated Fantasy
   type: lp
   year: 2024

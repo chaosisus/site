@@ -35,6 +35,24 @@ links:
 - label: bandcamp
   url: https://chinesedreamperiod.bandcamp.com
 releases:
+- title: winter demo
+  type: ep
+  year: 2011
+  cover:
+    url: https://f4.bcbits.com/img/a3783997565_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chinesedreamperiod.bandcamp.com/album/winter-demo-2011
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 114021927
+      track: 2553558806
+    source: editor
+  source: https://chinesedreamperiod.bandcamp.com/album/winter-demo-2011
+  with: []
+  with_links: []
 - title: nakusa
   type: split
   year: 2012

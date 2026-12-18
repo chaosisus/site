@@ -12,7 +12,7 @@ region: null
 geo:
   lat: 49.7557
   lon: 6.6394
-formed: 2018
+formed: 2017
 formed_basis: first_release
 ended: null
 status: active
@@ -32,6 +32,24 @@ links:
 - label: bandcamp
   url: https://dispassionate.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2017
+  cover:
+    url: https://f4.bcbits.com/img/a3134429515_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dispassionate.bandcamp.com/album/demo-2017
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 889528547
+      track: 2669929498
+    source: editor
+  source: https://dispassionate.bandcamp.com/album/demo-2017
+  with: []
+  with_links: []
 - title: self_distortion
   type: ep
   year: 2018
@@ -69,6 +87,24 @@ releases:
   with_links:
   - name: Floating Woods
     slug: floating-woods
+- title: Demo
+  type: ep
+  year: 2020
+  cover:
+    url: https://f4.bcbits.com/img/a0738396742_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dispassionate.bandcamp.com/album/demo-2020
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1474148533
+      track: 525941218
+    source: editor
+  source: https://dispassionate.bandcamp.com/album/demo-2020
+  with: []
+  with_links: []
 - title: Dispassionate
   type: lp
   year: 2025

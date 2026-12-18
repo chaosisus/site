@@ -52,6 +52,24 @@ releases:
       track: 169031364
   source: https://zegemabeachrecords.bandcamp.com/album/mouthing
   with_links: []
+- title: Demos
+  type: ep
+  year: 2025
+  cover:
+    url: https://f4.bcbits.com/img/a0560843316_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mouthing.bandcamp.com/album/demos-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1607857716
+      track: 2739996638
+    source: editor
+  source: https://mouthing.bandcamp.com/album/demos-2
+  with: []
+  with_links: []
 live:
 - title: Mouthing LIVE @ ZBR Fest ‘23 (5/6/2023) [ALMOST FULL SET]
   url: https://www.youtube.com/watch?v=bqRD1MpWnS4

@@ -13,7 +13,7 @@ region: Washington
 geo:
   lat: 47.6062
   lon: -122.3321
-formed: 2025
+formed: 2024
 formed_basis: first_release
 ended: null
 status: active
@@ -33,6 +33,24 @@ links:
 - label: bandcamp
   url: https://foxglovehc.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2024
+  cover:
+    url: https://f4.bcbits.com/img/a0153090626_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://foxglovehc.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3354036886
+      track: 3595379253
+    source: editor
+  source: https://foxglovehc.bandcamp.com/album/demo
+  with: []
+  with_links: []
 - title: foxglove
   type: lp
   year: 2025
