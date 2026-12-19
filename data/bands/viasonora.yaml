@@ -1,0 +1,70 @@
+name: viasonora
+slug: viasonora
+aka: []
+genres:
+- screamo
+tags: []
+country: Mexico
+country_code: MX
+city: Ecatepec De Morelos
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: viasonora play screamo from Ecatepec De Morelos, Mexico.
+description_source:
+  label: Bandcamp
+  url: https://viasonora.bandcamp.com/album/dame-la-prueba-ni-o-demos
+photo:
+  url: https://f4.bcbits.com/img/0045756816_0.jpg
+  width: 2536
+  height: 2536
+  page: https://viasonora.bandcamp.com
+  credit: Bandcamp
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://viasonora.bandcamp.com
+releases:
+- title: dame la prueba niño (demos)
+  type: ep
+  year: 2026
+  cover:
+    url: https://f4.bcbits.com/img/a2369217598_0.jpg
+    width: 2668
+    height: 3000
+  source: https://viasonora.bandcamp.com/album/dame-la-prueba-ni-o-demos
+  listen:
+    url: https://viasonora.bandcamp.com/album/dame-la-prueba-ni-o-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4192024121
+  with_links: []
+  with: []
+- title: viasonora
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1468234566_0.jpg
+    width: 4688
+    height: 4688
+  listen:
+    url: https://viasonora.bandcamp.com/album/viasonora
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1140121827
+  source: https://viasonora.bandcamp.com/album/viasonora
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://viasonora.bandcamp.com

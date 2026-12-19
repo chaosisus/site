@@ -1,0 +1,128 @@
+name: All You Have
+slug: all-you-have
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Richmond
+region: Virginia
+geo: null
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: All You Have formed in Richmond in April 2024, with members of In Wolves Clothing and In Humanitarian Deficit.
+description_source:
+  label: Open Mind Saturated Brain
+  url: https://openmindsaturatedbrain.blogspot.com/2025/07/all-you-have-exclusive-song-premiere.html
+photo: null
+links:
+- label: bandcamp
+  url: https://allyouhave.bandcamp.com
+releases:
+- title: Demo 2025
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1619268390_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://allyouhave.bandcamp.com/album/demo-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1099078897
+  source: https://allyouhave.bandcamp.com/album/demo-2025
+live: []
+members:
+- name: Azeem
+  id: discogs:7862747
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: In Humanitarian Deficit
+    slug: null
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+- name: Loki
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: In Humanitarian Deficit
+    slug: null
+- name: Jesse
+  id: discogs:2153092
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Apostles Of Eris
+    slug: apostles-of-eris
+  - name: Biological Fathers
+    slug: biological-fathers
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: Majorel
+    slug: majorel
+  - name: Our Future Is An Absolute Shadow
+    slug: our-future-is-an-absolute-shadow
+  - name: Sightblinder
+    slug: sightblinder
+  - name: Karoshi
+    slug: karoshi
+connected:
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Azeem
+  - Jesse
+- name: Apostles Of Eris
+  slug: apostles-of-eris
+  via:
+  - Jesse
+- name: Biological Fathers
+  slug: biological-fathers
+  via:
+  - Jesse
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Jesse
+- name: Karoshi
+  slug: karoshi
+  via:
+  - Jesse
+- name: Majorel
+  slug: majorel
+  via:
+  - Jesse
+- name: Our Future Is An Absolute Shadow
+  slug: our-future-is-an-absolute-shadow
+  via:
+  - Jesse
+- name: Sightblinder
+  slug: sightblinder
+  via:
+  - Jesse
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/All+You+Have
+- label: Bandcamp
+  url: https://allyouhave.bandcamp.com

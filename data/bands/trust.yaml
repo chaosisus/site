@@ -1,0 +1,115 @@
+name: trust.
+slug: trust
+aka:
+- Trust.
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Jacksonville
+region: Florida
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: trust. play screamo from Jacksonville, Florida, United States.
+description_source:
+  label: Bandcamp
+  url: https://trustfl.bandcamp.com/album/aid-me-in-trust-answers-that-are-salient
+photo: null
+links:
+- label: bandcamp
+  url: https://trustfl.bandcamp.com
+releases:
+- title: demonstration of trust.
+  type: ep
+  year: 2025
+  cover:
+    url: https://f4.bcbits.com/img/a3013227064_0.jpg
+    width: 3000
+    height: 3000
+  source: https://trustfl.bandcamp.com/album/demonstration-of-trust
+  listen:
+    url: https://trustfl.bandcamp.com/album/demonstration-of-trust
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 143334360
+  with_links: []
+  with: []
+- title: House Split
+  type: split
+  year: 2025
+  with:
+  - closeface
+  cover:
+    url: https://f4.bcbits.com/img/a2348521030_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trustfl.bandcamp.com/album/house-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2053746435
+  source: https://trustfl.bandcamp.com/album/house-split
+  with_links:
+  - name: closeface
+    slug: closeface
+- title: A Fractured Horizon
+  type: split
+  year: 2026
+  with:
+  - Reality.
+  cover:
+    url: https://coverartarchive.org/release/e59372fa-ff73-4c91-bf29-0311c6b4da97/46231337521-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_mVp7NqtNC7qPLgTJy45mdIhpBzchHSi0I
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_mVp7NqtNC7qPLgTJy45mdIhpBzchHSi0I
+    tracks:
+    - title: Impossible Things
+      seconds: 320
+    - title: Draped in Tears
+      seconds: 259
+    - title: Liar's Breath
+      seconds: 207
+    - title: Symbol of Virtue
+      seconds: 268
+  source: https://musicbrainz.org/release-group/6c4445ce-7d69-4915-a22f-b422a6f3a5de
+  with_links:
+  - name: Reality.
+    slug: null
+- title: These Scattered Dreams
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2777497065_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://paperwingsrecords.bandcamp.com/album/these-scattered-dreams
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2652372414
+  source: https://musicbrainz.org/release-group/50d0c570-a219-425d-b5c7-27dd5fc5ce1a
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/b1b79189-743f-491c-aa2d-565fb672f828
+- label: Discogs
+  url: https://www.discogs.com/artist/16922320-trust
+- label: Bandcamp
+  url: https://trustfl.bandcamp.com

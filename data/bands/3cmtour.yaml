@@ -1,0 +1,177 @@
+name: 3cmtour
+slug: 3cmtour
+aka:
+- 3cm tour
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: Tokyo
+geo: null
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - null
+description: 3cmtour combine the rhythmic detail of math rock with the energy of underground hardcore.
+description_source:
+  label: Disk Union
+  url: https://diskunion.net/artist/72215684
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1305243
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Umbra
+  cover:
+    url: https://i.discogs.com/YHkccM343-6VmJEeI4MZCTyZE-IOg-b3eRbD1T3b94M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODI2/MDktMTMzNjE4NTgw/OC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/3582609-3cm-Tour-Umbra-15-Split
+  with_links:
+  - name: Umbra
+    slug: null
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - After Forever
+  cover:
+    url: https://coverartarchive.org/release/e6d1056a-f816-4f51-85d1-7fc3b8e8a2cc/46050661930-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=o0Lq71LpcT4
+    platform: youtube
+    embed:
+      type: youtube
+      video: o0Lq71LpcT4
+    tracks:
+    - title: After Forever - A Scar Motivated
+      start: 0
+      side: A
+    - title: After Forever - Depressed Days
+      start: 179
+      side: A
+    - title: 3cmtour - 桜散る
+      start: 343
+      side: B
+    - title: 3cmtour - どかない女
+      start: 655
+      side: B
+  source: https://musicbrainz.org/release-group/a4c46572-dcd2-4c83-8ddb-56a548438c5f
+  with_links:
+  - name: After Forever
+    slug: null
+- title: The Day Light Embraces The World, Maintaining Its Distance
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/KtAEJaXmQEf5SJ9u4C9M3aZ-6_9ffugJBwKofJskcJQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njkx/NzktMTU2MzYzOTE3/My03NzA1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=1eaz5lKeZHs
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1eaz5lKeZHs
+  source: https://www.discogs.com/release/1569179-3cm-Tour-The-Day-Light-Embraces-The-World-Maintaining-Its-Distance
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - WiLL
+  cover:
+    url: https://www.digdig086.com/phone/data/goforwardkeep/product/20250527_570b62.jpg
+    width: 800
+    height: 968
+  listen: null
+  source: https://sayhelloto.thebase.in/items/102667000
+  with_links:
+  - name: WiLL
+    slug: null
+- title: 4 seasons 12 months
+  type: comp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/CnFrbw04LKyS58NlUIzTFoIT7sZ4Xnu0wd2zZECzq2k/rs:fit/g:sm/q:90/h:292/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTMw/NzYtMTM0MTM4NzQ1/NS04Mjk3LmpwZWc.jpeg
+    width: 200
+    height: 292
+  listen:
+    url: https://www.youtube.com/watch?v=aZxKrUU0SpI
+    platform: youtube
+    embed:
+      type: youtube
+      video: aZxKrUU0SpI
+  source: https://musicbrainz.org/release-group/63833a26-e041-4dab-8dbe-eb8b527cbc5c
+live:
+- title: 構想の死角 (Shimokitazawa ERA, 2012)
+  year: 2012
+  url: https://www.youtube.com/watch?v=kgoAK647nnQ
+  embed:
+    type: youtube
+    video: kgoAK647nnQ
+  seconds: 3575
+members:
+- name: Tomoyuki Isogai
+  id: discogs:1305241
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Mirror
+    slug: null
+- name: Ken Miyazawa
+  id: discogs:1305242
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Hirotatsu Ito
+  id: discogs:1307882
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Killie
+    slug: killie
+- name: Taisuke Okura
+  id: discogs:2737540
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Nenem
+    slug: null
+  - name: Atata
+    slug: null
+connected:
+- name: Killie
+  slug: killie
+  via:
+  - Hirotatsu Ito
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3faaee5b-188e-4312-a5e4-2b6d9d7f481a
+- label: Discogs
+  url: https://www.discogs.com/artist/1305243-3cm-Tour

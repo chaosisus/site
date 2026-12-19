@@ -1,0 +1,120 @@
+name: Fredelica
+slug: fredelica
+aka: []
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo: null
+formed: 2007
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Fredelica formed in 2007 and built their melodic hardcore sound around Tokyo’s Hatsudai WALL.
+description_source:
+  label: Disk Union
+  url: https://diskunion.net/detail/1006834942
+photo:
+  url: https://f4.bcbits.com/img/0011344081_0.jpg
+  width: 1564
+  height: 1046
+  page: https://fredelica.bandcamp.com
+  credit: Bandcamp
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://fredelica.bandcamp.com
+releases:
+- title: Fredelica / Maggie split
+  type: split
+  year: 2013
+  source: https://fredelica.bandcamp.com/album/fredelica-maggie-split
+  cover:
+    url: https://f4.bcbits.com/img/a0047150860_0.jpg
+    width: 1527
+    height: 1500
+  listen:
+    url: https://fredelica.bandcamp.com/album/fredelica-maggie-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1130652837
+  with_links:
+  - name: Maggie
+    slug: null
+  with:
+  - Maggie
+- title: barican / Goodbye Gangsters / Fredelica  "3x3x3" Split
+  type: split
+  year: 2014
+  source: https://fredelica.bandcamp.com/album/barican-goodbye-gangsters-fredelica-3x3x3-split
+  cover:
+    url: https://f4.bcbits.com/img/a1715809478_0.jpg
+    width: 1550
+    height: 1400
+  listen: null
+  with_links:
+  - name: barican
+    slug: null
+  - name: Goodbye Gangsters
+    slug: null
+  with:
+  - barican
+  - Goodbye Gangsters
+- title: 街灯
+  type: ep
+  year: 2015
+  source: https://fredelica.bandcamp.com/album/-
+  cover:
+    url: https://f4.bcbits.com/img/a2399209905_0.jpg
+    width: 1400
+    height: 1400
+  listen:
+    url: https://fredelica.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1819572586
+  with_links: []
+  with: []
+- title: alone again
+  type: split
+  year: 2017
+  source: https://fredelica.bandcamp.com/album/alone-again
+  cover:
+    url: https://f4.bcbits.com/img/a1024725476_0.jpg
+    width: 4054
+    height: 4021
+  listen: null
+  with_links:
+  - name: Lang
+    slug: lang
+  with:
+  - Lang
+- title: DEMO2020
+  type: ep
+  year: 2020
+  source: https://fredelica.bandcamp.com/album/demo2020
+  cover:
+    url: https://f4.bcbits.com/img/a3233241701_0.jpg
+    width: 2002
+    height: 2002
+  listen:
+    url: https://fredelica.bandcamp.com/album/demo2020
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 726303009
+  with_links: []
+  with: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://fredelica.bandcamp.com
