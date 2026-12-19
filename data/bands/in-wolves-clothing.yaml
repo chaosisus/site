@@ -126,6 +126,8 @@ members:
     slug: null
   - name: Biological Fathers
     slug: biological-fathers
+  - name: All You Have
+    slug: all-you-have
 - name: Thomas Carney
   id: discogs:5503506
   status: current
@@ -164,7 +166,9 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: All You Have
+    slug: all-you-have
 connected:
 - name: Majorel
   slug: majorel
@@ -210,6 +214,11 @@ connected:
 - name: Sightblinder
   slug: sightblinder
   via:
+  - Jesse
+- name: All You Have
+  slug: all-you-have
+  via:
+  - Azeem Mufti
   - Jesse
 sources:
 - label: Last.fm

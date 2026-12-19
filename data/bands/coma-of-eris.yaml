@@ -104,6 +104,8 @@ members:
     slug: sightblinder
   - name: Karoshi
     slug: karoshi
+  - name: All You Have
+    slug: all-you-have
 - name: Tom Schlatter
   id: discogs:294017
   status: current
@@ -254,6 +256,10 @@ connected:
   slug: felony-for-existing
   via:
   - Edie Quinn
+- name: All You Have
+  slug: all-you-have
+  via:
+  - Jesse Mowery
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Coma+of+Eris

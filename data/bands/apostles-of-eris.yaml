@@ -327,6 +327,8 @@ members:
     slug: null
   - name: Biological Fathers
     slug: biological-fathers
+  - name: All You Have
+    slug: all-you-have
 - name: David Norman
   id: person:david-norman
   status: current
@@ -373,6 +375,10 @@ connected:
   - Jesse Mowery
 - name: Sightblinder
   slug: sightblinder
+  via:
+  - Jesse Mowery
+- name: All You Have
+  slug: all-you-have
   via:
   - Jesse Mowery
 sources:

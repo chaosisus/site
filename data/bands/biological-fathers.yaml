@@ -83,6 +83,8 @@ members:
     slug: sightblinder
   - name: Karoshi
     slug: karoshi
+  - name: All You Have
+    slug: all-you-have
 - name: Lucio Oquendo
   id: null
   status: current
@@ -137,6 +139,10 @@ connected:
   - Jesse Mowery
 - name: Sightblinder
   slug: sightblinder
+  via:
+  - Jesse Mowery
+- name: All You Have
+  slug: all-you-have
   via:
   - Jesse Mowery
 sources:

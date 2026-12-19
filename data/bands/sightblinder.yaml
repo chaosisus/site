@@ -86,6 +86,8 @@ members:
     slug: biological-fathers
   - name: Coma Of Eris
     slug: coma-of-eris
+  - name: All You Have
+    slug: all-you-have
 - name: Roy Batts
   id: discogs:2177038
   status: current
@@ -160,6 +162,10 @@ connected:
   slug: subjects-rulers
   via:
   - Roy Batts
+- name: All You Have
+  slug: all-you-have
+  via:
+  - Jesse Mowery
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/SightBlinder

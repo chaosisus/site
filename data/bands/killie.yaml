@@ -256,7 +256,7 @@ members:
   years: null
   also:
   - name: 3cm Tour
-    slug: null
+    slug: 3cmtour
 - name: Kenta Uchida
   id: discogs:1307885
   status: current
@@ -311,6 +311,10 @@ connected:
   slug: black-line-fever
   via:
   - yOshi
+- name: 3cmtour
+  slug: 3cmtour
+  via:
+  - Hirotatsu Ito
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/killie

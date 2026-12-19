@@ -163,6 +163,8 @@ members:
     slug: null
   - name: Biological Fathers
     slug: biological-fathers
+  - name: All You Have
+    slug: all-you-have
 - name: Adrian Lee Manges
   id: discogs:2914472
   status: current
@@ -224,6 +226,10 @@ connected:
   - Adrian Lee Manges
 - name: Sightblinder
   slug: sightblinder
+  via:
+  - Jesse
+- name: All You Have
+  slug: all-you-have
   via:
   - Jesse
 sources:

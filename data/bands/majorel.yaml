@@ -135,6 +135,8 @@ members:
     slug: null
   - name: Biological Fathers
     slug: biological-fathers
+  - name: All You Have
+    slug: all-you-have
 - name: Christian Marchant
   id: discogs:4220352
   status: current
@@ -230,6 +232,10 @@ connected:
   - Jesse
 - name: Sightblinder
   slug: sightblinder
+  via:
+  - Jesse
+- name: All You Have
+  slug: all-you-have
   via:
   - Jesse
 sources:
