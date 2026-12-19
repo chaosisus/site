@@ -75,6 +75,9 @@ releases:
   listen:
     url: https://www.youtube.com/watch?v=FLENMBmwtBI
     platform: youtube
+    embed:
+      type: youtube
+      video: FLENMBmwtBI
   source: https://www.discogs.com/master/1407525-Utarid-Am-I-Dead-Yet-The-Mock-Heroic-A-Fine-Boat-That-Coffin-4-Way-Split
   with_links:
   - name: Utarid

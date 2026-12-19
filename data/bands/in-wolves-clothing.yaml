@@ -169,6 +169,8 @@ members:
   also:
   - name: All You Have
     slug: all-you-have
+  - name: Humanitarian Deficit
+    slug: humanitarian-deficit
 connected:
 - name: Majorel
   slug: majorel
@@ -220,6 +222,10 @@ connected:
   via:
   - Azeem Mufti
   - Jesse
+- name: Humanitarian Deficit
+  slug: humanitarian-deficit
+  via:
+  - Azeem Mufti
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/In+Wolves+Clothing

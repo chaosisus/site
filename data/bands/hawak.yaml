@@ -149,18 +149,17 @@ members:
     slug: matsuri
   - name: Leer
     slug: null
-- name: Benson Truong
-  id: discogs:5065731
+- name: Ben Truong
+  id: person:ben-truong-hawak
   status: current
   roles:
   - guitar
-  - vocals
   years: null
   also:
-  - name: Truman
-    slug: truman
   - name: Awakebutstillinbed
     slug: null
+  - name: MÁU
+    slug: mau
 - name: Tomm Nguyen
   id: discogs:6573796
   status: current
@@ -184,10 +183,10 @@ connected:
   slug: lorrrel
   via:
   - Tomm Nguyen
-- name: Truman
-  slug: truman
+- name: MÁU
+  slug: mau
   via:
-  - Benson Truong
+  - Ben Truong
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/d477a6f6-cafc-4e97-9e0b-b786bc23ade0

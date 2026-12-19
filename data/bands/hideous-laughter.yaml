@@ -13,15 +13,22 @@ geo: null
 formed: 2019
 formed_basis: first_release
 ended: null
-status: inactive
-status_basis: last_release
-status_note: 'latest record: AGAINST ALL SPIRITS THAT REBEL (2020)'
+status: active
+status_basis: source
+status_note: null
 periods: null
 description: Hideous Laughter is an online screamo band, with members from Sweden and the United States.
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/Hideous+Laughter/+wiki
-photo: null
+photo:
+  url: https://i.ibb.co/LDtf0DLp/hideouslaughter.png
+  width: 356
+  height: 356
+  page: https://chaosis.us/bands/hideous-laughter/
+  credit: null
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://hideouslaughter.bandcamp.com
@@ -78,7 +85,9 @@ members:
   - guitar
   - bass
   years: null
-  also: []
+  also:
+  - name: Alenah
+    slug: alenah
 - name: Niklas Börjesson
   id: null
   status: former
@@ -91,6 +100,10 @@ connected:
   slug: young-mountain
   via:
   - Kami Kalantari
+- name: Alenah
+  slug: alenah
+  via:
+  - Oscar Salman Prim
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Hideous+Laughter

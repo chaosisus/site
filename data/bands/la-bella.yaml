@@ -1,0 +1,98 @@
+name: La Bella
+slug: la-bella
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Los Angeles
+region: California
+geo: null
+formed: 2011
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: La Bella are a DIY screamo band from Los Angeles with jazz and Latin influences.
+description_source:
+  label: NTS
+  url: https://www.nts.live/artists/143939-la-bella
+photo:
+  url: https://f4.bcbits.com/img/0006950252_10.jpg
+  width: 1200
+  height: 805
+  page: https://labella.bandcamp.com
+  credit: null
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://labella.bandcamp.com
+releases:
+- title: Recomposition
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2824726828_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://labella.bandcamp.com/album/recomposition
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1460550833
+  source: https://labella.bandcamp.com/album/recomposition
+- title: Ides
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2338749860_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://labella.bandcamp.com/album/ides
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3962473699
+  source: https://labella.bandcamp.com/album/ides
+live: []
+members:
+- name: Andy Zambrano
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Daniel Fernandez
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: John Montoya
+  id: null
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: null
+  also: []
+- name: Cameron Hughes
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://labella.bandcamp.com

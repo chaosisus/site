@@ -48,11 +48,11 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://afineboatthatcoffin.bandcamp.com/album/4-way-split
-    platform: bandcamp
+    url: https://www.youtube.com/watch?v=FLENMBmwtBI
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 906319702
+      type: youtube
+      video: FLENMBmwtBI
   source: https://afineboatthatcoffin.bandcamp.com/album/4-way-split
   with_links:
   - name: Utarid

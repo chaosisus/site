@@ -67,6 +67,26 @@ releases:
   with_links:
   - name: Transgression
     slug: null
+- title: split with hxdx >.< yaaaa
+  type: split
+  year: 2024
+  with:
+  - geronimostilton
+  cover:
+    url: https://f4.bcbits.com/img/a2500598870_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://geronimostilton.bandcamp.com/album/split-with-hxdx-yaaaa
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 209670896
+      track: 733817377
+  source: https://geronimostilton.bandcamp.com/album/split-with-hxdx-yaaaa
+  with_links:
+  - name: geronimostilton
+    slug: geronimostilton
 live: []
 members:
 - name: Ian
@@ -82,7 +102,9 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: All You Have
+    slug: all-you-have
 - name: Charlie
   id: null
   status: former
@@ -90,7 +112,29 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+- name: Azeem
+  id: discogs:7862747
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: All You Have
+    slug: all-you-have
+  - name: In Wolves Clothing
+    slug: in-wolves-clothing
+  - name: Skullkid
+    slug: null
+connected:
+- name: All You Have
+  slug: all-you-have
+  via:
+  - Azeem
+  - Loki
+- name: In Wolves Clothing
+  slug: in-wolves-clothing
+  via:
+  - Azeem
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Humanitarian+Deficit

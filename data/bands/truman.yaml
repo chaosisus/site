@@ -142,20 +142,12 @@ members:
   roles:
   - vocals
   years: null
-  also:
-  - name: Hawak
-    slug: hawak
-  - name: Awakebutstillinbed
-    slug: null
+  also: []
 connected:
 - name: .gif from god
   slug: gif-from-god
   via:
   - Mitchie Shue
-- name: Hawak
-  slug: hawak
-  via:
-  - Benson Truong
 - name: page of concrete
   slug: page-of-concrete
   via:

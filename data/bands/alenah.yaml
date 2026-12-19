@@ -1,0 +1,144 @@
+name: Alenah
+slug: alenah
+aka: []
+genres:
+- screamo
+tags: []
+country: Sweden
+country_code: SE
+city: Bengtsfors
+region: null
+geo: null
+formed: 2008
+formed_basis: source
+ended: 2018
+status: inactive
+status_basis: source
+periods: null
+description: Alenah were an experimental hardcore band from Bengtsfors, Sweden. They formed in 2008 and went on indefinite hiatus in 2018.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/festival/1915628%2BMayday%2BMoshpit/lineup
+photo:
+  url: https://i.ibb.co/60LCz4SN/alenah.png
+  width: 770
+  height: 1150
+  page: https://alenah.bandcamp.com
+  credit: null
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://alenah.bandcamp.com
+releases:
+- title: Sotiga Liljor I Seine
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0012211889_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alenah.bandcamp.com/album/sotiga-liljor-i-seine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2065553331
+  source: https://alenah.bandcamp.com/album/sotiga-liljor-i-seine
+- title: Mitt Waterloo
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1210851566_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alenah.bandcamp.com/album/mitt-waterloo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3450644908
+  source: https://alenah.bandcamp.com/album/mitt-waterloo
+- title: Alla vägar bär till rom
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0082998119_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alenah.bandcamp.com/album/alla-v-gar-b-r-till-rom
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2035393686
+  source: https://alenah.bandcamp.com/album/alla-v-gar-b-r-till-rom
+- title: För alltid
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0146826543_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alenah.bandcamp.com/album/f-r-alltid
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2829580799
+  source: https://alenah.bandcamp.com/album/f-r-alltid
+live: []
+members:
+- name: Isac Elingbo
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Erik Winberg
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Oscar Salman Prim
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Hideous Laughter
+    slug: hideous-laughter
+- name: Victor Johannesson
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Johan Glimmersten
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Hideous Laughter
+  slug: hideous-laughter
+  via:
+  - Oscar Salman Prim
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3848889-Alenah
+- label: Bandcamp
+  url: https://alenah.bandcamp.com

@@ -49,10 +49,12 @@ members:
   - vocals
   years: null
   also:
-  - name: In Humanitarian Deficit
-    slug: null
+  - name: Humanitarian Deficit
+    slug: humanitarian-deficit
   - name: In Wolves Clothing
     slug: in-wolves-clothing
+  - name: Skullkid
+    slug: null
 - name: Loki
   id: null
   status: current
@@ -61,8 +63,8 @@ members:
   - vocals
   years: null
   also:
-  - name: In Humanitarian Deficit
-    slug: null
+  - name: Humanitarian Deficit
+    slug: humanitarian-deficit
 - name: Jesse
   id: discogs:2153092
   status: current
@@ -121,6 +123,11 @@ connected:
   slug: sightblinder
   via:
   - Jesse
+- name: Humanitarian Deficit
+  slug: humanitarian-deficit
+  via:
+  - Azeem
+  - Loki
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/All+You+Have

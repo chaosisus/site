@@ -72,7 +72,9 @@ members:
   - vocals
   - guitar
   years: null
-  also: []
+  also:
+  - name: Hawak
+    slug: hawak
 - name: Joseph Choe
   id: null
   status: current
@@ -94,7 +96,11 @@ members:
   - bass
   years: null
   also: []
-connected: []
+connected:
+- name: Hawak
+  slug: hawak
+  via:
+  - Ben Truong
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/M%C3%81U

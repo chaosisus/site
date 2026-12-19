@@ -61,6 +61,13 @@ members:
   - drums
   years: null
   also: []
+- name: Vili
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected:
 - name: buffout
   slug: buffout
