@@ -142,6 +142,8 @@ members:
   also:
   - name: Ostraca
     slug: ostraca
+  - name: 60659-c
+    slug: 60659-c
 - name: Will Neer
   id: discogs:4220355
   status: current
@@ -218,6 +220,7 @@ connected:
   slug: 60659-c
   via:
   - Christopher Morgan
+  - Gus Caldwell
 - name: Kaoru Nagisa
   slug: kaoru-nagisa
   via:

@@ -91,6 +91,8 @@ members:
     slug: age-sixteen
   - name: Kaoru Nagisa
     slug: kaoru-nagisa
+  - name: 60659-c
+    slug: 60659-c
 - name: Josh Niezgoda
   id: null
   status: current
@@ -150,6 +152,10 @@ connected:
   - Brian Russo
 - name: Kaoru Nagisa
   slug: kaoru-nagisa
+  via:
+  - John Crogan
+- name: 60659-c
+  slug: 60659-c
   via:
   - John Crogan
 sources:

@@ -131,7 +131,7 @@ members:
   - name: Boxkite
     slug: null
   - name: Grim Harvest
-    slug: null
+    slug: grim-harvest
   - name: Peat Boggs
     slug: null
 - name: Emma Sailor
@@ -154,6 +154,10 @@ connected:
   - Mikee Parker
 - name: Trueth
   slug: trueth
+  via:
+  - Mikee Parker
+- name: Grim Harvest
+  slug: grim-harvest
   via:
   - Mikee Parker
 sources:

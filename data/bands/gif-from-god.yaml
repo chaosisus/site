@@ -211,6 +211,8 @@ members:
     slug: null
   - name: Solomon Solomon
     slug: solomon-solomon
+  - name: 60659-c
+    slug: 60659-c
 - name: Sofia Lakis
   id: discogs:7401869
   status: current
@@ -288,6 +290,7 @@ connected:
   slug: 60659-c
   via:
   - Chris Morgan
+  - John Crogan
 - name: Age Sixteen
   slug: age-sixteen
   via:

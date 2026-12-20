@@ -122,9 +122,11 @@ live: []
 members:
 - name: Clay Parton
   id: discogs:588449
-  status: current
-  roles: []
-  years: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  years: '1994'
   also:
   - name: Duster
     slug: null
@@ -152,9 +154,10 @@ members:
     slug: null
 - name: Albert Menduno
   id: discogs:629824
-  status: current
-  roles: []
-  years: null
+  status: former
+  roles:
+  - drums
+  years: 1993–1994
   also:
   - name: Haelah
     slug: null
@@ -164,9 +167,11 @@ members:
     slug: null
 - name: James Fuhring
   id: discogs:1303821
-  status: current
-  roles: []
-  years: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: 1993–1994
   also:
   - name: The Anasazi
     slug: the-anasazi
@@ -178,9 +183,11 @@ members:
     slug: null
 - name: Canaan Dove Amber
   id: discogs:2364058
-  status: current
-  roles: []
-  years: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: 1993–1994
   also:
   - name: Duster
     slug: null
@@ -192,6 +199,15 @@ members:
     slug: null
   - name: Sooj
     slug: null
+- name: Marc Bianchi
+  id: discogs:561663
+  status: former
+  roles:
+  - guitar
+  years: 1993–1994
+  also:
+  - name: Indian Summer
+    slug: indian-summer
 connected:
 - name: Makara
   slug: makara
@@ -201,6 +217,10 @@ connected:
   slug: the-anasazi
   via:
   - James Fuhring
+- name: Indian Summer
+  slug: indian-summer
+  via:
+  - Marc Bianchi
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Mohinder

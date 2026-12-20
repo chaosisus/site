@@ -58,6 +58,7 @@ members:
   status: current
   roles:
   - vocals
+  - guitar
   years: null
   also:
   - name: Caust
@@ -71,7 +72,8 @@ members:
 - name: Thomas Carney
   id: discogs:5503506
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Gas Up Yr Hearse!
@@ -86,11 +88,40 @@ members:
     slug: in-wolves-clothing
   - name: I'm Dead To Me
     slug: null
+- name: Gus Caldwell
+  id: discogs:4220353
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Ostraca
+    slug: ostraca
+  - name: Caust
+    slug: caust
+- name: John Crogan
+  id: discogs:2788971
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Ostraca
+    slug: ostraca
+  - name: Age Sixteen
+    slug: age-sixteen
+  - name: Kaoru Nagisa
+    slug: kaoru-nagisa
+  - name: Solomon Solomon
+    slug: solomon-solomon
 connected:
 - name: Caust
   slug: caust
   via:
   - Christopher Morgan
+  - Gus Caldwell
 - name: Gas Up Yr Hearse!
   slug: gas-up-yr-hearse
   via:
@@ -99,6 +130,7 @@ connected:
   slug: gif-from-god
   via:
   - Christopher Morgan
+  - John Crogan
 - name: GOTHLIGHT
   slug: gothlight
   via:
@@ -111,6 +143,7 @@ connected:
   slug: kaoru-nagisa
   via:
   - Christopher Morgan
+  - John Crogan
 - name: Majorel
   slug: majorel
   via:
@@ -119,6 +152,19 @@ connected:
   slug: yusuke
   via:
   - Thomas Carney
+- name: Ostraca
+  slug: ostraca
+  via:
+  - Gus Caldwell
+  - John Crogan
+- name: Age Sixteen
+  slug: age-sixteen
+  via:
+  - John Crogan
+- name: Solomon Solomon
+  slug: solomon-solomon
+  via:
+  - John Crogan
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/60659-c

@@ -10,9 +10,11 @@ tags:
 - post-hardcore
 country: United States
 country_code: US
-city: null
-region: null
-geo: null
+city: Sacramento
+region: California
+geo:
+  lat: 38.5816
+  lon: -121.4944
 formed: 2022
 formed_basis: first_release
 ended: null

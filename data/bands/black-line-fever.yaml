@@ -90,7 +90,7 @@ releases:
 live: []
 members:
 - name: yOshi
-  id: null
+  id: discogs:2579894
   status: former
   roles:
   - vocals
@@ -98,6 +98,10 @@ members:
   also:
   - name: Killie
     slug: killie
+  - name: Envy
+    slug: envy
+  - name: This Time We Will Not Promise And Forgive
+    slug: this-time-we-will-not-promise-and-forgive
 - name: Jordan Perryman
   id: discogs:2444651
   status: former
@@ -152,6 +156,14 @@ connected:
   slug: love-like-electrocution
   via:
   - Jordan Perryman
+- name: Envy
+  slug: envy
+  via:
+  - yOshi
+- name: This Time We Will Not Promise And Forgive
+  slug: this-time-we-will-not-promise-and-forgive
+  via:
+  - yOshi
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/black+line+fever

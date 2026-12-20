@@ -651,6 +651,8 @@ members:
     slug: this-time-we-will-not-promise-and-forgive
   - name: Cleaner
     slug: null
+  - name: Black Line Fever
+    slug: black-line-fever
 - name: Yoshimitsu Taki
   id: discogs:3828839
   status: current
@@ -720,6 +722,10 @@ connected:
   slug: dove
   via:
   - Dairoku Seki
+- name: Black Line Fever
+  slug: black-line-fever
+  via:
+  - Tsuyoshi Yoshitake
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/8c4519da-59e7-44b5-868d-350dffb30b51

@@ -1,0 +1,163 @@
+name: Grim Harvest
+slug: grim-harvest
+aka: []
+genres:
+- screamo
+tags: []
+country: United Kingdom
+country_code: GB
+city: London
+region: England
+geo:
+  lat: 51.5085
+  lon: -0.1257
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2025
+  - null
+description: Grim Harvest blend screamo with grindcore and extreme metal.
+description_source:
+  label: Collective Zine
+  url: https://collective-zine.co.uk/2025/08/03/grim-harvest-demo-tape-2025/
+photo:
+  url: https://f4.bcbits.com/img/0041087905_10.jpg
+  width: 1170
+  height: 1170
+  page: https://grimharvest.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://grimharvest.bandcamp.com
+releases:
+- title: Self Titled 2025
+  type: ep
+  year: 2025
+  source: https://grimharvest.bandcamp.com/album/self-titled-2025
+  cover:
+    width: 1200
+    height: 1200
+    url: https://f4.bcbits.com/img/a2458745115_10.jpg
+  listen:
+    url: https://grimharvest.bandcamp.com/album/self-titled-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1758
+      track: 2251333265
+  with: []
+  with_links: []
+live: []
+members:
+- name: Mikee Parker
+  id: discogs:4010335
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Soma
+    slug: soma
+  - name: Ravachol
+    slug: ravachol
+  - name: Wild Stallions
+    slug: null
+  - name: Crows-An-Wra
+    slug: crows-an-wra
+  - name: Mia Hope
+    slug: null
+  - name: Serena Joy
+    slug: null
+  - name: Missiles Of Uncertain Destinations
+    slug: null
+  - name: Boxkite
+    slug: null
+  - name: Trueth
+    slug: trueth
+  - name: Peat Boggs
+    slug: null
+- name: Loz Clark
+  id: discogs:11544704
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Amor-E-Morte
+    slug: null
+  - name: Cady
+    slug: cady
+  - name: For This World Is Hollow And These Hands Have Touched The Sky
+    slug: for-this-world-is-hollow-and-these-hands-have-touched-the-sky
+- name: Samantha Fairclough
+  id: discogs:13779709
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Battle Of Wolf 359
+    slug: battle-of-wolf-359
+  - name: Lich
+    slug: lich
+  - name: Jøtnarr
+    slug: null
+- name: Gabi Martens
+  id: discogs:16630271
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sam
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Battle of Wolf 359
+  slug: battle-of-wolf-359
+  via:
+  - Samantha Fairclough
+- name: Cady
+  slug: cady
+  via:
+  - Loz Clark
+- name: Crows-An-Wra
+  slug: crows-an-wra
+  via:
+  - Mikee Parker
+- name: For This World Is Hollow and These Hands Have Touched the Sky
+  slug: for-this-world-is-hollow-and-these-hands-have-touched-the-sky
+  via:
+  - Loz Clark
+- name: Lich
+  slug: lich
+  via:
+  - Samantha Fairclough
+- name: Ravachol
+  slug: ravachol
+  via:
+  - Mikee Parker
+- name: Soma
+  slug: soma
+  via:
+  - Mikee Parker
+- name: Trueth
+  slug: trueth
+  via:
+  - Mikee Parker
+sources:
+- label: Bandcamp
+  url: https://grimharvest.bandcamp.com
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a98dfa2f-3bdf-4c73-8b04-53143fa9b631
+- label: Discogs
+  url: https://www.discogs.com/artist/16630268-Grim-Harvest

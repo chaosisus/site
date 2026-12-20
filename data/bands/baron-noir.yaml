@@ -104,8 +104,6 @@ members:
     slug: null
   - name: Meat Shirt
     slug: null
-  - name: THEFLYINGWORKER !
-    slug: theflyingworker
 - name: Julien Lefort
   id: discogs:3654757
   status: former
@@ -144,10 +142,6 @@ connected:
   - Julien Lefort
 - name: The Flying Worker!
   slug: the-flying-worker
-  via:
-  - Hugues Le Corre
-- name: THEFLYINGWORKER !
-  slug: theflyingworker
   via:
   - Hugues Le Corre
 sources:

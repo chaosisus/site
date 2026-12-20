@@ -1,0 +1,138 @@
+name: Devir-Vespa da Orquídea
+slug: devir-vespa-da-orquidea
+aka: []
+genres:
+- screamo
+tags:
+- emo-hardcore
+country: Brazil
+country_code: BR
+city: São Paulo
+region: São Paulo
+geo:
+  lat: -23.5475
+  lon: -46.6361
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Devir-Vespa da Orquídea play screamo from São Paulo, Brazil.
+description_source:
+  label: Linktree
+  url: https://linktr.ee/devirvespadaorquidea
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d89c3f963b01a56a321746e6246ec587.jpg
+  width: 1600
+  height: 1200
+  page: https://www.last.fm/music/Devir-Vespa+da+Orqu%C3%ADdea/+images/d89c3f963b01a56a321746e6246ec587
+  credit: Last.fm
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://devirvespadaorquidea.bandcamp.com
+releases:
+- title: fragéis peles / a queda do céu
+  type: single
+  year: 2026
+  source: https://devirvespadaorquidea.bandcamp.com/album/frag-is-peles-a-queda-do-c-u
+  cover:
+    width: 1200
+    height: 1200
+    url: https://f4.bcbits.com/img/a1697444555_10.jpg
+  listen:
+    url: https://devirvespadaorquidea.bandcamp.com/album/frag-is-peles-a-queda-do-c-u
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2959764331
+      track: 1916931797
+  with: []
+  with_links: []
+- title: Quando Criança, Conversávamos Sobre Nossos Sonhos.
+  type: lp
+  year: 2026
+  source: https://music.apple.com/br/album/quando-criança-conversávamos-sobre-nossos-sonhos/6840166603
+  cover:
+    url: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/c5/ba/63c5bac1-b9ff-2c42-287d-325b54071050/5064159652362_cover.jpg/600x600bb.jpg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_l61wCL2Vn1lDGv9KLcGlSgpO0ebSN5yPM
+    platform: youtube
+    embed:
+      playlist: OLAK5uy_l61wCL2Vn1lDGv9KLcGlSgpO0ebSN5yPM
+      type: youtube
+  with: []
+  with_links: []
+live: []
+members:
+- name: Gui Silva
+  roles:
+  - vocals
+  id: null
+  status: current
+  years: null
+  also: []
+- name: Well Leandro
+  roles:
+  - guitar
+  - vocals
+  id: null
+  status: current
+  years: null
+  also: []
+- name: Gabriel Haraj
+  roles:
+  - guitar
+  id: null
+  status: current
+  years: null
+  also:
+  - name: Virtudes Fantasmas
+    slug: null
+- name: Vika Ramos
+  roles:
+  - bass
+  id: null
+  status: current
+  years: null
+  also:
+  - name: Almavicária
+    slug: null
+  - name: Ato Fálico
+    slug: null
+- name: João Touma
+  roles:
+  - drums
+  id: null
+  status: current
+  years: null
+  also:
+  - name: Noiado
+    slug: null
+  - name: Elã Vital
+    slug: null
+- name: Aron
+  roles:
+  - bass
+  id: null
+  status: former
+  years: 2025–2026
+  also:
+  - name: Desgraçaleste
+    slug: null
+  - name: Errata
+    slug: errata
+  - name: Helkan
+    slug: null
+connected:
+- name: Errata
+  slug: errata
+  via:
+  - Aron
+sources:
+- label: Bandcamp
+  url: https://devirvespadaorquidea.bandcamp.com

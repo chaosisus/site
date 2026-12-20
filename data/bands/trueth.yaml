@@ -81,7 +81,7 @@ members:
   - name: Boxkite
     slug: null
   - name: Grim Harvest
-    slug: null
+    slug: grim-harvest
   - name: Peat Boggs
     slug: null
 - name: Taliesin Leboutillier
@@ -125,6 +125,10 @@ connected:
   slug: we-came-out-like-tigers
   via:
   - Taliesin Leboutillier
+- name: Grim Harvest
+  slug: grim-harvest
+  via:
+  - Mikee Parker
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Trueth

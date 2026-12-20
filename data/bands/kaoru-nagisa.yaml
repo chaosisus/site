@@ -115,6 +115,8 @@ members:
     slug: ostraca
   - name: Solomon Solomon
     slug: solomon-solomon
+  - name: 60659-c
+    slug: 60659-c
 - name: Erich
   id: null
   status: former
@@ -152,6 +154,7 @@ connected:
   slug: 60659-c
   via:
   - Chris
+  - John
 - name: Age Sixteen
   slug: age-sixteen
   via:

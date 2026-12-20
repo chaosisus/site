@@ -107,6 +107,8 @@ members:
     slug: null
   - name: Solomon Solomon
     slug: solomon-solomon
+  - name: 60659-c
+    slug: 60659-c
 - name: Kris Fulton
   id: discogs:4095875
   status: current
@@ -220,6 +222,10 @@ connected:
   - Angel Marcloid
 - name: Solomon Solomon
   slug: solomon-solomon
+  via:
+  - John Crogan
+- name: 60659-c
+  slug: 60659-c
   via:
   - John Crogan
 sources:

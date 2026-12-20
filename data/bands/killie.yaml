@@ -257,6 +257,10 @@ members:
   also:
   - name: 3cm Tour
     slug: 3cmtour
+  - name: ALP$BOYS
+    slug: null
+  - name: Debase And Degrade
+    slug: null
 - name: Kenta Uchida
   id: discogs:1307885
   status: current
@@ -272,7 +276,11 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Umbra
+    slug: null
+  - name: SALLT
+    slug: null
 - name: Tsuyoshi Yoshitake
   id: discogs:2579894
   status: current
@@ -287,13 +295,21 @@ members:
     slug: this-time-we-will-not-promise-and-forgive
   - name: Cleaner
     slug: null
+  - name: The Black Line Fever
+    slug: black-line-fever
+  - name: SALLT
+    slug: null
 - name: Masayoshi Ido
   id: discogs:7776434
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Anthropic Disease
+    slug: null
+  - name: 老人の仕事
+    slug: null
 connected:
 - name: Envy
   slug: envy
@@ -310,7 +326,7 @@ connected:
 - name: Black Line Fever
   slug: black-line-fever
   via:
-  - yOshi
+  - Tsuyoshi Yoshitake
 - name: 3cmtour
   slug: 3cmtour
   via:

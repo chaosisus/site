@@ -90,7 +90,7 @@ members:
   - name: Amor-E-Morte
     slug: null
   - name: Grim Harvest
-    slug: null
+    slug: grim-harvest
   - name: Cady
     slug: cady
 - name: Tom Burkett
@@ -127,6 +127,10 @@ connected:
   slug: komarov
   via:
   - Loz
+- name: Grim Harvest
+  slug: grim-harvest
+  via:
+  - Loz Clark
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/For+This+World+Is+Hollow+and+These+Hands+Have+Touched+the+Sky

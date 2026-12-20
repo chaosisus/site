@@ -56,7 +56,42 @@ releases:
   source: https://inkwellhc.bandcamp.com/album/rememberance
   with_links: []
 live: []
-members: []
+members:
+- name: Joseph Myers
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Martin Rioux
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Phillip Dwyer
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Marcus Lowe
+  id: null
+  status: former
+  roles:
+  - drums
+  years: 1995–1996
+  also: []
+- name: Josh Allen
+  id: null
+  status: former
+  roles:
+  - drums
+  years: '1994'
+  also: []
 connected: []
 sources:
 - label: Bandcamp

@@ -1,0 +1,119 @@
+name: Makazumba
+slug: makazumba
+aka: []
+genres:
+- emo
+tags: []
+country: Brazil
+country_code: BR
+city: Campinas
+region: São Paulo
+geo:
+  lat: -22.9056
+  lon: -47.0608
+formed: 2004
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Makazumba were an emo-hardcore band from Campinas with roots in the local DIY scene.
+description_source:
+  label: Hominis Canidae
+  url: https://www.hominiscanidae.org/2013/01/makazumba-pequenos-atos-2004.html
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6f1ca28e5162648c0092c616ca7513b7.jpg
+  width: 500
+  height: 375
+  page: https://www.last.fm/music/Makazumba/+images/6f1ca28e5162648c0092c616ca7513b7
+  credit: Last.fm
+  license: null
+  reviewed: true
+links: []
+releases:
+- title: Pequenos Atos
+  type: ep
+  year: 2004
+  source: https://www.hominiscanidae.org/2013/01/makazumba-pequenos-atos-2004.html
+  cover:
+    url: https://i.ytimg.com/vi/BQoW8QUQPNA/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=BQoW8QUQPNA
+    platform: youtube
+    embed:
+      type: youtube
+      video: BQoW8QUQPNA
+  with: []
+  with_links: []
+- title: Cada Um
+  type: lp
+  year: 2005
+  source: https://open.spotify.com/album/6oQAu15aTrsyP9HWtNtbfM
+  cover:
+    url: https://i.scdn.co/image/ab67616d0000b273c041bc17ef488aebef97f8b0
+    width: 640
+    height: 640
+  listen: null
+  with: []
+  with_links: []
+live: []
+members:
+- name: Sylvio Scarpeline
+  roles:
+  - guitar
+  - backing vocals
+  id: null
+  status: former
+  years: null
+  also:
+  - name: Golfo de Vizcaya
+    slug: null
+  - name: Meia Lua e Soco
+    slug: meia-lua-e-soco
+- name: Humberto “Hands” Roque
+  roles:
+  - bass
+  - backing vocals
+  id: null
+  status: former
+  years: null
+  also:
+  - name: Meia Lua e Soco
+    slug: meia-lua-e-soco
+- name: Guilherme Augusti Negri
+  roles:
+  - vocals
+  - guitar
+  id: null
+  status: former
+  years: null
+  also: []
+- name: Danilo Ferro
+  roles: []
+  id: null
+  status: former
+  years: null
+  also: []
+- name: Guilherme Atauri
+  roles:
+  - drums
+  id: null
+  status: former
+  years: null
+  also: []
+- name: Pit
+  roles:
+  - drums
+  id: null
+  status: former
+  years: null
+  also: []
+connected:
+- name: meia lua e soco
+  slug: meia-lua-e-soco
+  via:
+  - Sylvio Scarpeline
+  - Humberto “Hands” Roque
+sources: []

@@ -74,8 +74,14 @@ members:
   status: current
   roles: []
   years: null
-  also: []
-connected: []
+  also:
+  - name: Devir-Vespa da Orquídea
+    slug: devir-vespa-da-orquidea
+connected:
+- name: Devir-Vespa da Orquídea
+  slug: devir-vespa-da-orquidea
+  via:
+  - Aron
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/87368c16-4638-42d6-bbc7-f92bd3f4d8a9

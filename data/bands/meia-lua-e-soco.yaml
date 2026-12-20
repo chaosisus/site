@@ -54,7 +54,12 @@ releases:
   with_links: []
 live: []
 members: []
-connected: []
+connected:
+- name: Makazumba
+  slug: makazumba
+  via:
+  - Sylvio Scarpeline
+  - Humberto “Hands” Roque
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/meia+lua+e+soco

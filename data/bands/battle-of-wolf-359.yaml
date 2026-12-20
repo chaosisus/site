@@ -246,7 +246,7 @@ members:
   - name: Jøtnarr
     slug: null
   - name: Grim Harvest
-    slug: null
+    slug: grim-harvest
 connected:
 - name: Lich
   slug: lich
@@ -261,6 +261,10 @@ connected:
   slug: me-and-goliath
   via:
   - Chris
+- name: Grim Harvest
+  slug: grim-harvest
+  via:
+  - Samantha Fairclough
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Battle+of+Wolf+359

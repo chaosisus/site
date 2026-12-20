@@ -64,13 +64,15 @@ members:
   - vocals
   years: null
   also: []
-- name: Vile
-  id: null
+- name: Vile Hartman
+  id: discogs:11538563
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Kid, Feral
+    slug: kid-feral
 - name: Tobias
   id: null
   status: current
@@ -78,7 +80,11 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Kid, Feral
+  slug: kid-feral
+  via:
+  - Vile Hartman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Newman

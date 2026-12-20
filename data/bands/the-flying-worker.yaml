@@ -2,6 +2,9 @@ name: The Flying Worker!
 slug: the-flying-worker
 aka:
 - The Flying Worker
+- THEFLYINGWORKER !
+- THEFLYINGWORKER
+- Theflyingworker!
 genres:
 - screamo
 - emoviolence
@@ -13,8 +16,8 @@ region: null
 geo:
   lat: 48.1111
   lon: -1.6743
-formed: 2003
-formed_basis: first_release
+formed: 2002
+formed_basis: source
 ended: 2004
 status: inactive
 status_basis: source
@@ -140,16 +143,12 @@ members:
     slug: null
   - name: Meat Shirt
     slug: null
-  - name: THEFLYINGWORKER !
-    slug: theflyingworker
 - name: Felix
   id: discogs:1546977
   status: current
   roles: []
   years: null
-  also:
-  - name: THEFLYINGWORKER !
-    slug: theflyingworker
+  also: []
 - name: Thomas
   id: discogs:1751708
   status: current
@@ -158,8 +157,6 @@ members:
   also:
   - name: Passion Armée
     slug: null
-  - name: THEFLYINGWORKER !
-    slug: theflyingworker
 - name: Yann Le Fur
   id: discogs:1970339
   status: current
@@ -168,31 +165,21 @@ members:
   also:
   - name: Kiss The Bottle
     slug: null
-  - name: THEFLYINGWORKER !
-    slug: theflyingworker
 - name: Manu
   id: discogs:6314797
   status: current
   roles: []
   years: null
-  also:
-  - name: THEFLYINGWORKER !
-    slug: theflyingworker
+  also: []
 connected:
 - name: Baron Noir
   slug: baron-noir
   via:
   - Hugues Le Corre
-- name: THEFLYINGWORKER !
-  slug: theflyingworker
-  via:
-  - Hugues Le Corre
-  - Felix
-  - Thomas
-  - Yann Le Fur
-  - Manu
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Flying+Worker!
 - label: Discogs
   url: https://www.discogs.com/artist/726121-The-Flying-Worker
+- label: Bandcamp
+  url: https://legoutdufaux.bandcamp.com

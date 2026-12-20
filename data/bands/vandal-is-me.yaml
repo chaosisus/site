@@ -1,0 +1,102 @@
+name: vandal/is/me
+slug: vandal-is-me
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: vandal/is/me play emoviolence and experimental hardcore from Kuala Lumpur.
+description_source:
+  label: Bandcamp
+  url: https://vandalisme.bandcamp.com/album/demo
+photo:
+  url: https://f4.bcbits.com/img/0049193139_10.jpg
+  width: 1080
+  height: 1080
+  page: https://vandalisme.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://vandalisme.bandcamp.com
+releases:
+- title: DEMO
+  type: ep
+  year: 2026
+  source: https://vandalisme.bandcamp.com/album/demo
+  cover:
+    width: 1199
+    height: 1200
+    url: https://f4.bcbits.com/img/a3458290875_10.jpg
+  listen:
+    url: https://vandalisme.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2937796326
+      track: 1062758739
+  with: []
+  with_links: []
+live: []
+members:
+- name: Faiz Amran
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Adam Harriz
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mikail Umar
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aizat Muhaimin
+  id: null
+  status: current
+  roles:
+  - keyboards
+  - electronics
+  years: null
+  also: []
+- name: Idzman Mazlan
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Amill Rykal
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://vandalisme.bandcamp.com

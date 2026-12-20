@@ -1,0 +1,101 @@
+name: Amarillo by Morning
+slug: amarillo-by-morning
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Fort Wayne
+region: Indiana
+geo:
+  lat: 41.1306
+  lon: -85.1289
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Amarillo by Morning are an emo and post-hardcore six-piece from Fort Wayne, Indiana.
+description_source:
+  label: Bandcamp
+  url: https://amarillobymorning.bandcamp.com/album/with-sincerity
+photo:
+  url: https://f4.bcbits.com/img/0049214253_10.jpg
+  width: 1200
+  height: 796
+  page: https://amarillobymorning.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://amarillobymorning.bandcamp.com
+releases:
+- title: With Sincerity,
+  type: ep
+  year: 2026
+  source: https://amarillobymorning.bandcamp.com/album/with-sincerity
+  cover:
+    width: 1200
+    height: 1200
+    url: https://f4.bcbits.com/img/a2046942975_10.jpg
+  listen:
+    url: https://amarillobymorning.bandcamp.com/album/with-sincerity
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3472419053
+      track: 2053471165
+  with: []
+  with_links: []
+live: []
+members:
+- name: Leo
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ty
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ash
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Liam
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alice
+  id: null
+  status: current
+  roles:
+  - synthesizer
+  years: null
+  also: []
+- name: Xya
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://amarillobymorning.bandcamp.com

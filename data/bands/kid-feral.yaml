@@ -184,8 +184,14 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
-connected: []
+  also:
+  - name: Newman
+    slug: newman
+connected:
+- name: Newman
+  slug: newman
+  via:
+  - Vile Hartman
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/214df235-82d8-408a-bab3-43854e811800

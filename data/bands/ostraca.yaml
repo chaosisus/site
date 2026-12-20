@@ -256,6 +256,8 @@ members:
   also:
   - name: Caust
     slug: caust
+  - name: 60659-c
+    slug: 60659-c
 - name: John Crogan
   id: discogs:2788971
   status: current
@@ -275,6 +277,8 @@ members:
     slug: null
   - name: Solomon Solomon
     slug: solomon-solomon
+  - name: 60659-c
+    slug: 60659-c
 - name: Brian Russo
   id: discogs:6650441
   status: current
@@ -311,6 +315,11 @@ connected:
   slug: solomon-solomon
   via:
   - Brian Russo
+  - John Crogan
+- name: 60659-c
+  slug: 60659-c
+  via:
+  - Gus Caldwell
   - John Crogan
 sources:
 - label: MusicBrainz

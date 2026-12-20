@@ -229,7 +229,7 @@ members:
   - name: Jøtnarr
     slug: null
   - name: Grim Harvest
-    slug: null
+    slug: grim-harvest
 - name: Steve Martens
   id: discogs:13779712
   status: current
@@ -252,6 +252,10 @@ connected:
   via:
   - Rob
   - Steve Martens
+- name: Grim Harvest
+  slug: grim-harvest
+  via:
+  - Samantha Fairclough
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/647f7358-f896-4493-977b-877b0536a1a5

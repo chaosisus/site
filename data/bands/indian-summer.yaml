@@ -206,6 +206,8 @@ members:
     slug: null
   - name: The Heartbreak Moment
     slug: null
+  - name: Mohinder
+    slug: mohinder
 - name: Adam Nanaa
   id: discogs:1378175
   status: former
@@ -264,7 +266,11 @@ members:
     slug: null
   - name: Blue Universe Trio
     slug: null
-connected: []
+connected:
+- name: Mohinder
+  slug: mohinder
+  via:
+  - Marc Bianchi
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/e139d91a-f295-4a9e-92f5-61590a359e40
