@@ -102,12 +102,53 @@ members:
 - name: 粟国智彦
   id: discogs:8265027
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: ナツノムジナ
     slug: null
-connected: []
+- name: Ito
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tamang
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: 偶人
+    slug: gu-jin
+- name: Kobayashi
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: 偶人
+    slug: gu-jin
+- name: Ueda
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: 偶人
+    slug: gu-jin
+connected:
+- name: 偶人
+  slug: gu-jin
+  via:
+  - Tamang
+  - Kobayashi
+  - Ueda
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/4639801-5000-4

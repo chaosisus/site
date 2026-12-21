@@ -262,51 +262,72 @@ live:
     type: youtube
     video: X6YoRv31Rzs
 members:
-- name: Sol
+- name: Sol Espinosa
   id: null
   status: current
   roles:
   - vocals
   years: null
   also: []
-- name: Miru
+- name: Miriam "Miru" Oviedo
   id: null
   status: current
   roles:
   - vocals
   - guitar
+  - bass
   years: null
-  also: []
-- name: Morales
+  also:
+  - name: Malenia
+    slug: malenia
+  - name: Sudoku
+    slug: null
+  - name: Todos los colores son hermosos
+    slug: null
+  - name: xcxdxrx
+    slug: xcxdxrx
+- name: Santiago Morales
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
-- name: Pipe
+  also:
+  - name: Caer Mal
+    slug: null
+- name: Pipe Oviedo
   id: null
   status: current
   roles:
   - bass
   - vocals
   years: null
-  also: []
-- name: Kevin
+  also:
+  - name: Malenia
+    slug: malenia
+  - name: Rios de Ceniza
+    slug: rios-de-ceniza
+- name: Kevin Cifuentes
   id: null
   status: current
   roles:
   - drums
   - vocals
   years: null
-  also: []
+  also:
+  - name: Caer Mal
+    slug: null
+  - name: xcxdxrx
+    slug: xcxdxrx
 - name: Grisa
   id: null
-  status: former
+  status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: xcxdxrx
+    slug: xcxdxrx
 - name: Deitsu
   id: null
   status: former
@@ -314,17 +335,25 @@ members:
   - bass
   - vocals
   years: null
-  also: []
-- name: Miriam
-  id: null
-  status: former
-  roles:
-  - guitar
-  - vocals
-  - bass
-  years: null
-  also: []
-connected: []
+  also:
+  - name: Caer Mal
+    slug: null
+connected:
+- name: xcxdxrx
+  slug: xcxdxrx
+  via:
+  - Miriam "Miru" Oviedo
+  - Kevin Cifuentes
+  - Grisa
+- name: Malenia
+  slug: malenia
+  via:
+  - Miriam "Miru" Oviedo
+  - Pipe Oviedo
+- name: Rios de Ceniza
+  slug: rios-de-ceniza
+  via:
+  - Pipe Oviedo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/recuerdo+acariciar+con+miedo+las+alas+de+un+ave+herida

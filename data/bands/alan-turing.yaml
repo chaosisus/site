@@ -71,19 +71,25 @@ releases:
   source: https://www.youtube.com/playlist?list=OLAK5uy_laec5Mi-JgPw_o62AePgZ28ivoJusuQNo
 live: []
 members:
-- name: Tyler P
+- name: Tyler Peterson
   id: null
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: fingerswoventogether
+    slug: fingerswoventogether
 - name: XjasperX
   id: null
   status: current
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: fingerswoventogether
+  slug: fingerswoventogether
+  via:
+  - Tyler Peterson
 sources:
 - label: Bandcamp
   url: https://alanturing.bandcamp.com

@@ -12,10 +12,10 @@ region: null
 geo: null
 formed: 2002
 formed_basis: source
-ended: null
+ended: 2006
 status: inactive
-status_basis: last_release
-status_note: 'latest record: The Black Line Fever (2005)'
+status_basis: source
+status_note: null
 periods: null
 description: Tokyo screamo band with Australian, British and Japanese members, including Yoshi and Itaru Sayashi.
 description_source:
@@ -89,7 +89,7 @@ releases:
   source: https://www.discogs.com/release/3147637-The-Black-Line-Fever-The-Black-Line-Fever
 live: []
 members:
-- name: yOshi
+- name: Tsuyoshi Yoshitake
   id: discogs:2579894
   status: former
   roles:
@@ -102,6 +102,10 @@ members:
     slug: envy
   - name: This Time We Will Not Promise And Forgive
     slug: this-time-we-will-not-promise-and-forgive
+  - name: Cleaner
+    slug: cleaner
+  - name: SALLT
+    slug: null
 - name: Jordan Perryman
   id: discogs:2444651
   status: former
@@ -111,20 +115,32 @@ members:
   also:
   - name: Love Like... Electrocution
     slug: love-like-electrocution
+  - name: Funeral Sutra
+    slug: null
+  - name: '1984'
+    slug: null
+  - name: Homini Rei
+    slug: null
+  - name: St. Albans Kids
+    slug: st-albans-kids
 - name: Itaru Sayashi
   id: discogs:2444650
   status: former
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Cohol
+    slug: null
 - name: Paul Ford
   id: discogs:2444652
   status: former
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Funeral Sutra
+    slug: null
 - name: Tim McCann
   id: discogs:2444649
   status: former
@@ -151,7 +167,7 @@ connected:
 - name: Killie
   slug: killie
   via:
-  - yOshi
+  - Tsuyoshi Yoshitake
 - name: Love Like... Electrocution
   slug: love-like-electrocution
   via:
@@ -159,11 +175,19 @@ connected:
 - name: Envy
   slug: envy
   via:
-  - yOshi
+  - Tsuyoshi Yoshitake
 - name: This Time We Will Not Promise And Forgive
   slug: this-time-we-will-not-promise-and-forgive
   via:
-  - yOshi
+  - Tsuyoshi Yoshitake
+- name: St Albans Kids
+  slug: st-albans-kids
+  via:
+  - Jordan Perryman
+- name: Cleaner
+  slug: cleaner
+  via:
+  - Tsuyoshi Yoshitake
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/black+line+fever

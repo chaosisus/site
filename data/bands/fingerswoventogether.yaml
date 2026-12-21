@@ -163,16 +163,63 @@ members:
 - name: Amy Anez
   id: discogs:14271373
   status: current
-  roles: []
-  years: null
+  roles:
+  - guitar
+  years: 2025–present
   also:
   - name: Gravess
     slug: gravess
   - name: I Love You This Much
     slug: null
+  - name: This Time
+    slug: this-time
+- name: Tyler Peterson
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Alan Turing
+    slug: alan-turing
+  - name: GILT
+    slug: null
+  - name: My Sword! My Sword!
+    slug: null
+  - name: Second Impact
+    slug: null
+  - name: St. Clovis
+    slug: null
+  - name: Unregistered Weapon
+    slug: null
+- name: Nicky Williams
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Unregistered Weapon
+    slug: null
+  - name: Exaltarist
+    slug: null
+  - name: Step 2 This
+    slug: null
+  - name: Manifest In Filth
+    slug: null
 connected:
 - name: Gravess
   slug: gravess
+  via:
+  - Amy Anez
+- name: Alan Turing
+  slug: alan-turing
+  via:
+  - Tyler Peterson
+- name: this time
+  slug: this-time
   via:
   - Amy Anez
 sources:

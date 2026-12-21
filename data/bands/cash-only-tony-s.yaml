@@ -148,56 +148,82 @@ live:
     type: youtube
     video: j_6uuz5ZtRg
 members:
-- name: Anika
+- name: Annika Haakonsen
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Aeiou
+    slug: null
+  - name: Holidays in United States
+    slug: null
+  - name: Zachshots
+    slug: null
 - name: Alex
   id: null
-  status: current
+  status: former
   roles:
   - vocals
-  years: null
+  years: 2023–2026
   also: []
-- name: Declan
+- name: Declan Solomon
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
-- name: Danny
+  also:
+  - name: Aeiou
+    slug: null
+  - name: Risk Yo Life
+    slug: null
+- name: Danny Evans
   id: null
   status: current
   roles:
   - guitar
-  years: null
-  also: []
+  years: 2024–present
+  also:
+  - name: OLTH
+    slug: olth
 - name: Memphis
   id: null
   status: current
   roles:
   - guitar
-  years: null
+  years: 2026–present
   also: []
-- name: Evan
+- name: Evan Lytle
   id: null
   status: current
   roles:
   - bass
   years: null
-  also: []
-- name: Zack
+  also:
+  - name: Branching Out
+    slug: null
+  - name: bearhug33
+    slug: null
+  - name: The Dallas Cowboys
+    slug: null
+- name: Zach Galsky
   id: null
   status: current
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: Toothache Charley
+    slug: null
+  - name: Zachshots
+    slug: null
+connected:
+- name: OLTH
+  slug: olth
+  via:
+  - Danny Evans
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/f37b64d1-ddd1-485c-b5a0-4dcf536a4c72

@@ -93,6 +93,8 @@ members:
     slug: null
   - name: SKI7
     slug: null
+  - name: P.S. Burn This Letter
+    slug: p-s-burn-this-letter
 - name: Hiromasa Saitou
   id: discogs:3299451
   status: former
@@ -104,7 +106,11 @@ members:
     slug: null
   - name: Cohol
     slug: null
-connected: []
+connected:
+- name: P.S. Burn This Letter
+  slug: p-s-burn-this-letter
+  via:
+  - Minoru Kakinuma
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Five+Kinds+Square

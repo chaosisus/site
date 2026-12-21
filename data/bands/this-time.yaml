@@ -47,7 +47,15 @@ releases:
   with_links: []
 live: []
 members: []
-connected: []
+connected:
+- name: fingerswoventogether
+  slug: fingerswoventogether
+  via:
+  - Amy Anez
+- name: Gravess
+  slug: gravess
+  via:
+  - Amy Anez
 sources:
 - label: Bandcamp
   url: https://thistimewillbethelast.bandcamp.com

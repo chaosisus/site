@@ -91,27 +91,39 @@ releases:
   with_links: []
 live: []
 members:
-- name: Miru
+- name: Miriam "Miru" Oviedo
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
-- name: Pipe
+  also:
+  - name: recuerdo acariciar con miedo las alas de un ave herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: xcxdxrx
+    slug: xcxdxrx
+- name: Pipe Oviedo
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: recuerdo acariciar con miedo las alas de un ave herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: Rios de Ceniza
+    slug: rios-de-ceniza
 - name: Pablo
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Rios de Ceniza
+    slug: rios-de-ceniza
+  - name: xcxdxrx
+    slug: xcxdxrx
 - name: Gero
   id: null
   status: current
@@ -133,7 +145,22 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: recuerdo acariciar con miedo las alas de un ave herida
+  slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  via:
+  - Miriam "Miru" Oviedo
+  - Pipe Oviedo
+- name: xcxdxrx
+  slug: xcxdxrx
+  via:
+  - Miriam "Miru" Oviedo
+  - Pablo
+- name: Rios de Ceniza
+  slug: rios-de-ceniza
+  via:
+  - Pipe Oviedo
+  - Pablo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Malenia

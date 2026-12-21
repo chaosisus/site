@@ -159,7 +159,7 @@ members:
   - name: Killie
     slug: killie
   - name: Cleaner
-    slug: null
+    slug: cleaner
   - name: Black Line Fever
     slug: black-line-fever
 connected:
@@ -173,6 +173,10 @@ connected:
   - Tsuyoshi Yoshitake
 - name: Black Line Fever
   slug: black-line-fever
+  via:
+  - Tsuyoshi Yoshitake
+- name: Cleaner
+  slug: cleaner
   via:
   - Tsuyoshi Yoshitake
 sources:

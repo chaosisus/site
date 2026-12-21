@@ -650,7 +650,7 @@ members:
   - name: This Time We Will Not Promise And Forgive
     slug: this-time-we-will-not-promise-and-forgive
   - name: Cleaner
-    slug: null
+    slug: cleaner
   - name: Black Line Fever
     slug: black-line-fever
 - name: Yoshimitsu Taki
@@ -724,6 +724,10 @@ connected:
   - Dairoku Seki
 - name: Black Line Fever
   slug: black-line-fever
+  via:
+  - Tsuyoshi Yoshitake
+- name: Cleaner
+  slug: cleaner
   via:
   - Tsuyoshi Yoshitake
 sources:

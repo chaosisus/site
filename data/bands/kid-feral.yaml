@@ -11,8 +11,8 @@ region: null
 geo:
   lat: 58.3912
   lon: 13.8451
-formed: 2020
-formed_basis: first_release
+formed: 2016
+formed_basis: source
 ended: null
 status: active
 status_basis: source
@@ -22,15 +22,33 @@ description_source:
   label: Discogs
   url: https://www.discogs.com/artist/5756195-Kid-Feral
 photo:
-  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/b21e241e0f8ef3760093280834e6df71.jpg
-  width: 2000
-  height: 1333
-  page: https://www.last.fm/music/Kid,+Feral/+images/b21e241e0f8ef3760093280834e6df71
-  credit: Last.fm
+  url: https://i.ibb.co/tMWHSsnf/kid-feral.png
+  width: 621
+  height: 621
+  page: https://chaosis.us/bands/kid-feral/#report
+  credit: Submitted photo
+  reviewed: true
 links:
 - label: bandcamp
   url: https://kidferal.bandcamp.com
 releases:
+- title: Live and Let's Die!
+  type: lp
+  year: 2018
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a3367191565_10.jpg
+    width: 1200
+    height: 1199
+  listen:
+    url: https://kidferal.bandcamp.com/album/live-and-lets-die
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 33334271
+      track: 1993111688
+  source: https://kidferal.bandcamp.com/album/live-and-lets-die
+  with: []
 - title: Meditations In Affinity - Confluence
   type: split
   year: 2020
@@ -165,7 +183,7 @@ live:
 members:
 - name: Ossian
   id: discogs:5898298
-  status: current
+  status: former
   roles:
   - bass
   years: null
@@ -187,6 +205,20 @@ members:
   also:
   - name: Newman
     slug: newman
+- name: Jack Smith Insulander
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jonathan Holmström
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected:
 - name: Newman
   slug: newman

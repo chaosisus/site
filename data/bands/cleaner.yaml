@@ -1,0 +1,140 @@
+name: Cleaner
+slug: cleaner
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: Tokyo
+geo: null
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Japanese screamo trio whose recordings for oto Records include Shikisai Tenkan and a split with French screamo band Gantz.
+description_source:
+  label: Nikucube
+  url: https://nikucube.com/p/second-wave-playlist-and-full-discography
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/770x0/fc3f832b385b3e4ddeeb8cb336ea832d.jpg
+  width: 770
+  height: 578
+  page: https://www.last.fm/music/Cleaner/+images/fc3f832b385b3e4ddeeb8cb336ea832d
+  credit: Last.fm
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/500409-Cleaner-2
+releases:
+- title: Shikisai Tenkan
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/o_yCTjy8UBXzr-rzCOyfLr5zBw00DP6FxzN9a0oLXww/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTM1/NTY3LTE2NjIzMDg5/MzAtMjM0My5qcGVn.jpeg
+    width: 579
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=CzxgC4uYNQA
+    platform: youtube
+    embed:
+      type: youtube
+      video: CzxgC4uYNQA
+    tracks:
+    - title: No Title
+      start: 0
+    - title: Hai
+      start: 318
+    - title: Ki
+      start: 534
+    - title: Kuro
+      start: 545
+    - title: Ao
+      start: 685
+    - title: Shiro
+      start: 1005
+    - title: AKA (Live @ Kichijyouji WARP 2003/06/30)
+      start: 1729
+    - title: Murasaki (Live @ Kichijyouji WARP 2003/06/30)
+      start: 1891
+  source: https://www.discogs.com/release/10935567-Cleaner-2-Shikisai-Tenkan
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Gantz
+  cover:
+    url: https://f4.bcbits.com/img/a1959201454_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gantz-officiel.bandcamp.com/album/gantz-cleaner
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1099925054
+  source: https://www.discogs.com/master/401356-Gantz-Cleaner-2-Gantz-Cleaner
+  with_links:
+  - name: Gantz
+    slug: gantz
+live: []
+members:
+- name: Naoki Honma
+  id: discogs:1481294
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Lhasa
+    slug: null
+- name: Yusuke Nakanishi
+  id: discogs:2261382
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tsuyoshi Yoshitake
+  id: discogs:2579894
+  status: former
+  roles:
+  - vocals
+  - trumpet
+  years: null
+  also:
+  - name: Envy
+    slug: envy
+  - name: Killie
+    slug: killie
+  - name: This Time We Will Not Promise And Forgive
+    slug: this-time-we-will-not-promise-and-forgive
+  - name: Black Line Fever
+    slug: black-line-fever
+  - name: SALLT
+    slug: null
+connected:
+- name: Black Line Fever
+  slug: black-line-fever
+  via:
+  - Tsuyoshi Yoshitake
+- name: Envy
+  slug: envy
+  via:
+  - Tsuyoshi Yoshitake
+- name: Killie
+  slug: killie
+  via:
+  - Tsuyoshi Yoshitake
+- name: This Time We Will Not Promise And Forgive
+  slug: this-time-we-will-not-promise-and-forgive
+  via:
+  - Tsuyoshi Yoshitake
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/500409-Cleaner-2

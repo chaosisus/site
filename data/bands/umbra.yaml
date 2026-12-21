@@ -1,0 +1,144 @@
+name: Umbra
+slug: umbra
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: Tokyo
+geo: null
+formed: 2002
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Early-2000s Tokyo screamo band that released Myeyeslie and a split with 3cm Tour.
+description_source:
+  label: Nikucube
+  url: https://nikucube.com/p/second-wave-playlist-and-full-discography
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/5848651-Umbra-15
+releases:
+- title: Myeyeslie
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/YQ82plWnh_8WeccShjl0fGHlc07-XgqLRK_GQynL_Qg/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTY2/MDYtMTQxODIxNDAy/NC0zOTcyLmpwZWc.jpeg
+    width: 200
+    height: 200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=rLvgz9iuOkY,S0vF8FaIKvs,QISdgvRWwwk
+    platform: youtube
+    embed:
+      type: youtube
+      video: rLvgz9iuOkY
+      videos:
+      - rLvgz9iuOkY
+      - S0vF8FaIKvs
+      - QISdgvRWwwk
+    tracks:
+    - title: my eyes lie
+      seconds: 294
+    - title: going further to nowhere
+      seconds: 192
+    - title: i guess this is goodbye
+      seconds: 331
+  source: https://www.discogs.com/release/6396606-Umbra-15-Myeyeslie
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - 3cm Tour
+  cover:
+    url: https://i.discogs.com/YHkccM343-6VmJEeI4MZCTyZE-IOg-b3eRbD1T3b94M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODI2/MDktMTMzNjE4NTgw/OC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/3582609-3cm-Tour-Umbra-15-Split
+  with_links:
+  - name: 3cm Tour
+    slug: 3cmtour
+- title: 5 Songs Discography
+  type: comp
+  year: 2004
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/fgVzUbXAU_g/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=fgVzUbXAU_g
+    platform: youtube
+    embed:
+      type: youtube
+      video: fgVzUbXAU_g
+    tracks:
+    - title: My Eyes Lie
+      start: 0
+    - title: Going Further To Nowhere
+      start: 293
+    - title: I Guess This Is Goodbye
+      start: 484
+    - title: Dry Gray
+      start: 814
+    - title: It's Unlikely, It's Unlike Me
+      start: 1039
+  source: https://www.youtube.com/watch?v=fgVzUbXAU_g
+live: []
+members:
+- name: Yuta Nakajima
+  id: discogs:1307888
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Killie
+    slug: killie
+  - name: SALLT
+    slug: null
+- name: Kajimoto
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Hayashida
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Fujita
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Kawashima
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Honda
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Killie
+  slug: killie
+  via:
+  - Yuta Nakajima
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/5848651-Umbra-15

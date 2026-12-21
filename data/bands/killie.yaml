@@ -278,7 +278,7 @@ members:
   years: null
   also:
   - name: Umbra
-    slug: null
+    slug: umbra
   - name: SALLT
     slug: null
 - name: Tsuyoshi Yoshitake
@@ -294,7 +294,7 @@ members:
   - name: This Time We Will Not Promise And Forgive
     slug: this-time-we-will-not-promise-and-forgive
   - name: Cleaner
-    slug: null
+    slug: cleaner
   - name: The Black Line Fever
     slug: black-line-fever
   - name: SALLT
@@ -331,6 +331,14 @@ connected:
   slug: 3cmtour
   via:
   - Hirotatsu Ito
+- name: Umbra
+  slug: umbra
+  via:
+  - Yuta Nakajima
+- name: Cleaner
+  slug: cleaner
+  via:
+  - Tsuyoshi Yoshitake
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/killie

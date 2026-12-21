@@ -1,0 +1,109 @@
+name: Lorraine
+slug: lorraine
+aka:
+- LORRAINE
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: null
+region: California
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Southern California quartet playing experimental post-hardcore and sasscore.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lorraine/HEALING%2B%26%2BEASY%2BLISTENING
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/770x0/bc874a45669468e480080fcb16a88c30.jpg
+  width: 770
+  height: 904
+  page: https://www.last.fm/music/Lorraine/+images/bc874a45669468e480080fcb16a88c30
+  credit: Last.fm
+  reviewed: true
+links: []
+releases:
+- title: HASMA TOLD ME YOU SEE RAINBOWS NOW
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3174486313_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vamonosrecords.bandcamp.com/album/hasma-told-me-you-see-rainbows-now
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4188277624
+  source: https://vamonosrecords.bandcamp.com/album/hasma-told-me-you-see-rainbows-now
+- title: Healing & Easy Listening
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3280270530_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vamonosrecords.bandcamp.com/album/healing-easy-listening
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2159913246
+  source: https://vamonosrecords.bandcamp.com/album/healing-easy-listening
+live: []
+members:
+- name: Walker Miller
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Nikolas Sofia
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Blaire
+    slug: blaire
+- name: Peyton Kim
+  id: null
+  status: current
+  roles:
+  - synthesizer
+  - guitar
+  years: null
+  also: []
+- name: Jacob Godfrey
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Blaire
+    slug: blaire
+  - name: Whatsdysmorphia
+    slug: null
+connected:
+- name: Blaire
+  slug: blaire
+  via:
+  - Nikolas Sofia
+  - Jacob Godfrey
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/da00dac0-f69c-4754-b4be-c9d334beef55

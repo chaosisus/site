@@ -147,7 +147,12 @@ live:
     type: youtube
     video: cSwy7AB6SXU
 members: []
-connected: []
+connected:
+- name: Lorraine
+  slug: lorraine
+  via:
+  - Nikolas Sofia
+  - Jacob Godfrey
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/e8065a4e-5876-4f16-98c2-cc301724d37a

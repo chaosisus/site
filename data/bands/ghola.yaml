@@ -22,7 +22,13 @@ status_basis: source
 periods: null
 description: GHOLA is a band from Chicago, United States, that plays screamo and emoviolence.
 description_source: null
-photo: null
+photo:
+  url: https://f4.bcbits.com/img/0048161675_10.jpg
+  width: 1000
+  height: 667
+  page: https://gholaviolencechicago.bandcamp.com/music
+  credit: Bandcamp
+  reviewed: true
 links:
 - label: bandcamp
   url: https://gholaviolencechicago.bandcamp.com

@@ -67,35 +67,62 @@ members:
   - drums
   years: null
   also: []
-- name: Kev
+- name: Kevin Cifuentes
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
-- name: Miru
+  also:
+  - name: recuerdo acariciar con miedo las alas de un ave herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+- name: Miriam "Miru" Oviedo
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: recuerdo acariciar con miedo las alas de un ave herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  - name: Malenia
+    slug: malenia
 - name: Grisa
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: recuerdo acariciar con miedo las alas de un ave herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
 - name: Pablo
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
-connected: []
+  also:
+  - name: Rios de Ceniza
+    slug: rios-de-ceniza
+  - name: Malenia
+    slug: malenia
+connected:
+- name: recuerdo acariciar con miedo las alas de un ave herida
+  slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  via:
+  - Miriam "Miru" Oviedo
+  - Kevin Cifuentes
+  - Grisa
+- name: Malenia
+  slug: malenia
+  via:
+  - Miriam "Miru" Oviedo
+  - Pablo
+- name: Rios de Ceniza
+  slug: rios-de-ceniza
+  via:
+  - Pablo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/xcxdxrx

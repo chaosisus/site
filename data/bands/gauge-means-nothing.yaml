@@ -163,7 +163,9 @@ members:
   - bass
   - vocals
   years: null
-  also: []
+  also:
+  - name: P.S. Burn This Letter
+    slug: p-s-burn-this-letter
 - name: Kentarou Oya
   id: null
   status: former
@@ -198,7 +200,11 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: P.S. Burn This Letter
+  slug: p-s-burn-this-letter
+  via:
+  - Yuichi Kasanuma
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Gauge+Means+Nothing

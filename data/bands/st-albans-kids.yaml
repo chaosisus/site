@@ -238,7 +238,26 @@ members:
   - drums
   years: null
   also: []
-connected: []
+- name: Jordan Perryman
+  id: discogs:2444651
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Black Line Fever
+    slug: black-line-fever
+  - name: Love Like... Electrocution
+    slug: love-like-electrocution
+connected:
+- name: Black Line Fever
+  slug: black-line-fever
+  via:
+  - Jordan Perryman
+- name: Love Like... Electrocution
+  slug: love-like-electrocution
+  via:
+  - Jordan Perryman
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/St+Albans+Kids

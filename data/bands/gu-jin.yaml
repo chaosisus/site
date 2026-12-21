@@ -79,11 +79,65 @@ members:
   also:
   - name: moreru
     slug: moreru
+- name: Tamang
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: '5000'
+    slug: '5000'
+- name: Yoshiki
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: lim
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Komatsu
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kobayashi
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: '5000'
+    slug: '5000'
+- name: Ueda
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: '5000'
+    slug: '5000'
 connected:
 - name: Moreru
   slug: moreru
   via:
   - コジマアツヲ
+- name: '5000'
+  slug: '5000'
+  via:
+  - Tamang
+  - Kobayashi
+  - Ueda
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/%E5%81%B6%E4%BA%BA

@@ -126,6 +126,8 @@ members:
     slug: fingerswoventogether
   - name: I Love You This Much
     slug: null
+  - name: this time
+    slug: this-time
 - name: Franklin Reyes
   id: discogs:14326949
   status: current
@@ -149,6 +151,10 @@ connected:
   slug: iwan
   via:
   - Franky Reyes
+- name: this time
+  slug: this-time
+  via:
+  - Amy Anez
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Gravess

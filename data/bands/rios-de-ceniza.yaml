@@ -1,0 +1,131 @@
+name: Rios de Ceniza
+slug: rios-de-ceniza
+aka:
+- Rios De Ceniza
+- rios de ceniza
+genres:
+- screamo
+tags: []
+country: Colombia
+country_code: CO
+city: Bogotá
+region: null
+geo: null
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Bogotá seven-piece that combines screamo and post-metal with jazz instrumentation.
+description_source:
+  label: ;nido; fisicos
+  url: https://nidofisicos.bandcamp.com/album/r-os-de-ceniza-lahar
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/770x0/2dda46cddad567b4c9b5e1f3492a5a03.jpg
+  width: 770
+  height: 513
+  page: https://www.last.fm/music/Rios+De+Ceniza/+images/2dda46cddad567b4c9b5e1f3492a5a03
+  credit: Last.fm
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://riosdeceniza.bandcamp.com
+releases:
+- title: Lahar
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0852616946_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://riosdeceniza.bandcamp.com/album/lahar
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2915391851
+  source: https://riosdeceniza.bandcamp.com/album/lahar
+live: []
+members:
+- name: Pipe Oviedo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Malenia
+    slug: malenia
+  - name: recuerdo acariciar con miedo las alas de un ave herida
+    slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+- name: Pablo Pinzón
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Asteria
+    slug: null
+  - name: Kidchen
+    slug: null
+  - name: Malenia
+    slug: malenia
+  - name: xcxdxrx
+    slug: xcxdxrx
+- name: Leonardo Pineda
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Miguel Peña
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Laura
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: 2023–present
+  also: []
+- name: Joshua Hernández
+  id: null
+  status: current
+  roles:
+  - keyboards
+  years: 2023–present
+  also: []
+- name: Camilo Martinez
+  id: null
+  status: current
+  roles:
+  - saxophone
+  years: 2024–present
+  also: []
+connected:
+- name: Malenia
+  slug: malenia
+  via:
+  - Pipe Oviedo
+  - Pablo Pinzón
+- name: recuerdo acariciar con miedo las alas de un ave herida
+  slug: recuerdo-acariciar-con-miedo-las-alas-de-un-ave-herida
+  via:
+  - Pipe Oviedo
+- name: xcxdxrx
+  slug: xcxdxrx
+  via:
+  - Pablo Pinzón
+sources:
+- label: Bandcamp
+  url: https://riosdeceniza.bandcamp.com
