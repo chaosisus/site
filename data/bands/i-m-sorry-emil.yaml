@@ -34,6 +34,25 @@ links:
 - label: bandcamp
   url: https://imsorryemil.bandcamp.com
 releases:
+- title: Birth of EMILIFTING
+  type: split
+  year: 2025
+  with:
+  - Shoplifting
+  cover:
+    url: https://f4.bcbits.com/img/a4264856879_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shopliftingmusic.bandcamp.com/album/birth-of-emilifting
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 613275836
+  source: https://shopliftingmusic.bandcamp.com/album/birth-of-emilifting
+  with_links:
+  - name: Shoplifting
+    slug: null
 - title: S/T
   type: ep
   year: 2025

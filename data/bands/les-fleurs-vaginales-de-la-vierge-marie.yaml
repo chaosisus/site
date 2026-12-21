@@ -33,6 +33,22 @@ links:
 - label: bandcamp
   url: https://lesfleurs.bandcamp.com
 releases:
+- title: Las Flores Se Marchitan Imitando A Nuestros Corazones
+  year: 2026
+  type: ep
+  with: []
+  with_links: []
+  source: https://lesfleurs.bandcamp.com/album/las-flores-se-marchitan-imitando-a-nuestros-corazones
+  cover:
+    url: https://f4.bcbits.com/img/a0413405255_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lesfleurs.bandcamp.com/album/las-flores-se-marchitan-imitando-a-nuestros-corazones
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2790515590
 - title: Les Fleurs Vaginales de la Vierge Marie
   type: ep
   year: 2026

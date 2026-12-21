@@ -77,6 +77,31 @@ releases:
       type: bandcamp
       album: 2275114230
   source: https://pukewolf.bandcamp.com/album/descend
+- title: Nordic Split
+  type: split
+  year: 2026
+  with:
+  - Letterbombs
+  - Sininen
+  - Lâche
+  cover:
+    url: https://f4.bcbits.com/img/a0373121356_10.jpg
+    width: 1200
+    height: 1200
+  source: https://5feetunderrecords.bandcamp.com/album/nordic-split-letterbombs-puke-wolf-sinien-l-che
+  listen:
+    url: https://5feetunderrecords.bandcamp.com/album/nordic-split-letterbombs-puke-wolf-sinien-l-che
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 267088497
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Sininen
+    slug: sininen
+  - name: Lâche
+    slug: lache
 live:
 - title: 'Puke Wolf: Dynaudio Unheard at Smukfest 2018'
   url: https://www.youtube.com/watch?v=a6iopmgR_Rs

@@ -48,6 +48,25 @@ releases:
       track: 1095114682
   source: https://nivraskramz.bandcamp.com/album/rena
   with_links: []
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - la.nuit
+  cover:
+    url: https://f4.bcbits.com/img/a3841643729_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nivraskramz.bandcamp.com/album/la-nuit-x-nivra-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 498694362
+  source: https://nivraskramz.bandcamp.com/album/la-nuit-x-nivra-split
+  with_links:
+  - name: la.nuit
+    slug: la-nuit
 live: []
 members:
 - name: Kira

@@ -38,6 +38,22 @@ links:
 - label: bandcamp
   url: https://suislalune.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0997755975_10.jpg
+    width: 1100
+    height: 1200
+  listen:
+    url: https://suislalune.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 761905908
+  source: https://suislalune.bandcamp.com/album/demo
+  with_links: []
 - title: Suis la lune
   type: ep
   year: 2005

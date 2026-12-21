@@ -49,6 +49,22 @@ releases:
   with_links:
   - name: Memorial para uma inexistência
     slug: memorial-para-uma-inexistencia
+- title: disforia the demo 2027
+  year: 2026
+  type: ep
+  with: []
+  with_links: []
+  source: https://disforiaslz.bandcamp.com/album/disforia-the-demo-2027
+  cover:
+    url: https://f4.bcbits.com/img/a3911582422_10.jpg
+    width: 1200
+    height: 1070
+  listen:
+    url: https://disforiaslz.bandcamp.com/album/disforia-the-demo-2027
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 754061687
 live: []
 members:
 - name: Ayrton Ahid

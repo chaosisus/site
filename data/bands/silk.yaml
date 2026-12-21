@@ -91,6 +91,22 @@ releases:
   with_links:
   - name: blouse
     slug: blouse
+- title: Hummingbird Heart
+  year: 2026
+  type: lp
+  with: []
+  with_links: []
+  source: https://hellosilky.bandcamp.com/album/hummingbird-heart
+  cover:
+    url: https://f4.bcbits.com/img/a3838824251_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hellosilky.bandcamp.com/album/hummingbird-heart
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 801237493
 - title: Invasive Spectators
   type: ep
   year: 2026

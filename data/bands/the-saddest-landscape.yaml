@@ -514,6 +514,22 @@ releases:
   with_links:
   - name: Julien Baker
     slug: null
+- title: The Invisible Hurt EP
+  year: 2026
+  type: ep
+  with: []
+  with_links: []
+  source: https://thesaddestlandscape.bandcamp.com/album/the-invisible-hurt-ep
+  cover:
+    url: https://f4.bcbits.com/img/a1418225722_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thesaddestlandscape.bandcamp.com/album/the-invisible-hurt-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1368677287
 live:
 - title: THE SADDEST LANDSCAPE - New Friends Fest '25
   url: https://www.youtube.com/watch?v=hKqxSY0PD20

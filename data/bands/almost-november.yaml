@@ -31,6 +31,22 @@ links:
 - label: bandcamp
   url: https://almostnovember.bandcamp.com
 releases:
+- title: anathema
+  year: 2026
+  type: ep
+  with: []
+  with_links: []
+  source: https://almostnovember.bandcamp.com/album/anathema
+  cover:
+    url: https://f4.bcbits.com/img/a3140631310_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://almostnovember.bandcamp.com/album/anathema
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3178294214
 - title: Letters I never sent
   type: ep
   year: 2026

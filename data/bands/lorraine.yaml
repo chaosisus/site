@@ -59,7 +59,17 @@ releases:
       type: bandcamp
       album: 2159913246
   source: https://vamonosrecords.bandcamp.com/album/healing-easy-listening
-live: []
+live:
+- title: LORRAINE @ NO SLEEP FEST 26 12.5.26 FULL SET
+  url: https://www.youtube.com/watch?v=2A85LX3pNik
+  channel: Cakmann
+  kind: full_set
+  year: 2026
+  seconds: 1230
+  views: 70
+  embed:
+    type: youtube
+    video: 2A85LX3pNik
 members:
 - name: Walker Miller
   id: null

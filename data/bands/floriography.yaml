@@ -46,6 +46,22 @@ releases:
       type: bandcamp
       album: 4066972507
   source: https://floriography031.bandcamp.com/album/demo
+- title: Invitation To Dance
+  year: 2026
+  type: lp
+  with: []
+  with_links: []
+  source: https://floriography031.bandcamp.com/album/invitation-to-dance
+  cover:
+    url: https://f4.bcbits.com/img/a1298038168_10.jpg
+    width: 1200
+    height: 1191
+  listen:
+    url: https://floriography031.bandcamp.com/album/invitation-to-dance
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3302838573
 live: []
 members:
 - name: Leon

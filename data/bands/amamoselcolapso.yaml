@@ -42,6 +42,31 @@ releases:
   with_links:
   - name: Oscuro
     slug: null
+- title: 4way split
+  year: 2026
+  type: split
+  with:
+  - Memorial para uma inexistência
+  - Atravessando o horizonte de eventos
+  - lavidaessueño...
+  source: https://luanegrarec.bandcamp.com/album/4way-split-2
+  cover:
+    url: https://f4.bcbits.com/img/a3208457140_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://luanegrarec.bandcamp.com/album/4way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1049671176
+  with_links:
+  - name: Memorial para uma inexistência
+    slug: memorial-para-uma-inexistencia
+  - name: Atravessando o horizonte de eventos
+    slug: null
+  - name: lavidaessueño...
+    slug: null
 - title: AEC/LBDK Split
   type: split
   year: 2026

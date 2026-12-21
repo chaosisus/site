@@ -45,6 +45,25 @@ releases:
       type: bandcamp
       album: 383243200
   source: https://lanuit000.bandcamp.com/album/la-nuit
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Nivra
+  cover:
+    url: https://f4.bcbits.com/img/a3010080281_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lanuit000.bandcamp.com/album/la-nuit-x-nivra-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1718230963
+  source: https://lanuit000.bandcamp.com/album/la-nuit-x-nivra-split
+  with_links:
+  - name: Nivra
+    slug: nivra
 - title: На краю света
   type: split
   year: 2026

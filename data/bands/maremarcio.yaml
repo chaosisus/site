@@ -106,6 +106,22 @@ releases:
   with_links:
   - name: Alas
     slug: alas
+- title: tra confini e orizzonti
+  year: 2026
+  type: ep
+  with: []
+  with_links: []
+  source: https://shoverec.bandcamp.com/album/tra-confini-e-orizzonti
+  cover:
+    url: https://f4.bcbits.com/img/a2867172965_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/tra-confini-e-orizzonti
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1815690920
 live:
 - title: Maremarcio - 29 Marzo 2025 (Parma)
   url: https://www.youtube.com/watch?v=WfwbuIlf3fE

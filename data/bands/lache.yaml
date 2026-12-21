@@ -95,6 +95,31 @@ releases:
       type: bandcamp
       album: 2064507704
   source: https://lachehc.bandcamp.com/album/hell
+- title: Nordic Split
+  type: split
+  year: 2026
+  with:
+  - Letterbombs
+  - Puke Wolf
+  - Sininen
+  cover:
+    url: https://f4.bcbits.com/img/a0373121356_10.jpg
+    width: 1200
+    height: 1200
+  source: https://5feetunderrecords.bandcamp.com/album/nordic-split-letterbombs-puke-wolf-sinien-l-che
+  listen:
+    url: https://5feetunderrecords.bandcamp.com/album/nordic-split-letterbombs-puke-wolf-sinien-l-che
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 267088497
+  with_links:
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Puke Wolf
+    slug: puke-wolf
+  - name: Sininen
+    slug: sininen
 live: []
 members:
 - name: Jan Rune Kaasbøll

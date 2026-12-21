@@ -61,6 +61,22 @@ releases:
   with_links:
   - name: PUT PÙRANA
     slug: put-purana
+- title: Dai tuoi occhi guardo il mondo finire
+  year: 2026
+  type: lp
+  with: []
+  with_links: []
+  source: https://reverie2019.bandcamp.com/album/dai-tuoi-occhi-guardo-il-mondo-finire
+  cover:
+    url: https://f4.bcbits.com/img/a3799685453_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reverie2019.bandcamp.com/album/dai-tuoi-occhi-guardo-il-mondo-finire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 472875775
 live: []
 members:
 - name: Pesca

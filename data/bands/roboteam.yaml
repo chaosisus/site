@@ -62,6 +62,22 @@ releases:
       type: bandcamp
       album: 3438334574
   source: https://roboteam.bandcamp.com/album/de-m-quinas-y-seres-vivos
+- title: Ruidosas melodias para máquinas y seres vivos
+  year: 2026
+  type: lp
+  with: []
+  with_links: []
+  source: https://roboteam.bandcamp.com/album/ruidosas-melodias-para-m-quinas-y-seres-vivos
+  cover:
+    url: https://f4.bcbits.com/img/a0955789475_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://roboteam.bandcamp.com/album/ruidosas-melodias-para-m-quinas-y-seres-vivos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1835233615
 live:
 - title: Roboteam |  FULL SET EN VIVO | SALA RBX CL 24/01/2026
   url: https://www.youtube.com/watch?v=j1ztgBjRKoY

@@ -322,6 +322,31 @@ releases:
   with_links:
   - name: Claire Voyancé
     slug: claire-voyance
+- title: Nordic Split
+  type: split
+  year: 2026
+  with:
+  - Puke Wolf
+  - Sininen
+  - Lâche
+  cover:
+    url: https://f4.bcbits.com/img/a0373121356_10.jpg
+    width: 1200
+    height: 1200
+  source: https://5feetunderrecords.bandcamp.com/album/nordic-split-letterbombs-puke-wolf-sinien-l-che
+  listen:
+    url: https://5feetunderrecords.bandcamp.com/album/nordic-split-letterbombs-puke-wolf-sinien-l-che
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 267088497
+  with_links:
+  - name: Puke Wolf
+    slug: puke-wolf
+  - name: Sininen
+    slug: sininen
+  - name: Lâche
+    slug: lache
 - title: PALLA
   type: split
   year: 2026
