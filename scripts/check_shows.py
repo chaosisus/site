@@ -1373,8 +1373,8 @@ CHECKED = {"www.songkick.com", "events.extrachill.com", "soundsliketonight.com",
 
 
 def prune(shows, today, slugs):
-    """Drop shows that ended over a week ago and bands without a catalogue page."""
-    cutoff = (today - timedelta(days=7)).isoformat()
+    """Drop shows that ended before today and bands without a catalogue page."""
+    cutoff = today.isoformat()
     kept = []
     for show in shows:
         if show.get("end_date", show["date"]) < cutoff:
