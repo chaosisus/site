@@ -54,6 +54,25 @@ releases:
     slug: null
   - name: Fear So Frail
     slug: null
+- title: little towns, big hearts (Split with The Let Downs)
+  year: 2026
+  type: split
+  source: https://ihateu.bandcamp.com/album/little-towns-big-hearts-split-with-the-let-downs
+  cover:
+    url: https://f4.bcbits.com/img/a4042747451_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihateu.bandcamp.com/album/little-towns-big-hearts-split-with-the-let-downs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2230129902
+  with_links:
+  - name: The Let Downs
+    slug: null
+  with:
+  - The Let Downs
 live: []
 members:
 - name: Thad
