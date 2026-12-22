@@ -14,6 +14,10 @@ import zipfile
 from pathlib import Path
 
 
+# Revisit pending albums once when verification eligibility changes.
+VERIFIER_VERSION = 2
+
+
 def editions(report):
     return {str(e['album_id']): e for lead in report['leads'] for e in lead['editions']}
 
@@ -54,11 +58,12 @@ def prepare(history, report, today, prs, decisions, catalogued):
             continue
         elif e['date'] > today:
             entry['status'] = 'preorder'
-        elif status == 'pending' and previous and all(
+        elif status == 'pending' and entry.get('verifier') == VERIFIER_VERSION and previous and all(
                 previous.get(k) == e.get(k) for k in ('date', 'title', 'track_count', 'url', 'bands', 'preorder')):
             continue
         else:
             entry['status'] = 'pending'
+            entry['verifier'] = VERIFIER_VERSION
             # The stored preorder flag can be stale. The album page must confirm release.
             work.append(dict(e, preorder=False) if e['preorder'] else e)
     return work

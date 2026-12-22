@@ -58,7 +58,7 @@ class Catalogue:
                 for partner in release.get('with') or []:
                     self.splits[slug].add((key(partner), str(release.get('year'))))
                 listen = release.get('listen') or {}
-                if not listen and release.get('source') and release.get('type') in ('ep', 'lp'):
+                if not listen and release.get('source'):
                     self.awaiting_stream[slug].add(canonical(release['source']))
                 embed = listen.get('embed') or {}
                 if embed.get('type') == 'bandcamp' and embed.get('album'):

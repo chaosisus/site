@@ -87,15 +87,41 @@ class VerifyReleases(unittest.TestCase):
         if edition:
             return candidate(dict(edition, editions=[edition]), self.band, date(2026, 12, 22))
 
-    def test_require_artist_profile_and_released_studio_record(self):
+    def test_require_artist_profile_and_release_date(self):
         for changes in (dict(itemUrl='https://label.bandcamp.com/album/new'),
-                        dict(isAlbumPreorder=True), dict(title='Session Live'),
-                        dict(title='Split with B'), dict(releaseDate='2027-01-03')):
+                        dict(isAlbumPreorder=True), dict(releaseDate='2027-01-03')):
             with self.subTest(changes=changes):
                 original = self.row
                 self.row = dict(original, **changes)
                 self.assertIsNone(self.candidate())
                 self.row = original
+
+    def test_split_with_partner_outside_catalogue(self):
+        from scripts.verify_releases import check_page
+        title = 'little towns, big hearts (Split with The Let Downs)'
+        self.row['title'] = title
+        self.album['current'].update(title=title, about='A Split With The Let Downs')
+        self.album['trackinfo'][2]['artist'] = 'The Let Downs'
+        edition = self.candidate()
+        self.assertIsNotNone(edition)
+        record = check_page(edition, self.album, self.band, lambda *_: (800, 800))
+        self.assertEqual(record['type'], 'split')
+        self.assertEqual(record['with'], ['The Let Downs'])
+        self.assertEqual(record['with_links'], [dict(name='The Let Downs', slug=None)])
+        self.assertEqual(record['listen']['url'], self.row['itemUrl'])
+        linked = check_page(edition, self.album, self.band, lambda *_: (800, 800),
+                            {'theletdowns': {'the-let-downs'}})
+        self.assertEqual(linked['with_links'][0]['slug'], 'the-let-downs')
+
+    def test_live_ep_from_catalogued_artist(self):
+        from scripts.verify_releases import check_page
+        title = 'This Exhaustion Sessions! (Full Ep Live at Casa Verde)'
+        self.band['status'] = 'inactive'
+        self.row['title'] = title
+        self.album['current']['title'] = title
+        self.album['trackinfo'][0]['title'] = 'Song - Live Version'
+        record = check_page(self.candidate(), self.album, self.band, lambda *_: (800, 800))
+        self.assertEqual(record['type'], 'ep')
 
     def test_reject_incomplete_or_conflicting_album(self):
         from scripts.verify_releases import check_page
@@ -149,6 +175,9 @@ class ReleaseHistory(unittest.TestCase):
 
     def test_restore_report_before_history_was_enabled(self):
         self.history = self.module.restore(dict(self.report, verified=[], verification_errors=[]))
+        work, updates = self.run_scan(dict(leads=[]))
+        self.assertEqual(len(work), 1)
+        self.assertEqual(updates, [])
         self.assertEqual(self.run_scan(self.report), ([], []))
 
     def test_preorder_due_after_disappearing_from_discover(self):

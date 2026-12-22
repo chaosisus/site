@@ -12,20 +12,17 @@ from PIL import Image
 
 if __package__:
     from . import release_history
-    from .check_releases import ROOT, canonical, grouped, key, profiles
+    from .check_releases import Catalogue, ROOT, canonical, grouped, key, profiles
 else:
     import release_history
-    from check_releases import ROOT, canonical, grouped, key, profiles
+    from check_releases import Catalogue, ROOT, canonical, grouped, key, profiles
 
 
-REVIEW = re.compile(
-    r'\b(split|live|sessions?|remix|compilation|discography|reissue|repress|'
-    r'remaster\w*|anniversary|deluxe|sampler|single|preview|bonus tracks?|en vivo|ao vivo)\b', re.I)
 ALBUM = re.compile(r'https://([a-z0-9-]+\.bandcamp\.com)/album/[a-z0-9_-]+')
 
 
 def candidate(lead, band, today):
-    if lead['bands'] != [band['slug']] or not lead['active'] or lead['date'] > today.isoformat():
+    if lead['bands'] != [band['slug']] or lead['date'] > today.isoformat():
         return None
     own = set(profiles(band))
     names = {key(name) for name in [band['name'], *(band.get('aka') or [])]}
@@ -33,7 +30,7 @@ def candidate(lead, band, today):
     for edition in lead['editions']:
         url = ALBUM.fullmatch(edition['url'])
         if (url and url[1] in own and key(edition['artist']) in names
-                and edition['preorder'] is False and not REVIEW.search(edition['title'])):
+                and edition['preorder'] is False):
             matches.append(edition)
     if len(matches) != 1:
         return None
@@ -45,7 +42,26 @@ def candidate(lead, band, today):
     return edition
 
 
-def check_page(edition, album, band, media):
+def split_partners(album, band):
+    own = {key(n) for n in [band['name'], *(band.get('aka') or [])]}
+    partners = {}
+    current = album['current']
+    for text in (current['title'], current.get('about') or ''):
+        match = re.search(r'\bsplit\s+(?:with|w/)\s*([^\n\r)\]]+)', text, re.I)
+        if match:
+            name = match[1].strip()
+            if key(name) and key(name) not in own:
+                partners[key(name)] = name
+                break
+    if not partners:
+        for track in album['trackinfo']:
+            name = track.get('artist')
+            if name and key(name) not in own:
+                partners[key(name)] = name
+    return list(partners.values())
+
+
+def check_page(edition, album, band, media, by_name=None):
     current = album['current']
     tracks = album['trackinfo']
     released = parsedate_to_datetime(current['release_date']).date()
@@ -55,24 +71,32 @@ def check_page(edition, album, band, media):
             or released.isoformat() != edition['date'] or not tracks
             or len(tracks) != edition['track_count'] or not album.get('art_id')):
         return None
-    if REVIEW.search(current.get('about') or '') or any(
-        not t.get('file') or not t.get('duration') or REVIEW.search(t['title'])
-        or (t.get('artist') and key(t['artist']) != key(album['artist'])) for t in tracks
-    ):
+    if any(not t.get('file') or not t.get('duration') for t in tracks):
         return None
     seconds = sum(t['duration'] for t in tracks)
-    if re.search(r'\b(demo|ep)\b', current['title'], re.I):
+    title = current['title']
+    partners = []
+    if re.search(r'\bsplit\b', title, re.I) or re.search(r'\bsplit (?:with|w/)', current.get('about') or '', re.I):
+        kind = 'split'
+        partners = split_partners(album, band)
+    elif re.search(r'\b(compilation|discography)\b', title, re.I):
+        kind = 'comp'
+    elif re.search(r'\b(demo|ep)\b', title, re.I):
         kind = 'ep'
     elif len(tracks) >= 7 or seconds >= 1500:
         kind = 'lp'
     elif len(tracks) >= 3 or seconds >= 540:
         kind = 'ep'
     else:
-        return None
+        kind = 'single'
+    links = []
+    for name in partners:
+        matches = (by_name or {}).get(key(name), set()) - {band['slug']}
+        links.append(dict(name=name, slug=next(iter(matches)) if len(matches) == 1 else None))
     art = int(album['art_id'])
     for old in band.get('releases') or []:
         if old.get('source') == edition['url']:
-            if old.get('listen') or old.get('type') not in ('ep', 'lp') or old.get('year') != released.year:
+            if old.get('listen') or old.get('year') != released.year:
                 return None
             continue
         cover = (old.get('cover') or {}).get('url') or ''
@@ -82,7 +106,7 @@ def check_page(edition, album, band, media):
     width, height = media(cover, tracks)
     listen = dict(url=edition['url'], platform='bandcamp', embed=dict(type='bandcamp', album=album['id']))
     return dict(title=current['title'], year=released.year, type=kind, source=edition['url'],
-                cover=dict(url=cover, width=width, height=height), listen=listen, with_links=[], **{'with': []})
+                cover=dict(url=cover, width=width, height=height), listen=listen, with_links=links, **{'with': partners})
 
 
 def check_media(cover, tracks):
@@ -161,6 +185,7 @@ def verify(folder, browser):
     decisions = json.loads(Path(__file__).with_name('release_decisions.json').read_text())
     work = release_history.prepare(history, report, today.isoformat(), previous.get('prs', {}),
                                    decisions, catalogued)
+    by_name = None
     for lead in grouped(work):
         if len(lead['bands']) != 1:
             continue
@@ -187,7 +212,11 @@ def verify(folder, browser):
             if album_data.get('album_is_preorder'):
                 entry['status'] = 'preorder'
                 continue
-            record = check_page(edition, album_data, band, check_media)
+            if by_name is None:
+                loader = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
+                by_name = Catalogue(yaml.load(p.read_text(), Loader=loader)
+                                    for p in (ROOT/'data/bands').glob('*.yaml')).by_name
+            record = check_page(edition, album_data, band, check_media, by_name)
             if not record:
                 continue
             album = int(edition['album_id'])
