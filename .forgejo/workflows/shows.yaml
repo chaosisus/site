@@ -2,10 +2,12 @@ name: Check upcoming shows
 enable-email-notifications: true
 on:
   push:
-    branches: [main, ci-gigs-test]
+    branches: [main, ci-gigs-test, ci-pages-test]
     paths:
       - 'scripts/check_shows.py'
+      - 'assets/show-places.json'
       - '.forgejo/workflows/shows.yaml'
+      - '.forgejo/workflows/deploy.yaml'
   schedule:
     - cron: '17 6 */2 * *'
   workflow_dispatch:
@@ -29,21 +31,11 @@ jobs:
           path: .cache/gig-check
           key: gig-check-${{ forgejo.run_id }}
           restore-keys: gig-check-
-      - name: Load missing calendar inputs from the published site
-        run: |
-          set -eu
-          if [ ! -s data/gig.json ]; then
-            curl -fsSL --retry 2 https://chaosis.us/gigs.json -o data/gig.json
-          fi
-          if [ ! -s assets/show-places.json ]; then
-            mkdir -p assets
-            hash=2fafb36ed2bb2f39eec381bc30a938c7d23c48dcc3c28b618207265dcc14d6c0
-            curl -fsSL --retry 2 "https://5873554c.chaosis-fallback.pages.dev/show-places.$hash.json" -o assets/show-places.json
-            echo "$hash  assets/show-places.json" | sha256sum -c -
-          fi
-          cp data/gig.json "$RUNNER_TEMP/before.json"
       - name: Check gig calendars
         run: |
+          set -eu
+          test -s data/gig.json
+          test -s assets/show-places.json
           apt-get update -qq
           apt-get install -y --no-install-recommends python3-venv tesseract-ocr
           export OMP_THREAD_LIMIT=1
@@ -51,12 +43,13 @@ jobs:
           "$RUNNER_TEMP/shows/bin/python" -m pip install --only-binary=:all: PyYAML==6.0.3 beautifulsoup4==4.14.3 Pillow==12.2.0
           "$RUNNER_TEMP/shows/bin/python" scripts/check_shows.py
       - name: Save changed gig calendar
-        if: ${{ success() && (forgejo.ref == 'refs/heads/main' || forgejo.ref == 'refs/heads/ci-gigs-test') }}
+        if: ${{ success() && (forgejo.ref == 'refs/heads/main' || forgejo.ref == 'refs/heads/ci-gigs-test' || forgejo.ref == 'refs/heads/ci-pages-test') }}
         env:
           BRANCH: ${{ forgejo.ref_name }}
           TOKEN: ${{ forgejo.token }}
         run: |
-          if git cat-file -e HEAD:data/gig.json 2>/dev/null && cmp -s "$RUNNER_TEMP/before.json" data/gig.json; then exit 0; fi
+          set -eu
+          if git diff --quiet HEAD -- data/gig.json; then exit 0; fi
           python3 - data/gig.json <<'PY'
           import base64, json, os, subprocess, sys
           from pathlib import Path
@@ -65,42 +58,25 @@ jobs:
           data = Path(sys.argv[1]).read_bytes()
           if not json.loads(data):
               raise SystemExit("Refusing to save an empty calendar")
-          # Create only when absent. Forgejo rejects a stale file SHA on update.
-          sha = subprocess.check_output(["git", "ls-tree", "HEAD", "--", sys.argv[1]], text=True).split()
+          # Forgejo rejects an update if another edit changed the file SHA.
+          sha = subprocess.check_output(["git", "ls-tree", "HEAD", "--", sys.argv[1]], text=True).split()[2]
           body = {
               "branch": os.environ["BRANCH"],
+              "sha": sha,
               "message": "Refresh gig calendar",
               "content": base64.b64encode(data).decode(),
           }
-          if sha:
-              body["sha"] = sha[2]
           req = Request("https://codeberg.org/api/v1/repos/chaosis/site/contents/data/gig.json",
-                        method="PUT" if sha else "POST", data=json.dumps(body).encode(),
+                        method="PUT", data=json.dumps(body).encode(),
                         headers={"Authorization": "token " + os.environ["TOKEN"],
                                  "Content-Type": "application/json"})
           with urlopen(req, timeout=30) as response:
               print("Saved gig calendar", response.status)
           PY
 
-      - name: Verify the test branch calendar
-        if: ${{ success() && forgejo.ref == 'refs/heads/ci-gigs-test' }}
-        run: |
-          set -eu
-          curl -fsSL --retry 3 "https://codeberg.org/chaosis/site/raw/branch/ci-gigs-test/data/gig.json?run=${{ forgejo.run_id }}" -o "$RUNNER_TEMP/test.json"
-          cmp data/gig.json "$RUNNER_TEMP/test.json"
+          git fetch --no-tags --depth=1 origin "refs/heads/$BRANCH"
+          git show FETCH_HEAD:data/gig.json | cmp - data/gig.json
 
-      - name: Verify the published calendar
-        if: ${{ success() && forgejo.ref == 'refs/heads/main' }}
-        run: |
-          set -eu
-          for attempt in $(seq 1 24); do
-            if curl -fsS --max-time 15 -D "$RUNNER_TEMP/headers" https://chaosis.us/gigs.json -o "$RUNNER_TEMP/live.json" &&
-               grep -qi '^x-calendar-source: codeberg' "$RUNNER_TEMP/headers" &&
-               cmp -s data/gig.json "$RUNNER_TEMP/live.json"; then
-              echo "Live calendar matches the Codeberg result"
-              exit 0
-            fi
-            sleep 20
-          done
-          echo "Calendar didn't reach chaosis.us" >&2
-          exit 1
+  pages:
+    needs: check
+    uses: ./.forgejo/workflows/deploy.yaml

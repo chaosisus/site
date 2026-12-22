@@ -5,7 +5,8 @@ on:
     branches:
       - main
     paths:
-      - 'assets/**'
+      - 'assets/**/*.js'
+      - 'assets/**/*.css'
       - 'content/**'
       - 'data/bands/**'
       - 'data/added.json'
@@ -15,18 +16,24 @@ on:
       - 'layouts/**'
       - 'static/**'
   workflow_dispatch:
+  workflow_call:
 concurrency:
-  group: ${{ forgejo.workflow }}-${{ forgejo.ref }}
-  cancel-in-progress: true
+  group: pages-${{ forgejo.ref }}
+  cancel-in-progress: false
 jobs:
   build_and_deploy:
     runs-on: codeberg-small-lazy
     env:
       HUGO_VERSION: 0.164.0
     steps:
+      # A refresh can commit a newer calendar after the triggering commit.
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ forgejo.ref_name }}
+          persist-credentials: false
       - name: Install Hugo
         run: |
+          set -eu
           base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
           cd "${{ runner.temp }}"
           curl -sfL -O "${base}/hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
@@ -37,14 +44,33 @@ jobs:
           echo "${HOME}/.local/hugo" >> "${FORGEJO_PATH}"
       - name: Build
         run: |
+          set -eu
           hugo --gc
+          cp data/gig.json public/gigs.json
+          cmp data/gig.json public/gigs.json
           test -s public/index.html
           test -s public/help-needed/index.html
           test -s public/help-content.*.html
       - name: Deploy
+        if: ${{ forgejo.ref == 'refs/heads/main' }}
         uses: https://codeberg.org/git-pages/action@v2
         with:
           site: https://chaosis.us/
           server: codeberg.page
           token: ${{ forgejo.token }}
           source: public/
+      - name: Verify the calendar on Codeberg Pages
+        if: ${{ forgejo.ref == 'refs/heads/main' }}
+        run: |
+          set -eu
+          for attempt in $(seq 1 12); do
+            if curl -fsS --connect-to chaosis.us:443:codeberg.page:443 --max-time 15 \
+                "https://chaosis.us/gigs.json?run=${{ forgejo.run_id }}" -o "$RUNNER_TEMP/live.json" &&
+                cmp -s public/gigs.json "$RUNNER_TEMP/live.json"; then
+              echo "Codeberg Pages serves the calendar from this build"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Codeberg Pages failed calendar verification" >&2
+          exit 1
