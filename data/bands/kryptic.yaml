@@ -1,0 +1,108 @@
+name: KRŸPTIC
+slug: kryptic
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo:
+  lat: 32.7157
+  lon: -117.1647
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: KRŸPTIC are a San Diego band drawing on hardcore, screamo, tech death and metalcore.
+description_source:
+  label: KRŸPTIC
+  url: https://krypticcofficial.com/
+photo:
+  url: https://i.ytimg.com/vi/R0VjAbfijxE/maxresdefault.jpg
+  width: 1280
+  height: 720
+  credit: KRŸPTIC
+  page: https://www.youtube.com/watch?v=R0VjAbfijxE
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://krypticcofficial.bandcamp.com
+releases:
+- title: INSÆNITŸ
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2446710292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://krypticcofficial.bandcamp.com/album/ins-nit
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 195107646
+  source: https://krypticcofficial.bandcamp.com/album/ins-nit
+  with_links: []
+- title: DAMAGED/DECIEVED/DISPOSED
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3847893121_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://krypticcofficial.bandcamp.com/album/damaged-decieved-disposed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 298741109
+  source: https://krypticcofficial.bandcamp.com/album/damaged-decieved-disposed
+  with_links: []
+live: []
+members:
+- name: Jeremiah 'Jerry' Baldwin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Avery 'Lil Avers' Engstrom
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ivan Watts-Fernandez
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chris Serrano
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jerry Baldwin
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://krypticcofficial.bandcamp.com

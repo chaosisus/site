@@ -245,8 +245,12 @@ members:
   years: null
   also:
   - name: Ecorche
-    slug: null
-connected: []
+    slug: ecorche
+connected:
+- name: Ecorche
+  slug: ecorche
+  via:
+  - Ian Whitmore
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Bright+Calm+Blue

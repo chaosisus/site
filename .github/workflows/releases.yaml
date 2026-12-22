@@ -166,6 +166,8 @@ jobs:
         with:
           base: main
           branch: ${{ env.BRANCH }}
+          author: chaos admin <hey@chaosis.us>
+          committer: chaos admin <hey@chaosis.us>
           add-paths: data/bands/${{ env.SLUG }}.yaml
           title: Review Bandcamp release for ${{ env.SLUG }}
           commit-message: Update ${{ env.SLUG }} from Bandcamp album ${{ env.ALBUM }}

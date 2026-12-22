@@ -101,7 +101,7 @@ members:
   years: null
   also:
   - name: Almavicária
-    slug: null
+    slug: almavicaria
   - name: Ato Fálico
     slug: null
 - name: João Touma
@@ -133,6 +133,10 @@ connected:
   slug: errata
   via:
   - Aron
+- name: Almavicária
+  slug: almavicaria
+  via:
+  - Vika Ramos
 sources:
 - label: Bandcamp
   url: https://devirvespadaorquidea.bandcamp.com

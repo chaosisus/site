@@ -1,0 +1,106 @@
+name: Ecorche
+slug: ecorche
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Lincoln
+region: Nebraska
+geo:
+  lat: 40.8
+  lon: -96.667
+formed: 1997
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+periods: null
+description: Ecorche were a hardcore band from Lincoln, Nebraska. They put out a twelve-inch on Cycle Records and split releases with Foundation and Her Flyaway Manner.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/10/ecorche-discography-1997-2000.html
+photo:
+  url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghWpFdLJw1HBHqc3KEV8lEIj9rlYX7cCxLe9D1E049U-2mFfCVnQEDqXQjSKhFpZ68ZNx6GZOUfwRX6GKDxu_CkGFRa_80uSkYY9GTHuhedBtVoWowKWMph8C339ks7TflILaFNdKdTrNxymuGIzRDkqxvD9l-jkZ76ttq4uAHFfpORTY5In7W3hcNLDU/s0/insert2.jpg
+  width: 565
+  height: 352
+  page: https://canadianwastelandarchives.blogspot.com/2023/10/ecorche-discography-1997-2000.html
+  credit: CanadianWasteland Archives
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2124607-Ecorche
+releases:
+- title: Ecorche
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/5fuTmnAG7i_W-2G2RbiBvTLZbq2HzPBTKvIxku8ja84/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTA2/NzgtMTUxNjgwNDk3/My0zMTE1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=2vTRXhpdAYk
+    platform: youtube
+    embed:
+      type: youtube
+      video: 2vTRXhpdAYk
+    tracks:
+    - title: Small Talk
+      start: 0
+    - title: 'Song # 6'
+      start: 327
+    - title: See this
+      start: 646
+    - title: Dream
+      start: 899
+    - title: The victim and the wounded
+      start: 1108
+  source: https://www.discogs.com/release/2710678-Ecorche-Ecorche
+  with_links: []
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Foundation
+  cover:
+    url: https://i.discogs.com/hw52ri1PSgOI-q7kNrM9ETJHBerdJ-VfEvLOPKhf_GQ/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDYw/MTktMTYyODc4OTIw/NS05NzQwLmpwZWc.jpeg
+    width: 600
+    height: 580
+  listen:
+    url: https://www.youtube.com/watch?v=U7Hp9hq-OiI
+    platform: youtube
+    embed:
+      type: youtube
+      video: U7Hp9hq-OiI
+  source: https://www.discogs.com/release/3246019-Foundation-18-Ecorche-Foundation-Ecorche
+  with_links:
+  - name: Foundation
+    slug: null
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Her Flyaway Manner
+  cover:
+    url: https://i.discogs.com/EzC9OrBb833tGcO6NSFnoaod9At-fW0ZhHvdHF8ezWQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTk2/NjgtMTU0MDg3Nzkz/NC0zNDM5LmpwZWc.jpeg
+    width: 600
+    height: 599
+  listen: null
+  source: https://www.discogs.com/release/4159668-Her-Flyaway-Manner-Ecorche-Her-Flyaway-Manner-Ecorche
+  with_links:
+  - name: Her Flyaway Manner
+    slug: null
+live: []
+members: []
+connected:
+- name: Bright Calm Blue
+  slug: bright-calm-blue
+  via:
+  - Ian Whitmore
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2124607-Ecorche

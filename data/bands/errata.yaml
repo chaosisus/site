@@ -50,7 +50,9 @@ members:
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Almavicária
+    slug: almavicaria
 - name: Gyosa
   id: null
   status: current
@@ -82,6 +84,10 @@ connected:
   slug: devir-vespa-da-orquidea
   via:
   - Aron
+- name: Almavicária
+  slug: almavicaria
+  via:
+  - Titi
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/87368c16-4638-42d6-bbc7-f92bd3f4d8a9

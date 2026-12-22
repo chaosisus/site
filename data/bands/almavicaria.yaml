@@ -1,0 +1,109 @@
+name: Almavicária
+slug: almavicaria
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Brazil
+country_code: BR
+city: São Paulo
+region: São Paulo
+geo:
+  lat: -23.5475
+  lon: -46.6361
+formed: 2024
+formed_basis: source
+ended: 2024
+status: inactive
+status_basis: source
+periods: null
+description: Almavicária were a short-lived blackened screamo and emoviolence band from São Paulo.
+description_source:
+  label: DeadSpack
+  url: https://www.youtube.com/watch?v=DXzLI8jWSok
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/almavicaria-a3497c684217b0b5.jpg?v=a3497c684217b0b5
+  width: 1440
+  height: 1081
+  page: https://www.instagram.com/p/C5y0gnVAxkf/?img_index=2
+  credit: Almavicária
+  license: null
+  reviewed: true
+links:
+- label: site
+  url: https://www.instagram.com/almavicaria/
+releases:
+- title: Demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/DXzLI8jWSok/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=DXzLI8jWSok
+    platform: youtube
+    embed:
+      type: youtube
+      video: DXzLI8jWSok
+  source: https://www.youtube.com/watch?v=DXzLI8jWSok
+  with_links: []
+live:
+- title: ALMAVICÁRIA | MINIDV NOISE SERIES | AO VIVO
+  url: https://www.youtube.com/watch?v=8OB2hlDLNpw
+  channel: CosmoSubTV
+  kind: full_set
+  year: 2024
+  seconds: 1177
+  embed:
+    type: youtube
+    video: 8OB2hlDLNpw
+members:
+- name: Titi
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Errata
+    slug: errata
+- name: Raju
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lu Sato
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Elliniah
+    slug: null
+- name: Vika Ramos
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ato Fálico
+    slug: null
+  - name: Devir-Vespa da Orquídea
+    slug: devir-vespa-da-orquidea
+connected:
+- name: Devir-Vespa da Orquídea
+  slug: devir-vespa-da-orquidea
+  via:
+  - Vika Ramos
+- name: Errata
+  slug: errata
+  via:
+  - Titi
+sources: []
