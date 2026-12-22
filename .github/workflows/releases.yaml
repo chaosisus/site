@@ -1,0 +1,80 @@
+name: Check Bandcamp releases
+
+on:
+  schedule:
+    - cron: '43 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bandcamp-releases
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Select alternate UTC days
+        id: plan
+        run: |
+          # Counting days since the epoch keeps the interval across month boundaries.
+          if [[ $GITHUB_EVENT_NAME == workflow_dispatch || $(( $(date -u +%s) / 86400 % 2 )) == 1 ]]; then
+            echo "scan=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Next Bandcamp check is scheduled for tomorrow." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.plan.outputs.scan == 'true'
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            data/bands
+            scripts
+            tests
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.plan.outputs.scan == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Test release matching and install Chromium
+        if: steps.plan.outputs.scan == 'true'
+        run: |
+          python -m pip install --only-binary=:all: PyYAML==6.0.3 playwright==1.63.0
+          python -m unittest discover -s tests -p test_check_releases.py
+          python -m playwright install --with-deps chromium
+
+      - name: Check the last ten days and resume once after throttling
+        if: steps.plan.outputs.scan == 'true'
+        run: |
+          if ! python scripts/check_releases.py --out release-watch; then
+            jq -e 'any(.errors[]; contains("HTTP 429"))' release-watch/report.json
+            sleep 90
+            python scripts/check_releases.py --resume --out release-watch
+          fi
+
+      - name: Summarize candidates and coverage
+        if: ${{ !cancelled() && steps.plan.outputs.scan == 'true' && hashFiles('release-watch/report.json') != '' }}
+        run: |
+          jq -r '
+            "## Bandcamp releases since \(.since)",
+            "\(.leads | length) candidates for review from \([.coverage[].rows] | add) results across \(.coverage | length) tags.",
+            "",
+            (if .errors != {} then "**Partial scan.** See the report for failed and skipped tags.", "" else empty end),
+            (.leads[] | "    \(.date)  \(.bands | join(", "))  \(.title | @json)" +
+              (if .same_title != [] then " (possible reissue)" else "" end) +
+              (if any(.editions[]; .preorder) then " (preorder)" else "" end))
+          ' release-watch/report.json >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save review report including partial results
+        if: ${{ !cancelled() && steps.plan.outputs.scan == 'true' && hashFiles('release-watch/report.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bandcamp-releases
+          path: release-watch/report.json
+          retention-days: 30
+          if-no-files-found: error
