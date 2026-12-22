@@ -11,9 +11,11 @@ import yaml
 from PIL import Image
 
 if __package__:
-    from .check_releases import ROOT, key, profiles
+    from . import release_history
+    from .check_releases import ROOT, canonical, grouped, key, profiles
 else:
-    from check_releases import ROOT, key, profiles
+    import release_history
+    from check_releases import ROOT, canonical, grouped, key, profiles
 
 
 REVIEW = re.compile(
@@ -126,22 +128,54 @@ def render(original, record):
     return text
 
 
+def catalogued(edition):
+    for slug in edition['bands']:
+        if not re.fullmatch('[a-z0-9-]+', slug):
+            return False
+        path = ROOT/'data/bands'/f'{slug}.yaml'
+        if not path.exists():
+            return False
+        band = yaml.load(path.read_text(), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
+        for record in band.get('releases') or []:
+            listen = record.get('listen') or {}
+            embed = listen.get('embed') or {}
+            if listen.get('url') and (
+                canonical(edition['url']) in (canonical(listen['url']), canonical(record.get('source')))
+                or (embed.get('type') == 'bandcamp' and embed.get('album') == edition['album_id'])
+            ):
+                break
+        else:
+            return False
+    return True
+
+
 def verify(folder, browser):
     report = json.loads((folder/'report.json').read_text())
     today = datetime.now(timezone.utc).date()
     changes = []
     errors = []
-    for lead in report['leads']:
+    source = folder/'previous.json'
+    previous = json.loads(source.read_text()) if source.exists() else {}
+    history = previous.get('history', {})
+    before = {k: (v['status'], v['edition']['date']) for k, v in history.items()}
+    decisions = json.loads(Path(__file__).with_name('release_decisions.json').read_text())
+    work = release_history.prepare(history, report, today.isoformat(), previous.get('prs', {}),
+                                   decisions, catalogued)
+    for lead in grouped(work):
         if len(lead['bands']) != 1:
             continue
         slug = lead['bands'][0]
         if not re.fullmatch('[a-z0-9-]+', slug):
             continue
-        original = (ROOT/'data/bands'/f'{slug}.yaml').read_text()
+        path = ROOT/'data/bands'/f'{slug}.yaml'
+        if not path.exists():
+            continue
+        original = path.read_text()
         band = yaml.safe_load(original)
         edition = candidate(lead, band, today)
         if not edition:
             continue
+        entry = history[str(edition['album_id'])]
         try:
             page = browser.new_page(locale='en-US')
             try:
@@ -149,15 +183,22 @@ def verify(folder, browser):
                 data = page.locator('[data-tralbum]').first.get_attribute('data-tralbum', timeout=20000)
             finally:
                 page.close()
-            record = check_page(edition, json.loads(data), band, check_media)
+            album_data = json.loads(data)
+            if album_data.get('album_is_preorder'):
+                entry['status'] = 'preorder'
+                continue
+            record = check_page(edition, album_data, band, check_media)
             if not record:
                 continue
             album = int(edition['album_id'])
             (folder/f'{album}.yaml').write_text(render(original, record))
+            entry['status'] = 'verified'
             changes.append(dict(slug=slug, album=album, url=edition['url'], tracks=edition['track_count']))
         except Exception as error:
+            entry['status'] = 'failed'
             errors.append(f'{slug}: {type(error).__name__}')
-    report.update(verified=changes, verification_errors=errors)
+    report.update(verified=changes, verification_errors=errors, history=history,
+                  updates=release_history.updates(history, before))
     (folder/'report.json').write_text(json.dumps(report, indent=2, ensure_ascii=False))
     print('Verified', changes, 'Errors', errors)
     return bool(errors)

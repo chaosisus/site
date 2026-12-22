@@ -122,3 +122,81 @@ class VerifyReleases(unittest.TestCase):
                 self.assertEqual(result['releases'][0], original['releases'][0])
                 self.assertEqual(result['releases'][1]['listen']['embed']['album'], 1)
                 self.assertIsNone(Catalogue([result]).match(self.row))
+
+
+class ReleaseHistory(unittest.TestCase):
+    def setUp(self):
+        from scripts import release_history
+        self.history = {}
+        self.module = release_history
+        self.edition = Catalogue([band('a')]).match(dict(item(), isAlbumPreorder=False, trackCount=3))
+        self.report = dict(leads=[dict(editions=[self.edition])])
+
+    def run_scan(self, report, today='2026-12-22', prs=None, decisions=None, known=False):
+        before = {k: (v['status'], v['edition']['date']) for k, v in self.history.items()}
+        work = self.module.prepare(self.history, report, today, prs or {}, decisions or {}, lambda _: known)
+        return work, self.module.updates(self.history, before)
+
+    def test_only_new_album_ids_reported(self):
+        work, updates = self.run_scan(self.report)
+        self.assertEqual(len(work), 1)
+        self.assertEqual(updates[0]['status'], 'pending')
+        self.assertEqual(self.run_scan(self.report), ([], []))
+        self.report['leads'][0]['editions'].append(dict(self.edition, album_id=42))
+        work, updates = self.run_scan(self.report)
+        self.assertEqual([u['album_id'] for u in updates], [42])
+        self.assertEqual(len(work), 1)
+
+    def test_restore_report_before_history_was_enabled(self):
+        self.history = self.module.restore(dict(self.report, verified=[], verification_errors=[]))
+        self.assertEqual(self.run_scan(self.report), ([], []))
+
+    def test_preorder_due_after_disappearing_from_discover(self):
+        self.edition.update(date='2027-01-27', preorder=True)
+        work, updates = self.run_scan(self.report)
+        self.assertEqual(work, [])
+        self.assertEqual(updates[0]['status'], 'preorder')
+        self.assertEqual(self.run_scan(dict(leads=[])), ([], []))
+        work, updates = self.run_scan(dict(leads=[]), today='2027-01-27')
+        self.assertFalse(work[0]['preorder'])
+        self.assertEqual(updates[0]['status'], 'pending')
+
+    def test_failed_checks_and_missing_pr_are_retried(self):
+        self.run_scan(self.report)
+        for state in ('failed', 'verified'):
+            self.history['1']['status'] = state
+            work, _ = self.run_scan(dict(leads=[]))
+            self.assertEqual(len(work), 1)
+
+    def test_pr_lifecycle(self):
+        for final in ('merged', 'closed'):
+            self.history = {}
+            self.run_scan(self.report)
+            for status in ('open', final):
+                prs = {'1': dict(status=status, pr=10)}
+                work, updates = self.run_scan(dict(leads=[]), prs=prs)
+                self.assertEqual(work, [])
+                self.assertEqual(updates[0]['status'], status)
+                self.assertEqual(self.run_scan(self.report, prs=prs), ([], []))
+            self.assertEqual(self.run_scan(self.report), ([], []))
+
+    def test_terminal_decisions(self):
+        for status in ('catalogued', 'rejected'):
+            self.history = {}
+            work, updates = self.run_scan(self.report, decisions={'1': status})
+            self.assertEqual(work, [])
+            self.assertEqual(updates[0]['status'], status)
+            self.assertEqual(self.run_scan(self.report), ([], []))
+
+    def test_catalogue_change_resolves_pending(self):
+        self.run_scan(self.report)
+        work, updates = self.run_scan(dict(leads=[]), known=True)
+        self.assertEqual(work, [])
+        self.assertEqual(updates[0]['status'], 'catalogued')
+
+    def test_existing_preorder_is_tracked_silently_until_due(self):
+        self.edition.update(date='2027-01-27', preorder=True, awaiting_stream=True)
+        self.assertEqual(self.run_scan(self.report), ([], []))
+        self.assertEqual(self.history['1']['status'], 'preorder')
+        work, _ = self.run_scan(dict(leads=[]), today='2027-01-28')
+        self.assertEqual(len(work), 1)

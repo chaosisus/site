@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: read
+  actions: read
+  pull-requests: read
 
 concurrency:
   group: bandcamp-releases
@@ -53,11 +55,17 @@ jobs:
       - name: Check the last ten days and resume once after throttling
         if: steps.plan.outputs.scan == 'true'
         run: |
-          if ! python scripts/check_releases.py --out release-watch; then
+          if ! python scripts/check_releases.py --quiet --out release-watch; then
             jq -e 'any(.errors[]; contains("HTTP 429"))' release-watch/report.json
             sleep 90
-            python scripts/check_releases.py --resume --out release-watch
+            python scripts/check_releases.py --resume --quiet --out release-watch
           fi
+
+      - name: Load the previous main report and pull request outcomes
+        if: steps.plan.outputs.scan == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/release_history.py release-watch
 
       - name: Verify artist releases and stage catalogue edits
         id: verify
@@ -83,16 +91,16 @@ jobs:
         if: ${{ !cancelled() && steps.plan.outputs.scan == 'true' && hashFiles('release-watch/report.json') != '' }}
         run: |
           jq -r '
-            "## Bandcamp releases since \(.since)",
-            "\(.leads | length) candidates for review from \([.coverage[].rows] | add) results across \(.coverage | length) tags.",
+            "## Bandcamp release updates",
+            "\(.updates | length) new or changed albums. \([.coverage[].rows] | add) results across \(.coverage | length) tags since \(.since).",
             "",
-            (if .verified then "\(.verified | length) verified catalogue changes." else "Verification did not complete." end),
+            (if .history then "\([.history[] | select(.status == "pending")] | length) pending review in the downloadable report."
+             else "**Verification did not complete.** The previous history is preserved." end),
             (.verification_errors[]? | "    Verification failed for \(.)"),
             "",
             (if .errors != {} then "**Partial scan.** See the report for failed and skipped tags.", "" else empty end),
-            (.leads[] | "    \(.date)  \(.bands | join(", "))  \(.title | @json)" +
-              (if .same_title != [] then " (possible reissue)" else "" end) +
-              (if any(.editions[]; .preorder) then " (preorder)" else "" end))
+            (.updates[]? | "    \(.status)  \(.date)  \(.bands | join(", "))  \(.title | @json)" +
+              (if .same_title != [] and .status == "pending" then " (same title, needs review)" else "" end))
           ' release-watch/report.json >> "$GITHUB_STEP_SUMMARY"
 
       - name: Save review report including partial results
@@ -101,7 +109,7 @@ jobs:
         with:
           name: bandcamp-releases
           path: release-watch/report.json
-          retention-days: 30
+          retention-days: 90
           if-no-files-found: error
 
   propose:

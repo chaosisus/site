@@ -80,7 +80,7 @@ class Catalogue:
                 matches = owners.union(*(self.by_name.get(key(p), set()) for p in parts))
         url = canonical(row['itemUrl'])
         missing = [s for s in sorted(matches) if not self.known[s].intersection({url, str(row['itemId'])})
-                   or (url in self.awaiting_stream[s] and row.get('isAlbumPreorder') is False)]
+                   or url in self.awaiting_stream[s]]
         # Split partners often publish separate editions with different album IDs.
         represented = matches.difference(missing)
         if represented:
@@ -91,6 +91,7 @@ class Catalogue:
         if not missing:
             return None
         return dict(album_id=row['itemId'], track_count=row.get('trackCount'),
+                    awaiting_stream=all(url in self.awaiting_stream[s] for s in missing),
                     artist=artist, title=row['title'], url='https://' + url,
                     date=row['releaseDate'][:10], preorder=row.get('isAlbumPreorder'),
                     bands=missing, active=any(self.status[s] == 'active' for s in missing),
@@ -190,6 +191,7 @@ def scan(index, tags, since, pages, read):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--quiet', action='store_true', help='print coverage only')
     parser.add_argument('--days', type=int, default=10)
     parser.add_argument('--pages', type=int, default=9)
     parser.add_argument('--tags', nargs='+', default=TAGS, choices=TAGS)
@@ -250,12 +252,17 @@ def main():
             browser.close()
     (args.out/'report.json').write_text(json.dumps(report, indent=2, ensure_ascii=False))
     print(report['coverage'], report['errors'], 'skipped', report['skipped'])
-    for lead in report['leads']:
+    if not args.quiet:
+        print_leads(report['leads'])
+    return int(bool(report['errors']))
+
+
+def print_leads(leads):
+    for lead in leads:
         print(lead['bands'], lead['title'], lead['date'],
-              'possible reissue' if lead['same_title'] else '', len(lead['editions']), 'edition(s)')
+              'same title' if lead['same_title'] else '', len(lead['editions']), 'edition(s)')
         for edition in lead['editions']:
             print(' ', edition['url'])
-    return int(bool(report['errors']))
 
 
 if __name__ == '__main__':
