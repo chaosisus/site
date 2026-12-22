@@ -82,3 +82,11 @@ If you are in a band, or you made a photo, text or cover used here, and you want
 ## saved bands
 
 In [saved](/#saved), export gives you a JSON file of your list and import restores it on another device.
+
+## upcoming shows
+
+The [shows page](/shows/) lists gigs featuring bands in the catalogue. You can search by band, venue or festival and filter by city, country or distance.
+
+We match bands with listings from venue calendars, [Ask a Punk](https://all.askapunk.net/), [Songkick](https://www.songkick.com/), [Extra Chill](https://events.extrachill.com/) and other local guides. You’ll only see the bands we have in the catalogue. Check the flyer or the links under the venue for the full lineup and any last-minute changes.
+
+If a show is cancelled, rescheduled or listed incorrectly, email [hey@chaosis.us](mailto:hey@chaosis.us) with the date, city and a link to the announcement if you have one.

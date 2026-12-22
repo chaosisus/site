@@ -1,7 +1,7 @@
-{{- $catalogue := or .IsHome .Params.catalogue (eq .Layout "about" "help-needed") -}}
+{{- $catalogue := or .IsHome .Params.catalogue (eq .Layout "about" "help-needed" "shows") -}}
 <header class="bar">
   <div class="bar-in">
-    <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ replace (site.Title | lower) "..." `<span class="ell">...</span>` | safeHTML }}</a>
+    <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ replace (site.Title | lower) "..." `<span class="ell">...</span> ` | safeHTML }}</a>
     <form class="search" action="{{ site.Home.RelPermalink }}" role="search">
       <label class="vh" for="q">search bands</label>
       <input id="q" name="q" type="search" placeholder="search bands, places, records" autocomplete="off" spellcheck="false">
@@ -10,6 +10,7 @@
     <nav class="view site-nav" aria-label="main">
       <a href="{{ site.Home.RelPermalink }}#grid" data-page="index">index</a>
       <a href="{{ site.Home.RelPermalink }}#saved" data-page="saved">saved <span class="saved-n" hidden></span></a>
+      {{ with site.GetPage "shows" }}<a href="{{ .RelPermalink }}" data-page="shows">shows</a>{{ end }}
       <a href="{{ "help-needed/" | relURL }}" data-page="help-needed"{{ if eq .Layout "help-needed" }} aria-current="page"{{ end }}>help needed</a>
       <a href="{{ "about/" | relURL }}" data-page="about">about</a>
     </nav>

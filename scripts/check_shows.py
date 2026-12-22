@@ -15,6 +15,7 @@ from hashlib import sha256
 from html import unescape
 from io import BytesIO
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from time import monotonic, sleep, time
 from urllib.error import HTTPError
 from urllib.parse import quote, urlencode, urljoin, urlsplit
@@ -35,7 +36,7 @@ stats = defaultdict(int)
 failures = []
 # Listings a source returned as scheduled in this run, by URL.
 listed = set()
-GANCIO = ("all.askapunk.net", "chicago.askapunk.net", "montreal.askapunk.net", "toronto.askapunk.net", "offbeat.amsterdam", "keepkarlsruheboring.org", "gancio.cisti.org")
+GANCIO = ("all.askapunk.net", "melbourne.askapunk.net", "chicago.askapunk.net", "montreal.askapunk.net", "toronto.askapunk.net", "offbeat.amsterdam", "keepkarlsruheboring.org", "gancio.cisti.org")
 
 
 # Runs every two days. Refetch pages saved by the previous run.
@@ -63,9 +64,9 @@ def fetch(url, key, ttl=36, delay=1):
         if exc.code in (403, 429):
             blocked.write_text(f"HTTP {exc.code} from {host}")
         raise
-    tmp = path.with_suffix(path.suffix + ".part")
-    tmp.write_bytes(data)
-    tmp.replace(path)
+    with NamedTemporaryFile(dir=CACHE, delete=False) as tmp:
+        tmp.write(data)
+    Path(tmp.name).replace(path)
     return data
 
 
@@ -288,6 +289,7 @@ def merge(shows, events, ids, names, today):
 
 
 CITIES = {
+    "melbourne.askapunk.net": ("Melbourne", "Australia", "Australia/Melbourne", -37.814, 144.963),
     "offbeat.amsterdam": ("Amsterdam", "Netherlands", "Europe/Amsterdam", 52.37, 4.90),
     "keepkarlsruheboring.org": ("Karlsruhe", "Germany", "Europe/Berlin", 49.01, 8.40),
     "gancio.cisti.org": ("Torino", "Italy", "Europe/Rome", 45.07, 7.69),
@@ -298,6 +300,29 @@ CITIES = {
     "philly.askapunk.net": ("Philadelphia, PA", "US", "America/New_York", 39.95, -75.16),
 }
 GENRE = re.compile(r"\b(screamo|skramz)\b", re.I)
+
+
+def corroborate(shows, events, index, names):
+    # Corroboration is event-specific. A single Songkick profile may mix namesakes.
+    for event in events:
+        loc = event.get("location") or {}
+        addr = loc.get("address") or {}
+        city, country = addr.get("addressLocality"), addr.get("addressCountry")
+        if not event_id(event["url"]) or not event.get("eventStatus", "").endswith("EventScheduled"):
+            continue
+        if not city or not country or not loc.get("name"):
+            continue
+        if country in ("US", "Canada") and addr.get("addressRegion"):
+            city += ", " + addr["addressRegion"]
+        acts = {index[a] for a, name in performers(event) if a in index and index[a] in names.get(name, ())}
+        if not acts:
+            continue
+        venue = slugify(loc["name"]) or normalize(loc["name"])
+        for show in shows:
+            if (show["date"] == event["startDate"][:10] and show["country"] == country
+                    and show["city"] == city_name(country, city) and (slugify(show["venue"]) or normalize(show["venue"])) == venue
+                    and acts.intersection(show["bands"]) and not any(s["k"] == "songkick" for s in show["src"])):
+                add_link(show, "songkick", "Songkick", SONGKICK + urlsplit(event["url"]).path)
 
 
 def songkick(shows, active, names, today):
@@ -317,6 +342,7 @@ def songkick(shows, active, names, today):
             LOG.info("Songkick %d/%d calendars, %d listings", i, len(artists), len(events))
     listed.update(SONGKICK + urlsplit(e["url"]).path for e in events
                   if e.get("eventStatus", "").endswith("EventScheduled"))
+    corroborate(shows, events, index, names)
     ids = confirmed_ids(shows, names, events)
     discover(ids, names, shows, events, index)
     ids = {artist: slug for artist, slug in ids.items() if slug in active}
@@ -335,7 +361,7 @@ def lineup(title, names):
             if len(names.get(key := normalize(slot), ())) == 1}
 
 
-def gancio(shows, active, names, host, now):
+def gancio(shows, active, names, host, now, origins=None):
     base = "https://" + host
     events = json.loads(fetch(base + "/api/events", host))
     if not isinstance(events, list) or not events:
@@ -352,17 +378,26 @@ def gancio(shows, active, names, host, now):
         if not matches:
             continue
         confirmed = show and matches.intersection(show["bands"])
+        origin = urlsplit(event.get("apUserApId") or base).hostname
+        country = CITIES.get(origin, (None, None))[1]
+        domestic = (origins or {}).get({"US": "United States", "UK": "United Kingdom"}.get(country, country), set())
+        # Two distinct local bands tagged by the organiser can establish the scene.
+        local_tags = exact_acts(tags, names, domestic)
+        tagged_bill = {b for b in local_tags if len(active[b]) >= 8 and " " in active[b]}
         if not confirmed and not GENRE.search(" ".join([event["title"], *tags])):
-            continue
+            matches = tagged_bill
+            if len(matches) < 2:
+                continue
         bands = sorted(s for s in matches if len(active[s].split()) >= 2 and len(active[s]) >= 8)
         if not bands:
             continue
         if not show:
-            origin = urlsplit(event.get("apUserApId") or base).hostname
             place = event.get("place") or {}
             if origin not in CITIES or not place.get("name"):
                 continue
             city, country, zone, lat, lon = CITIES[origin]
+            if origin == "melbourne.askapunk.net" and (place.get("address") or "").endswith(", Camberwell"):
+                city, lat, lon = "Camberwell", -37.841, 145.081
             if origin != host and slugify(city.split(",")[0]) not in slugify(place.get("address") or ""):
                 continue
             day = datetime.fromtimestamp(event["start_datetime"], ZoneInfo(zone)).date().isoformat()
@@ -897,6 +932,7 @@ def regional_flyer(show, url):
     parts = urlsplit(url)
     if parts.scheme != "https" or parts.hostname not in VENUE_HOSTS | {
         "tokyogigguide.com", "www.tokyogigguide.com", "giggly.uk", "sp-ao.shortpixel.ai", "d13rtcers002cb.cloudfront.net",
+        "mubu.ac", "www.glomeda.org", "www.explosiv.at",
         "www.glazart.com", "www.skeppetgbg.se", "assets.pentasnasional.com", "gigsplay.com",
     }:
         return
@@ -1297,23 +1333,13 @@ REGIONAL_CALENDARS = {
     "thebroadberry.com": ("/events/", "Broadberry", ("Richmond, VA", "US", 37.54, -77.44)),
     "www.newfriendsdiy.com": ("/local", "New Friends DIY", ("Toronto, ON", "Canada", 43.65, -79.38)),
     "debaser.se": ("/kalender", "Debaser", ("Stockholm", "Sweden", 59.316, 18.031)),
-    "www.skeppetgbg.se": ("/?rest_route=/tribe/events/v1/events&per_page=50", "Skeppet", ("Gothenburg", "Sweden", 57.698, 11.929)),
 }
 
 
 def regional_calendar(shows, active, names, domestic, today, host):
     path, label, place = REGIONAL_CALENDARS[host]
     base = "https://" + host + path
-    posters = {}
-    if host == "www.skeppetgbg.se":
-        rows = []
-        for e in json.loads(regional_feed(base))["events"]:
-            title = unescape(e["title"]).replace("Förband:", "").replace("Support:", "")
-            rows.append((date.fromisoformat(e["start_date"][:10]), title, "Skeppet", e["url"]))
-            if e.get("image"):
-                posters[e["url"]] = e["image"]["url"]
-    else:
-        rows = list(calendar_rows(host, regional_page(base), today))
+    rows = list(calendar_rows(host, regional_page(base), today))
     LOG.info("%s: %d calendar rows", label, len(rows))
     for day, title, venue, href in rows:
         day = day.isoformat()
@@ -1330,8 +1356,7 @@ def regional_calendar(shows, active, names, domestic, today, host):
             continue
         if not any(len(active[b]) >= 8 and len(active[b].split()) >= 2 for b in bands & domestic) and len(bands) < 2:
             continue
-        show = record(shows, day, place, venue, bands, label, urljoin(base, href))
-        regional_flyer(show, posters.get(href))
+        record(shows, day, place, venue, bands, label, urljoin(base, href))
 
 
 def gigsplay(shows, names, domestic, today):
@@ -1364,6 +1389,579 @@ def gigsplay(shows, names, domestic, today):
             show = record(shows, day, (city, "Indonesia", *cities[city]), room[1].strip(), bands, "Gigsplay", url)
             if poster:
                 regional_flyer(show, poster["src"])
+
+
+def local_places(code):
+    regions = json.loads((ROOT / "assets/show-places.json").read_text())["regions"]
+    towns = defaultdict(list)
+    for country, _, places in regions:
+        if country == code:
+            for lat, lon, name in places:
+                towns[slugify(name)].append((lat, lon))
+    return {key: points[0] for key, points in towns.items() if len(points) == 1}
+
+
+def portaldisc(shows, active, names, domestic, today):
+    months = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+    base = "https://www.portaldisc.com"
+    towns = local_places("CL")
+    cards = regional_page(base + "/lista_eventos").select('.info_responsivo a[href^="/evento/"]')
+    if not cards:
+        raise ValueError("No PortalDisc listings")
+    for card in cards:
+        fields = [p.get_text(" ", strip=True) for p in card.select("p")]
+        if len(fields) < 3 or ", " not in fields[2]:
+            continue
+        title, stamp, location = fields[:3]
+        venue, city = location.rsplit(", ", 1)
+        match = re.search(r"(\d+) de (\w+) (20\d\d)", stamp.lower())
+        if not match or match[2] not in months or slugify(city) not in towns:
+            continue
+        day = date(int(match[3]), months.index(match[2])+1, int(match[1])).isoformat()
+        if not in_window(day, today) or re.search(r"cancelado|suspendido", title, re.I):
+            continue
+        bands = lineup(re.split(r"\s+EN\s+", title, flags=re.I)[0], names) & domestic
+        bands = {b for b in bands if len(active[b]) >= 8 and " " in active[b]}
+        if not bands:
+            continue
+        url = base + card["href"]
+        detail = regional_page(url)
+        credits = [a.parent.get_text(" ", strip=True).split("(VER")[0].strip()
+                   for a in detail.select('p a[href^="/artista/"]')]
+        bands &= exact_acts(credits, names, domestic)
+        if bands and stamp in detail.get_text(" ", strip=True):
+            record(shows, day, (city, "Chile", *towns[slugify(city)]), venue, bands, "PortalDisc", url)
+
+
+def triple_c(shows, active, names, homes, today):
+    sitemap = regional_feed("https://triplec.fm/sitemaps/artists.xml").decode()
+    keys = set(re.findall(r"<loc>https://triplec\.fm/artist/([\w-]+)</loc>", sitemap))
+    if not keys:
+        raise ValueError("No Triple C artists")
+    towns = local_places("CA")
+    for band, name in active.items():
+        key = slugify(name)
+        if key not in keys or len(names[name]) != 1:
+            continue
+        page = regional_page("https://triplec.fm/artist/" + key)
+        for group in structured(page):
+            if group.get("@type") != "MusicGroup" or slugify(group.get("name", "")) != key:
+                continue
+            # A local screamo profile or a matching artist link distinguishes namesakes.
+            home = homes[band][1]
+            city = (group.get("foundingLocation") or {}).get("name", "").split(",")[0]
+            local = home and slugify(home) == slugify(city) and GENRE.search(group.get("genre") or "")
+            if not local:
+                data = yaml.safe_load((ROOT / "data/bands" / (band + ".yaml")).read_bytes())
+                links = {l["url"].rstrip("/") for l in data.get("links") or [] if l.get("url")}
+                if not any(u.rstrip("/") in links for u in group.get("sameAs") or []):
+                    continue
+            for event in group.get("event") or []:
+                loc = event.get("location") or {}
+                addr = loc.get("address") or {}
+                town = addr.get("addressLocality") or ""
+                region = addr.get("addressRegion")
+                day = event.get("startDate", "")[:10]
+                if (addr.get("addressCountry") != "CA" or not region or slugify(town) not in towns
+                        or not in_window(day, today) or not event.get("eventStatus", "").endswith("EventScheduled")
+                        or band not in lineup(event.get("name", ""), names)):
+                    continue
+                place = (f"{town}, {region}", "Canada", *towns[slugify(town)])
+                record(shows, day, place, loc.get("name"), {band}, "Triple C", event["url"])
+
+
+def opendate(shows, names, domestic, today):
+    calendar_url = "https://app.opendate.io/c/rediscover-fire-booking-571?layout=iframe"
+    cards = regional_page(calendar_url).select('a[href^="https://app.opendate.io/e/"] strong')
+    if not cards:
+        raise ValueError("No OpenDate listings")
+    places = us_places()
+    partners = defaultdict(set)
+    for card in cards:
+        url = card.parent["href"]
+        bands = lineup(card.get_text(strip=True), names) & domestic
+        if not bands:
+            continue
+        for e in structured(regional_page(url)):
+            if e.get("@type") not in ("Event", "MusicEvent") or not e.get("eventStatus", "").endswith("EventScheduled"):
+                continue
+            day = e["startDate"][:10]
+            loc = e["location"]
+            addr = loc["address"]
+            place = places.get(slugify(addr["addressLocality"]), {}).get(addr.get("addressRegion"))
+            if not place or not in_window(day, today) or not GENRE.search(e.get("description") or ""):
+                continue
+            acts = [p["name"] for p in e["performer"] if p.get("name")]
+            matched = bands & exact_acts(acts, names, domestic)
+            if matched:
+                record(shows, day, place, loc["name"], matched, "OpenDate", url)
+                for band in matched:
+                    partners[band].update((day, normalize(a)) for a in acts if band not in names.get(normalize(a), ()))
+    return partners
+
+
+def rumba(shows, active, partners, today):
+    # A nearby date with the same touring pair can confirm an otherwise ambiguous artist.
+    if not partners:
+        return
+    sitemap = regional_feed("https://www.columbusrumbacafe.com/tm_events-sitemap.xml").decode()
+    for path in re.findall(r"<loc>https://www\.columbusrumbacafe\.com/tm-event/([\w-]+)/</loc>", sitemap):
+        for band, pairs in partners.items():
+            if not path.startswith(slugify(active[band]) + "-w-"):
+                continue
+            url = "https://www.columbusrumbacafe.com/tm-event/" + path + "/"
+            page = regional_page(url)
+            acts = normalize(field(page, ".event-title")).split(" w/ ")
+            stamp = field(page, ".tw-event-date")
+            if not stamp or len(acts) != 2 or acts[0] != active[band]:
+                continue
+            day = datetime.strptime(stamp, "%B %d, %Y").date()
+            if today <= day <= today + timedelta(days=183) and any(
+                    acts[1] == partner and len(partner) >= 8 and abs((day - date.fromisoformat(d)).days) <= 7
+                    for d, partner in pairs):
+                record(shows, day.isoformat(), ("Columbus, OH", "US", 39.99, -83.01),
+                       "Rumba Cafe", {band}, "Rumba Cafe", url)
+
+
+def east_detail(url):
+    key = "east-event-" + slugify(url)
+    return BeautifulSoup(fetch(url, key if len(key) <= 180 else sha256(url.encode()).hexdigest()), "html.parser")
+
+
+def eastern_calendar(shows, names, domestic, today, country):
+    russian = country == "Russia"
+    label, base, key, path = (
+        ("Yandex Afisha", "https://afisha.yandex.ru", "east-ru", "/sitemap/") if russian else
+        ("Krajownik", "https://krajownik.pl", "east-pl", "/sitemap/events/")
+    )
+    index = fetch(base + "/sitemap.xml", key)
+    parts = re.findall(r"<loc>" + re.escape(base + path) + r"(\d+)\.xml</loc>", index.decode())
+    if not parts:
+        raise ValueError(f"No {label} event sitemaps")
+    # Afisha's first shard has current concerts. Krajownik appends new IDs to its final shard.
+    part = min(parts, key=int) if russian else max(parts, key=int)
+    xml = fetch(f"{base}{path}{part}.xml", f"{key}-{part}.xml")
+    route = r"(?:moscow|saint-petersburg)/concert" if russian else r"[a-z0-9-]+/wydarzenia"
+    urls = re.findall(r"<loc>(" + re.escape(base) + "/" + route + r"/[a-z0-9-]+)</loc>", xml.decode())
+    if not urls:
+        raise ValueError(f"No {label} listings")
+    # Keep punctuation variants only when they point to the same catalogue act.
+    by_slug = defaultdict(set)
+    for name, ids in names.items():
+        by_slug[slugify(name)].update(ids)
+    targets = {s: ids for s, ids in by_slug.items() if len(s) >= 6 and len(ids) == 1 and ids & domestic}
+    if not targets:
+        return
+    candidate = re.compile(r"(?:^|-)(?:" + "|".join(targets) + r")(?:-|$)")
+    for url in dict.fromkeys(urls):
+        if not candidate.search(url.rsplit("/", 1)[1]):
+            continue
+        page = east_detail(url)
+        for event in structured(page):
+            if event.get("@type") not in {"Event", "MusicEvent"} or not event.get("eventStatus", "").endswith("EventScheduled"):
+                continue
+            # Afisha encodes local midnight as 21:00 UTC on the preceding day.
+            zone = ZoneInfo("Europe/Moscow" if russian else "Europe/Warsaw")
+            start = datetime.fromisoformat(event["startDate"].replace("Z", "+00:00"))
+            day = (start.astimezone(zone) if start.tzinfo else start).date().isoformat()
+            if not in_window(day, today):
+                continue
+            slots = re.split(r"\s+(?:w/|[+/&-])\s+|[.;|]\s+", event["name"], flags=re.I)
+            acts = {slugify(s) for s in slots} & targets.keys()
+            genre = re.search(r"screamo|skramz|emoviolence|скримо|эмо[- ]?вайленс", event.get("description") or "", re.I)
+            bands = {slug for act in acts if genre or (len(act) >= 10 and act.count("-") >= 2)
+                     for slug in targets[act]}
+            if not bands:
+                continue
+            loc = event["location"]
+            addr, geo = loc["address"], loc.get("geo") or {}
+            city = addr.get("addressLocality")
+            if russian:
+                city = {"Москва": "Moscow", "Санкт-Петербург": "Saint Petersburg"}.get(city)
+            elif addr.get("addressCountry") != "PL":
+                continue
+            if city and geo.get("latitude") and geo.get("longitude"):
+                place = city, country, round(float(geo["latitude"]), 5), round(float(geo["longitude"]), 5)
+                record(shows, day, place, loc["name"], bands, label, url)
+
+
+def victoire2(shows, names, domestic, today):
+    base = "https://www.victoire2.com/"
+    page = BeautifulSoup(fetch(base + "programmation/", "east-fr-cal"), "html.parser")
+    cards = page.select('h3 a[href^="https://www.victoire2.com/saison_en_cours/"]')
+    if not cards:
+        raise ValueError("Missing Victoire 2 listings")
+    months = "janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre".split()
+    for card in cards:
+        bands = lineup(card.get_text(" ", strip=True), names) & domestic
+        if not bands:
+            continue
+        url = card["href"]
+        detail = east_detail(url)
+        bands &= lineup(field(detail, "h1"), names)
+        title = field(detail, "title")
+        match = re.search(r"\b(\d{1,2}) (\w+) (20\d\d)\b", title)
+        if not match or not bands or re.search(r"annul[eé]|report[eé]", title, re.I):
+            continue
+        day = date(int(match[3]), months.index(slugify(match[2])) + 1, int(match[1])).isoformat()
+        if in_window(day, today) and re.search(r"screamo|post[- ]hardcore|emoviolence", detail.get_text(" "), re.I):
+            record(shows, day, ("Saint-Jean-de-Védas", "France", 43.58, 3.83), "Victoire 2", bands, "Victoire 2", url)
+
+
+def east_sources(shows, active, names, origins, today):
+    run_source("Yandex Afisha", shows, eastern_calendar, names, origins["Russia"], today, "Russia")
+    run_source("Krajownik", shows, eastern_calendar, names, origins["Poland"], today, "Poland")
+    run_source("Victoire 2", shows, victoire2, names, origins["France"], today)
+
+
+# The Events Calendar exposes the venue's local start date, including for overnight bills.
+WEST_FEEDS = {
+    "Glomeda": ("https://www.glomeda.org/index.php/wp-json/tribe/events/v1/events?per_page=50",
+                "Italy", {"Civitanova Marche": (43.307, 13.729), "Jesi": (43.523, 13.243),
+                          "Fabriano": (43.336, 12.904), "Ancona": (43.616, 13.519), "Fano": (43.844, 13.018)}),
+    "Musikbunker": ("https://mubu.ac/wp-json/tribe/events/v1/events?per_page=50",
+                    "Germany", {"Aachen": (50.775, 6.084)}),
+    "Explosiv": ("https://www.explosiv.at/wp-json/tribe/events/v1/events?per_page=50",
+                 "Austria", {"Graz": (47.072, 15.44)}),
+    "Skeppet": ("https://www.skeppetgbg.se/?rest_route=/tribe/events/v1/events&per_page=50",
+                "Sweden", {"Gothenburg": (57.698, 11.929)}),
+}
+
+
+def west_bands(title, description, active, names, origins, country):
+    # Only match names on the bill. Biographies often mention previous bands.
+    title = re.sub(r"(?:Förband|Support):\s*", "", title, flags=re.I)
+    title = re.sub(r"\s*\([^()]*\)", "", title)
+    bands = lineup(title.replace("/", " | ").replace(": ", " | "), names) & active.keys()
+    domestic = origins.get(country, set())
+    accepted = {b for b in bands & domestic if len(active[b]) >= 8 and len(active[b].split()) >= 2}
+    if not GENRE.search(description):
+        return accepted
+    # Short names need genre evidence beside the name, or a single-act bill.
+    for band in bands:
+        name = active[band]
+        if len(name) >= 5 and normalize(title) == name:
+            accepted.add(band)
+        elif re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)[^.;]{0,28}\b(?:screamo|skramz|post[ -]?hardcore)\b",
+                       normalize(description)):
+            accepted.add(band)
+    return accepted
+
+
+def west_feed(shows, active, names, origins, today, label):
+    base, country, cities = WEST_FEEDS[label]
+    url = base
+    page = 1
+    while url:
+        data = json.loads(regional_feed(url))
+        for event in data["events"]:
+            day = event["start_date"][:10]
+            title = unescape(event["title"])
+            venue = event.get("venue") or {}
+            if not in_window(day, today) or event.get("status") != "publish" or not isinstance(venue, dict):
+                continue
+            if re.search(r"\b(cancelled|canceled|abgesagt|annullato|inställt|verschoben|rinviato)\b", title, re.I):
+                continue
+            city = "Gothenburg" if label == "Skeppet" else venue.get("city")
+            if city not in cities:
+                continue
+            if label == "Glomeda":
+                title = re.sub(r"\s+Live\s+@.*", "", title.split(" – ", 1)[-1], flags=re.I)
+            text = BeautifulSoup(event.get("description") or "", "html.parser").get_text(" ", strip=True)
+            bands = west_bands(title, text, active, names, origins, country)
+            if bands:
+                room = "Skeppet" if label == "Skeppet" else venue.get("venue")
+                show = record(shows, day, (city, country, *cities[city]), room, bands, label, event["url"])
+                regional_flyer(show, (event.get("image") or {}).get("url"))
+        if not data.get("next_rest_url") or not data["events"]:
+            break
+        page += 1
+        if page > 10:
+            raise ValueError(f"{label} exceeded 10 calendar pages")
+        url = base + f"&page={page}"
+
+
+def west_venue(shows, active, names, origins, today, label):
+    if label == "Boom Leeds":
+        url = "https://boomleeds.com/whats-on"
+        place = ("Leeds", "UK", 53.797, -1.571)
+        rows = []
+        for card in regional_page(url).select('a[href^="/events/"]'):
+            stamp = re.search(r"-(\d{4}-\d{2}-\d{2})(?:-\d+)?$", card["href"])
+            title = field(card, "div.display")
+            if stamp and title:
+                rows.append((stamp[1], title, card["href"]))
+    else:
+        url = "https://www.wagnerverein-jena.de/de/programm/"
+        place = ("Jena", "Germany", 50.928, 11.587)
+        rows = [(card.select_one("time[datetime]")["datetime"][:10], field(card, ".event-title"),
+                 card.select_one("a.more-link[href]")["href"])
+                for card in regional_page(url).select("article.tile")
+                if field(card, "address") == label and card.select_one("time[datetime]") and card.select_one("a.more-link[href]")]
+    if not rows:
+        raise ValueError(f"No {label} dates")
+    for day, title, path in rows:
+        if not in_window(day, today) or not lineup(title, names).intersection(active):
+            continue
+        link = urljoin(url, path)
+        if urlsplit(link).hostname != urlsplit(url).hostname:
+            continue
+        detail = regional_page(link)
+        text = detail.get_text(" ", strip=True).split("You might also like")[0]
+        if re.search(r"\b(cancelled|canceled|abgesagt|verschoben)\b", text, re.I):
+            continue
+        country = "United Kingdom" if place[1] == "UK" else place[1]
+        bands = west_bands(title, text, active, names, origins, country)
+        if bands:
+            record(shows, day, place, label, bands, label, link)
+
+
+def tour_gaps(shows, active, names, today, label):
+    # Fill gaps only where the same artist has multiple nearby dates on a European tour.
+    if label == "OM":
+        base = "https://omconcerts.be/"
+        cards = regional_page(base).select("article.card-item")
+    else:
+        base = "https://www.inmove.de/index.php?action=2"
+        cards = regional_page(base).select(".datestext")
+    if not cards:
+        raise ValueError(f"No {label} calendar rows")
+    months = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+    stops = defaultdict(set)
+    for show in shows:
+        if show["country"] in {"Germany", "France", "Belgium", "UK", "Netherlands", "Austria", "Czechia", "Poland"}:
+            for band in show["bands"]:
+                stops[band].add(date.fromisoformat(show["date"]))
+    for card in cards:
+        if re.search(r"\b(annulé|reporté|abgesagt|verschoben)\b", card.get_text(" ", strip=True), re.I):
+            continue
+        if label == "OM":
+            stamp = field(card, ".infos_concert li").lower().split()
+            if len(stamp) != 3 or stamp[1] not in months:
+                continue
+            day = date(int(stamp[2]), months.index(stamp[1])+1, int(stamp[0].removesuffix("er")))
+            title = field(card, ".title").split(": ")[-1]
+            link = card.select_one("a.stretched-link[href]")
+            venue, place = "OM", ("Seraing", "Belgium", 50.617, 5.51)
+        else:
+            title = field(card, ".artist")
+            room = field(card, "b:not(.eventName)").split(" ->")[0]
+            stamp = re.match(r"\d{2}\.\d{2}\.\d{4}", card.get_text(" ", strip=True))
+            if not stamp or not room.startswith("Dresden - "):
+                continue
+            day = datetime.strptime(stamp[0], "%d.%m.%Y").date()
+            link = card.select_one("b a[href^='https://city-ticket.de/events/']")
+            venue, place = room.split(" - ", 1)[1], ("Dresden", "Germany", 51.05, 13.74)
+        if not link or not in_window(day.isoformat(), today):
+            continue
+        bands = {b for b in lineup(title, names).intersection(active)
+                 if len(active[b]) >= 5 and sum(0 < abs((d-day).days) <= 7 for d in stops[b]) >= 2}
+        if bands:
+            record(shows, day.isoformat(), place, venue, bands, label, urljoin(base, link["href"]))
+
+
+def eastway_baths(shows, active, names, today):
+    base = "https://eventslist.co.uk/london/venues/eastway-baths"
+    links = defaultdict(set)
+    matches = set()
+    for a in regional_page(base).select('a[href^="/london/events/"]'):
+        stamp = re.search(r"-(\d{4}-\d{2}-\d{2})(?:-london)?$", a["href"])
+        if not stamp or not in_window(stamp[1], today):
+            continue
+        links[stamp[1]].add(a["href"])
+        if any(len(name) >= 8 and f"/{slugify(name)}-eastway-baths-" in a["href"] for name in active.values()):
+            matches.add(stamp[1])
+    # Artist and festival tickets appear separately. Use the actual day's lineup.
+    for day in sorted(matches):
+        for path in sorted(links[day]):
+            url = urljoin(base, path)
+            page = regional_page(url)
+            for event in structured(page):
+                if event.get("@type") != "MusicEvent" or event.get("startDate", "")[:10] != day:
+                    continue
+                if event.get("location", {}).get("name") != "Eastway Baths" or not event.get("eventStatus", "").endswith("EventScheduled"):
+                    continue
+                for p in page.select("p"):
+                    text = p.get_text(" ", strip=True)
+                    if text.upper().startswith("FEAT. "):
+                        bands = lineup(text[6:], names).intersection(active)
+                        if len(bands) >= 2:
+                            record(shows, day, ("London", "UK", 51.545, -0.02), "Eastway Baths", bands, "EventsList", url)
+
+
+def vega_news(shows, names, domestic, today):
+    base = "https://www.mynewsdesk.com/dk/vega/latest_news"
+    for a in regional_page(base).select('a.panel__link[href*="/dk/vega/pressreleases/"]'):
+        if not re.search(r"metal|hardcore|screamo|punk", a.parent.parent.get_text(" ", strip=True), re.I):
+            continue
+        if not a["href"].startswith("https://www.mynewsdesk.com/dk/vega/pressreleases/"):
+            continue
+        page = regional_page(a["href"])
+        dates = {link["href"][-10:] for link in page.select('a[href^="https://vega.dk/"]')
+                 if re.search(r"\d{4}-\d{2}-\d{2}$", link["href"])}
+        text = page.get_text(" ", strip=True)
+        bill = re.search(r"kan du opleve:\s*([^.]+)", text, re.I)
+        if not bill or len(dates) != 1 or not GENRE.search(text):
+            continue
+        day = dates.pop()
+        bands = lineup(bill[1].replace(", og ", ", "), names) & domestic
+        if bands and in_window(day, today):
+            record(shows, day, ("Copenhagen", "Denmark", 55.668, 12.544), "VEGA", bands, "VEGA", a["href"])
+
+
+def west_sources(shows, active, names, origins, today):
+    for label in ("OM", "In Move"):
+        run_source(label, shows, tour_gaps, active, names, today, label)
+    run_source("EventsList", shows, eastway_baths, active, names, today)
+    run_source("VEGA", shows, vega_news, names, origins.get("Denmark", set()), today)
+    for label in WEST_FEEDS:
+        run_source(label, shows, west_feed, active, names, origins, today, label)
+    for label in ("Boom Leeds", "Café Wagner"):
+        run_source(label, shows, west_venue, active, names, origins, today, label)
+
+
+def nightflow(shows, active, names, domestic, today):
+    index = regional_feed("https://nightflow.kr/sitemap.xml").decode()
+    urls = re.findall(r"<loc>(https://nightflow\.kr/events/(\d{4}-\d\d-\d\d)/[\w-]+)</loc>", index)
+    if not urls:
+        raise ValueError("Missing Nightflow events")
+    keys = [slugify(active[s]) for s in domestic if len(slugify(active[s])) >= 5]
+    for url, day in urls:
+        if not in_window(day, today) or not any(f"-{k}-" in "-" + url.split("/")[-1] + "-" for k in keys):
+            continue
+        for event in structured(regional_page(url)):
+            if (event.get("@type") != "MusicEvent" or event.get("startDate", "")[:10] != day
+                    or not event.get("eventStatus", "").endswith("EventScheduled")):
+                continue
+            loc = event["location"]
+            if loc["address"].get("addressLocality") != "서울":
+                continue
+            bands = exact_acts([p["name"] for p in event.get("performer", [])], names, domestic)
+            record(shows, day, ("Seoul", "South Korea", 37.566, 126.978), loc["name"], bands, "Nightflow", url)
+
+
+def australian_tours(shows, names, domestic, today):
+    cities = {"Brisbane": (-27.470, 153.025), "Sydney": (-33.869, 151.209),
+              "Melbourne": (-37.814, 144.963), "Adelaide": (-34.929, 138.601),
+              "Perth": (-31.952, 115.861), "Canberra": (-35.281, 149.130),
+              "Newcastle": (-32.929, 151.781), "Gold Coast": (-28.016, 153.400)}
+
+    def artists(text):
+        text = re.sub(r"^(?:with |ft\. )(?:special guests? )?", "", text, flags=re.I)
+        return exact_acts(re.split(r",|\s+[&+/]\s+", text), names, domestic)
+
+    base = "https://www.destroyalllines.com"
+    links = regional_page(base + "/tours").select('a.link-block[href^="/tours/"]')
+    if not links:
+        raise ValueError("Missing Destroy All Lines tours")
+    for link in links:
+        start = field(link, ".tour-daterange.hidden")
+        if not re.fullmatch(r"\d{1,2} [A-Za-z]+ \d{4}", start):
+            continue
+        if datetime.strptime(start, "%d %B %Y").date() > today + timedelta(days=183):
+            continue
+        url = base + link["href"]
+        # Support acts appear on the tour detail page only. Reuse this across runs.
+        page = BeautifulSoup(regional_feed(url, ttl=168), "html.parser")
+        support = artists(field(page, ".supported-by")) | artists(field(page, ".tour-title"))
+        for card in page.select(".date-item"):
+            # A separate festival appearance by the headliner has its own lineup.
+            if card.find_parent(class_="appearing-section"):
+                continue
+            city = field(card, ".showname-block > .show-name")
+            venue = field(card, ".venue-block .show-name")
+            when = field(card, ".date-header + .date-header")
+            if city not in cities or not re.fullmatch(r"\d{1,2} [A-Za-z]+ \d{4}", when):
+                continue
+            day = datetime.strptime(when, "%d %B %Y").date().isoformat()
+            bands = support | artists(field(card, ".support"))
+            if bands and in_window(day, today):
+                record(shows, day, (city, "Australia", *cities[city]), venue, bands, "Destroy All Lines", url)
+
+
+def tokyo_clubs(shows, names, domestic, today, venue):
+    month = today.replace(day=1)
+    while month <= today + timedelta(days=183):
+        if venue == "WWW":
+            page = regional_page(f"https://www-shibuya.jp/schedule/{month:%Y%m}.php")
+            for card in page.select("article.column[data-place]"):
+                bands = exact_acts(re.split(r"\s+/\s+", field(card, "h3.title")), names, domestic)
+                if not bands:
+                    continue
+                day = month.replace(day=int(field(card, ".day"))).isoformat()
+                url = card.select_one("a.pageLink")["href"]
+                if in_window(day, today):
+                    record(shows, day, TOKYO["shibuya"], field(card, ".placeLabel"), bands, "Shibuya WWW", url)
+        elif venue == "ANTIKNOCK":
+            page = regional_page(f"https://www.antiknock.net/schedule/{month:%Y/%m}")
+            for card in page.select("a.pickup_link[href]"):
+                match = re.fullmatch(r"https://www\.antiknock\.net/schedule/(\d{8})[a-z]*/", card["href"])
+                if not match:
+                    continue
+                day = datetime.strptime(match[1], "%Y%m%d").date().isoformat()
+                if not in_window(day, today) or not exact_acts(field(card, ".pickup_sub").split(" / "), names, domestic):
+                    continue
+                detail = regional_page(card["href"])
+                bands = exact_acts([s for p in detail.select(".artist p") for s in p.stripped_strings], names, domestic)
+                record(shows, day, TOKYO["shinjuku"], venue, bands, venue, card["href"])
+            if not page.select_one("a[rel=next]"):
+                break
+        else:
+            base = "https://www.loft-prj.co.jp/schedule/loft/schedule"
+            page = regional_page(f"{base}?scheduleyear={month.year}&schedulemonth={month.month}")
+            for card in page.select('a.js-cursor-elm[href]'):
+                if not card["href"].startswith(base + "/") or not card.select_one("time .year"):
+                    continue
+                day = "-".join(field(card, "time ." + k).zfill(2) for k in ("year", "month", "day"))
+                if not in_window(day, today):
+                    continue
+                acts = [li.get_text(strip=True) for li in card.select(".artist_tag li")]
+                if re.search("and more", " ".join(acts), re.I):
+                    detail = regional_page(card["href"])
+                    acts.extend(s for p in detail.select(".entry p") for s in p.stripped_strings)
+                bands = exact_acts(acts, names, domestic)
+                record(shows, day, TOKYO["shinjuku"], venue, bands, venue, card["href"])
+        month = (month + timedelta(days=32)).replace(day=1)
+
+
+def moonstep(shows, names, domestic, today):
+    feed = json.loads(regional_feed("https://nakano-dynamite.com/moonstep/wp-json/tribe/events/v1/events?per_page=50"))
+    for event in feed["events"]:
+        day = event["start_date"][:10]
+        if not in_window(day, today) or event.get("status") != "publish":
+            continue
+        description = BeautifulSoup(event["description"], "html.parser")
+        acts = [artist for line in description.get_text("\n").splitlines() for artist in line.split(" / ")]
+        bands = exact_acts(acts, names, domestic)
+        record(shows, day, ("Tokyo", "Japan", 35.700, 139.665), "MOONSTEP", bands, "Nakano Moonstep", event["url"])
+
+
+def osaka_pangea(shows, names, domestic, today):
+    page = regional_page("https://livepangea.com/schedule")
+    cards = page.select(".eo-events > .container-fluid")
+    if not cards:
+        raise ValueError("Missing Live House Pangea listings")
+    for card in cards:
+        acts = [artist for line in card.stripped_strings for artist in line.split(" / ")]
+        bands = exact_acts(acts, names, domestic)
+        link = card.select_one('h4 a[href^="https://livepangea.com/live/"]')
+        if not bands or not link:
+            continue
+        # The calendar only gives month and day. The event page includes the year.
+        detail = regional_page(link["href"])
+        day = datetime.strptime(field(detail, ".live_mom") + field(detail, ".live_day"), "%Y/%m/%d").date().isoformat()
+        if in_window(day, today):
+            venue = field(card, "h4").strip('"') if card.select_one(".event_multi-venue") else "Live House Pangea"
+            record(shows, day, ("Osaka", "Japan", 34.672, 135.498), venue, bands, "Live House Pangea", link["href"])
+
+
+def asia_sources(shows, active, names, origins, today):
+    run_source("Nakano Moonstep", shows, moonstep, names, origins["Japan"], today)
+    run_source("Live House Pangea", shows, osaka_pangea, names, origins["Japan"], today)
+    run_source("Nightflow", shows, nightflow, active, names, origins["South Korea"], today)
+    for venue in ("WWW", "ANTIKNOCK", "Shinjuku LOFT"):
+        run_source(venue, shows, tokyo_clubs, names, origins["Japan"], today, venue)
+    run_source("Destroy All Lines", shows, australian_tours, names, origins["Australia"], today)
 
 
 # Hosts whose listing pages say when an event is cancelled or removed.
@@ -1493,9 +2091,8 @@ def main():
     prune(shows, today, set().union(*names.values()))
     LOG.info("%d active bands, %d names/aliases, starting with %d gigs", len(active), len(names), len(shows))
     clean_cities(shows)
-    run_source("Songkick", shows, songkick, active, names, today)
     for host in GANCIO:
-        run_source(host, shows, gancio, active, names, host, time())
+        run_source(host, shows, gancio, active, names, host, time(), origins)
     for area in ("new-york", "los-angeles", "san-francisco", "chicago", "miami", "austin",
                  "nashville", "portland", "denver"):
         run_source("Sounds Like Tonight " + area, shows, genre_events, active, names, today, area)
@@ -1515,6 +2112,15 @@ def main():
     for host, (_, label, place) in REGIONAL_CALENDARS.items():
         country = "United States" if place[1] == "US" else place[1]
         run_source(label, shows, regional_calendar, active, names, origins[country], today, host)
+    run_source("PortalDisc", shows, portaldisc, active, names, origins["Chile"], today)
+    run_source("Triple C", shows, triple_c, active, names, homes, today)
+    partners = run_source("OpenDate", shows, opendate, names, origins["United States"], today)
+    run_source("Rumba Cafe", shows, rumba, active, partners, today)
+    west_sources(shows, active, names, origins, today)
+    east_sources(shows, active, names, origins, today)
+    asia_sources(shows, active, names, origins, today)
+    run_source("Songkick", shows, songkick, active, names, today)
+    # Resolve local bills before cross-checking support acts and ambiguous names.
     run_source("Extra Chill", shows, extra_chill, active, names, homes, today)
     run_source("r5productions.com", shows, r5)
     run_source("Listing check", shows, verify_sources, today)

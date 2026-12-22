@@ -125,6 +125,13 @@ class CheckShows(unittest.TestCase):
         self.assertEqual([s["city"] for s in rows], ["Bogotá", "Bogotá", "Bogota, NJ", "New York, NY"])
         self.assertEqual([s["lat"] for s in rows], [4.63, 4.71, 40.88, 40.72])
 
+    def test_corroboration_requires_exact_show_and_active_artist(self):
+        for venue, expected in [("Other", 1), ("Alhambra", 2)]:
+            row = dict(self.show, venue=venue, src=[{"k": "other", "url": "https://venue.test/show"}])
+            gigs.corroborate([row], [self.event], self.ids, self.names)
+            gigs.corroborate([row], [self.event], self.ids, self.names)
+            self.assertEqual(len(row["src"]), expected)
+
     def test_single_name_artist_id_does_not_confirm_unrelated_bills(self):
         event = dict(self.event, performer=[self.act("456-silk", "Silk")])
         rows = []
@@ -244,12 +251,11 @@ class CheckShows(unittest.TestCase):
         self.assertEqual([(x["date"], x["venue"]) for x in rows], [("2027-01-08", "Room")])
 
     def test_skeppet_support_act_and_local_date(self):
-        listing = {"title": "Headline | Förband: Example Band", "start_date": "2027-01-08 20:00:00",
+        listing = {"status": "publish", "title": "Headline | Förband: Example Band", "start_date": "2027-01-08 20:00:00",
                    "url": "https://www.skeppetgbg.se/show"}
         rows = []
         with patch.object(gigs, "fetch", return_value=json.dumps({"events": [listing]})):
-            gigs.regional_calendar(rows, {"example": "example band"}, self.names, {"example"}, self.today,
-                                   "www.skeppetgbg.se")
+            gigs.west_feed(rows, {"example": "example band"}, self.names, {"Sweden": {"example"}}, self.today, "Skeppet")
         self.assertEqual(rows[0]["bands"], ["example"])
         self.assertEqual(rows[0]["city"], "Gothenburg")
 
@@ -425,3 +431,275 @@ class CheckShows(unittest.TestCase):
             with patch.object(gigs, "urlopen", opener), patch.object(gigs, "sleep"), \
                     patch.object(gigs, "CACHE", gigs.Path("/nonexistent-gig-cache")):
                 self.assertEqual(gigs.listing_state(url), expected)
+
+
+class WestCalendars(unittest.TestCase):
+    def setUp(self):
+        self.active = {"leaf": "leaf", "other": "other band", "name": "another"}
+        self.names = {name: {slug} for slug, name in self.active.items()}
+        self.origins = {"Sweden": {"other"}, "Italy": {"leaf"}}
+        self.today = date(2027, 1, 2)
+        self.shows = []
+        self.args = (self.shows, self.active, self.names, self.origins, self.today)
+
+    def test_calendar_pagination_and_overnight_show(self):
+        event = {"start_date": "2027-01-03 22:00:00", "end_date": "2027-01-04 01:00:00",
+                 "status": "publish", "title": "Jesi &#8211; Leaf, New Act Live @ Club",
+                 "venue": {"venue": "Club", "city": "Jesi"}, "url": "https://example.org/event",
+                 "description": "<p>Leaf | Screamo dalla Brianza</p><p>Members of Other Band.</p>"}
+        pages = [json.dumps({"events": [dict(event, status="draft"), dict(event, start_date="2027-01-01"),
+                                       dict(event, title="Annullato: Leaf")], "next_rest_url": "next"}),
+                 json.dumps({"events": [event]})]
+        with patch.object(gigs, "regional_feed", side_effect=pages) as feed:
+            gigs.west_feed(*self.args, "Glomeda")
+        self.assertIn("&page=2", feed.call_args.args[0])
+        self.assertEqual([(s["date"], s["bands"]) for s in self.shows], [("2027-01-03", ["leaf"])])
+
+    def test_skeppet_has_no_venue_object(self):
+        event = {"start_date": "2027-01-05", "status": "publish", "venue": [],
+                 "title": "Concert | Förband: Other Band", "url": "https://example.org/1"}
+        with patch.object(gigs, "regional_feed", return_value=json.dumps({"events": [event]})):
+            gigs.west_feed(*self.args, "Skeppet")
+            gigs.west_feed(*self.args, "Skeppet")
+        self.assertEqual([(s["venue"], s["bands"]) for s in self.shows], [("Skeppet", ["other"])])
+
+    def test_namesakes_and_unrelated_credits(self):
+        args = (self.active, self.names, self.origins, "Austria")
+        self.assertFalse(gigs.west_bands("Leaf", "A jazz concert", *args))
+        self.assertFalse(gigs.west_bands("Leaf + Unknown", "Unknown (screamo)", *args))
+        self.names["leaf"].add("inactive")
+        self.assertFalse(gigs.west_bands("Leaf + Unknown", "Leaf (screamo)", *args))
+        self.assertEqual(gigs.west_bands("Fest: Another (SK); Leaf (A)",
+                                        "Another Screamo aus Bratislava", *args), {"name"})
+
+    def test_boom_fetches_only_catalogue_details(self):
+        listing = b'<a href="/events/another-2027-02-14"><div class="display">Another</div></a>' \
+                  b'<a href="/events/unknown-2027-02-14"><div class="display">Unknown</div></a>'
+        with patch.object(gigs, "regional_feed", side_effect=[listing, b"Spanish screamo. Members of Leaf."]) as feed:
+            gigs.west_venue(*self.args, "Boom Leeds")
+        self.assertEqual(feed.call_count, 2)
+        self.assertEqual([(s["city"], s["bands"]) for s in self.shows], [("Leeds", ["name"])])
+
+    def test_wagner_support_uses_local_date(self):
+        listing = """<article class="tile"><address>Café Wagner</address>
+            <time datetime="2027-01-06T00:15:00+01:00"></time>
+            <h3 class="event-title">Unknown + Leaf</h3><a class="more-link" href="/de/leaf"></a></article>"""
+        with patch.object(gigs, "regional_feed", side_effect=[listing, "Leaf (Screamo | Jena)"]):
+            gigs.west_venue(*self.args, "Café Wagner")
+        self.assertEqual([(s["date"], s["bands"]) for s in self.shows], [("2027-01-06", ["leaf"])])
+
+
+class EasternCalendars(unittest.TestCase):
+    today = date(2027, 1, 16)
+
+    def listings(self, country, name, desc, status="EventScheduled"):
+        russian = country == "Russia"
+        base = "https://afisha.yandex.ru" if russian else "https://krajownik.pl"
+        path = "/sitemap/" if russian else "/sitemap/events/"
+        route = "/moscow/concert/" if russian else "/wroclaw/wydarzenia/"
+        url = base + route + "example-band-three-word-name"
+        event = {"@type": "MusicEvent", "name": name, "description": desc,
+                 "eventStatus": status, "startDate": "2027-01-15T21:00:00Z" if russian else "2027-02-20",
+                 "location": {"address": {"addressLocality": "Москва" if russian else "Wrocław",
+                                          "addressCountry": "RU" if russian else "PL"},
+                              "name": "Room", "geo": {"latitude": 51, "longitude": 17}}}
+        index = "".join(f"<loc>{base}{path}{i}.xml</loc>" for i in [2, 10]).encode()
+        page = f'<script type="application/ld+json">{json.dumps(event)}</script>'.encode()
+        names = {"example band": {"example"}, "three word, name": {"three"}, "other band": {"one", "two"}}
+        shows = []
+        with patch.object(gigs, "fetch", side_effect=[index, f"<loc>{url}</loc>".encode(), page]) as fetch:
+            gigs.eastern_calendar(shows, names, {"example", "three", "one"}, self.today, country)
+            self.assertEqual(fetch.call_args_list[1].args[0], base + path + ("2.xml" if russian else "10.xml"))
+        return shows
+
+    def test_afisha_local_midnight_and_punctuation(self):
+        shows = self.listings("Russia", "Example Band. Three Word Name. Other Band", "эмо-вайленса")
+        self.assertEqual(shows[0]["date"], "2027-01-16")
+        self.assertEqual(shows[0]["bands"], ["example", "three"])
+
+    def test_reject_weak_and_cancelled(self):
+        self.assertFalse(self.listings("Russia", "Example Band", "Jazz"))
+        self.assertFalse(self.listings("Russia", "Example Band", "Screamo", "EventCancelled"))
+
+    def test_polish_support_slot(self):
+        shows = self.listings("Poland", "Headliner / Three Word Name / CRK", "")
+        self.assertEqual(shows[0]["bands"], ["three"])
+        self.assertEqual(shows[0]["city"], "Wrocław")
+
+    def test_victoire_detail_date(self):
+        index = '<h3><a href="https://www.victoire2.com/saison_en_cours/abc/">Guest + Example Band</a></h3>'
+        detail = '<title>Vendredi 5 février 2027</title><h1>Guest + Example Band</h1>Post-hardcore'
+        shows = []
+        with patch.object(gigs, "fetch", side_effect=[index, detail]):
+            gigs.victoire2(shows, {"example band": {"example"}}, {"example"}, self.today)
+        self.assertEqual(shows[0]["date"], "2027-02-05")
+
+
+class AsiaSources(unittest.TestCase):
+    today = date(2027, 1, 8)
+    names = {"example band": {"example"}, "support act": {"support"}, "shared": {"shared", "other"}}
+    domestic = {"example", "support", "shared"}
+
+    def test_nightflow_requires_scheduled_performer(self):
+        day = "2027-01-16"
+        event = {"@type": "MusicEvent", "startDate": day, "eventStatus": "https://schema.org/EventScheduled",
+                 "location": {"address": {"addressLocality": "서울"}, "name": "Club"},
+                 "performer": [{"name": "EXAMPLE BAND"}]}
+        index = f"<loc>https://nightflow.kr/events/{day}/example-band-live</loc>".encode()
+        for change, expected in [({}, 1), ({"performer": [{"name": "Shared"}]}, 0),
+                                 ({"eventStatus": "EventCancelled"}, 0), ({"startDate": "2027-01-17"}, 0)]:
+            payload = '<script type="application/ld+json">' + json.dumps(event | change) + '</script>'
+            with patch.object(gigs, "regional_feed", side_effect=[index, payload.encode()]):
+                shows = []
+                gigs.nightflow(shows, {"example": "example band"}, self.names, {"example"}, self.today)
+                self.assertEqual(len(shows), expected)
+
+    def test_australia_separates_support_by_stop(self):
+        index = b'<a class="link-block" href="/tours/example"><span class="tour-daterange hidden">11 March 2027</span></a>'
+        card = '''<div class="date-item"><p class="date-header">Day</p><p class="date-header">{} March 2027</p>
+        <div class="showname-block"><div class="show-name">Sydney</div>
+        <div class="venue-block"><div class="show-name">Venue</div></div></div><div class="support">{}</div></div>'''
+        page = ('<h2 class="supported-by">with Example Band &amp; Shared</h2>' + card.format(11, "") +
+                card.format(12, "with Support Act") + '<section class="appearing-section">' +
+                card.format(13, "") + '</section>')
+        with patch.object(gigs, "regional_feed", side_effect=[index, page.encode()]):
+            shows = []
+            gigs.australian_tours(shows, self.names, self.domestic, self.today)
+            self.assertEqual([(s["date"], s["bands"]) for s in shows],
+                             [("2027-03-11", ["example"]), ("2027-03-12", ["example", "support"])])
+
+    def test_loft_reads_partial_lineups(self):
+        index = b'''<a class="js-cursor-elm" href="https://www.loft-prj.co.jp/schedule/loft/schedule/111">
+        <time><i class="year">2027</i><i class="month">01</i><i class="day">09</i></time>
+        <ul class="artist_tag"><li>Shared</li><li>and more</li></ul></a>'''
+        page = b'<div class="entry"><p>Example Band<br>Support Act</p></div>'
+        with patch.object(gigs, "regional_feed", side_effect=[index, page] + [b"<html></html>"] * 7):
+            shows = []
+            gigs.tokyo_clubs(shows, self.names, self.domestic, self.today, "Shinjuku LOFT")
+            self.assertEqual(shows[0]["bands"], ["example", "support"])
+
+
+class RegionalEvidence(unittest.TestCase):
+    today = date(2027, 1, 1)
+    active = {"one": "example band", "two": "support act"}
+    names = {"example band": {"one"}, "support act": {"two"}}
+
+    def test_two_distinct_domestic_tags_without_genre(self):
+        stamp = 1799460000
+        event = {"start_datetime": stamp, "slug": "event", "title": "Local gig",
+                 "place": {"name": "Room", "address": "Street, Camberwell"}}
+        origins = {"Australia": set(self.active)}
+        for tags, size in [(["Example Band", "Unknown"], 0), (["Example Band"] * 2, 0),
+                           (["Example Band", "Support Act"], 1)]:
+            shows = []
+            with patch.object(gigs, "fetch", return_value=json.dumps([dict(event, tags=tags)])):
+                gigs.gancio(shows, self.active, self.names, "melbourne.askapunk.net", stamp-1, origins)
+            self.assertEqual(len(shows), size)
+        self.assertEqual(shows[0]["bands"], ["one", "two"])
+        self.assertEqual(shows[0]["city"], "Camberwell")
+
+    def test_portaldisc_needs_artist_credit_and_current_date(self):
+        stamp = "Sábado 16 de enero 2027, 21:00"
+        card = f'<div class="info_responsivo"><a href="/evento/test"><p>Example Band + Guest</p><p>{stamp}</p><p>Room, La Serena</p></a></div>'
+        for name, when, count in [("Other", stamp, 0), ("Example Band", "old date", 0), ("Example Band", stamp, 1)]:
+            detail = f'<p>{name} <a href="/artista/act">(VER +)</a></p>{when}'
+            shows = []
+            with patch.object(gigs, "regional_feed", side_effect=[card, detail]), \
+                    patch.object(gigs, "local_places", return_value={"la-serena": (-30, -71)}):
+                gigs.portaldisc(shows, self.active, self.names, {"one"}, self.today)
+            self.assertEqual(len(shows), count)
+        self.assertEqual(shows[0]["date"], "2027-01-16")
+
+    def test_triple_c_matches_home_and_genre_with_scheduled_bill(self):
+        event = {"name": "Headline w/ Example Band", "startDate": "2027-01-03T22:00:00-07:00",
+                 "location": {"name": "Temple", "address": {"addressCountry": "CA", "addressRegion": "AB",
+                                                            "addressLocality": "Edmonton"}},
+                 "url": "https://triplec.fm/show/demo"}
+        for status, count in [("EventCancelled", 0), ("EventScheduled", 1)]:
+            group = {"@type": "MusicGroup", "name": "Example Band", "genre": "screamo",
+                     "foundingLocation": {"name": "Edmonton, AB"}, "event": [dict(event, eventStatus=status)]}
+            payload = '<script type="application/ld+json">' + json.dumps(group) + '</script>'
+            shows = []
+            with patch.object(gigs, "regional_feed", side_effect=[b"<loc>https://triplec.fm/artist/example-band</loc>", payload]), \
+                    patch.object(gigs, "local_places", return_value={"edmonton": (53, -113)}):
+                gigs.triple_c(shows, self.active, self.names, {"one": ("CA", "Edmonton", "Canada")}, self.today)
+            self.assertEqual(len(shows), count)
+        self.assertEqual(shows[0]["date"], "2027-01-03")
+
+    def test_us_tour_pair_must_match_within_week(self):
+        listing = '<a href="https://app.opendate.io/e/test"><strong>Example Band, Second Name</strong></a>'
+        event = {"@type": "Event", "startDate": "2027-01-02", "eventStatus": "EventScheduled",
+                 "location": {"address": {"addressLocality": "Washington", "addressRegion": "DC"}, "name": "Room"},
+                 "performer": [{"name": "Example Band"}, {"name": "Second Name"}], "description": "screamo"}
+        page = '<script type="application/ld+json">' + json.dumps(event) + '</script>'
+        with patch.object(gigs, "regional_feed", side_effect=[listing, page]):
+            partners = gigs.opendate([], self.names, set(self.active), self.today)
+        for day, other, count in [(4, "Other Name", 0), (14, "Second Name", 0), (4, "Second Name", 1)]:
+            sitemap = b"<loc>https://www.columbusrumbacafe.com/tm-event/example-band-w-other/</loc>"
+            detail = f'<div class="event-title">Example Band w/ {other}</div><span class="tw-event-date">January {day}, 2027</span>'
+            shows = []
+            with patch.object(gigs, "regional_feed", side_effect=[sitemap, detail]):
+                gigs.rumba(shows, self.active, partners, self.today)
+            self.assertEqual(len(shows), count)
+
+
+class EuropeanTourCalendars(unittest.TestCase):
+    def setUp(self):
+        self.today = date(2027, 1, 25)
+        self.active = {"a": "test band", "b": "other"}
+        self.names = {name: {slug} for slug, name in self.active.items()}
+
+    def test_tour_requires_two_other_dates(self):
+        page = """<article class="card-item"><h3 class="title">Tour: Test Band + Other</h3>
+        <ul class="infos_concert"><li>1er février 2027</li></ul>
+        <a class="stretched-link" href="/concert/tour/"></a></article>"""
+        shows = [{"date": "2027-01-30", "country": "UK", "bands": ["a", "b"]},
+                 {"date": "2027-02-02", "country": "France", "bands": ["a"]}]
+        with patch.object(gigs, "regional_feed", return_value=page):
+            gigs.tour_gaps(shows, self.active, self.names, self.today, "OM")
+        self.assertEqual(shows[2]["bands"], ["a"])
+        self.assertEqual(shows[2]["date"], "2027-02-01")
+
+    def test_eastway_uses_day_bill(self):
+        listing = '<a href="/london/events/test-band-eastway-baths-2027-02-10"></a>'
+        detail = """<script type="application/ld+json">{"@type":"MusicEvent","startDate":"2027-02-10",
+        "eventStatus":"https://schema.org/EventScheduled","location":{"name":"Eastway Baths"}}</script>
+        <p>FEAT. Test Band, Other + SPECIAL GUEST</p>"""
+        shows = []
+        with patch.object(gigs, "regional_feed", side_effect=[listing, detail]):
+            gigs.eastway_baths(shows, self.active, self.names, self.today)
+        self.assertEqual(shows[0]["bands"], ["a", "b"])
+
+    def test_vega_event_date_and_origin(self):
+        listing = '<div><a class="panel__link" href="https://www.mynewsdesk.com/dk/vega/pressreleases/foo">Metal</a></div>'
+        detail = '<a href="https://vega.dk/event/fest-2027-02-03">Tickets</a> kan du opleve: Test Band, og Other. Screamo'
+        shows = []
+        with patch.object(gigs, "regional_feed", side_effect=[listing, detail]):
+            gigs.vega_news(shows, self.names, {"b"}, self.today)
+        self.assertEqual(shows[0]["date"], "2027-02-03")
+        self.assertEqual(shows[0]["bands"], ["b"])
+
+
+class JapaneseLineups(unittest.TestCase):
+    def test_moonstep_full_lineup_in_description(self):
+        event = {"start_date": "2027-01-10 15:00:00", "status": "publish",
+                 "description": "Headline / Other<br>Support Act<br>Jazz Trio",
+                 "url": "https://nakano-dynamite.com/moonstep/event/show"}
+        shows = []
+        feed = {"events": [event, dict(event, status="draft", start_date="2027-01-11")]}
+        with patch.object(gigs, "regional_feed", return_value=json.dumps(feed)):
+            gigs.moonstep(shows, {"support act": {"support"}, "other": {"a", "b"}},
+                          {"a", "support"}, date(2027, 1, 1))
+        self.assertEqual([(s["date"], s["bands"]) for s in shows], [("2027-01-10", ["support"])])
+
+    def test_osaka_festival_uses_detail_year(self):
+        page = """<div class="eo-events"><div class="container-fluid">
+          <h4><a href="https://livepangea.com/live/test">Spring Fest</a></h4>
+          <div class="event_multi-venue">Band / Example Band</div></div></div>"""
+        for year in ("2026", "2027"):
+            detail = f'<span class="live_mom">{year}/02/</span><span class="live_day">28</span>'
+            shows = []
+            with patch.object(gigs, "regional_feed", side_effect=[page, detail]):
+                gigs.osaka_pangea(shows, {"example band": {"example"}}, {"example"}, date(2027, 1, 1))
+            self.assertEqual(len(shows), int(year == "2027"))
+        self.assertEqual(shows[0]["venue"], "Spring Fest")

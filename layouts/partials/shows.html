@@ -1,0 +1,62 @@
+<div class="show-heading">
+  <h1 tabindex="-1">upcoming shows near</h1>
+  <a href="{{ "about/" | relURL }}#upcoming-shows">about shows</a>
+</div>
+<div class="show-location">
+  <div class="show-picker">
+    <input type="search" id="show-query" aria-label="city or country" placeholder="city or country" autocomplete="off" spellcheck="false">
+    <button class="show-clear" type="button" aria-label="clear location">×</button>
+    <ul class="show-options" hidden></ul>
+  </div>
+  <button class="reset show-geo" data-places="{{ (resources.Get "show-places.json" | fingerprint).RelPermalink }}" type="button" aria-label="use my location">◎<span> use my location</span></button>
+</div>
+<div class="show-radius pills" role="group" aria-label="distance" hidden>
+  <span class="filters-label">within</span>
+  {{ range slice 10 25 50 100 250 500 }}
+    <button class="pill" type="button" data-radius="{{ . }}">{{ . }} km</button>
+  {{ end }}
+</div>
+<p class="show-empty" hidden></p>
+{{ range hugo.Data.gig }}
+  {{ $date := time.AsTime .date }}
+  <article class="show"{{ if lt (default .date .end_date) (now.Format "2006-01-02") }} hidden{{ end }} data-date="{{ .date }}"{{ with .end_date }} data-end-date="{{ . }}"{{ end }} data-city="{{ .city }}" data-country="{{ .country }}" data-lat="{{ .lat }}" data-lon="{{ .lon }}">
+    <h2>{{ time.Format "Jan 2006" $date }}</h2>
+    <header>
+      {{ if .end_date }}
+        {{ $end := time.AsTime .end_date }}
+        <time datetime="{{ .date }}">{{ time.Format "Mon" $date }}-{{ time.Format "Mon" $end }}<b class="show-range">{{ time.Format "2" $date }}-{{ time.Format "2" $end }}</b>{{ time.Format "Jan" $date }}{{ if ne $date.Month $end.Month }}-{{ time.Format "Jan" $end }}{{ end }}</time>
+      {{ else }}
+        <time datetime="{{ .date }}">{{ time.Format "Mon" $date }}<b>{{ time.Format "2" $date }}</b>{{ time.Format "Jan" $date }}</time>
+      {{ end }}
+      <div>
+        <strong>{{ if and .festival (ne .festival .venue) }}{{ .festival }} · {{ end }}{{ .venue }}</strong> · {{ .city }}{{ if ne .country "US" }}, {{ .country }}{{ end }}
+        <div class="show-links">
+          {{ range .src }}<a href="{{ .url }}" target="_blank" rel="noopener" class="{{ .k }}">{{ lower .label }} ↗</a>{{ end }}
+        </div>
+      </div>
+    </header>
+    <div class="show-lineup">
+      {{ with .flyer }}
+        <button type="button" class="show-flyer" aria-label="enlarge flyer">
+          <img src="{{ . }}" alt="show flyer" loading="lazy">
+        </button>
+      {{ end }}
+      {{ range .bands }}
+        {{ $band := site.GetPage (printf "/bands/%s" .) }}
+        {{ if not $band }}{{ errorf "Unknown band in shows: %s" . }}{{ end }}
+        <div class="show-band">
+          {{ partial "band-item.html" (dict "page" $band "first" false) }}
+          {{ range $band.Params.releases }}
+            {{ with .listen }}
+              {{ if and .url .embed (in (slice "bandcamp" "youtube" "archive") (lower .platform)) }}
+                <button class="play-btn" type="button" data-play-band="{{ $band.Params.slug }}" aria-label="play {{ $band.Title }}">▶ play</button>
+                {{ break }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+  </article>
+{{ end }}
+<dialog class="show-zoom" aria-label="show flyer"><button type="button" aria-label="close flyer"><img alt="show flyer"></button></dialog>

@@ -83,3 +83,11 @@
   <p class="empty">no bands published yet.</p>
   {{- end }}
 </main>
+{{- $direct := eq .Layout "shows" -}}
+{{- with site.GetPage "shows" }}
+  {{- $content := partialCached "shows.html" . -}}
+  <main id="shows" data-url="{{ .RelPermalink }}" data-title="{{ site.Params.tabTitle }}: {{ .Title }}"
+    {{- if not $direct }} data-content="{{ (resources.FromString "shows-content.html" (string $content) | fingerprint).RelPermalink }}"{{ end }}>
+    {{ if $direct }}{{ $content }}{{ else }}<p role="status">loading…</p>{{ end }}
+  </main>
+{{- end }}
