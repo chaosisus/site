@@ -30,6 +30,9 @@ jobs:
           test -s public/index.html
           test -s public/help-needed/index.html
           test -s public/help-content.*.html
+          if [ -f public/shows/index.html ]; then
+            cp data/gig.json public/gigs.json
+          fi
       - name: Deploy
         uses: https://codeberg.org/git-pages/action@v2
         with:

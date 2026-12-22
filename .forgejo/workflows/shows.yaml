@@ -1,0 +1,79 @@
+name: Check upcoming shows
+enable-email-notifications: true
+on:
+  schedule:
+    - cron: '17 6 */2 * *'
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: codeberg-small-lazy
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /data/bands/
+            /data/gig.json
+            /assets/show-places.json
+            /scripts/
+          sparse-checkout-cone-mode: false
+      - name: Restore source cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/gig-check
+          key: gig-check-${{ forgejo.run_id }}
+          restore-keys: gig-check-
+      - name: Load missing calendar inputs from the published site
+        run: |
+          set -eu
+          if [ ! -s data/gig.json ]; then
+            curl -fsSL --retry 2 https://chaosis.us/gigs.json -o data/gig.json
+          fi
+          if [ ! -s assets/show-places.json ]; then
+            mkdir -p assets
+            curl -fsSL --retry 2 https://chaosis.us/shows/ -o "$RUNNER_TEMP/shows.html"
+            places=$(grep -oE 'show-places\.[a-f0-9]{64}\.json' "$RUNNER_TEMP/shows.html" | head -1)
+            test -n "$places"
+            curl -fsSL --retry 2 "https://chaosis.us/$places" -o assets/show-places.json
+            echo "$(echo "$places" | cut -d. -f2)  assets/show-places.json" | sha256sum -c -
+          fi
+          cp data/gig.json "$RUNNER_TEMP/before.json"
+      - name: Check gig calendars
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends python3-venv tesseract-ocr
+          export OMP_THREAD_LIMIT=1
+          python3 -m venv "$RUNNER_TEMP/shows"
+          "$RUNNER_TEMP/shows/bin/python" -m pip install --only-binary=:all: PyYAML==6.0.3 beautifulsoup4==4.14.3 Pillow==12.2.0
+          "$RUNNER_TEMP/shows/bin/python" scripts/check_shows.py
+      - name: Save changed gig calendar
+        if: ${{ success() && vars.SAVE_GIGS == 'true' && forgejo.ref == 'refs/heads/main' }}
+        env:
+          TOKEN: ${{ forgejo.token }}
+        run: |
+          if cmp -s "$RUNNER_TEMP/before.json" data/gig.json; then exit 0; fi
+          python3 - data/gig.json <<'PY'
+          import base64, json, os, subprocess, sys
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          data = Path(sys.argv[1]).read_bytes()
+          if not json.loads(data):
+              raise SystemExit("Refusing to save an empty calendar")
+          # Create only when absent. Forgejo rejects a stale file SHA on update.
+          sha = subprocess.check_output(["git", "ls-tree", "HEAD", "--", sys.argv[1]], text=True).split()
+          body = {
+              "branch": "main",
+              "message": "Refresh gig calendar",
+              "content": base64.b64encode(data).decode(),
+          }
+          if sha:
+              body["sha"] = sha[2]
+          req = Request("https://codeberg.org/api/v1/repos/chaosis/site/contents/data/gig.json",
+                        method="PUT" if sha else "POST", data=json.dumps(body).encode(),
+                        headers={"Authorization": "token " + os.environ["TOKEN"],
+                                 "Content-Type": "application/json"})
+          with urlopen(req, timeout=30) as response:
+              print("Saved gig calendar", response.status)
+          PY
