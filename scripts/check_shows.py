@@ -1103,38 +1103,37 @@ def tiget(shows, active, names, domestic, today):
 
 
 def concerts_punk(shows, active, names, domestic, today):
-    raw = regional_feed("https://www.concertspunk.fr/?format=ical&country=fr").decode()
-    events = re.findall(r"BEGIN:VEVENT\n(.*?)\nEND:VEVENT", re.sub(r"\r?\n[ \t]", "", raw).replace("\r", ""), re.S)
-    if not events:
-        raise ValueError("Missing iCalendar events")
-    for block in events:
-        fields = {}
-        for line in block.splitlines():
-            key, _, value = line.partition(":")
-            fields[key.split(";")[0]] = value.replace(r"\,", ",")
-        if fields.get("STATUS") == "CANCELLED" or not fields.get("GEO"):
+    base = "https://www.concertspunk.fr"
+    events = json.loads(regional_feed(base + "/api/map_locations.php?country=fr"))
+    if not isinstance(events, list) or not events:
+        raise ValueError("Missing ConcertsPunk map listings")
+    # The map supplies the venue in the title. Only open matching bills for city and status.
+    for lat, lon, title, path, *_ in events:
+        match = re.fullmatch(r"/(\d{4}-\d\d-\d\d)-[^/]+", path)
+        if not match or not in_window(match[1], today):
             continue
-        stamp = datetime.fromisoformat(fields["DTSTART"])
-        if stamp.tzinfo:
-            stamp = stamp.astimezone(ZoneInfo("Europe/Paris"))
-        day = stamp.date().isoformat()
-        parts = re.split(r"\s+(?:@|at)\s+", fields.get("SUMMARY", ""), maxsplit=1)
-        if len(parts) != 2 or not in_window(day, today):
+        parts = re.split(r"\s+(?:@|at)\s+", title, maxsplit=1)
+        if len(parts) != 2:
             continue
-        title, venue = parts
-        bands = lineup(title, names) & active.keys()
-        if not bands or not (any(len(active[b]) >= 7 for b in bands & domestic) or GENRE.search(fields.get("DESCRIPTION", "")) or len(bands) >= 2):
+        bands = lineup(parts[0], names) & active.keys()
+        if not bands or not (41 <= lat <= 52 and -6 <= lon <= 10):
             continue
-        url = fields.get("URL", "")
-        if not url.startswith("https://www.concertspunk.fr/"):
-            continue
-        lat, lon = map(float, fields["GEO"].split(";"))
-        if not 41 <= lat <= 52 or not -6 <= lon <= 10:
-            continue
-        city = fields["LOCATION"].removeprefix(venue + ", ").strip()
-        place = (city, "France", lat, lon)
-        record(shows, day, place, venue, bands, "ConcertsPunk", url)
-    LOG.info("ConcertsPunk: %d calendar entries", len(events))
+        url = base + path
+        for event in structured(regional_page(url)):
+            if event.get("@type") != "MusicEvent" or not event.get("eventStatus", "").endswith("EventScheduled"):
+                continue
+            if event.get("startDate", "")[:10] != match[1] or normalize(event.get("name", "")) != normalize(title):
+                continue
+            address = event.get("location", {}).get("address", {})
+            city = address.get("addressLocality")
+            if not city or address.get("addressCountry") not in ("FR", "France"):
+                continue
+            if not (any(len(active[b]) >= 7 for b in bands & domestic)
+                    or GENRE.search(event.get("description", "")) or len(bands) >= 2):
+                continue
+            record(shows, match[1], (city, "France", lat, lon), parts[1], bands, "ConcertsPunk", url)
+            break
+    LOG.info("ConcertsPunk: %d map entries", len(events))
 
 
 def giggly(shows, active, names, domestic, today):
