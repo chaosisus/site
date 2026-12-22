@@ -1,6 +1,11 @@
 name: Check upcoming shows
 enable-email-notifications: true
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/check_shows.py'
+      - '.forgejo/workflows/shows.yaml'
   schedule:
     - cron: '17 6 */2 * *'
   workflow_dispatch:
@@ -48,11 +53,11 @@ jobs:
           "$RUNNER_TEMP/shows/bin/python" -m pip install --only-binary=:all: PyYAML==6.0.3 beautifulsoup4==4.14.3 Pillow==12.2.0
           "$RUNNER_TEMP/shows/bin/python" scripts/check_shows.py
       - name: Save changed gig calendar
-        if: ${{ success() && vars.SAVE_GIGS == 'true' && forgejo.ref == 'refs/heads/main' }}
+        if: ${{ success() && forgejo.ref == 'refs/heads/main' }}
         env:
           TOKEN: ${{ forgejo.token }}
         run: |
-          if cmp -s "$RUNNER_TEMP/before.json" data/gig.json; then exit 0; fi
+          if git cat-file -e HEAD:data/gig.json 2>/dev/null && cmp -s "$RUNNER_TEMP/before.json" data/gig.json; then exit 0; fi
           python3 - data/gig.json <<'PY'
           import base64, json, os, subprocess, sys
           from pathlib import Path
@@ -77,3 +82,19 @@ jobs:
           with urlopen(req, timeout=30) as response:
               print("Saved gig calendar", response.status)
           PY
+
+      - name: Verify the published calendar
+        if: ${{ success() && forgejo.ref == 'refs/heads/main' }}
+        run: |
+          set -eu
+          for attempt in $(seq 1 24); do
+            if curl -fsS --max-time 15 -D "$RUNNER_TEMP/headers" https://chaosis.us/gigs.json -o "$RUNNER_TEMP/live.json" &&
+               grep -qi '^x-calendar-source: codeberg' "$RUNNER_TEMP/headers" &&
+               cmp -s data/gig.json "$RUNNER_TEMP/live.json"; then
+              echo "Live calendar matches the Codeberg result"
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "Calendar didn't reach chaosis.us" >&2
+          exit 1
