@@ -43,6 +43,7 @@ class Catalogue:
         self.known = defaultdict(set)
         self.status = {}
         self.titles = defaultdict(set)
+        self.awaiting_stream = defaultdict(set)
         self.splits = defaultdict(set)
         for band in bands:
             slug = band['slug']
@@ -57,6 +58,8 @@ class Catalogue:
                 for partner in release.get('with') or []:
                     self.splits[slug].add((key(partner), str(release.get('year'))))
                 listen = release.get('listen') or {}
+                if not listen and release.get('source') and release.get('type') in ('ep', 'lp'):
+                    self.awaiting_stream[slug].add(canonical(release['source']))
                 embed = listen.get('embed') or {}
                 if embed.get('type') == 'bandcamp' and embed.get('album'):
                     self.known[slug].add(str(embed['album']))
@@ -76,7 +79,8 @@ class Catalogue:
             if len(parts) > 1:
                 matches = owners.union(*(self.by_name.get(key(p), set()) for p in parts))
         url = canonical(row['itemUrl'])
-        missing = [s for s in sorted(matches) if not self.known[s].intersection({url, str(row['itemId'])})]
+        missing = [s for s in sorted(matches) if not self.known[s].intersection({url, str(row['itemId'])})
+                   or (url in self.awaiting_stream[s] and row.get('isAlbumPreorder') is False)]
         # Split partners often publish separate editions with different album IDs.
         represented = matches.difference(missing)
         if represented:
@@ -86,7 +90,8 @@ class Catalogue:
                 for part in re.split(r'\s+(?:and|x|&|vs\.?)\s+|\s*[/+]+\s*', artist, flags=re.I))]
         if not missing:
             return None
-        return dict(artist=artist, title=row['title'], url='https://' + url,
+        return dict(album_id=row['itemId'], track_count=row.get('trackCount'),
+                    artist=artist, title=row['title'], url='https://' + url,
                     date=row['releaseDate'][:10], preorder=row.get('isAlbumPreorder'),
                     bands=missing, active=any(self.status[s] == 'active' for s in missing),
                     same_title=[s for s in missing if key(row['title']) in self.titles[s]],
