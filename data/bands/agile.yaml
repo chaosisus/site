@@ -16,13 +16,13 @@ geo:
   lon: -82.6793
 formed: 2023
 formed_basis: source
-ended: null
-status: active
-status_basis: last_release
-status_note: 'latest record: Split (2025)'
+ended: 2024
+status: inactive
+status_basis: source
+status_note: null
 periods:
 - - 2023
-  - null
+  - 2024
 description: Agile were a screamo band from Florida, active from 2023 to 2024.
 description_source:
   label: Last.fm

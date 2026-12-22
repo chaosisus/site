@@ -14,16 +14,20 @@ region: null
 geo:
   lat: -33.4569
   lon: -70.6483
-formed: 2005
+formed: 2004
 formed_basis: source
 ended: null
 status: active
 status_basis: source
-periods: null
-description: Screamo/punk band from Santiago, Chile. Formed in 2005 and disbanded in 2009.
+periods:
+- - 2004
+  - 2010
+- - 2022
+  - null
+description: Screamo and emoviolence band from Santiago, Chile. They formed in 2004, stopped playing in 2010, and returned in 2022.
 description_source:
-  label: Discogs
-  url: https://www.discogs.com/artist/4698753-Niño-Symbol-Ohhh!
+  label: Bandcamp
+  url: https://ninosymbolohhh.bandcamp.com/album/espacios-vac-os
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ad2f8bebe8e34f20a31258ace2960e5d.jpg
   width: 1600

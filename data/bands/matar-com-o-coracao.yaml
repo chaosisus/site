@@ -1,0 +1,86 @@
+name: matar com o coração
+slug: matar-com-o-coracao
+aka: []
+genres:
+- screamo
+tags: []
+country: Brazil
+country_code: BR
+city: null
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: A project by Fernando Nandolfo and Ana Ferrilho, whose first known release is the five-track EP 1343.
+description_source:
+  label: YouTube Music
+  url: https://www.youtube.com/playlist?list=OLAK5uy_kitLVBkmzUNCl6dGGCu5woFsGqYi4OjPk
+photo: null
+links:
+- label: Spotify
+  url: https://open.spotify.com/artist/47TE02V8MOr8ayMFQe404n
+releases:
+- title: '1343'
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/D2X4vtFNb-Y/maxresdefault.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kitLVBkmzUNCl6dGGCu5woFsGqYi4OjPk
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kitLVBkmzUNCl6dGGCu5woFsGqYi4OjPk
+    tracks:
+    - title: esses são os votos de toda uma vida
+      seconds: 161
+    - title: mate com o coração
+      seconds: 256
+    - title: permanecer
+      seconds: 134
+    - title: por pedras e fogo (II e seguindo)
+      seconds: 134
+    - title: com todo o carinho que ainda não te dei
+      seconds: 80
+  source: https://www.youtube.com/playlist?list=OLAK5uy_kitLVBkmzUNCl6dGGCu5woFsGqYi4OjPk
+live: []
+members:
+- name: Fernando Nandolfo
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Desvio
+    slug: desvio
+  - name: Odiär
+    slug: null
+- name: Ana Ferrilho
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Retalhos
+    slug: retalhos
+connected:
+- name: Desvio
+  slug: desvio
+  via:
+  - Fernando Nandolfo
+- name: Retalhos
+  slug: retalhos
+  via:
+  - Ana Ferrilho
+sources: []

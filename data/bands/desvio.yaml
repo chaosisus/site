@@ -156,7 +156,9 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: matar com o coração
+    slug: matar-com-o-coracao
 - name: Vitor Toledo
   id: null
   status: current
@@ -172,7 +174,11 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: matar com o coração
+  slug: matar-com-o-coracao
+  via:
+  - Fernando Nandolfo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Desvio

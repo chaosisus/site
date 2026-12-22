@@ -44,16 +44,28 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://starsfadingoutquietly.bandcamp.com/album/fall-split
-    platform: bandcamp
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kaykJDxcL0Qw92N8zTC5W1LZroNZz1PCs
+    platform: youtube
     embed:
-      type: bandcamp
-      album: 1485588612
-      track: 786520148
+      type: youtube
+      playlist: OLAK5uy_kaykJDxcL0Qw92N8zTC5W1LZroNZz1PCs
+    tracks:
+    - title: Inward Heal - Debts
+      seconds: 96
+    - title: Inward Heal - The Feeling's Mutual
+      seconds: 139
+    - title: starsfadingoutquietly - lullaby
+      seconds: 152
+    - title: starsfadingoutquietly - a mourning without the sun
+      seconds: 169
+    - title: MIDDLING - This is the Coldest Summer for the Rest of Our Lives
+      seconds: 124
+    - title: MIDDLING - Tony Hawk Gave Me Occipital Neuralgia
+      seconds: 146
   source: https://starsfadingoutquietly.bandcamp.com/album/fall-split
   with_links:
   - name: Inward Heal
-    slug: null
+    slug: inward-heal
   - name: MIDDLING
     slug: middling
 - title: Pachuco

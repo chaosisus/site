@@ -17,13 +17,13 @@ geo:
 formed: 2005
 formed_basis: source
 ended: null
-status: active
+status: inactive
 status_basis: source
 periods:
 - - 2005
   - 2008
 - - 2012
-  - null
+  - 2012
 description: 3 Segundos Antes da Queda was a screamo band from Brasília.
 description_source:
   label: Last.fm
@@ -145,3 +145,4 @@ sources:
   url: https://www.last.fm/music/3+Segundos+Antes+da+Queda
 - label: Discogs
   url: https://www.discogs.com/artist/12988044-3-Segundos-Antes-Da-Queda
+status_note: null

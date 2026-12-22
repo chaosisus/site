@@ -143,29 +143,50 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Nsixhundred
+    slug: nsixhundred
+  - name: Haunted Samurai Files
+    slug: null
 - name: Joe
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Nsixhundred
+    slug: nsixhundred
 - name: John
   id: null
   status: current
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Nsixhundred
+    slug: nsixhundred
+  - name: aplacewe'vealwaysbeen
+    slug: null
 - name: Clover
   id: null
   status: current
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: Jimmy H. Doolittle
+    slug: null
+  - name: illbeyourtourniquet
+    slug: null
+connected:
+- name: nsixhundred
+  slug: nsixhundred
+  via:
+  - Gio
+  - Joe
+  - John
+  - Sergio aka Gio
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/bb0ed991-3de6-4e95-a15e-bb642812078f

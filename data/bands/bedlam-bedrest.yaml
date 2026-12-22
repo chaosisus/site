@@ -14,11 +14,13 @@ geo:
   lon: -118.2437
 formed: 2024
 formed_basis: source
-ended: null
-status: active
-status_basis: last_release
-status_note: 'latest record: To My Dearest Friend. (2025)'
-periods: null
+ended: 2025
+status: inactive
+status_basis: source
+status_note: null
+periods:
+- - 2024
+  - 2025
 description: bedlam bedrest was a Southern California screamo band.
 description_source:
   label: Bandcamp

@@ -25,11 +25,11 @@ description_source:
   label: MusicBrainz
   url: https://musicbrainz.org/artist/f47a42bc-8519-4344-a174-9acf415b7464
 photo:
-  url: https://i.ytimg.com/vi/LakEZ3pCGpo/maxresdefault.jpg
-  width: 1280
-  height: 720
-  page: https://www.youtube.com/watch?v=LakEZ3pCGpo
-  credit: YouTube
+  url: https://lastfm.freetls.fastly.net/i/u/770x0/35237e6f061eddabc80a6834f49875a9.jpg
+  width: 770
+  height: 538
+  page: https://www.last.fm/music/Silk/+images/35237e6f061eddabc80a6834f49875a9
+  credit: Last.fm
   license: null
   reviewed: true
 links:
@@ -146,18 +146,41 @@ live:
     type: youtube
     video: 7_TprR862k0
 members:
-- name: Pat
+- name: Pat Galati
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
-  also: []
-- name: Nick
+  also:
+  - name: Grabba
+    slug: null
+- name: Nick Pimpagorn
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
-  also: []
+  also:
+  - name: Grabba
+    slug: null
+  - name: Holdthisletterclose
+    slug: null
+  - name: W.E.B.B.
+    slug: null
+- name: Leo Mourelatos
+  id: null
+  status: unknown
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Grabba
+    slug: null
+  - name: Holdthisletterclose
+    slug: null
+  - name: Ted Williams
+    slug: null
 connected: []
 sources:
 - label: MusicBrainz

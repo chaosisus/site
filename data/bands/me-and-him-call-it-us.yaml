@@ -19,10 +19,12 @@ geo:
   lon: -83.9007
 formed: 2003
 formed_basis: source
-ended: null
-status: active
+ended: 2007
+status: inactive
 status_basis: source
-periods: null
+periods:
+- - 2003
+  - 2007
 description: Me and Him Call It Us was a mathcore band from Atlanta, GA. They were the first band from outside California to work with Guevara Ent.
 description_source:
   label: Last.fm
@@ -256,3 +258,4 @@ sources:
   url: https://www.discogs.com/artist/1134330-Me-And-Him-Call-It-Us
 - label: Bandcamp
   url: https://mahciu.bandcamp.com
+status_note: null

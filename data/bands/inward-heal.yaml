@@ -1,0 +1,175 @@
+name: Inward Heal
+slug: inward-heal
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Bloomington
+region: Indiana
+geo: null
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Bloomington, Indiana Screamo
+description_source:
+  label: Bandcamp
+  url: https://inwardheal.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a51eb794a0e79545f56abb6d2c6c96f7.jpg
+  width: 867
+  height: 674
+  page: https://www.last.fm/music/Inward+Heal/+images/a51eb794a0e79545f56abb6d2c6c96f7
+  credit: Last.fm user doyoufeelathome
+  uploaded_at: '2025-11-08'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://inwardheal.bandcamp.com
+releases:
+- title: Conversations
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0581889822_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://inwardheal.bandcamp.com/album/conversations
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1180654093
+  source: https://inwardheal.bandcamp.com/album/conversations
+- title: Fall Split
+  type: split
+  year: 2025
+  with:
+  - starsfadingoutquietly
+  - MIDDLING
+  cover:
+    url: https://f4.bcbits.com/img/a0127918020_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kaykJDxcL0Qw92N8zTC5W1LZroNZz1PCs
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kaykJDxcL0Qw92N8zTC5W1LZroNZz1PCs
+    tracks:
+    - title: Inward Heal - Debts
+      seconds: 96
+    - title: Inward Heal - The Feeling's Mutual
+      seconds: 139
+    - title: starsfadingoutquietly - lullaby
+      seconds: 152
+    - title: starsfadingoutquietly - a mourning without the sun
+      seconds: 169
+    - title: MIDDLING - This is the Coldest Summer for the Rest of Our Lives
+      seconds: 124
+    - title: MIDDLING - Tony Hawk Gave Me Occipital Neuralgia
+      seconds: 146
+  source: https://inwardheal.bandcamp.com/album/fall-split
+  with_links:
+  - name: starsfadingoutquietly
+    slug: starsfadingoutquietly
+  - name: MIDDLING
+    slug: middling
+- title: SPLAT!
+  type: ep
+  year: 2026
+  source: https://inwardheal.bandcamp.com/album/splat
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a4239887005_0.jpg
+  listen:
+    url: https://inwardheal.bandcamp.com/album/splat
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2283371608
+  with: []
+live:
+- title: inward heal live @ rotspot 12.13.24
+  url: https://www.youtube.com/watch?v=zZ3A8wUq2Jo
+  channel: kameratomyeye
+  kind: full_set
+  year: 2024
+  seconds: 986
+  views: 248
+  embed:
+    type: youtube
+    video: zZ3A8wUq2Jo
+- title: inward heal -( july 4th 2025 )- bellas bunker
+  url: https://www.youtube.com/watch?v=uhR3zPA0Jow
+  channel: Naomi productions
+  kind: full_set
+  year: 2025
+  seconds: 875
+  views: 69
+  embed:
+    type: youtube
+    video: uhR3zPA0Jow
+- title: Inward Heal - Live at Roboto - Pittsburgh, PA - 7-9-2025 (FULL SHOW)
+  url: https://www.youtube.com/watch?v=3eaO7H6ROAU
+  channel: Plankfan
+  kind: full_set
+  year: 2025
+  seconds: 1205
+  views: 53
+  embed:
+    type: youtube
+    video: 3eaO7H6ROAU
+- title: forget/conversations - inward heal live @ the Polebarn DIY 6/23/25
+  url: https://www.youtube.com/watch?v=d69xaA_espM
+  channel: Inward Heal Band
+  kind: live_song
+  year: 2025
+  seconds: 255
+  views: 71
+  embed:
+    type: youtube
+    video: d69xaA_espM
+- title: intro - inward heal live @ the Polebarn DIY 6/23/25
+  url: https://www.youtube.com/watch?v=zdhE7lJ-Vfs
+  channel: Inward Heal Band
+  kind: live_song
+  year: 2025
+  seconds: 102
+  views: 39
+  embed:
+    type: youtube
+    video: zdhE7lJ-Vfs
+members:
+- name: Zach Gutzwiller
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jimmy Neely
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Connor Barcus
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/16433719-Inward-Heal
+- label: Bandcamp
+  url: https://inwardheal.bandcamp.com

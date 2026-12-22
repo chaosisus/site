@@ -1,0 +1,132 @@
+name: Make Me
+slug: make-me
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: New Brunswick
+region: New Jersey
+geo: null
+formed: 2004
+formed_basis: source
+ended: 2006
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2006
+description: Screamo band from New Brunswick, New Jersey, active from 2004 to 2006. Their songs mixed clean, melodic guitars with screamed vocals.
+description_source:
+  label: Sophie's Floorboard
+  url: https://sophiesfloorboard.blogspot.com/2018/08/make-me.html
+photo:
+  url: https://i.discogs.com/zA3WodyuIerNKXwgpzTSBf7CjrDmVEiXPp30J-rq6n0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2OTY3/ODUtMTUxNTM4Mjk0/Ni0yNTQzLmpwZWc.jpeg
+  width: 300
+  height: 300
+  page: https://www.discogs.com/artist/2696785-Make-Me
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://makemenj.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3520449702_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=THBKD2Fms0c
+    platform: youtube
+    embed:
+      type: youtube
+      video: THBKD2Fms0c
+  source: https://makemenj.bandcamp.com/album/2004-demo
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Black JuJu
+  cover:
+    url: https://f4.bcbits.com/img/a1774700296_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=IgIbN4gnw8A
+    platform: youtube
+    embed:
+      type: youtube
+      video: IgIbN4gnw8A
+    tracks:
+    - title: Make Me - Snail Trails
+      start: 0
+      side: A
+    - title: Make Me - Do You Ever Wish You Could Breathe Underwater?
+      start: 260
+      side: A
+    - title: Black JuJu - Western Glory
+      start: 484
+      side: B
+    - title: Black JuJu - This Is a Witch Hunt
+      start: 823
+      side: B
+    - title: Black JuJu - Desperado
+      start: 1090
+      side: B
+  source: https://makemenj.bandcamp.com/album/2005-split-with-black-juju
+  with_links:
+  - name: Black JuJu
+    slug: null
+live: []
+members:
+- name: Daniel Sgrizzi
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Greg Mitchels
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Eric Rodriguez
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Christopher Nagel
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Evan O'Neill
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/74d7341c-eb13-4d1e-a0b6-dd71b30f9693
+- label: Discogs
+  url: https://www.discogs.com/artist/2696785-Make-Me
+- label: Bandcamp
+  url: https://makemenj.bandcamp.com

@@ -21,11 +21,17 @@ formed_basis: source
 ended: null
 status: active
 status_basis: source
-periods: null
-description: The Spirit of Versailles was a screamo / hardcore band out of Sioux Falls, South Dakota that existed from July 1998 - October 2000.
+periods:
+- - 1998
+  - 2000
+- - 2005
+  - 2005
+- - 2025
+  - null
+description: Screamo and hardcore band from Sioux Falls, South Dakota. They returned to the stage in 2025 and continued playing reunion shows in 2026.
 description_source:
-  label: Last.fm
-  url: https://www.last.fm/music/The+Spirit+of+Versailles/+wiki
+  label: MVD Entertainment
+  url: https://www.mvdb2b.com/s/TheSpiritOfVersaillesLiveInSiouxFallsLimitedEditionClearVinylIndieExclusive/INIT-118
 photo:
   url: https://i.discogs.com/s1gbPbaK2DzAKDOU45Y1meUdyId18xJYJwqhh7ZoXAc/rs:fit/g:sm/q:90/h:600/w:525/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2MzYz/MjMtMTQ5NTEyOTU0/My01MTI1LmpwZWc.jpeg
   width: 525

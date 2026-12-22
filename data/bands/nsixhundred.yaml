@@ -176,7 +176,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: departmefrombearisland
+    slug: departmefrombearisland
 - name: Jonah
   id: null
   status: current
@@ -197,14 +199,18 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: departmefrombearisland
+    slug: departmefrombearisland
 - name: Joe
   id: null
   status: current
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: departmefrombearisland
+    slug: departmefrombearisland
 - name: Angel
   id: null
   status: current
@@ -212,7 +218,14 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: departmefrombearisland
+  slug: departmefrombearisland
+  via:
+  - Gio
+  - Joe
+  - John
+  - Sergio aka Gio
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3ba192fd-92b2-4c6b-be10-ee020cccbb69

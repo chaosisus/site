@@ -72,7 +72,11 @@ releases:
   with_links: []
 live: []
 members: []
-connected: []
+connected:
+- name: matar com o coração
+  slug: matar-com-o-coracao
+  via:
+  - Ana Ferrilho
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Retalhos

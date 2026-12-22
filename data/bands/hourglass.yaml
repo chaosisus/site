@@ -15,12 +15,16 @@ formed: 1995
 formed_basis: first_release
 ended: null
 status: active
-status_basis: last_release
-periods: null
-description: Hourglass were a chaotic hardcore band from Buffalo, New York, active in the late 1990s. They later reunited.
+status_basis: source
+periods:
+- - 1995
+  - 1998
+- - 2021
+  - null
+description: Chaotic hardcore band from Buffalo, New York. They played their final show of the original run in 1998 and regrouped in 2021.
 description_source:
-  label: CanadianWasteland Archives
-  url: https://canadianwastelandarchives.blogspot.com/2023/06/hourglass-discography-1995-1997.html
+  label: No Echo
+  url: https://www.noecho.net/features/hourglass-90s-buffalo-hardcore-band
 photo:
   url: https://blogger.googleusercontent.com/img/a/AVvXsEgM6QzBYdFKoDhJPxAQi7x8Xxw_gP1J2id7PQFj3qQfJFlbd-bO-5GD-SlHgoUgooieNQFYE68G_8i-wbe8SybwbdB0MeyfeJIjnplOasgyTq_6BOo6Fxh8yjQxBwlVsZpCmAK3X9v44vBS2URNr4znvpc9gv21oH00vTKIUNZVzJT1Q7njtzP77Lro
   width: 600
@@ -84,3 +88,4 @@ members:
   also: []
 connected: []
 sources: []
+status_note: null
