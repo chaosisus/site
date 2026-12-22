@@ -10,7 +10,7 @@ This repository is a [Hugo](https://gohugo.io/) site. Each band is one YAML file
 - **Player:** Bandcamp and YouTube embeds. The site stores the link and the embed id of each release.
 - **Map:** [Leaflet](https://leafletjs.com/) with Esri dark tiles, loaded from cdnjs when the map view is opened. Places come from GeoNames.
 - **Forms:** the "add a band" and "submit an issue" forms post JSON from the browser to a [FormZero](https://github.com/BohdanPetryshyn/formzero) instance (running on Cloudflare Workers with a D1 database). The endpoint is `formzeroEndpoint` in `hugo.toml`. 
-- **Hosting:** [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/).
+- **Hosting:** [GitHub Pages](https://pages.github.com/).
 
 ## Build
 
@@ -23,7 +23,7 @@ hugo               # writes the site to public/
 
 ## Publishing
 
-Every push to `main` runs `.forgejo/workflows/deploy.yaml`, which builds the site with Hugo and publishes it to Codeberg Pages.
+GitHub Actions builds and publishes the site to GitHub Pages on pushes to `main`. Every other day it also refreshes the gig calendar, saves any changes and publishes the updated build. The manual test runs the fetch and build without publishing.
 
 ## Contribute
 

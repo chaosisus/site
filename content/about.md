@@ -28,7 +28,7 @@ If you disagree with a decision about a submission, you can reach out to us via 
 
 See [help needed](/help-needed/) for missing streams, band details and photos.
 
-To fix a detail of a band, open it and use **submit an issue**. To add a band, use the **add a band** button and fill out the form. You can also open a pull request on the [Codeberg repository](https://codeberg.org/chaosis/site).
+To fix a detail of a band, open it and use **submit an issue**. To add a band, use the **add a band** button and fill out the form. You can also open a pull request on the [GitHub repository](https://github.com/chaosisus/site).
 
 ## internet archive
 
@@ -65,11 +65,13 @@ Thanks to the people behind them for documenting this music and keeping it avail
 
 ## code and hosting
 
-The site is a static site built with [Hugo](https://gohugo.io/) and hosted on [Codeberg Pages](https://codeberg.org/chaosis/site). The add-a-band and issue forms run on [FormZero](https://github.com/BohdanPetryshyn/formzero), hosted on Cloudflare Workers. The code is open source, available on [Codeberg](https://codeberg.org/chaosis/site) under the MIT licence.
+We build the site with [Hugo](https://gohugo.io/) and host it on [GitHub Pages](https://pages.github.com/). The add-a-band and issue forms run on [FormZero](https://github.com/BohdanPetryshyn/formzero), hosted on Cloudflare Workers.
+
+The [website](https://github.com/chaosisus/site) and [Android app](https://github.com/chaosisus/android) are open source. We keep mirrors on Codeberg for the [website](https://codeberg.org/chaosis/site) and [Android app](https://codeberg.org/chaosis/android).
 
 ## licences
 
-The Android app's source code is licensed under [GPL-3.0-only](https://codeberg.org/chaosis/android/src/branch/main/LICENSE).
+The website uses the [MIT licence](https://github.com/chaosisus/site/blob/main/LICENSE). The Android app uses [GPL-3.0-only](https://github.com/chaosisus/android/blob/main/LICENSE).
 
 The list of bands, with their places, years, statuses, releases and links, is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): use it for anything, no credit needed. This does not cover what other people made: descriptions keep the licence of their source, photos and covers belong to the bands, photographers and labels, and the music is the bands' own.
 

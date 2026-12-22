@@ -1,0 +1,155 @@
+name: Build and publish site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Run mode
+        type: choice
+        options: [test, publish, refresh-and-publish]
+        default: test
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      refresh: ${{ steps.plan.outputs.refresh }}
+      publish: ${{ steps.plan.outputs.publish }}
+    steps:
+      - id: plan
+        env:
+          MODE: ${{ inputs.mode }}
+        run: |
+          # Alternate UTC days across month boundaries.
+          if [[ $GITHUB_EVENT_NAME == schedule && $(( $(date -u +%s) / 86400 % 2 )) == 1 ]]; then
+            exit 0
+          fi
+          if [[ $GITHUB_EVENT_NAME == schedule || $MODE == test || $MODE == refresh-and-publish ]]; then
+            echo "refresh=true" >> "$GITHUB_OUTPUT"
+          fi
+          if [[ $GITHUB_REF == refs/heads/main && $MODE != test && $GITHUB_EVENT_NAME != pull_request ]]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: plan
+    if: needs.plan.outputs.refresh == 'true' || github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: needs.plan.outputs.refresh == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Cache calendar sources
+        if: needs.plan.outputs.refresh == 'true'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/gig-check
+          key: gig-check-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: gig-check-
+
+      - name: Refresh gig calendar
+        if: needs.plan.outputs.refresh == 'true'
+        env:
+          OMP_THREAD_LIMIT: '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends tesseract-ocr
+          python -m pip install --only-binary=:all: PyYAML==6.0.3 beautifulsoup4==4.14.3 Pillow==12.2.0
+          python scripts/check_shows.py
+
+      - name: Install Hugo
+        env:
+          HUGO_VERSION: 0.164.0
+        run: |
+          set -o pipefail
+          base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
+          cd "$RUNNER_TEMP"
+          archive="hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
+          curl -fsSL --retry 3 -O "$base/$archive"
+          curl -fsSL --retry 3 -o checksums.txt "$base/hugo_${HUGO_VERSION}_checksums.txt"
+          grep -F " $archive" checksums.txt | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/bin"
+          tar -C "$RUNNER_TEMP/bin" -xf "$archive" hugo
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+
+      - name: Build and verify site
+        run: |
+          jq -e 'type == "array" and length > 0 and all(.[]; (.date | type == "string") and (.bands | type == "array" and length > 0))' data/gig.json
+          hugo --gc
+          cp data/gig.json public/gigs.json
+          cmp data/gig.json public/gigs.json
+          test -s public/index.html
+          test -s public/help-needed/index.html
+          test -s public/help-content.*.html
+
+      - name: Save calendar for commit
+        if: needs.plan.outputs.refresh == 'true' && needs.plan.outputs.publish == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: calendar
+          path: data/gig.json
+          retention-days: 1
+
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        if: needs.plan.outputs.publish == 'true'
+        with:
+          path: public
+
+  save:
+    needs: [plan, build]
+    if: needs.plan.outputs.refresh == 'true' && needs.plan.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: calendar
+          path: data
+      - name: Commit only the verified calendar
+        run: |
+          if git diff --quiet -- data/gig.json; then exit 0; fi
+          git config user.name "chaos admin"
+          git config user.email "hey@chaosis.us"
+          git commit -m "Refresh gig calendar" -- data/gig.json
+          git push origin HEAD:refs/heads/main
+
+  deploy:
+    needs: [plan, build, save]
+    if: >-
+      !cancelled() && needs.plan.outputs.publish == 'true' &&
+      needs.build.result == 'success' &&
+      (needs.save.result == 'success' || needs.plan.outputs.refresh != 'true')
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
