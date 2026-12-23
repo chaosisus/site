@@ -22,7 +22,14 @@ description: Raw Moshcore from Puebla, Mexico
 description_source:
   label: Bandcamp
   url: https://cutewhendead.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/cutewhendead-729dd0488edd5859.jpg
+  width: 1080
+  height: 1180
+  credit: Last.fm
+  license: null
+  page: https://www.last.fm/music/CuteWhenDead/+images/725bbfe5fdb5be738ef2479e1fd99b15
+  reviewed: true
 links:
 - label: bandcamp
   url: https://cutewhendead.bandcamp.com

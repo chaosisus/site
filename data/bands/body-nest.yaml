@@ -22,7 +22,14 @@ description: Body Nest is a screamo/emoviolence band from Toronto, Ontario.
 description_source:
   label: Last.fm
   url: https://www.last.fm/music/Body+Nest/+wiki
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/body-nest-e9665c5c34013811.jpg
+  width: 1200
+  height: 800
+  credit: Maxime Beaulieu
+  license: null
+  page: https://ecoutedonc.ca/2026/09/08/pleurs-dans-la-pluie-soiree-screamo-au-knock-out-avec-mourir-demain-boxcutter-et-body-nest/
+  reviewed: true
 links:
 - label: bandcamp
   url: https://bodynest.bandcamp.com

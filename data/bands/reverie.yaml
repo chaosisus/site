@@ -19,7 +19,14 @@ status_basis: source
 periods: null
 description: Reverie is a screamo and post-hardcore band from Italy.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/reverie-085891d5789c5092.jpg
+  width: 1024
+  height: 768
+  credit: ALLternative
+  license: null
+  page: https://www.allternative.it/everything-repeats-itself-forever-by-reverie/
+  reviewed: true
 links:
 - label: bandcamp
   url: https://reverie2019.bandcamp.com

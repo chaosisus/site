@@ -19,7 +19,14 @@ status_note: 'latest record: Komodo (2023)'
 periods: null
 description: Barbasolente played screamo in Moscow, Russia.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/barbasolente-ed1ed64bece20977.jpg
+  width: 879
+  height: 883
+  credit: Last.fm
+  license: null
+  page: https://www.last.fm/music/Barbasolente/+images/a30a4813bd9bfbf066d98260a3247670
+  reviewed: true
 links:
 - label: bandcamp
   url: https://barbasolente.bandcamp.com

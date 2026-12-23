@@ -20,7 +20,14 @@ status_basis: source
 periods: null
 description: eccco is a screamo and post-hardcore band from Vienna, Austria.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/eccco-2f417f5f30579dbc.jpg
+  width: 1440
+  height: 1080
+  credit: Last.fm
+  license: null
+  page: https://www.last.fm/music/ECCCO/+images/661ac58db85c26752ab3a4d7451d4a55
+  reviewed: true
 links:
 - label: bandcamp
   url: https://e-c-c-c-o.bandcamp.com

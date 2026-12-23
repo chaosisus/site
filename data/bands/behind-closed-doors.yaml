@@ -24,7 +24,14 @@ description: Behind Closed Doors were a hardcore band from Baltimore, Maryland, 
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/1789673-Behind-Closed-Doors
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/behind-closed-doors-57fc3fa71a488512.jpg
+  width: 480
+  height: 360
+  credit: YouTube
+  license: null
+  page: https://www.youtube.com/watch?v=vsBOONO7sqQ
+  reviewed: true
 links:
 - label: bandcamp
   url: https://behindcloseddoors.bandcamp.com
