@@ -248,6 +248,8 @@ members:
     slug: null
   - name: Instil
     slug: null
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Leigh Sabol
   id: discogs:874155
   status: current
@@ -326,6 +328,10 @@ connected:
   - Tom Schlatter
 - name: You and I
   slug: you-and-i
+  via:
+  - Tom Schlatter
+- name: de facto enscripture
+  slug: de-facto-enscripture
   via:
   - Tom Schlatter
 sources:

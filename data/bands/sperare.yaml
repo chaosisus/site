@@ -97,7 +97,8 @@ members:
 - name: Lee
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Rich
@@ -109,13 +110,15 @@ members:
 - name: Ryan
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Ben
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected: []

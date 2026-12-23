@@ -73,7 +73,8 @@ members:
 - name: Andrew Smith
   id: discogs:7758749
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Meth.

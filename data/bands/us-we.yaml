@@ -70,33 +70,27 @@ releases:
   with_links: []
 live: []
 members:
-- name: 專輯發行廠牌 ：二十二唱片
-  id: null
-  status: current
-  roles: []
-  years: null
-  also: []
 - name: Austin
   id: null
   status: current
   roles:
   - drums
-  years: '2017'
+  years: 2017–present
   also: []
 - name: Dan
   id: null
-  status: former
+  status: current
   roles:
   - vocals
   - guitar
-  years: '2008'
+  years: 2008–present
   also: []
 - name: WEi
   id: null
-  status: former
+  status: current
   roles:
   - bass
-  years: '2008'
+  years: 2008–present
   also: []
 connected: []
 sources:

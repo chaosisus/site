@@ -140,7 +140,9 @@ members:
 - name: Adam Kaniper
   id: discogs:4888533
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also:
   - name: DIM INTO DROSS
@@ -170,7 +172,9 @@ members:
 - name: Jill Keats
   id: discogs:6416465
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Inertia.
@@ -180,13 +184,17 @@ members:
 - name: Jack Carino
   id: discogs:8271168
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Kevin Henson
   id: discogs:8938885
   status: current
-  roles: []
+  roles:
+  - vocals
+  - drums
   years: null
   also:
   - name: Kissies

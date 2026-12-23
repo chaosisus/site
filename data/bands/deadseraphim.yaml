@@ -139,25 +139,29 @@ members:
 - name: Danny Baker
   id: discogs:3885360
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Matt Robison
   id: discogs:3885361
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Chris Robertson
   id: discogs:3885362
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Ryan Jorgensen
   id: discogs:3885363
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Spring Break!
@@ -169,7 +173,8 @@ members:
 - name: Brian Thomas
   id: discogs:953937
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: The Arm And Sword Of A Bastard God

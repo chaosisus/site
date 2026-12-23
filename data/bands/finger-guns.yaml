@@ -48,7 +48,30 @@ releases:
       album: 2811169798
   source: https://fingergunspewpew.bandcamp.com/album/we-cant-go-on-like-this
 live: []
-members: []
+members:
+- name: Spencer
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Paddy
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Kendrick
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

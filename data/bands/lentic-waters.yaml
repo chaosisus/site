@@ -196,7 +196,8 @@ members:
 - name: Julius Ménard
   id: discogs:7035593
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Idle Hands
@@ -226,7 +227,16 @@ members:
 - name: Daniel
   id: discogs:13769887
   status: former
-  roles: []
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mike
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 connected:

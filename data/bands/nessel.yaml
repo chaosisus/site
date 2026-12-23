@@ -57,7 +57,8 @@ members:
 - name: Anna
   id: discogs:4483404
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Anopheli

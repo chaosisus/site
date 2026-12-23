@@ -146,13 +146,15 @@ members:
 - name: Juan Herranz
   id: discogs:4803503
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Lois Anta
   id: discogs:4803504
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Desidia
@@ -160,7 +162,8 @@ members:
 - name: Miguel Pardo
   id: discogs:4803505
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Crossed

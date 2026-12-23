@@ -119,7 +119,8 @@ members:
 - name: Oliver Koch
   id: discogs:482175
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Tomte
@@ -135,7 +136,8 @@ members:
 - name: Dennis Becker
   id: discogs:562438
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Tomte
@@ -153,7 +155,8 @@ members:
 - name: Norman Kolodziej
   id: discogs:737177
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Bratze
@@ -171,7 +174,8 @@ members:
 - name: Thomas Troeger
   id: discogs:900834
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Loxiran
@@ -181,7 +185,8 @@ members:
 - name: Ulf Stolley
   id: discogs:4741698
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected:

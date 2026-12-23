@@ -46,7 +46,42 @@ releases:
       album: 1336254188
   source: https://rojavademocraticconfederalism.bandcamp.com/album/demo
 live: []
-members: []
+members:
+- name: Maggie Maloy
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jane Hayden
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Yorgo Malafis
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Azhy Robertson
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Zac Glassman
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

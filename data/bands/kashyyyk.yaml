@@ -51,7 +51,31 @@ releases:
       album: 3007822762
   source: https://kashyyykpunx.bandcamp.com/album/demo
 live: []
-members: []
+members:
+- name: M.S.
+  id: null
+  status: former
+  roles:
+  - bass
+  - drums
+  years: null
+  also: []
+- name: M.H.
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  - drums
+  years: null
+  also: []
+- name: J.H.
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

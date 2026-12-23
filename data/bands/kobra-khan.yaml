@@ -220,7 +220,8 @@ members:
 - name: Nils Quak
   id: discogs:1218625
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Tristan Tzara

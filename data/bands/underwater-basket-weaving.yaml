@@ -123,7 +123,37 @@ live:
   embed:
     type: youtube
     video: 4YR6BCq10M4
-members: []
+members:
+- name: Andrew Shankland
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Maeve Flynn
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Devin Stapleford
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Evan Kilpatrick
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

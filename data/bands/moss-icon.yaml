@@ -270,7 +270,8 @@ members:
 - name: Zak Fusciello
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Monica DiGialleonardo

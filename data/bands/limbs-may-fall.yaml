@@ -52,7 +52,35 @@ releases:
   source: https://limbsmayfallband.bandcamp.com/album/limbs-may-fall
   with_links: []
 live: []
-members: []
+members:
+- name: Grant Young
+  id: discogs:5584967
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Joel Taylor
+  id: discogs:2337501
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Rhys Vleugel
+  id: discogs:4854612
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tom Lanyon
+  id: discogs:4854611
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

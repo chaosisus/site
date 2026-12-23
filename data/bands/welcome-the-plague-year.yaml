@@ -142,6 +142,8 @@ members:
     slug: neil-perry
   - name: Get Fucked
     slug: null
+  - name: The Now
+    slug: the-now
 - name: Jon Marinari
   id: discogs:1409771
   status: current
@@ -185,6 +187,8 @@ members:
     slug: null
   - name: Crafting
     slug: null
+  - name: The Now
+    slug: the-now
 - name: F. James Walton
   id: discogs:1581661
   status: former
@@ -230,6 +234,11 @@ connected:
   slug: nineteen-nineteen
   via:
   - Kerry-Jo Pries
+- name: The Now
+  slug: the-now
+  via:
+  - Kevin Hardy
+  - Chris Smith
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Welcome+the+Plague+Year

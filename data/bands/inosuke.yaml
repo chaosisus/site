@@ -90,7 +90,9 @@ members:
   - guitar
   - vocals
   years: null
-  also: []
+  also:
+  - name: Locktender
+    slug: locktender
 - name: Erik Anderson
   id: discogs:8229940
   status: current
@@ -130,6 +132,10 @@ connected:
   slug: lautrec
   via:
   - Erik Anderson
+- name: Locktender
+  slug: locktender
+  via:
+  - Jason Kallicragas
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Inosuke

@@ -186,6 +186,8 @@ members:
     slug: null
   - name: Bonglord
     slug: null
+  - name: Blue Noise
+    slug: blue-noise
 - name: Sean Horner
   id: discogs:15265620
   status: former
@@ -204,6 +206,10 @@ connected:
   slug: it-happened-one-night
   via:
   - Andrew Coughlin
+- name: Blue Noise
+  slug: blue-noise
+  via:
+  - Maya Chun
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/39ccb41b-5396-4edd-ad8f-43f8f44e22f6

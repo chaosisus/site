@@ -243,7 +243,8 @@ members:
 - name: Bernhard Robert
   id: discogs:3597900
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Tobias Hauptmann
@@ -256,7 +257,8 @@ members:
 - name: Benjamin Rosenbaum
   id: discogs:11347142
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: The Suicide Handbook
@@ -267,6 +269,13 @@ members:
   roles:
   - vocals
   years: null
+  also: []
+- name: Dan
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2006–2010
   also: []
 connected: []
 sources:

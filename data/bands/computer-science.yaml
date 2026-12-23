@@ -67,7 +67,39 @@ releases:
   source: https://computersciencemtl.bandcamp.com/album/smells-like-computer-science
   with_links: []
 live: []
-members: []
+members:
+- name: Enya Meers
+  id: discogs:17245204
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Connor Wilson
+  id: discogs:9540046
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Aidan Butler
+  id: discogs:17245207
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: null
+  also: []
+- name: Rachel Rudy
+  id: discogs:17245210
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

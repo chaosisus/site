@@ -138,17 +138,21 @@ members:
   status: current
   roles:
   - bass
+  - vocals
   years: null
   also:
   - name: Ostraca
     slug: ostraca
   - name: 60659-c
     slug: 60659-c
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Will Neer
   id: discogs:4220355
   status: current
   roles:
   - drums
+  - vocals
   years: null
   also:
   - name: Swan of Tuonela
@@ -175,12 +179,14 @@ members:
   status: current
   roles:
   - guitar
+  - vocals
   years: null
   also: []
 - name: Brian Russo
   id: discogs:6650441
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Ostraca
@@ -189,11 +195,14 @@ members:
     slug: gif-from-god
   - name: Solomon Solomon
     slug: solomon-solomon
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Phil Edfors
   id: discogs:3598484
   status: former
   roles:
   - guitar
+  - vocals
   years: null
   also:
   - name: Makeshift Shelters
@@ -236,6 +245,11 @@ connected:
 - name: Solomon Solomon
   slug: solomon-solomon
   via:
+  - Brian Russo
+- name: Kilgore Trout
+  slug: kilgore-trout
+  via:
+  - Gus Caldwell
   - Brian Russo
 sources:
 - label: Discogs

@@ -77,7 +77,36 @@ live:
   embed:
     type: youtube
     video: fOQYT44LzV4
-members: []
+members:
+- name: Jeremy Collier
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Donovan Martinez
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Malcolm Campbell
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Owen Meyer
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

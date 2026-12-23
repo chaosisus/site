@@ -90,7 +90,36 @@ releases:
   source: https://marais.bandcamp.com/album/marais-und
   with_links: []
 live: []
-members: []
+members:
+- name: Patrick
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Karsten
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Davin
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Basti
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

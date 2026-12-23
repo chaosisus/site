@@ -70,6 +70,8 @@ members:
     slug: worn-through
   - name: Felony for Existing
     slug: felony-for-existing
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: David Norman
   id: discogs:6321191
   status: current
@@ -133,6 +135,8 @@ members:
     slug: you-and-i
   - name: Metastatic
     slug: metastatic
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Jason Wolpert
   id: discogs:3303376
   status: current
@@ -260,6 +264,11 @@ connected:
   slug: all-you-have
   via:
   - Jesse Mowery
+- name: de facto enscripture
+  slug: de-facto-enscripture
+  via:
+  - Edie Quinn
+  - Tom Schlatter
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Coma+of+Eris

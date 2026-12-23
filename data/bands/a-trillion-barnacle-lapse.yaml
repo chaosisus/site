@@ -209,19 +209,25 @@ members:
 - name: Michael Lamantia Jr
   id: discogs:5833040
   status: current
-  roles: []
+  roles:
+  - synthesizer
+  - electronics
   years: null
   also: []
 - name: Alexander Laorenza
   id: discogs:5833042
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also: []
 - name: Anthony Ferreira
   id: discogs:5833043
   status: current
-  roles: []
+  roles:
+  - synthesizer
+  - electronics
   years: null
   also: []
 - name: Jonathan Santoro

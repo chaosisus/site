@@ -110,7 +110,21 @@ live:
   embed:
     type: youtube
     video: uZ_ZsNxGS6k
-members: []
+members:
+- name: Cleo Jackowick
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Diana Calderon
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

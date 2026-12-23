@@ -112,7 +112,8 @@ members:
 - name: Philip Clark
   id: discogs:2030158
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Rotator
@@ -128,7 +129,8 @@ members:
 - name: Mackenzie Ogilvie
   id: discogs:2206792
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: The Plan
@@ -144,7 +146,8 @@ members:
 - name: Ian Hart
   id: discogs:3431150
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: The Chitz
@@ -162,7 +165,8 @@ members:
 - name: Selwyn Sharples
   id: discogs:3901335
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: FYM

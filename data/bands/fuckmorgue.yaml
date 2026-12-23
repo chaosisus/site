@@ -60,7 +60,42 @@ releases:
   source: https://musicbrainz.org/release-group/03593efa-2fbb-41e3-b77b-663b913d6bfe
   with_links: []
 live: []
-members: []
+members:
+- name: Nancy
+  id: discogs:14977136
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Talarico
+  id: discogs:1357265
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Morgan Paradis
+  id: discogs:1180022
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Devon
+  id: discogs:14977142
+  status: former
+  roles:
+  - violin
+  years: null
+  also: []
+- name: Morgan Peni
+  id: discogs:14977145
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

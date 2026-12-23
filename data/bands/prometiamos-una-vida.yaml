@@ -88,7 +88,8 @@ members:
 - name: Eduardo Parra
   id: discogs:16805365
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Genuino

@@ -109,6 +109,8 @@ members:
     slug: solomon-solomon
   - name: 60659-c
     slug: 60659-c
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Kris Fulton
   id: discogs:4095875
   status: current
@@ -226,6 +228,10 @@ connected:
   - John Crogan
 - name: 60659-c
   slug: 60659-c
+  via:
+  - John Crogan
+- name: Kilgore Trout
+  slug: kilgore-trout
   via:
   - John Crogan
 sources:

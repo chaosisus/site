@@ -167,7 +167,9 @@ members:
 - name: Benn Roe
   id: null
   status: former
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: the Holy Fucking Spirit

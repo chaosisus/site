@@ -376,7 +376,8 @@ members:
 - name: Aaron Rudra
   id: discogs:2568754
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Crash

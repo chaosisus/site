@@ -95,7 +95,30 @@ releases:
   - name: La Petite Mort_Little Death
     slug: null
 live: []
-members: []
+members:
+- name: Michael
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: David
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Max
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

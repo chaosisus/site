@@ -43,7 +43,30 @@ releases:
       album: 2866970453
   source: https://eeyore01.bandcamp.com/album/is-my-ache-known-to-god
 live: []
-members: []
+members:
+- name: Toni Tomljanović
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Jan Rašić
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jakov Žnidarec
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

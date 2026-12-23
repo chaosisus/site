@@ -99,7 +99,8 @@ members:
 - name: Micah Adams
   id: null
   status: current
-  roles: []
+  roles:
+  - instruments
   years: null
   also: []
 connected: []

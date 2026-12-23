@@ -93,7 +93,8 @@ members:
 - name: Brendan Trache
   id: discogs:1315735
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Municipal Waste
@@ -111,7 +112,8 @@ members:
 - name: Jeff Grant
   id: discogs:2910852
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Good Clean Fun

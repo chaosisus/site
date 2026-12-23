@@ -88,7 +88,8 @@ members:
 - name: Simon Oswald
   id: discogs:3404704
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Parent(s)
@@ -100,7 +101,8 @@ members:
 - name: Jono Glenday
   id: discogs:4888689
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Parent(s)

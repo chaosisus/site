@@ -168,7 +168,8 @@ members:
 - name: Tomo
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

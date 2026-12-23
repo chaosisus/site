@@ -97,13 +97,16 @@ members:
 - name: Steve Chamberlain
   id: discogs:1512751
   status: former
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: Aaron Lee Schlieve
   id: discogs:2159614
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Portraits of Past

@@ -84,7 +84,49 @@ releases:
   source: https://kattleya.bandcamp.com/album/unknown
   with_links: []
 live: []
-members: []
+members:
+- name: Mende
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Miguel
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Sebastián
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Juan Pablo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Valeria
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Franco
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

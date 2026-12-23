@@ -71,7 +71,23 @@ live:
   embed:
     type: youtube
     video: 8my-Zr-yCWs
-members: []
+members:
+- name: Filip
+  id: null
+  status: current
+  roles:
+  - vocals
+  - percussion
+  - bass
+  years: null
+  also: []
+- name: Luka
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -52,7 +52,22 @@ releases:
   source: https://driftwoodrecords.bandcamp.com/album/dwr44-auditioning-for-marlon-brandos-funeral-2
   with_links: []
 live: []
-members: []
+members:
+- name: Mats
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: X
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

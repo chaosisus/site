@@ -298,7 +298,8 @@ members:
 - name: Vincent Fouere
   id: discogs:2573775
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Brume Retina

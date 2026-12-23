@@ -90,7 +90,8 @@ members:
 - name: Jake Letizia
   id: discogs:5838901
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Lessener
@@ -112,7 +113,8 @@ members:
 - name: Mike Green
   id: discogs:8652465
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected:

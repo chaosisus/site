@@ -122,7 +122,43 @@ releases:
   source: https://outofthunesrecord.bandcamp.com/album/maslow-0
   with_links: []
 live: []
-members: []
+members:
+- name: Steve Chevillard
+  id: discogs:7967419
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Vincent Chomard
+  id: discogs:7967420
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Judicaël Boucheron
+  id: discogs:7967421
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Julien Montandon
+  id: discogs:7967422
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Pierre-Mathieu Joumier
+  id: discogs:7967425
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

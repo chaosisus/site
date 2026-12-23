@@ -177,13 +177,16 @@ members:
 - name: Satya Vega
   id: null
   status: former
-  roles: []
+  roles:
+  - synthesizer
   years: null
   also: []
 - name: Eba
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also: []
 connected: []

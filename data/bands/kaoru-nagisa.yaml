@@ -117,6 +117,8 @@ members:
     slug: solomon-solomon
   - name: 60659-c
     slug: 60659-c
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Erich
   id: null
   status: former
@@ -169,6 +171,10 @@ connected:
   - John
 - name: Solomon Solomon
   slug: solomon-solomon
+  via:
+  - John
+- name: Kilgore Trout
+  slug: kilgore-trout
   via:
   - John
 sources:

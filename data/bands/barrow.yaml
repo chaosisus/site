@@ -155,7 +155,8 @@ members:
 - name: Matthew Clark
   id: discogs:9257881
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Fastest Kid In Fifth Grade

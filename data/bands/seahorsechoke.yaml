@@ -93,7 +93,35 @@ live:
   embed:
     type: youtube
     video: ytuTf2S7i98
-members: []
+members:
+- name: Elliot Greene
+  id: discogs:17405053
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brad
+  id: discogs:2564889
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Sterling Smith
+  id: discogs:17405056
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Noah Belone
+  id: discogs:17405059
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

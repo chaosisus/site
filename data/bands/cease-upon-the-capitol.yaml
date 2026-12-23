@@ -173,7 +173,8 @@ members:
 - name: Sean Conley
   id: discogs:1475404
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Dolcim

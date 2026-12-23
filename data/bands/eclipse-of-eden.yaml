@@ -55,7 +55,8 @@ members:
 - name: Tanner Olson
   id: discogs:1544889
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Examination of the...

@@ -82,7 +82,42 @@ releases:
   source: https://adriell.bandcamp.com/album/pierce-street-house-demo-2003
   with_links: []
 live: []
-members: []
+members:
+- name: Matt Matera
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: bnn
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Justin
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brian
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Al
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

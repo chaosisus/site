@@ -114,25 +114,36 @@ members:
 - name: Hideo Wada
   id: discogs:5225791
   status: current
-  roles: []
-  years: null
-  also: []
-- name: Keigo Yuda
-  id: discogs:5225787
-  status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Yutaro Oota
   id: discogs:5225789
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Takayoshi Terai
   id: discogs:5225790
   status: current
-  roles: []
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Satoru Osawa
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Keigo Yuda
+  id: discogs:5225787
+  status: former
+  roles:
+  - drums
   years: null
   also: []
 connected: []

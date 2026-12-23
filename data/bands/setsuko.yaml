@@ -78,19 +78,22 @@ members:
 - name: Jakob
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Indra
   id: null
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Linus
   id: null
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Casper

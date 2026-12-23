@@ -163,7 +163,8 @@ members:
 - name: Jasper
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: long.way.down.

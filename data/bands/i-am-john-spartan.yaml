@@ -77,7 +77,46 @@ releases:
   - name: The Boring
     slug: null
 live: []
-members: []
+members:
+- name: Nono
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Léo
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Tibo
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Simon
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Thomas
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

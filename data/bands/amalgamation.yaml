@@ -207,7 +207,8 @@ members:
 - name: Chad Matheny
   id: discogs:2587403
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Emperor X

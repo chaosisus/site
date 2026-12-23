@@ -97,7 +97,42 @@ live:
   seconds: 1464
   views: 695
   embed: null
-members: []
+members:
+- name: Hisa
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mimi
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: HaYoT:3
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Hyeok
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: DG
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

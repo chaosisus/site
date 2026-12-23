@@ -67,17 +67,39 @@ releases:
   with_links: []
 live: []
 members:
-- name: Guerra JD Hairston
-  id: null
-  status: former
-  roles: []
-  years: null
-  also: []
 - name: Joe Chapa
   id: null
   status: former
   roles:
   - drums
+  years: null
+  also: []
+- name: Javi Guerra
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: JD Hairston
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Eric Fly
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jaime Martinez
+  id: null
+  status: former
+  roles:
+  - guitar
   years: null
   also: []
 connected: []

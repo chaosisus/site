@@ -69,7 +69,37 @@ releases:
   source: https://thetimecometh.bandcamp.com/album/any-landing-you-can-walk-away-from-is-a-good-landing
   with_links: []
 live: []
-members: []
+members:
+- name: Lucien Lamoureaux
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: George Bissell
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dylan Bell
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Owen Quadrozzi
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

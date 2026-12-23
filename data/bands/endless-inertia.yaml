@@ -74,7 +74,8 @@ members:
 - name: Matteo Vallicelli
   id: discogs:2543659
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Smart Cops

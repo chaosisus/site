@@ -160,13 +160,15 @@ members:
 - name: Nico Borgia
   id: discogs:13839802
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Bryson Drace
   id: discogs:13839805
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected:

@@ -128,7 +128,15 @@ live:
   embed:
     type: youtube
     video: 1n3mO-9BpTA
-members: []
+members:
+- name: Alexis
+  id: null
+  status: current
+  roles:
+  - instruments
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

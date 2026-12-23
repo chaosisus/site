@@ -108,19 +108,22 @@ members:
 - name: Luke Weathers
   id: discogs:16257124
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Quinn Nosek
   id: discogs:16257127
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Grant Bajenski
   id: discogs:16257130
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Luke Green
@@ -142,7 +145,8 @@ members:
 - name: Jerlen Calderon
   id: discogs:16257136
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected:

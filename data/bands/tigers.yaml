@@ -115,7 +115,9 @@ members:
 - name: Jonathan Nash
   id: discogs:932374
   status: current
-  roles: []
+  roles:
+  - drums
+  - keyboards
   years: null
   also:
   - name: Cowtown

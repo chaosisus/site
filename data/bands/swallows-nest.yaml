@@ -93,7 +93,42 @@ releases:
   source: https://zegemabeachrecords.bandcamp.com/album/swallows-nest
   with_links: []
 live: []
-members: []
+members:
+- name: Dave
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jörg
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Gabe
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Lana
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

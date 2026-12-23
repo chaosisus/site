@@ -114,7 +114,8 @@ members:
 - name: Diaz Guntara
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Ahmad Zacky

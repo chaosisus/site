@@ -79,7 +79,8 @@ members:
 - name: Matthew Martin Bajda
   id: discogs:1599565
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Portraits of Past
@@ -91,7 +92,8 @@ members:
 - name: Freddie Ruiz
   id: discogs:16636019
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: iwrotehaikusaboutcannibalisminyouryearbook

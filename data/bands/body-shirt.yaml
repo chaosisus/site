@@ -129,7 +129,29 @@ live:
   embed:
     type: youtube
     video: eT355E9Va8A
-members: []
+members:
+- name: Lachie
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Angus
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dom
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

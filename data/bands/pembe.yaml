@@ -82,19 +82,48 @@ live:
     type: youtube
     video: KkEjbSrgxH8
 members:
-- name: Fast
+- name: Emre
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
-- name: Aggressive
+- name: Kerem
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
-connected: []
+- name: Bilal
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mutlu Oral
+  id: person:mutlu-oral
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Jornada del Muerto
+    slug: jornada-del-muerto
+  - name: Ria
+    slug: ria
+connected:
+- name: Jornada del Muerto
+  slug: jornada-del-muerto
+  via:
+  - Mutlu Oral
+- name: Ria
+  slug: ria
+  via:
+  - Mutlu Oral
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/c3d5327f-5fc4-4178-aa39-2f1d8714c8c9

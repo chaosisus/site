@@ -174,6 +174,8 @@ members:
     slug: null
   - name: Lacrima
     slug: null
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Jon Marinari
   id: discogs:1409771
   status: former
@@ -242,6 +244,10 @@ connected:
   - Jon Marinari
 - name: What of Us
   slug: what-of-us
+  via:
+  - Thomas Schlatter
+- name: de facto enscripture
+  slug: de-facto-enscripture
   via:
   - Thomas Schlatter
 sources:

@@ -89,7 +89,8 @@ members:
 - name: Raimon Costa
   id: discogs:7132449
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: WOOD

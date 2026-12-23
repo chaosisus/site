@@ -276,6 +276,8 @@ members:
     slug: null
   - name: Instil
     slug: null
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Justin Hock
   id: discogs:1540614
   status: current
@@ -389,6 +391,10 @@ connected:
   - Tom Schlatter
 - name: What of Us
   slug: what-of-us
+  via:
+  - Tom Schlatter
+- name: de facto enscripture
+  slug: de-facto-enscripture
   via:
   - Tom Schlatter
 sources:

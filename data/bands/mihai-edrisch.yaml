@@ -142,7 +142,8 @@ members:
 - name: Guillaume Rieth
   id: discogs:10452211
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Celeste

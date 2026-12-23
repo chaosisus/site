@@ -100,7 +100,8 @@ members:
 - name: Florent Jedrzejewski
   id: discogs:2531375
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Catleya
@@ -108,7 +109,8 @@ members:
 - name: Cyril Delattre
   id: discogs:2579852
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Revok
@@ -118,7 +120,8 @@ members:
 - name: Morgan Laignel
   id: discogs:2580109
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Ars Nova
@@ -126,13 +129,16 @@ members:
 - name: Hervé Corre
   id: discogs:2580111
   status: former
-  roles: []
+  roles:
+  - vocals
+  - bass
   years: null
   also: []
 - name: Sébastien Milliard
   id: discogs:2580110
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected: []

@@ -70,8 +70,49 @@ releases:
   source: https://longrailrecords.bandcamp.com/album/dove-mitigano-i-dubbi-e-nascono-credenze
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Antonio Rodio
+  id: person:antonio-rodio
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Irma
+    slug: irma
+- name: Matteo Respighi
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Andrea Pezzi
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Giorgio Gasparini
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lorenzo di Gemma
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Irma
+  slug: irma
+  via:
+  - Antonio Rodio
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/DHOLE

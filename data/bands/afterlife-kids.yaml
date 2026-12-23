@@ -233,7 +233,8 @@ members:
 - name: Tom Schmidt
   id: discogs:8151500
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Picnick in the Center of a Glasstornado

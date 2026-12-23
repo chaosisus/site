@@ -59,7 +59,30 @@ releases:
   source: https://griffinseagle.bandcamp.com/album/tfma-2
   with_links: []
 live: []
-members: []
+members:
+- name: Toby Hattemer
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: Griffin Seagle
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Collin Dunn
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

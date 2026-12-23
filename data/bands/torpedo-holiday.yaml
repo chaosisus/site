@@ -135,13 +135,15 @@ members:
 - name: Hannes
   id: discogs:12435370
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Tobi
   id: discogs:12435373
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected:

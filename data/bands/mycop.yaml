@@ -93,19 +93,23 @@ members:
 - name: Radim Studený
   id: discogs:5664137
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Karel Jančík
   id: discogs:6102491
   status: former
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: Rajtche
   id: discogs:6105703
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Ondřej

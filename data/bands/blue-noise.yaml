@@ -69,8 +69,27 @@ releases:
   source: https://musicisreallydumb.bandcamp.com/album/world-of-harm-2
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Maya Chun
+  id: null
+  status: former
+  roles:
+  - instruments
+  years: null
+  also:
+  - name: Heavenly Blue
+    slug: heavenly-blue
+  - name: Youth Novel
+    slug: youth-novel
+connected:
+- name: Heavenly Blue
+  slug: heavenly-blue
+  via:
+  - Maya Chun
+- name: Youth Novel
+  slug: youth-novel
+  via:
+  - Maya Chun
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/7332769-Blue-Noise-6

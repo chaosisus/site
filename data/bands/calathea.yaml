@@ -51,7 +51,35 @@ releases:
   source: https://hombremontana.bandcamp.com/album/hm-049-flowers-knives
   with_links: []
 live: []
-members: []
+members:
+- name: Oier Alberdi
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Asier Cantabrana
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Iñigo Dueñas
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Igor Jauregi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

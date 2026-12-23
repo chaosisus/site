@@ -130,23 +130,13 @@ members:
 - name: Andrew Spann
   id: null
   status: former
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Low Before the Breeze
     slug: low-before-the-breeze
-- name: Atlanta
-  id: null
-  status: former
-  roles: []
-  years: null
-  also: []
-- name: Istanbul
-  id: null
-  status: former
-  roles: []
-  years: null
-  also: []
 connected:
 - name: Slow Fire Pistol
   slug: slow-fire-pistol

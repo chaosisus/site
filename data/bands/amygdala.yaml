@@ -201,7 +201,8 @@ members:
 - name: Jose Yole Centeno
   id: discogs:2645794
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Discretions

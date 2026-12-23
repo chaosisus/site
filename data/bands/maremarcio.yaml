@@ -137,13 +137,15 @@ members:
 - name: Giancarlo
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Riccardo
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Alessandro
@@ -155,7 +157,8 @@ members:
 - name: Thomas
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected: []

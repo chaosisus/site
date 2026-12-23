@@ -217,14 +217,18 @@ members:
   - vocals
   - guitar
   years: null
-  also: []
+  also:
+  - name: The Vast
+    slug: the-vast
 - name: Casey Oliver
   id: discogs:4153463
   status: current
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: The Vast
+    slug: the-vast
 - name: Katie Brown
   roles:
   - bass
@@ -232,7 +236,12 @@ members:
   id: null
   years: null
   also: []
-connected: []
+connected:
+- name: The Vast
+  slug: the-vast
+  via:
+  - AJ Hofstetter
+  - Casey Oliver
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Anodes

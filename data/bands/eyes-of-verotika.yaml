@@ -69,7 +69,9 @@ members:
 - name: Chris
   id: null
   status: former
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Robots Don't Cry
@@ -77,13 +79,17 @@ members:
 - name: Aaron
   id: null
   status: former
-  roles: []
+  roles:
+  - guitar
+  - vocals
+  - drums
   years: null
   also: []
 - name: Scott
   id: null
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Living Conditions

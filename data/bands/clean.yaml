@@ -93,7 +93,8 @@ members:
 - name: Ivan Jakić
   id: discogs:935578
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Nikad

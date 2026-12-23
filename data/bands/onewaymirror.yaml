@@ -256,13 +256,35 @@ members:
 - name: Tate St. Clair
   id: discogs:15404652
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Start Today
     slug: null
   - name: The Death Of James Dean
     slug: null
+- name: Milo
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Harris
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Henry
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

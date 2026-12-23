@@ -145,7 +145,42 @@ live:
   embed:
     type: youtube
     video: j_G0f_Tmdtk
-members: []
+members:
+- name: Milica
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Igor
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Aljosa
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bojan
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Maksim
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

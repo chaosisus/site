@@ -113,7 +113,8 @@ members:
 - name: Boris Belov
   id: discogs:561763
   status: current
-  roles: []
+  roles:
+  - guitar
   years: joined 2024
   also:
   - name: Silence Kit
@@ -139,6 +140,13 @@ members:
     slug: null
   - name: Squat Tag Banda
     slug: null
+- name: Константин Бургидзе
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 - name: Dmitriy
   id: discogs:3088043
   status: former
@@ -177,6 +185,7 @@ members:
   status: former
   roles:
   - vocals
+  - bass
   years: 2001–2004
   also:
   - name: Unconform

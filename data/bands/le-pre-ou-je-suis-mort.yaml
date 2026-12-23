@@ -83,31 +83,36 @@ members:
 - name: Arnaud
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Damien
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: François
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Jules
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Rémi
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected: []

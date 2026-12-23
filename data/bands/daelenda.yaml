@@ -61,25 +61,30 @@ live:
     video: BYSim_5wIz8
 members:
 - name: Abraham Bautista
-  roles: []
+  roles:
+  - vocals
+  - guitar
   status: current
   id: null
   years: null
   also: []
 - name: Alexis Agíss
-  roles: []
+  roles:
+  - drums
   status: current
   id: null
   years: null
   also: []
 - name: Hans Gundermann
-  roles: []
+  roles:
+  - bass
   status: current
   id: null
   years: null
   also: []
 - name: Juan Gutiérrez
-  roles: []
+  roles:
+  - guitar
   status: current
   id: null
   years: null

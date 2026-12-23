@@ -104,7 +104,8 @@ members:
 - name: Sebastian Stralucke
   id: discogs:1760426
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Only for the Sake of Aching
@@ -114,7 +115,9 @@ members:
 - name: Jens Niehoff
   id: discogs:7571924
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Only for the Sake of Aching

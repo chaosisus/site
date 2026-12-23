@@ -55,7 +55,42 @@ releases:
   - name: FALL OF EFRAFA
     slug: null
 live: []
-members: []
+members:
+- name: Rubén
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Carlos
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Javi
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Álvaro
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jorge
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

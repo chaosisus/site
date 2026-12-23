@@ -167,7 +167,8 @@ members:
 - name: Jérôme
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Thomas

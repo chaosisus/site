@@ -74,7 +74,9 @@ members:
 - name: Justin Pallas
   id: discogs:2562010
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: We Were Skeletons

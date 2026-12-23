@@ -297,7 +297,9 @@ members:
 - name: Matthew Morales
   id: discogs:5765427
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Terror Eyes
@@ -315,19 +317,25 @@ members:
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Agapé
+    slug: agape
 - name: Gerry Narcisse
   id: discogs:7428772
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Agapé
+    slug: agape
 - name: Josh Cormier
   id: discogs:7428773
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Agapé
+    slug: agape
 connected:
 - name: A Mola Mola
   slug: a-mola-mola
@@ -337,6 +345,9 @@ connected:
   slug: agape
   via:
   - Matthew Morales
+  - Josh Cormier
+  - Trever Lareau
+  - Gerry Narcisse
 - name: Tall Ships Set Sail
   slug: tall-ships-set-sail
   via:

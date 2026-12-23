@@ -152,6 +152,8 @@ members:
     slug: null
   - name: Bonglord
     slug: null
+  - name: Blue Noise
+    slug: blue-noise
 - name: Jon Riley
   id: discogs:14446091
   status: current
@@ -192,6 +194,10 @@ connected:
   slug: it-happened-one-night
   via:
   - Andrew Coughlin
+- name: Blue Noise
+  slug: blue-noise
+  via:
+  - Maya Chun
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/13383231-Heavenly-Blue-2

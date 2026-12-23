@@ -314,7 +314,8 @@ members:
 - name: Kevin Hardy
   id: discogs:826774
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Welcome the Plague Year
@@ -323,10 +324,13 @@ members:
     slug: null
   - name: Crafting
     slug: null
+  - name: The Now
+    slug: the-now
 - name: Bryan Louie Kai
   id: discogs:1409798
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Common Sage
@@ -336,7 +340,8 @@ members:
 - name: Larry Everett
   id: discogs:1567666
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Welcome the Plague Year
@@ -352,13 +357,15 @@ members:
 - name: Daniel Bogart
   id: discogs:1567667
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Joe Breitenbach
   id: discogs:1388971
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Deerstalker
@@ -376,7 +383,8 @@ members:
 - name: Geoff Matheison
   id: discogs:1623899
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Ritualized
@@ -391,7 +399,8 @@ members:
 - name: Justin Gilday
   id: discogs:5531275
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected:
@@ -412,6 +421,7 @@ connected:
   slug: the-now
   via:
   - Josh Jakubowski
+  - Kevin Hardy
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/55879833-7618-4b04-af51-3a20db576be2

@@ -51,7 +51,36 @@ releases:
   source: https://nofuneralsound.bandcamp.com/album/sprig-of-rue
   with_links: []
 live: []
-members: []
+members:
+- name: C.U.
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: J.U.
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: D.R.
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: O.L.B.
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

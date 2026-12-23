@@ -231,7 +231,9 @@ members:
 - name: Tyler Odom
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also: []
 - name: Dom Baylock

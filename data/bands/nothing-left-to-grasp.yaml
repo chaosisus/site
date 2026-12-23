@@ -63,31 +63,36 @@ members:
 - name: Marco Walzel
   id: discogs:1245458
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Markus Hofko
   id: discogs:2141601
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Simon Czermak
   id: discogs:4552386
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Nina Hille
   id: discogs:4552387
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Ralf Bamberger
   id: discogs:4552388
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

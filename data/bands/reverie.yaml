@@ -79,14 +79,47 @@ releases:
       album: 472875775
 live: []
 members:
-- name: Pesca
+- name: Pesca Mercuriali
   id: null
-  status: unknown
-  roles: []
+  status: current
+  roles:
+  - bass
   years: null
   also:
   - name: Chevalier
     slug: chevalier
+- name: Matteo Lisanti
+  id: person:matteo-lisanti
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Noyé
+    slug: noye
+- name: Michele Ambroni
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matteo Collina
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ivan Nicolini
+  id: person:ivan-nicolini
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Noyé
+    slug: noye
 connected:
 - name: ANTLR
   slug: antlr
@@ -99,7 +132,12 @@ connected:
 - name: Chevalier
   slug: chevalier
   via:
-  - Pesca
+  - Pesca Mercuriali
+- name: Noyé
+  slug: noye
+  via:
+  - Matteo Lisanti
+  - Ivan Nicolini
 sources:
 - label: Bandcamp
   url: https://reverie2019.bandcamp.com

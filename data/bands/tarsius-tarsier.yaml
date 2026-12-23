@@ -89,7 +89,35 @@ releases:
   - name: Herïda
     slug: herida
 live: []
-members: []
+members:
+- name: Javi
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Pedrosa
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Jechu
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Manuel
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

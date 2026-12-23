@@ -77,7 +77,9 @@ members:
 - name: Seth McCarroll
   id: discogs:2566343
   status: current
-  roles: []
+  roles:
+  - synthesizer
+  - vocals
   years: null
   also:
   - name: This Was The Year To Lose Friends

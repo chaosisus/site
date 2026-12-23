@@ -59,7 +59,29 @@ live:
   embed:
     type: youtube
     video: 8RYXXrHA6b4
-members: []
+members:
+- name: Sasha Pushkin
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Zhenya Shim
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Leonid Basharkevich
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

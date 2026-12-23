@@ -126,7 +126,8 @@ members:
 - name: Hugues Le Corre
   id: discogs:1466190
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Baron Noir

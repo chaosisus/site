@@ -104,8 +104,48 @@ releases:
       album: 2652372414
   source: https://musicbrainz.org/release-group/50d0c570-a219-425d-b5c7-27dd5fc5ce1a
 live: []
-members: []
-connected: []
+members:
+- name: Jay Webster
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: closeface
+    slug: closeface
+- name: Jonas Gideons
+  id: null
+  status: current
+  roles:
+  - guitar
+  - backing vocals
+  years: null
+  also: []
+- name: Joey Eltzroth
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also:
+  - name: closeface
+    slug: closeface
+- name: Toby Wyndham
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: closeface
+  slug: closeface
+  via:
+  - Jay Webster
+  - Joey Eltzroth
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/b1b79189-743f-491c-aa2d-565fb672f828

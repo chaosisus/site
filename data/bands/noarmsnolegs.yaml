@@ -49,7 +49,51 @@ releases:
       start: 560
   source: https://www.youtube.com/watch?v=h5ckXJu4HWg
 live: []
-members: []
+members:
+- name: Kevin McNair
+  id: discogs:11771756
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Matthew Ayers
+  id: discogs:3783004
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kane Kitchen
+  id: discogs:4778942
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rusty Morris
+  id: discogs:11771762
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ryan Murphy
+  id: discogs:11802848
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gerald Lewis
+  id: discogs:6119213
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: They Found My Naked Corpse Face Down in the Snow
+    slug: they-found-my-naked-corpse-face-down-in-the-snow
 connected:
 - name: They Found My Naked Corpse Face Down in the Snow
   slug: they-found-my-naked-corpse-face-down-in-the-snow

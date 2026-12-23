@@ -69,7 +69,9 @@ members:
 - name: Jorge Ugarte
   id: discogs:4252634
   status: current
-  roles: []
+  roles:
+  - bass
+  - guitar
   years: null
   also:
   - name: Zat
@@ -79,7 +81,8 @@ members:
 - name: Pablo Gutierrez
   id: discogs:6065006
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Familea Miranda
@@ -93,13 +96,42 @@ members:
 - name: Gonzalo Gutiérrez
   id: discogs:7338916
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Lost Astronauta
     slug: null
   - name: diAblo
     slug: null
+- name: Cindy Vidal
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gabriel Rivas
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nicolás Castro
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gustavo Von Dem Bussche
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

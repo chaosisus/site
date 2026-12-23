@@ -95,7 +95,42 @@ live:
   embed:
     type: youtube
     video: jSBGnry0ZOQ
-members: []
+members:
+- name: Katie
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Bailey
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jasper
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Claudio
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Reya
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

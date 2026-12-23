@@ -216,7 +216,45 @@ live:
   embed:
     type: youtube
     video: ESfXTRfnuoo
-members: []
+members:
+- name: Takasuke Kato
+  id: discogs:6473428
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Mitch Katoh
+  id: discogs:4407161
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kaoru "Gtreindeer" Fuji
+  id: discogs:6473431
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kenta Hirotsu
+  id: discogs:6473430
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kengo Hayashi
+  id: discogs:6473427
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

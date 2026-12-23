@@ -50,7 +50,35 @@ releases:
   - name: dragonballaf2004
     slug: null
 live: []
-members: []
+members:
+- name: Leandro Gomez
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Scarleth Escobar
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gabriel Chiliquinga
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Juan Moreno
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

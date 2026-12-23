@@ -99,19 +99,24 @@ members:
   years: null
   also: []
 - name: Matteo Lisanti
-  id: null
+  id: person:matteo-lisanti
   status: current
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Reverie
+    slug: reverie
 - name: Ivan Nicolini
-  id: null
+  id: person:ivan-nicolini
   status: current
   roles:
   - drums
+  - guitar
   years: null
-  also: []
+  also:
+  - name: Reverie
+    slug: reverie
 - name: Marco Poletti
   id: null
   status: current
@@ -133,7 +138,12 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Reverie
+  slug: reverie
+  via:
+  - Matteo Lisanti
+  - Ivan Nicolini
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Noy%C3%A9

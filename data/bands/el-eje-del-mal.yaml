@@ -133,7 +133,8 @@ members:
 - name: Ivan Platano
   id: discogs:6106790
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Los Plátanos

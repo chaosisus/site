@@ -82,7 +82,42 @@ live:
   embed:
     type: youtube
     video: k1CUZE_SzN0
-members: []
+members:
+- name: Bogdan
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Egor
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Andrey
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Seva
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ilya
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

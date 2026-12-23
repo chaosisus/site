@@ -84,7 +84,28 @@ releases:
   - name: Plaintive
     slug: null
 live: []
-members: []
+members:
+- name: Gilang
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tino
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Fuad
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

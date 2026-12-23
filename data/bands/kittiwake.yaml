@@ -111,7 +111,35 @@ live:
   embed:
     type: youtube
     video: tiTcNTkmTu0
-members: []
+members:
+- name: Collin Bailey
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Braylon Baxley
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Parker Morris
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dill Corley
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

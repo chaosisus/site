@@ -52,7 +52,35 @@ releases:
   source: https://teleportmejohny.bandcamp.com/album/ep-2010
   with_links: []
 live: []
-members: []
+members:
+- name: Gary
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sasha
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ed
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ilja
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

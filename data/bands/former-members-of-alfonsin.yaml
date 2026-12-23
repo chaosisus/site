@@ -102,7 +102,42 @@ releases:
   - name: Bread And Circuits
     slug: bread-and-circuits
 live: []
-members: []
+members:
+- name: Carrie Crawford
+  id: discogs:3250395
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jake Hockel
+  id: discogs:609281
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Butch Bowen
+  id: discogs:692967
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Max Frixione
+  id: discogs:2115497
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alexis Frixione
+  id: discogs:7616770
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

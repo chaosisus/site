@@ -52,8 +52,10 @@ live: []
 members:
 - name: Simon Tornby
   id: discogs:1695820
-  status: unknown
-  roles: []
+  status: current
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Sixpence

@@ -108,7 +108,8 @@ members:
 - name: Thomas Calégari
   id: discogs:1130120
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Lab°
@@ -126,7 +127,8 @@ members:
 - name: Thomas Giraud
   id: discogs:2573736
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Gameness
@@ -134,7 +136,9 @@ members:
 - name: Jérôme Sigonneau
   id: discogs:2573762
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Gameness
@@ -144,7 +148,8 @@ members:
 - name: Vincent Fouere
   id: discogs:2573775
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Gameness

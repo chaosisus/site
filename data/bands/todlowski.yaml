@@ -61,7 +61,20 @@ releases:
       album: 1516100258
   source: https://todlowski.bandcamp.com/album/s-t-2
 live: []
-members: []
+members:
+- name: Oliver
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nico
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

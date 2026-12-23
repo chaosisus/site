@@ -73,7 +73,9 @@ members:
 - name: Keith Martin Orzech
   id: discogs:929281
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Kage Bunshin

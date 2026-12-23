@@ -84,8 +84,50 @@ releases:
   - name: The Cops Are Inside Us
     slug: the-cops-are-inside-us
 live: []
-members: []
-connected: []
+members:
+- name: Satoshi Gaja
+  id: discogs:4316384
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Seijun Yoshihama
+  id: discogs:2821919
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Atsushi Furugen
+  id: discogs:2821920
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tatsushi Shimojo
+  id: discogs:2821917
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Hiroyuki Yamagisawa
+  id: discogs:2675773
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: The Cops Are Inside Us
+    slug: the-cops-are-inside-us
+connected:
+- name: The Cops Are Inside Us
+  slug: the-cops-are-inside-us
+  via:
+  - Hiroyuki Yamagisawa
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/unripe

@@ -149,7 +149,8 @@ members:
 - name: Lars Ulbrich
   id: discogs:1531793
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Arsen aka König der Monster
@@ -179,7 +180,8 @@ members:
 - name: Jan Schmalenbach
   id: discogs:1688971
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Louise Cyphre
@@ -187,7 +189,9 @@ members:
 - name: Sven Haertig
   id: discogs:2089655
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Louise Cyphre

@@ -70,7 +70,42 @@ releases:
   - name: Buckaroux Banshees
     slug: null
 live: []
-members: []
+members:
+- name: Ryan Madson
+  id: discogs:6364268
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mike Graske
+  id: discogs:6364269
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ben Swanson
+  id: discogs:503808
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tyler Losinski
+  id: discogs:6364266
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matthew Bruhn
+  id: discogs:6364267
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

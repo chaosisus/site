@@ -76,25 +76,31 @@ members:
 - name: David Algrim
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Brandon Chapin
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Phil Cowan
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Mike Bitsas
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 connected: []

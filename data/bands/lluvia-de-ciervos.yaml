@@ -45,7 +45,42 @@ releases:
       album: 2294700587
   source: https://lluviadeciervos.bandcamp.com/album/lluvia-de-ciervos
 live: []
-members: []
+members:
+- name: David Fan
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Álvaro
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Felipe
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Miguel
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gonzalo
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

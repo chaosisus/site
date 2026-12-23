@@ -87,7 +87,8 @@ members:
 - name: Lou Millinghausen
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Fight Amp

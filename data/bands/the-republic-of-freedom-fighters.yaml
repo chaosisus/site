@@ -153,7 +153,9 @@ members:
 - name: Carey Mercer
   id: discogs:605694
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Swan Lake
@@ -171,7 +173,9 @@ members:
 - name: Steve Simard
   id: discogs:1177481
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Atlas Strategic
@@ -181,7 +185,8 @@ members:
 - name: Jode Shortreed
   id: discogs:1361783
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Honeysuckle Serontina
@@ -190,10 +195,11 @@ members:
     slug: breakwater
   - name: Letters To The Lord Himself
     slug: null
-- name: Reg Lech
+- name: Reg Flech
   id: discogs:3790396
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected:

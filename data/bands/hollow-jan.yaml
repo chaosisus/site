@@ -111,7 +111,14 @@ live:
   embed:
     type: youtube
     video: zIMw-eLtTyg
-members: []
+members:
+- name: Im Hwan-Taek
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

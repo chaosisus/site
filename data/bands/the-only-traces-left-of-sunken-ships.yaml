@@ -97,7 +97,30 @@ live:
   embed:
     type: youtube
     video: y9Hm2ocI7es
-members: []
+members:
+- name: Jorge
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Naz
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Olmo
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

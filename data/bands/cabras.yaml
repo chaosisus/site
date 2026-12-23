@@ -121,13 +121,15 @@ members:
 - name: Paul Espinoza
   id: null
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Jorge Bonilla
   id: null
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected: []

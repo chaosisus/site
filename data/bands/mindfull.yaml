@@ -124,7 +124,9 @@ members:
 - name: Maeve
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: Andrew

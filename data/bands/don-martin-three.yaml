@@ -60,19 +60,23 @@ members:
 - name: Brian Gossman
   id: discogs:4868627
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Colin McCann
   id: discogs:4868628
   status: former
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Dave Middleton
   id: discogs:9515710
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected: []

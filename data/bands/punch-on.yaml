@@ -101,13 +101,18 @@ members:
 - name: Sean Addicott
   id: discogs:8101052
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
+  - electronics
   years: null
   also: []
 - name: Isaac Windsor
   id: discogs:10462255
   status: current
-  roles: []
+  roles:
+  - drums
+  - electronics
   years: null
   also: []
 connected: []

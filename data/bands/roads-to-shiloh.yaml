@@ -56,8 +56,29 @@ releases:
       start: 989
   source: https://www.youtube.com/watch?v=b-cvAx5RJDI
 live: []
-members: []
-connected: []
+members:
+- name: Andru Butko
+  id: discogs:1600360
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Van Johnson
+    slug: van-johnson
+- name: Nick DiGaetano
+  id: discogs:1702660
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Van Johnson
+    slug: van-johnson
+connected:
+- name: Van Johnson
+  slug: van-johnson
+  via:
+  - Andru Butko
+  - Nick DiGaetano
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Roads+To+Shiloh

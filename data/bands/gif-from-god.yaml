@@ -213,6 +213,8 @@ members:
     slug: solomon-solomon
   - name: 60659-c
     slug: 60659-c
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Sofia Lakis
   id: discogs:7401869
   status: current
@@ -248,6 +250,8 @@ members:
     slug: ostraca
   - name: Solomon Solomon
     slug: solomon-solomon
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Andrew Schwartz
   id: discogs:6650440
   status: current
@@ -316,6 +320,11 @@ connected:
   slug: listless
   via:
   - Mitchie Shue
+- name: Kilgore Trout
+  slug: kilgore-trout
+  via:
+  - John Crogan
+  - Brian Russo
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/a2770d6a-5fe7-4a86-a5d4-06d53cc0ec23

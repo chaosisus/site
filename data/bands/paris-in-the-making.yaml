@@ -149,28 +149,6 @@ members:
   also:
   - name: Sjanse
     slug: sjanse
-- name: Izzad Radzali Shah
-  id: discogs:6521686
-  status: former
-  roles: []
-  years: 2007–2011
-  also:
-  - name: Yumi
-    slug: yumi
-  - name: Daily Ritual
-    slug: null
-  - name: Sial
-    slug: null
-  - name: Laga
-    slug: null
-  - name: Anxious Living
-    slug: null
-  - name: Declaration
-    slug: null
-  - name: Beach Things
-    slug: null
-  - name: Marmalia
-    slug: null
 - name: Salihin Sadon
   roles:
   - vocals
@@ -200,6 +178,29 @@ members:
   id: null
   years: null
   also: []
+- name: Izzad Radzali Shah
+  id: discogs:6521686
+  status: former
+  roles:
+  - guitar
+  years: 2007–2011
+  also:
+  - name: Yumi
+    slug: yumi
+  - name: Daily Ritual
+    slug: null
+  - name: Sial
+    slug: null
+  - name: Laga
+    slug: null
+  - name: Anxious Living
+    slug: null
+  - name: Declaration
+    slug: null
+  - name: Beach Things
+    slug: null
+  - name: Marmalia
+    slug: null
 - name: Fadilah Fajari
   roles:
   - drums

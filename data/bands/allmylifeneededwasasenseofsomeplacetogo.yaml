@@ -150,7 +150,8 @@ members:
 - name: Matthew Tonner
   id: discogs:12158965
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Knives Chau Fan Club

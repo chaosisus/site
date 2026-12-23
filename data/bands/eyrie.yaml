@@ -92,7 +92,8 @@ members:
 - name: Haunted
   id: discogs:3714186
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Rapist
@@ -105,6 +106,27 @@ members:
   id: discogs:7267476
   status: current
   roles: []
+  years: null
+  also: []
+- name: Yurii
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alexey
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Nikita
+  id: null
+  status: former
+  roles:
+  - drums
   years: null
   also: []
 connected: []

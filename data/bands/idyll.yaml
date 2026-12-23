@@ -85,8 +85,48 @@ releases:
   source: https://shoverec.bandcamp.com/album/voyeur
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Ama
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Joti Stefanidis
+  id: person:joti-stefanidis
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Meraine
+    slug: meraine
+- name: Simon Akhtarruzzaman
+  id: person:simon-akhtarruzzaman
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Meraine
+    slug: meraine
+- name: Jan Tester
+  id: person:jan-tester
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Meraine
+    slug: meraine
+connected:
+- name: Meraine
+  slug: meraine
+  via:
+  - Joti Stefanidis
+  - Simon Akhtarruzzaman
+  - Jan Tester
 sources:
 - label: Bandcamp
   url: https://idyllnoise.bandcamp.com

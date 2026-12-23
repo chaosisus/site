@@ -187,6 +187,8 @@ members:
     slug: null
   - name: Instil
     slug: null
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Steve Casola
   id: discogs:1872514
   status: current
@@ -241,6 +243,10 @@ connected:
   - Thomas Schlatter
 - name: You and I
   slug: you-and-i
+  via:
+  - Thomas Schlatter
+- name: de facto enscripture
+  slug: de-facto-enscripture
   via:
   - Thomas Schlatter
 sources:

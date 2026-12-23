@@ -54,7 +54,30 @@ releases:
   source: https://ataloss1.bandcamp.com/album/tomorrows-my-last-day
   with_links: []
 live: []
-members: []
+members:
+- name: Dylan Eldridge
+  id: discogs:17833989
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Samuel Robarge
+  id: discogs:17833992
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Avery Keith
+  id: discogs:17833995
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

@@ -93,6 +93,8 @@ members:
     slug: kaoru-nagisa
   - name: 60659-c
     slug: 60659-c
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Josh Niezgoda
   id: null
   status: current
@@ -124,6 +126,8 @@ members:
     slug: gif-from-god
   - name: Ostraca
     slug: ostraca
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Brandon Clark
   id: null
   status: current
@@ -158,6 +162,11 @@ connected:
   slug: 60659-c
   via:
   - John Crogan
+- name: Kilgore Trout
+  slug: kilgore-trout
+  via:
+  - John Crogan
+  - Brian Russo
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Solomon+Solomon

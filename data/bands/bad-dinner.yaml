@@ -51,9 +51,29 @@ releases:
     slug: null
 live: []
 members:
-- name: Stephen Devin Matt Brett
+- name: Stephen Pellerito
   id: null
-  status: current
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Big Water
+    slug: big-water
+- name: Devin Roberts
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Matt Applebury
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Brett Ray
+  id: null
+  status: former
   roles: []
   years: null
   also: []

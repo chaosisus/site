@@ -135,7 +135,8 @@ members:
 - name: Danny Evans
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Cash Only Tony's
@@ -143,7 +144,8 @@ members:
 - name: Ben Finkelstein
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Malcolm Hoyt
@@ -155,13 +157,15 @@ members:
 - name: Sean Kennedy
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Dean Violante
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected:

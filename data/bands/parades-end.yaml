@@ -87,7 +87,37 @@ releases:
   - name: Sky falls down
     slug: null
 live: []
-members: []
+members:
+- name: Leonardo Salas
+  id: discogs:3494282
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: John Richey
+  id: discogs:3494283
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Orlando Sanchez
+  id: discogs:955253
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jae Hansel
+  id: discogs:1045551
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

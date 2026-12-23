@@ -102,8 +102,55 @@ releases:
   - name: Children of Boredom
     slug: null
 live: []
-members: []
-connected: []
+members:
+- name: Mutlu Oral
+  id: person:mutlu-oral
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Jornada del Muerto
+    slug: jornada-del-muerto
+  - name: pembe
+    slug: pembe
+- name: Alkan Kubak
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Coşkun Yüce
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Saatleri Ayarlama Enstitüsü
+    slug: saatleri-ayarlama-enstitusu
+- name: Arman Emyan
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Jornada del Muerto
+  slug: jornada-del-muerto
+  via:
+  - Mutlu Oral
+- name: pembe
+  slug: pembe
+  via:
+  - Mutlu Oral
+- name: Saatleri Ayarlama Enstitüsü
+  slug: saatleri-ayarlama-enstitusu
+  via:
+  - Coşkun Yüce
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/7405416-Ria-23

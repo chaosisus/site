@@ -232,13 +232,15 @@ members:
 - name: Andy
   id: discogs:11457167
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Samantha Fairclough
   id: discogs:13779709
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Lich

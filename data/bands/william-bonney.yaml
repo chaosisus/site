@@ -165,7 +165,8 @@ members:
 - name: Garret Cabello
   id: discogs:11404568
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: The Exploration

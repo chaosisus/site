@@ -64,7 +64,9 @@ members:
 - name: Jekot
   id: discogs:2334029
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also:
   - name: Tummo

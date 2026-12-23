@@ -84,7 +84,8 @@ members:
 - name: Felix Lohmann
   id: discogs:5162569
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Chuck Bass

@@ -127,7 +127,8 @@ members:
 - name: Nikos
   id: discogs:1486922
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Antonis Zontiros
@@ -139,7 +140,8 @@ members:
 - name: Takis Zontiros
   id: discogs:1932682
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Giorgos Papageorgiou

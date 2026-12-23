@@ -193,8 +193,97 @@ live:
   embed:
     type: youtube
     video: MhrAHqv0jTA
-members: []
-connected: []
+members:
+- name: Gus Caldwell
+  id: discogs:4220353
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: 60659-c
+    slug: 60659-c
+  - name: Caust
+    slug: caust
+  - name: Ostraca
+    slug: ostraca
+- name: Brian Russo
+  id: discogs:6650441
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Caust
+    slug: caust
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Ostraca
+    slug: ostraca
+  - name: Solomon Solomon
+    slug: solomon-solomon
+- name: John Crogan
+  id: discogs:2788971
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: 60659-c
+    slug: 60659-c
+  - name: Age Sixteen
+    slug: age-sixteen
+  - name: .gif from god
+    slug: gif-from-god
+  - name: Ostraca
+    slug: ostraca
+  - name: Solomon Solomon
+    slug: solomon-solomon
+  - name: Kaoru Nagisa
+    slug: kaoru-nagisa
+- name: Megan Lee McGaughey
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Ostraca
+  slug: ostraca
+  via:
+  - Gus Caldwell
+  - John Crogan
+  - Brian Russo
+- name: .gif from god
+  slug: gif-from-god
+  via:
+  - John Crogan
+  - Brian Russo
+- name: 60659-c
+  slug: 60659-c
+  via:
+  - Gus Caldwell
+  - John Crogan
+- name: Caust
+  slug: caust
+  via:
+  - Gus Caldwell
+  - Brian Russo
+- name: Solomon Solomon
+  slug: solomon-solomon
+  via:
+  - John Crogan
+  - Brian Russo
+- name: Age Sixteen
+  slug: age-sixteen
+  via:
+  - John Crogan
+- name: Kaoru Nagisa
+  slug: kaoru-nagisa
+  via:
+  - John Crogan
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/d2bcf3db-8d40-41c5-9aec-3ca78475ea2a

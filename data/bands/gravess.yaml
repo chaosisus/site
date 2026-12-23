@@ -95,7 +95,8 @@ members:
 - name: Franky Reyes
   id: discogs:12407953
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Bloom Dream
@@ -119,7 +120,9 @@ members:
 - name: Amy Anez
   id: discogs:14271373
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also:
   - name: fingerswoventogether
@@ -131,7 +134,8 @@ members:
 - name: Franklin Reyes
   id: discogs:14326949
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected:

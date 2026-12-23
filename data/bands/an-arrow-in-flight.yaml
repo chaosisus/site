@@ -81,7 +81,28 @@ releases:
   source: https://www.discogs.com/release/5825829-An-Arrow-In-Flight-Filling-The-Sky
   with_links: []
 live: []
-members: []
+members:
+- name: Josh Flemming
+  id: discogs:3887507
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brian Hill
+  id: discogs:1251148
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Griz
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

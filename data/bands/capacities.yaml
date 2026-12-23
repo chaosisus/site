@@ -197,6 +197,8 @@ members:
     slug: null
   - name: Instil
     slug: null
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Chris Flynn
   id: discogs:487038
   status: current
@@ -316,6 +318,10 @@ connected:
   slug: the-saddest-landscape
   via:
   - Eric Mauro
+- name: de facto enscripture
+  slug: de-facto-enscripture
+  via:
+  - Tom Schlatter
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Capacities

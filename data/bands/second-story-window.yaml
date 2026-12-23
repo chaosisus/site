@@ -56,7 +56,39 @@ releases:
       start: 336
   source: https://www.youtube.com/watch?v=3e9H_p7FplM
 live: []
-members: []
+members:
+- name: Chris Grundy
+  id: discogs:4198594
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brian Cook
+  id: discogs:2150980
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Grant Reinero
+  id: discogs:1886784
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ron Johnson
+  id: discogs:2644647
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Heroin
+    slug: heroin
 connected:
 - name: Heroin
   slug: heroin

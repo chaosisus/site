@@ -162,13 +162,16 @@ members:
 - name: Bob Baynor
   id: discogs:2213541
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: Tom Richards
   id: discogs:2213542
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected:

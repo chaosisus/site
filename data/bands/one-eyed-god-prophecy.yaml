@@ -76,10 +76,11 @@ live:
     type: youtube
     video: rZ4AY6dkXls
 members:
-- name: Alex Bibeau
+- name: Alexandre Bibeau
   id: discogs:614646
   status: current
-  roles: []
+  roles:
+  - bass
   years: founded 1995
   also:
   - name: The Black Hand
@@ -89,7 +90,8 @@ members:
 - name: Dominic Poulin
   id: discogs:1780763
   status: current
-  roles: []
+  roles:
+  - vocals
   years: founded 1995
   also: []
 - name: Ugo Desgreniers
@@ -102,13 +104,15 @@ members:
 - name: Jean-Pierre Dionne
   id: discogs:4096766
   status: current
-  roles: []
+  roles:
+  - drums
   years: founded 1995
   also: []
-- name: Seb Phillibert
+- name: Sébastien Philibert
   id: discogs:4096768
   status: current
-  roles: []
+  roles:
+  - guitar
   years: founded 1995
   also: []
 connected: []

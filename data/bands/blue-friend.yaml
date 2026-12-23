@@ -156,13 +156,16 @@ members:
 - name: Sho Tokura
   id: discogs:2758137
   status: former
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Ben
   id: discogs:5018368
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Ryutaro Fujiishi
@@ -170,7 +173,9 @@ members:
   status: former
   roles: []
   years: null
-  also: []
+  also:
+  - name: Agak
+    slug: agak
 - name: Ryuta Suzuki
   id: discogs:6077562
   status: former
@@ -183,7 +188,11 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+connected:
+- name: Agak
+  slug: agak
+  via:
+  - Ryutaro Fujiishi
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Blue+Friend

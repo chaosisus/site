@@ -147,7 +147,8 @@ members:
 - name: Trei Campbell
   id: discogs:2307555
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Beau Navire
@@ -157,7 +158,8 @@ members:
 - name: O Daniel O
   id: discogs:4094126
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Punch
@@ -167,7 +169,9 @@ members:
 - name: Freddie Ruiz
   id: discogs:16636019
   status: current
-  roles: []
+  roles:
+  - vocals
+  - guitar
   years: null
   also:
   - name: '...Who Calls So Loud'

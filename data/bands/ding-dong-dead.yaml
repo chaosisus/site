@@ -105,7 +105,8 @@ members:
 - name: Björn Rave
   id: discogs:1649108
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Resurrectionists

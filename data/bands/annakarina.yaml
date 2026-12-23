@@ -134,7 +134,9 @@ members:
 - name: Shawn Decker
   id: discogs:1385977
   status: current
-  roles: []
+  roles:
+  - drums
+  - vocals
   years: null
   also: []
 - name: Chloe June

@@ -101,7 +101,8 @@ members:
 - name: Laurent Daudin
   id: discogs:1280265
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Peu Être
@@ -109,7 +110,8 @@ members:
 - name: Eric Surmont
   id: discogs:1578031
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Carther Matha
@@ -117,13 +119,16 @@ members:
 - name: Sébastien Fouet
   id: discogs:1578035
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Antoine De Lassée
   id: discogs:1699769
   status: former
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Carther Matha
@@ -131,7 +136,8 @@ members:
 - name: Nicolas Marilleau
   id: discogs:1699770
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected:

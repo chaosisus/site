@@ -53,7 +53,36 @@ releases:
   source: https://nofuneralsound.bandcamp.com/album/past-present-future
   with_links: []
 live: []
-members: []
+members:
+- name: Syukri
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Wan B
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jay
+  id: null
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Uden
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

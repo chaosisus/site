@@ -94,6 +94,8 @@ members:
     slug: worn-through
   - name: Felony for Existing
     slug: felony-for-existing
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 connected:
 - name: '...and no one knew'
   slug: and-no-one-knew
@@ -125,6 +127,10 @@ connected:
   - Edie Quinn
 - name: Felony for Existing
   slug: felony-for-existing
+  via:
+  - Edie Quinn
+- name: de facto enscripture
+  slug: de-facto-enscripture
   via:
   - Edie Quinn
 sources:

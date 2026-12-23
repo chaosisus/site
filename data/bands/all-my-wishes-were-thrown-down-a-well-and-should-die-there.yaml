@@ -145,13 +145,15 @@ members:
 - name: Jerrin Foote
   id: null
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: PJ Myers
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Letters To Catalonia

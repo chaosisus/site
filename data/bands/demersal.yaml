@@ -203,13 +203,17 @@ members:
 - name: Jonas Maigaard
   id: discogs:9737677
   status: current
-  roles: []
+  roles:
+  - guitar
+  - backing vocals
   years: null
   also: []
 - name: Emil Lake
   id: discogs:9737680
   status: current
-  roles: []
+  roles:
+  - drums
+  - backing vocals
   years: null
   also: []
 - name: Sebastian Greis Andersen

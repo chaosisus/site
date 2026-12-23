@@ -91,7 +91,8 @@ members:
 - name: Chad Darby
   id: discogs:1271730
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Samiam
@@ -115,7 +116,8 @@ members:
 - name: John McSwain
   id: discogs:1311345
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Boredoms

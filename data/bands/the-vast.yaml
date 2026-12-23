@@ -52,8 +52,46 @@ releases:
   source: https://thevast.bandcamp.com/album/this-city-is-sinking
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Casey Bourisaw
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: AJ Hofstetter
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Anodes
+    slug: anodes
+- name: Casey Oliver
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Anodes
+    slug: anodes
+- name: Alan Baumann
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Anodes
+  slug: anodes
+  via:
+  - AJ Hofstetter
+  - Casey Oliver
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/The+Vast

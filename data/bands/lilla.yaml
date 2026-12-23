@@ -61,7 +61,21 @@ releases:
       album: 3056867817
   source: https://lillaskramz.bandcamp.com/album/dove-tutto-crolla
 live: []
-members: []
+members:
+- name: Andrea Mancieri
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Francesco Zappia
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

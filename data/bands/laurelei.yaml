@@ -69,7 +69,8 @@ members:
 - name: Chris Kincaid
   id: discogs:643394
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Hopesfall

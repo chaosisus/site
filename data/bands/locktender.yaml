@@ -267,22 +267,29 @@ live:
     type: youtube
     video: daNWAYy0PZM
 members:
-- name: Andrew
+- name: Andrew Kallicragas
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
-- name: Jason
+- name: Jason Kallicragas
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
-  also: []
-- name: Frank
+  also:
+  - name: inosuke
+    slug: inosuke
+- name: Frank Tedeschi
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Brok
@@ -291,7 +298,18 @@ members:
   roles: []
   years: null
   also: []
-connected: []
+- name: Nick Yonce
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: inosuke
+  slug: inosuke
+  via:
+  - Jason Kallicragas
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Locktender

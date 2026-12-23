@@ -127,7 +127,9 @@ members:
 - name: Love Marovich
   id: discogs:16442344
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: Zander Morrison

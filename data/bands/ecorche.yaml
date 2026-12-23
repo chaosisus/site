@@ -95,7 +95,45 @@ releases:
   - name: Her Flyaway Manner
     slug: null
 live: []
-members: []
+members:
+- name: Kyle Gibson
+  id: discogs:3083531
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tom Cabella
+  id: discogs:3083530
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mark Peterson
+  id: discogs:3083532
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matt Bush
+  id: discogs:3083534
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ian Whitmore
+  id: discogs:1716986
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Bright Calm Blue
+    slug: bright-calm-blue
 connected:
 - name: Bright Calm Blue
   slug: bright-calm-blue

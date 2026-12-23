@@ -81,25 +81,29 @@ members:
 - name: Jay Moritz
   id: discogs:1696440
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Nate Rappole
   id: discogs:1756578
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Frayser Micou
   id: discogs:1756579
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Matt Krofcheck
   id: discogs:1825197
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected: []

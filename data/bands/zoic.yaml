@@ -81,13 +81,15 @@ members:
 - name: Ross Gray
   id: null
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Cameron Bledsoe
   id: null
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 connected: []

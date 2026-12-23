@@ -44,7 +44,36 @@ releases:
       album: 3463520538
   source: https://walktrip.bandcamp.com/album/pula-ang-dugong-tumutulo-sa-lupa
 live: []
-members: []
+members:
+- name: Katrina Barlis
+  id: null
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Jhamir Mabunga
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Christian Dave Opiniano
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ivan Casilliano
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

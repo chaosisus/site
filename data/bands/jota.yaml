@@ -94,7 +94,14 @@ releases:
   with_links: []
   with: []
 live: []
-members: []
+members:
+- name: Nici
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

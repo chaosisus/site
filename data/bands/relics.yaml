@@ -122,7 +122,8 @@ members:
 - name: Meghan Minior
   id: discogs:1332033
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Ampere

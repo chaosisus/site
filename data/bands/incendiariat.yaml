@@ -122,7 +122,8 @@ members:
 - name: Pedro Ramírez
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Santiago Quevedo

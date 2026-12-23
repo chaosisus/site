@@ -147,7 +147,9 @@ members:
 - name: Gus Martin
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
+  - bass
   years: null
   also:
   - name: Encyclopedia of American Traitors
@@ -163,7 +165,8 @@ members:
 - name: Samuel Stansbery
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected:

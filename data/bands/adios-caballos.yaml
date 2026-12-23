@@ -85,7 +85,35 @@ releases:
   source: https://adioscaballos.bandcamp.com/album/edificios-abandonados
   with_links: []
 live: []
-members: []
+members:
+- name: Billy
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tolo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sifo
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Lalo
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

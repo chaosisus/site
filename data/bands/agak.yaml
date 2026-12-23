@@ -117,10 +117,59 @@ releases:
   - name: poetry of torch
     slug: poetry-of-torch
 live: []
-members: []
+members:
+- name: Ryutaro Fujiishi
+  id: discogs:6077561
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Blue Friend
+    slug: blue-friend
+- name: Shota Utsunomiya
+  id: discogs:6227540
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Shingo Takatori
+  id: discogs:9605983
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Xonto
+    slug: xonto
+  - name: tetola93
+    slug: tetola93
+- name: Tomoaki Takahashi
+  id: discogs:2758138
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Soichiro Kodama
+  id: discogs:6227539
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected:
 - name: Xonto
   slug: xonto
+  via:
+  - Shingo Takatori
+- name: Blue Friend
+  slug: blue-friend
+  via:
+  - Ryutaro Fujiishi
+- name: tetola93
+  slug: tetola93
   via:
   - Shingo Takatori
 sources:

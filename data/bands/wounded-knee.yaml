@@ -215,7 +215,8 @@ members:
 - name: Shawn Ayala
   id: discogs:4749709
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Kai Warmoth

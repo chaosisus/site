@@ -100,8 +100,14 @@ members:
   status: current
   roles: []
   years: null
-  also: []
-connected: []
+  also:
+  - name: Ria
+    slug: ria
+connected:
+- name: Ria
+  slug: ria
+  via:
+  - Coşkun Yüce
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Saatleri+Ayarlama+Enstit%C3%BCs%C3%BC

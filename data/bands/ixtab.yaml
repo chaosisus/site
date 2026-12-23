@@ -108,7 +108,35 @@ live:
   embed:
     type: youtube
     video: 2OaKiCCosD0
-members: []
+members:
+- name: Naoi
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Toshi
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Taito
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Taka
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

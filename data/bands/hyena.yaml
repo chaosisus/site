@@ -57,7 +57,8 @@ members:
 - name: Alfonso Álvarez Suárez
   id: discogs:3713362
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Enoch Ardon
@@ -70,7 +71,29 @@ members:
 - name: Victoria Fernández-Oruña
   id: discogs:5870043
   status: current
-  roles: []
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dani
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gonzalo
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Raúl
+  id: null
+  status: former
+  roles:
+  - drums
   years: null
   also: []
 connected:

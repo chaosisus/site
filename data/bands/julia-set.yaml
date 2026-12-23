@@ -47,7 +47,44 @@ releases:
       album: 942998516
   source: https://juliasetband.bandcamp.com/album/volume-one
 live: []
-members: []
+members:
+- name: Mark
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matt
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Dustin
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Kevin
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

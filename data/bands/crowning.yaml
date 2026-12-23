@@ -285,7 +285,8 @@ members:
 - name: Lowell Shaffer
   id: discogs:7327711
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Frail Body
@@ -333,7 +334,8 @@ members:
 - name: Trilly James
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: GHOLA

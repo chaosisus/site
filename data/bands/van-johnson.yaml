@@ -123,13 +123,17 @@ members:
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Roads To Shiloh
+    slug: roads-to-shiloh
 - name: Nick DiGaetano
   id: discogs:1702660
   status: current
   roles: []
   years: null
-  also: []
+  also:
+  - name: Roads To Shiloh
+    slug: roads-to-shiloh
 - name: Steve Lam
   id: discogs:1702661
   status: current
@@ -152,7 +156,12 @@ members:
     slug: null
   - name: Shatnr
     slug: null
-connected: []
+connected:
+- name: Roads To Shiloh
+  slug: roads-to-shiloh
+  via:
+  - Andru Butko
+  - Nick DiGaetano
 sources:
 - label: Discogs
   url: https://www.discogs.com/artist/1376992-Van-Johnson

@@ -72,7 +72,9 @@ members:
 - name: Christian DiStasi
   id: discogs:5406592
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Donny Uccellini

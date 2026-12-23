@@ -101,7 +101,31 @@ live:
   embed:
     type: youtube
     video: j9q4Jq-sUog
-members: []
+members:
+- name: Cate Huiras
+  id: discogs:13875823
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Devon Anderson
+  id: discogs:16370566
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Natalie Ivey
+  id: discogs:16370569
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

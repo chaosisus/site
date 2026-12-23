@@ -61,7 +61,42 @@ releases:
       track: 169030969
   source: https://thawr.bandcamp.com/track/sauh
 live: []
-members: []
+members:
+- name: Andi Zephyr
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Akem
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Lukman
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: ARBI
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Piee
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

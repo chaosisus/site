@@ -60,7 +60,34 @@ releases:
   - name: Arcadius
     slug: arcadius
 live: []
-members: []
+members:
+- name: John Terry
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Wyatt Harte
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Peter August
+  id: null
+  status: former
+  roles:
+  - bass
+  - guitar
+  years: null
+  also: []
+- name: Bekim Hida
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

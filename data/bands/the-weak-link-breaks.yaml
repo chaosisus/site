@@ -52,7 +52,49 @@ releases:
   - name: Jonah
     slug: jonah
 live: []
-members: []
+members:
+- name: Tim Gordon
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jay McMillan
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Troy Herstine
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Frederick Ziomek
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: James Ingrassia
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jason Wood
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

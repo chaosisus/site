@@ -256,7 +256,8 @@ members:
 - name: Aurelien Verdant
   id: discogs:1481282
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Daïtro
@@ -266,7 +267,8 @@ members:
 - name: Xav
   id: discogs:1881182
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Hiro

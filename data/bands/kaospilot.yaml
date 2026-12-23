@@ -264,7 +264,8 @@ members:
 - name: Petter Kaos
   id: discogs:1702659
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Abolish
@@ -290,7 +291,8 @@ members:
 - name: Øystein Rånes
   id: discogs:5484426
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Abolish

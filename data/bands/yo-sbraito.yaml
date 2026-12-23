@@ -95,7 +95,42 @@ releases:
   - name: EF'IL
     slug: ef-il
 live: []
-members: []
+members:
+- name: Lorenzo
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Davide
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mattia
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alessio
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Daniele
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -112,10 +112,12 @@ releases:
   with_links: []
 live: []
 members:
-- name: Hunter Hunt-Hendrix
+- name: Haela Hunt-Hendrix
   id: discogs:1692390
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Liturgy

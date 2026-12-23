@@ -94,13 +94,15 @@ members:
 - name: Richard
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Simon
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Robin

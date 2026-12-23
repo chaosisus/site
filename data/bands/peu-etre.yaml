@@ -246,7 +246,10 @@ members:
 - name: Gérome Desmaison
   id: discogs:1202018
   status: current
-  roles: []
+  roles:
+  - guitar
+  - bass
+  - vocals
   years: null
   also:
   - name: Amanda Woodward
@@ -275,7 +278,9 @@ members:
 - name: Laurent Daudin
   id: discogs:1280265
   status: current
-  roles: []
+  roles:
+  - guitar
+  - bass
   years: null
   also:
   - name: Alcatraz
@@ -285,7 +290,8 @@ members:
 - name: Sébastien Janouin
   id: discogs:1699768
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Carther Matha

@@ -237,34 +237,38 @@ live:
     type: youtube
     video: OyaOGwsAvPc
 members:
-- name: Connor Kelliher
-  id: discogs:14903890
-  status: former
-  roles: []
-  years: null
-  also: []
 - name: Andrew Trow
   id: discogs:17356627
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: David Lemmel
   id: discogs:17356630
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Aidan Lavoie
   id: discogs:17356624
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Nathan Wright
   id: discogs:14885853
   status: current
   roles: []
+  years: null
+  also: []
+- name: Connor Kelliher
+  id: discogs:14903890
+  status: former
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

@@ -80,7 +80,42 @@ releases:
   - name: Deadseraphim
     slug: deadseraphim
 live: []
-members: []
+members:
+- name: Nick Cappelletti
+  id: discogs:7331819
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Casey Moore
+  id: discogs:4866421
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Adam Barsana
+  id: discogs:4479615
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Casey Counard
+  id: discogs:12343894
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Kevin Counard
+  id: discogs:12343897
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -94,7 +94,35 @@ releases:
       album: 196120183
   source: https://www.discogs.com/release/36902700--Eight-Kuinka-Löydän-Luoksesi
 live: []
-members: []
+members:
+- name: Iikka Henriksson
+  id: discogs:4203590
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Kalle Rasinkangas
+  id: discogs:2890257
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Pekka Korhonen
+  id: discogs:4203589
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Teemu Iltola
+  id: discogs:3381232
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

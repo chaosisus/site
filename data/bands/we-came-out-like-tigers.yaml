@@ -120,7 +120,9 @@ members:
 - name: Fabian Devlin
   id: discogs:5388499
   status: current
-  roles: []
+  roles:
+  - guitar
+  - backing vocals
   years: null
   also:
   - name: Dawn Ray'd
@@ -128,13 +130,16 @@ members:
 - name: Michael Oliver Smith
   id: discogs:5388500
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Simon Barr
   id: discogs:5388503
   status: current
-  roles: []
+  roles:
+  - vocals
+  - violin
   years: null
   also:
   - name: Dawn Ray'd
@@ -142,7 +147,8 @@ members:
 - name: Matthew Broadley
   id: discogs:7466651
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Dawn Ray'd

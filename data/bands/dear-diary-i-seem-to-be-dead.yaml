@@ -90,7 +90,8 @@ members:
 - name: Bryan Funck
   id: discogs:1565895
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Thou

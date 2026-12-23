@@ -120,7 +120,8 @@ members:
 - name: Matt
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected:

@@ -96,6 +96,8 @@ members:
     slug: static-intervals
   - name: WORN THROUGH
     slug: worn-through
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 connected:
 - name: '...and no one knew'
   slug: and-no-one-knew
@@ -127,6 +129,10 @@ connected:
   - Edie Quinn
 - name: WORN THROUGH
   slug: worn-through
+  via:
+  - Edie Quinn
+- name: de facto enscripture
+  slug: de-facto-enscripture
   via:
   - Edie Quinn
 sources:

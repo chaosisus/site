@@ -135,25 +135,29 @@ members:
 - name: Kate
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Nicolás
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Harold
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Hugo
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

@@ -229,7 +229,9 @@ members:
 - name: Joseph
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Nicole

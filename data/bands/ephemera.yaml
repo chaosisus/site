@@ -186,7 +186,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Via Fondo
+    slug: via-fondo
 - name: Mattias Musikka
   id: discogs:4747676
   status: current
@@ -282,6 +284,10 @@ connected:
   slug: the-longer-we-stray-from-the-light
   via:
   - Shawn Michael Decker
+- name: Via Fondo
+  slug: via-fondo
+  via:
+  - Karl Nilsson
 sources:
 - label: Bandcamp
   url: https://ephemeraproject.bandcamp.com

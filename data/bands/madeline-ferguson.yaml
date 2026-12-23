@@ -109,7 +109,8 @@ members:
 - name: Eric Busta
   id: discogs:1469785
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: End Of A Year
@@ -121,7 +122,8 @@ members:
 - name: Dick Rhee
   id: discogs:6164698
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: The Assailant

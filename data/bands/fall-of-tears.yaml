@@ -103,7 +103,8 @@ members:
 - name: Koide
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected: []

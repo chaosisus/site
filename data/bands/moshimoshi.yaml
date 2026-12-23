@@ -108,7 +108,8 @@ members:
 - name: Janne Ahtiainen
   id: discogs:9244330
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected: []

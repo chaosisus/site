@@ -98,19 +98,22 @@ members:
 - name: Ryan McGill
   id: discogs:2283158
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Alan Rowe
   id: discogs:4110532
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Kevin Clark
   id: discogs:4110533
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: The Acrylics
@@ -118,7 +121,8 @@ members:
 - name: Chris Story
   id: discogs:1303823
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: The Anasazi
@@ -136,7 +140,8 @@ members:
 - name: Scott Aaron Dombrowski
   id: discogs:2309562
   status: former
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Melted Gumby

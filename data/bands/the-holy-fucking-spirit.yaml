@@ -54,7 +54,8 @@ members:
 - name: Larry Everett
   id: discogs:1567666
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Welcome the Plague Year
@@ -70,7 +71,8 @@ members:
 - name: Teddy Griffith
   id: discogs:1678342
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Five O'Clock Heroes
@@ -80,7 +82,9 @@ members:
 - name: Benn Roe
   id: discogs:1678343
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: A Petal Fallen

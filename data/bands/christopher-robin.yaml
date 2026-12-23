@@ -54,6 +54,34 @@ releases:
       start: 436
   source: https://www.youtube.com/watch?v=tUUBwLyuKGA
 live: []
-members: []
+members:
+- name: Avalon Kalin
+  id: discogs:2369025
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Andy Sells
+  id: discogs:461314
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tony Palmasani
+  id: discogs:3346382
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rob Booher
+  id: discogs:3346381
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources: []

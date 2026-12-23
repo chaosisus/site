@@ -159,7 +159,8 @@ members:
 - name: Erik Funk
   id: discogs:644446
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Dillinger Four

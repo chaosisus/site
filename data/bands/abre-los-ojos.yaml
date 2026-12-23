@@ -80,7 +80,29 @@ live:
   embed:
     type: youtube
     video: gBA2Fg9laDg
-members: []
+members:
+- name: D
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: G
+  id: null
+  status: former
+  roles:
+  - guitar
+  - bass
+  years: null
+  also: []
+- name: N
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

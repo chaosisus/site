@@ -70,7 +70,23 @@ releases:
   source: https://zegemabeachrecords.bandcamp.com/album/a-shadow-circuit
   with_links: []
 live: []
-members: []
+members:
+- name: Stephen Smith
+  id: discogs:5214309
+  status: former
+  roles:
+  - vocals
+  - drums
+  years: null
+  also: []
+- name: Caroline Fukuchi
+  id: discogs:5214308
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

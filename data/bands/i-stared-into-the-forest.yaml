@@ -119,19 +119,22 @@ members:
 - name: Andrei
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Bogdan
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Claudiu
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected: []

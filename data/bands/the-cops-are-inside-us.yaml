@@ -199,8 +199,36 @@ live:
   embed:
     type: youtube
     video: 7tvJHzwLPus
-members: []
-connected: []
+members:
+- name: Hirofumi Toguchi
+  id: discogs:2675774
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tomoya Hanashiro
+  id: discogs:2675772
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Hiroyuki Yamagisawa
+  id: discogs:2675773
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Unripe
+    slug: unripe
+connected:
+- name: Unripe
+  slug: unripe
+  via:
+  - Hiroyuki Yamagisawa
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/THE+COPS+ARE+INSIDE+US

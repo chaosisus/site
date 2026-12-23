@@ -49,7 +49,29 @@ releases:
   source: https://trelkovskyxx.bandcamp.com/album/le-stesse-cose-ritornano
   with_links: []
 live: []
-members: []
+members:
+- name: Francesco
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Nicolò
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Fulvio
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

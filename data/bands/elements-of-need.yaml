@@ -154,7 +154,8 @@ members:
 - name: Eric Wareheim
   id: discogs:1079390
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Ink & Dagger

@@ -105,7 +105,30 @@ releases:
   - name: もう少しの暦
     slug: null
 live: []
-members: []
+members:
+- name: Syun Miyagawa
+  id: discogs:6371611
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kazuki Iharada
+  id: discogs:6371612
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: Motoki Nakano
+  id: discogs:6371610
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

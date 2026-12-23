@@ -192,7 +192,8 @@ members:
 - name: Yannick Lorrain
   id: discogs:1587147
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Tragedy
@@ -204,7 +205,8 @@ members:
 - name: Karl
   id: discogs:1971823
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Double Think
@@ -237,13 +239,15 @@ members:
 - name: Matt Bruce
   id: discogs:1971825
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Geoff Cousens
   id: discogs:1971826
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

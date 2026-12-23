@@ -216,7 +216,8 @@ members:
 - name: Alessandro Zanotti
   id: discogs:1737491
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Ornaments
@@ -268,7 +269,8 @@ members:
 - name: Andrea Ghiacci
   id: discogs:3429124
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Mourn
@@ -280,7 +282,9 @@ members:
 - name: Davide Gherardi
   id: discogs:4828183
   status: current
-  roles: []
+  roles:
+  - guitar
+  - keyboards
   years: null
   also:
   - name: Ornaments
@@ -294,7 +298,9 @@ members:
 - name: Rocco Rampino
   id: discogs:1236936
   status: former
-  roles: []
+  roles:
+  - guitar
+  - keyboards
   years: null
   also:
   - name: La Quiete

@@ -66,7 +66,30 @@ releases:
   source: https://stateofmindrecordings.bandcamp.com/album/your-mess-as-much-as-mine
   with_links: []
 live: []
-members: []
+members:
+- name: Robin
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Carl
+  id: null
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Alex
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

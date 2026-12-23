@@ -60,7 +60,8 @@ members:
 - name: Michael Poorman
   id: discogs:369326
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: The Shyness Clinic
@@ -72,7 +73,8 @@ members:
 - name: Aaron Turner
   id: discogs:371617
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: House Of Low Culture
@@ -102,7 +104,8 @@ members:
 - name: Josh English
   id: discogs:407166
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Cast Iron Hike
@@ -137,7 +140,8 @@ members:
 - name: Matthew Firestone
   id: discogs:4195011
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 connected: []

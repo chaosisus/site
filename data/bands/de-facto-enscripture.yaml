@@ -68,8 +68,137 @@ releases:
   source: https://middlemanrecords.bandcamp.com/album/sardonic-entropy-nexus
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Tom Schlatter
+  id: discogs:294017
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Capacities
+    slug: capacities
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Hundreds of AU
+    slug: hundreds-of-au
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Saetia
+    slug: saetia
+  - name: The Assistant
+    slug: the-assistant
+  - name: This Ship Will Sink
+    slug: this-ship-will-sink
+  - name: What of Us
+    slug: what-of-us
+  - name: You and I
+    slug: you-and-i
+  - name: Metastatic
+    slug: metastatic
+- name: Edie Quinn
+  id: person:edie-quinn
+  status: current
+  roles:
+  - drums
+  - guitar
+  years: null
+  also:
+  - name: '...and no one knew'
+    slug: and-no-one-knew
+  - name: birthsite
+    slug: birthsite
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Déraciné
+    slug: deracine
+  - name: It's All Quiet Here
+    slug: it-s-all-quiet-here
+  - name: Metastatic
+    slug: metastatic
+  - name: Static Intervals
+    slug: static-intervals
+  - name: WORN THROUGH
+    slug: worn-through
+  - name: Felony for Existing
+    slug: felony-for-existing
+connected:
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Edie Quinn
+  - Tom Schlatter
+- name: Metastatic
+  slug: metastatic
+  via:
+  - Edie Quinn
+  - Tom Schlatter
+- name: '...and no one knew'
+  slug: and-no-one-knew
+  via:
+  - Edie Quinn
+- name: birthsite
+  slug: birthsite
+  via:
+  - Edie Quinn
+- name: Capacities
+  slug: capacities
+  via:
+  - Tom Schlatter
+- name: Déraciné
+  slug: deracine
+  via:
+  - Edie Quinn
+- name: Felony for Existing
+  slug: felony-for-existing
+  via:
+  - Edie Quinn
+- name: Hundreds of AU
+  slug: hundreds-of-au
+  via:
+  - Tom Schlatter
+- name: It's All Quiet Here
+  slug: it-s-all-quiet-here
+  via:
+  - Edie Quinn
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Tom Schlatter
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Tom Schlatter
+- name: Saetia
+  slug: saetia
+  via:
+  - Tom Schlatter
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Edie Quinn
+- name: The Assistant
+  slug: the-assistant
+  via:
+  - Tom Schlatter
+- name: This Ship Will Sink
+  slug: this-ship-will-sink
+  via:
+  - Tom Schlatter
+- name: What of Us
+  slug: what-of-us
+  via:
+  - Tom Schlatter
+- name: WORN THROUGH
+  slug: worn-through
+  via:
+  - Edie Quinn
+- name: You and I
+  slug: you-and-i
+  via:
+  - Tom Schlatter
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/de+facto+enscripture

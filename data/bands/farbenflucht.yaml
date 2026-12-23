@@ -82,7 +82,35 @@ live:
   embed:
     type: youtube
     video: 64q2sx44yxw
-members: []
+members:
+- name: Ralle
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Hendrik
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Hannes
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Falk
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

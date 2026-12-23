@@ -98,7 +98,8 @@ members:
 - name: Taufiq
   id: null
   status: former
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Colours Octave
@@ -127,7 +128,22 @@ members:
 - name: Daniel
   id: null
   status: former
-  roles: []
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nofrizal
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Fauzan Aziz
+  id: null
+  status: former
+  roles:
+  - guitar
   years: null
   also: []
 connected:

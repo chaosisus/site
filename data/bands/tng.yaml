@@ -107,7 +107,8 @@ members:
 - name: Alden Mallo
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Mykill Seño
@@ -119,25 +120,29 @@ members:
 - name: Eg Cruz
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Buwi Mariano
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Jaybee Martin
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Kim Suico
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected: []

@@ -92,7 +92,35 @@ releases:
   - name: мятеж
     slug: myatezh
 live: []
-members: []
+members:
+- name: Kirill Kalach
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Vlad Piston
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ivan Pop
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Pavel Mogol
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

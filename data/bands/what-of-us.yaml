@@ -152,6 +152,8 @@ members:
     slug: null
   - name: Instil
     slug: null
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Eric Annicchiarico
   id: discogs:4988959
   status: current
@@ -225,6 +227,10 @@ connected:
   slug: the-saddest-landscape
   via:
   - Eric Mauro
+- name: de facto enscripture
+  slug: de-facto-enscripture
+  via:
+  - Tom Schlatter
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/9a639827-804e-4b86-b706-4960893fcdef

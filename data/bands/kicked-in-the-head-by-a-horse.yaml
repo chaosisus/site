@@ -185,7 +185,36 @@ live:
   embed:
     type: youtube
     video: lDerHIucgnk
-members: []
+members:
+- name: V
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Larry Rupp
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jake Laurine
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Nate Hoff
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

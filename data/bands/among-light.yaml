@@ -51,7 +51,22 @@ releases:
   source: https://tombtreetapes.bandcamp.com/album/among-light
   with_links: []
 live: []
-members: []
+members:
+- name: Matt
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Frank
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

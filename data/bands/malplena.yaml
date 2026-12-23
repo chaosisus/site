@@ -81,7 +81,42 @@ releases:
   - name: no hay futuro
     slug: null
 live: []
-members: []
+members:
+- name: María
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Mateo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Amaro
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gaspar
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Kevin
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

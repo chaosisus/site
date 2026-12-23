@@ -139,7 +139,22 @@ live:
   embed:
     type: youtube
     video: pViOmjzDpZE
-members: []
+members:
+- name: Wade Hall
+  id: discogs:14933543
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Spencer Sisson
+  id: discogs:14933546
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -92,13 +92,19 @@ members:
   years: null
   also: []
 - name: Antonio Rodio
-  id: null
+  id: person:antonio-rodio
   status: current
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: Dhole
+    slug: dhole
+connected:
+- name: Dhole
+  slug: dhole
+  via:
+  - Antonio Rodio
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/7378dfa0-b656-47f1-b630-889bfc7de409

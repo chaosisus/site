@@ -69,7 +69,8 @@ members:
 - name: Justin Graves
   id: discogs:998495
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Neil Perry
@@ -81,7 +82,8 @@ members:
 - name: Josh Jakubowski
   id: discogs:1204182
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Neil Perry
@@ -103,16 +105,45 @@ members:
     slug: null
   - name: Get Fucked
     slug: null
+- name: Kevin Hardy
+  id: discogs:826774
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+- name: Chris Smith
+  id: discogs:1409770
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
 connected:
 - name: Neil Perry
   slug: neil-perry
   via:
   - Josh Jakubowski
   - Justin Graves
+  - Chris Smith
 - name: Joshua Fit For Battle
   slug: joshua-fit-for-battle
   via:
   - Josh Jakubowski
+  - Kevin Hardy
+- name: Welcome the Plague Year
+  slug: welcome-the-plague-year
+  via:
+  - Kevin Hardy
+  - Chris Smith
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3eccb45d-143c-445f-9e9a-bd02365380e9

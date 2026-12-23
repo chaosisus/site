@@ -99,6 +99,8 @@ members:
     slug: ostraca
   - name: Caust
     slug: caust
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: John Crogan
   id: discogs:2788971
   status: current
@@ -116,6 +118,8 @@ members:
     slug: kaoru-nagisa
   - name: Solomon Solomon
     slug: solomon-solomon
+  - name: Kilgore Trout
+    slug: kilgore-trout
 connected:
 - name: Caust
   slug: caust
@@ -164,6 +168,11 @@ connected:
 - name: Solomon Solomon
   slug: solomon-solomon
   via:
+  - John Crogan
+- name: Kilgore Trout
+  slug: kilgore-trout
+  via:
+  - Gus Caldwell
   - John Crogan
 sources:
 - label: Last.fm

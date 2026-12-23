@@ -53,7 +53,29 @@ releases:
   source: https://confusionspecialistrecords.bandcamp.com/album/katosit-tera-lehtiin-kirkkaudessa-ja-en-na-hnyt-sinua-ena-a-koskaan
   with_links: []
 live: []
-members: []
+members:
+- name: Rami Virta
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Olavi Ermala
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Konsta Airisto
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

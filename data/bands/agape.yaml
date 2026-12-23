@@ -53,7 +53,51 @@ releases:
   - name: Featherweight
     slug: null
 live: []
-members: []
+members:
+- name: Josh Cormier
+  id: discogs:7428773
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Amitié
+    slug: amitie
+- name: Trever Lareau
+  id: discogs:7428770
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Amitié
+    slug: amitie
+- name: Matthew Morales
+  id: discogs:5765427
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: A Mola Mola
+    slug: a-mola-mola
+  - name: Amitié
+    slug: amitie
+  - name: Tall Ships Set Sail
+    slug: tall-ships-set-sail
+  - name: Terror Eyes
+    slug: terror-eyes
+  - name: Worst Days
+    slug: worst-days
+- name: Gerry Narcisse
+  id: discogs:7428772
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Amitié
+    slug: amitie
 connected:
 - name: A Mola Mola
   slug: a-mola-mola
@@ -63,6 +107,9 @@ connected:
   slug: amitie
   via:
   - Matthew Morales
+  - Josh Cormier
+  - Trever Lareau
+  - Gerry Narcisse
 - name: Tall Ships Set Sail
   slug: tall-ships-set-sail
   via:

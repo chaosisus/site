@@ -318,19 +318,24 @@ members:
 - name: Chaz Hewitt
   id: discogs:5671660
   status: former
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: Clyde
   id: discogs:15103142
   status: former
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 - name: Rob
   id: discogs:16817221
   status: former
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 connected: []

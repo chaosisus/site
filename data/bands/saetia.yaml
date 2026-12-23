@@ -312,6 +312,8 @@ members:
     slug: null
   - name: Lacrima
     slug: null
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Greg Drudy
   id: discogs:1107516
   status: former
@@ -419,6 +421,10 @@ connected:
   - Steve Roche
 - name: You and I
   slug: you-and-i
+  via:
+  - Tom Schlatter
+- name: de facto enscripture
+  slug: de-facto-enscripture
   via:
   - Tom Schlatter
 sources:

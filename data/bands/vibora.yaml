@@ -148,25 +148,31 @@ members:
 - name: Xabi Arratibel
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - backing vocals
   years: null
   also: []
 - name: Jorge González
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Fabio Oñate
   id: null
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also: []
 - name: Goio Saenz
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 connected: []

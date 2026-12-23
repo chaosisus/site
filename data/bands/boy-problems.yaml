@@ -95,22 +95,11 @@ releases:
   with_links: []
 live: []
 members:
-- name: Hate Vacation
-  id: mb:b6daf640-3924-441d-a1b4-90ccacbbd410
-  status: current
-  roles: []
-  years: null
-  also:
-  - name: Boys & Sex
-    slug: null
-  - name: Snowing
-    slug: null
-  - name: Storm the Bastille
-    slug: storm-the-bastille
 - name: Matthew Christopher Wirick
   id: discogs:2349957
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Storm the Bastille

@@ -130,7 +130,8 @@ members:
 - name: Chris Story
   id: discogs:1303823
   status: former
-  roles: []
+  roles:
+  - instruments
   years: null
   also:
   - name: Makara

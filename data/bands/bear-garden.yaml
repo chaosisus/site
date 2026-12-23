@@ -92,7 +92,9 @@ members:
 - name: Chris LeBlanc
   id: discogs:11469881
   status: former
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: The Crunchy Bunch
@@ -104,13 +106,16 @@ members:
 - name: Evan Morse
   id: discogs:12337903
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Mikey Ferrin
   id: discogs:12337906
   status: former
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 connected: []

@@ -160,7 +160,8 @@ members:
 - name: Julinho Miranda
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Tarik Leandro
@@ -180,7 +181,8 @@ members:
 - name: Oswaldo Zapata
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected: []

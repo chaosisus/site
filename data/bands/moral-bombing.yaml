@@ -93,7 +93,36 @@ releases:
       album: 4229850526
   source: https://spleencorerecords.bandcamp.com/album/sc31-chrysopoeia
 live: []
-members: []
+members:
+- name: B
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: M
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: N
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: O
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

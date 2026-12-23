@@ -78,6 +78,8 @@ members:
     slug: you-and-i
   - name: Metastatic
     slug: metastatic
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Shawn Decker
   id: discogs:3073793
   status: current
@@ -201,6 +203,10 @@ connected:
   slug: ephemera
   via:
   - Shawn Decker
+- name: de facto enscripture
+  slug: de-facto-enscripture
+  via:
+  - Tom Schlatter
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Lizarel

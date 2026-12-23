@@ -111,7 +111,50 @@ live:
   embed:
     type: youtube
     video: 1kT68bLfzpQ
-members: []
+members:
+- name: Vasco Paredes
+  id: discogs:16697248
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Vincente Soto
+  id: discogs:3971166
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Diego Perez
+  id: discogs:800052
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Mateo Monterrosa
+  id: discogs:16697251
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Fernando Valdiviezo
+  id: discogs:7158610
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Vigurea
+  id: discogs:16697254
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

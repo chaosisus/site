@@ -119,7 +119,8 @@ members:
 - name: Aiden Bessent
   id: discogs:12683252
   status: current
-  roles: []
+  roles:
+  - instruments
   years: null
   also:
   - name: PSYCHO-FRAME

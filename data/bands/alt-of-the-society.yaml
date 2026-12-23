@@ -68,7 +68,36 @@ releases:
   - name: nonrem
     slug: null
 live: []
-members: []
+members:
+- name: Toshiki
+  id: null
+  status: former
+  roles:
+  - vocals
+  - bass
+  years: null
+  also: []
+- name: AKIRA
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tetsutaro
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Kouta
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

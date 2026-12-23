@@ -85,7 +85,45 @@ releases:
   - name: Hose
     slug: null
 live: []
-members: []
+members:
+- name: James Mutch
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Matt Engelsman
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Chris Theodoropoulos
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Josh Ohler
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Evan Winther
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

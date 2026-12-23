@@ -114,6 +114,8 @@ members:
     slug: null
   - name: Metastatic
     slug: metastatic
+  - name: de facto enscripture
+    slug: de-facto-enscripture
 - name: Chris Woodford
   id: mb:6e51fea0-28c4-426c-9a1f-3c59302f657e
   status: current
@@ -211,6 +213,10 @@ connected:
   slug: ephemera
   via:
   - Shawn Michael Decker
+- name: de facto enscripture
+  slug: de-facto-enscripture
+  via:
+  - Thomas Schlatter
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/702e6e6a-2523-4721-99f9-77b3fefad0c1

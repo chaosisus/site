@@ -40,7 +40,35 @@ releases:
       album: 275061655
   source: https://imlascreamo.bandcamp.com/album/-
 live: []
-members: []
+members:
+- name: Danylo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Anastasiia
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Anatolii
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dmytro
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

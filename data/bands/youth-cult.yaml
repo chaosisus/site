@@ -46,7 +46,28 @@ releases:
   source: https://youthcvlt.bandcamp.com/album/s-t-tape
   with_links: []
 live: []
-members: []
+members:
+- name: M.
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: S.
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: O.
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

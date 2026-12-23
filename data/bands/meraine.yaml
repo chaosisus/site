@@ -79,35 +79,56 @@ releases:
   with: []
 live: []
 members:
-- name: Jan
+- name: Jan Tester
   status: current
-  roles: []
+  roles:
+  - drums
+  - vocals
   years: null
   also:
   - name: Akela
     slug: null
-- name: Simon
+  - name: IDYLL
+    slug: idyll
+  id: person:jan-tester
+- name: Simon Akhtarruzzaman
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Akela
     slug: null
-- name: Joti
+  - name: IDYLL
+    slug: idyll
+  id: person:simon-akhtarruzzaman
+- name: Joti Stefanidis
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Akela
     slug: null
-- name: Flo
+  - name: IDYLL
+    slug: idyll
+  id: person:joti-stefanidis
+- name: Florian Gering
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Akela
     slug: null
-connected: []
+connected:
+- name: IDYLL
+  slug: idyll
+  via:
+  - Joti Stefanidis
+  - Simon Akhtarruzzaman
+  - Jan Tester
 sources:
 - label: Bandcamp
   url: https://meraine.bandcamp.com

@@ -162,7 +162,8 @@ members:
 - name: Peter
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Max

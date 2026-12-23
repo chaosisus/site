@@ -60,17 +60,45 @@ releases:
   - name: Young Mountain
     slug: young-mountain
 live: []
-members: []
+members:
+- name: Jacob
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Janice Miner
+    slug: janice-miner
+- name: Joánn
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tobias
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Janice Miner
+    slug: janice-miner
+  - name: To Languish
+    slug: to-languish
 connected:
 - name: Janice Miner
   slug: janice-miner
   via:
-  - Tobias Backman
-  - Jacob Osborn
+  - Tobias
+  - Jacob
 - name: To Languish
   slug: to-languish
   via:
   - Jonna Wiberg
+  - Tobias
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Vivre+sa+vie

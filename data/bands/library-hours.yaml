@@ -87,7 +87,16 @@ releases:
   source: https://libraryhours.bandcamp.com/album/ep2-2
   with_links: []
 live: []
-members: []
+members:
+- name: Frank Passantino
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - lyrics
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

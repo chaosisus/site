@@ -51,7 +51,35 @@ releases:
   source: https://bocanegrapunx.bandcamp.com/album/st
   with_links: []
 live: []
-members: []
+members:
+- name: Johan Navarro
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chabe Martínez
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Erick Betancourt
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alonso Mangosta Esquinca
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

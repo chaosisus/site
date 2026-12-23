@@ -133,19 +133,24 @@ members:
 - name: Tommy Norin
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 - name: Daniel Loefgren
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - synthesizer
+  - vocals
   years: null
   also: []
 - name: Sebastian Stralucke
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also: []
 connected: []

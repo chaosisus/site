@@ -61,7 +61,8 @@ members:
 - name: Cory Linstrum
   id: discogs:2505907
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: End Of The Line
@@ -111,7 +112,8 @@ members:
 - name: Chris Pontius
   id: discogs:2817306
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: The Cast of Jackass

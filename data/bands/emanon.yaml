@@ -69,7 +69,51 @@ releases:
   source: https://musicbrainz.org/release-group/bf7f75e3-b35d-4002-8ed4-086bd8ce8857
   with_links: []
 live: []
-members: []
+members:
+- name: Mareks Jēkabsons
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Anete Burve
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mikus Alksnis
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mārcis
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Krists
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Klāvs Zariņš
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: MusicBrainz

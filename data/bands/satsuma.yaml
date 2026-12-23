@@ -54,7 +54,37 @@ releases:
   source: https://tombtreetapes.bandcamp.com/album/this-is-my-outside-voice
   with_links: []
 live: []
-members: []
+members:
+- name: Jimbo Bruce
+  id: discogs:15976647
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dan Riehl
+  id: discogs:3202869
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Con Mcp
+  id: discogs:15976650
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Matt Jett
+  id: discogs:15976653
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
 connected: []
 sources:
 - label: Discogs

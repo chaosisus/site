@@ -156,7 +156,9 @@ members:
 - name: Brent Stegeman
   id: discogs:855399
   status: former
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Whitehorse

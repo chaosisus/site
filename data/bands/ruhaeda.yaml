@@ -70,7 +70,9 @@ members:
 - name: Nick Barnett
   id: discogs:906378
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also:
   - name: Makara
@@ -84,7 +86,8 @@ members:
 - name: Duwayne Andersen
   id: discogs:1310077
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Takaru
@@ -96,7 +99,8 @@ members:
 - name: Jerry Andersen
   id: discogs:1785019
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Daikon
@@ -118,7 +122,9 @@ members:
 - name: Matt Driscoll
   id: discogs:2154859
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also:
   - name: Makara

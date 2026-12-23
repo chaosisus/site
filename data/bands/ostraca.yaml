@@ -258,6 +258,8 @@ members:
     slug: caust
   - name: 60659-c
     slug: 60659-c
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: John Crogan
   id: discogs:2788971
   status: current
@@ -279,6 +281,8 @@ members:
     slug: solomon-solomon
   - name: 60659-c
     slug: 60659-c
+  - name: Kilgore Trout
+    slug: kilgore-trout
 - name: Brian Russo
   id: discogs:6650441
   status: current
@@ -292,6 +296,8 @@ members:
     slug: gif-from-god
   - name: Solomon Solomon
     slug: solomon-solomon
+  - name: Kilgore Trout
+    slug: kilgore-trout
 connected:
 - name: Caust
   slug: caust
@@ -321,6 +327,12 @@ connected:
   via:
   - Gus Caldwell
   - John Crogan
+- name: Kilgore Trout
+  slug: kilgore-trout
+  via:
+  - Gus Caldwell
+  - John Crogan
+  - Brian Russo
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/255b1258-9998-4040-8662-528902b5e639

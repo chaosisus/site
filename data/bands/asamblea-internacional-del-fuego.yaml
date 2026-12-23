@@ -378,7 +378,8 @@ members:
 - name: Juan Francisco Peña
   id: discogs:10329112
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: No Pueden Matarnos A Todos

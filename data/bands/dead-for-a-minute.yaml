@@ -130,7 +130,8 @@ members:
 - name: Geoffrey Lolli
   id: discogs:2160709
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Meny Hellkin
@@ -148,7 +149,8 @@ members:
 - name: Samuel Niefer
   id: discogs:3260733
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Strong As Ten
@@ -158,7 +160,8 @@ members:
 - name: Fabien Simon
   id: discogs:3263174
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Strong As Ten
@@ -178,7 +181,8 @@ members:
 - name: Florian Schall
   id: discogs:2160706
   status: former
-  roles: []
+  roles:
+  - vocals
   years: null
   also:
   - name: Strong As Ten

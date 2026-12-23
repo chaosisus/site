@@ -120,6 +120,7 @@ members:
   status: current
   roles:
   - drums
+  - vocals
   years: null
   also: []
 - name: Vinícius Sampaio
@@ -127,6 +128,7 @@ members:
   status: current
   roles:
   - guitar
+  - vocals
   years: null
   also: []
 - name: Pablo Pessanha
@@ -142,6 +144,8 @@ members:
   status: former
   roles:
   - guitar
+  - bass
+  - vocals
   years: null
   also: []
 - name: Daniel Duarte
@@ -149,27 +153,6 @@ members:
   status: former
   roles:
   - drums
-  years: null
-  also: []
-- name: Passos Largos
-  id: null
-  status: former
-  roles: []
-  years: null
-  also: []
-- name: Barbara Guanais
-  id: null
-  status: former
-  roles:
-  - synthesizer
-  years: null
-  also: []
-- name: Moiseis Oliveira
-  id: null
-  status: former
-  roles:
-  - guitar
-  - vocals
   years: null
   also: []
 - name: Francisco Franco

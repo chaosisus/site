@@ -73,7 +73,37 @@ live:
   embed:
     type: youtube
     video: vjSL_SQYBbQ
-members: []
+members:
+- name: Joaquin Vasquez
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Rodrigo Lucero
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Eduardo Valdivia
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Fabrizio Ramirez
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -86,19 +86,13 @@ members:
   roles:
   - drums
   - vocals
+  years: null
+  also: []
+- name: Hélèna
+  id: null
+  status: current
+  roles:
   - guitar
-  years: null
-  also: []
-- name: Meufs
-  id: null
-  status: current
-  roles: []
-  years: null
-  also: []
-- name: Non-Binaire
-  id: null
-  status: current
-  roles: []
   years: null
   also: []
 connected: []

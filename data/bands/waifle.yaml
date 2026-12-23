@@ -236,7 +236,8 @@ members:
 - name: Eric Twiddy
   id: discogs:1527139
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Mark Eyestone

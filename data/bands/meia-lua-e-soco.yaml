@@ -53,13 +53,67 @@ releases:
   source: https://meialuaesoco.bandcamp.com/album/meia-lua-e-soco-a-todos-os-nossos-amigos
   with_links: []
 live: []
-members: []
+members:
+- name: Sylvio
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Makazumba
+    slug: makazumba
+- name: Humberto
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Makazumba
+    slug: makazumba
+- name: Bola
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Leo
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Cubano
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Beiquinho
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Pitoco
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected:
 - name: Makazumba
   slug: makazumba
   via:
-  - Sylvio Scarpeline
-  - Humberto “Hands” Roque
+  - Sylvio
+  - Humberto
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/meia+lua+e+soco

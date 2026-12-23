@@ -110,13 +110,17 @@ live:
     type: youtube
     video: MOKdcQzu9yU
 members:
-- name: Mutlu
-  id: null
+- name: Mutlu Oral
+  id: person:mutlu-oral
   status: current
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: pembe
+    slug: pembe
+  - name: Ria
+    slug: ria
 - name: Onur
   id: null
   status: current
@@ -138,7 +142,15 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: pembe
+  slug: pembe
+  via:
+  - Mutlu Oral
+- name: Ria
+  slug: ria
+  via:
+  - Mutlu Oral
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Jornada+Del+Muerto

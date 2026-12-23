@@ -52,7 +52,37 @@ releases:
   source: https://catabasisrecords.bandcamp.com/album/-
   with_links: []
 live: []
-members: []
+members:
+- name: Yusuke
+  id: discogs:7262548
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Strong
+  id: discogs:11716886
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ken
+  id: discogs:11716892
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Maa
+  id: discogs:11716895
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

@@ -99,7 +99,8 @@ members:
 - name: Jérôme Considérant
   id: discogs:4304484
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Castles

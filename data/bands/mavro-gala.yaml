@@ -118,7 +118,8 @@ members:
 - name: Alex B
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
 - name: Giannis G

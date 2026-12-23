@@ -60,7 +60,22 @@ live:
   embed:
     type: youtube
     video: gqtaR_LpPOk
-members: []
+members:
+- name: D
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: C
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

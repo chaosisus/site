@@ -107,7 +107,9 @@ members:
 - name: Sybille Dollemore
   id: null
   status: current
-  roles: []
+  roles:
+  - instruments
+  - vocals
   years: null
   also: []
 connected: []

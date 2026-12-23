@@ -118,7 +118,8 @@ members:
 - name: Miri
   id: null
   status: current
-  roles: []
+  roles:
+  - vocals
   years: null
   also: []
 - name: Ray

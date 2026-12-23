@@ -205,7 +205,8 @@ members:
 - name: Logan Rivera
   id: discogs:3883299
   status: current
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Gillian Carter
@@ -219,7 +220,8 @@ members:
 - name: Robert Caruso
   id: discogs:6726948
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Cassettes on Fire

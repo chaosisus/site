@@ -61,7 +61,43 @@ releases:
   source: https://urapunx.bandcamp.com/album/ura-s-t-2014
   with_links: []
 live: []
-members: []
+members:
+- name: Iñako
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Josu
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Victoria
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Lukasz
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Bruno
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
 connected: []
 sources:
 - label: Bandcamp

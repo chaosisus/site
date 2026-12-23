@@ -150,7 +150,8 @@ live: []
 members:
 - name: Geert-Jan
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Betercore
@@ -169,7 +170,8 @@ members:
   id: discogs:1830149
 - name: Frits
   status: current
-  roles: []
+  roles:
+  - bass
   years: null
   also: []
   id: discogs:2244802
