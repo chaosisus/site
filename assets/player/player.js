@@ -391,9 +391,15 @@
     if (!quiet) write(KEY_OPEN, expanded ? "1" : null);
     if (!ui) return;
     ui.bar.classList.toggle("sxp-open", expanded);
+    if (expanded && queue[pos] && queue[pos].cue) revealCue();
     ui.more.setAttribute("aria-expanded", String(expanded));
     labelMore();
     pad();
+  }
+
+  function revealCue() {
+    var active = ui.list.querySelector(".sxp-on");
+    if (active) ui.list.scrollTop = Math.max(0, active.offsetTop - 34);
   }
 
   function labelMore() {
@@ -410,14 +416,18 @@
     document.querySelectorAll("[data-play-band][data-playing]").forEach(function (n) { n.setAttribute("data-playing", s); });
   }
 
-  function showMsg(item) {
+  function showSource(item, loading) {
     var a = el("a", null, "open on " + item.e.type + " \u2197");
-    a.href = item.r.listen.url;
+    a.href = item.cue ? cueUrl(item.cue) : item.r.listen.url;
     a.target = "_blank";
     a.rel = "noopener";
-    ui.msg.textContent = "can't play here \u2014 ";
+    ui.msg.textContent = loading ? "loading track... " : "can't play here \u2014 ";
     ui.msg.appendChild(a);
     ui.msg.hidden = false;
+  }
+
+  function showMsg(item) {
+    showSource(item, false);
     setState("error");
   }
 
@@ -470,13 +480,21 @@
     seekTo(trackSpan ? trackBase + t : t);
   }
 
-  // The list of a YouTube stream: one row per track, {t: title, s: start in seconds (one video), n: length in seconds (a playlist), d: side}.
+  function cueUrl(row) {
+    return "https://www.youtube.com/watch?v=" + encodeURIComponent(row.v) + "&t=" + Number(row.s) + "s";
+  }
+
+  // A timed split can have several videos, each with its own clock starting at zero.
   function rowsOf(item) {
     var l = item && (item.e.type === "youtube" || item.e.type === "archive") && item.r.listen;
     var t = l && l.tracks;
     if (!t || t.length < 2) return null;
-    if (!l.rows) l.rows = t.map(function (x) { return { t: x.t, s: x.s == null ? null : x.s, n: x.n == null ? null : x.n, d: x.d || "" }; });
-    return l.rows;
+    // Keep external cues visible in the list, but skip them in transport controls.
+    if (!item.e.videos || !t[0].v) return t;
+    if (!l.rows) l.rows = t.filter(function (r) {
+      return item.e.videos.indexOf(r.v) !== -1;
+    });
+    return l.rows.length ? l.rows : null;
   }
 
   function byTime(rows) {
@@ -490,13 +508,16 @@
       return i > -1 && i < rows.length ? i : 0;
     }
     var at = 0;
-    for (var k = 0; k < rows.length; k++) if (rows[k].s <= t + 0.5) at = k;
+    for (var k = 0; k < rows.length; k++) {
+      if (rows[k].v && rows[k].v !== queue[pos].video) continue;
+      if (rows[k].s <= t + 0.5) at = k;
+    }
     return at;
   }
 
   function rowSpan(rows, i, total) {
     var r = rows[i];
-    if (!byTime(rows)) return r.n || 0;
+    if (r.v || !byTime(rows)) return r.n || 0;
     var end = rows[i + 1] ? rows[i + 1].s : total;
     return end > r.s ? end - r.s : 0;
   }
@@ -510,25 +531,33 @@
     ui.list.hidden = !rows;
     markedRow = "";
     if (!rows) return;
-    var heads = rows.filter(function (r, i) { return r.d && (i === 0 || rows[i - 1].d !== r.d); }).length;
-    ui.bar.style.setProperty("--sxp-list-h", (112 + rows.length * 35 + heads * 28) + "px");
+    var all = item.r.listen.tracks;
+    var heads = all.filter(function (r, i) { return r.d && (i === 0 || all[i - 1].d !== r.d); }).length;
+    ui.bar.style.setProperty("--sxp-list-h", (112 + all.length * 35 + heads * 28) + "px");
     var side = "";
-    rows.forEach(function (r, i) {
+    all.forEach(function (r, i) {
       if (r.d && r.d !== side) {
         side = r.d;
         ui.list.appendChild(el("li", "sxp-sideh", side.length === 1 ? "side " + side : side));
       }
       var li = el("li", "sxp-row");
-      var b = el("button", "sxp-rowbtn");
-      b.type = "button";
-      b.setAttribute("data-row", String(i));
+      var external = r.v && item.e.videos && item.e.videos.indexOf(r.v) === -1;
+      var b = el(external ? "a" : "button", "sxp-rowbtn");
+      if (external) {
+        b.href = cueUrl(r);
+        b.target = "_blank";
+        b.rel = "noopener";
+      } else {
+        b.type = "button";
+        b.setAttribute("data-row", String(ui.rows.length));
+      }
       var no = el("span", "sxp-no", (i + 1) + ".");
-      var nm = el("span", "sxp-nm", r.t);
-      var tm = el("span", "sxp-rt", byTime(rows) ? "" : clock(r.n));
+      var nm = el("span", "sxp-nm", r.t + (external ? " (YouTube)" : ""));
+      var tm = el("span", "sxp-rt", byTime(rows) && !r.v ? "" : clock(r.n));
       [no, nm, tm].forEach(function (n) { b.appendChild(n); });
       li.appendChild(b);
       ui.list.appendChild(li);
-      ui.rows.push({ li: li, time: tm });
+      if (!external) ui.rows.push({ li: li, time: tm });
     });
     filled = false;
   }
@@ -556,6 +585,11 @@
     }
     var key = band.slug + ":" + item.i + ":" + i;
     if (key === markedRow) return;
+    if (rows[i].v) {
+      item.cue = rows[i];
+      if (ui.bar.getAttribute("data-sxp-state") === "playing") ui.msg.hidden = true;
+      if (expanded) revealCue();
+    }
     markedRow = key;
     document.querySelectorAll("[data-play-band][data-start], [data-play-band][data-track]").forEach(function (n) {
       var same = n.getAttribute("data-play-band") === band.slug && Number(n.getAttribute("data-play-release")) === item.i;
@@ -568,6 +602,17 @@
     var item = queue[pos];
     var rows = rowsOf(item);
     if (!rows || !rows[i]) return;
+    if (rows[i].v) {
+      item.cue = rows[i];
+      showSource(item, true);
+      if (rows[i].v !== item.video || !ytOk || ui.bar.getAttribute("data-sxp-state") === "error") {
+        startRow = i;
+        resetSeek();
+        setState("loading");
+        mountYouTube(item);
+        return;
+      }
+    }
     if (!yt || !ytOk) { wantRow = i; return; }
     try {
       if (byTime(rows)) { seekTo(rows[i].s); yt.playVideo(); }
@@ -627,7 +672,9 @@
       fillLengths(rows, d);
       var within = timed ? t - rows[at].s : t;
       var span = timed ? rowSpan(rows, at, d) : (rows[at].n || d);
-      ui.track.textContent = (at + 1) + "/" + rows.length + " " + rows[at].t;
+      var all = item.r.listen.tracks;
+      var number = rows[at].v ? all.indexOf(rows[at]) : at;
+      ui.track.textContent = (number + 1) + "/" + all.length + " " + rows[at].t;
       ui.track.title = rows[at].t;
       ui.tprev.hidden = ui.tnext.hidden = false;
       ui.tprev.setAttribute("aria-disabled", String(!(within > 1 || at > 0)));
@@ -691,7 +738,12 @@
     if (row == null && wantRow != null) { row = wantRow; if (rows && byTime(rows)) from = rows[row].s; }
     wantRow = null;
     var listRow = row != null && rows && !byTime(rows) ? row : null;
-    if (yt && ytOk && typeof yt.loadVideoById === "function") {
+    var grouped = e.videos && rows && rows[0].v;
+    if (grouped) {
+      item.cue = rows[row || 0];
+      item.video = item.cue.v;
+    }
+    if (!grouped && yt && ytOk && typeof yt.loadVideoById === "function") {
       seq++;
       try {
         if (e.videos) yt.loadPlaylist(e.videos, listRow != null ? listRow : 0);
@@ -710,7 +762,7 @@
     if (from) vars.start = Math.floor(from);
     if (location.origin && location.origin !== "null") vars.origin = location.origin;
     if (e.playlist) { vars.listType = "playlist"; vars.list = e.playlist; }
-    else if (e.videos) vars.playlist = e.videos.slice(1).join(",");
+    else if (e.videos && !grouped) vars.playlist = e.videos.slice(1).join(",");
     api_yt().then(function (YT) {
       if (token !== seq || queue[pos] !== item) return;
       var opts = {
@@ -727,13 +779,15 @@
             try { ev.target.playVideo(); } catch (err) {}
             if (listRow != null) { try { ev.target.playVideoAt(listRow); } catch (err) {} }
           },
-          onStateChange: onYTState,
+          onStateChange: function (ev) {
+            if (!ev.target || ev.target === yt) onYTState(ev);
+          },
           onError: function (ev) {
-            if (YT_FAIL[ev.data] && queue[pos]) showMsg(queue[pos]);
+            if ((!ev.target || ev.target === yt) && YT_FAIL[ev.data] && queue[pos]) showMsg(queue[pos]);
           }
         }
       };
-      if (e.video) opts.videoId = e.video;
+      if (e.video) opts.videoId = grouped ? item.video : e.video;
       try { yt = new YT.Player(host, opts); } catch (err) { showMsg(item); }
     }, function () {
       if (token === seq && queue[pos] === item) showMsg(item);
@@ -818,10 +872,17 @@
     if (ui.bar.getAttribute("data-sxp-state") === "error" && s !== 1) return;
     if (s === 1) { ui.msg.hidden = true; setState("playing"); }
     else if (s === 2) setState("paused");
-    else if (s === 3) setState("buffering");
+    else if (s === 3) {
+      if (cur.cue) showSource(cur, true);
+      setState("buffering");
+    }
     else if (s === 5 || s === -1) setState("ready");
     else if (s === 0) {
-      if (cur.e.playlist || cur.e.videos) {
+      if (cur.video) {
+        var next = cur.e.videos[cur.e.videos.indexOf(cur.video) + 1];
+        var index = rowsOf(cur).findIndex(function (r) { return r.v === next; });
+        if (index >= 0) { rowGo(index); return; }
+      } else if (cur.e.playlist || cur.e.videos) {
         try {
           var list = yt.getPlaylist();
           var i = yt.getPlaylistIndex();

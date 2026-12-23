@@ -8,7 +8,7 @@
     {{- with .listen }}{{ if reflect.IsMap . }}
       {{- $l := dict "url" .url "platform" .platform "embed" .embed -}}
       {{- $t := slice -}}
-      {{- range .tracks }}{{ if reflect.IsMap . }}{{ $row := dict "t" .title }}{{ if isset . "start" }}{{ $row = merge $row (dict "s" .start) }}{{ end }}{{ if isset . "seconds" }}{{ $row = merge $row (dict "n" .seconds) }}{{ end }}{{ $t = $t | append $row }}{{ end }}{{ end -}}
+      {{- range .tracks }}{{ if reflect.IsMap . }}{{ $row := dict "t" .title }}{{ if isset . "start" }}{{ $row = merge $row (dict "s" .start) }}{{ end }}{{ if isset . "seconds" }}{{ $row = merge $row (dict "n" .seconds) }}{{ end }}{{ with .video }}{{ $row = merge $row (dict "v" .) }}{{ end }}{{ with .side }}{{ $row = merge $row (dict "d" .) }}{{ end }}{{ $t = $t | append $row }}{{ end }}{{ end -}}
       {{- with $t }}{{ $l = merge $l (dict "tracks" .) }}{{ end -}}
       {{- $r = merge $r (dict "listen" $l) -}}
     {{ end }}{{ end -}}
