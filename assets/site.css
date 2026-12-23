@@ -874,6 +874,8 @@ main.about { min-height: 70vh; padding-top: 36px; line-height: 1.6; }
 .show-zoom button { background: transparent; border: 0; display: block; padding: 0; cursor: zoom-out; }
 .show-zoom img { display: block; max-width: 92vw; max-height: 90dvh; }
 @media (max-width: 760px) {
+  /* Keep iOS Safari from zooming in when either search field gets focus. */
+  [data-view="shows"] .search input, .show-picker input { font-size: 16px; }
   .show-lineup { --card-width: calc((100% - 8px) / 2); gap: 8px; }
   .show-geo span { display: none; }
   .show time { flex-basis: 52px; }
