@@ -1,0 +1,113 @@
+name: delve
+slug: delve
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: San Francisco
+region: California
+geo:
+  lat: 37.7749
+  lon: -122.4194
+formed: 2023
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Breathe, It''s Fine. (2026)'
+periods: null
+description: Screamo band from San Francisco, California.
+description_source:
+  label: Bandcamp
+  url: https://delvesf.bandcamp.com/album/breathe-its-fine
+photo:
+  url: https://f4.bcbits.com/img/0049269464_10.jpg
+  width: 1200
+  height: 1139
+  page: https://delvesf.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://delvesf.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4162346141_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://delvesf.bandcamp.com/album/demo-2024
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2942512680
+      track: 1048879442
+  source: https://delvesf.bandcamp.com/album/demo-2024
+  with_links: []
+- title: Breathe, It's Fine.
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2944234610_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://delvesf.bandcamp.com/album/breathe-its-fine
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1450571910
+      track: 867581068
+  source: https://musicbrainz.org/release-group/d5f08c39-5743-42c2-9d43-0b4aca60e137
+  with_links: []
+live: []
+members:
+- name: Jason S
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Madison B
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Enrique R
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jonathan S
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Alonzo
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/676955f9-8464-4fb4-9b58-8613b37bed99
+- label: Bandcamp
+  url: https://delvesf.bandcamp.com

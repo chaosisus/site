@@ -1,0 +1,57 @@
+name: my hands yr heart
+slug: my-hands-yr-heart
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Denver
+region: Colorado
+geo:
+  lat: 39.7392
+  lon: -104.9847
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo (2024)'
+periods: null
+description: Screamo and emoviolence band from Denver, Colorado.
+description_source:
+  label: Bandcamp
+  url: https://myhandsyourheart.bandcamp.com/album/demo
+photo:
+  url: https://f4.bcbits.com/img/0035790848_10.jpg
+  width: 1064
+  height: 800
+  page: https://myhandsyourheart.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://myhandsyourheart.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3909112165_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myhandsyourheart.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2700340053
+      track: 4239424432
+  source: https://myhandsyourheart.bandcamp.com/album/demo
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://myhandsyourheart.bandcamp.com
