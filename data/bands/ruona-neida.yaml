@@ -82,13 +82,16 @@ members:
 - name: Toon
   id: null
   status: current
-  roles: []
+  roles:
+  - bass
+  - vocals
   years: null
   also: []
 - name: Nico Puig
   id: discogs:5714108
   status: current
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Ostende
@@ -100,7 +103,9 @@ members:
 - name: Vadim
   id: null
   status: current
-  roles: []
+  roles:
+  - guitar
+  - vocals
   years: null
   also: []
 connected:

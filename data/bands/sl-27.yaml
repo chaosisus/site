@@ -51,27 +51,172 @@ releases:
     platform: youtube
     embed:
       type: youtube
-      video: xKGheHAp0bc
+      video: jC_Z9AJOuA4
       videos:
-      - xKGheHAp0bc
       - jC_Z9AJOuA4
       - GXhTvkBHz3s
-      - NLHJgEtaIig
     tracks:
-    - title: SL-27 - Spettro (split side)
-      seconds: 661
-    - title: Wasted Land - Spettro (split side)
-      seconds: 611
-    - title: Le Ceneri - Spettro (split side)
-      seconds: 631
-    - title: Caligola - Spettro (split side)
-      seconds: 660
+    - title: SL-27 - Intro
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 0
+      seconds: 28
+    - title: SL-27 - No Solution
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 28
+      seconds: 37
+    - title: SL-27 - Nuclear Madness
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 65
+      seconds: 51
+    - title: SL-27 - Wrong Judgement
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 116
+      seconds: 71
+    - title: SL-27 - Be Yourself
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 187
+      seconds: 8
+    - title: SL-27 - No Future !?
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 195
+      seconds: 58
+    - title: SL-27 - Fuck Stars
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 253
+      seconds: 28
+    - title: SL-27 - Muppet
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 281
+      seconds: 92
+    - title: SL-27 - A Start
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 373
+      seconds: 36
+    - title: SL-27 - TV Control
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 409
+      seconds: 64
+    - title: SL-27 - Never Forget
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 473
+      seconds: 144
+    - title: SL-27 - Outro
+      side: SL-27
+      video: xKGheHAp0bc
+      start: 617
+      seconds: 44
+    - title: Wasted Land - Intro
+      side: Wasted Land
+      video: jC_Z9AJOuA4
+      start: 0
+      seconds: 69
+    - title: Wasted Land - Disappointment
+      side: Wasted Land
+      video: jC_Z9AJOuA4
+      start: 69
+      seconds: 142
+    - title: Wasted Land - Desperation
+      side: Wasted Land
+      video: jC_Z9AJOuA4
+      start: 211
+      seconds: 152
+    - title: Wasted Land - A Fable
+      side: Wasted Land
+      video: jC_Z9AJOuA4
+      start: 363
+      seconds: 165
+    - title: Wasted Land - No Cause For Concern ?
+      side: Wasted Land
+      video: jC_Z9AJOuA4
+      start: 528
+      seconds: 64
+    - title: Wasted Land - Outro
+      side: Wasted Land
+      video: jC_Z9AJOuA4
+      start: 592
+      seconds: 19
+    - title: 'Le Ceneri - Sessioni Di Trapanazione Mentale #1'
+      side: Le Ceneri
+      video: GXhTvkBHz3s
+      start: 0
+      seconds: 121
+    - title: Le Ceneri - Uomo
+      side: Le Ceneri
+      video: GXhTvkBHz3s
+      start: 121
+      seconds: 99
+    - title: Le Ceneri - Stasi
+      side: Le Ceneri
+      video: GXhTvkBHz3s
+      start: 220
+      seconds: 139
+    - title: 'Le Ceneri - Sessioni Di Trapanazione Mentale #2'
+      side: Le Ceneri
+      video: GXhTvkBHz3s
+      start: 359
+      seconds: 251
+    - title: Le Ceneri - Outro
+      side: Le Ceneri
+      video: GXhTvkBHz3s
+      start: 610
+      seconds: 21
+    - title: Caligola - Intro
+      side: Caligola
+      video: NLHJgEtaIig
+      start: 0
+      seconds: 48
+    - title: Caligola - Porgi L'Altra Guancia
+      side: Caligola
+      video: NLHJgEtaIig
+      start: 48
+      seconds: 62
+    - title: Caligola - Neuro
+      side: Caligola
+      video: NLHJgEtaIig
+      start: 110
+      seconds: 89
+    - title: Caligola - (Senza Titolo)
+      side: Caligola
+      video: NLHJgEtaIig
+      start: 199
+      seconds: 58
+    - title: Caligola - Ti Cerchi
+      side: Caligola
+      video: NLHJgEtaIig
+      start: 257
+      seconds: 105
+    - title: Caligola - L'Orgogliosa Mansione Del Giudizio
+      side: Caligola
+      video: NLHJgEtaIig
+      start: 362
+      seconds: 107
+    - title: Caligola - Sangue, Carne
+      side: Caligola
+      video: NLHJgEtaIig
+      start: 469
+      seconds: 77
+    - title: Caligola - Outro
+      side: Caligola
+      video: NLHJgEtaIig
+      start: 546
+      seconds: 114
   source: https://www.discogs.com/release/3224434-SL-27-Wasted-Land-Le-Ceneri-Caligola-3-Spettro
   with_links:
   - name: Wasted Land
     slug: null
   - name: Le Ceneri
-    slug: null
+    slug: le-ceneri
   - name: Caligola
     slug: null
 - title: It Hits You When You Least Expect It!

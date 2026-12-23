@@ -44,7 +44,12 @@ releases:
     url: https://f4.bcbits.com/img/a1432284314_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://uspeh.bandcamp.com/album/split-w-eirga
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2470321217
   source: https://uspeh.bandcamp.com/album/split-w-eirga
   with_links:
   - name: EIRGA

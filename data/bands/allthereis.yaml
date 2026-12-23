@@ -1,0 +1,84 @@
+name: allthereis
+slug: allthereis
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Singapore
+country_code: SG
+city: null
+region: null
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emocore band from Singapore.
+description_source:
+  label: Bandcamp
+  url: https://allthereisemo.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0047474284_10.jpg
+  width: 1200
+  height: 857
+  page: https://allthereisemo.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://allthereisemo.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1512060857_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://allthereisemo.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2575185838
+  source: https://allthereisemo.bandcamp.com/album/demo
+  with_links: []
+live: []
+members:
+- name: Mun
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Aqash
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jaf
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Taqriz
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Wes
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://allthereisemo.bandcamp.com

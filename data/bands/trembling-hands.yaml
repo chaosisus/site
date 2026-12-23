@@ -120,6 +120,8 @@ members:
     slug: null
   - name: left in-between
     slug: null
+  - name: Återstod
+    slug: aterstod
 - name: Johan Dyrssen
   id: discogs:2801136
   status: current
@@ -161,6 +163,10 @@ connected:
   slug: ephemera
   via:
   - Johan Dyrssen
+- name: Återstod
+  slug: aterstod
+  via:
+  - Henning Runolf
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Trembling+Hands

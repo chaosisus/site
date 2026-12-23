@@ -152,7 +152,9 @@ members:
   roles:
   - vocals
   years: null
-  also: []
+  also:
+  - name: Xonto
+    slug: xonto
 - name: Hiroki Yoshida
   id: discogs:4170947
   status: current
@@ -160,7 +162,11 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Xonto
+  slug: xonto
+  via:
+  - Shiro Uchida
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/sto+cosi+cosi

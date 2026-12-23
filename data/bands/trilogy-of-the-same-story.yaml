@@ -7,7 +7,7 @@ genres:
 tags: []
 country: Germany
 country_code: DE
-city: null
+city: Bad Neustadt
 region: Bavaria
 geo: null
 formed: 2003
@@ -34,8 +34,7 @@ releases:
 - title: trilogy of the same story
   type: lp
   year: 2003
-  with:
-  - Bad Neustadt
+  with: []
   cover:
     url: https://f4.bcbits.com/img/a3864434642_10.jpg
     width: 1200

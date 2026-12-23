@@ -20,7 +20,13 @@ status_basis: source
 periods: null
 description: Priscilla is an emo and screamo band from Portland, United States.
 description_source: null
-photo: null
+photo:
+  url: https://www.periscope-lyon.com/wp-content/uploads/2026/09/priscilla-press-pic-3-1-1440x750.png
+  width: 1440
+  height: 750
+  page: https://www.periscope-lyon.com/concerts/priscilla-tachycardie/
+  credit: Périscope
+  reviewed: true
 links:
 - label: bandcamp
   url: https://priscillascreams.bandcamp.com

@@ -1,0 +1,63 @@
+name: andrea.jpg
+slug: andrea-jpg
+aka: []
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Venice
+region: null
+geo:
+  lat: 45.4371
+  lon: 12.3326
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Solo bedroom emo project from Venice, Italy.
+description_source:
+  label: Bandcamp
+  url: https://andreabedroomskramz.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://andreabedroomskramz.bandcamp.com
+releases:
+- title: cose che accadono cronologicamente nella vita che spesso è un caos di idee sovrapposte
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1305177462_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://andreabedroomskramz.bandcamp.com/album/cose-che-accadono-cronologicamente-nella-vita-che-spesso-un-caos-di-idee-sovrapposte
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 785253314
+  source: https://andreabedroomskramz.bandcamp.com/album/cose-che-accadono-cronologicamente-nella-vita-che-spesso-un-caos-di-idee-sovrapposte
+  with_links: []
+live: []
+members:
+- name: Andrea
+  id: null
+  status: current
+  roles:
+  - all instruments
+  years: null
+  also:
+  - name: Nera Seta
+    slug: nera-seta
+connected:
+- name: Nera Seta
+  slug: nera-seta
+  via:
+  - Andrea
+sources:
+- label: Bandcamp
+  url: https://andreabedroomskramz.bandcamp.com

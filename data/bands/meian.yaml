@@ -1,0 +1,159 @@
+name: Meian
+slug: meian
+aka:
+- Meian
+genres:
+- screamo
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Morioka
+region: null
+geo:
+  lat: 39.7
+  lon: 141.15
+formed: 2014
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo from Morioka, Japan, with melodic, overdriven guitars.
+description_source:
+  label: Emocat Records
+  url: https://emocatrecords.bandcamp.com/album/meian-diva-plavalaguna
+photo:
+  url: https://i.ytimg.com/vi/vXAH2Db740Y/hqdefault.jpg
+  width: 480
+  height: 360
+  page: https://www.youtube.com/watch?v=vXAH2Db740Y
+  credit: Agp Studio
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://meian.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2014
+  with: []
+  with_links: []
+  cover:
+    url: https://i.discogs.com/KRsWrU2Oq9KbIM1gyO4HN3S0HwofwAG-QYr2O3gjn08/rs:fit/g:sm/q:90/h:320/w:343/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzcz/NDU1LTE1ODEzMDk0/ODQtOTkwNS5qcGVn.jpeg
+    width: 343
+    height: 320
+  listen: null
+  source: https://www.discogs.com/release/14773455-Meian-Demo
+- title: 4songs
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1795304701_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://meian.bandcamp.com/album/4songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 297997175
+  source: https://meian.bandcamp.com/album/4songs
+  with_links: []
+- title: MEIAN / Diva Plavalaguna
+  type: split
+  year: 2018
+  with:
+  - Diva Plavalaguna
+  cover:
+    url: https://f4.bcbits.com/img/a0973298471_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emocatrecords.bandcamp.com/album/meian-diva-plavalaguna
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4007455513
+  source: https://emocatrecords.bandcamp.com/album/meian-diva-plavalaguna
+  with_links:
+  - name: Diva Plavalaguna
+    slug: null
+- title: 遠ざかる
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1360650798_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://northernsadnessproductions.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3582501496
+  source: https://northernsadnessproductions.bandcamp.com/album/-
+  with_links: []
+- title: 35.73235787340042, 139.8839509524319
+  type: ep
+  year: 2024
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a3848093541_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://northernsadnessproductions.bandcamp.com/album/3573235787340042-1398839509524319
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3732420254
+  source: https://northernsadnessproductions.bandcamp.com/album/3573235787340042-1398839509524319
+live: []
+members:
+- name: Yonekawa Yuta
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Murayama Soichiro
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Hareyama Masumi
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Shibuya Nanami
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Shinko Ito
+  id: discogs:7554884
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/7554849-Meian
+- label: Bandcamp
+  url: https://meian.bandcamp.com

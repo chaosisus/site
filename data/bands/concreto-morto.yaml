@@ -160,7 +160,13 @@ members:
   roles:
   - drums
   years: null
-  also: []
+  also:
+  - name: Paramorte
+    slug: paramorte
+  - name: Retalhos
+    slug: retalhos
+  - name: A besta deve morrer
+    slug: a-besta-deve-morrer
 - name: Michael Wilseque
   id: discogs:6180708
   status: current
@@ -175,7 +181,19 @@ members:
     slug: null
   - name: Crisis Beat
     slug: null
-connected: []
+connected:
+- name: A besta deve morrer
+  slug: a-besta-deve-morrer
+  via:
+  - Daniel Baitalla Coelho
+- name: Paramorte
+  slug: paramorte
+  via:
+  - Daniel Baitalla Coelho
+- name: Retalhos
+  slug: retalhos
+  via:
+  - Daniel Baitalla Coelho
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Concreto+Morto

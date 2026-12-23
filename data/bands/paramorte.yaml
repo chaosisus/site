@@ -74,13 +74,31 @@ members:
   years: null
   also: []
 - name: Daniel Coelho
-  id: null
+  id: discogs:6180479
   status: current
   roles:
   - drums
   years: null
-  also: []
-connected: []
+  also:
+  - name: Retalhos
+    slug: retalhos
+  - name: Concreto Morto
+    slug: concreto-morto
+  - name: A besta deve morrer
+    slug: a-besta-deve-morrer
+connected:
+- name: A besta deve morrer
+  slug: a-besta-deve-morrer
+  via:
+  - Daniel Coelho
+- name: Concreto Morto
+  slug: concreto-morto
+  via:
+  - Daniel Coelho
+- name: Retalhos
+  slug: retalhos
+  via:
+  - Daniel Coelho
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/paramorte

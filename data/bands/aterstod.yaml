@@ -75,8 +75,31 @@ releases:
   - name: Letterbombs
     slug: letterbombs
 live: []
-members: []
-connected: []
+members:
+- name: Henning Runolf
+  id: discogs:948213
+  status: current
+  roles:
+  - guitar
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Suis La Lune
+    slug: suis-la-lune
+  - name: Sore Eyelids
+    slug: null
+  - name: Trembling Hands
+    slug: trembling-hands
+connected:
+- name: Suis La Lune
+  slug: suis-la-lune
+  via:
+  - Henning Runolf
+- name: Trembling Hands
+  slug: trembling-hands
+  via:
+  - Henning Runolf
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/%C3%85terstod

@@ -71,12 +71,67 @@ releases:
   source: https://retalhos.bandcamp.com/album/testamento-2
   with_links: []
 live: []
-members: []
+members:
+- name: Luís Zavan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ana Ferrilho
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: matar com o coração
+    slug: matar-com-o-coracao
+- name: Gabriel Cleto
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2025–2026
+  also:
+  - name: Babavanga
+    slug: null
+- name: Daniel Baitalla Coêlho
+  id: discogs:6180479
+  status: former
+  roles:
+  - drums
+  years: 2025–2026
+  also:
+  - name: A besta deve morrer
+    slug: a-besta-deve-morrer
+  - name: Clan Dos Mortos Cicatriz
+    slug: null
+  - name: Concreto Morto
+    slug: concreto-morto
+  - name: Paramorte
+    slug: paramorte
+  - name: Pixie Dü
+    slug: null
 connected:
 - name: matar com o coração
   slug: matar-com-o-coracao
   via:
   - Ana Ferrilho
+- name: A besta deve morrer
+  slug: a-besta-deve-morrer
+  via:
+  - Daniel Baitalla Coêlho
+- name: Concreto Morto
+  slug: concreto-morto
+  via:
+  - Daniel Baitalla Coêlho
+- name: Paramorte
+  slug: paramorte
+  via:
+  - Daniel Baitalla Coêlho
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Retalhos

@@ -169,7 +169,11 @@ members:
   - drums
   years: null
   also: []
-connected: []
+connected:
+- name: Xonto
+  slug: xonto
+  via:
+  - Shingo Takatori
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/tetola93

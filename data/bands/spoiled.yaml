@@ -54,7 +54,8 @@ members:
 - name: Alex M
   id: null
   status: unknown
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: Soastasphrenas
@@ -64,7 +65,8 @@ members:
 - name: Markos
   id: null
   status: unknown
-  roles: []
+  roles:
+  - drums
   years: null
   also:
   - name: Soastasphrenas
@@ -72,7 +74,8 @@ members:
 - name: Chris
   id: null
   status: unknown
-  roles: []
+  roles:
+  - bass
   years: null
   also:
   - name: Soastasphrenas

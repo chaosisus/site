@@ -53,7 +53,7 @@ releases:
   - Apousia
   - Meiszel
   - Azzacov
-  - Porteit
+  - Portrëit
   cover:
     url: https://f4.bcbits.com/img/a1669621643_10.jpg
     width: 1200
@@ -73,14 +73,15 @@ releases:
     slug: meissel
   - name: Azzacov
     slug: azzacov
-  - name: Porteit
-    slug: null
+  - name: Portrëit
+    slug: portreit
 live: []
 members:
 - name: Basil
   id: null
   status: unknown
-  roles: []
+  roles:
+  - guitar
   years: null
   also:
   - name: emes

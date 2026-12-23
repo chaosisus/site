@@ -49,7 +49,19 @@ releases:
   source: https://abestadevemorrer.bandcamp.com/album/n-o-se-pode-evitar-certas-fatalidades-pois-o-que-comanda-a-vida-n-o-o-homem-mas-um-acaso-desesperadamente-cruel-que-te-move-com-todas-as-for-as-para-longe-de-onde-voc-queira-estar
 live: []
 members: []
-connected: []
+connected:
+- name: Concreto Morto
+  slug: concreto-morto
+  via:
+  - Daniel Baitalla Coelho
+- name: Paramorte
+  slug: paramorte
+  via:
+  - Daniel Coelho
+- name: Retalhos
+  slug: retalhos
+  via:
+  - Daniel Baitalla Coêlho
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/A+Besta+Deve+Morrer

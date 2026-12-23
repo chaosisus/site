@@ -1,0 +1,79 @@
+name: Arcipelago
+slug: arcipelago
+aka: []
+genres:
+- screamo
+tags: []
+country: Italy
+country_code: IT
+city: Lecco
+region: null
+geo:
+  lat: 45.8559
+  lon: 9.397
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Screamo and post-hardcore from Lecco, Italy.
+description_source:
+  label: Bandcamp
+  url: https://arcipelago-hc.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://arcipelago-hc.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1655374258_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://arcipelago-hc.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4014729923
+  source: https://arcipelago-hc.bandcamp.com/album/demo
+  with_links: []
+live: []
+members:
+- name: Rob
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dario
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: David
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Luca
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://arcipelago-hc.bandcamp.com

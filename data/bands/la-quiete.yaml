@@ -457,7 +457,7 @@ members:
   - name: The Death of Anna Karina
     slug: the-death-of-anna-karina
   - name: Le Ceneri
-    slug: null
+    slug: le-ceneri
 - name: Boris
   id: discogs:1740666
   status: former
@@ -472,6 +472,10 @@ connected:
   - Michele
 - name: The Death of Anna Karina
   slug: the-death-of-anna-karina
+  via:
+  - Rocco
+- name: Le Ceneri
+  slug: le-ceneri
   via:
   - Rocco
 sources:

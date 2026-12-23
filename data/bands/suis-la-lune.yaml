@@ -336,6 +336,8 @@ members:
     slug: null
   - name: left in-between
     slug: null
+  - name: Återstod
+    slug: aterstod
 - name: Karl Sladö
   id: discogs:4156967
   status: current
@@ -381,6 +383,10 @@ connected:
   via:
   - Henning Runolf
   - Daniel Pettersson
+- name: Återstod
+  slug: aterstod
+  via:
+  - Henning Runolf
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/87c2640f-051b-422c-95ff-df3489054178

@@ -47,8 +47,39 @@ releases:
       album: 3553946827
   source: https://neraseta.bandcamp.com/album/demo
 live: []
-members: []
-connected: []
+members:
+- name: Matteo
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also: []
+- name: Andrea
+  id: null
+  status: unknown
+  roles:
+  - drums
+  years: null
+  also:
+  - name: andrea.jpg
+    slug: andrea-jpg
+- name: Leo
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also: []
+- name: Francesco
+  id: null
+  status: unknown
+  roles: []
+  years: null
+  also: []
+connected:
+- name: andrea.jpg
+  slug: andrea-jpg
+  via:
+  - Andrea
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Nera+Seta

@@ -1,0 +1,50 @@
+name: Killfluencer
+slug: killfluencer
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Poland
+country_code: PL
+city: Kielce
+region: null
+geo:
+  lat: 50.8703
+  lon: 20.6275
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence and mathcore from Kielce, Poland.
+description_source:
+  label: Bandcamp
+  url: https://killfluencer.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://killfluencer.bandcamp.com
+releases:
+- title: I
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3460998355_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://killfluencer.bandcamp.com/album/i
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3497724204
+  source: https://killfluencer.bandcamp.com/album/i
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://killfluencer.bandcamp.com

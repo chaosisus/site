@@ -1,0 +1,117 @@
+name: Xonto
+slug: xonto
+aka:
+- XONTO
+- xonto
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2019
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: A Tokyo quartet mixing Japanese emotional hardcore with noise rock and other experimental sounds.
+description_source:
+  label: Nikucube
+  url: https://nikucube.com/p/xonto-interview
+photo:
+  url: https://i.ytimg.com/vi/fFFYfpK1nEQ/hqdefault.jpg
+  width: 480
+  height: 360
+  page: https://www.youtube.com/watch?v=fFFYfpK1nEQ
+  credit: Agp Studio
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/8796700-xonto
+releases:
+- title: Robot A
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3052216503_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/robot-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2000603988
+  source: https://tombtreetapes.bandcamp.com/album/robot-a
+  with_links: []
+- title: Orbis
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://i.discogs.com/kWuETi0VQh2sYbSwKx4ex10pldhpYPd8c0igJjz2vWA/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzAw/MDM1LTE2OTgyMzcw/NDktNTc3OS5qcGVn.jpeg
+    width: 584
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Eh3XHECu82s
+    platform: youtube
+    embed:
+      type: youtube
+      video: Eh3XHECu82s
+  source: https://www.discogs.com/release/28700035-Xonto-Orbis
+  with_links: []
+live: []
+members:
+- name: Yasuhiro
+  id: discogs:11348273
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Shingo Takatori
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: tetola93
+    slug: tetola93
+  - name: agak
+    slug: agak
+- name: Shiro Uchida
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: sto cosi cosi
+    slug: sto-cosi-cosi
+- name: Takuya
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Agak
+  slug: agak
+  via:
+  - Shingo Takatori
+- name: Sto Cosi Cosi
+  slug: sto-cosi-cosi
+  via:
+  - Shiro Uchida
+- name: tetola93
+  slug: tetola93
+  via:
+  - Shingo Takatori
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/8796700-xonto
