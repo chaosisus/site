@@ -7,9 +7,11 @@ genres:
 tags: []
 country: Argentina
 country_code: AR
-city: null
+city: Buenos Aires
 region: null
-geo: null
+geo:
+  lat: -34.6131
+  lon: -58.3772
 formed: 2012
 formed_basis: source
 ended: null

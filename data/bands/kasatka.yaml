@@ -8,9 +8,11 @@ tags:
 - emo
 country: Russia
 country_code: RU
-city: null
+city: Moscow
 region: null
-geo: null
+geo:
+  lat: 55.752
+  lon: 37.6178
 formed: 2007
 formed_basis: source
 ended: 2008

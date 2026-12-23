@@ -7,9 +7,11 @@ genres:
 tags: []
 country: Chile
 country_code: CL
-city: null
-region: null
-geo: null
+city: Punta Arenas
+region: Magallanes
+geo:
+  lat: -53.1628
+  lon: -70.9092
 formed: 2018
 formed_basis: first_release
 ended: null

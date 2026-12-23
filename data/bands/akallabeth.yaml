@@ -8,9 +8,11 @@ tags:
 - emo
 country: United Kingdom
 country_code: GB
-city: null
-region: null
-geo: null
+city: Wolverhampton
+region: West Midlands
+geo:
+  lat: 52.5855
+  lon: -2.123
 formed: 2014
 formed_basis: first_release
 ended: null

@@ -7,9 +7,11 @@ genres:
 tags: []
 country: Russia
 country_code: RU
-city: null
-region: null
-geo: null
+city: Chelyabinsk
+region: Chelyabinsk Oblast
+geo:
+  lat: 55.1611
+  lon: 61.4288
 formed: 2010
 formed_basis: first_release
 ended: null

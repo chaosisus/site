@@ -6,9 +6,11 @@ genres:
 tags: []
 country: Japan
 country_code: JP
-city: null
+city: Tokyo
 region: null
-geo: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
 formed: 2011
 formed_basis: source
 ended: null

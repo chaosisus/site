@@ -7,9 +7,11 @@ tags:
 - emo
 country: United Kingdom
 country_code: GB
-city: null
+city: Birmingham
 region: null
-geo: null
+geo:
+  lat: 52.4814
+  lon: -1.8998
 formed: 2010
 formed_basis: source
 ended: null

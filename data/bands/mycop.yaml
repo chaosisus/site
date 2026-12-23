@@ -8,9 +8,11 @@ tags:
 - emo
 country: Czechia
 country_code: CZ
-city: null
+city: Hranice
 region: null
-geo: null
+geo:
+  lat: 49.548
+  lon: 17.7347
 formed: 2013
 formed_basis: source
 ended: null

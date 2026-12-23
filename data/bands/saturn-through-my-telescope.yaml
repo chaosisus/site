@@ -6,9 +6,11 @@ genres:
 tags: []
 country: Hong Kong
 country_code: HK
-city: null
+city: Hong Kong
 region: null
-geo: null
+geo:
+  lat: 22.2783
+  lon: 114.1747
 formed: 2022
 formed_basis: first_release
 ended: null

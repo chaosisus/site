@@ -7,9 +7,11 @@ genres:
 tags: []
 country: Germany
 country_code: DE
-city: null
-region: null
-geo: null
+city: Rendsburg
+region: Schleswig-Holstein
+geo:
+  lat: 54.3018
+  lon: 9.6717
 formed: 1996
 formed_basis: source
 ended: 1998

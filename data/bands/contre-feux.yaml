@@ -8,9 +8,11 @@ tags:
 - post-hardcore
 country: France
 country_code: FR
-city: null
-region: null
-geo: null
+city: Bordeaux
+region: New Aquitaine
+geo:
+  lat: 44.8412
+  lon: -0.5805
 formed: 2020
 formed_basis: first_release
 ended: null

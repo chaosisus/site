@@ -7,9 +7,11 @@ tags:
 - post-rock
 country: Singapore
 country_code: SG
-city: null
+city: Singapore
 region: null
-geo: null
+geo:
+  lat: 1.2897
+  lon: 103.8501
 formed: 2016
 formed_basis: first_release
 ended: null

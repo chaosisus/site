@@ -10,9 +10,11 @@ tags:
 - noise
 country: Spain
 country_code: ES
-city: null
-region: null
-geo: null
+city: Alicante
+region: Valencian Community
+geo:
+  lat: 38.3452
+  lon: -0.4815
 formed: 2002
 formed_basis: source
 ended: null

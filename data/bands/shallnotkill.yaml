@@ -7,9 +7,11 @@ tags:
 - post-hardcore
 country: France
 country_code: FR
-city: null
+city: Metz
 region: null
-geo: null
+geo:
+  lat: 49.1191
+  lon: 6.1727
 formed: 2001
 formed_basis: source
 ended: 2004

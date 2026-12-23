@@ -7,9 +7,11 @@ tags:
 - emo
 country: Latvia
 country_code: LV
-city: null
-region: null
-geo: null
+city: Saldus
+region: Saldus Municipality
+geo:
+  lat: 56.6636
+  lon: 22.4881
 formed: 2005
 formed_basis: source
 ended: null

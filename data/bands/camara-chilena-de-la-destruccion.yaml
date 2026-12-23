@@ -7,9 +7,11 @@ tags:
 - post-hardcore
 country: Chile
 country_code: CL
-city: null
-region: null
-geo: null
+city: Temuco
+region: Araucanía
+geo:
+  lat: -38.7363
+  lon: -72.5974
 formed: 2024
 formed_basis: source
 ended: null

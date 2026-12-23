@@ -9,9 +9,11 @@ genres:
 tags: []
 country: Israel
 country_code: IL
-city: null
+city: Tel Aviv
 region: null
-geo: null
+geo:
+  lat: 32.0809
+  lon: 34.7806
 formed: 2018
 formed_basis: source
 ended: null

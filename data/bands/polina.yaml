@@ -8,9 +8,11 @@ tags:
 - crust
 country: Canada
 country_code: CA
-city: null
-region: null
-geo: null
+city: St. John's
+region: Newfoundland and Labrador
+geo:
+  lat: 47.5649
+  lon: -52.7093
 formed: 2010
 formed_basis: first_release
 ended: null

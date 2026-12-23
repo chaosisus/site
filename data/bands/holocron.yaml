@@ -8,9 +8,11 @@ genres:
 tags: []
 country: Canada
 country_code: CA
-city: null
-region: null
-geo: null
+city: Cobourg
+region: Ontario
+geo:
+  lat: 43.9598
+  lon: -78.1651
 formed: 1996
 formed_basis: first_release
 ended: null

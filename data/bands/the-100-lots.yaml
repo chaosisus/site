@@ -8,9 +8,11 @@ genres:
 tags: []
 country: Japan
 country_code: JP
-city: null
-region: null
-geo: null
+city: Yokohama
+region: Kanagawa
+geo:
+  lat: 35.4333
+  lon: 139.65
 formed: 1997
 formed_basis: first_release
 ended: null

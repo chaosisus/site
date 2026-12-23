@@ -7,9 +7,11 @@ tags:
 - emo
 country: France
 country_code: FR
-city: null
+city: Paris
 region: null
-geo: null
+geo:
+  lat: 48.8534
+  lon: 2.3488
 formed: 2005
 formed_basis: source
 ended: null

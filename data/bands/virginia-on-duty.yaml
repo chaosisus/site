@@ -10,9 +10,11 @@ tags:
 - emo
 country: Malaysia
 country_code: MY
-city: null
+city: Kuala Lumpur
 region: null
-geo: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
 formed: 2009
 formed_basis: first_release
 ended: null

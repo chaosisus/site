@@ -8,9 +8,11 @@ tags:
 - emo
 country: Czechia
 country_code: CZ
-city: null
-region: null
-geo: null
+city: Orlová
+region: Moravian-Silesian Region
+geo:
+  lat: 49.8453
+  lon: 18.4301
 formed: 2010
 formed_basis: source
 ended: null

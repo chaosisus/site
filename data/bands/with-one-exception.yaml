@@ -7,9 +7,11 @@ genres:
 tags: []
 country: Australia
 country_code: AU
-city: null
-region: null
-geo: null
+city: Adelaide
+region: South Australia
+geo:
+  lat: -34.9287
+  lon: 138.5986
 formed: 2026
 formed_basis: first_release
 ended: null

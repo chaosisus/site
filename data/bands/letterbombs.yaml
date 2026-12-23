@@ -10,9 +10,11 @@ tags:
 - emo
 country: Finland
 country_code: FI
-city: null
+city: Oulu
 region: null
-geo: null
+geo:
+  lat: 65.0124
+  lon: 25.4682
 formed: 2020
 formed_basis: first_release
 ended: null

@@ -7,9 +7,11 @@ genres:
 tags: []
 country: Slovakia
 country_code: SK
-city: null
-region: null
-geo: null
+city: Košice
+region: Košice Region
+geo:
+  lat: 48.7144
+  lon: 21.258
 formed: 2019
 formed_basis: first_release
 ended: null

@@ -9,9 +9,11 @@ tags:
 - emo
 country: Chile
 country_code: CL
-city: null
+city: Antofagasta
 region: null
-geo: null
+geo:
+  lat: -23.6509
+  lon: -70.3975
 formed: 2020
 formed_basis: first_release
 ended: null

@@ -7,9 +7,11 @@ genres:
 tags: []
 country: Germany
 country_code: DE
-city: null
-region: null
-geo: null
+city: Aachen
+region: North Rhine-Westphalia
+geo:
+  lat: 50.7766
+  lon: 6.0834
 formed: 2003
 formed_basis: first_release
 ended: null

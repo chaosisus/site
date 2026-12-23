@@ -7,9 +7,11 @@ tags:
 - emo
 country: Croatia
 country_code: HR
-city: null
+city: Split
 region: null
-geo: null
+geo:
+  lat: 43.5089
+  lon: 16.4392
 formed: 2002
 formed_basis: source
 ended: null

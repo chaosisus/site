@@ -9,9 +9,11 @@ tags:
 - emo
 country: Canada
 country_code: CA
-city: null
-region: null
-geo: null
+city: Vancouver
+region: British Columbia
+geo:
+  lat: 49.2497
+  lon: -123.1193
 formed: 2023
 formed_basis: source
 ended: null

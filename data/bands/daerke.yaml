@@ -8,9 +8,11 @@ tags:
 - mathy
 country: Italy
 country_code: IT
-city: null
-region: null
-geo: null
+city: Sassari
+region: Sardinia
+geo:
+  lat: 40.7259
+  lon: 8.5555
 formed: 2026
 formed_basis: first_release
 ended: null

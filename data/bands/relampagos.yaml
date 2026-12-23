@@ -7,9 +7,11 @@ tags:
 - post-hardcore
 country: Chile
 country_code: CL
-city: null
+city: Santiago
 region: null
-geo: null
+geo:
+  lat: -33.4569
+  lon: -70.6483
 formed: 2023
 formed_basis: first_release
 ended: null

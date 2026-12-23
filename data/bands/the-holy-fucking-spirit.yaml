@@ -7,9 +7,11 @@ genres:
 tags: []
 country: United States
 country_code: US
-city: null
-region: null
-geo: null
+city: Newark
+region: Delaware
+geo:
+  lat: 39.6837
+  lon: -75.7497
 formed: 2004
 formed_basis: source
 ended: 2005

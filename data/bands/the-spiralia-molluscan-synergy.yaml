@@ -7,9 +7,11 @@ genres:
 tags: []
 country: United States
 country_code: US
-city: null
-region: null
-geo: null
+city: Denton
+region: Texas
+geo:
+  lat: 33.2148
+  lon: -97.1331
 formed: 2025
 formed_basis: first_release
 ended: null

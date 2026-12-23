@@ -7,9 +7,11 @@ tags:
 - crust
 country: Italy
 country_code: IT
-city: null
-region: null
-geo: null
+city: Cuneo
+region: Piedmont
+geo:
+  lat: 44.3907
+  lon: 7.5483
 formed: 2020
 formed_basis: first_release
 ended: null
