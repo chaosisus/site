@@ -91,16 +91,11 @@ jobs:
         if: ${{ !cancelled() && steps.plan.outputs.scan == 'true' && hashFiles('release-watch/report.json') != '' }}
         run: |
           jq -r '
-            "## Bandcamp release updates",
-            "\(.updates | length) new or changed albums. \([.coverage[].rows] | add) results across \(.coverage | length) tags since \(.since).",
+            (if .history then "**Bandcamp** \(.verified | length) verified, \(.review | length) to review."
+             else "**Bandcamp verification did not complete.**" end),
             "",
-            (if .history then "\([.history[] | select(.status == "pending")] | length) pending review in the downloadable report."
-             else "**Verification did not complete.** The previous history is preserved." end),
-            (.verification_errors[]? | "    Verification failed for \(.)"),
-            "",
-            (if .errors != {} then "**Partial scan.** See the report for failed and skipped tags.", "" else empty end),
-            (.updates[]? | "    \(.status)  \(.date)  \(.bands | join(", "))  \(.title | @json)" +
-              (if .same_title != [] and .status == "pending" then " (same title, needs review)" else "" end))
+            (.errors | to_entries[] | "    \(.key): \(.value | gsub("[[:space:]]+"; " ") | .[:200])"),
+            (.review[]? | "    \(.)")
           ' release-watch/report.json >> "$GITHUB_STEP_SUMMARY"
 
       - name: Save review report including partial results

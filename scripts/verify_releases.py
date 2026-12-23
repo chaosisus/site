@@ -61,7 +61,7 @@ def split_partners(album, band):
     return list(partners.values())
 
 
-def check_page(edition, album, band, media, by_name=None):
+def check_page(edition, album, band, media, by_name=None, entry=None):
     current = album['current']
     tracks = album['trackinfo']
     released = parsedate_to_datetime(current['release_date']).date()
@@ -70,8 +70,12 @@ def check_page(edition, album, band, media, by_name=None):
             or current['title'] != edition['title'] or key(album['artist']) != key(edition['artist'])
             or released.isoformat() != edition['date'] or not tracks
             or len(tracks) != edition['track_count'] or not album.get('art_id')):
+        if entry is not None:
+            entry['review'] = 'album details differ from Discover or artwork missing'
         return None
     if any(not t.get('file') or not t.get('duration') for t in tracks):
+        if entry is not None:
+            entry['review'] = 'incomplete track stream'
         return None
     seconds = sum(t['duration'] for t in tracks)
     title = current['title']
@@ -97,6 +101,8 @@ def check_page(edition, album, band, media, by_name=None):
     for old in band.get('releases') or []:
         if old.get('source') == edition['url']:
             if old.get('listen') or old.get('year') != released.year:
+                if entry is not None and not old.get('listen'):
+                    entry['review'] = 'release year differs from catalogue'
                 return None
             continue
         cover = (old.get('cover') or {}).get('url') or ''
@@ -173,6 +179,34 @@ def catalogued(edition):
     return True
 
 
+def candidate_issue(lead, band):
+    if not band:
+        return 'multiple possible bands' if len(lead['bands']) > 1 else 'band missing from catalogue'
+    for old in band.get('releases') or []:
+        if key(old['title']) == key(lead['title']):
+            if old.get('listen') and str(old.get('year')) == lead['date'][:4]:
+                return None
+            return 'same title, check edition'
+    if not any(e.get('profile_matches') for e in lead['editions']):
+        return 'unconfirmed Bandcamp profile'
+    if len(lead['editions']) > 1:
+        return 'multiple editions, check artist page'
+    return 'check artist credit or album URL'
+
+
+def review_lines(history):
+    pending = [row['edition'] for row in history.values()
+               if row['status'] in ('pending', 'failed') and row.get('review')]
+    lines = []
+    for lead in grouped(pending):
+        reasons = dict.fromkeys(history[str(e['album_id'])]['review'] for e in lead['editions'])
+        artist = lead['editions'][0]['artist'] or ', '.join(lead['bands'])
+        title = lead['title'].removeprefix(artist + ' - ')
+        line = f"{artist} - {title}: {', '.join(reasons)}"
+        lines.append(' '.join(line.split()))
+    return lines
+
+
 def verify(folder, browser):
     report = json.loads((folder/'report.json').read_text())
     today = datetime.now(timezone.utc).date()
@@ -187,18 +221,18 @@ def verify(folder, browser):
                                    decisions, catalogued)
     by_name = None
     for lead in grouped(work):
-        if len(lead['bands']) != 1:
-            continue
-        slug = lead['bands'][0]
-        if not re.fullmatch('[a-z0-9-]+', slug):
-            continue
+        slug = lead['bands'][0] if len(lead['bands']) == 1 else ''
         path = ROOT/'data/bands'/f'{slug}.yaml'
-        if not path.exists():
-            continue
-        original = path.read_text()
-        band = yaml.safe_load(original)
-        edition = candidate(lead, band, today)
+        band = None
+        if re.fullmatch('[a-z0-9-]+', slug) and path.exists():
+            original = path.read_text()
+            band = yaml.safe_load(original)
+        edition = candidate(lead, band, today) if band else None
         if not edition:
+            reason = candidate_issue(lead, band)
+            if reason:
+                for e in lead['editions']:
+                    history[str(e['album_id'])]['review'] = reason
             continue
         entry = history[str(edition['album_id'])]
         try:
@@ -216,7 +250,7 @@ def verify(folder, browser):
                 loader = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
                 by_name = Catalogue(yaml.load(p.read_text(), Loader=loader)
                                     for p in (ROOT/'data/bands').glob('*.yaml')).by_name
-            record = check_page(edition, album_data, band, check_media, by_name)
+            record = check_page(edition, album_data, band, check_media, by_name, entry)
             if not record:
                 continue
             album = int(edition['album_id'])
@@ -225,8 +259,17 @@ def verify(folder, browser):
             changes.append(dict(slug=slug, album=album, url=edition['url'], tracks=edition['track_count']))
         except Exception as error:
             entry['status'] = 'failed'
-            errors.append(f'{slug}: {type(error).__name__}')
-    report.update(verified=changes, verification_errors=errors, history=history,
+            reason = type(error).__name__
+            if isinstance(error, ValueError) and str(error) in {
+                'small cover', 'unexpected audio host or path', 'audio unavailable',
+                'conflicting release', 'could not preserve band data'
+            }:
+                reason = str(error)
+            elif getattr(error, 'code', None):
+                reason = f'HTTP {error.code}'
+            entry['review'] = reason
+            errors.append(f'{slug}: {reason}')
+    report.update(review=review_lines(history), verified=changes, verification_errors=errors, history=history,
                   updates=release_history.updates(history, before))
     (folder/'report.json').write_text(json.dumps(report, indent=2, ensure_ascii=False))
     print('Verified', changes, 'Errors', errors)

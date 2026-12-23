@@ -9,6 +9,20 @@ from scripts import check_shows as gigs
 
 
 class CheckShows(unittest.TestCase):
+    def test_summary_counts_edits_separately_and_includes_first_error(self):
+        rows = [{"bands": [name]} for name in ("a", "b", "c")]
+        original = [(row, deepcopy(row)) for row in rows]
+        rows[1]["bands"].append("d")
+        shows = [rows[1], {"bands": ["e"]}, rows[0]]
+        with patch.dict(gigs.failures, clear=True):
+            self.assertEqual(gigs.gig_summary(original, shows), "**Gigs** 1 added, 1 updated, 1 removed.")
+            with self.assertLogs(gigs.LOG, level="WARNING"):
+                for error in ("HTTP 403\nForbidden", "timeout"):
+                    gigs.run_source("Krajownik", shows, unittest.mock.Mock(side_effect=OSError(error)))
+            summary = gigs.gig_summary(original, shows)
+            self.assertIn("    Krajownik: HTTP 403 Forbidden", summary)
+            self.assertEqual(summary.count("Krajownik"), 1)
+
     def setUp(self):
         self.today = date(2027, 1, 8)
         self.names = {"example band": {"example"}, "support act": {"support"}, "silk": {"silk"}}

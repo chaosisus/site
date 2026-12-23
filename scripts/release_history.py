@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 # Revisit pending albums once when verification eligibility changes.
-VERIFIER_VERSION = 2
+VERIFIER_VERSION = 3
 
 
 def editions(report):
@@ -63,6 +63,7 @@ def prepare(history, report, today, prs, decisions, catalogued):
             continue
         else:
             entry['status'] = 'pending'
+            entry.pop('review', None)
             entry['verifier'] = VERIFIER_VERSION
             # The stored preorder flag can be stale. The album page must confirm release.
             work.append(dict(e, preorder=False) if e['preorder'] else e)

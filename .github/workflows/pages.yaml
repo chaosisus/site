@@ -40,6 +40,7 @@ jobs:
         run: |
           # Alternate UTC days across month boundaries.
           if [[ $GITHUB_EVENT_NAME == schedule && $(( $(date -u +%s) / 86400 % 2 )) == 1 ]]; then
+            echo "Next gig check is scheduled for tomorrow." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           if [[ $GITHUB_EVENT_NAME == schedule || $MODE == test || $MODE == refresh-and-publish ]]; then

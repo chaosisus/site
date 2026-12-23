@@ -3,12 +3,14 @@
 import gzip
 import json
 import logging
+import os
 import re
 import subprocess
 import sys
 import unicodedata
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from copy import deepcopy
 from datetime import date, datetime, timedelta
 from functools import lru_cache
 from hashlib import sha256
@@ -33,7 +35,7 @@ SONGKICK = "https://www.songkick.com"
 ARTIST_PATH = re.compile(r"/artists/(\d+-[a-z0-9-]+)")
 LOG = logging.getLogger("gigs")
 stats = defaultdict(int)
-failures = []
+failures = {}
 # Listings a source returned as scheduled in this run, by URL.
 listed = set()
 GANCIO = ("all.askapunk.net", "melbourne.askapunk.net", "chicago.askapunk.net", "montreal.askapunk.net", "toronto.askapunk.net", "offbeat.amsterdam", "keepkarlsruheboring.org", "gancio.cisti.org")
@@ -763,8 +765,7 @@ def extra_listings(queries, today):
                     events[event["id"]] = day, event
             except (OSError, ValueError, KeyError) as exc:
                 LOG.warning("Extra Chill %r incomplete: %s", query, exc)
-                if "Extra Chill" not in failures:
-                    failures.append("Extra Chill")
+                failures.setdefault("Extra Chill", f"{query!r}: {exc}")
             if i % 25 == 0:
                 LOG.info("Extra Chill %d/%d searches, %d listings", i, len(queries), len(events))
     return events.values()
@@ -2071,10 +2072,24 @@ def run_source(label, shows, func, *args):
         result = func(shows, *args)
     except (OSError, ValueError, KeyError, EOFError, AttributeError, IndexError, TypeError) as exc:
         LOG.warning("%s incomplete: %s", label, exc)
-        failures.append(label)
+        failures.setdefault(label, str(exc) or type(exc).__name__)
     delta = [a - b for a, b in zip(totals(shows), before)]
     LOG.info("%s %.1fs: %+d gigs, %+d band appearances, %+d flyers", label, monotonic()-start, *delta)
     return result
+
+
+def gig_summary(original, shows):
+    # Sources edit existing rows in place. Keep their identity across sorting and removals.
+    before = {id(row): saved for row, saved in original}
+    added = sum(id(row) not in before for row in shows)
+    updated = sum(id(row) in before and row != before[id(row)] for row in shows)
+    removed = len(before) + added - len(shows)
+    lines = [f"**Gigs** {added} added, {updated} updated, {removed} removed."]
+    if failures:
+        lines.extend(["", "Failed sources", ""])
+        for label, error in failures.items():
+            lines.append(f"    {label}: {' '.join(error.split())[:240]}")
+    return "\n".join(lines)
 
 
 def main():
@@ -2086,7 +2101,9 @@ def main():
     origins = defaultdict(set)
     homes = {}
     active, names = catalogue(origins, homes)
-    shows = json.loads(OUTPUT.read_text())
+    raw = OUTPUT.read_text()
+    shows = json.loads(raw)
+    original = [(row, deepcopy(row)) for row in shows]
     today = date.today()
     prune(shows, today, set().union(*names.values()))
     LOG.info("%d active bands, %d names/aliases, starting with %d gigs", len(active), len(names), len(shows))
@@ -2128,7 +2145,7 @@ def main():
     order_shows(shows)
     rows = [json.dumps(show, ensure_ascii=False) for show in shows]
     content = "[\n  " + ",\n  ".join(rows) + "\n]\n" if rows else "[]\n"
-    if OUTPUT.read_text() != content:
+    if raw != content:
         temp = OUTPUT.with_suffix(".tmp")
         temp.write_text(content)
         temp.replace(OUTPUT)
@@ -2138,6 +2155,9 @@ def main():
              "%d past and %d cancelled or delisted removed, incomplete: %s",
              monotonic()-start, *totals(shows), stats["requests"], stats["cache"], stats["past"],
              stats["removed"], ", ".join(failures) or "none")
+    if summary := os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(summary, "a", encoding="utf-8") as out:
+            print(gig_summary(original, shows), file=out)
     # The calendar is saved first: other sources' results stay usable.
     if "Songkick" in failures:
         sys.exit(1)

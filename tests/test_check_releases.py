@@ -87,6 +87,13 @@ class VerifyReleases(unittest.TestCase):
         if edition:
             return candidate(dict(edition, editions=[edition]), self.band, date(2026, 12, 22))
 
+    def test_incomplete_stream_has_review_reason(self):
+        from scripts.verify_releases import check_page
+        self.album['trackinfo'][0]['file'] = None
+        entry = {}
+        self.assertIsNone(check_page(self.candidate(), self.album, self.band, None, entry=entry))
+        self.assertEqual(entry['review'], 'incomplete track stream')
+
     def test_require_artist_profile_and_release_date(self):
         for changes in (dict(itemUrl='https://label.bandcamp.com/album/new'),
                         dict(isAlbumPreorder=True), dict(releaseDate='2027-01-03')):
@@ -162,6 +169,24 @@ class ReleaseHistory(unittest.TestCase):
         before = {k: (v['status'], v['edition']['date']) for k, v in self.history.items()}
         work = self.module.prepare(self.history, report, today, prs or {}, decisions or {}, lambda _: known)
         return work, self.module.updates(self.history, before)
+
+    def test_summary_skips_known_releases_and_groups_editions(self):
+        from scripts.verify_releases import candidate_issue, review_lines
+        from scripts.check_releases import grouped
+        lead = grouped([dict(self.edition, title='Split')])[0]
+        self.assertIsNone(candidate_issue(lead, band('a')))
+        lead['date'] = '2025-01-01'
+        self.assertEqual(candidate_issue(lead, band('a')), 'same title, check edition')
+        self.edition['title'] = 'a - New'
+        self.run_scan(self.report)
+        row = self.history['1']
+        row['review'] = candidate_issue(grouped([self.edition])[0], band('a'))
+        self.history['2'] = dict(row, edition=dict(self.edition, album_id=2))
+        self.history['3'] = dict(row, status='merged', edition=dict(self.edition, album_id=3, title='Other'))
+        self.assertEqual(review_lines(self.history), ['a - New: unconfirmed Bandcamp profile'])
+        row.update(status='failed', review='HTTP 403')
+        self.run_scan(self.report)
+        self.assertNotIn('review', row)
 
     def test_only_new_album_ids_reported(self):
         work, updates = self.run_scan(self.report)
