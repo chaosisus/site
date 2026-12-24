@@ -18,7 +18,14 @@ status_basis: source
 periods: null
 description: shanto is an emoviolence and screamo project from Barcelona, Spain.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/shanto-2bf1923dfffa555b.jpg?v=2bf1923dfffa555b
+  width: 800
+  height: 800
+  page: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/shanto-2bf1923dfffa555b.jpg?v=2bf1923dfffa555b
+  credit: null
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://shantoshanto.bandcamp.com

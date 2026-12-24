@@ -26,7 +26,14 @@ description: Emoviolence from Vancouver
 description_source:
   label: MusicBrainz
   url: https://musicbrainz.org/artist/c2f4ee9d-deb8-425f-8fe3-041f20bcdff7
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/empathetic-9a9fb3699797f7fd.jpg?v=9a9fb3699797f7fd
+  width: 640
+  height: 800
+  page: https://www.instagram.com/wmmd._/
+  credit: '@wmmd._'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://empathetic-bc.bandcamp.com

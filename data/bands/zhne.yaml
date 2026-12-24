@@ -20,7 +20,14 @@ status_basis: source
 periods: null
 description: zhne is a screamo and post-hardcore band from Bochum, Germany.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/zhne-580a76fd12a7b4ef.jpg?v=580a76fd12a7b4ef
+  width: 600
+  height: 800
+  page: https://www.instagram.com/lightblackpick/
+  credit: '@lightblackpick'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://zhne.bandcamp.com
