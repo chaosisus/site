@@ -1,0 +1,101 @@
+name: Juna
+slug: juna
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: San Gabriel Valley
+region: California
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: San Gabriel Valley screamo trio with Andy Zambrano on guitar, Daniel Torres on bass and Corey Suyuki on drums.
+description_source:
+  label: IDIOTEQ
+  url: https://idioteq.com/san-gabriel-valleys-screamo-trio-juna-unleashes-second-ep-last-nerve/
+photo:
+  url: https://f4.bcbits.com/img/0040820973_10.jpg
+  width: 959
+  height: 1200
+  page: https://junajunajuna.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://junajunajuna.bandcamp.com
+releases:
+- title: Molar / Bee Sting
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0401166230_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://junajunajuna.bandcamp.com/album/molar-bee-sting
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 584869344
+  source: https://junajunajuna.bandcamp.com/album/molar-bee-sting
+- title: Last Nerve
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1993606189_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://junajunajuna.bandcamp.com/album/last-nerve
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1518094094
+  source: https://junajunajuna.bandcamp.com/album/last-nerve
+live: []
+members:
+- name: Andy Zambrano
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: La Bella
+    slug: la-bella
+- name: Daniel Torres
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Nuvolascura
+    slug: nuvolascura
+- name: Corey Suyuki
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: La Bella
+  slug: la-bella
+  via:
+  - Andy Zambrano
+- name: Nuvolascura
+  slug: nuvolascura
+  via:
+  - Daniel Torres
+sources:
+- label: Bandcamp
+  url: https://junajunajuna.bandcamp.com

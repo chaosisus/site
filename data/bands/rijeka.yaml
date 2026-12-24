@@ -1,0 +1,124 @@
+name: Rijeka
+slug: rijeka
+aka: []
+genres:
+- emo-crust
+- screamo
+tags:
+- emo
+country: France
+country_code: FR
+city: Toulon
+region: null
+geo:
+  lat: 43.1244
+  lon: 5.9284
+formed: 2020
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: regards (2024)'
+periods: null
+description: Screamo trio from Toulon with connections to Bökanövsky and Grand Détour.
+description_source:
+  label: IDIOTEQ
+  url: https://idioteq.com/french-screamo-band-rijeka-et-que-le-monde-nous-entende/
+photo:
+  url: https://f4.bcbits.com/img/0018670503_0.jpg
+  page: https://rijeka.bandcamp.com
+  credit: Bandcamp
+  width: 1200
+  height: 1200
+links:
+- label: bandcamp
+  url: https://rijeka.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2889322196_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rijeka.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3894137600
+  source: https://rijeka.bandcamp.com/album/demo-2
+- title: Live record at Studio 18
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0747745975_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rijeka.bandcamp.com/album/live-record-at-studio-18-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3084678024
+  source: https://rijeka.bandcamp.com/album/live-record-at-studio-18-2
+- title: regards
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1533493242_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://rijeka.bandcamp.com/album/regards
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 488087201
+  source: https://rijeka.bandcamp.com/album/regards
+live: []
+members:
+- name: Nicolas
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Hugues
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Clément Jeunet Fougerat
+  id: discogs:12027556
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Bökanövsky
+    slug: bokanovsky
+  - name: Child Meadow
+    slug: child-meadow
+connected:
+- name: Bökanövsky
+  slug: bokanovsky
+  via:
+  - Clément Jeunet Fougerat
+- name: Child Meadow
+  slug: child-meadow
+  via:
+  - Clément Jeunet Fougerat
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/7180547-Rijeka
+- label: Bandcamp
+  url: https://rijeka.bandcamp.com

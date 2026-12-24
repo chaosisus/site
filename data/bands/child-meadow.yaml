@@ -241,12 +241,18 @@ members:
     slug: null
   - name: Cavalcads
     slug: null
+  - name: Rijeka
+    slug: rijeka
 connected:
 - name: Bökanövsky
   slug: bokanovsky
   via:
   - Pierre
   - Nicolas
+  - Clément Jeunet Fougerat
+- name: Rijeka
+  slug: rijeka
+  via:
   - Clément Jeunet Fougerat
 sources:
 - label: Discogs

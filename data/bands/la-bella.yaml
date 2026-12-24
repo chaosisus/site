@@ -69,7 +69,9 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Juna
+    slug: juna
 - name: Daniel Fernandez
   id: null
   status: current
@@ -92,7 +94,11 @@ members:
   - vocals
   years: null
   also: []
-connected: []
+connected:
+- name: Juna
+  slug: juna
+  via:
+  - Andy Zambrano
 sources:
 - label: Bandcamp
   url: https://labella.bandcamp.com

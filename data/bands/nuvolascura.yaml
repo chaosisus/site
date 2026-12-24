@@ -217,7 +217,9 @@ members:
   roles:
   - bass
   years: null
-  also: []
+  also:
+  - name: Juna
+    slug: juna
 connected:
 - name: Letters To Catalonia
   slug: letters-to-catalonia
@@ -242,6 +244,10 @@ connected:
   - Taylor Jewell
   - Dominick Larocca
   - Erica Shultz
+- name: Juna
+  slug: juna
+  via:
+  - Daniel Torres
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/88f06f5f-4470-4448-ae6c-7e40b786f516
