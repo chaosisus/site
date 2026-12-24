@@ -20,7 +20,14 @@ status_note: 'latest record: the masses march through the flood (2019)'
 periods: null
 description: Caverns played emoviolence in Atlanta, United States.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/caverns-a25d524ec10f0174.jpg
+  width: 468
+  height: 468
+  page: https://www.instagram.com/cavernsatl/
+  credit: via @cavernsatl
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://cavernsatl.bandcamp.com

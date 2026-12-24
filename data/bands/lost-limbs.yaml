@@ -22,7 +22,14 @@ description: DIY indie/ screamo band from Glasgow, Scotland.
 description_source:
   label: Bandcamp
   url: https://lostlimbs.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/lost-limbs-66f59507f6cea778.jpg
+  width: 720
+  height: 720
+  page: https://www.instagram.com/colinohara11/
+  credit: '@colinohara11'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://lostlimbs.bandcamp.com

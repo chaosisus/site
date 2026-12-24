@@ -23,7 +23,14 @@ description: Faith Mountain was a trio from Akron, Ohio.
 description_source:
   label: Bandcamp
   url: https://faithmountain.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/faith-mountain-611bbabcbf2ded19.jpg
+  width: 1023
+  height: 731
+  page: https://www.instagram.com/fitzwaterphoto/
+  credit: '@fitzwaterphoto'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://faithmountain.bandcamp.com

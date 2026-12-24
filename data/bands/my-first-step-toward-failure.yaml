@@ -20,7 +20,14 @@ description: My First Step Toward Failure was a Connecticut band also known as M
 description_source:
   label: Bandcamp
   url: https://mfstf.bandcamp.com/album/postman-highway
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/my-first-step-toward-failure-6d2a882cc1335a1b.jpg
+  width: 640
+  height: 354
+  page: https://www.instagram.com/myfirststeptowardfailure/
+  credit: via @myfirststeptowardfailure
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://mfstf.bandcamp.com

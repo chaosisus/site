@@ -25,7 +25,14 @@ status_note: 'latest record: Split (2019)'
 periods: null
 description: Raining, a band from Dunedin, New Zealand, that mixes screamo, emoviolence and post-hardcore.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/raining-63cb8313486fabe2.jpg
+  width: 2600
+  height: 1952
+  page: https://www.last.fm/music/Raining/+images/40a5b7a0184dffd7ec5390012b9d8778
+  credit: null
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://raining.bandcamp.com

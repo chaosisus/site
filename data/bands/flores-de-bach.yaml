@@ -20,7 +20,14 @@ description: Flores de Bach are a screamo band from Antofagasta, Chile.
 description_source:
   label: Bandcamp
   url: https://xfloresdebachx.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/flores-de-bach-00ccb9308076de02.jpg
+  width: 640
+  height: 427
+  page: https://www.instagram.com/cannot_been_seen/
+  credit: '@cannot_been_seen'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://xfloresdebachx.bandcamp.com

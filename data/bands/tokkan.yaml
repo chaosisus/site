@@ -21,7 +21,14 @@ status_note: 'latest record: 2024/2025 (2026)'
 periods: null
 description: Tokkan, a screamo band from Muroran, Japan.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/tokkan-ecda805e8bf78d06.jpg
+  width: 361
+  height: 640
+  page: https://www.instagram.com/tokkan_band/
+  credit: via @tokkan_band
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://tokkan.bandcamp.com

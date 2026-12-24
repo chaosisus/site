@@ -25,7 +25,14 @@ description: Tempest! is a project from New York City.
 description_source:
   label: Bandcamp
   url: https://tempestnyc.bandcamp.com/album/tempest-a-d
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/tempest-531c1739b0a97408.jpg
+  width: 1200
+  height: 800
+  page: https://www.last.fm/music/Tempest/+images/654fb04d2de629e92ae8f32403efa82e
+  credit: null
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://tempestnyc.bandcamp.com

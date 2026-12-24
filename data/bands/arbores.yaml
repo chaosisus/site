@@ -19,7 +19,14 @@ description: Árbores is a DIY band from Galicia, Spain.
 description_source:
   label: Bandcamp
   url: https://arbores.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/arbores-86d5572c0e291042.jpg
+  width: 480
+  height: 640
+  page: https://www.instagram.com/arborescrust/
+  credit: via @arborescrust
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://arbores.bandcamp.com

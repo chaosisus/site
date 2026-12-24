@@ -17,7 +17,14 @@ status_basis: source
 periods: null
 description: Maarla is a screamo band from Nantes, France.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/maarla-d7197c5623bcb8a8.jpg
+  width: 361
+  height: 640
+  page: https://www.instagram.com/antoine_lefbvr/
+  credit: '@antoine_lefbvr'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://maarla.bandcamp.com

@@ -25,7 +25,14 @@ description: Screamo from the cantabric sea (Donostia San Sebastian, Spain).
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/10823515-Ordara
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/ordara-c6c140e45ec8dbcc.jpg
+  width: 512
+  height: 299
+  page: https://www.missthestars.com/2021/12/ordara.html
+  credit: null
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://ordara.bandcamp.com

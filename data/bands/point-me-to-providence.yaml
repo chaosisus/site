@@ -21,7 +21,14 @@ description: Screamy emo from OC
 description_source:
   label: Bandcamp
   url: https://pointmetoprovidence.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/point-me-to-providence-9e56daafe6d097f3.jpg
+  width: 640
+  height: 506
+  page: https://www.instagram.com/pointmetoprovidence/
+  credit: via @pointmetoprovidence
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://pointmetoprovidence.bandcamp.com

@@ -19,7 +19,14 @@ status_basis: source
 periods: null
 description: Asfixia was an emo-crust band from Bilbao, Spain.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/asfixia-698655c8c0c13d35.jpg
+  width: 720
+  height: 480
+  page: https://www.last.fm/music/Asfixia/+images/2524ff180b81e1be1fc5aa97441491fe
+  credit: null
+  license: null
+  reviewed: true
 links: []
 releases:
 - title: s/t

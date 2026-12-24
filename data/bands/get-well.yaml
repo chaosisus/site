@@ -20,7 +20,14 @@ status_basis: source
 periods: null
 description: Get well is an emo and screamo band from Palmdale, United States.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/get-well-caab2058e4bf7018.jpg?v=caab2058e4bf7018
+  width: 600
+  height: 413
+  page: https://www.instagram.com/getwell.ca/
+  credit: via @getwell.ca
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://getwellca.bandcamp.com

@@ -23,7 +23,14 @@ description: You Once Were play emoviolence from Savannah, Georgia.
 description_source:
   label: Bandcamp
   url: https://youoncewere.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/you-once-were-a2bc6022e5e9120a.jpg
+  width: 720
+  height: 720
+  page: https://www.instagram.com/youoncewere/
+  credit: via @youoncewere
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://youoncewere.bandcamp.com

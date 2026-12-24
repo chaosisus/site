@@ -17,7 +17,14 @@ status_basis: source
 periods: null
 description: abaci is a screamo band from Lincoln, United Kingdom.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/abaci-5ccb67d5df064fe2.jpg
+  width: 480
+  height: 640
+  page: https://www.instagram.com/mt33.media/
+  credit: '@mt33.media'
+  license: null
+  reviewed: true
 links: []
 releases:
 - title: BINGO

@@ -17,7 +17,14 @@ status_basis: source
 periods: null
 description: Aiko is a screamo band from Beaumont, United States.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/aiko-fae2b6b2c4b7f4d8.jpg
+  width: 640
+  height: 480
+  page: https://www.instagram.com/westcoast_pov/
+  credit: '@westcoast_pov'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://a1k0.bandcamp.com

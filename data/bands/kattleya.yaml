@@ -23,7 +23,14 @@ description: Emotional hardcore band from Bogotá, Colombia.
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/17143012-Kattleya
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/kattleya-45384b3b34160167.jpg
+  width: 640
+  height: 480
+  page: https://www.instagram.com/sakii.wav/
+  credit: '@sakii.wav'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://kattleya.bandcamp.com

@@ -22,7 +22,14 @@ description: American screamo hardcore band from Omaha, Nebraska.
 description_source:
   label: Discogs
   url: https://www.discogs.com/artist/8251700-Living-Conditions
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/living-conditions-56a8781c4fbe9818.jpg
+  width: 360
+  height: 640
+  page: https://www.instagram.com/livingconditionsband/
+  credit: via @livingconditionsband
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://livingconditions.bandcamp.com

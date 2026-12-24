@@ -25,7 +25,14 @@ description: Screamo, Perpignan
 description_source:
   label: Bandcamp
   url: https://ravin.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/ravin-124cda4275c93151.jpg
+  width: 960
+  height: 640
+  page: https://ravin-band.tumblr.com/post/86323914876/blacksheep-show
+  credit: Julie Rodriguez
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://ravin.bandcamp.com

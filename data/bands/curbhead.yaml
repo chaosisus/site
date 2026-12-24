@@ -22,7 +22,14 @@ description: state college screamo
 description_source:
   label: Bandcamp
   url: https://curbhead.bandcamp.com
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/curbhead-984eee0fea4744a8.jpg
+  width: 512
+  height: 640
+  page: https://www.instagram.com/simple.spoon.photos/
+  credit: '@simple.spoon.photos'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://curbhead.bandcamp.com

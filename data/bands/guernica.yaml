@@ -22,7 +22,14 @@ periods:
   - 2009
 description: Guernica was an emo and screamo band from Salt Lake City, United States.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/guernica-b58e8127ca64fedc.jpg
+  width: 600
+  height: 448
+  page: https://www.instagram.com/guernica.slc/
+  credit: via @guernica.slc
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://guernicaslc.bandcamp.com

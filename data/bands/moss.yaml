@@ -20,7 +20,14 @@ periods:
   - 2026
 description: moss was an emo and screamo band from Glasgow, United Kingdom.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/moss-98725b7a8e946502.jpg
+  width: 640
+  height: 427
+  page: https://www.instagram.com/reanne.photography/
+  credit: '@reanne.photography'
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://mossglasgow.bandcamp.com

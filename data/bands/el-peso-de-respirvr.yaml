@@ -19,7 +19,14 @@ status_basis: source
 periods: null
 description: El Peso De Respirvr plays emoviolence in Antofagasta, Chile.
 description_source: null
-photo: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/el-peso-de-respirvr-bca654804b9e0f51.jpg
+  width: 360
+  height: 640
+  page: https://www.instagram.com/elpesoderespirvr/
+  credit: via @elpesoderespirvr
+  license: null
+  reviewed: true
 links:
 - label: bandcamp
   url: https://elpesoderespirvr.bandcamp.com
