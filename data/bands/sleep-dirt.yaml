@@ -76,14 +76,24 @@ members:
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Slick Scratch
+    slug: null
 - name: Dex
   id: null
   status: former
   roles:
   - guitar
   years: null
-  also: []
+  also:
+  - name: Dark Inferno
+    slug: null
+  - name: Moreru
+    slug: moreru
+  - name: Sheoldred
+    slug: sheoldred
+  - name: That Same Street
+    slug: null
 - name: Nene
   id: null
   status: former
@@ -104,8 +114,20 @@ members:
   roles:
   - vocals
   years: null
-  also: []
-connected: []
+  also:
+  - name: Serial Experiments
+    slug: null
+  - name: polynesiankid
+    slug: null
+connected:
+- name: Moreru
+  slug: moreru
+  via:
+  - Dex
+- name: Sheoldred
+  slug: sheoldred
+  via:
+  - Dex
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/sleep+dirt

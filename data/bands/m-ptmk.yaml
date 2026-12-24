@@ -48,7 +48,8 @@ members:
 - name: Alex M
   id: null
   status: current
-  roles: []
+  roles:
+  - instruments
   years: null
   also:
   - name: soastasphrenas

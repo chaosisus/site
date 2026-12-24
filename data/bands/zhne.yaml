@@ -54,10 +54,10 @@ members:
   also: []
 - name: Nico Hasler
   id: null
-  status: current
+  status: former
   roles:
   - bass
-  years: null
+  years: left 2026
   also: []
 - name: Felix Martens
   id: null
@@ -65,6 +65,13 @@ members:
   roles:
   - drums
   years: null
+  also: []
+- name: Anna
+  id: null
+  status: current
+  roles:
+  - bass
+  years: 2026–present
   also: []
 connected: []
 sources:

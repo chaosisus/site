@@ -59,7 +59,14 @@ releases:
       album: 1779453702
   source: https://mmmmm.bandcamp.com/album/s-t
 live: []
-members: []
+members:
+- name: Gyn
+  id: null
+  status: current
+  roles:
+  - instruments
+  years: null
+  also: []
 connected: []
 sources:
 - label: Last.fm

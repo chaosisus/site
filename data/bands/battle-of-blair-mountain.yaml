@@ -83,42 +83,56 @@ live:
     type: youtube
     video: 8GXU7p77Q1w
 members:
-- name: Abel
+- name: Abel Kyle Cage
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
-- name: Malcolm
+  also:
+  - name: rosacade
+    slug: rosacade
+- name: Malcolm Jaimes
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
-- name: Dylan
+  also:
+  - name: rosacade
+    slug: rosacade
+  - name: Jose Cuervo
+    slug: null
+- name: Dylan Guardado
   id: null
   status: current
   roles:
   - bass
+  - vocals
   years: null
-  also: []
-- name: Ej
+  also:
+  - name: Jose Cuervo
+    slug: null
+- name: EJ Jimenez
   id: null
   status: current
   roles:
   - drums
   years: null
   also: []
-- name: Tommy
+- name: Tommy Honeyman
   id: null
   status: current
   roles:
   - guitar
   years: null
   also: []
-connected: []
+connected:
+- name: rosacade
+  slug: rosacade
+  via:
+  - Abel Kyle Cage
+  - Malcolm Jaimes
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Battle+of+Blair+Mountain

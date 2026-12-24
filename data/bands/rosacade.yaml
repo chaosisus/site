@@ -17,10 +17,10 @@ ended: null
 status: active
 status_basis: source
 periods: null
-description: Screamo from Chicago, Illinois.
+description: Chicago band blending mathcore, sasscore and screamo.
 description_source:
-  label: Last.fm
-  url: https://www.last.fm/music/rosacade/+wiki
+  label: Bandcamp
+  url: https://rosacade.bandcamp.com/album/were-all-going-to-tear-each-other-apart-lovingly
 photo:
   url: https://lastfm-img.freetls.fastly.net/i/u/ar0/92757cb6ee3afb970926e57e3dc370cf.jpg
   width: 1080
@@ -118,49 +118,78 @@ releases:
   source: https://rosacade.bandcamp.com/album/were-all-going-to-tear-each-other-apart-lovingly
 live: []
 members:
-- name: Roland
+- name: Roland Simcoe
   id: null
   status: current
   roles:
   - vocals
   years: null
   also: []
-- name: Abel
+- name: Abel Kyle Cage
   id: null
   status: current
   roles:
   - vocals
   years: null
-  also: []
-- name: Isaac
+  also:
+  - name: Battle of Blair Mountain
+    slug: battle-of-blair-mountain
+- name: Isaac Ortega
   id: null
   status: current
   roles:
   - guitar
   years: null
-  also: []
-- name: Malcolm
+  also:
+  - name: Jose Cuervo
+    slug: null
+- name: Malcolm Jaimes
   id: null
   status: current
   roles:
   - guitar
-  years: null
-  also: []
-- name: Glorp
+  years: 2026–present
+  also:
+  - name: Battle of Blair Mountain
+    slug: battle-of-blair-mountain
+  - name: Jose Cuervo
+    slug: null
+- name: Glorp Moy
   id: null
   status: current
   roles:
   - bass
   years: null
   also: []
-- name: Felix
+- name: Felix Shaw
   id: null
   status: current
   roles:
   - drums
   years: null
+  also:
+  - name: Spider Lily
+    slug: null
+- name: Alex Young
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: left 2025
   also: []
-connected: []
+- name: Marco Aguirre
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2025–2026
+  also: []
+connected:
+- name: Battle of Blair Mountain
+  slug: battle-of-blair-mountain
+  via:
+  - Abel Kyle Cage
+  - Malcolm Jaimes
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/rosacade

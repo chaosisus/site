@@ -12,9 +12,13 @@ geo: null
 formed: 2026
 formed_basis: source
 ended: null
-status: inactive
+status: active
 status_basis: source
-periods: null
+periods:
+- - 2026
+  - 2026
+- - 2026
+  - null
 description: cutting up the elephant was a 4 piece emo band from oakland california, 2026.
 description_source:
   label: Bandcamp
@@ -80,3 +84,4 @@ connected: []
 sources:
 - label: Bandcamp
   url: https://cuttinguptheelephant.bandcamp.com
+status_note: null

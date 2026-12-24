@@ -41,8 +41,21 @@ releases:
   source: https://sleephasherhouse.bandcamp.com/album/demo
   with_links: []
 live: []
-members: []
-connected: []
+members:
+- name: Roni
+  id: null
+  status: current
+  roles:
+  - instruments
+  years: null
+  also:
+  - name: Landscape Suicide
+    slug: landscape-suicide
+connected:
+- name: Landscape Suicide
+  slug: landscape-suicide
+  via:
+  - Roni
 sources:
 - label: Bandcamp
   url: https://sleephasherhouse.bandcamp.com

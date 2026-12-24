@@ -63,6 +63,11 @@ connected:
   slug: moreru
   via:
   - Dex
+  - 石肉
+- name: Sleep Dirt
+  slug: sleep-dirt
+  via:
+  - Dex
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/SHEOLDRED

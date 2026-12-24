@@ -135,6 +135,10 @@ members:
     slug: sheoldred
   - name: Dark Inferno
     slug: null
+  - name: Sleep Dirt
+    slug: sleep-dirt
+  - name: That Same Street
+    slug: null
 - name: Atsuwo Kojima
   id: mb:e45d2fb1-616f-4ffa-bba8-01004409c815
   status: current
@@ -151,7 +155,11 @@ members:
   roles:
   - vocals
   years: 2018–present
-  also: []
+  also:
+  - name: 死
+    slug: null
+  - name: yumesaki
+    slug: null
 - name: 石肉
   id: discogs:11118374
   status: current
@@ -159,7 +167,9 @@ members:
   - guitar
   - backing vocals
   years: 2019–present
-  also: []
+  also:
+  - name: Sheoldred
+    slug: sheoldred
 - name: タガ
   id: discogs:10574851
   status: current
@@ -167,14 +177,26 @@ members:
   - bass
   - backing vocals
   years: 2019–present
-  also: []
+  also:
+  - name: hYouU€a(phouca?)
+    slug: null
+  - name: 小腸分裂
+    slug: null
 - name: 岩本雪斗
   id: discogs:13843078
   status: current
   roles:
-  - backing vocals
+  - vocals
+  - electronics
+  - noise
   years: 2023–present
-  also: []
+  also:
+  - name: Nu
+    slug: null
+  - name: Dark Inferno
+    slug: null
+  - name: 幽体オーラ
+    slug: null
 - name: アツヲ
   id: discogs:11118371
   status: current
@@ -182,33 +204,41 @@ members:
   - vocals
   - guitar
   years: null
-  also: []
+  also:
+  - name: 童子
+    slug: null
+  - name: 偶人
+    slug: gu-jin
+  - name: Stealer
+    slug: null
 - name: DxHxS
   id: mb:27585527-2176-4274-aa69-081992b5bebc
   status: former
   roles:
-  - backing vocals
+  - vocals
+  - electronics
+  - noise
   years: 2021–2023
   also:
   - name: hYouU€a(phouca?)
     slug: null
   - name: ANALSKULLFUCK
     slug: null
-- name: しる
-  id: discogs:10572031
-  status: former
-  roles: []
-  years: null
-  also: []
 connected:
 - name: Sheoldred
   slug: sheoldred
   via:
   - Dex
+  - 石肉
 - name: 偶人
   slug: gu-jin
   via:
   - Atsuwo Kojima
+  - アツヲ
+- name: Sleep Dirt
+  slug: sleep-dirt
+  via:
+  - Dex
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/5b0b6c1b-aef4-47c0-8cee-203223dee319

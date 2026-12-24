@@ -50,7 +50,8 @@ members:
 - name: Dylan Gregor
   id: null
   status: current
-  roles: []
+  roles:
+  - instruments
   years: null
   also: []
 connected: []

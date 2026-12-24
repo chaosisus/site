@@ -49,8 +49,21 @@ releases:
       album: 4014887126
   source: https://landscapesuicidefin.bandcamp.com/album/demo
 live: []
-members: []
-connected: []
+members:
+- name: Roni
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sleep Has Her House
+    slug: sleep-has-her-house
+connected:
+- name: Sleep Has Her House
+  slug: sleep-has-her-house
+  via:
+  - Roni
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Landscape+Suicide

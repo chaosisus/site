@@ -14,8 +14,8 @@ geo:
   lon: -75.1636
 formed: 2022
 formed_basis: first_release
-ended: null
-status: active
+ended: 2025
+status: inactive
 status_basis: source
 periods: null
 description: 5 piece screamo band from NJ/Philly.
@@ -160,3 +160,4 @@ sources:
   url: https://www.discogs.com/artist/12992964-Pyre-10
 - label: Bandcamp
   url: https://pyrenj.bandcamp.com
+status_note: null
