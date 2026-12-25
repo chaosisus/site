@@ -1,0 +1,372 @@
+name: Hot Cross
+slug: hot-cross
+aka:
+- Hot cross
+genres:
+- screamo
+- emo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo: null
+formed: 2000
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 2000
+  - 2007
+description: Hot Cross was a post-hardcore band from Philadelphia. They were signed to Hope Division Records and Equal Vision Records.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Hot_Cross
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Hotcross1.jpg
+  width: 860
+  height: 576
+  page: https://commons.wikimedia.org/wiki/File:Hotcross1.jpg
+  credit: feinsteinbandpics
+  license: CC BY 2.0
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://hotcross.bandcamp.com
+releases:
+- title: A New Set Of Lungs
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2221760266_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hotcross.bandcamp.com/album/a-new-set-of-lungs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2233907574
+  source: https://hotcross.bandcamp.com/album/a-new-set-of-lungs
+- title: Hot Cross / Hot Cross
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/V9nAi528EQOcYj3S8aSK-SvT7E4bVwBH4el0JnjWnzA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzQ1/NjYtMTUyNDM4OTg4/My0xMzc0LmpwZWc.jpeg
+    width: 600
+    height: 593
+  listen:
+    url: https://www.youtube.com/watch?v=O9RMA0KnpyA
+    platform: youtube
+    embed:
+      type: youtube
+      video: O9RMA0KnpyA
+    tracks:
+    - title: The eye is a tricky machine
+      start: 0
+    - title: In memory of Morvern
+      start: 144
+  source: https://www.discogs.com/master/1533056-Hot-Cross-Hot-Cross-Hot-Cross
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Light the Fuse and Run
+  cover:
+    url: https://coverartarchive.org/release/2e3733dd-e5ff-481e-ac5a-6d84bb790128/13137518076-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=qkjAVoAvIvc,AlTwK7ruYcg,LTwr4LaYrKU,bznq8eB6xww
+    platform: youtube
+    embed:
+      type: youtube
+      video: qkjAVoAvIvc
+      videos:
+      - qkjAVoAvIvc
+      - AlTwK7ruYcg
+      - LTwr4LaYrKU
+      - bznq8eB6xww
+    tracks:
+    - title: The Eye Is A Tricky Machine
+      seconds: 152
+    - title: In Memory Of Morvern
+      seconds: 189
+    - title: Ghost Town
+      seconds: 173
+    - title: Instrumentstwo
+      seconds: 135
+  source: https://musicbrainz.org/release-group/d79a6af5-385c-335b-976d-a27d734647b6
+  with_links:
+  - name: Light the Fuse and Run
+    slug: null
+- title: Cryonics
+  type: lp
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1451619029_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hotcross.bandcamp.com/album/cryonics
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2619498360
+  source: https://hotcross.bandcamp.com/album/cryonics
+- title: Fair Trades and Farewells
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3754383786_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hotcross.bandcamp.com/album/fair-trades-and-farewells
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 556104529
+  source: https://hotcross.bandcamp.com/album/fair-trades-and-farewells
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Lickgoldensky
+  cover:
+    url: https://coverartarchive.org/release/41667b45-ff18-40fd-a025-8eba39d44213/43423297213-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=inrWgbWgUM4,bn-D7APo1ds
+    platform: youtube
+    embed:
+      type: youtube
+      video: inrWgbWgUM4
+      videos:
+      - inrWgbWgUM4
+      - bn-D7APo1ds
+    tracks:
+    - title: A voice turned vacant
+      seconds: 128
+    - title: Patience and prudence
+      seconds: 177
+  source: https://musicbrainz.org/release-group/10ef436f-0102-390b-8cc3-18451a24703d
+  with_links:
+  - name: Lickgoldensky
+    slug: lickgoldensky
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - The Holy Shroud
+  cover:
+    url: https://coverartarchive.org/release/4d156079-0d2a-4b05-9207-915be18b9b34/13635482946-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=r8umIHvDqBs
+    platform: youtube
+    embed:
+      type: youtube
+      video: r8umIHvDqBs
+    tracks:
+    - title: A Hot Cross – Tacoma
+      start: 0
+    - title: B The Holy Shroud – Clear The Room
+      start: 230
+  source: https://musicbrainz.org/release-group/1fc63adf-cd7d-38de-ace8-34e4771cd837
+  with_links:
+  - name: The Holy Shroud
+    slug: null
+- title: Risk Revival
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/a219c008-8194-401e-bdf2-1d775b90f9bc/3330992900-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_lTJg9OgSy9jTsZ_X5pGtn-Eidhf17jKm8
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_lTJg9OgSy9jTsZ_X5pGtn-Eidhf17jKm8
+    tracks:
+    - title: Exits And Trails
+      seconds: 232
+    - title: Turncoat Revolution
+      seconds: 266
+    - title: Resent Resist Rebuild
+      seconds: 39
+    - title: Fire The Foundations
+      seconds: 196
+    - title: Cardiac Silence
+      seconds: 200
+    - title: Kill The Name
+      seconds: 233
+    - title: Silence is Failure
+      seconds: 164
+    - title: Fatefully
+      seconds: 257
+    - title: Existence
+      seconds: 203
+    - title: Rejoinder
+      seconds: 194
+    - title: Finance Fuels the Sickness at Heart
+      seconds: 245
+    - title: Blame Truth
+      seconds: 115
+    - title: Scrape Wisdom
+      seconds: 300
+  source: https://musicbrainz.org/release-group/04062674-7b40-3593-8726-d03d66d56967
+live:
+- title: '[hate5six] Hot Cross - August 11, 2006'
+  url: https://www.youtube.com/watch?v=rficTotRfm8
+  channel: hate5six
+  kind: full_set
+  year: 2006
+  seconds: 1690
+  views: 3962
+  embed:
+    type: youtube
+    video: rficTotRfm8
+- title: '[ LIVE Post-Hardcore Show ] Hot Cross - Bloomfield Ave Cafe Montclair NJ - 9/17/2005'
+  url: https://www.youtube.com/watch?v=aXRhdJlSzEM
+  channel: OffTheAirScene
+  kind: full_set
+  year: 2005
+  seconds: 1540
+  views: 6807
+  embed:
+    type: youtube
+    video: aXRhdJlSzEM
+- title: Hot Cross live in Washington DC 2005
+  url: https://www.youtube.com/watch?v=hom5FMD22Qo
+  channel: Casey Boland
+  kind: full_set
+  year: 2005
+  seconds: 1878
+  views: 2515
+  embed:
+    type: youtube
+    video: hom5FMD22Qo
+- title: Hot Cross - Live @ WLUW (Live Radio Session, Full)
+  url: https://www.youtube.com/watch?v=Gvl0wh84p_A
+  channel: kindorgo
+  kind: session
+  year: 2020
+  seconds: 1156
+  views: 916
+  embed:
+    type: youtube
+    video: Gvl0wh84p_A
+members:
+- name: Billy Werner
+  id: discogs:1107517
+  status: current
+  roles:
+  - vocals
+  years: 2000–2007
+  also:
+  - name: Saetia
+    slug: saetia
+- name: Josh Jakubowski
+  id: discogs:1204182
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: The Now
+    slug: the-now
+  - name: Superstitions Of The Sky
+    slug: null
+- name: Casey Boland
+  id: discogs:1107518
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: You and I
+    slug: you-and-i
+  - name: Sky Falls Down
+    slug: null
+- name: Matt Smith
+  id: discogs:1107520
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Saetia
+    slug: saetia
+  - name: Off Minor
+    slug: off-minor
+  - name: Total Fucking Destruction
+    slug: null
+- name: Greg Drudy
+  id: discogs:1107516
+  status: current
+  roles:
+  - drums
+  years: 2000–2007
+  also:
+  - name: Saetia
+    slug: saetia
+  - name: Interpol
+    slug: null
+  - name: Versoma
+    slug: null
+connected:
+- name: Saetia
+  slug: saetia
+  via:
+  - Billy Werner
+  - Matt Smith
+  - Greg Drudy
+- name: Joshua Fit For Battle
+  slug: joshua-fit-for-battle
+  via:
+  - Josh Jakubowski
+- name: Neil Perry
+  slug: neil-perry
+  via:
+  - Josh Jakubowski
+- name: Off Minor
+  slug: off-minor
+  via:
+  - Matt Smith
+- name: The Now
+  slug: the-now
+  via:
+  - Josh Jakubowski
+- name: You and I
+  slug: you-and-i
+  via:
+  - Casey Boland
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/7210704b-06de-42ee-beb6-44e65357b12e
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Hot_Cross
+- label: Last.fm
+  url: https://www.last.fm/music/Hot+Cross
+- label: Discogs
+  url: https://www.discogs.com/artist/316133-Hot-Cross
+- label: Bandcamp
+  url: https://hotcross.bandcamp.com

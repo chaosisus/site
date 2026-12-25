@@ -116,7 +116,7 @@ members:
   years: null
   also:
   - name: Hot Cross
-    slug: null
+    slug: hot-cross
   - name: Sky Falls Down
     slug: null
 - name: Justin Hock
@@ -250,6 +250,10 @@ connected:
   slug: de-facto-enscripture
   via:
   - Thomas Schlatter
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Casey Boland
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/f14daebf-77c0-4f63-8fe0-ea1d56800cc8

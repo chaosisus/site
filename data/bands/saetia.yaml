@@ -220,7 +220,7 @@ members:
   years: 1997–1999, 2022–present
   also:
   - name: Hot Cross
-    slug: null
+    slug: hot-cross
 - name: Adam Marino
   id: discogs:1038122
   status: current
@@ -324,7 +324,7 @@ members:
   - name: Interpol
     slug: null
   - name: Hot Cross
-    slug: null
+    slug: hot-cross
   - name: Versoma
     slug: null
 - name: Jamie Behar
@@ -365,7 +365,7 @@ members:
   - name: Off Minor
     slug: off-minor
   - name: Hot Cross
-    slug: null
+    slug: hot-cross
   - name: Total Fucking Destruction
     slug: null
 connected:
@@ -427,6 +427,12 @@ connected:
   slug: de-facto-enscripture
   via:
   - Tom Schlatter
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Billy Werner
+  - Matt Smith
+  - Greg Drudy
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/cd4f7c44-9ff3-4660-9f93-170fef83edfd

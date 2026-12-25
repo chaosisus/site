@@ -347,7 +347,7 @@ members:
   - name: The Now
     slug: the-now
   - name: Hot Cross
-    slug: null
+    slug: hot-cross
   - name: Superstitions Of The Sky
     slug: null
 - name: Chris Smith
@@ -411,6 +411,10 @@ connected:
   slug: you-and-i
   via:
   - Jon Marinari
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Josh Jakubowski
 sources:
 - label: Wikipedia
   url: https://en.wikipedia.org/wiki/Neil_Perry_%28band%29

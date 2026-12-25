@@ -340,7 +340,7 @@ members:
   - name: Saetia
     slug: saetia
   - name: Hot Cross
-    slug: null
+    slug: hot-cross
   - name: Total Fucking Destruction
     slug: null
 connected:
@@ -358,6 +358,10 @@ connected:
   slug: yaphet-kotto
   via:
   - Steven Roche
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Matt Smith
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/9fdb0aba-13a6-42bc-8953-d4035b1f3cfc

@@ -308,7 +308,7 @@ members:
   - name: The Now
     slug: the-now
   - name: Hot Cross
-    slug: null
+    slug: hot-cross
   - name: Superstitions Of The Sky
     slug: null
 - name: Kevin Hardy
@@ -422,6 +422,10 @@ connected:
   via:
   - Josh Jakubowski
   - Kevin Hardy
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Josh Jakubowski
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/55879833-7618-4b04-af51-3a20db576be2

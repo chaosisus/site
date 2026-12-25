@@ -91,7 +91,7 @@ members:
   - name: Joshua Fit For Battle
     slug: joshua-fit-for-battle
   - name: Hot Cross
-    slug: null
+    slug: hot-cross
   - name: Superstitions Of The Sky
     slug: null
 - name: Dave Turtzo
@@ -144,6 +144,10 @@ connected:
   via:
   - Kevin Hardy
   - Chris Smith
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Josh Jakubowski
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/3eccb45d-143c-445f-9e9a-bd02365380e9
