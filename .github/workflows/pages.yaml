@@ -1,4 +1,4 @@
-name: Build and publish site
+name: Update gigs
 run-name: >-
   ${{ inputs.mode == 'test' && 'Test gig refresh and site build' ||
       (github.event_name == 'schedule' || inputs.mode == 'refresh-and-publish') && 'Update gigs' ||
