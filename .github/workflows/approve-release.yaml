@@ -1,0 +1,61 @@
+name: Merge approved Bandcamp release
+
+on:
+  pull_request_review:
+    types: [submitted]
+
+permissions:
+  contents: read
+
+# Keep each approval when several releases are reviewed together.
+concurrency:
+  group: approved-bandcamp-releases
+  queue: max
+
+jobs:
+  merge:
+    if: >-
+      github.event.review.state == 'approved' &&
+      github.event.pull_request.base.ref == 'main' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == 'github-actions[bot]' &&
+      startsWith(github.event.pull_request.head.ref, 'bandcamp/album-') &&
+      github.event.review.commit_id == github.event.pull_request.head.sha
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: read
+      actions: write
+    env:
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      REVIEWER: ${{ github.event.review.user.login }}
+      REVIEW_ID: ${{ github.event.review.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Prepare the approved release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash scripts/check_release_approval.sh
+          git config user.name "chaos admin"
+          git config user.email "hey@chaosis.us"
+          git merge --no-ff --no-commit "$HEAD_SHA"
+          git diff --cached --check
+
+      - uses: ./.github/actions/build-site
+
+      - name: Merge the tested change and publish Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash scripts/check_release_approval.sh
+          git commit -m "Merge Bandcamp release #$PR"
+          git push origin HEAD:refs/heads/main
+          # Pushes with GITHUB_TOKEN need an explicit Pages dispatch.
+          gh workflow run pages.yaml --ref main -f mode=publish

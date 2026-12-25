@@ -88,30 +88,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends tesseract-ocr
           python scripts/check_shows.py
 
-      - name: Install Hugo
-        env:
-          HUGO_VERSION: 0.164.0
-        run: |
-          set -o pipefail
-          base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
-          cd "$RUNNER_TEMP"
-          archive="hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
-          curl -fsSL --retry 3 -O "$base/$archive"
-          curl -fsSL --retry 3 -o checksums.txt "$base/hugo_${HUGO_VERSION}_checksums.txt"
-          grep -F " $archive" checksums.txt | sha256sum -c -
-          mkdir -p "$RUNNER_TEMP/bin"
-          tar -C "$RUNNER_TEMP/bin" -xf "$archive" hugo
-          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
-
-      - name: Build and verify site
-        run: |
-          jq -e 'type == "array" and length > 0 and all(.[]; (.date | type == "string") and (.bands | type == "array" and length > 0))' data/gig.json
-          hugo --gc
-          cp data/gig.json public/gigs.json
-          cmp data/gig.json public/gigs.json
-          test -s public/index.html
-          test -s public/help-needed/index.html
-          test -s public/help-content.*.html
+      - uses: ./.github/actions/build-site
 
       - name: Save calendar for commit
         if: needs.plan.outputs.refresh == 'true' && needs.plan.outputs.publish == 'true'
