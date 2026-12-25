@@ -271,7 +271,7 @@ members:
   years: 1996–2001
   also:
   - name: Groundwork
-    slug: null
+    slug: groundwork
   - name: Soulfish
     slug: null
 - name: Eric Gervasi
@@ -303,7 +303,11 @@ members:
   - bass
   years: 1996–1999
   also: []
-connected: []
+connected:
+- name: Groundwork
+  slug: groundwork
+  via:
+  - Dave Jackson
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/ec217af2-b24d-447b-8d47-7e8df77d23a3

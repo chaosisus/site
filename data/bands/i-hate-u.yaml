@@ -63,14 +63,14 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://ihateu.bandcamp.com/album/little-towns-big-hearts-split-with-the-let-downs
-    platform: bandcamp
+    platform: youtube
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kp40TozA-FyEpPLRyymKKY3EM7zqh1O3c
     embed:
-      type: bandcamp
-      album: 2230129902
+      type: youtube
+      playlist: OLAK5uy_kp40TozA-FyEpPLRyymKKY3EM7zqh1O3c
   with_links:
   - name: The Let Downs
-    slug: null
+    slug: the-let-downs
   with:
   - The Let Downs
 live: []

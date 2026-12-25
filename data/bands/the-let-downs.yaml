@@ -1,0 +1,93 @@
+name: The Let Downs
+slug: the-let-downs
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Nipomo
+region: California
+geo:
+  lat: 35.0427
+  lon: -120.476
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Band from Nipomo, California, who released For Better or Worse in 2025.
+description_source:
+  label: Bandcamp
+  url: https://theletd0wns.bandcamp.com/album/for-better-or-worse
+photo:
+  url: https://f4.bcbits.com/img/0041684887_10.jpg
+  width: 1200
+  height: 800
+  page: https://theletd0wns.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://theletd0wns.bandcamp.com
+releases:
+- title: For Better or Worse
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0113782125_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theletd0wns.bandcamp.com/album/for-better-or-worse
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2997871995
+      track: 3297258469
+  source: https://theletd0wns.bandcamp.com/album/for-better-or-worse
+  with_links: []
+- title: Little Towns, Big Hearts
+  type: split
+  year: 2026
+  with:
+  - I.HATE.U
+  cover:
+    url: https://f4.bcbits.com/img/a0706373505_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    platform: youtube
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kp40TozA-FyEpPLRyymKKY3EM7zqh1O3c
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kp40TozA-FyEpPLRyymKKY3EM7zqh1O3c
+  source: https://theletd0wns.bandcamp.com/album/little-towns-big-hearts
+  with_links:
+  - name: I.HATE.U
+    slug: i-hate-u
+live: []
+members:
+- name: Alejandro Reyes
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Cameron Porter
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/05352f1b-fd59-4904-8e45-e76f9a30bf3a
+- label: Bandcamp
+  url: https://theletd0wns.bandcamp.com

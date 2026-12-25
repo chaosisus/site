@@ -395,7 +395,7 @@ members:
   years: 1997–2007, 2014, 2024–present
   also:
   - name: Nineironspitfire
-    slug: null
+    slug: nineironspitfire
   - name: Sharks Keep Moving
     slug: null
   - name: Fleet Foxes
@@ -444,7 +444,11 @@ members:
     slug: null
   - name: Appendixes
     slug: null
-connected: []
+connected:
+- name: Nineironspitfire
+  slug: nineironspitfire
+  via:
+  - Morgan Henderson
 sources:
 - label: MusicBrainz
   url: https://musicbrainz.org/artist/b847568f-cd75-44c7-b87b-4f38a5a9f661

@@ -1,0 +1,271 @@
+name: Nineironspitfire
+slug: nineironspitfire
+aka: []
+genres:
+- screamo
+tags:
+- mathy
+country: United States
+country_code: US
+city: Seattle
+region: Washington
+geo:
+  lat: 47.6062
+  lon: -122.3321
+formed: 1995
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Nineironspitfire formed in Seattle after Undertow broke up. The band played noisy, chaotic hardcore.
+description_source:
+  label: Bandcamp
+  url: https://nineironspitfire.bandcamp.com/album/seventh-soul-sacrificed
+photo:
+  url: https://f4.bcbits.com/img/0010564137_10.jpg
+  width: 500
+  height: 324
+  page: https://nineironspitfire.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://nineironspitfire.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/L9wYSrmYlo1guOVFuKFf0s4uQ38qE5LctB8bOssmPpE/rs:fit/g:sm/q:90/h:388/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODQ5/OTktMTc1MzEzNzc1/Ny05OTg3LmpwZWc.jpeg
+    width: 600
+    height: 388
+  listen:
+    url: https://www.youtube.com/watch?v=F4_UZZpiH-4
+    platform: youtube
+    embed:
+      type: youtube
+      video: F4_UZZpiH-4
+    tracks:
+    - title: In The Comfort Of Strangers
+      start: 0
+    - title: Charcoal Drawings / Weapon Of Choice
+      start: 138
+    - title: One Last Wish
+      start: 452
+    - title: Far Too Familiar
+      start: 590
+  source: https://musicbrainz.org/release-group/d569a8b1-1ec0-48be-8498-4d63c3ae1769
+  with_links: []
+- title: Seventh Soul Sacrificed
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1016284662_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nineironspitfire.bandcamp.com/album/seventh-soul-sacrificed
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2955565690
+      track: 3875835555
+  source: https://nineironspitfire.bandcamp.com/album/seventh-soul-sacrificed
+  with_links: []
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Botch
+  cover:
+    url: https://coverartarchive.org/release/1e0209b6-bd53-4161-8fd4-ecaf88e30b8f/27388964237-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=jaAbN48vRR0
+    platform: youtube
+    embed:
+      type: youtube
+      video: jaAbN48vRR0
+    tracks:
+    - title: Botch – Liquored Up And Laid
+      start: 0
+      side: B
+    - title: Botch – The Leaver's Take On Genesis
+      start: 178
+      side: B
+    - title: Nineironspitfire – The Kid
+      start: 362
+      side: A
+    - title: 'Nineironspitfire – #2'
+      start: 577
+      side: A
+  source: https://musicbrainz.org/release-group/0aaba869-a780-370c-b5fe-a489ee31b776
+  with_links:
+  - name: Botch
+    slug: null
+- title: Tacoma Recordings
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2833897147_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nineironspitfire.bandcamp.com/album/tacoma-recordings
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3776962672
+      track: 173635448
+  source: https://nineironspitfire.bandcamp.com/album/tacoma-recordings
+  with_links: []
+live: []
+members:
+- name: Dan Dean
+  id: discogs:781953
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Sharks Keep Moving
+    slug: null
+  - name: Screwjack
+    slug: null
+- name: Ryan Frederiksen
+  id: discogs:798803
+  status: current
+  roles:
+  - guitar
+  - noise
+  years: null
+  also:
+  - name: These Arms Are Snakes
+    slug: null
+  - name: Narrows
+    slug: null
+  - name: Dust Moth
+    slug: null
+- name: Morgan Henderson
+  id: discogs:461318
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: The Blood Brothers
+    slug: the-blood-brothers
+  - name: Sharks Keep Moving
+    slug: null
+  - name: Fleet Foxes
+    slug: null
+  - name: Past Lives
+    slug: null
+- name: Mark Holcomb
+  id: discogs:1763307
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Shift
+    slug: null
+  - name: Undertow
+    slug: null
+  - name: Refuse
+    slug: null
+  - name: Dempsey
+    slug: null
+  - name: Æges
+    slug: null
+  - name: Digh Down
+    slug: null
+- name: Demian Johnston
+  id: discogs:406844
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Undertow
+    slug: null
+  - name: The Action Suits
+    slug: null
+  - name: Playing Enemy
+    slug: null
+  - name: Hemingway
+    slug: null
+  - name: Akimbo
+    slug: null
+  - name: Kiss It Goodbye
+    slug: null
+  - name: Shining Ones
+    slug: null
+  - name: Sutekh Hexen
+    slug: null
+  - name: Great Falls
+    slug: null
+  - name: Nothing Left
+    slug: null
+  - name: Saidchild
+    slug: null
+  - name: West Thelema
+    slug: null
+- name: Ryan Kraft
+  id: discogs:2502548
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Vells
+    slug: null
+- name: Chad Peterson
+  id: mb:3abe368d-233f-4d6d-833e-6b6144f2ca1f
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Johnny Pettibone
+  id: discogs:720823
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Himsa
+    slug: null
+  - name: Undertow
+    slug: null
+  - name: Heiress
+    slug: null
+  - name: The Vows
+    slug: null
+  - name: iamthethorn
+    slug: null
+- name: John Allen
+  id: discogs:2297178
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: The Blood Brothers
+  slug: the-blood-brothers
+  via:
+  - Morgan Henderson
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d7ceabd6-7134-4ab3-9362-b87731228102
+- label: Discogs
+  url: https://www.discogs.com/artist/546091-Nineironspitfire
+- label: Bandcamp
+  url: https://nineironspitfire.bandcamp.com

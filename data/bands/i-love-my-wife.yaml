@@ -1,0 +1,85 @@
+name: I Love My Wife
+slug: i-love-my-wife
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: Kuala Lumpur
+region: null
+geo:
+  lat: 3.1412
+  lon: 101.6865
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Malaysian screamo band featuring Johanna, Seysha, Vasily and Rifdi.
+description_source:
+  label: Bandcamp
+  url: https://ilovemywife.bandcamp.com/album/ilovemywife
+photo:
+  url: https://f4.bcbits.com/img/0049389112_10.jpg
+  width: 1080
+  height: 1080
+  page: https://ilovemywife.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ilovemywife.bandcamp.com
+releases:
+- title: ilovemywife
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0507284316_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ilovemywife.bandcamp.com/album/ilovemywife
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1321676535
+      track: 1091602367
+  source: https://ilovemywife.bandcamp.com/album/ilovemywife
+  with_links: []
+live: []
+members:
+- name: Johanna
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Seysha
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Vasily
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rifdi
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://ilovemywife.bandcamp.com
