@@ -94,8 +94,13 @@ class VerifyReleases(unittest.TestCase):
         self.assertIsNone(check_page(self.candidate(), self.album, self.band, None, entry=entry))
         self.assertEqual(entry['review'], 'incomplete track stream')
 
-    def test_require_artist_profile_and_release_date(self):
-        for changes in (dict(itemUrl='https://label.bandcamp.com/album/new'),
+    def test_label_release_without_known_profile(self):
+        self.band.update(links=[], status='inactive')
+        self.row['itemUrl'] = 'https://label.bandcamp.com/album/new'
+        self.assertEqual(self.candidate()['url'], self.row['itemUrl'])
+
+    def test_require_artist_name_and_release_date(self):
+        for changes in (dict(albumArtist='someone else'),
                         dict(isAlbumPreorder=True), dict(releaseDate='2027-01-03')):
             with self.subTest(changes=changes):
                 original = self.row
@@ -183,7 +188,7 @@ class ReleaseHistory(unittest.TestCase):
         row['review'] = candidate_issue(grouped([self.edition])[0], band('a'))
         self.history['2'] = dict(row, edition=dict(self.edition, album_id=2))
         self.history['3'] = dict(row, status='merged', edition=dict(self.edition, album_id=3, title='Other'))
-        self.assertEqual(review_lines(self.history), ['a - New: unconfirmed Bandcamp profile'])
+        self.assertEqual(review_lines(self.history), ['a - New: check artist credit or album URL'])
         row.update(status='failed', review='HTTP 403')
         self.run_scan(self.report)
         self.assertNotIn('review', row)
@@ -221,6 +226,12 @@ class ReleaseHistory(unittest.TestCase):
             self.history['1']['status'] = state
             work, _ = self.run_scan(dict(leads=[]))
             self.assertEqual(len(work), 1)
+
+    def test_revisit_pending_label_release_once(self):
+        self.history['1'] = dict(edition=self.edition, status='pending', verifier=3,
+                                 review='unconfirmed Bandcamp profile')
+        self.assertEqual(self.run_scan(dict(leads=[]))[0], [self.edition])
+        self.assertEqual(self.run_scan(self.report), ([], []))
 
     def test_pr_lifecycle(self):
         for final in ('merged', 'closed'):

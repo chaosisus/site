@@ -169,7 +169,9 @@ jobs:
           body: |
             [Bandcamp release](${{ matrix.release.url }})
 
-            The artist profile, release date and artwork matched. Audio was available for all ${{ matrix.release.tracks }} tracks.
+            ${{ matrix.release.profile_match && 'The Bandcamp profile matches the catalogue.' || 'Only the artist name matches. Please check that this is the right band.' }}
+
+            The release date matched and the artwork loaded. Audio was available for all ${{ matrix.release.tracks }} tracks.
             Please check the release type and whether another edition is already listed.
 
             [Verification report](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})

@@ -27,11 +27,16 @@ def candidate(lead, band, today):
     own = set(profiles(band))
     names = {key(name) for name in [band['name'], *(band.get('aka') or [])]}
     matches = []
+    other_profiles = []
     for edition in lead['editions']:
         url = ALBUM.fullmatch(edition['url'])
-        if (url and url[1] in own and key(edition['artist']) in names
+        if (url and key(edition['artist']) in names
                 and edition['preorder'] is False):
-            matches.append(edition)
+            if url[1] in own:
+                matches.append(edition)
+            else:
+                other_profiles.append(edition)
+    matches = matches or other_profiles
     if len(matches) != 1:
         return None
     edition = matches[0]
@@ -187,8 +192,6 @@ def candidate_issue(lead, band):
             if old.get('listen') and str(old.get('year')) == lead['date'][:4]:
                 return None
             return 'same title, check edition'
-    if not any(e.get('profile_matches') for e in lead['editions']):
-        return 'unconfirmed Bandcamp profile'
     if len(lead['editions']) > 1:
         return 'multiple editions, check artist page'
     return 'check artist credit or album URL'
@@ -256,7 +259,8 @@ def verify(folder, browser):
             album = int(edition['album_id'])
             (folder/f'{album}.yaml').write_text(render(original, record))
             entry['status'] = 'verified'
-            changes.append(dict(slug=slug, album=album, url=edition['url'], tracks=edition['track_count']))
+            changes.append(dict(slug=slug, album=album, url=edition['url'], tracks=edition['track_count'],
+                                profile_match=slug in edition.get('profile_matches', [])))
         except Exception as error:
             entry['status'] = 'failed'
             reason = type(error).__name__

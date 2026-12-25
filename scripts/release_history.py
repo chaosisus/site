@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 # Revisit pending albums once when verification eligibility changes.
-VERIFIER_VERSION = 3
+VERIFIER_VERSION = 4
 
 
 def editions(report):
