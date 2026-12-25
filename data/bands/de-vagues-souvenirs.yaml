@@ -47,6 +47,22 @@ releases:
       type: bandcamp
       album: 910729206
   source: https://devaguessouvenirs.bandcamp.com/album/demo-2025
+- title: Narco Sous-Marin
+  year: 2026
+  type: lp
+  source: https://devaguessouvenirs.bandcamp.com/album/narco-sous-marin
+  cover:
+    url: https://f4.bcbits.com/img/a3035195359_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://devaguessouvenirs.bandcamp.com/album/narco-sous-marin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3797671036
+  with_links: []
+  with: []
 live: []
 members: []
 connected: []
