@@ -636,7 +636,7 @@
       // Browsers can reset focus after popstate restores the previous document state.
       const link = opener;
       requestAnimationFrame(() => {
-        if (panel.hidden && link.isConnected) link.focus();
+        if (panel.hidden && link.isConnected) link.focus({ preventScroll: true });
       });
     }
   }
