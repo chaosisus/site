@@ -133,8 +133,20 @@ live:
   embed:
     type: youtube
     video: KKRwzvQg4mM
-members: []
-connected: []
+members:
+- name: Ben
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Cady
+    slug: cady
+connected:
+- name: Cady
+  slug: cady
+  via:
+  - Ben
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/I+Don%27t+Want+to+Know+Why+the+Caged+Bird+Sings

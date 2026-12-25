@@ -210,6 +210,16 @@ members:
   also:
   - name: For This World Is Hollow and These Hands Have Touched the Sky
     slug: for-this-world-is-hollow-and-these-hands-have-touched-the-sky
+- name: Ben
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: I Don't Want To Know Why The Caged Bird Sings
+    slug: i-don-t-want-to-know-why-the-caged-bird-sings
 connected:
 - name: Komarov
   slug: komarov
@@ -225,6 +235,10 @@ connected:
   slug: grim-harvest
   via:
   - Loz Clark
+- name: I Don't Want To Know Why The Caged Bird Sings
+  slug: i-don-t-want-to-know-why-the-caged-bird-sings
+  via:
+  - Ben
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Cady
