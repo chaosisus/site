@@ -127,7 +127,12 @@ releases:
     url: https://f4.bcbits.com/img/a3429138018_10.jpg
     width: 1200
     height: 1200
-  listen: null
+  listen:
+    url: https://minaretband.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2124261275
   source: https://minaretband.bandcamp.com/album/-
   with_links: []
   with: []
