@@ -103,6 +103,22 @@ releases:
       track: 337872075
   source: https://confusaorecords.bandcamp.com/album/cap-tulos-antigos-novo-inimigo
   with_links: []
+- title: Demo - semamigosnacidade
+  year: 2026
+  type: ep
+  source: https://saginata.bandcamp.com/album/demo-semamigosnacidade
+  cover:
+    url: https://f4.bcbits.com/img/a0282240135_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://saginata.bandcamp.com/album/demo-semamigosnacidade
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2549256372
+  with_links: []
+  with: []
 live:
 - title: saginata ao vivo ncssr 13/01/2024
   url: https://www.youtube.com/watch?v=CRyviH9ao38
