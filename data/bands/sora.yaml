@@ -164,6 +164,22 @@ releases:
       type: bandcamp
       album: 4011778053
   source: https://www.discogs.com/release/4488696-Sora-10-灯台の上で待つ
+- title: sora - Colorless Scenery // 無色の景色
+  year: 2026
+  type: single
+  source: https://dogknightsproductions.bandcamp.com/album/sora-colorless-scenery
+  cover:
+    url: https://f4.bcbits.com/img/a4119206153_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/sora-colorless-scenery
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3053211955
+  with_links: []
+  with: []
 live: []
 members:
 - name: Kenta Uchida
