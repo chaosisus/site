@@ -538,6 +538,18 @@ class Audit:
     async def photo(self, url):
         if url not in self.photos:
             async def check():
+                if url.startswith('/images/'):
+                    images = ROOT / 'static/images'
+                    path = (images.parent / url.lstrip('/')).resolve()
+                    if not path.is_relative_to(images):
+                        return unknown('invalid local image path')
+                    try:
+                        with path.open('rb') as image:
+                            return image_check(200, '', image.read(524288))
+                    except FileNotFoundError:
+                        return dead('local image missing')
+                    except OSError as error:
+                        return unknown('request failed', request_error(error))
                 status, mime, body = await self.http.get(url, photo=True, limit=65536)
                 result = image_check(status, mime, body)
                 if result.state == 'unknown' and status == 200 and len(body) == 65536:

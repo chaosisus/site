@@ -232,6 +232,18 @@ class LinkChecks(unittest.TestCase):
                 self.assertEqual(asyncio.run(run()), checker.OK)
                 self.assertEqual(get.await_count, 2)
 
+    def test_photo_checks_site_hosted_images_from_the_checkout(self):
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            path = root / 'static/images/band.jpg'
+            path.parent.mkdir(parents=True)
+            Image.new('RGB', (160, 160)).save(path)
+            http = SimpleNamespace(get=AsyncMock())
+            with patch.object(checker, 'ROOT', root):
+                result = asyncio.run(checker.Audit(http, None, {}, {}).photo('/images/band.jpg'))
+            self.assertEqual(result, checker.OK)
+            http.get.assert_not_awaited()
+
     def test_scan_stages_preview_and_preserves_catalogue(self):
         payload = io.BytesIO()
         Image.new('RGB', (250, 200)).save(payload, 'PNG')
