@@ -313,6 +313,10 @@ def video_ids(listen):
     embed = listen.get('embed') or {}
     video, playlist = youtube_url(listen['url'])
     ids = list(embed.get('videos') or [])
+    page = parts(listen['url'])
+    if page.hostname in ('www.youtube.com', 'youtube.com', 'm.youtube.com') and page.path == '/watch_videos':
+        for value in parse_qs(page.query).get('video_ids', []):
+            ids.extend(value.split(','))
     if embed.get('video'):
         ids.append(embed['video'])
     if VIDEO.fullmatch(video):
@@ -328,7 +332,10 @@ def yt_video_result(entry):
         return dead('YouTube video is private or embedding is disabled')
     if details.get('contentRating', {}).get('ytRating') == 'ytAgeRestricted':
         return dead('YouTube video is age-restricted and cannot play in the embed')
-    if details.get('regionRestriction'):
+    regions = details.get('regionRestriction') or {}
+    if regions.get('allowed') == []:
+        return dead('YouTube video is blocked in every country')
+    if regions.get('allowed') or regions.get('blocked'):
         return unknown('YouTube video has regional restrictions')
     return OK if status.get('embeddable') is True else unknown('YouTube embed permission missing')
 
@@ -357,6 +364,8 @@ async def youtube_catalogue(http, listens, key):
                                      maxResults=50, pageToken=next_page)
             if status in NOT_FOUND:
                 return dead('YouTube playlist unavailable'), set()
+            if status == 429:
+                return unknown('HTTP 429'), set()
             if status != 200 or not isinstance(data.get('items'), list):
                 return unknown('YouTube playlist API unavailable'), set()
             members.update(item.get('contentDetails', {}).get('videoId') for item in data['items'])
@@ -373,11 +382,15 @@ async def youtube_catalogue(http, listens, key):
     async def videos(batch):
         params = dict(part='status,contentDetails', id=','.join(batch))
         status, data = await api('videos', **params)
+        if status == 429:
+            return dict.fromkeys(batch, unknown('HTTP 429'))
         if status != 200 or not isinstance(data.get('items'), list):
             return dict.fromkeys(batch, unknown('YouTube video API unavailable'))
         entries = {item['id']: item for item in data['items']}
         if set(batch) - entries.keys():
             status, second = await api('videos', **params)
+            if status == 429:
+                return dict.fromkeys(batch, unknown('HTTP 429'))
             if status != 200 or not isinstance(second.get('items'), list):
                 return dict.fromkeys(batch, unknown('YouTube video API retry unavailable'))
             entries.update((item['id'], item) for item in second['items'])
@@ -508,7 +521,10 @@ class Audit:
     async def photo(self, url):
         if url not in self.photos:
             async def check():
-                return image_check(*(await self.http.get(url, photo=True, limit=65536)))
+                result = image_check(*(await self.http.get(url, photo=True, limit=65536)))
+                if result.detail == 'unrecognized image response':
+                    return image_check(*(await self.http.get(url, photo=True, limit=524288)))
+                return result
             self.photos[url] = asyncio.create_task(self.confirm(check))
         return await self.photos[url]
 
@@ -548,7 +564,10 @@ class Audit:
                 results.append(self.videos[video])
             else:
                 results.append(await self.oembed(video))
-        return next((result for state in ('dead', 'unknown') for result in results if result.state == state), OK)
+        # A known failure still counts if another playlist video was throttled.
+        return next((result for state in ('dead', 'unknown') for result in results
+                     if result.state == state and result.detail != 'HTTP 429'),
+                    unknown('HTTP 429') if unknown('HTTP 429') in results else OK)
 
     async def stream(self, listen):
         key = check_cache_key(listen)
@@ -733,24 +752,26 @@ async def scan(args, http, bandcamp):
     jobs = [audit.photo(listen['url']) if section == 'photo' else audit.stream(listen)
             for _, section, _, _, listen in targets]
     observations = await asyncio.gather(*jobs)
-    counts, unverified, findings, unknown_links = Counter(), Counter(), [], []
+    counts, unverified, findings, unknown_links, throttled = Counter(), Counter(), [], [], []
     seen = set()
     for (slug, section, offset, row, listen), result in zip(targets, observations):
         category = 'photo' if section == 'photo' else platform(listen)
+        ident = target_id(slug, section, row, listen['url'])
+        item = dict(id=ident, slug=slug, section=section, index=offset, title=row.get('title') or section,
+                    url=listen['url'], detail=result.detail)
+        if result.detail == 'HTTP 429':
+            throttled.append(item)
+            continue
         counts[category, result.state] += 1
         if result.state == 'unknown':
             unverified[f'{category}: {result.detail}'] += 1
-            unknown_links.append(dict(slug=slug, section=section, title=row.get('title'),
-                                      url=listen['url'], detail=result.detail))
+            unknown_links.append(item)
         if result.state != 'dead':
             continue
         path, original, band = entries[slug]
-        ident = target_id(slug, section, row, listen['url'])
         if ident in seen:
             continue
         seen.add(ident)
-        item = dict(id=ident, slug=slug, section=section, index=offset, title=row.get('title') or section,
-                    url=listen['url'], detail=result.detail)
         replacement = None
         if section == 'photo':
             replacement = await replacement_photo(bandcamp, http, band, listen)
@@ -760,13 +781,17 @@ async def scan(args, http, bandcamp):
         findings.append(dict(item, replacement=bool(replacement)))
     report = dict(coverage={category: {state: counts[category, state] for state in ('ok', 'dead', 'unknown')}
                             for category in sorted({category for category, _ in counts})},
-                  unverified=dict(unverified.most_common()), unverified_links=unknown_links, findings=findings)
+                  unverified=dict(unverified.most_common()), unverified_links=unknown_links, findings=findings,
+                  throttled=throttled, full_scan=not args.band,
+                  catalogue={path.name: hashlib.sha256(original).hexdigest() for path, original, _ in entries.values()})
     (args.out / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     print('| Link | Passed | Confirmed failures | Unverified |\n| --- | ---: | ---: | ---: |')
     for category, results in report['coverage'].items():
         print(f'| {category} | {results["ok"]} | {results["dead"]} | {results["unknown"]} |')
     replacements = sum(row['replacement'] for row in findings)
-    print(f'\n{replacements} replacement proposals, {len(findings) - replacements} issues for review.')
+    issue_types = {('photo' if row['section'] == 'photo' else 'youtube', row['detail'])
+                   for row in findings + unknown_links}
+    print(f'\n{replacements} replacement proposals, {len(issue_types)} issue categories.')
     for reason, count in unverified.most_common(15):
         print(f'\n- {reason} ({count})')
 

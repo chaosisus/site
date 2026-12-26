@@ -48,19 +48,101 @@ class LinkChecks(unittest.TestCase):
                               {playlist: (checker.OK, {first, second})})
         self.assertEqual(asyncio.run(audit.youtube(listen)), blocked)
 
+    def test_youtube_watch_videos_links_supply_ids_without_embed_metadata(self):
+        url = 'https://www.youtube.com/watch_videos?video_ids=abcdefghijk,lmnopqrstuv'
+        self.assertEqual(checker.video_ids({'url': url}), (['abcdefghijk', 'lmnopqrstuv'], []))
+
+    def test_youtube_distinguishes_empty_allow_and_block_lists(self):
+        def result(restrictions):
+            return checker.yt_video_result({'status': {'embeddable': True},
+                                            'contentDetails': {'regionRestriction': restrictions}})
+        self.assertEqual(result({'blocked': []}), checker.OK)
+        self.assertEqual(result({'allowed': []}).state, 'dead')
+        self.assertEqual(result({'blocked': ['DE']}).state, 'unknown')
+
     def test_archive_requires_the_configured_files(self):
         payload = {'files': [{'name': 'one.flac'}, {'name': 'two.flac', 'private': 'true'}]}
         self.assertEqual(checker.archive_result(200, payload, ['one.flac']), checker.OK)
         self.assertEqual(checker.archive_result(200, payload, ['one.flac', 'two.flac']).state, 'dead')
         self.assertEqual(checker.archive_result(429, {}, ['one.flac']).state, 'unknown')
 
-    def test_review_selection_deduplicates_both_closed_and_open_findings(self):
+    def test_replacement_selection_skips_previous_pull_request_branches(self):
         ids = [f'{n:020x}' for n in range(4)]
-        rows = [dict(id=ident, replacement=(i % 2 == 0), slug='test') for i, ident in enumerate(ids)]
-        prs, issues, _, _ = link_review.select(rows, {f'link-check/{ids[0]}'},
-                                               [f'<!-- catalogue-link:{ids[1]} -->'])
+        rows = [dict(id=ident, replacement=(i % 2 == 0), slug='test', section='releases')
+                for i, ident in enumerate(ids)]
+        prs, _ = link_review.select_replacements(rows, {f'link-check/{ids[0]}'})
         self.assertEqual(prs, [{'id': ids[2], 'slug': 'test'}])
-        self.assertEqual(issues, [ids[3]])
+
+    def test_issues_follow_each_category_and_error_across_full_runs(self):
+        error = ('photo', 'HTTP 404')
+        first = dict(id='a' * 20, slug='test', title='photo', section='photo',
+                     url='https://example.test/first.png', detail='HTTP 404', replacement=True)
+        second = dict(first, id='b' * 20, url='https://example.test/second.png')
+        denied = dict(first, id='c' * 20, detail='HTTP 403')
+        age = dict(first, id='d' * 20, section='live', title='Live set', detail='Age restricted')
+        limited = dict(first, id='e' * 20, detail='HTTP 429')
+        report = dict(findings=[first, second, age], unverified_links=[denied], throttled=[limited],
+                      full_scan=True, catalogue={})
+        run = 'https://example.test/run'
+        with tempfile.TemporaryDirectory() as work:
+            out = Path(work)
+            catalogue = out / 'catalogue'
+            catalogue.mkdir()
+            report_path = out / 'report.json'
+            report_path.write_text(json.dumps(report))
+            stored = {}
+
+            def gh(*args):
+                command = args[:2]
+                if command == ('issue', 'create'):
+                    body = Path(args[-1]).read_text()
+                    group, _ = link_review.issue_state(body)
+                    self.assertNotIn(group, stored)
+                    stored[group] = dict(number=len(stored) + 1, body=body, state='open')
+                elif command == ('issue', 'edit'):
+                    body = Path(args[-1]).read_text()
+                    group, _ = link_review.issue_state(body)
+                    stored[group]['body'] = body
+                elif command in (('issue', 'close'), ('issue', 'reopen')):
+                    issue = next(issue for issue in stored.values() if issue['number'] == int(args[2]))
+                    issue['state'] = 'closed' if command[1] == 'close' else 'open'
+                else:
+                    self.fail(f'unexpected GitHub command {args}')
+                return ''
+
+            def list_issues(_):
+                return {group: (issue, link_review.issue_state(issue['body'])[1])
+                        for group, issue in stored.items()}
+
+            def reconcile(**updates):
+                report_path.write_text(json.dumps(dict(report, **updates)))
+                link_review.reconcile(out, 'owner/repo', run, catalogue)
+
+            with (patch.object(link_review, 'gh', side_effect=gh) as commands,
+                  patch.object(link_review, 'list_issues', side_effect=list_issues),
+                  contextlib.redirect_stdout(io.StringIO())):
+                reconcile()
+                self.assertEqual(set(stored), {error, ('photo', 'HTTP 403'), ('youtube', 'Age restricted')})
+                self.assertIn(first['url'], stored[error]['body'])
+                self.assertIn('Replacement candidate found', stored[error]['body'])
+                number = stored[error]['number']
+                stored[error]['body'] += '\nManual review notes'
+
+                commands.reset_mock()
+                reconcile()
+                commands.assert_not_called()
+                reconcile(findings=[age], throttled=[dict(first, detail='HTTP 429')])
+                self.assertEqual(link_review.issue_state(stored[error]['body'])[1], {first['id']})
+                self.assertIn('Manual review notes', stored[error]['body'])
+                self.assertEqual(stored[error]['state'], 'open')
+
+                reconcile(findings=[], unverified_links=[], throttled=[], full_scan=False)
+                self.assertEqual(stored[error]['state'], 'open')
+                reconcile(findings=[], unverified_links=[], throttled=[])
+                self.assertTrue(all(issue['state'] == 'closed' for issue in stored.values()))
+                reconcile(findings=[first], unverified_links=[], throttled=[])
+                self.assertEqual(stored[error]['number'], number)
+                self.assertEqual(stored[error]['state'], 'open')
 
     def test_shared_image_is_confirmed_once_and_recovers_on_retry(self):
         class Http:
@@ -133,7 +215,9 @@ class LinkChecks(unittest.TestCase):
             report = json.loads((out / 'report.json').read_text())
             self.assertEqual(len(report['findings']), 2)
             self.assertEqual(set(report['coverage']), {'photo', 'youtube'})
-            self.assertEqual(report['coverage']['photo'], {'ok': 0, 'dead': 1, 'unknown': 1})
+            self.assertEqual(report['coverage']['photo'], {'ok': 0, 'dead': 1, 'unknown': 0})
+            self.assertEqual([row['slug'] for row in report['throttled']], ['uncertain'])
+            self.assertEqual(report['unverified_links'], [])
             replacement, issue = sorted(report['findings'], key=lambda row: row['section'])
             preview = (out / replacement['id'] / 'body.md').read_text()
             self.assertIn(f'![Proposed profile photo]({new_url})', preview)
