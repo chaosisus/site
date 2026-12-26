@@ -1,0 +1,170 @@
+name: Link checker
+
+on:
+  schedule:
+    - cron: '37 9 * * *'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Open replacement PRs and review issues
+        type: boolean
+        default: false
+      band:
+        description: Check only this band slug (optional)
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalogue-link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: read
+    outputs:
+      replacements: ${{ steps.review.outputs.replacements }}
+      issues: ${{ steps.review.outputs.issues }}
+    steps:
+      - name: Select alternate UTC days
+        id: schedule
+        run: |
+          if [[ $GITHUB_EVENT_NAME == workflow_dispatch || $(( $(date -u +%s) / 86400 % 2 )) == 0 ]]; then
+            echo "scan=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Next link check is scheduled for tomorrow." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.schedule.outputs.scan == 'true'
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v6.1.0
+        if: steps.schedule.outputs.scan == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies and test the checker
+        if: steps.schedule.outputs.scan == 'true'
+        run: |
+          python -m pip install --only-binary=:all: PyYAML==6.0.3 beautifulsoup4==4.14.3 Pillow==12.2.0 playwright==1.63.0
+          python -m unittest discover -s tests -p test_check_links.py
+          python -m playwright install --with-deps chromium
+
+      - name: Check profile photos and YouTube streams
+        if: steps.schedule.outputs.scan == 'true'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          BAND: ${{ inputs.band }}
+        run: |
+          args=()
+          if [[ -n "$BAND" ]]; then args+=(--band "$BAND"); fi
+          python scripts/check_links.py --bandcamp-browser --out "$RUNNER_TEMP/link-check" "${args[@]}" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.schedule.outputs.scan == 'true'
+        with:
+          name: link-check
+          path: ${{ runner.temp }}/link-check
+          retention-days: 14
+          if-no-files-found: error
+
+      - name: Select findings without prior reviews
+        id: review
+        if: >-
+          steps.schedule.outputs.scan == 'true' && github.ref == 'refs/heads/main' &&
+          (github.event_name == 'schedule' || inputs.publish)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/link_review.py "$RUNNER_TEMP/link-check" --repo "$GITHUB_REPOSITORY"
+
+  propose:
+    needs: check
+    if: needs.check.outputs.replacements != '' && needs.check.outputs.replacements != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        finding: ${{ fromJSON(needs.check.outputs.replacements) }}
+    env:
+      FINDING: ${{ matrix.finding.id }}
+      SLUG: ${{ matrix.finding.slug }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: link-check
+          path: ${{ runner.temp }}/link-check
+
+      - name: Apply the replacement to the reviewed original
+        id: replacement
+        run: |
+          [[ $SLUG =~ ^[a-z0-9-]+$ && $FINDING =~ ^[0-9a-f]{20}$ ]]
+          dir="$RUNNER_TEMP/link-check/$FINDING"
+          file="data/bands/$SLUG.yaml"
+          git ls-files --error-unmatch -- "$file"
+          read -r hash < "$dir/before.sha256"
+          if ! printf '%s  %s\n' "$hash" "$file" | sha256sum --check; then
+            echo "Profile changed during the scan. The next scan will check the current version." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          cp "$dir/$SLUG.yaml" "$file"
+          git diff --check -- "$file"
+          printf '\n[Link check run](%s/%s/actions/runs/%s)\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "$dir/body.md"
+          echo "title=$(cat "$dir/title.txt")" >> "$GITHUB_OUTPUT"
+
+      - name: Open a replacement pull request
+        if: steps.replacement.outputs.title != ''
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          base: main
+          branch: link-check/${{ matrix.finding.id }}
+          author: chaos admin <hey@chaosis.us>
+          committer: chaos admin <hey@chaosis.us>
+          add-paths: data/bands/${{ matrix.finding.slug }}.yaml
+          title: ${{ steps.replacement.outputs.title }}
+          commit-message: ${{ steps.replacement.outputs.title }}
+          body-path: ${{ runner.temp }}/link-check/${{ matrix.finding.id }}/body.md
+
+  report:
+    needs: check
+    if: needs.check.outputs.issues != '' && needs.check.outputs.issues != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: link-check
+          path: ${{ runner.temp }}/link-check
+
+      - name: Open issues for links needing review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUES: ${{ needs.check.outputs.issues }}
+        run: |
+          python scripts/link_review.py "$RUNNER_TEMP/link-check" --repo "$GITHUB_REPOSITORY" \
+            --issues "$ISSUES" --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
