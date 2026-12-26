@@ -97,17 +97,7 @@ releases:
       album: 1603019058
   source: https://ixtab-jnc.bandcamp.com/album/xx
   with_links: []
-live:
-- title: '[OST] IXTAB - APRIL 26, 2025'
-  url: https://www.youtube.com/watch?v=2OaKiCCosD0
-  channel: Okinawa Snuff Tapes
-  kind: full_set
-  year: 2025
-  seconds: 1171
-  views: 356
-  embed:
-    type: youtube
-    video: 2OaKiCCosD0
+live: []
 members:
 - name: Naoi
   id: null
