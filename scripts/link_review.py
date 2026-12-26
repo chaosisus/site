@@ -88,6 +88,8 @@ def checklist(rows, checked):
         slug = row['slug']
         title = '' if row['section'] == 'photo' else ' · ' + html.escape(row['title'])
         note = ' · Replacement candidate found' if row.get('replacement') else ''
+        if row.get('context'):
+            note += ' · ' + html.escape(row['context'])
         if row.get('waiting'):
             note = ' · Awaiting recheck'
         check = 'x' if ident in checked else ' '

@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
-from unittest.mock import patch
+from unittest.mock import AsyncMock, patch
 
 import yaml
 from PIL import Image
@@ -161,6 +161,27 @@ class LinkChecks(unittest.TestCase):
             self.assertEqual(http.attempts, 2)
 
         asyncio.run(run())
+
+    def test_photo_retries_transport_and_accepts_a_mislabeled_image(self):
+        image = io.BytesIO()
+        Image.new('RGB', (160, 160)).save(image, 'JPEG')
+        self.assertEqual(checker.image_check(0, 'Connection timed out', b''),
+                         checker.unknown('request failed', 'Connection timed out'))
+        self.assertEqual(checker.image_check(200, 'text/html', b'<html>Access denied</html>'),
+                         checker.unknown('response could not be verified as an image', 'Response type: text/html'))
+
+        for first in [(0, 'Connection timed out', b''), (200, 'text/html', b'<html>Try again</html>')]:
+            with self.subTest(first=first[0]):
+                get = AsyncMock(side_effect=[first, (200, 'application/octet-stream', image.getvalue())])
+
+                async def run():
+                    http = SimpleNamespace(get=get)
+                    audit = checker.Audit(http, None, {}, {})
+                    with patch.object(checker.asyncio, 'sleep', return_value=None):
+                        return await audit.photo('https://image.test/pic')
+
+                self.assertEqual(asyncio.run(run()), checker.OK)
+                self.assertEqual(get.await_count, 2)
 
     def test_scan_stages_preview_and_preserves_catalogue(self):
         payload = io.BytesIO()

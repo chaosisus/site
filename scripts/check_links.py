@@ -8,10 +8,13 @@ import io
 import json
 import os
 import re
+import socket
+import ssl
 from collections import Counter, defaultdict
 from contextlib import asynccontextmanager
 from dataclasses import dataclass
 from email.utils import parsedate_to_datetime
+from http.client import HTTPException
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, quote, urlencode, urlsplit
@@ -38,6 +41,7 @@ BROWSER_AGENT = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140.0
 class Result:
     state: str
     detail: str = ''
+    context: str = ''
 
 
 OK = Result('ok')
@@ -47,8 +51,8 @@ def dead(detail):
     return Result('dead', detail)
 
 
-def unknown(detail):
-    return Result('unknown', detail)
+def unknown(detail, context=''):
+    return Result('unknown', detail, context)
 
 
 def status_result(status):
@@ -76,6 +80,18 @@ class MetadataRedirect(HTTPRedirectHandler):
         return redirect
 
 
+def request_error(error):
+    reason = error.reason if isinstance(error, URLError) else error
+    if isinstance(reason, TimeoutError):
+        return 'Connection timed out'
+    if isinstance(reason, socket.gaierror):
+        return 'DNS lookup failed'
+    if isinstance(reason, ssl.SSLError):
+        return 'TLS connection failed'
+    return type(reason).__name__ if isinstance(reason, Exception) else 'Connection failed'
+
+
+
 def fetch(url, *, photo=False, limit=2_000_000, key=None):
     if not web_url(url):
         return 0, '', b''
@@ -87,15 +103,13 @@ def fetch(url, *, photo=False, limit=2_000_000, key=None):
     try:
         with build_opener(MetadataRedirect).open(request, timeout=12) as response:
             mime = response.headers.get_content_type()
-            if photo and not mime.startswith('image/'):
-                return response.status, mime, b''
             if not photo and mime not in ('application/json', 'text/html'):
                 return response.status, mime, b''
             return response.status, mime, response.read(limit)
     except HTTPError as error:
         return error.code, '', b''
-    except (URLError, OSError, ValueError):
-        return 0, '', b''
+    except (URLError, OSError, ValueError, HTTPException) as error:
+        return 0, request_error(error), b''
 
 
 def parsed_json(body):
@@ -107,17 +121,19 @@ def parsed_json(body):
 
 
 def image_check(status, mime, body):
+    if not status:
+        return unknown('request failed', mime)
     if status != 200:
         return status_result(status)
-    if not mime.startswith('image/') or not body:
-        return unknown('response could not be verified as an image')
     if mime == 'image/svg+xml':
         return OK if re.search(rb'<svg(?:\s|>)', body) else unknown('invalid SVG response')
     try:
         with Image.open(io.BytesIO(body)) as image:
             return OK if min(image.size) > 0 else unknown('invalid image dimensions')
     except (OSError, ValueError, Image.DecompressionBombError):
-        return unknown('unrecognized image response')
+        if mime.startswith('image/') and body:
+            return unknown('unrecognized image response', f'Response type: {mime}')
+        return unknown('response could not be verified as an image', f'Response type: {mime or "unknown"}')
 
 
 class Requests:
@@ -521,17 +537,21 @@ class Audit:
     async def photo(self, url):
         if url not in self.photos:
             async def check():
-                result = image_check(*(await self.http.get(url, photo=True, limit=65536)))
-                if result.detail == 'unrecognized image response':
+                status, mime, body = await self.http.get(url, photo=True, limit=65536)
+                result = image_check(status, mime, body)
+                if result.state == 'unknown' and status == 200 and len(body) == 65536:
                     return image_check(*(await self.http.get(url, photo=True, limit=524288)))
                 return result
-            self.photos[url] = asyncio.create_task(self.confirm(check))
+            self.photos[url] = asyncio.create_task(self.confirm(check, retry_unknown={
+                'request failed', 'response could not be verified as an image',
+                'unrecognized image response', 'invalid SVG response',
+            }))
         return await self.photos[url]
 
     @staticmethod
-    async def confirm(check):
+    async def confirm(check, retry_unknown=()):
         result = await check()
-        if result.state == 'dead':
+        if result.state == 'dead' or result.detail in retry_unknown:
             await asyncio.sleep(2)
             result = await check()
         return result
@@ -759,6 +779,8 @@ async def scan(args, http, bandcamp):
         ident = target_id(slug, section, row, listen['url'])
         item = dict(id=ident, slug=slug, section=section, index=offset, title=row.get('title') or section,
                     url=listen['url'], detail=result.detail)
+        if result.context:
+            item['context'] = result.context
         if result.detail == 'HTTP 429':
             throttled.append(item)
             continue
