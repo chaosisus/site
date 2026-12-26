@@ -49,7 +49,7 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=5CP2_pBsg1Y,9zkuDt0y05s,SO_PW5yU6Ug,147T7gMJZf0
+    url: https://www.youtube.com/watch_videos?video_ids=5CP2_pBsg1Y,9zkuDt0y05s,MPeP09FV3tk,147T7gMJZf0
     platform: youtube
     embed:
       type: youtube
@@ -57,7 +57,7 @@ releases:
       videos:
       - 5CP2_pBsg1Y
       - 9zkuDt0y05s
-      - SO_PW5yU6Ug
+      - MPeP09FV3tk
       - 147T7gMJZf0
     tracks:
     - title: Hate in Me

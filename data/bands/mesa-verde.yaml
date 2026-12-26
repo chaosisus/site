@@ -45,7 +45,7 @@ releases:
     width: 300
     height: 300
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=qmvN4bX-6_o,4xs88_S2LZU,LApJ7NfWo4o,LHDm7tTBpak
+    url: https://www.youtube.com/watch?v=M2MFPoF-U7E&t=3777s
     platform: youtube
     embed:
       type: youtube
@@ -54,16 +54,24 @@ releases:
       - qmvN4bX-6_o
       - 4xs88_S2LZU
       - LApJ7NfWo4o
-      - LHDm7tTBpak
+      - M2MFPoF-U7E
     tracks:
     - title: Any Excuse for a waste
       seconds: 489
+      start: 0
+      video: qmvN4bX-6_o
     - title: Church Gambler [LYRIC VIDEO]
       seconds: 243
+      start: 0
+      video: 4xs88_S2LZU
     - title: Aim.Method
       seconds: 237
+      start: 0
+      video: LApJ7NfWo4o
     - title: Twice As Fucked (In Half the Time)
       seconds: 394
+      start: 4757
+      video: M2MFPoF-U7E
   source: https://www.discogs.com/release/5929355-Mesa-Verde-In-This-Silence-We-Will-Slow-Dance
   with_links: []
 - title: Amor Fati
