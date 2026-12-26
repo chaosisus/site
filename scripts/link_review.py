@@ -26,23 +26,25 @@ def gh(*args):
     return subprocess.check_output(['gh', *args], text=True)
 
 
-def select_replacements(findings, branches):
-    replacements = [{'id': row['id'], 'slug': row['slug']} for row in findings
-                    if row['replacement'] and f'link-check/{row["id"]}' not in branches]
-    return replacements[:PR_LIMIT], max(0, len(replacements) - PR_LIMIT)
+def select_proposals(findings, removals, branches):
+    candidates = [row for row in findings if row['replacement']] + removals
+    proposals = [{'id': row['id'], 'slug': row['slug']} for row in candidates
+                 if f'link-check/{row["id"]}' not in branches]
+    return proposals[:PR_LIMIT], max(0, len(proposals) - PR_LIMIT)
 
 
 def plan(out, repo):
-    findings = json.loads((out / 'report.json').read_text())['findings']
+    report = json.loads((out / 'report.json').read_text())
+    findings, removals = report['findings'], report['removals']
     branches = set()
-    if any(row['replacement'] for row in findings):
+    if removals or any(row['replacement'] for row in findings):
         branches = set(gh('api', '--paginate', f'repos/{repo}/pulls?state=all&per_page=100',
                           '--jq', '.[] | .head.ref | select(startswith("link-check/"))').splitlines())
-    replacements, queued = select_replacements(findings, branches)
+    proposals, queued = select_proposals(findings, removals, branches)
     with Path(os.environ['GITHUB_OUTPUT']).open('a') as output:
-        print('replacements=' + json.dumps(replacements, separators=(',', ':')), file=output)
+        print('proposals=' + json.dumps(proposals, separators=(',', ':')), file=output)
     with Path(os.environ['GITHUB_STEP_SUMMARY']).open('a') as summary:
-        print(f'\nNew replacement PRs: {len(replacements)}. Deferred: {queued}.', file=summary)
+        print(f'\nNew catalogue PRs: {len(proposals)}. Deferred: {queued}.', file=summary)
 
 
 def issue_state(body):
@@ -56,10 +58,10 @@ def issue_state(body):
 def report_groups(report, previous):
     groups = defaultdict(dict)
     for row in report['findings'] + report['unverified_links']:
-        if row['detail'] != 'HTTP 429':
+        if row['section'] != 'live' and row['detail'] != 'HTTP 429':
             category = 'photo' if row['section'] == 'photo' else 'youtube'
             groups[category, row['detail']][row['id']] = row
-    throttled = {row['id']: row for row in report['throttled']}
+    throttled = {row['id']: row for row in report['throttled'] if row['section'] != 'live'}
     for group, (_, old_ids) in previous.items():
         for ident in old_ids & throttled.keys():
             groups[group][ident] = dict(throttled[ident], waiting=True)

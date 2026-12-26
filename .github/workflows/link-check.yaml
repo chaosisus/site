@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: Open replacement PRs and review issues
+        description: Open catalogue PRs and update review issues
         type: boolean
         default: false
       band:
@@ -28,7 +28,7 @@ jobs:
       contents: read
       pull-requests: read
     outputs:
-      replacements: ${{ steps.review.outputs.replacements }}
+      proposals: ${{ steps.review.outputs.proposals }}
       publish: ${{ steps.review.outcome == 'success' }}
     steps:
       - name: Select alternate UTC days
@@ -86,7 +86,7 @@ jobs:
 
   propose:
     needs: check
-    if: needs.check.outputs.replacements != '' && needs.check.outputs.replacements != '[]'
+    if: needs.check.outputs.proposals != '' && needs.check.outputs.proposals != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -96,7 +96,7 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        finding: ${{ fromJSON(needs.check.outputs.replacements) }}
+        finding: ${{ fromJSON(needs.check.outputs.proposals) }}
     env:
       FINDING: ${{ matrix.finding.id }}
       SLUG: ${{ matrix.finding.slug }}
@@ -111,8 +111,8 @@ jobs:
           name: link-check
           path: ${{ runner.temp }}/link-check
 
-      - name: Apply the replacement to the reviewed original
-        id: replacement
+      - name: Apply the proposed catalogue edit
+        id: proposal
         run: |
           [[ $SLUG =~ ^[a-z0-9-]+$ && $FINDING =~ ^[0-9a-f]{20}$ ]]
           dir="$RUNNER_TEMP/link-check/$FINDING"
@@ -128,8 +128,8 @@ jobs:
           printf '\n[Link check run](%s/%s/actions/runs/%s)\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "$dir/body.md"
           echo "title=$(cat "$dir/title.txt")" >> "$GITHUB_OUTPUT"
 
-      - name: Open a replacement pull request
-        if: steps.replacement.outputs.title != ''
+      - name: Open a catalogue pull request
+        if: steps.proposal.outputs.title != ''
         uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           base: main
@@ -137,8 +137,8 @@ jobs:
           author: chaos admin <hey@chaosis.us>
           committer: chaos admin <hey@chaosis.us>
           add-paths: data/bands/${{ matrix.finding.slug }}.yaml
-          title: ${{ steps.replacement.outputs.title }}
-          commit-message: ${{ steps.replacement.outputs.title }}
+          title: ${{ steps.proposal.outputs.title }}
+          commit-message: ${{ steps.proposal.outputs.title }}
           body-path: ${{ runner.temp }}/link-check/${{ matrix.finding.id }}/body.md
 
   report:

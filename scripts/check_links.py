@@ -34,6 +34,7 @@ VIDEO = re.compile(r'[\w-]{11}', re.ASCII)
 PLAYLIST = re.compile(r'[\w-]{12,100}', re.ASCII)
 SITE = 'https://chaosis.us/'
 NOT_FOUND = {404, 410}
+DEAD_LIVE_LINKS = {'HTTP 404', 'HTTP 410', 'YouTube video removed or private'}
 BROWSER_AGENT = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140.0.0.0 Safari/537.36'
 
 
@@ -89,7 +90,6 @@ def request_error(error):
     if isinstance(reason, ssl.SSLError):
         return 'TLS connection failed'
     return type(reason).__name__ if isinstance(reason, Exception) else 'Connection failed'
-
 
 
 def fetch(url, *, photo=False, limit=2_000_000, key=None):
@@ -344,10 +344,11 @@ def video_ids(listen):
 def yt_video_result(entry):
     status = entry.get('status') or {}
     details = entry.get('contentDetails') or {}
-    if status.get('embeddable') is False or status.get('privacyStatus') == 'private':
-        return dead('YouTube video is private or embedding is disabled')
-    if details.get('contentRating', {}).get('ytRating') == 'ytAgeRestricted':
-        return dead('YouTube video is age-restricted and cannot play in the embed')
+    if status.get('privacyStatus') == 'private':
+        return dead('YouTube video removed or private')
+    if (status.get('embeddable') is False
+            or details.get('contentRating', {}).get('ytRating') == 'ytAgeRestricted'):
+        return dead('Embedding unavailable')
     regions = details.get('regionRestriction') or {}
     if regions.get('allowed') == []:
         return dead('YouTube video is blocked in every country')
@@ -722,23 +723,48 @@ def review_text(item, replacement):
     return title.replace('\n', ' ')[:140], body
 
 
-def stage(out, path, original, item, replacement):
-    bucket = out / item['id']
+def stage_review(out, ident, original, title, body):
+    bucket = out / ident
     bucket.mkdir(exist_ok=True)
-    title, body = review_text(item, replacement)
     (bucket / 'title.txt').write_text(title + '\n')
     (bucket / 'body.md').write_text(body)
     (bucket / 'before.sha256').write_text(hashlib.sha256(original).hexdigest() + '\n')
+    return bucket
+
+
+def write_proposed_band(bucket, path, band):
+    text = yaml.dump(band, Dumper=Dumper, sort_keys=False, allow_unicode=True, width=100000)
+    if yaml.load(text, Loader=Loader) != band:
+        raise ValueError(f'Could not preserve catalogue data for {path.name}')
+    (bucket / path.name).write_text(text)
+
+
+def stage(out, path, original, item, replacement):
+    title, body = review_text(item, replacement)
+    bucket = stage_review(out, item['id'], original, title, body)
     if replacement:
         band = yaml.load(original, Loader=Loader)
         if item['section'] == 'photo':
             band['photo'] = replacement
         else:
             band['releases'][item['index']]['listen'] = replacement
-        text = yaml.dump(band, Dumper=Dumper, sort_keys=False, allow_unicode=True, width=100000)
-        if yaml.load(text, Loader=Loader) != band:
-            raise ValueError(f'Could not preserve catalogue data for {path.name}')
-        (bucket / path.name).write_text(text)
+        write_proposed_band(bucket, path, band)
+
+
+def stage_live_removals(out, path, original, items):
+    slug = items[0]['slug']
+    ids = {item['id'] for item in items}
+    ident = hashlib.sha256(('live-removal:' + ','.join(sorted(ids))).encode()).hexdigest()[:20]
+    band = yaml.load(original, Loader=Loader)
+    band['live'] = [row for row in band['live'] if target_id(slug, 'live', row, row.get('url')) not in ids]
+    lines = [f'<!-- catalogue-link:{item["id"]} -->\n'
+             f'- {item["title"]} · <{item["url"]}> · {item["detail"]}'
+             for item in items]
+    title = f'Remove unavailable live videos for {slug}'
+    body = f'Catalogue profile: {SITE}bands/{slug}/\n\n' + '\n'.join(lines) + '\n'
+    bucket = stage_review(out, ident, original, title, body)
+    write_proposed_band(bucket, path, band)
+    return dict(id=ident, slug=slug, links=sorted(ids))
 
 
 async def scan(args, http, bandcamp):
@@ -773,6 +799,7 @@ async def scan(args, http, bandcamp):
             for _, section, _, _, listen in targets]
     observations = await asyncio.gather(*jobs)
     counts, unverified, findings, unknown_links, throttled = Counter(), Counter(), [], [], []
+    live_removals = defaultdict(list)
     seen = set()
     for (slug, section, offset, row, listen), result in zip(targets, observations):
         category = 'photo' if section == 'photo' else platform(listen)
@@ -794,6 +821,11 @@ async def scan(args, http, bandcamp):
         if ident in seen:
             continue
         seen.add(ident)
+        if section == 'live':
+            if result.detail in DEAD_LIVE_LINKS:
+                live_removals[slug].append(item)
+            findings.append(dict(item, replacement=False))
+            continue
         replacement = None
         if section == 'photo':
             replacement = await replacement_photo(bandcamp, http, band, listen)
@@ -801,10 +833,12 @@ async def scan(args, http, bandcamp):
             replacement = await release_replacement(audit, band, row, listen, index)
         stage(args.out, path, original, item, replacement)
         findings.append(dict(item, replacement=bool(replacement)))
+    removals = [stage_live_removals(args.out, *entries[slug][:2], items)
+                for slug, items in live_removals.items()]
     report = dict(coverage={category: {state: counts[category, state] for state in ('ok', 'dead', 'unknown')}
                             for category in sorted({category for category, _ in counts})},
                   unverified=dict(unverified.most_common()), unverified_links=unknown_links, findings=findings,
-                  throttled=throttled, full_scan=not args.band,
+                  throttled=throttled, removals=removals, full_scan=not args.band,
                   catalogue={path.name: hashlib.sha256(original).hexdigest() for path, original, _ in entries.values()})
     (args.out / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     print('| Link | Passed | Confirmed failures | Unverified |\n| --- | ---: | ---: | ---: |')
@@ -812,8 +846,9 @@ async def scan(args, http, bandcamp):
         print(f'| {category} | {results["ok"]} | {results["dead"]} | {results["unknown"]} |')
     replacements = sum(row['replacement'] for row in findings)
     issue_types = {('photo' if row['section'] == 'photo' else 'youtube', row['detail'])
-                   for row in findings + unknown_links}
-    print(f'\n{replacements} replacement proposals, {len(issue_types)} issue categories.')
+                   for row in findings + unknown_links if row['section'] != 'live'}
+    print(f'\n{replacements} replacement proposals, {len(removals)} live-video removal proposals, '
+          f'{len(issue_types)} issue categories.')
     for reason, count in unverified.most_common(15):
         print(f'\n- {reason} ({count})')
 

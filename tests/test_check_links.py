@@ -52,6 +52,14 @@ class LinkChecks(unittest.TestCase):
         url = 'https://www.youtube.com/watch_videos?video_ids=abcdefghijk,lmnopqrstuv'
         self.assertEqual(checker.video_ids({'url': url}), (['abcdefghijk', 'lmnopqrstuv'], []))
 
+    def test_youtube_embed_restrictions_share_a_category(self):
+        age = checker.yt_video_result({'contentDetails': {'contentRating': {'ytRating': 'ytAgeRestricted'}}})
+        disabled = checker.yt_video_result({'status': {'embeddable': False}})
+        private = checker.yt_video_result({'status': {'embeddable': False, 'privacyStatus': 'private'}})
+        self.assertEqual(age, checker.dead('Embedding unavailable'))
+        self.assertEqual(disabled, age)
+        self.assertEqual(private, checker.dead('YouTube video removed or private'))
+
     def test_youtube_distinguishes_empty_allow_and_block_lists(self):
         def result(restrictions):
             return checker.yt_video_result({'status': {'embeddable': True},
@@ -66,12 +74,13 @@ class LinkChecks(unittest.TestCase):
         self.assertEqual(checker.archive_result(200, payload, ['one.flac', 'two.flac']).state, 'dead')
         self.assertEqual(checker.archive_result(429, {}, ['one.flac']).state, 'unknown')
 
-    def test_replacement_selection_skips_previous_pull_request_branches(self):
+    def test_proposal_selection_skips_previous_pull_request_branches(self):
         ids = [f'{n:020x}' for n in range(4)]
         rows = [dict(id=ident, replacement=(i % 2 == 0), slug='test', section='releases')
                 for i, ident in enumerate(ids)]
-        prs, _ = link_review.select_replacements(rows, {f'link-check/{ids[0]}'})
-        self.assertEqual(prs, [{'id': ids[2], 'slug': 'test'}])
+        removal = dict(id='f' * 20, slug='another')
+        prs, _ = link_review.select_proposals(rows, [removal], {f'link-check/{ids[0]}'})
+        self.assertEqual(prs, [{'id': ids[2], 'slug': 'test'}, removal])
 
     def test_issues_follow_each_category_and_error_across_full_runs(self):
         error = ('photo', 'HTTP 404')
@@ -79,9 +88,10 @@ class LinkChecks(unittest.TestCase):
                      url='https://example.test/first.png', detail='HTTP 404', replacement=True)
         second = dict(first, id='b' * 20, url='https://example.test/second.png')
         denied = dict(first, id='c' * 20, detail='HTTP 403')
-        age = dict(first, id='d' * 20, section='live', title='Live set', detail='Age restricted')
+        age = dict(first, id='d' * 20, section='releases', title='Album', detail='Age restricted')
+        live = dict(age, id='f' * 20, section='live', title='Live set')
         limited = dict(first, id='e' * 20, detail='HTTP 429')
-        report = dict(findings=[first, second, age], unverified_links=[denied], throttled=[limited],
+        report = dict(findings=[first, second, age, live], unverified_links=[denied], throttled=[limited],
                       full_scan=True, catalogue={})
         run = 'https://example.test/run'
         with tempfile.TemporaryDirectory() as work:
@@ -123,6 +133,7 @@ class LinkChecks(unittest.TestCase):
                   contextlib.redirect_stdout(io.StringIO())):
                 reconcile()
                 self.assertEqual(set(stored), {error, ('photo', 'HTTP 403'), ('youtube', 'Age restricted')})
+                self.assertEqual(link_review.issue_state(stored['youtube', 'Age restricted']['body'])[1], {age['id']})
                 self.assertIn(first['url'], stored[error]['body'])
                 self.assertIn('Replacement candidate found', stored[error]['body'])
                 number = stored[error]['number']
@@ -161,6 +172,44 @@ class LinkChecks(unittest.TestCase):
             self.assertEqual(http.attempts, 2)
 
         asyncio.run(run())
+
+    def test_scan_groups_only_dead_live_links_into_one_band_removal(self):
+        release_id, dead_one, dead_two, age_restricted, healthy = (
+            'aaaaaaaaaaa', 'bbbbbbbbbbb', 'ccccccccccc', 'ddddddddddd', 'eeeeeeeeeee')
+
+        def watch(ident):
+            return f'https://www.youtube.com/watch?v={ident}'
+
+        live = [dict(title=f'Live {i}', url=watch(ident)) for i, ident in
+                enumerate([dead_one, dead_two, age_restricted, healthy])]
+        release = dict(title='Album', listen=dict(url=watch(release_id), platform='youtube'))
+        band = dict(slug='test', name='Test', releases=[release], live=live)
+        removed = checker.dead('YouTube video removed or private')
+        videos = {release_id: removed, dead_one: removed, dead_two: removed, healthy: checker.OK,
+                  age_restricted: checker.yt_video_result({
+                      'contentDetails': {'contentRating': {'ytRating': 'ytAgeRestricted'}}
+                  })}
+        with tempfile.TemporaryDirectory() as work:
+            catalogue = Path(work) / 'bands'
+            catalogue.mkdir()
+            path = catalogue / 'test.yaml'
+            path.write_text(yaml.safe_dump(band))
+            args = SimpleNamespace(band=None, catalogue=catalogue, out=Path(work) / 'report')
+            with (patch.object(checker, 'youtube_catalogue', return_value=(videos, {})),
+                  contextlib.redirect_stdout(io.StringIO())):
+                asyncio.run(checker.scan(args, None, None))
+            report = json.loads((args.out / 'report.json').read_text())
+            removal, = report['removals']
+            self.assertEqual(len(removal['links']), 2)
+            proposal = args.out / removal['id']
+            self.assertEqual(yaml.safe_load((proposal / path.name).read_text()), dict(band, live=live[2:]))
+            body = (proposal / 'body.md').read_text()
+            self.assertIn(watch(dead_one), body)
+            self.assertIn(watch(dead_two), body)
+            groups = link_review.report_groups(report, {})
+            self.assertEqual(set(groups), {('youtube', removed.detail)})
+            self.assertEqual([row['url'] for row in groups['youtube', removed.detail].values()], [watch(release_id)])
+            self.assertEqual(yaml.safe_load(path.read_text()), band)
 
     def test_photo_retries_transport_and_accepts_a_mislabeled_image(self):
         image = io.BytesIO()
