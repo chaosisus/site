@@ -37,27 +37,16 @@ releases:
   year: 2003
   with: []
   cover:
-    url: https://i.ytimg.com/vi/bQoXqm9kNCY/maxresdefault.jpg
+    url: https://i.ytimg.com/vi/wR0r_zMPAU4/maxresdefault.jpg
     width: 1280
     height: 720
   listen:
-    url: https://www.youtube.com/watch?v=bQoXqm9kNCY
+    url: https://www.youtube.com/watch?v=wR0r_zMPAU4
     platform: youtube
     embed:
       type: youtube
-      video: bQoXqm9kNCY
-    tracks:
-    - title: Archeopteryx - 5 Ct
-      start: 0
-    - title: Archeopteryx - NRC
-      start: 52
-    - title: Archeopteryx - Empty Set
-      start: 96
-    - title: Archeopteryx - Parallelogram
-      start: 169
-    - title: Archeopteryx - 2 Ct
-      start: 251
-  source: https://www.youtube.com/watch?v=bQoXqm9kNCY
+      video: wR0r_zMPAU4
+  source: https://www.youtube.com/watch?v=wR0r_zMPAU4
 - title: 10 Years Of Friendship
   type: lp
   year: 2005
