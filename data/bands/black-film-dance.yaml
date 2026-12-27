@@ -41,21 +41,32 @@ releases:
     width: 599
     height: 600
   listen:
-    url: https://www.youtube.com/watch?v=vpmhFHW-d6M
-    platform: youtube
+    url: https://archive.org/details/chaosis-black-film-dance-johns-lp-2002
+    platform: archive
+    embed:
+      type: archive
+      item: chaosis-black-film-dance-johns-lp-2002
+      files:
+      - 01 - Black Film Dance - Nature.mp3
+      - 02 - Black Film Dance - Bfd.mp3
+      - 03 - Black Film Dance - Draw.mp3
+      - 04 - Black Film Dance - Down It Down Downed.mp3
+      - 05 - Black Film Dance - Escape.mp3
+      - 06 - Black Film Dance - I'm Walts.mp3
     tracks:
     - title: Nature
-      start: 0
+      seconds: 301.032
     - title: Bfd
-      start: 301
+      seconds: 93.024
     - title: Draw
-      start: 394
+      seconds: 494.04
     - title: Down It Down Downed
-      start: 888
+      seconds: 286.032
     - title: Escape
-      start: 1174
+      seconds: 323.04
     - title: I'm Walts
-      start: 1497
+      seconds: 410.04
+    source: editor
   source: https://www.discogs.com/master/3114327-Black-Film-Dance-Johns-Lp
 - title: Split
   type: split

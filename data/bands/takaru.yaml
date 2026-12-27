@@ -157,26 +157,35 @@ releases:
     width: 590
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_kzoAkBocc5ijDDBWeqTJOoE49trBDDWyk
-    platform: youtube
+    url: https://archive.org/details/chaosis-takaru-takaru-2005
+    platform: archive
     embed:
-      type: youtube
-      playlist: OLAK5uy_kzoAkBocc5ijDDBWeqTJOoE49trBDDWyk
+      type: archive
+      item: chaosis-takaru-takaru-2005
+      files:
+      - 01 - Takaru - How Much Worse_.mp3
+      - 02 - Takaru - Don't Drink The Water.mp3
+      - 03 - Takaru - Rahway.mp3
+      - 04 - Takaru - Fucking Morons.mp3
+      - 05 - Takaru - The Crushinator.mp3
+      - 06 - Takaru - Invincible.mp3
+      - 07 - Takaru - Ultimate.mp3
     tracks:
     - title: How Much Worse?
-      seconds: 97
+      seconds: 96.48
     - title: Don't Drink The Water
-      seconds: 85
+      seconds: 84.168
     - title: Rahway
-      seconds: 91
+      seconds: 90.84
     - title: Fucking Morons
-      seconds: 83
+      seconds: 82.56
     - title: The Crushinator
-      seconds: 183
+      seconds: 182.4
     - title: Invincible
-      seconds: 71
+      seconds: 70.68
     - title: Ultimate
-      seconds: 60
+      seconds: 59.4
+    source: editor
   source: https://musicbrainz.org/release-group/3b7e3bfa-c670-42bf-8ae7-4075070b7af6
   with_links: []
 live: []

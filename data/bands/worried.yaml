@@ -44,28 +44,38 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_klBdgUS5zEDpYo68E4yI7_Cs02eoZm4gQ
-    platform: youtube
+    url: https://archive.org/details/chaosis-worried-my-blood-is-your-ink-2025
+    platform: archive
     embed:
-      type: youtube
-      playlist: OLAK5uy_klBdgUS5zEDpYo68E4yI7_Cs02eoZm4gQ
+      type: archive
+      item: chaosis-worried-my-blood-is-your-ink-2025
+      files:
+      - 01 - Worried. - I missed a soccer ball.mp3
+      - 02 - Worried. - hydrogen bomb vs. coughing baby.mp3
+      - 03 - Worried. - Ihopeyouknowsomethingabouthand2handcombat.mp3
+      - 04 - Worried. - fuck man! thats not enough dex....mp3
+      - 05 - Worried. - mysuicidenotewassorushedicouldntpunctuateitcorrectly.mp3
+      - 06 - Worried. - my blood is your ink.mp3
+      - 07 - Worried. - NGSV.mp3
+      - 08 - Worried. - RIM NATION.mp3
     tracks:
     - title: I missed a soccer ball
-      seconds: 73
+      seconds: 72.864
     - title: hydrogen bomb vs. coughing baby
-      seconds: 140
+      seconds: 139.728
     - title: Ihopeyouknowsomethingabouthand2handcombat
-      seconds: 79
+      seconds: 78.816
     - title: fuck man! thats not enough dex...
-      seconds: 100
+      seconds: 99.6
     - title: mysuicidenotewassorushedicouldntpunctuateitcorrectly
-      seconds: 53
+      seconds: 52.056
     - title: my blood is your ink
-      seconds: 216
+      seconds: 215.52
     - title: NGSV
-      seconds: 125
+      seconds: 124.296
     - title: RIM NATION
-      seconds: 137
+      seconds: 136.704
+    source: editor
   source: https://www.discogs.com/release/37849737-Worried-2-My-Blood-Is-Your-Ink
   with_links: []
 - title: Split

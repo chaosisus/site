@@ -42,28 +42,38 @@ releases:
     width: 1280
     height: 720
   listen:
-    url: https://www.youtube.com/playlist?list=OLAK5uy_muDdNF_nOyq-HRKpxTOHn0nIqOgwxKoYA
-    platform: youtube
+    url: https://archive.org/details/chaosis-cash-only-tony-s-demo-2025
+    platform: archive
     embed:
-      type: youtube
-      playlist: OLAK5uy_muDdNF_nOyq-HRKpxTOHn0nIqOgwxKoYA
+      type: archive
+      item: chaosis-cash-only-tony-s-demo-2025
+      files:
+      - 01 - Cash Only Tony's - Medic Non-Emergency_ Unit PA Dead On Set.mp3
+      - 02 - Cash Only Tony's - Mackin' At Maria.mp3
+      - 03 - Cash Only Tony's - Fuck Maria.mp3
+      - 04 - Cash Only Tony's - Which Chipmunk Is Getting The Best Head_ (Obviously It's Theodore!).mp3
+      - 05 - Cash Only Tony's - 7 Leaf Clover.mp3
+      - 06 - Cash Only Tony's - Rosa.mp3
+      - 07 - Cash Only Tony's - xDANNYx.mp3
+      - 08 - Cash Only Tony's - Seymour Waits For Fry.mp3
     tracks:
     - title: 'Medic Non-Emergency: Unit PA Dead On Set'
-      seconds: 124
+      seconds: 123.6
     - title: Mackin' At Maria
-      seconds: 69
+      seconds: 68.28
     - title: Fuck Maria
-      seconds: 146
+      seconds: 145.992
     - title: Which Chipmunk Is Getting The Best Head? (Obviously It's Theodore!)
-      seconds: 161
+      seconds: 161.04
     - title: 7 Leaf Clover
-      seconds: 234
+      seconds: 233.52
     - title: Rosa
-      seconds: 86
+      seconds: 86.04
     - title: xDANNYx
-      seconds: 181
+      seconds: 180.816
     - title: Seymour Waits For Fry
-      seconds: 217
+      seconds: 217.008
+    source: editor
   source: https://www.youtube.com/playlist?list=OLAK5uy_muDdNF_nOyq-HRKpxTOHn0nIqOgwxKoYA
   with_links: []
 - title: Split
