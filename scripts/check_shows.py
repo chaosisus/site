@@ -910,6 +910,43 @@ def exact_acts(artists, names, allowed):
     return result
 
 
+def safe_in_a_crowd(shows, allowed, names, today):
+    page = regional_page("https://safeinacrowd.com/")
+    heading = page.select_one("article .entry-title a[rel=bookmark]")
+    if not heading or normalize(heading.get_text(strip=True)) != "upcoming shows":
+        raise ValueError("Missing Safe in a Crowd calendar")
+    post = heading.find_parent("article")
+    published = post.select_one("time.published[datetime]")
+    rows = post.select(".entry-content p")
+    if not published or not rows:
+        raise ValueError("Missing Safe in a Crowd calendar date or rows")
+    year = date.fromisoformat(published["datetime"][:10]).year
+    places = us_places()
+    for row in rows:
+        stamp = field(row, "strong")
+        if re.fullmatch(r"20\d{2}:", stamp):
+            year = int(stamp[:-1])
+            continue
+        show_date = re.fullmatch(r"\w+, ([A-Za-z]+ \d{1,2})(?:st|nd|rd|th):", stamp)
+        if not show_date:
+            continue
+        detail = row.get_text(" ", strip=True).removeprefix(stamp).strip()
+        bill = re.match(r"(.+?) at (.+) in ([^,]+), ([A-Z]{2})(?:\s|$)", detail)
+        if not bill or re.search(r"\b(?:cancelled|canceled|postponed)\b", detail[bill.end():], re.I):
+            continue
+        artists, venue, city, state = bill.groups()
+        bands = exact_acts(artists.split(","), names, allowed)
+        place = places.get(slugify(city), {}).get(state)
+        if not bands or not place:
+            continue
+        try:
+            day = datetime.strptime(f"{year} {show_date[1]}", "%Y %B %d").date().isoformat()
+        except ValueError:
+            continue
+        if in_window(day, today):
+            record(shows, day, place, venue, bands, "Safe in a Crowd", heading["href"])
+
+
 # Venue neighbourhoods are more useful for short distance filters than Tokyo's centre.
 TOKYO = {
     "shinjuku": ("Tokyo", "Japan", 35.695, 139.704),
@@ -2117,6 +2154,7 @@ def main():
                        ("www.dltsgdom.com", "/upcoming-gigs"), ("www.farewellyouth.com", "/line-up/")]:
         run_source(host, shows, local_calendar, active, names, today, host, path)
     run_source("GEL", shows, gel, active, names, today)
+    run_source("Safe in a Crowd", shows, safe_in_a_crowd, active.keys(), names, today)
     run_source("Tokyo Gig Radar", shows, radar, names, origins["Japan"], today)
     run_source("TIGET", shows, tiget, active, names, origins["Japan"], today)
     run_source("Tokyo Gig Guide", shows, tokyo_guide, names, origins["Japan"], today)

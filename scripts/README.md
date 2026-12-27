@@ -119,4 +119,5 @@
 - [R5 Productions](https://r5productions.com/)
 - [Rediscover Fire Booking](https://app.opendate.io/c/rediscover-fire-booking-571?layout=iframe)
 - [Rumba Cafe](https://www.columbusrumbacafe.com/)
+- [Safe in a Crowd](https://safeinacrowd.com/)
 - [Sounds Like Tonight](https://soundsliketonight.com/)

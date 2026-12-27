@@ -42,6 +42,34 @@ class CheckShows(unittest.TestCase):
     def act(self, artist, name):
         return {"sameAs": gigs.SONGKICK + "/artists/" + artist + "?x=1", "name": name}
 
+    def test_safe_in_a_crowd_rollover_and_distinct_cities(self):
+        url = "https://safeinacrowd.com/upcoming-shows/"
+        html = f"""
+        <article>
+          <h1 class="entry-title"><a href="{url}" rel="bookmark">Upcoming Shows</a></h1>
+          <time class="published" datetime="2026-12-21T12:34:39-05:00"></time>
+          <div class="entry-content">
+            <p><strong>Thursday, December 31st:</strong> Example Band at Roadrunner in Boston, MA 7:00pm</p>
+            <p><strong>2027:</strong></p>
+            <p><strong>Friday, January 8th:</strong> Example Band, Support Act at The Sinclair in Cambridge, MA 7:00pm</p>
+            <p><strong>Friday, January 8th:</strong> Example Band at Roadrunner in Boston, MA 4:00pm</p>
+            <p><strong>Saturday, January 9th:</strong> Example Band at Roadrunner in Boston, MA CANCELLED</p>
+            <p><strong>Sunday, January 10th:</strong> Example Band Tribute at Roadrunner in Boston, MA 7:00pm</p>
+          </div>
+        </article>
+        """
+        existing = dict(date="2027-01-08", city="Cambridge, MA", country="US",
+                        venue="The Sinclair", bands=["example"], src=[])
+        shows = [existing]
+        with patch.object(gigs, "regional_feed", return_value=html):
+            for _ in range(2):
+                gigs.safe_in_a_crowd(shows, {"example", "support"}, self.names, date(2026, 12, 27))
+        self.assertEqual([(show["date"], show["city"]) for show in shows],
+                         [("2027-01-08", "Cambridge, MA"), ("2026-12-31", "Boston, MA"),
+                          ("2027-01-08", "Boston, MA")])
+        self.assertEqual(existing["bands"], ["example", "support"])
+        self.assertEqual(existing["src"], [{"k": "other", "label": "Safe in a Crowd", "url": url}])
+
     def test_calendar_and_duplicate(self):
         html = ('<link rel="canonical" href="/artists/123-example-band/calendar">'
                 f'<div class="upcoming"><script type="application/ld+json">{json.dumps([self.event])}</script></div>')
