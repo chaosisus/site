@@ -5,8 +5,7 @@ aka:
 genres:
 - emo
 - screamo
-tags:
-- blackened
+tags: []
 country: France
 country_code: FR
 city: Bordeaux
@@ -15,18 +14,24 @@ geo: null
 formed: 1994
 formed_basis: source
 ended: null
-status: active
+status: inactive
 status_basis: last_release
-status_note: 'latest record: The Constant Strain of Life (2024)'
+status_note: 'latest record: Weep (1996)'
 periods: null
-description: An all female rock band from Minnesota, formed in 1994.
+description: Weep was a short-lived emo hardcore band from Bordeaux, France, active in the mid-1990s.
 description_source:
-  label: Last.fm
-  url: https://www.last.fm/music/Weep/+wiki
-photo: null
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/03/weep-discography-1994-1996.html
+photo:
+  url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-c5R3XvzEQSoO4c5cmdEst2fkmh1VoXVBxqMzAVEk2zOLqW_Gp6cwl68jRbU2sa_fEkWp10mPqA7jBuFcHJ67I--BBZBqPSLInKz-KaaYBzu8oFqynGmmRpG7LNAtkT5VP_uRKniIBLNxvzwq7PVPIOoQ3I5bJl1AmC1bC1t4aWGuGhgDlvkLHsVy/s599/A-1275757-1622046587-8881.jpg
+  width: 599
+  height: 399
+  page: https://canadianwastelandarchives.blogspot.com/2023/03/weep-discography-1994-1996.html
+  credit: CanadianWasteland Archives
+  reviewed: true
 links:
-- label: bandcamp
-  url: https://weep.bandcamp.com
+- label: discogs
+  url: https://www.discogs.com/artist/1275757
 releases:
 - title: Demo
   type: ep
@@ -57,9 +62,9 @@ releases:
   year: 1996
   with: []
   cover:
-    url: https://i.ytimg.com/vi/NdXF6ikuHI0/maxresdefault.jpg
-    width: 1280
-    height: 720
+    url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJH2Q1KIqhJPrdJ8aUgFGIIEv7sRuP7Wz_Co3Wr2jbftzpUSLTNqbfHxyptzcn5Ot-3rBu_dR9hcUQcm_6_ZckNnMV0nYVgIMvpvUIA44eJl0Ca0r8H9AXyIVA5CGvg0BNQklw9oAK8H8YtN3jFP_b8wLJfLu4Zf-CRZOSXBpIq8nKmvTCS3HvbNav/s2155/weep.jpg
+    width: 2155
+    height: 2094
   listen:
     url: https://www.youtube.com/watch?v=NdXF6ikuHI0
     platform: youtube
@@ -76,46 +81,37 @@ releases:
     - title: Funambule
       start: 597
   source: https://www.youtube.com/watch?v=NdXF6ikuHI0
-- title: Life in Shades of Grey
-  type: ep
-  year: 2023
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a0563568546_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://weep.bandcamp.com/album/life-in-shades-of-grey
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 1625085180
-  source: https://weep.bandcamp.com/album/life-in-shades-of-grey
-- title: The Constant Strain of Life
-  type: lp
-  year: 2024
-  with: []
-  cover:
-    url: https://f4.bcbits.com/img/a4270190963_10.jpg
-    width: 1200
-    height: 1200
-  listen:
-    url: https://weep.bandcamp.com/album/the-constant-strain-of-life
-    platform: bandcamp
-    embed:
-      type: bandcamp
-      album: 3096707949
-  source: https://weep.bandcamp.com/album/the-constant-strain-of-life
 live: []
 members:
-- name: Cerastes
+- name: Arno Onfroy
   id: null
-  status: current
+  status: past
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Soslan Cavadore
+  id: null
+  status: past
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sébastien Lacoste
+  id: null
+  status: past
   roles:
   - vocals
   years: null
   also: []
+- name: Denis Lemoigne
+  id: null
+  status: past
+  roles:
+  - drums
+  years: null
+  also: []
 connected: []
 sources:
-- label: Bandcamp
-  url: https://weep.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/1275757
