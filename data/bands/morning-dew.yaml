@@ -94,23 +94,6 @@ releases:
   with_links:
   - name: Kicked in the head by a horse
     slug: kicked-in-the-head-by-a-horse
-- title: You Left the Light on in the Van
-  type: split
-  year: 2025
-  with:
-  - Bored to Tears
-  - Smokies
-  cover:
-    url: https://i.discogs.com/3DQTPLMnS_NYdCARz7fjot8NgaUWMPsY6YD5TnIgrHY/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDI0/MTkyLTE3NzAzOTQ5/ODMtMTg4My5qcGVn.jpeg
-    width: 400
-    height: 600
-  listen: null
-  source: https://www.discogs.com/release/36424192-Bored-to-Tears-Smokies-Morning-Dew-8-You-Left-the-Light-on-in-the-Van
-  with_links:
-  - name: Bored to Tears
-    slug: null
-  - name: Smokies
-    slug: null
 live:
 - title: Morning Dew (Full Session) | Dark Farm Studios
   url: https://www.youtube.com/watch?v=mtaFQlzyiLE
