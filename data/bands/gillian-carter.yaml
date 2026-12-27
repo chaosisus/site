@@ -358,14 +358,11 @@ releases:
     width: 1280
     height: 720
   listen:
-    url: https://www.youtube.com/watch?v=Qw_x02I0-Xw
-    platform: youtube
+    url: https://grosenfantmort.bandcamp.com/track/saigne-saigne-saigne
+    platform: bandcamp
     embed:
-      type: youtube
-      video: Qw_x02I0-Xw
-    tracks:
-    - title: Gros Enfant Mort / Gillian Carter - Saigne! Saigne! Saigne!
-      start: 0
+      type: bandcamp
+      track: 1550797094
   source: https://musicbrainz.org/release-group/e59eee32-7651-464b-9abe-c5a31815eca8
   with_links:
   - name: Gros Enfant Mort
