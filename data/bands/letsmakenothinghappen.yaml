@@ -112,20 +112,12 @@ releases:
     width: 225
     height: 225
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=ELdTe1RnGXM,zPrRTK9dkRc,ri8VLFS40pQ,ju_ABw0cNOc,8Z-ltNlKIoI,H4-IMzV61jI,1JPGugh2nwM,5Pd-EPSJuag
-    platform: youtube
+    url: https://bsdj.bandcamp.com/album/letsmakenothinghappen-death-of-james-dean
+    platform: bandcamp
     embed:
-      type: youtube
-      video: ELdTe1RnGXM
-      videos:
-      - ELdTe1RnGXM
-      - zPrRTK9dkRc
-      - ri8VLFS40pQ
-      - ju_ABw0cNOc
-      - 8Z-ltNlKIoI
-      - H4-IMzV61jI
-      - 1JPGugh2nwM
-      - 5Pd-EPSJuag
+      type: bandcamp
+      album: 2711173233
+      track: 385411169
     tracks:
     - title: letsmakenothinghappen - My math teacher likes technical death metal
       seconds: 60
