@@ -40,14 +40,35 @@ links:
 - label: bandcamp
   url: https://saetianyc.bandcamp.com
 releases:
-- title: Saetia
+- title: Venus & Bacchus b/w One Dying Wish
   type: ep
   year: 1997
   with: []
   cover:
-    url: https://coverartarchive.org/release/ae2a32de-4b0a-49f4-a974-4364a125a375/33857844278-1200.jpg
-    width: 1200
-    height: 1200
+    url: https://i.ytimg.com/vi/MnGnozFFuCo/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=MnGnozFFuCo
+    platform: youtube
+    embed:
+      type: youtube
+      video: MnGnozFFuCo
+    tracks:
+    - title: Venus & Bacchus
+      start: 0
+    - title: One dying wish
+      start: 198
+  source: https://www.bandslate.com/band/saetia
+  with_links: []
+- title: Saetia
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/a18a94c5-03e2-421f-859c-97f076a7674d/41716304052-500.jpg
+    width: 600
+    height: 600
   listen:
     url: https://www.youtube.com/watch?v=WCQepi4ZUEs
     platform: youtube
@@ -73,7 +94,7 @@ releases:
       start: 1166
     - title: Endymion
       start: 1451
-  source: https://musicbrainz.org/release-group/444f44f3-be55-3e51-acf0-1e041df85c90
+  source: https://musicbrainz.org/release-group/5505dae5-acd6-4768-9f91-501fdab48527
   with_links: []
 - title: Eronel
   type: ep
@@ -97,6 +118,40 @@ releases:
     - title: Some natures catch no plagues
       start: 386
   source: https://musicbrainz.org/release-group/78378253-d1fd-4696-8b67-bfe6745d52ec
+  with_links: []
+- title: A Retrospective
+  type: comp
+  year: 2001
+  release_date: '2001-10-01'
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/dcfd1c6a-8461-417d-86e7-834f85416cd3/16743266556-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=q801yAFdBPA
+    platform: youtube
+    embed:
+      type: youtube
+      video: q801yAFdBPA
+  source: https://musicbrainz.org/release-group/3645d7da-ad41-3106-bf12-c430370bad23
+  with_links: []
+- title: Collected
+  type: comp
+  year: 2016
+  release_date: '2016-07-15'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1251662796_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://secretvoice.bandcamp.com/album/collected
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3400102738
+  source: https://secretvoice.bandcamp.com/album/collected
   with_links: []
 - title: Tendrils
   type: ep
