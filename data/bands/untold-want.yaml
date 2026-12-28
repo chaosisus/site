@@ -33,6 +33,23 @@ links:
 - label: bandcamp
   url: https://untoldwant.bandcamp.com
 releases:
+- title: DEMOS
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3324793691_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://untoldwant.bandcamp.com/album/demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2546565727
+      track: 2921733292
+  source: https://untoldwant.bandcamp.com/album/demos
+  with_links: []
 - title: Split
   type: split
   year: 2015

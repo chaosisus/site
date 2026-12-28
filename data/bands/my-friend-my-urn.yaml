@@ -61,6 +61,23 @@ releases:
   with_links:
   - name: Stitching
     slug: stitching
+- title: Demo 2025
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1657488456_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://myfriendmyurn.bandcamp.com/album/demo-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3370322121
+      track: 1317315166
+  source: https://myfriendmyurn.bandcamp.com/album/demo-2025
+  with_links: []
 - title: Split
   type: split
   year: 2026

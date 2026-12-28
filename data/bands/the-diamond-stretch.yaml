@@ -72,6 +72,23 @@ releases:
   with_links:
   - name: Rusalka
     slug: null
+- title: Discography 2007-2009
+  type: comp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3986268184_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediamondstretch.bandcamp.com/album/discography-2007-2009
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 155308494
+      track: 3313132717
+  source: https://thediamondstretch.bandcamp.com/album/discography-2007-2009
+  with_links: []
 live: []
 members:
 - name: Andrew Pritchard

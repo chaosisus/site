@@ -64,6 +64,40 @@ releases:
       track: 1071069601
   source: https://unllamadodesdeelcielo.bandcamp.com/album/un-llamado-desde-el-cielo
   with_links: []
+- title: demo
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0645052760_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://unllamadodesdeelcielo.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1402691753
+      track: 1453157464
+  source: https://unllamadodesdeelcielo.bandcamp.com/album/demo-2
+  with_links: []
+- title: discografía
+  type: comp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0567145537_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nonadaediciones.bandcamp.com/album/discograf-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1735782561
+      track: 2759466284
+  source: https://nonadaediciones.bandcamp.com/album/discograf-a
+  with_links: []
 live: []
 members:
 - name: Enzo

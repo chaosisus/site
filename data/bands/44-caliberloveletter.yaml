@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://44caliberloveletter.bandcamp.com
 releases:
+- title: demo ' 18
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3001589826_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://44caliberloveletter.bandcamp.com/album/demo-18
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1296954942
+      track: 4121043173
+  source: https://44caliberloveletter.bandcamp.com/album/demo-18
+  with_links: []
 - title: a hedgehog's dilemma
   type: lp
   year: 2020

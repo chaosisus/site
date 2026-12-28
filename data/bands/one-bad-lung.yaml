@@ -44,6 +44,23 @@ releases:
       track: 2919756258
   source: https://onebadlung.bandcamp.com/album/one-bad-lung
   with_links: []
+- title: Demo
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3690041365_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://onebadlung.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1968858335
+      track: 3784045753
+  source: https://onebadlung.bandcamp.com/album/demo
+  with_links: []
 live: []
 members:
 - name: Gabe

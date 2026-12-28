@@ -32,6 +32,31 @@ photo:
   credit: Bandcamp
 links: []
 releases:
+- title: 4.Song.Demo.Jan.02
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/kYokSOQNTY15TpGLPfOjPjXZV6RfQO52Bmm_fM-GwGg/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Nzk0/MzktMTY4MzgwMTEx/OC05NzgxLmpwZWc.jpeg
+    width: 583
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=d53vsKm6PXU
+    platform: youtube
+    embed:
+      type: youtube
+      video: d53vsKm6PXU
+    tracks:
+    - title: Voice
+      start: 0
+    - title: Side By Side
+      start: 116
+    - title: Control
+      start: 256
+    - title: Throw
+      start: 359
+  source: https://www.discogs.com/release/2479439
+  with_links: []
 - title: Voice
   type: lp
   year: 2003

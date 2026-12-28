@@ -100,6 +100,23 @@ releases:
   with_links:
   - name: Coma Regalia
     slug: coma-regalia
+- title: Discography
+  type: comp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3566986225_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youthnovel.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2004748526
+      track: 193899828
+  source: https://youthnovel.bandcamp.com/album/discography
+  with_links: []
 - title: Youth Novel
   type: lp
   year: 2021

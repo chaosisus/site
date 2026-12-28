@@ -55,6 +55,23 @@ releases:
     slug: null
   - name: Anas Zizaoui
     slug: anas-zizaoui
+- title: Demos
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2227597113_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://comisariocosme.bandcamp.com/album/demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 468493511
+      track: 3589290062
+  source: https://comisariocosme.bandcamp.com/album/demos
+  with_links: []
 - title: Cósmico Comisario Cosme
   type: lp
   year: 2026

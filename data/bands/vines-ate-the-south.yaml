@@ -49,6 +49,23 @@ releases:
       type: bandcamp
       album: 3628775441
   source: https://vinesatethesouth.bandcamp.com/album/beneath-low-altitude-demo
+- title: Late (Demo)
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1975733527_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vinesatethesouth.bandcamp.com/album/late-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3803526807
+      track: 2667207718
+  source: https://vinesatethesouth.bandcamp.com/album/late-demo
+  with_links: []
 live: []
 members: []
 connected: []

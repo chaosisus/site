@@ -75,6 +75,23 @@ releases:
     slug: the-let-downs
   with:
   - The Let Downs
+- title: DEMOS
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2814751255_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihateu.bandcamp.com/album/demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1792232737
+      track: 921665899
+  source: https://ihateu.bandcamp.com/album/demos
+  with_links: []
 live: []
 members:
 - name: Thad

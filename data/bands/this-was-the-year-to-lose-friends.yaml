@@ -74,6 +74,31 @@ releases:
   with_links:
   - name: Tears Like Atreyu
     slug: tears-like-atreyu
+- title: Demo
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/H-EV1q4ocRaMg20ynYeyFIlqRPMKANIDbtb9_Yn-fAc/rs:fit/g:sm/q:90/h:198/w:306/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTU2/Mjk0LTE2ODIyNzM3/MjAtMTAwMy5wbmc.jpeg
+    width: 306
+    height: 198
+  listen:
+    url: https://www.youtube.com/watch?v=9pF7_r-9vAE
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9pF7_r-9vAE
+    tracks:
+    - title: Your Splendor Behooves Me
+      start: 0
+    - title: Androgeny Scheme
+      start: 361
+    - title: The Lust For Sensation Drips From The Mouths Of Saints
+      start: 514
+    - title: There's A Leech In The Conduit
+      start: 602
+  source: https://www.discogs.com/release/15156294
+  with_links: []
 - title: Sssnakes
   type: split
   year: 2006

@@ -183,6 +183,23 @@ releases:
   with_links:
   - name: Louise Cyphre
     slug: louise-cyphre
+- title: Complete Discography
+  type: comp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3651353369_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://polarxsummer.bandcamp.com/album/complete-discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3038609198
+      track: 3760143241
+  source: https://polarxsummer.bandcamp.com/album/complete-discography
+  with_links: []
 live: []
 members:
 - name: Maurice van der Es

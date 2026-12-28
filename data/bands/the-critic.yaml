@@ -60,6 +60,27 @@ releases:
   with_links:
   - name: Devices
     slug: null
+- title: Summer Demo 2003
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/vHEGg9e844Y/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=vHEGg9e844Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: vHEGg9e844Y
+    tracks:
+    - title: You're So Good To Me, I'll Make Your Death Quick And Painless When I Conquer The World
+      start: 0
+    - title: That's Not The Smell Of Rain, That's The Sweet Smell Of Victory
+      start: 251
+  source: https://www.discogs.com/release/35011829
+  with_links: []
 - title: Excursion D'Été
   type: ep
   year: 2005

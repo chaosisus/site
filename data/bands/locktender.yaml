@@ -76,6 +76,23 @@ releases:
   with_links:
   - name: Cassilis
     slug: null
+- title: Collected
+  type: comp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0128715775_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://locktender.bandcamp.com/album/collected
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2625025297
+      track: 4050209062
+  source: https://locktender.bandcamp.com/album/collected
+  with_links: []
 - title: Split
   type: split
   year: 2013

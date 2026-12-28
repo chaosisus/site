@@ -88,6 +88,24 @@ releases:
   with_links:
   - name: seahorsechoke
     slug: seahorsechoke
+- title: 3 Song Demo
+  type: ep
+  year: 2025
+  release_date: '2025-03-09'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1755054666_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://journalband.bandcamp.com/album/3-song-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2494513919
+      track: 2049893793
+  source: https://journalband.bandcamp.com/album/3-song-demo
+  with_links: []
 live:
 - title: journal live @ your renaissance fest in 1720 5/24/24
   url: https://www.youtube.com/watch?v=yiNE54rYy9s

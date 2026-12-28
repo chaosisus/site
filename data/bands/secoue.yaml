@@ -11,7 +11,7 @@ country_code: US
 city: Long Island
 region: New York
 geo: null
-formed: 2016
+formed: 2013
 formed_basis: first_release
 ended: null
 status: inactive
@@ -32,6 +32,22 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/4167350-Secoué
 releases:
+- title: Demo 2013
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://i.discogs.com/DYoJwS_64jb6VgZqfP1CxmgK_Uq5Uh09VTBddz8kPWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NTc3/MDEtMTQxOTcyOTA3/OS01MzMzLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=SIpLSYPDvc0
+    platform: youtube
+    embed:
+      type: youtube
+      video: SIpLSYPDvc0
+  source: https://www.discogs.com/release/6457701
+  with_links: []
 - title: Of Heaven
   type: ep
   year: 2016

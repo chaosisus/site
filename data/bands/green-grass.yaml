@@ -51,6 +51,23 @@ releases:
       track: 3872735496
   source: https://greengrassfields.bandcamp.com/album/in-life-or-in-reverie
   with_links: []
+- title: better demos
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3792554002_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://greengrassfields.bandcamp.com/album/better-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2788283546
+      track: 2893546611
+  source: https://greengrassfields.bandcamp.com/album/better-demos
+  with_links: []
 live: []
 members: []
 connected: []

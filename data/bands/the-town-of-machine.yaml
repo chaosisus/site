@@ -35,6 +35,24 @@ links:
 - label: bandcamp
   url: https://thetownofmachine.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2007
+  release_date: '2007-09-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1487429630_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thetownofmachine.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4135880208
+      track: 2875075272
+  source: https://thetownofmachine.bandcamp.com/album/demo-2
+  with_links: []
 - title: Self Titled
   type: ep
   year: 2009

@@ -61,6 +61,27 @@ releases:
   with_links:
   - name: Grave, Shovel... Let's Go!
     slug: null
+- title: Demo 07
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/7Qj6JpY9RNCVdtjB_pTtdj6nHNofTonCEXqLiWnmqZk/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjYx/MTUzLTE3MTY5NzE0/MjUtOTExMC5qcGVn.jpeg
+    width: 600
+    height: 544
+  listen:
+    url: https://www.youtube.com/watch?v=Xt-1zEmm3QY
+    platform: youtube
+    embed:
+      type: youtube
+      video: Xt-1zEmm3QY
+    tracks:
+    - title: Bring A Knife (Everybody's Doing It)
+      start: 0
+    - title: 'You Are Now Free! '
+      start: 161
+  source: https://www.discogs.com/release/10261153
+  with_links: []
 - title: Meandgoliath
   type: ep
   year: 2009

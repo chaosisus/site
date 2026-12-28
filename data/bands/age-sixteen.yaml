@@ -88,6 +88,23 @@ releases:
   with_links:
   - name: Wren Lloyd
     slug: null
+- title: Discography
+  type: comp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2849483069_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://agesixteen.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3902481777
+      track: 1479981589
+  source: https://agesixteen.bandcamp.com/album/discography
+  with_links: []
 live: []
 members:
 - name: John Crogan

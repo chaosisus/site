@@ -35,6 +35,23 @@ links:
 - label: bandcamp
   url: https://gasupyrhearse.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2256401326_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gasupyrhearse.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1176460972
+      track: 1546923820
+  source: https://gasupyrhearse.bandcamp.com/album/demo
+  with_links: []
 - title: A Banner Year For the Sum of Our Losses
   type: ep
   year: 2013

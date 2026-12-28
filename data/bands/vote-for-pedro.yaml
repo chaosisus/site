@@ -56,6 +56,23 @@ releases:
   with_links:
   - name: Countless Rooftops
     slug: null
+- title: Demo//1
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1981938019_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voteforpedro1.bandcamp.com/album/demo-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2703076128
+      track: 2229629876
+  source: https://voteforpedro1.bandcamp.com/album/demo-1
+  with_links: []
 - title: A Requiem for Rhys John Jones
   type: ep
   year: 2026

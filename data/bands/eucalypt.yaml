@@ -234,6 +234,23 @@ releases:
     slug: null
   - name: Duct Hearts
     slug: null
+- title: Discography
+  type: comp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2214712515_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eucalypt.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3145735717
+      track: 996611257
+  source: https://eucalypt.bandcamp.com/album/discography
+  with_links: []
 live:
 - title: Eucalypt - Super8 Diaries Launch (full set - 22mins)
   url: https://www.youtube.com/watch?v=PqCk2kNbO8Q

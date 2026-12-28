@@ -80,6 +80,24 @@ releases:
     slug: te-lloraria-un-puto-rio
   - name: The Discord Of A Forgotten Sketch
     slug: the-discord-of-a-forgotten-sketch
+- title: Demo
+  type: ep
+  year: 2010
+  release_date: '2010-01-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0234178014_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://carrionspring.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3375172994
+      track: 926748462
+  source: https://carrionspring.bandcamp.com/album/demo
+  with_links: []
 - title: A Short History Of Decay
   type: lp
   year: 2012

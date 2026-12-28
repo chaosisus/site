@@ -52,6 +52,23 @@ releases:
       track: 1449623926
   source: https://zegemabeachrecords.bandcamp.com/album/ken-burns
   with_links: []
+- title: Discography (Ken Burns)
+  type: comp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2528108759_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/discography-ken-burns
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4280576023
+      track: 2909898361
+  source: https://larry187.bandcamp.com/album/discography-ken-burns
+  with_links: []
 live: []
 members:
 - name: Danny Boyd

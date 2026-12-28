@@ -48,6 +48,23 @@ releases:
   with_links:
   - name: Angst
     slug: null
+- title: Demo
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3780652257_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wolfshapedclouds.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1141754271
+      track: 2268134741
+  source: https://wolfshapedclouds.bandcamp.com/album/demo
+  with_links: []
 - title: Split
   type: split
   year: 2012

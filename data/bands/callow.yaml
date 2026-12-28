@@ -86,6 +86,23 @@ releases:
   with_links:
   - name: Jungbluth
     slug: jungbluth
+- title: Collected
+  type: comp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0494241802_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://wearecallow.bandcamp.com/album/collected
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1241499031
+      track: 1075047411
+  source: https://wearecallow.bandcamp.com/album/collected
+  with_links: []
 live: []
 members:
 - name: Zach Weeks

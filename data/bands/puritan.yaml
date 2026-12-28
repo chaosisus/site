@@ -173,6 +173,27 @@ releases:
   with_links:
   - name: Officer Down
     slug: null
+- title: Final Tour Demo
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/IXWvc3ZS4IkEc_kU3Jna37uprilAlR10a0Z0WZvskpM/rs:fit/g:sm/q:90/h:502/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTcx/MzA5LTE3MjA1NTA0/MTAtNDg0OS5qcGVn.jpeg
+    width: 600
+    height: 502
+  listen:
+    url: https://www.youtube.com/watch?v=P_T5ByTBKsk
+    platform: youtube
+    embed:
+      type: youtube
+      video: P_T5ByTBKsk
+    tracks:
+    - title: He Would Hang You, Too
+      start: 0
+    - title: Parking Lots
+      start: 137
+  source: https://www.discogs.com/release/31171309
+  with_links: []
 live:
 - title: Puritan Live 3/8/1997 at Mind over matter fest Michigan
   url: https://www.youtube.com/watch?v=nVypeRZbkXw

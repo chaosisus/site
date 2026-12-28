@@ -34,6 +34,31 @@ links:
 - label: bandcamp
   url: https://daighila.bandcamp.com
 releases:
+- title: Demo 2006
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/k1Zx8Kp5uJdK8DFancv6y-gvRPvT-F_gGMoNNtnscg4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODU1/NDM1LTE1NDMyNTI3/NzctNjY5OC5qcGVn.jpeg
+    width: 400
+    height: 400
+  listen:
+    url: https://www.youtube.com/watch?v=bvqa3gsi9Zw
+    platform: youtube
+    embed:
+      type: youtube
+      video: bvqa3gsi9Zw
+    tracks:
+    - title: Armor Masquerade
+      start: 0
+    - title: I Am The Witness For Wreckoning Of Your Empire
+      start: 79
+    - title: Dont Make Haste Of Urgency
+      start: 234
+    - title: Above Grey Cloud
+      start: 310
+  source: https://www.discogs.com/release/12855435
+  with_links: []
 - title: Split
   type: split
   year: 2007
@@ -176,6 +201,51 @@ releases:
   with_links:
   - name: THIS IS ATLANTIS
     slug: null
+- title: Transitions
+  type: comp
+  year: 2012
+  with: []
+  cover:
+    url: https://i.discogs.com/lWjnGX-Szd7xDHFrp667iYV8Y2UZO0oA2NUtzJZLnwI/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDI2/MTctMTc1MTUzNDUw/Mi01ODQxLmpwZWc.jpeg
+    width: 600
+    height: 539
+  listen:
+    url: https://www.youtube.com/watch?v=ctueUpsX078
+    platform: youtube
+    embed:
+      type: youtube
+      video: ctueUpsX078
+    tracks:
+    - title: Hollow
+      start: 0
+    - title: Stand
+      start: 190
+    - title: Amendment
+      start: 278
+    - title: Inculpable
+      start: 389
+    - title: Reason
+      start: 548
+    - title: Opportunist Agenda
+      start: 686
+    - title: Inquisition
+      start: 826
+    - title: Hunt
+      start: 982
+    - title: Contentment
+      start: 1265
+    - title: Reigning Fire
+      start: 1572
+    - title: They Feed Us With False Dream
+      start: 1741
+    - title: The Solemn Ploy
+      start: 1852
+    - title: Malicious Idol
+      start: 2026
+    - title: Pretence
+      start: 2171
+  source: https://www.discogs.com/release/5842617
+  with_links: []
 - title: S/T
   type: ep
   year: 2022

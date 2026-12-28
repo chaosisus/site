@@ -51,6 +51,24 @@ releases:
       track: 3393478245
   source: https://komarovrecords.bandcamp.com/album/mako-7
   with_links: []
+- title: Demo 2010
+  type: ep
+  year: 2010
+  release_date: '2010-01-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1042740329_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://makooklahoma.bandcamp.com/album/demo-2010
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1278551996
+      track: 4216019275
+  source: https://makooklahoma.bandcamp.com/album/demo-2010
+  with_links: []
 live: []
 members:
 - name: Alex Barnard

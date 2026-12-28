@@ -107,6 +107,23 @@ releases:
   with_links:
   - name: Old Guard
     slug: old-guard
+- title: Discography
+  type: comp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4134344782_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://callousrecords.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 642506494
+      track: 2400694661
+  source: https://callousrecords.bandcamp.com/album/discography
+  with_links: []
 - title: aphorisms, pt. 2
   type: lp
   year: 2019

@@ -69,6 +69,23 @@ releases:
       track: 2270348485
   source: https://marejada.bandcamp.com/album/tentatio
   with_links: []
+- title: Anthology
+  type: comp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2744312586_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erythroleukoplakia.bandcamp.com/album/anthology
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4095193012
+      track: 269757035
+  source: https://erythroleukoplakia.bandcamp.com/album/anthology
+  with_links: []
 live: []
 members:
 - name: Вадим Басовіч

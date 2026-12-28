@@ -32,6 +32,31 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/1235693-Jasemine
 releases:
+- title: Demo
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/b3OVp3KdsQGSmPNWhsPGzYoaNqOswC4i5XbaN4SFVWg/rs:fit/g:sm/q:90/h:597/w:372/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTYy/MzQtMTY0OTEwODgz/Ny02NTE5LmpwZWc.jpeg
+    width: 372
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=-oGQuvm7Ah0
+    platform: youtube
+    embed:
+      type: youtube
+      video: -oGQuvm7Ah0
+    tracks:
+    - title: Silence
+      start: 0
+    - title: Héritage
+      start: 158
+    - title: Choix
+      start: 377
+    - title: Restriction
+      start: 542
+  source: https://www.discogs.com/release/2616234
+  with_links: []
 - title: Split
   type: split
   year: 1995

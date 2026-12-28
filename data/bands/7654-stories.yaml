@@ -33,6 +33,31 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/2777544-7654-Stories
 releases:
+- title: Fall Demo
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/Et5BR2gcLYY/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=Et5BR2gcLYY
+    platform: youtube
+    embed:
+      type: youtube
+      video: Et5BR2gcLYY
+    tracks:
+    - title: Exterritoriality
+      start: 0
+    - title: Self Definition Defines Limitation
+      start: 257
+    - title: Love = Blasphemy
+      start: 475
+    - title: A Favorite Schema...
+      start: 620
+  source: https://www.discogs.com/release/29721313
+  with_links: []
 - title: Split
   type: split
   year: 2005

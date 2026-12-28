@@ -33,6 +33,23 @@ links:
 - label: bandcamp
   url: https://merylstreaker.bandcamp.com
 releases:
+- title: I've Lived Long Enough - Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1595531540_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://merylstreaker.bandcamp.com/album/ive-lived-long-enough-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2228895603
+      track: 802268653
+  source: https://merylstreaker.bandcamp.com/album/ive-lived-long-enough-demo
+  with_links: []
 - title: 3 Trials
   type: ep
   year: 2014

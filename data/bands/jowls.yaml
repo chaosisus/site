@@ -52,6 +52,23 @@ releases:
   with_links:
   - name: The Reptilian
     slug: null
+- title: Demo
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0375006095_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://jowls.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3891141315
+      track: 3783752964
+  source: https://jowls.bandcamp.com/album/demo
+  with_links: []
 live: []
 members:
 - name: Ryan Martin

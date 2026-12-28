@@ -38,6 +38,23 @@ links:
 - label: bandcamp
   url: https://semi-illegaltribute.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1466629478_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://semi-illegaltribute.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3167635115
+      track: 233585435
+  source: https://semi-illegaltribute.bandcamp.com/album/demo
+  with_links: []
 - title: frail as the leaves that shiver on spray
   type: lp
   year: 2026

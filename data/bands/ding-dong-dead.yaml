@@ -91,6 +91,31 @@ releases:
       track: 1364178730
   source: https://trvsrecords.bandcamp.com/album/nie-wieder-morgen
   with_links: []
+- title: Demo
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/jiDJVX4AMlq8lzdz6JOVgd3P2TtTUDaZ9e9C1sCSv40/rs:fit/g:sm/q:90/h:261/w:257/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjIw/MDU2LTE2Nzk3OTA5/NDYtMzExNS5qcGVn.jpeg
+    width: 257
+    height: 261
+  listen:
+    url: https://www.youtube.com/watch?v=mwicrJ4O_ZQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: mwicrJ4O_ZQ
+    tracks:
+    - title: Das Hat Nichts Mit Wolfgang Schäuble Zutun, Außer Am Rande
+      start: 0
+    - title: Trau Dich
+      start: 228
+    - title: Über Ismen Und Andere Verlockende Angebote
+      start: 454
+    - title: Selektive Perzeption
+      start: 661
+  source: https://www.discogs.com/release/12620056
+  with_links: []
 live: []
 members:
 - name: Jojo

@@ -141,6 +141,23 @@ releases:
       track: 2692619896
   source: https://texastoastdiy.bandcamp.com/album/matsuri-endship
   with_links: []
+- title: Discography
+  type: comp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2684060126_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/discography-5
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 788000058
+      track: 238437176
+  source: https://zegemabeachrecords.bandcamp.com/album/discography-5
+  with_links: []
 live: []
 members:
 - name: Andrew Yeung

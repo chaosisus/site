@@ -71,6 +71,24 @@ releases:
       track: 1846060937
   source: https://barque.bandcamp.com/album/pyre-builders
   with_links: []
+- title: Waves & Curses (demo)
+  type: ep
+  year: 2022
+  release_date: '2022-01-11'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3605801701_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://barque.bandcamp.com/album/waves-curses-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 139574615
+      track: 1394891762
+  source: https://barque.bandcamp.com/album/waves-curses-demo
+  with_links: []
 live: []
 members:
 - name: Antoine

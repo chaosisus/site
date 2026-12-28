@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://theverlivedorchestra.bandcamp.com
 releases:
+- title: soreradiation (2013 demo)
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1266116180_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theverlivedorchestra.bandcamp.com/album/soreradiation-2013-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1037782918
+      track: 531562867
+  source: https://theverlivedorchestra.bandcamp.com/album/soreradiation-2013-demo
+  with_links: []
 - title: ECLIPSE split
   type: split
   year: 2015
@@ -77,6 +94,23 @@ releases:
       album: 72242439
       track: 913304368
   source: https://benalurecords.bandcamp.com/album/she-is-actually-a-lot-more-expressive-why-dont-you-search-for-her-ep
+  with_links: []
+- title: corning (2015 demo)
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2748923341_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://theverlivedorchestra.bandcamp.com/album/corning-2015-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3226512091
+      track: 3442200063
+  source: https://theverlivedorchestra.bandcamp.com/album/corning-2015-demo
   with_links: []
 live: []
 members:

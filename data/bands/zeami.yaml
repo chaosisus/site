@@ -35,6 +35,23 @@ links:
 - label: bandcamp
   url: https://zeami.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1480319867_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zeami.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2967819664
+      track: 4009403241
+  source: https://zeami.bandcamp.com/album/demo
+  with_links: []
 - title: Split
   type: split
   year: 2020

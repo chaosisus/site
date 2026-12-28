@@ -54,6 +54,23 @@ releases:
       track: 1773464706
   source: https://opencarrystate.bandcamp.com/album/ill-live-in-this-discomfort
   with_links: []
+- title: demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0944508019_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://opencarrystate.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3126933447
+      track: 1361191361
+  source: https://opencarrystate.bandcamp.com/album/demo
+  with_links: []
 - title: spitting in the face of progress
   type: ep
   year: 2026

@@ -40,6 +40,23 @@ releases:
       track: 3142322936
   source: https://ffawn.bandcamp.com/album/old-stuff
   with_links: []
+- title: demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0626913369_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ffawn.bandcamp.com/album/demo-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 247244437
+      track: 2348922578
+  source: https://ffawn.bandcamp.com/album/demo-4
+  with_links: []
 - title: heaven on earth
   type: ep
   year: 2025
@@ -93,6 +110,23 @@ releases:
       album: 1696682590
       track: 1090515731
   source: https://ffawn.bandcamp.com/album/jj-wilds-eyes
+  with_links: []
+- title: more demos
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1726896638_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ffawn.bandcamp.com/album/more-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2048858585
+      track: 4065319584
+  source: https://ffawn.bandcamp.com/album/more-demos
   with_links: []
 live: []
 members:

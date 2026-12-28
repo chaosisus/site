@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://moaded.bandcamp.com
 releases:
+- title: Coyote Nerd Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1008901263_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://moaded.bandcamp.com/album/coyote-nerd-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3166184408
+      track: 1487122822
+  source: https://moaded.bandcamp.com/album/coyote-nerd-demo
+  with_links: []
 - title: moaded
   type: ep
   year: 2014

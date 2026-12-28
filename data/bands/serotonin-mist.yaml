@@ -35,6 +35,23 @@ links:
 - label: bandcamp
   url: https://serotoninmist.bandcamp.com
 releases:
+- title: The Pack (2nd Demo 2024)
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1879961198_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://serotoninmist.bandcamp.com/album/the-pack-2nd-demo-2024-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1405803179
+      track: 1974078691
+  source: https://serotoninmist.bandcamp.com/album/the-pack-2nd-demo-2024-2
+  with_links: []
 - title: 現実の鏡 (Mirror of Reality)
   type: lp
   year: 2025

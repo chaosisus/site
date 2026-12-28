@@ -63,6 +63,23 @@ releases:
   with_links:
   - name: Sinema
     slug: null
+- title: Dahlia - a short demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0037083247_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alinah.bandcamp.com/album/dahlia-a-short-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3041270519
+      track: 1283152917
+  source: https://alinah.bandcamp.com/album/dahlia-a-short-demo
+  with_links: []
 live: []
 members:
 - name: Sebastian Woe

@@ -35,6 +35,23 @@ links:
 - label: bandcamp
   url: https://hauraus.bandcamp.com
 releases:
+- title: S/T Demo
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1375275167_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hauraus.bandcamp.com/album/s-t-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2839702237
+      track: 568381434
+  source: https://hauraus.bandcamp.com/album/s-t-demo
+  with_links: []
 - title: FOUR SONGS
   type: ep
   year: 2023

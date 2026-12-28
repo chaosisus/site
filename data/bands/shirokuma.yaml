@@ -35,6 +35,23 @@ links:
 - label: bandcamp
   url: https://shirokumaband.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3477704216_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shirokumaband.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3187083477
+      track: 1471811743
+  source: https://shirokumaband.bandcamp.com/album/demo
+  with_links: []
 - title: S/T
   type: ep
   year: 2013

@@ -84,6 +84,23 @@ releases:
   with_links:
   - name: Cease Upon The Capitol
     slug: cease-upon-the-capitol
+- title: discography
+  type: comp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2989346866_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/discography-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3672815728
+      track: 2788013458
+  source: https://shoverec.bandcamp.com/album/discography-3
+  with_links: []
 live: []
 members:
 - name: Enrico Pisciutta

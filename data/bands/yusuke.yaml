@@ -70,6 +70,23 @@ releases:
   with_links:
   - name: Delos
     slug: delos
+- title: Demo 2013
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0735197364_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yusuke.bandcamp.com/album/demo-2013
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 380636716
+      track: 1030100935
+  source: https://yusuke.bandcamp.com/album/demo-2013
+  with_links: []
 - title: Split
   type: split
   year: 2014
@@ -91,6 +108,55 @@ releases:
   with_links:
   - name: Lori Berenson
     slug: lori
+- title: Discography
+  type: comp
+  year: 2016
+  with: []
+  cover:
+    url: https://i.discogs.com/K0p-BmrX2xs0he7NfXsJftH6nTyn94WnxG1WWBUc_lU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzc2/OTQtMTQ3MjYzMTY2/Ny00NTU4LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=vayqNAeJkDg
+    platform: youtube
+    embed:
+      type: youtube
+      video: vayqNAeJkDg
+    tracks:
+    - title: Solace In These Hands
+      start: 0
+    - title: Stomp The Ones Who Define You
+      start: 131
+    - title: Interlude I - Anxiety
+      start: 221
+    - title: A Devastating Sign Of The Times
+      start: 346
+    - title: Interlude II - Rest
+      start: 510
+    - title: Echo (Re-Recording)
+      start: 622
+    - title: Image Complex
+      start: 778
+    - title: Restraints Of An Everyday Man
+      start: 814
+    - title: Reflections Of A Life Once Had
+      start: 919
+    - title: So This Is What It Feels Like To Be Invisible
+      start: 1072
+    - title: Oversexed-Overstressed
+      start: 1473
+    - title: My Spirit Gun Is Non-Computational
+      start: 1622
+    - title: You Already Blew Out The Candle...
+      start: 1659
+    - title: If I Had A Quarter For Every Time You Were Inconsistent
+      start: 1795
+    - title: Petals And Thorns
+      start: 1948
+    - title: Home Is Where The Heart Is, So Consider Me A Zombie
+      start: 2102
+  source: https://www.discogs.com/master/1050676
+  with_links: []
 live:
 - title: Yusuke - First Show (FULL SET 5/31/13)
   url: https://www.youtube.com/watch?v=QGrgahCZrG8

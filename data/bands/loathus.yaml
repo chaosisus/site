@@ -34,6 +34,29 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/2263345-Loathus
 releases:
+- title: Demo
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/w1D6vF4gonstJWrJhQW_SGKPL1opgLMVzKiTOyj_ql8/rs:fit/g:sm/q:90/h:201/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTA1/MTYtMTMxMTU5MzE5/MC5qcGVn.jpeg
+    width: 300
+    height: 201
+  listen:
+    url: https://www.youtube.com/watch?v=zcCa-HGVNxI
+    platform: youtube
+    embed:
+      type: youtube
+      video: zcCa-HGVNxI
+    tracks:
+    - title: Let's Give A Warm Welcome To The End Of The World
+      start: 0
+    - title: Mariner A
+      start: 340
+    - title: Mercator As Gravedigger
+      start: 666
+  source: https://www.discogs.com/release/3010516
+  with_links: []
 - title: Loathus
   type: ep
   year: 2007

@@ -60,6 +60,40 @@ releases:
     slug: null
   - name: gavin m
     slug: null
+- title: demo
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0102290443_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://partyhats.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1146897649
+      track: 700934343
+  source: https://partyhats.bandcamp.com/album/demo
+  with_links: []
+- title: insideoutside demo
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2370058727_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://partyhats.bandcamp.com/album/insideoutside-demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1135731652
+      track: 88211056
+  source: https://partyhats.bandcamp.com/album/insideoutside-demo-2
+  with_links: []
 - title: Fatima
   type: lp
   year: 2022

@@ -141,6 +141,23 @@ releases:
   with_links:
   - name: Pettersson
     slug: pettersson
+- title: Collected
+  type: comp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4024457544_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://vibyggerstader.bandcamp.com/album/collected
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3342014202
+      track: 1100015165
+  source: https://vibyggerstader.bandcamp.com/album/collected
+  with_links: []
 - title: Nya Slussen
   type: lp
   year: 2020

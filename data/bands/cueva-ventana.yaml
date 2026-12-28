@@ -51,6 +51,23 @@ releases:
       track: 24544614
   source: https://cuevaventana.bandcamp.com/album/tenderness-falls-on-deaf-ears
   with_links: []
+- title: 2 song demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1435911866_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cuevaventana.bandcamp.com/album/2-song-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2677538950
+      track: 2322932232
+  source: https://cuevaventana.bandcamp.com/album/2-song-demo
+  with_links: []
 live:
 - title: Cueva ventana at the white swan 2/1/25
   url: https://www.youtube.com/watch?v=BzeojFbexHw

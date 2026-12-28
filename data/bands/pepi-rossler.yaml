@@ -56,6 +56,23 @@ releases:
   with_links:
   - name: Camp Koala
     slug: null
+- title: demo
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3560777764_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pepiroessler.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1672601970
+      track: 4042402065
+  source: https://pepiroessler.bandcamp.com/album/demo
+  with_links: []
 - title: Split
   type: split
   year: 2016

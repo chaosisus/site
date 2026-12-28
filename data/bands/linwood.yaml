@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://linwoodband.bandcamp.com
 releases:
+- title: Cupid Demos
+  type: ep
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1776227569_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://linwoodband.bandcamp.com/album/cupid-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3252689387
+      track: 338145465
+  source: https://linwoodband.bandcamp.com/album/cupid-demos
+  with_links: []
 - title: Shadows Like Water
   type: ep
   year: 2022

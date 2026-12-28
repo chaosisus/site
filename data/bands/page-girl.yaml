@@ -52,6 +52,24 @@ releases:
       track: 641056104
   source: https://pagegirl.bandcamp.com/album/carry-me-along-blind-dog
   with_links: []
+- title: demos <3
+  type: ep
+  year: 2025
+  release_date: '2025-01-31'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1719723094_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pagegirl.bandcamp.com/album/demos-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1953662565
+      track: 1925857242
+  source: https://pagegirl.bandcamp.com/album/demos-3
+  with_links: []
 live:
 - title: page girl live at arte tattoos 4/5/25
   url: https://www.youtube.com/watch?v=3uUOqmjlSz4

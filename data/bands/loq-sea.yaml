@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://loqsea.bandcamp.com
 releases:
+- title: '...como sea! (demo)'
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0365781526_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loqsea.bandcamp.com/album/como-sea-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3894402936
+      track: 588655410
+  source: https://loqsea.bandcamp.com/album/como-sea-demo
+  with_links: []
 - title: Solo para Poseros!
   type: lp
   year: 2023
@@ -51,6 +68,23 @@ releases:
       album: 941225618
       track: 3473970599
   source: https://loqsea.bandcamp.com/album/solo-para-poseros
+  with_links: []
+- title: demos 2024
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2720408910_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loqsea.bandcamp.com/album/demos-2024
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3262240321
+      track: 2392761575
+  source: https://loqsea.bandcamp.com/album/demos-2024
   with_links: []
 - title: LOQ'SEA
   type: lp

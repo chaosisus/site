@@ -53,6 +53,23 @@ releases:
   with_links:
   - name: Flowers in the Attic
     slug: flowers-in-the-attic
+- title: Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0596990169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://uglycuts.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4110208253
+      track: 1143417770
+  source: https://uglycuts.bandcamp.com/album/demo
+  with_links: []
 - title: who i thought i would be
   type: ep
   year: 2025

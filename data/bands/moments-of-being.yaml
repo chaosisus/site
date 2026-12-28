@@ -54,6 +54,23 @@ releases:
       track: 559656188
   source: https://larry187.bandcamp.com/album/part-of-the-emerging-monster-to-whom-we-are-attached
   with_links: []
+- title: demo
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3308074682_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://momentsofbeing.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3997475053
+      track: 2220236622
+  source: https://momentsofbeing.bandcamp.com/album/demo
+  with_links: []
 live: []
 members:
 - name: Colin W

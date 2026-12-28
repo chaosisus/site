@@ -81,6 +81,43 @@ releases:
   with_links:
   - name: Rye Coalition
     slug: null
+- title: Demo
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/FWf9fprOFyTE57A8pQH4TrxJhEmKNTA24_Czq4Gk12w/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTIw/MTQzLTE3MTA2NDUz/NzgtNjYzOC5wbmc.jpeg
+    width: 600
+    height: 561
+  listen:
+    url: https://www.youtube.com/watch?v=ObP4rSek_gQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: ObP4rSek_gQ
+    tracks:
+    - title: New Jello
+      start: 0
+    - title: Sifelaver
+      start: 396
+    - title: Bluestone
+      start: 645
+    - title: Cowboy Syndrome
+      start: 814
+    - title: Balance
+      start: 990
+    - title: Petty Fix
+      start: 1405
+    - title: Coughfin'
+      start: 1656
+    - title: 1 Gallon Alda
+      start: 1834
+    - title: Anacin
+      start: 2218
+    - title: Chuck
+      start: 2409
+  source: https://www.discogs.com/release/30120143
+  with_links: []
 - title: Split
   type: split
   year: 1995

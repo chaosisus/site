@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://weakwrists.bandcamp.com
 releases:
+- title: Weak Wrists Demo
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2371346301_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://weakwrists.bandcamp.com/album/weak-wrists-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 773592828
+      track: 3151914210
+  source: https://weakwrists.bandcamp.com/album/weak-wrists-demo
+  with_links: []
 - title: Weak Wrists
   type: lp
   year: 2016

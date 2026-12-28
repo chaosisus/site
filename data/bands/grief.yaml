@@ -35,6 +35,23 @@ links:
 - label: bandcamp
   url: https://grief1.bandcamp.com
 releases:
+- title: Syndrome (Demo)
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2211390364_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://grief1.bandcamp.com/album/syndrome-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 29806379
+      track: 1659107359
+  source: https://grief1.bandcamp.com/album/syndrome-demo
+  with_links: []
 - title: Construire le vide
   type: lp
   year: 2022

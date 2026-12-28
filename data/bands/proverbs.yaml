@@ -33,6 +33,23 @@ links:
 - label: bandcamp
   url: https://proverbsmusic.bandcamp.com
 releases:
+- title: Demo 2011
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0524258773_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://proverbsmusic.bandcamp.com/album/demo-2011
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3895448431
+      track: 2919441339
+  source: https://proverbsmusic.bandcamp.com/album/demo-2011
+  with_links: []
 - title: '1.24'
   type: ep
   year: 2013

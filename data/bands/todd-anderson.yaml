@@ -33,6 +33,24 @@ links:
 - label: bandcamp
   url: https://todd-anderson.bandcamp.com
 releases:
+- title: kampfschwimmer demo ep
+  type: ep
+  year: 2005
+  release_date: '2005-01-15'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2385466848_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todd-anderson.bandcamp.com/album/kampfschwimmer-demo-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4092463184
+      track: 3472071132
+  source: https://todd-anderson.bandcamp.com/album/kampfschwimmer-demo-ep
+  with_links: []
 - title: Wenn die Botenstoffe streiken
   type: lp
   year: 2007

@@ -34,6 +34,22 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/4178277-Nervous-Light-Of-Sunday
 releases:
+- title: Demo
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.discogs.com/QJh2uOwwPw_A5DyrfO0xE6ExNV5RNENEuOze450nPsA/rs:fit/g:sm/q:90/h:319/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDAy/MTE5LTE0ODk5NDkx/MjktMzczNC5wbmc.jpeg
+    width: 320
+    height: 319
+  listen:
+    url: https://www.youtube.com/watch?v=c50oqYb5yp0
+    platform: youtube
+    embed:
+      type: youtube
+      video: c50oqYb5yp0
+  source: https://www.discogs.com/release/10002119
+  with_links: []
 - title: Meaningless Sarcasm 3 Minute
   type: split
   year: 2005

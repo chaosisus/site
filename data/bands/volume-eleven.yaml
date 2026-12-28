@@ -33,6 +33,31 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/1933667-Volume-Eleven
 releases:
+- title: Demo
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.discogs.com/dIKbLxPLh-j8yt7ujyFottvmSmiETdTtv3pa6EloFoE/rs:fit/g:sm/q:90/h:600/w:478/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMDI0/NTMtMTcxODA2ODkw/MS0xMzM4LmpwZWc.jpeg
+    width: 478
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=TBYjE8jTkEI
+    platform: youtube
+    embed:
+      type: youtube
+      video: TBYjE8jTkEI
+    tracks:
+    - title: Beautiful Blossom
+      start: 0
+    - title: The Romance
+      start: 270
+    - title: Come Together
+      start: 341
+    - title: Abuse/You And Me
+      start: 505
+  source: https://www.discogs.com/release/7302453
+  with_links: []
 - title: Welcome To The Cosmos
   type: split
   year: 1998

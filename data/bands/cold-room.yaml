@@ -50,6 +50,24 @@ releases:
       track: 2260422878
   source: https://coldroom.bandcamp.com/album/s-t
   with_links: []
+- title: Demo 2014
+  type: ep
+  year: 2014
+  release_date: '2014-04-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0051548820_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://coldroom.bandcamp.com/album/demo-2014
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3191551986
+      track: 1663502976
+  source: https://coldroom.bandcamp.com/album/demo-2014
+  with_links: []
 - title: Wayward, As Always
   type: ep
   year: 2016

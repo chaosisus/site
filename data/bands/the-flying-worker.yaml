@@ -36,6 +36,31 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/726121-The-Flying-Worker
 releases:
+- title: Demo
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/A8CRqPhi2Tjzk8rpC8XzG3HhLti5dXfWQOlE4ozPzB0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1ODAy/MzktMTcxNjk3MDI2/Ni05NjU1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=jRZl_4mjx6s
+    platform: youtube
+    embed:
+      type: youtube
+      video: jRZl_4mjx6s
+    tracks:
+    - title: Dawn Of The Dead
+      start: 0
+    - title: La Stratégie Du Funambule
+      start: 123
+    - title: The Working Class Goes To Heaven
+      start: 222
+    - title: Appel A Une Mort Constante
+      start: 333
+  source: https://www.discogs.com/release/9580239-Theflyingworker-Demo-2002
+  with_links: []
 - title: Split
   type: split
   year: 2003

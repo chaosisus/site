@@ -71,6 +71,23 @@ releases:
       track: 1435098281
   source: https://tristantzara.bandcamp.com/album/da-ne-zaboravi-us-repress
   with_links: []
+- title: Discography
+  type: comp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3303401287_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tristantzara.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2804112237
+      track: 1803836884
+  source: https://tristantzara.bandcamp.com/album/discography
+  with_links: []
 live:
 - title: Tristan Tzara - Press Room [live]
   url: https://www.youtube.com/watch?v=aaNZFJ9Nohk

@@ -32,6 +32,24 @@ links:
 - label: bandcamp
   url: https://alessa.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2007
+  release_date: '2007-06-25'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3792417743_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alessa.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2363917026
+      track: 1669095104
+  source: https://alessa.bandcamp.com/album/demo
+  with_links: []
 - title: My Brother Was Eaten by Wolves on the Connecticut Turnpike
   type: ep
   year: 2008

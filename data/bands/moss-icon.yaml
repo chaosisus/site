@@ -169,6 +169,24 @@ releases:
       track: 3601788471
   source: https://mossicon.bandcamp.com/album/lyburnum-wits-end-liberation-fly-anniversary-edition
   with_links: []
+- title: Complete Discography
+  type: comp
+  year: 2012
+  release_date: '2012-08-05'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0738282003_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mossicon.bandcamp.com/album/complete-discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3156499425
+      track: 370160542
+  source: https://mossicon.bandcamp.com/album/complete-discography
+  with_links: []
 live:
 - title: Moss Icon - Live at Baldwin Hall - 1988 (partial set)
   url: https://www.youtube.com/watch?v=J5cOj3zIRCA

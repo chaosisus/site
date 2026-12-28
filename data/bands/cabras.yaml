@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://loscabrasgye.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2642340326_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loscabrasgye.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3696939873
+      track: 3913247984
+  source: https://loscabrasgye.bandcamp.com/album/demo
+  with_links: []
 - title: CBRS
   type: ep
   year: 2017

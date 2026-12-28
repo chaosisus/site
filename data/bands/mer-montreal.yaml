@@ -65,6 +65,23 @@ releases:
   with_links:
   - name: Beatrice Kaleth
     slug: beatrice-kaleth
+- title: Discografía
+  type: comp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0247691394_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://perchaediciones.bandcamp.com/album/discograf-a
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2344713238
+      track: 956017527
+  source: https://perchaediciones.bandcamp.com/album/discograf-a
+  with_links: []
 live: []
 members:
 - name: Lucas Quirino

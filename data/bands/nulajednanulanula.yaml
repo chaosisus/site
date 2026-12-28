@@ -33,6 +33,23 @@ links:
 - label: bandcamp
   url: https://nulajednanulanula.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0942177315_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nulajednanulanula.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1996220564
+      track: 2837175900
+  source: https://nulajednanulanula.bandcamp.com/album/demo
+  with_links: []
 - title: mit Liebe aus Sudeten
   type: lp
   year: 2018

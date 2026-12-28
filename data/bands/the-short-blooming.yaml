@@ -66,6 +66,31 @@ releases:
       start: 971
   source: https://www.discogs.com/release/4950202-The-Short-Blooming-Zu-Wahr-Um-Schön-Zu-Sein
   with_links: []
+- title: Demo 2006
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/jRjp14Q8uhvjLP--934tfxk6kLX8_jsF09RXGRx23GE/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjgz/NjUtMTQxMTc2Mjky/OS02NTcwLmpwZWc.jpeg
+    width: 600
+    height: 587
+  listen:
+    url: https://www.youtube.com/watch?v=IfIRhMoRJZs
+    platform: youtube
+    embed:
+      type: youtube
+      video: IfIRhMoRJZs
+    tracks:
+    - title: Kostenfrage.
+      start: 0
+    - title: Next One, Please.
+      start: 227
+    - title: Repetition Kills Peculiarity.
+      start: 379
+    - title: Gefangen.
+      start: 533
+  source: https://www.discogs.com/release/6128365
+  with_links: []
 - title: Split
   type: split
   year: 2007

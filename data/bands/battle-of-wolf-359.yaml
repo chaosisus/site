@@ -73,6 +73,22 @@ releases:
   with_links:
   - name: Singaia
     slug: singaia
+- title: Tour Demo
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/jrnzERvJerjnECXMTjPahws8p487h3hLl8CzO-NVeTI/rs:fit/g:sm/q:90/h:392/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MzM3/NTktMTc1MzgzMzYz/My0zMjM0LmpwZWc.jpeg
+    width: 600
+    height: 392
+  listen:
+    url: https://www.youtube.com/watch?v=j0jeiFJvbwc
+    platform: youtube
+    embed:
+      type: youtube
+      video: j0jeiFJvbwc
+  source: https://www.discogs.com/release/7533759
+  with_links: []
 - title: Split
   type: split
   year: 2008

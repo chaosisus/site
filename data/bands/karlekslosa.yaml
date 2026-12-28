@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://karlekslosa.bandcamp.com
 releases:
+- title: I (demo)
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3648776113_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://karlekslosa.bandcamp.com/album/i-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1133090912
+      track: 3138622117
+  source: https://karlekslosa.bandcamp.com/album/i-demo
+  with_links: []
 - title: Split
   type: split
   year: 2024

@@ -109,6 +109,22 @@ releases:
   with_links:
   - name: Miracle Of 86
     slug: null
+- title: Discography
+  type: comp
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/GZGmtzFuKPXk7WSgg5YDSvE2ks09ddjS0axlhPVv6vU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMzUy/NDktMTQ4OTY5Mjc2/Mi05ODA2LnBuZw.jpeg
+    width: 599
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=fTP7ENqoK0I
+    platform: youtube
+    embed:
+      type: youtube
+      video: fTP7ENqoK0I
+  source: https://www.discogs.com/release/4235249
+  with_links: []
 live: []
 members:
 - name: Paul Block

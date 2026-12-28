@@ -64,6 +64,23 @@ releases:
       track: 3498883126
   source: https://juvenescence9.bandcamp.com/album/even-if-i-ever-forget-your-voice-i-will-always-love-your-sun
   with_links: []
+- title: demo one
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3137630248_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://juvenescence9.bandcamp.com/album/demo-one
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3758007431
+      track: 3460556771
+  source: https://juvenescence9.bandcamp.com/album/demo-one
+  with_links: []
 live: []
 members: []
 connected: []

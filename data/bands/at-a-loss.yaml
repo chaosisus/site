@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://ataloss1.bandcamp.com
 releases:
+- title: Edgewood (demos) - EP
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0784850851_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ataloss1.bandcamp.com/album/edgewood-demos-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 379519294
+      track: 1706000132
+  source: https://ataloss1.bandcamp.com/album/edgewood-demos-ep
+  with_links: []
 - title: Tomorrow's my last day
   type: ep
   year: 2025

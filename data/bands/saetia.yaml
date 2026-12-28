@@ -61,6 +61,31 @@ releases:
       start: 198
   source: https://www.bandslate.com/band/saetia
   with_links: []
+- title: Demo
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/4XllN_Mf6jHaWUt_tn_-k_8K18k6ynzlH7J9MxqlMvU/rs:fit/g:sm/q:90/h:600/w:357/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NDE3/NTktMTcxODcyMTIz/MS0yNTc4LmpwZWc.jpeg
+    width: 357
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=1qylzrvtgxM
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1qylzrvtgxM
+    tracks:
+    - title: The Burden Of Reflecting
+      start: 0
+    - title: Closed Hands
+      start: 162
+    - title: Venus And Bacchus
+      start: 401
+    - title: One Dying Wish
+      start: 603
+  source: https://www.discogs.com/release/5641759
+  with_links: []
 - title: Saetia
   type: lp
   year: 1998

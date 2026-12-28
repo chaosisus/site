@@ -16,7 +16,7 @@ region: Texas
 geo:
   lat: 29.4241
   lon: -98.4936
-formed: 2025
+formed: 2024
 formed_basis: first_release
 ended: 2026
 status: inactive
@@ -36,6 +36,27 @@ links:
 - label: bandcamp
   url: https://atfirstatfirst.bandcamp.com
 releases:
+- title: two song demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://i.discogs.com/d03FIVDrHJ0x-p5Iz5b2QD1dDnefFy6P45_G26jDPKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODM3/NzU4LTE3NjQ4NDUw/OTgtMzcxMi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=5iPscYDkhqw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5iPscYDkhqw
+    tracks:
+    - title: You May Run North Jersey, but You Don't Run Your Uncle Junior
+      start: 0
+    - title: Last Time I Take a F@&%!#G Limo in Paris
+      start: 177
+  source: https://www.discogs.com/release/35837758
+  with_links: []
 - title: Texas, Hold Me
   type: split
   year: 2025

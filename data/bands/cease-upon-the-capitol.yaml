@@ -149,6 +149,23 @@ releases:
   with_links:
   - name: Trikorona
     slug: trikorona
+- title: Discography 2004-2007
+  type: comp
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2207634787_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kitr.bandcamp.com/album/discography-2004-2007
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4188593623
+      track: 3259453464
+  source: https://kitr.bandcamp.com/album/discography-2004-2007
+  with_links: []
 live:
 - title: Cease Upon The Capitol -  Munich, DE - 06.08.2006
   url: https://www.youtube.com/watch?v=ObqSuJOELng

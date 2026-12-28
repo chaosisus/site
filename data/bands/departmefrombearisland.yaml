@@ -52,6 +52,23 @@ releases:
   with_links:
   - name: Ispentsixhourswatchingshockvideos
     slug: null
+- title: Old Friends Demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3311544777_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://departmefrombearisland.bandcamp.com/album/old-friends-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3439148858
+      track: 4081760889
+  source: https://departmefrombearisland.bandcamp.com/album/old-friends-demo
+  with_links: []
 - title: Warm And Capable Of Earnest Grasping
   type: lp
   year: 2026

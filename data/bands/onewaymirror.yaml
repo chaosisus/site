@@ -112,6 +112,23 @@ releases:
   with_links:
   - name: Versera
     slug: versera
+- title: Demo EP
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0972411145_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://onewaymirror.bandcamp.com/album/demo-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2638396920
+      track: 1816494204
+  source: https://onewaymirror.bandcamp.com/album/demo-ep
+  with_links: []
 - title: Everything wants me to write in cursive
   type: ep
   year: 2024

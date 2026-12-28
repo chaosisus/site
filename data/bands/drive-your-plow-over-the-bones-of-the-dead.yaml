@@ -39,6 +39,23 @@ links:
 - label: bandcamp
   url: https://driveyourplowoverthebonesofthedead.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0785793593_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://driveyourplowoverthebonesofthedead.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 763719808
+      track: 1794870932
+  source: https://driveyourplowoverthebonesofthedead.bandcamp.com/album/demo
+  with_links: []
 - title: tragedy as catharsis
   type: lp
   year: 2024
@@ -87,6 +104,23 @@ releases:
     slug: tng
   - name: Plein de vie
     slug: plein-de-vie
+- title: collected
+  type: comp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1155375971_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/collected
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2496636761
+      track: 2748987514
+  source: https://zegemabeachrecords.bandcamp.com/album/collected
+  with_links: []
 live:
 - title: DRIVE YOUR PLOW OVER THE BONES OF THE DEAD - New Friends Fest '25
   url: https://www.youtube.com/watch?v=pGscnjftJbs

@@ -86,6 +86,23 @@ releases:
       seconds: 193
   source: https://musicbrainz.org/release-group/c32511c8-3934-4f6c-82b9-c74e4a528d1b
   with_links: []
+- title: Collected
+  type: comp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3707954433_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throatruinerrecords.bandcamp.com/album/collected
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2385371104
+      track: 764491454
+  source: https://throatruinerrecords.bandcamp.com/album/collected
+  with_links: []
 - title: You, Me & The Violence
   type: lp
   year: 2012

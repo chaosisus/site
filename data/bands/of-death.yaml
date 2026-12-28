@@ -38,6 +38,24 @@ links:
 - label: bandcamp
   url: https://dotdotdotofdeath.bandcamp.com
 releases:
+- title: first demo
+  type: ep
+  year: 2000
+  release_date: '2000-03-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3416929266_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dotdotdotofdeath.bandcamp.com/album/first-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2951283219
+      track: 3047189947
+  source: https://dotdotdotofdeath.bandcamp.com/album/first-demo
+  with_links: []
 - title: One More Battle
   type: split
   year: 2001
@@ -58,6 +76,24 @@ releases:
     slug: null
   - name: Wuornos
     slug: null
+- title: winter demo 2001
+  type: ep
+  year: 2001
+  release_date: '2001-02-05'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1297220168_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dotdotdotofdeath.bandcamp.com/album/winter-demo-2001
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3398748103
+      track: 3876844263
+  source: https://dotdotdotofdeath.bandcamp.com/album/winter-demo-2001
+  with_links: []
 - title: generation of vipers
   type: ep
   year: 2002
@@ -93,6 +129,23 @@ releases:
       album: 2884384701
       track: 1066347388
   source: https://dotdotdotofdeath.bandcamp.com/album/build-a-bridge-and-get-over-it
+  with_links: []
+- title: '...discography'
+  type: comp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1192716747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/discography-6
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1024956488
+      track: 3045772225
+  source: https://zegemabeachrecords.bandcamp.com/album/discography-6
   with_links: []
 live: []
 members:

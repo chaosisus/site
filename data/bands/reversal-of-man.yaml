@@ -59,6 +59,24 @@ releases:
   with_links:
   - name: Cease
     slug: null
+- title: Demo 1995
+  type: ep
+  year: 1995
+  release_date: '1995-07-30'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3405489851_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reversalofman.bandcamp.com/album/demo-1995
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1683399301
+      track: 279710624
+  source: https://reversalofman.bandcamp.com/album/demo-1995
+  with_links: []
 - title: Split
   type: split
   year: 1996
@@ -298,6 +316,24 @@ releases:
   with_links:
   - name: Los Crudos
     slug: null
+- title: Discography
+  type: comp
+  year: 2001
+  release_date: '2001-01-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0559887169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://archivistrecords.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3813268979
+      track: 146655305
+  source: https://archivistrecords.bandcamp.com/album/discography
+  with_links: []
 live:
 - title: REVERSAL OF MAN [ Reunion show ] Full Set - Night 1 at Crowbar | Ybor City, FL | 8.30.25 [ 4K ]
   url: https://www.youtube.com/watch?v=9KvRNt1Foi0

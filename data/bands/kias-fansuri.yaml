@@ -35,6 +35,22 @@ links:
 - label: bandcamp
   url: https://kias.bandcamp.com
 releases:
+- title: Tour Demo
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/VdEDXoT6t5mf9_5RW1JlyPEjwd9SCvMbrgD_FrSv21M/rs:fit/g:sm/q:90/h:244/w:247/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTM1/ODAtMTQzMjYxNzcz/Ni02MjY4LmpwZWc.jpeg
+    width: 247
+    height: 244
+  listen:
+    url: https://www.youtube.com/watch?v=qoFZ7YMjBXk
+    platform: youtube
+    embed:
+      type: youtube
+      video: qoFZ7YMjBXk
+  source: https://www.discogs.com/release/7053580
+  with_links: []
 - title: Split
   type: split
   year: 2008

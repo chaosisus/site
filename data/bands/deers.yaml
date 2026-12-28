@@ -62,6 +62,23 @@ releases:
   with_links:
   - name: Matsuri
     slug: matsuri
+- title: deers don't die [demotape]
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0057194863_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://deerscreamo.bandcamp.com/album/deers-dont-die-demotape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3334000566
+      track: 4082983825
+  source: https://deerscreamo.bandcamp.com/album/deers-dont-die-demotape
+  with_links: []
 live:
 - title: (PARTIAL SET) DEERS LIVE at DIRTY DUNGAREES (3/30/25)
   url: https://www.youtube.com/watch?v=t1x4wI6-BeY

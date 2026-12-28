@@ -57,6 +57,23 @@ releases:
     slug: ruth
   - name: ilill
     slug: ilill
+- title: Demo
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3897251816_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://istilah.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2172132150
+      track: 2456963963
+  source: https://istilah.bandcamp.com/album/demo
+  with_links: []
 - title: Fill The Void
   type: ep
   year: 2018

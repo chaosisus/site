@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://conjunto-vacio.bandcamp.com
 releases:
+- title: Demo 2022
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0864048986_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://conjunto-vacio.bandcamp.com/album/demo-2022
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3574028741
+      track: 1247987308
+  source: https://conjunto-vacio.bandcamp.com/album/demo-2022
+  with_links: []
 - title: Split
   type: split
   year: 2024

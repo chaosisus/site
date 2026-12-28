@@ -79,6 +79,23 @@ releases:
       track: 4101217417
   source: https://badbreakrecords.bandcamp.com/album/nice-to-meet-you-i-hate-you
   with_links: []
+- title: DadFad - Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2682083385_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://flowerstapedtopens.bandcamp.com/album/dadfad-demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1117665017
+      track: 1502196917
+  source: https://flowerstapedtopens.bandcamp.com/album/dadfad-demo-2
+  with_links: []
 - title: Split
   type: split
   year: 2014

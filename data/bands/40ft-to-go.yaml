@@ -35,6 +35,23 @@ links:
 - label: bandcamp
   url: https://40fttogo.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1584633224_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://40fttogo.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4110864856
+      track: 511259972
+  source: https://40fttogo.bandcamp.com/album/demo
+  with_links: []
 - title: place twigs on the dead
   type: split
   year: 2023
@@ -91,6 +108,23 @@ releases:
       album: 1554846783
       track: 4133533389
   source: https://40fttogo.bandcamp.com/album/40ft-to-go
+  with_links: []
+- title: demo 2
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4290251840_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://40fttogo.bandcamp.com/album/demo-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3001042440
+      track: 2756189259
+  source: https://40fttogo.bandcamp.com/album/demo-2
   with_links: []
 live:
 - title: 40ft to go at Pugfest 4 (06/20/2026)

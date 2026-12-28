@@ -31,6 +31,23 @@ links:
 - label: bandcamp
   url: https://despotbk.bandcamp.com
 releases:
+- title: I'd Kill Myself for Sleep (my bedsheets have turned to ghosts and they're haunting me) – Demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0182996581_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://despotbk.bandcamp.com/album/id-kill-myself-for-sleep-my-bedsheets-have-turned-to-ghosts-and-theyre-haunting-me-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3414522693
+      track: 2661990531
+  source: https://despotbk.bandcamp.com/album/id-kill-myself-for-sleep-my-bedsheets-have-turned-to-ghosts-and-theyre-haunting-me-demo
+  with_links: []
 - title: Tangled in the Fabric Halfway to the Floor
   type: lp
   year: 2025

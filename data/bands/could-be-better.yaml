@@ -33,6 +33,40 @@ links:
 - label: bandcamp
   url: https://couldbebetter.bandcamp.com
 releases:
+- title: september demo
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0036636148_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://couldbebetter.bandcamp.com/album/september-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 701874198
+      track: 3641071229
+  source: https://couldbebetter.bandcamp.com/album/september-demo
+  with_links: []
+- title: may demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0970895993_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://couldbebetter.bandcamp.com/album/may-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1968745142
+      track: 327339878
+  source: https://couldbebetter.bandcamp.com/album/may-demo
+  with_links: []
 - title: i hope you look back on this time fondly
   type: lp
   year: 2026

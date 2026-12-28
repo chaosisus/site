@@ -52,6 +52,23 @@ releases:
       track: 1897224747
   source: https://parkinglotrecords.bandcamp.com/album/moment-of-clarity
   with_links: []
+- title: DEMO
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0803442543_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://slowfirepistol.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 197594959
+      track: 3518207094
+  source: https://slowfirepistol.bandcamp.com/album/demo
+  with_links: []
 - title: Beauty
   type: ep
   year: 2017

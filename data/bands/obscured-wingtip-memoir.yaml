@@ -91,6 +91,23 @@ releases:
       track: 684842797
   source: https://obscuredwingtipmemoir.bandcamp.com/album/three-songs
   with_links: []
+- title: Demo 2024
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3374441723_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://obscuredwingtipmemoir.bandcamp.com/album/demo-2024
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 258127772
+      track: 2698895372
+  source: https://obscuredwingtipmemoir.bandcamp.com/album/demo-2024
+  with_links: []
 live: []
 members:
 - name: Gavin

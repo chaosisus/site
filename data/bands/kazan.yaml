@@ -37,6 +37,24 @@ links:
 - label: bandcamp
   url: https://kazan.bandcamp.com
 releases:
+- title: Demo (2006)
+  type: ep
+  year: 2006
+  release_date: '2006-04-15'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0748382618_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kazan.bandcamp.com/album/demo-2006
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3233710350
+      track: 4242453563
+  source: https://kazan.bandcamp.com/album/demo-2006
+  with_links: []
 - title: Split
   type: split
   year: 2008

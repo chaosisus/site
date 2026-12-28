@@ -35,6 +35,22 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/4762676-Telekom-Basketball
 releases:
+- title: Demo
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://i.discogs.com/zeI1C6DAJe09W_iXvLcA27qRfEUFS2Cf0hpdvPz2rs0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Mzgy/NTMtMTQ0OTg2OTA3/My01ODE2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=8G7TDFksjr8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8G7TDFksjr8
+  source: https://www.discogs.com/release/7838253
+  with_links: []
 - title: Katosit terälehtiin kirkkaudessa ja en nähnyt sinua enää koskaan
   type: lp
   year: 2016

@@ -104,6 +104,23 @@ releases:
     - title: Tempting the Archer
       start: 536
   source: https://www.youtube.com/watch?v=6SZzLNya-8Y
+- title: Complete Recordings (2003-2004)
+  type: comp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3918991490_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/complete-recordings-2003-2004
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2124769734
+      track: 1272519252
+  source: https://oliverglennrecords.bandcamp.com/album/complete-recordings-2003-2004
+  with_links: []
 live: []
 members:
 - name: Niki McUmber

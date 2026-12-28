@@ -33,6 +33,24 @@ links:
 - label: bandcamp
   url: https://metronomecharisma.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2002
+  release_date: '2002-07-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1537162943_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://metronomecharisma.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3535002987
+      track: 3340241503
+  source: https://metronomecharisma.bandcamp.com/album/demo
+  with_links: []
 - title: Notre Amour Est Assez Puissant Pour Détruire Ce Putain De Monde
   type: lp
   year: 2004

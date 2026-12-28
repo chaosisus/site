@@ -37,6 +37,24 @@ links:
 - label: bandcamp
   url: https://gilliancarter.bandcamp.com
 releases:
+- title: Demos 2005-2006
+  type: ep
+  year: 2006
+  release_date: '2006-08-09'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3166038199_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://gilliancarter.bandcamp.com/album/demos-2005-2006
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 520771253
+      track: 797258
+  source: https://gilliancarter.bandcamp.com/album/demos-2005-2006
+  with_links: []
 - title: The Flood
   type: lp
   year: 2007

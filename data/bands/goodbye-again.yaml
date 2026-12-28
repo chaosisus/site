@@ -49,6 +49,23 @@ releases:
       track: 2943505050
   source: https://goodbyeagaintx.bandcamp.com/album/memento-mori
   with_links: []
+- title: two song demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1522449478_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://goodbyeagaintx.bandcamp.com/album/two-song-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3517762932
+      track: 1828099066
+  source: https://goodbyeagaintx.bandcamp.com/album/two-song-demo
+  with_links: []
 live:
 - title: Goodbye, Again - Live At Pine Studios
   url: https://www.youtube.com/watch?v=5o0J5sEypco

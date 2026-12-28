@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://longmayhurts.bandcamp.com
 releases:
+- title: demo 2025
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0208713696_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://longmayhurts.bandcamp.com/album/demo-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3933865490
+      track: 737954896
+  source: https://longmayhurts.bandcamp.com/album/demo-2025
+  with_links: []
 - title: change of heart
   type: ep
   year: 2026

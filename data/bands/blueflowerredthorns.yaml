@@ -29,6 +29,24 @@ links:
 - label: bandcamp
   url: https://blueflowerredthorns.bandcamp.com
 releases:
+- title: Summer Demos '02
+  type: ep
+  year: 2002
+  release_date: '2002-08-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0163772344_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blueflowerredthorns.bandcamp.com/album/summer-demos-02
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1616679846
+      track: 1307390700
+  source: https://blueflowerredthorns.bandcamp.com/album/summer-demos-02
+  with_links: []
 - title: Split
   type: split
   year: 2004

@@ -55,6 +55,23 @@ releases:
       track: 1600983196
   source: https://nidofisicos.bandcamp.com/album/pecho-de-algod-n-de-az-car-remaster
   with_links: []
+- title: demo
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3975196264_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://racmladuah.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4189358765
+      track: 3418650743
+  source: https://racmladuah.bandcamp.com/album/demo
+  with_links: []
 - title: our little trains
   type: split
   year: 2022

@@ -57,6 +57,22 @@ releases:
   with_links:
   - name: the bride of changes
     slug: the-bride-of-changes
+- title: Our First 2 Years Discography
+  type: comp
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/O4XR1LYYw43RYzsYpzua39OKUAGf1vYHJ55DA-nyvN4/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTMz/MjMtMTY4NjgxNTAz/NC05MDU4LmpwZWc.jpeg
+    width: 600
+    height: 566
+  listen:
+    url: https://www.youtube.com/watch?v=eLKKqfoZhwA
+    platform: youtube
+    embed:
+      type: youtube
+      video: eLKKqfoZhwA
+  source: https://www.discogs.com/release/4493323
+  with_links: []
 - title: Connections Part 2 (A Sixway Split Record)
   type: split
   year: 2010

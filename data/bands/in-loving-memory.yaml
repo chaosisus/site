@@ -121,6 +121,24 @@ releases:
   with_links:
   - name: Examination of the...
     slug: examination-of-the
+- title: A Discography
+  type: comp
+  year: 2012
+  release_date: '2012-11-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2535730602_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://initrecords.bandcamp.com/album/a-discography-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 598146673
+      track: 410715205
+  source: https://initrecords.bandcamp.com/album/a-discography-2
+  with_links: []
 - title: A Gentler Sun
   type: ep
   year: 2023

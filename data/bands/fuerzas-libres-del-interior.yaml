@@ -33,6 +33,23 @@ links:
 - label: bandcamp
   url: https://fuerzaslibresdelinterior.bandcamp.com
 releases:
+- title: Demo 2016
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3311272564_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fuerzaslibresdelinterior.bandcamp.com/album/demo-2016
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 522172968
+      track: 3161282321
+  source: https://fuerzaslibresdelinterior.bandcamp.com/album/demo-2016
+  with_links: []
 - title: S/t
   type: lp
   year: 2018

@@ -47,6 +47,23 @@ releases:
       track: 4031680852
   source: https://apriltheband.bandcamp.com/album/aplacewithoutsound
   with_links: []
+- title: 2 track demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3436457222_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://apriltheband.bandcamp.com/album/2-track-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3551640877
+      track: 3449203435
+  source: https://apriltheband.bandcamp.com/album/2-track-demo
+  with_links: []
 live: []
 members: []
 connected: []

@@ -61,6 +61,24 @@ releases:
       start: 292
   source: https://www.discogs.com/master/1126286-Black-Nail-2-Black-Nail-
   with_links: []
+- title: Discography 2016-2017
+  type: comp
+  year: 2025
+  release_date: '2025-03-26'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1502586038_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://blacknail.bandcamp.com/album/discography-2016-2017
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 175956581
+      track: 732550138
+  source: https://blacknail.bandcamp.com/album/discography-2016-2017
+  with_links: []
 live: []
 members:
 - name: Kyle Petrie

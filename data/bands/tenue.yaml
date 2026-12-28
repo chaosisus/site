@@ -37,6 +37,23 @@ links:
 - label: bandcamp
   url: https://tenuepunx.bandcamp.com
 releases:
+- title: Demo MMXVII
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1347054091_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tenuepunx.bandcamp.com/album/demo-mmxvii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2689182713
+      track: 827221203
+  source: https://tenuepunx.bandcamp.com/album/demo-mmxvii
+  with_links: []
 - title: Anabasis
   type: lp
   year: 2018

@@ -104,6 +104,24 @@ releases:
       type: bandcamp
       album: 1853756585
   source: https://cienfuegos1.bandcamp.com/album/como-tragedia-y-como-farsa
+- title: Discografía 2018 - 2025
+  type: comp
+  year: 2026
+  release_date: '2026-01-22'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0218870182_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cienfuegos1.bandcamp.com/album/discograf-a-2018-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4022693861
+      track: 1799114285
+  source: https://cienfuegos1.bandcamp.com/album/discograf-a-2018-2025
+  with_links: []
 live:
 - title: Cienfuegos | FULL SET EN VIVO AUDIO HQ | CAJA ACÚSTICA CL
   url: https://www.youtube.com/watch?v=B3zvUL0KQYI

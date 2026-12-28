@@ -36,6 +36,24 @@ links:
 - label: bandcamp
   url: https://elejedelmalisfuckingdead.bandcamp.com
 releases:
+- title: Demo MMIII
+  type: ep
+  year: 2003
+  release_date: '2003-01-02'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0610497413_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://elejedelmalisfuckingdead.bandcamp.com/album/demo-mmiii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 761268964
+      track: 3825238053
+  source: https://elejedelmalisfuckingdead.bandcamp.com/album/demo-mmiii
+  with_links: []
 - title: Split
   type: split
   year: 2005

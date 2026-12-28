@@ -156,6 +156,24 @@ releases:
   with_links:
   - name: The Blackout Terror
     slug: null
+- title: 4 Song Demo
+  type: ep
+  year: 2000
+  release_date: '2000-09-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0319315255_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thearchivistlabel.bandcamp.com/album/4-song-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2698113003
+      track: 159043568
+  source: https://thearchivistlabel.bandcamp.com/album/4-song-demo
+  with_links: []
 - title: Interviews With David Frost
   type: lp
   year: 2001

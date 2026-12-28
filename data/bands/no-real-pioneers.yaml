@@ -34,6 +34,23 @@ links:
 - label: bandcamp
   url: https://norealpioneers.bandcamp.com
 releases:
+- title: DEMO
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1459157748_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://norealpioneers.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3249921581
+      track: 3626921967
+  source: https://norealpioneers.bandcamp.com/album/demo
+  with_links: []
 - title: Renounce
   type: ep
   year: 2015

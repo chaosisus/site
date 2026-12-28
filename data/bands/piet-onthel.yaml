@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://pietonthel.bandcamp.com
 releases:
+- title: demo(loni)taksupo(mulo)
+  type: ep
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3762478808_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://pietonthel.bandcamp.com/album/demo-loni-taksupo-mulo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 881970621
+      track: 2143222979
+  source: https://pietonthel.bandcamp.com/album/demo-loni-taksupo-mulo
+  with_links: []
 - title: s kitojange(pecoh)
   type: ep
   year: 2019

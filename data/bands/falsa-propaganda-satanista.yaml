@@ -57,6 +57,23 @@ releases:
     slug: desvio
   - name: Oscvro
     slug: null
+- title: demo
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0887139467_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://falsapropagandasatanista.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3750114036
+      track: 100924031
+  source: https://falsapropagandasatanista.bandcamp.com/album/demo
+  with_links: []
 - title: Split
   type: split
   year: 2025

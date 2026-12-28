@@ -54,6 +54,24 @@ releases:
   with_links:
   - name: Growing Pains
     slug: null
+- title: Demo
+  type: ep
+  year: 2008
+  release_date: '2008-06-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2692847073_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adobehomies.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3340776094
+      track: 88110814
+  source: https://adobehomies.bandcamp.com/album/demo
+  with_links: []
 - title: Ristra
   type: lp
   year: 2010

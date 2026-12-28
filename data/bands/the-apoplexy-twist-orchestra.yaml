@@ -34,6 +34,41 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/1649107-The-Apoplexy-Twist-Orchestra
 releases:
+- title: Demo
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://i.discogs.com/FDDBeByr5jWSSNqmVdcnN-Aa1ZV1Xp4kVGeepomYHQI/rs:fit/g:sm/q:90/h:600/w:383/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzk1/MjYtMTI2MDIwMjc4/NC5qcGVn.jpeg
+    width: 383
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Ozde95lC8fU
+    platform: youtube
+    embed:
+      type: youtube
+      video: Ozde95lC8fU
+    tracks:
+    - title: In Love With A Switchblade
+      start: 0
+    - title: I'm Sorry That I Won't Join Your Breakfast Club But I'm On Expedition On Mars
+      start: 52
+    - title: Don't Worry! Be Happy! Written All Over His Corpse
+      start: 95
+    - title: I've Disguised Myself As A Hedgehog Infected With Rabies To Frighten All My Neighbors
+      start: 173
+    - title: Have You Heard Of Tyler Durden?
+      start: 223
+    - title: 'Question: Who Cut Your Hair? Answer: The Helicopter.'
+      start: 276
+    - title: The Winner Of The Most Beautiful Star Award Owns Such Cute Pets
+      start: 348
+    - title: 'The Daily Newsflash: A Man Was Run Over By A Train. The Head Is Still Missing.'
+      start: 452
+    - title: Misanthrophy Increasing With Every Good Thoughtful Shit
+      start: 503
+  source: https://www.discogs.com/release/2039526
+  with_links: []
 - title: Jedes Herz Ist Eine Zeitbombe
   type: ep
   year: 2001

@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://hundredsofau.bandcamp.com
 releases:
+- title: Demo 2017
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2692460600_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hundredsofau.bandcamp.com/album/demo-2017
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2403041807
+      track: 210372291
+  source: https://hundredsofau.bandcamp.com/album/demo-2017
+  with_links: []
 - title: Communications Link Re-established
   type: lp
   year: 2018

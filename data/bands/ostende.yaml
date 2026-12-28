@@ -52,6 +52,24 @@ releases:
       track: 1023347291
   source: https://ostende.bandcamp.com/album/el-trayecto-del-mapache
   with_links: []
+- title: Demo 2010
+  type: ep
+  year: 2010
+  release_date: '2010-01-09'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1057254975_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ostende.bandcamp.com/album/demo-2010
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2437992228
+      track: 3422562215
+  source: https://ostende.bandcamp.com/album/demo-2010
+  with_links: []
 - title: Ciudades de mimbre
   type: lp
   year: 2011

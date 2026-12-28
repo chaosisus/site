@@ -89,6 +89,23 @@ releases:
   with_links:
   - name: Anonymous
     slug: null
+- title: Discography 1994-1997
+  type: comp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3879801171_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anasarcadc.bandcamp.com/album/discography-1994-1997
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2423359209
+      track: 2988567504
+  source: https://anasarcadc.bandcamp.com/album/discography-1994-1997
+  with_links: []
 live:
 - title: Anasarca - DC - 9/30/95
   url: https://www.youtube.com/watch?v=HJYY_DypvXg

@@ -53,6 +53,23 @@ releases:
       track: 273088523
   source: https://emilygrimm.bandcamp.com/album/emily-grimm
   with_links: []
+- title: Demo 2025
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3596023961_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://emilygrimm.bandcamp.com/album/demo-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1998392937
+      track: 1301292740
+  source: https://emilygrimm.bandcamp.com/album/demo-2025
+  with_links: []
 live:
 - title: emily grimm live NYC/Philly
   url: https://www.youtube.com/watch?v=QueJUsZe0q0

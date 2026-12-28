@@ -50,6 +50,23 @@ releases:
       track: 163082617
   source: https://fallingapartrecords.bandcamp.com/album/far003-computer-science-collarbone-diaries
   with_links: []
+- title: demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2233046466_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://computersciencemtl.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4239793790
+      track: 1517700582
+  source: https://computersciencemtl.bandcamp.com/album/demo
+  with_links: []
 - title: Smells Like Computer Science
   type: ep
   year: 2026

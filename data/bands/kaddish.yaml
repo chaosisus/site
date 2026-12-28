@@ -36,6 +36,24 @@ links:
 - label: bandcamp
   url: https://kaddishuk.bandcamp.com
 releases:
+- title: Demo 1
+  type: ep
+  year: 2002
+  release_date: '2002-01-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3681182857_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kaddishuk.bandcamp.com/album/demo-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4228492424
+      track: 851153719
+  source: https://kaddishuk.bandcamp.com/album/demo-1
+  with_links: []
 - title: Split
   type: split
   year: 2008

@@ -102,6 +102,24 @@ releases:
       seconds: 380
   source: https://musicbrainz.org/release-group/bdc12f78-179a-3ba2-8ec0-8397f140ae60
   with_links: []
+- title: Discography 1994-1995
+  type: comp
+  year: 2008
+  release_date: '2008-06-23'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2467051884_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://portraitsofpast.bandcamp.com/album/discography-1994-1995
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1845646286
+      track: 242608893
+  source: https://portraitsofpast.bandcamp.com/album/discography-1994-1995
+  with_links: []
 - title: Cypress Dust Witch
   type: ep
   year: 2009

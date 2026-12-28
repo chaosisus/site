@@ -101,6 +101,23 @@ releases:
     source: editor
   source: https://www.discogs.com/master/1855899-Crocus-Our-Memories-Dress-Me-In-A-Dead-Lust
   with_links: []
+- title: Discography
+  type: comp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0223829513_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tombtreetapes.bandcamp.com/album/discography-3
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 200313221
+      track: 2850675000
+  source: https://tombtreetapes.bandcamp.com/album/discography-3
+  with_links: []
 live: []
 members: []
 connected: []

@@ -35,6 +35,23 @@ links:
 - label: bandcamp
   url: https://morirdelamentos.bandcamp.com
 releases:
+- title: Demo
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0704611300_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morirdelamentos.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2947250427
+      track: 777639189
+  source: https://morirdelamentos.bandcamp.com/album/demo
+  with_links: []
 - title: Grandes espacios Que Se Crean Dentro De Un Lugar Bonito
   type: ep
   year: 2023
@@ -74,6 +91,23 @@ releases:
   with_links:
   - name: La Vieja Jaula
     slug: null
+- title: Demos ll
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0598454542_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://morirdelamentos.bandcamp.com/album/demos-ll
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1598422021
+      track: 397325772
+  source: https://morirdelamentos.bandcamp.com/album/demos-ll
+  with_links: []
 - title: Fragmentos de Locura
   type: ep
   year: 2024

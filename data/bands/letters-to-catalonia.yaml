@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://letterstocatalonia.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3341737476_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://letterstocatalonia.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1756453523
+      track: 2402479920
+  source: https://letterstocatalonia.bandcamp.com/album/demo
+  with_links: []
 - title: Split
   type: split
   year: 2016

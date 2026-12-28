@@ -34,6 +34,24 @@ links:
 - label: bandcamp
   url: https://cabinfire.bandcamp.com
 releases:
+- title: American Lies - Demo
+  type: ep
+  year: 2009
+  release_date: '2009-11-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4278830729_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cabinfire.bandcamp.com/album/american-lies-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 422678046
+      track: 1499763052
+  source: https://cabinfire.bandcamp.com/album/american-lies-demo
+  with_links: []
 - title: Friday Night Patriarch
   type: ep
   year: 2010

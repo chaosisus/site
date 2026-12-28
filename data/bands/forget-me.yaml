@@ -53,6 +53,23 @@ releases:
       track: 1186618507
   source: https://forgetme.bandcamp.com/album/forget-me
   with_links: []
+- title: Demo
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3267670552_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://forgetme.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2307960229
+      track: 1686557126
+  source: https://forgetme.bandcamp.com/album/demo
+  with_links: []
 live: []
 members:
 - name: Sergio DeLaGuera

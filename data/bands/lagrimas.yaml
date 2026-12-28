@@ -39,6 +39,23 @@ links:
 - label: bandcamp
   url: https://lagrimascrust.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1232379883_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lagrimascrust.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2870827965
+      track: 4070194519
+  source: https://lagrimascrust.bandcamp.com/album/demo
+  with_links: []
 - title: lagrimas
   type: ep
   year: 2020

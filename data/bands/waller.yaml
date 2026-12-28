@@ -56,6 +56,23 @@ releases:
   with_links:
   - name: Destroyers Of
     slug: null
+- title: Demo 2013
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1581846600_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://waller410.bandcamp.com/album/demo-2013
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 369863366
+      track: 4048393796
+  source: https://waller410.bandcamp.com/album/demo-2013
+  with_links: []
 - title: Split
   type: split
   year: 2014

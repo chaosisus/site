@@ -33,6 +33,31 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/2842669-Quantis
 releases:
+- title: Demo
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/hEXgOLE9e_TdEJl2gHcOO6sJUsTQ-BXrLo06m8r28Co/rs:fit/g:sm/q:90/h:472/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzMz/NzYtMTYxMTUyNjky/My05MDY3LmpwZWc.jpeg
+    width: 600
+    height: 472
+  listen:
+    url: https://www.youtube.com/watch?v=tfxHeUrz4ZY
+    platform: youtube
+    embed:
+      type: youtube
+      video: tfxHeUrz4ZY
+    tracks:
+    - title: First Comes Heavy Breathing
+      start: 0
+    - title: Telescope Rather Than Up Close
+      start: 136
+    - title: Please, Always And Thank You
+      start: 237
+    - title: You're Meant To Be Dead
+      start: 354
+  source: https://www.discogs.com/release/7273376
+  with_links: []
 - title: Split
   type: split
   year: 2010

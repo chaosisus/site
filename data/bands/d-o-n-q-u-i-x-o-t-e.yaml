@@ -65,6 +65,24 @@ releases:
       track: 3151548913
   source: https://donquixotemusic.bandcamp.com/album/to-let-go-is-to-grow
   with_links: []
+- title: 2014 summer demos
+  type: ep
+  year: 2014
+  release_date: '2014-01-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2180539842_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://donquixotemusic.bandcamp.com/album/2014-summer-demos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1645752717
+      track: 3664872418
+  source: https://donquixotemusic.bandcamp.com/album/2014-summer-demos
+  with_links: []
 live: []
 members:
 - name: Wil Orantes

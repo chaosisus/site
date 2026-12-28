@@ -53,6 +53,33 @@ releases:
       album: 2771372251
   source: https://www.discogs.com/release/3016250-Merkit-Merkit
   with_links: []
+- title: Demo
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/0NHiWrtfibuoNh1hHbHvTbxWrVSE-8E0_Zmh7f49PV8/rs:fit/g:sm/q:90/h:600/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MjAx/NTUtMTU5OTk2NjM1/NS02OTYwLmpwZWc.jpeg
+    width: 364
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=_dK3jNRdqwU
+    platform: youtube
+    embed:
+      type: youtube
+      video: _dK3jNRdqwU
+    tracks:
+    - title: Try It
+      start: 0
+    - title: Hardcore Yuppies
+      start: 118
+    - title: That's What You Get
+      start: 239
+    - title: Give It A Rest / Fuck You Chuck Palahniuk
+      start: 404
+    - title: No Gods No Masters
+      start: 533
+  source: https://www.discogs.com/master/1457304
+  with_links: []
 - title: Split
   type: split
   year: 2006

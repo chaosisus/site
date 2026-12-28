@@ -35,6 +35,31 @@ links:
 - label: discogs
   url: https://www.discogs.com/artist/2034850-The-Last-Forty-Seconds
 releases:
+- title: Demo
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/1R_kUEyXcvmGclIi2VHngAXC7OklTN4iDxiHzrcqCQc/rs:fit/g:sm/q:90/h:600/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MDM3/MzMtMTQwNzkyNzgz/OC05MTk0LmpwZWc.jpeg
+    width: 499
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=n0SpX2JXbIY
+    platform: youtube
+    embed:
+      type: youtube
+      video: n0SpX2JXbIY
+    tracks:
+    - title: Tristessa
+      start: 0
+    - title: What I Like To Do In My Spare Time
+      start: 81
+    - title: Consumed
+      start: 292
+    - title: Third Time Is Never The Charm
+      start: 363
+  source: https://www.discogs.com/release/4903733
+  with_links: []
 - title: The Internet Killed...
   type: ep
   year: 2001

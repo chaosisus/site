@@ -125,6 +125,23 @@ releases:
   with_links:
   - name: IRE
     slug: null
+- title: Discografía 2006-2021
+  type: comp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0641364236_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://escondermicara.bandcamp.com/album/discograf-a-2006-2021
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2038384933
+      track: 2356593275
+  source: https://escondermicara.bandcamp.com/album/discograf-a-2006-2021
+  with_links: []
 - title: Split
   type: split
   year: 2024

@@ -55,6 +55,23 @@ releases:
   with_links:
   - name: RICKYFITTS
     slug: null
+- title: Discography
+  type: comp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1292728857_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1961993280
+      track: 3843966859
+  source: https://zegemabeachrecords.bandcamp.com/album/discography
+  with_links: []
 live:
 - title: Eyes Of Verotika @ Snookers 10/04/2003
   url: https://www.youtube.com/watch?v=9sDgJ2khyq0

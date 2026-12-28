@@ -36,6 +36,23 @@ links:
 - label: bandcamp
   url: https://sansvisage.bandcamp.com
 releases:
+- title: 'demo #1'
+  type: ep
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0667765950_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sansvisage.bandcamp.com/album/demo-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 490123618
+      track: 3345655048
+  source: https://sansvisage.bandcamp.com/album/demo-1
+  with_links: []
 - title: Split
   type: split
   year: 2016

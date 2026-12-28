@@ -34,6 +34,24 @@ links:
 - label: bandcamp
   url: https://apetalfallen.bandcamp.com
 releases:
+- title: demo
+  type: ep
+  year: 2002
+  release_date: '2002-07-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1623920401_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://apetalfallen.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2755295348
+      track: 3874283703
+  source: https://apetalfallen.bandcamp.com/album/demo
+  with_links: []
 - title: self-titled
   type: ep
   year: 2004
