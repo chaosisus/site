@@ -136,7 +136,7 @@ members:
   - name: Dieter Jackson
     slug: null
   - name: Кальк
-    slug: null
+    slug: kalk
 - name: Felix Lohmann
   id: discogs:5162569
   status: current
@@ -152,6 +152,10 @@ connected:
   via:
   - Hannes Westphal
   - Felix Lohmann
+- name: Кальк
+  slug: kalk
+  via:
+  - Hannes Westphal
 sources:
 - label: Last.fm
   url: https://www.last.fm/music/Chuck+Bass

@@ -1,0 +1,85 @@
+name: Burning Season
+slug: burning-season
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Portland
+region: Maine
+geo: null
+formed: 2025
+formed_basis: source
+ended: 2026
+status: inactive
+status_basis: source
+periods:
+- - 2025
+  - 2026
+description: Emotive hardcore band from Portland, Maine.
+description_source:
+  label: Bandcamp
+  url: https://burningseason207.bandcamp.com/album/two-songs
+photo:
+  url: https://f4.bcbits.com/img/0046362811_10.jpg
+  width: 1200
+  height: 900
+  page: https://burningseason207.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://burningseason207.bandcamp.com
+releases:
+- title: two songs
+  type: single
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3528946903_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://burningseason207.bandcamp.com/album/two-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3582318414
+  source: https://burningseason207.bandcamp.com/album/two-songs
+live: []
+members:
+- name: Soph
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Faith
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jimbo
+  id: null
+  status: current
+  roles:
+  - bass
+  - backing vocals
+  years: null
+  also: []
+- name: Ana
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://burningseason207.bandcamp.com

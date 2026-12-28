@@ -1,0 +1,93 @@
+name: Treewell
+slug: treewell
+aka:
+- treewell
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Victoria
+region: British Columbia
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Star Shaped Wounds... (demo) (2026)'
+periods: null
+description: Five-piece screamo band from Victoria, British Columbia.
+description_source:
+  label: Victoria Buzz
+  url: https://victoriabuzz.com/2026/06/new-music-monday-treewell-rally-victorias-screamo-scene-and-release-debut-ep/
+photo:
+  url: https://victoriabuzz.com/wp-content/uploads/2026/06/619255852_17868957627541590_4083251631177998411_n.jpeg
+  width: 810
+  height: 607
+  page: https://victoriabuzz.com/2026/06/new-music-monday-treewell-rally-victorias-screamo-scene-and-release-debut-ep/
+  credit: '@parttimeimage'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://treewell.bandcamp.com
+releases:
+- title: Star Shaped Wounds... (demo)
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1432893887_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://treewell.bandcamp.com/album/star-shaped-wounds-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2401193056
+  source: https://treewell.bandcamp.com/album/star-shaped-wounds-demo
+live: []
+members:
+- name: E. F. R
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: T. D
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: G. H
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: K. H. S
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: M. R
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://treewell.bandcamp.com

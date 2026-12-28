@@ -1,0 +1,75 @@
+name: поступь
+slug: postup
+aka:
+- поступь
+genres:
+- screamo
+- emoviolence
+tags:
+- crust
+- emo
+country: Russia
+country_code: RU
+city: Saratov
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Emoviolence band from Saratov, Russia, with former members of потери.
+description_source:
+  label: Gora Concerts
+  url: https://goraconcerts.ru/saratov--zadushimenya-postup-otets--23-05-2026--2536133063956483373
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/postup-e37580223a38500d.jpg?v=e37580223a38500d-1798443344238259382
+  width: 800
+  height: 533
+  page: https://t.me/emiva_records/2673
+  credit: EMIVA
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://p0stup.bandcamp.com
+releases:
+- title: лица
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2175156381_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://p0stup.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2802255390
+  source: https://p0stup.bandcamp.com/album/-
+- title: юдоль
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0442693821_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://p0stup.bandcamp.com/album/--2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4153239755
+  source: https://musicbrainz.org/release-group/504bc74e-8f36-475e-815c-37f8d84e3000
+live: []
+members: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/c86690e7-8042-45b9-abc4-2ef167fdc1fb
+- label: Bandcamp
+  url: https://p0stup.bandcamp.com

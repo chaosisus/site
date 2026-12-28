@@ -77,9 +77,10 @@ releases:
   - name: Entes Anomicos
     slug: null
 - title: Кальк / Barabbas, du förtappade
-  type: lp
+  type: split
   year: 2020
-  with: []
+  with:
+  - Кальк
   cover:
     url: https://f4.bcbits.com/img/a3649151258_10.jpg
     width: 1200
@@ -90,9 +91,10 @@ releases:
     embed:
       type: bandcamp
       album: 1032924093
-      track: 3888628174
   source: https://barabbasdufortappade.bandcamp.com/album/barabbas-du-f-rtappade
-  with_links: []
+  with_links:
+  - name: Кальк
+    slug: kalk
 - title: Discussions on Existentialism
   type: lp
   year: 2023
