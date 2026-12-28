@@ -42,6 +42,7 @@ releases:
 - title: Split
   type: split
   year: 2011
+  release_date: '2011-07-01'
   with:
   - Todos Caerán
   - Book of Caverns
@@ -68,6 +69,7 @@ releases:
 - title: DemoEP
   type: ep
   year: 2011
+  release_date: '2011-02-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a0970178496_10.jpg
@@ -85,6 +87,7 @@ releases:
 - title: Split
   type: split
   year: 2011
+  release_date: '2011-12-01'
   with:
   - Descubriendo a Mr.Mime
   cover:
@@ -105,6 +108,7 @@ releases:
 - title: Split
   type: split
   year: 2013
+  release_date: '2013-05-03'
   with:
   - Mahria
   - Ostende
@@ -128,6 +132,7 @@ releases:
 - title: Split
   type: split
   year: 2013
+  release_date: '2013-11-17'
   with:
   - Cassus
   cover:

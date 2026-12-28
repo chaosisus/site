@@ -38,6 +38,7 @@ releases:
 - title: EP
   type: ep
   year: 2001
+  release_date: '2001-03-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a4118765029_10.jpg
@@ -55,6 +56,7 @@ releases:
 - title: una vita intera di cose lasciate a metà
   type: ep
   year: 2017
+  release_date: '2017-12-17'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a2475467010_10.jpg
@@ -72,6 +74,7 @@ releases:
 - title: Che cosa sono le onde
   type: ep
   year: 2020
+  release_date: '2020-03-08'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1299961672_10.jpg
@@ -89,6 +92,7 @@ releases:
 - title: Split
   type: split
   year: 2023
+  release_date: '2023-09-25'
   with:
   - Alas
   cover:
@@ -108,6 +112,7 @@ releases:
     slug: alas
 - title: tra confini e orizzonti
   year: 2026
+  release_date: '2026-12-03'
   type: ep
   with: []
   with_links: []

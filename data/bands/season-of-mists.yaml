@@ -34,6 +34,7 @@ releases:
 - title: demo
   type: ep
   year: 2016
+  release_date: '2016-08-12'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a4205760961_10.jpg
@@ -49,6 +50,7 @@ releases:
 - title: Budapest hearts
   type: ep
   year: 2017
+  release_date: '2017-03-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a0938027528_10.jpg
@@ -64,6 +66,7 @@ releases:
 - title: Season of Mists
   type: ep
   year: 2019
+  release_date: '2019-12-15'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3422360143_10.jpg
@@ -79,6 +82,7 @@ releases:
 - title: Split
   type: split
   year: 2020
+  release_date: '2020-08-18'
   with:
   - buffout
   cover:
@@ -98,6 +102,7 @@ releases:
 - title: Word Swallower
   type: ep
   year: 2024
+  release_date: '2024-07-02'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a0652778227_10.jpg

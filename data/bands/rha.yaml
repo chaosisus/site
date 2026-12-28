@@ -47,6 +47,7 @@ releases:
 - title: s/t ep.
   type: ep
   year: 2009
+  release_date: '2009-02-10'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1121814622_10.jpg
@@ -62,6 +63,7 @@ releases:
 - title: +plus
   type: lp
   year: 2011
+  release_date: '2011-11-25'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1600565478_10.jpg
@@ -91,6 +93,7 @@ releases:
 - title: refugium
   type: ep
   year: 2013
+  release_date: '2013-09-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3239435183_10.jpg
@@ -106,6 +109,7 @@ releases:
 - title: Split
   type: split
   year: 2015
+  release_date: '2015-11-08'
   with:
   - Paan
   - Kratzer
@@ -131,6 +135,7 @@ releases:
 - title: Split
   type: split
   year: 2015
+  release_date: '2015-11-30'
   with:
   - Always Wanted War
   cover:
@@ -150,6 +155,7 @@ releases:
 - title: leben.lassen
   type: lp
   year: 2019
+  release_date: '2019-03-10'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a2696964577_10.jpg

@@ -74,6 +74,7 @@ releases:
 - title: Split
   type: split
   year: 2000
+  release_date: '2000-06-15'
   with:
   - Suicide Nation
   cover:
@@ -109,6 +110,7 @@ releases:
 - title: Usual Suspects
   type: ep
   year: 2002
+  release_date: '2002-06-30'
   with: []
   cover:
     url: https://coverartarchive.org/release/151079ce-d815-409b-9323-e069d00aa9a4/29478551612-1200.jpg
@@ -125,6 +127,7 @@ releases:
 - title: Split
   type: split
   year: 2003
+  release_date: '2003-08-06'
   with:
   - Envy
   - This Machine Kills

@@ -37,6 +37,7 @@ releases:
 - title: demo
   type: ep
   year: 2004
+  release_date: '2004-08-03'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1324950910_10.jpg
@@ -52,6 +53,7 @@ releases:
 - title: Split
   type: ep
   year: 2005
+  release_date: '2005-07-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1135166199_10.jpg
@@ -67,6 +69,7 @@ releases:
 - title: Split
   type: split
   year: 2005
+  release_date: '2005-06-30'
   with:
   - Towers
   cover:
@@ -86,6 +89,7 @@ releases:
 - title: Vox Populi Capax Infiniti
   type: ep
   year: 2005
+  release_date: '2005-04-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1837525961_10.jpg

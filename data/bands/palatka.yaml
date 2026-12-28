@@ -38,6 +38,7 @@ releases:
 - title: Split
   type: split
   year: 1996
+  release_date: '1996-01-01'
   with:
   - The End of the Century Party
   cover:
@@ -75,6 +76,7 @@ releases:
 - title: Split
   type: split
   year: 1997
+  release_date: '1997-07-04'
   with:
   - AssholeParade
   cover:
@@ -95,6 +97,7 @@ releases:
 - title: End of Irony
   type: lp
   year: 1999
+  release_date: '1999-10-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a0005390649_10.jpg

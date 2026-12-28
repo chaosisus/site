@@ -37,6 +37,7 @@ releases:
 - title: demo
   type: ep
   year: 2010
+  release_date: '2010-07-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1423689739_10.jpg
@@ -71,6 +72,7 @@ releases:
 - title: Split
   type: split
   year: 2011
+  release_date: '2011-12-20'
   with:
   - your neighbour the liar
   cover:
@@ -95,6 +97,7 @@ releases:
 - title: Split
   type: split
   year: 2011
+  release_date: '2011-05-10'
   with:
   - deergear
   cover:
@@ -109,6 +112,7 @@ releases:
 - title: Split
   type: split
   year: 2011
+  release_date: '2011-02-10'
   with:
   - verme
   cover:
@@ -167,6 +171,7 @@ releases:
 - title: Split
   type: split
   year: 2013
+  release_date: '2013-01-01'
   with:
   - wits end
   cover:
@@ -186,6 +191,7 @@ releases:
 - title: Human Hands
   type: lp
   year: 2014
+  release_date: '2014-01-28'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3969012348_10.jpg
@@ -267,6 +273,7 @@ releases:
 - title: Morning Sun
   type: lp
   year: 2016
+  release_date: '2016-01-26'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a2982023643_10.jpg
@@ -282,6 +289,7 @@ releases:
 - title: Split
   type: split
   year: 2016
+  release_date: '2016-08-12'
   with:
   - Asthenia
   - Arkless

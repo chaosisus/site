@@ -144,6 +144,22 @@ class VerifyReleases(unittest.TestCase):
                 self.assertIsNone(check_page(self.candidate(), dict(self.album, **changes),
                                              self.band, self.fail))
 
+    def test_preorder_upgrade_holds_conflicting_dates_for_review(self):
+        import yaml
+        from scripts.verify_releases import check_page, render
+        record = check_page(self.candidate(), self.album, self.band, lambda *_: (800, 800))
+        for year, day, reason in [(2025, None, 'release year differs from catalogue'),
+                                  (2026, '2026-12-19', 'release date differs from catalogue')]:
+            with self.subTest(year=year, day=day):
+                self.band = band('a')
+                self.band['releases'].append(dict(title='New', source=self.row['itemUrl'],
+                                                   year=year, release_date=day, listen=None))
+                entry = {}
+                self.assertIsNone(check_page(self.candidate(), self.album, self.band, self.fail, entry=entry))
+                self.assertEqual(entry['review'], reason)
+                with self.assertRaisesRegex(ValueError, 'conflicting release'):
+                    render(yaml.safe_dump(self.band), record)
+
     def test_new_release_and_preorder_upgrade(self):
         import yaml
         from scripts.verify_releases import check_page, render
@@ -158,6 +174,7 @@ class VerifyReleases(unittest.TestCase):
                 result = yaml.safe_load(render(yaml.safe_dump(original), record))
                 self.assertEqual(len(result['releases']), 2)
                 self.assertEqual(result['releases'][0], original['releases'][0])
+                self.assertEqual(result['releases'][1]['release_date'], '2026-12-20')
                 self.assertEqual(result['releases'][1]['listen']['embed']['album'], 1)
                 self.assertIsNone(Catalogue([result]).match(self.row))
 

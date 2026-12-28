@@ -35,6 +35,7 @@ links:
 releases:
 - title: 5songs
   year: 2023
+  release_date: '2023-03-11'
   type: ep
   cover:
     url: https://f4.bcbits.com/img/a2109647453_10.jpg
@@ -52,6 +53,7 @@ releases:
 - title: Split
   type: split
   year: 2025
+  release_date: '2025-04-05'
   with:
   - Retratos de heroína
   cover:
@@ -83,6 +85,7 @@ releases:
     slug: retratos-de-heroina
 - title: 2024/2025
   year: 2026
+  release_date: '2026-09-02'
   type: ep
   cover:
     url: https://f4.bcbits.com/img/a0359790481_10.jpg

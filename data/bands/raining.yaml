@@ -40,6 +40,7 @@ releases:
 - title: demo
   type: ep
   year: 2016
+  release_date: '2016-01-16'
   cover:
     url: https://f4.bcbits.com/img/a1894506747_10.jpg
     width: 1200
@@ -58,6 +59,7 @@ releases:
 - title: demo ii
   type: ep
   year: 2017
+  release_date: '2017-12-07'
   cover:
     url: https://f4.bcbits.com/img/a3799198536_10.jpg
     width: 1200
@@ -76,6 +78,7 @@ releases:
 - title: Split
   type: split
   year: 2019
+  release_date: '2019-05-01'
   with:
   - Apostles of Eris
   cover:

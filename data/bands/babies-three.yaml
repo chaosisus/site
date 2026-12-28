@@ -35,6 +35,7 @@ releases:
 - title: Split
   type: split
   year: 2002
+  release_date: '2002-02-01'
   with:
   - HOUSTON
   cover:
@@ -55,6 +56,7 @@ releases:
 - title: The Solipsist
   type: lp
   year: 2013
+  release_date: '2013-02-02'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3390542754_10.jpg

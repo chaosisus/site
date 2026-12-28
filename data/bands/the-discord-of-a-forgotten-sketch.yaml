@@ -82,6 +82,7 @@ releases:
 - title: don't pay more than 5$
   type: lp
   year: 2011
+  release_date: '2011-05-06'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3618793456_10.jpg
@@ -99,6 +100,7 @@ releases:
 - title: Split
   type: split
   year: 2012
+  release_date: '2012-04-20'
   with:
   - Brain Fever
   cover:
@@ -119,6 +121,7 @@ releases:
 - title: one side
   type: ep
   year: 2013
+  release_date: '2013-11-14'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1711560222_10.jpg
@@ -136,6 +139,7 @@ releases:
 - title: Split
   type: split
   year: 2013
+  release_date: '2013-01-02'
   with:
   - black love
   cover:
@@ -156,6 +160,7 @@ releases:
 - title: self titled
   type: ep
   year: 2015
+  release_date: '2015-04-14'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3704978668_10.jpg
@@ -173,6 +178,7 @@ releases:
 - title: Split
   type: split
   year: 2016
+  release_date: '2016-11-21'
   with:
   - Albatros
   cover:
@@ -193,6 +199,7 @@ releases:
 - title: Split
   type: split
   year: 2020
+  release_date: '2020-04-13'
   with:
   - Kafka
   - Junior Leagues

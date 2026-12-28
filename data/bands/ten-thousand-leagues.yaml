@@ -36,6 +36,7 @@ releases:
 - title: Demo
   type: ep
   year: 2010
+  release_date: '2010-11-19'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1427081432_10.jpg
@@ -51,6 +52,7 @@ releases:
 - title: Split
   type: split
   year: 2011
+  release_date: '2011-08-01'
   with:
   - John Cota
   cover:
@@ -65,6 +67,7 @@ releases:
 - title: 2012 Summer Tour Demo
   type: ep
   year: 2012
+  release_date: '2012-08-21'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a4101410299_10.jpg

@@ -25,6 +25,7 @@ releases:
 - title: Split
   type: split
   year: 2025
+  release_date: '2025-11-25'
   with:
   - Oscuro
   cover:
@@ -44,6 +45,7 @@ releases:
     slug: null
 - title: 4way split
   year: 2026
+  release_date: '2026-12-11'
   type: split
   with:
   - Memorial para uma inexistência
@@ -70,6 +72,7 @@ releases:
 - title: AEC/LBDK Split
   type: split
   year: 2026
+  release_date: '2026-09-09'
   with:
   - La Belleza Del Kaos
   cover:

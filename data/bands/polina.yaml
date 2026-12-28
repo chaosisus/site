@@ -37,6 +37,7 @@ releases:
 - title: demo
   type: ep
   year: 2010
+  release_date: '2010-01-20'
   with: []
   cover:
     url: https://i.ytimg.com/vi/A-uBUQVYOjE/maxresdefault.jpg
@@ -68,6 +69,7 @@ releases:
 - title: Split
   type: split
   year: 2011
+  release_date: '2011-04-01'
   with:
   - Well Wisher
   cover:
@@ -118,6 +120,7 @@ releases:
 - title: Split
   type: split
   year: 2013
+  release_date: '2013-09-11'
   with:
   - Kaddish
   - Bonehouse

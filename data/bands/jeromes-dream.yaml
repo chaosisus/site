@@ -165,6 +165,7 @@ releases:
 - title: Split
   type: split
   year: 2000
+  release_date: '2000-05-01'
   with:
   - Orchid
   cover:
@@ -259,6 +260,7 @@ releases:
 - title: LP
   type: lp
   year: 2019
+  release_date: '2019-07-19'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a3923539487_10.jpg
@@ -276,6 +278,7 @@ releases:
 - title: The Gray In Between
   type: lp
   year: 2023
+  release_date: '2023-05-05'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1303677135_10.jpg

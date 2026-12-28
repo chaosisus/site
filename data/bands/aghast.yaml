@@ -38,6 +38,7 @@ releases:
 - title: Split
   type: split
   year: 2000
+  release_date: '2000-11-01'
   with:
   - TEKKEN
   cover:
@@ -58,6 +59,7 @@ releases:
 - title: Polaroid
   type: lp
   year: 2002
+  release_date: '2002-08-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1231807923_10.jpg
@@ -89,6 +91,7 @@ releases:
 - title: Split
   type: split
   year: 2004
+  release_date: '2004-01-01'
   with:
   - 1000 TRAVELS OF JAWAHARLAL
   cover:
@@ -123,6 +126,7 @@ releases:
 - title: Split
   type: split
   year: 2005
+  release_date: '2005-04-01'
   with:
   - SED NON SATIATA
   cover:
@@ -143,6 +147,7 @@ releases:
 - title: Consumer
   type: lp
   year: 2006
+  release_date: '2006-04-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a0705278145_10.jpg
@@ -160,6 +165,7 @@ releases:
 - title: Split
   type: split
   year: 2010
+  release_date: '2010-01-01'
   with:
   - ABJECT OBJECT
   cover:
@@ -180,6 +186,7 @@ releases:
 - title: Split
   type: split
   year: 2020
+  release_date: '2020-01-01'
   with:
   - TEKKEN
   cover:
@@ -200,6 +207,7 @@ releases:
 - title: rot
   type: split
   year: 2022
+  release_date: '2022-06-29'
   with:
   - akoge
   cover:

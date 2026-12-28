@@ -35,6 +35,7 @@ releases:
 - title: Split
   type: split
   year: 1999
+  release_date: '1999-01-01'
   with:
   - Quatro
   cover:
@@ -109,6 +110,7 @@ releases:
 - title: Our Miracle Point Of Contact
   type: lp
   year: 2000
+  release_date: '2000-01-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1893886478_10.jpg
@@ -126,6 +128,7 @@ releases:
 - title: Split
   type: split
   year: 2000
+  release_date: '2000-01-01'
   with:
   - The Khayembii Communiqué
   cover:

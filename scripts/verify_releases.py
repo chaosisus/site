@@ -66,6 +66,13 @@ def split_partners(album, band):
     return list(partners.values())
 
 
+def date_conflict(old, released):
+    if old.get('year') != released.year:
+        return 'release year differs from catalogue'
+    if old.get('release_date') and str(old['release_date']) != released.isoformat():
+        return 'release date differs from catalogue'
+
+
 def check_page(edition, album, band, media, by_name=None, entry=None):
     current = album['current']
     tracks = album['trackinfo']
@@ -105,9 +112,11 @@ def check_page(edition, album, band, media, by_name=None, entry=None):
     art = int(album['art_id'])
     for old in band.get('releases') or []:
         if old.get('source') == edition['url']:
-            if old.get('listen') or old.get('year') != released.year:
-                if entry is not None and not old.get('listen'):
-                    entry['review'] = 'release year differs from catalogue'
+            if old.get('listen'):
+                return None
+            if reason := date_conflict(old, released):
+                if entry is not None:
+                    entry['review'] = reason
                 return None
             continue
         cover = (old.get('cover') or {}).get('url') or ''
@@ -116,7 +125,7 @@ def check_page(edition, album, band, media, by_name=None, entry=None):
     cover = f'https://f4.bcbits.com/img/a{art:010d}_10.jpg'
     width, height = media(cover, tracks)
     listen = dict(url=edition['url'], platform='bandcamp', embed=dict(type='bandcamp', album=album['id']))
-    return dict(title=current['title'], year=released.year, type=kind, source=edition['url'],
+    return dict(title=current['title'], year=released.year, release_date=released.isoformat(), type=kind, source=edition['url'],
                 cover=dict(url=cover, width=width, height=height), listen=listen, with_links=links, **{'with': partners})
 
 
@@ -145,13 +154,15 @@ def check_media(cover, tracks):
 
 
 def render(original, record):
-    """Preserve existing catalogue values outside the new release or its empty listen field."""
+    """Preserve existing catalogue values outside the new release or the verified fields of a preorder."""
     band = yaml.safe_load(original)
     releases = band['releases']
     for old in releases:
         if old.get('source') == record['source']:
-            if old.get('listen') or key(old['title']) != key(record['title']):
+            if (old.get('listen') or key(old['title']) != key(record['title'])
+                    or date_conflict(old, date.fromisoformat(record['release_date']))):
                 raise ValueError('conflicting release')
+            old['release_date'] = record['release_date']
             old['listen'] = record['listen']
             break
     else:

@@ -36,6 +36,7 @@ releases:
 - title: EP
   type: ep
   year: 1999
+  release_date: '1999-01-01'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a0111398991_10.jpg
@@ -53,6 +54,7 @@ releases:
 - title: Split
   type: split
   year: 1999
+  release_date: '1999-01-01'
   with:
   - d.b.s.
   cover:
@@ -73,6 +75,7 @@ releases:
 - title: Chimera
   type: lp
   year: 2002
+  release_date: '2002-08-02'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1570825724_10.jpg

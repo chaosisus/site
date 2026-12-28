@@ -35,6 +35,7 @@ releases:
 - title: Hello World
   type: ep
   year: 2012
+  release_date: '2012-03-14'
   with: []
   cover:
     url: https://f4.bcbits.com/img/a1562497573_10.jpg
@@ -52,6 +53,7 @@ releases:
 - title: Split
   type: split
   year: 2013
+  release_date: '2013-04-15'
   with:
   - Strangers Now
   cover:
@@ -72,6 +74,7 @@ releases:
 - title: Split
   type: split
   year: 2014
+  release_date: '2014-01-21'
   with:
   - Anodes
   cover:
