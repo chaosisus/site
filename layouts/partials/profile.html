@@ -4,7 +4,7 @@
 {{- $years := partial "years.html" . -}}
 {{- $slug := .Params.slug -}}
 {{- $releases := slice -}}
-{{- range $i, $r := .Params.releases }}{{ if reflect.IsMap $r }}{{ $listen := dict }}{{ with $r.listen }}{{ if and (reflect.IsMap .) .url }}{{ $listen = . }}{{ end }}{{ end }}{{ $releases = $releases | append (dict "i" $i "r" $r "listen" $listen) }}{{ end }}{{ end -}}
+{{- range $i, $r := .Params.releases }}{{ if reflect.IsMap $r }}{{ $listen := dict }}{{ with $r.listen }}{{ if and (reflect.IsMap .) .url }}{{ $listen = . }}{{ end }}{{ end }}{{ $releases = $releases | append (dict "year" ($r.year | default 9999) "i" $i "r" $r "listen" $listen) }}{{ end }}{{ end -}}
 {{- $playable := false -}}
 {{- range $releases }}{{ if and .listen.embed (in (slice "bandcamp" "youtube" "archive") (lower (.listen.platform | default ""))) }}{{ $playable = true }}{{ end }}{{ end -}}
 {{- $place := slice -}}
@@ -117,7 +117,7 @@
       <h2 id="records-h">records <span class="unk">{{ len $releases }}</span></h2>
       {{- if $releases }}
       <ul class="rels">
-        {{- range $releases }}
+        {{- range sort $releases "year" }}
         {{- $r := .r }}{{ $listen := .listen -}}
         {{- $platform := lower ($listen.platform | default "") -}}
         {{- $cover := "" -}}
