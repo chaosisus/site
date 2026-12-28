@@ -463,6 +463,26 @@
     const page = { about, shows, "help-needed": help }[view];
     return page?.dataset.title || indexTitle;
   }
+  async function androidRelease(link) {
+    try {
+      const repo = new URL(link.href).pathname.split("/releases/")[0];
+      const response = await fetch(`https://api.github.com/repos${repo}/releases/latest`, {
+        credentials: "omit", referrerPolicy: "no-referrer"
+      });
+      if (!response.ok) return;
+      const { tag_name: tag, assets } = await response.json();
+      const apks = assets.filter(asset => asset.name.endsWith(".apk"));
+      if (apks.length !== 1) return;
+      const url = new URL(apks[0].browser_download_url);
+      if (url.origin !== "https://github.com" || !url.pathname.startsWith(`${repo}/releases/download/`)) return;
+      link.href = url.href;
+      link.textContent = `Download the APK (${tag})`;
+    } catch {
+      // The latest release page remains available if GitHub's API is unreachable.
+    }
+  }
+  const androidDownload = about?.querySelector("#android-download");
+  let checkedRelease = false;
   function setView(view, push = false) {
     const previous = root.dataset.view;
     if (previous !== view) {
@@ -471,6 +491,10 @@
     }
     search.placeholder = view === "shows" ? "search bands, places, venues" : cataloguePlaceholder;
     root.dataset.view = view;
+    if (view === "about" && androidDownload && !checkedRelease) {
+      checkedRelease = true;
+      androidRelease(androidDownload);
+    }
     if (view === "shows") shows?.dispatchEvent(new Event("show"));
     const page = ["saved", "about", "help-needed", "shows"].includes(view) ? view : "index";
     if (page === "index") indexView = view;
