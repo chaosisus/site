@@ -811,6 +811,9 @@ async def scan(args, http, bandcamp):
             for _, section, _, _, listen in targets]
     observations = await asyncio.gather(*jobs)
     counts, unverified, findings, unknown_links, throttled = Counter(), Counter(), [], [], []
+    history = getattr(args, 'previous_photos', None)
+    previous = set(json.loads(history.read_text())) if history and history.exists() else set()
+    failed_photos = set()
     live_removals = defaultdict(list)
     seen = set()
     for (slug, section, offset, row, listen), result in zip(targets, observations):
@@ -829,6 +832,10 @@ async def scan(args, http, bandcamp):
             unknown_links.append(item)
         if result.state != 'dead':
             continue
+        if section == 'photo':
+            failed_photos.add(ident)
+            if history and ident not in previous:
+                continue
         path, original, band = entries[slug]
         if ident in seen:
             continue
@@ -852,8 +859,11 @@ async def scan(args, http, bandcamp):
                   unverified=dict(unverified.most_common()), unverified_links=unknown_links, findings=findings,
                   throttled=throttled, removals=removals, full_scan=not args.band,
                   catalogue={path.name: hashlib.sha256(original).hexdigest() for path, original, _ in entries.values()})
+    (args.out / 'failed-photos.json').write_text(json.dumps(sorted(failed_photos)))
+    if history:
+        print(f'{len(failed_photos - previous)} photo failures awaiting another scheduled scan.\n')
     (args.out / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
-    print('| Link | Passed | Confirmed failures | Unverified |\n| --- | ---: | ---: | ---: |')
+    print('| Link | Passed | Failed this scan | Unverified |\n| --- | ---: | ---: | ---: |')
     for category, results in report['coverage'].items():
         print(f'| {category} | {results["ok"]} | {results["dead"]} | {results["unknown"]} |')
     replacements = sum(row['replacement'] for row in findings)
@@ -875,6 +885,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--catalogue', type=Path, default=ROOT / 'data/bands')
     parser.add_argument('--out', type=Path, required=True)
+    parser.add_argument('--previous-photos', type=Path, help='require photo failures in the previous scan')
     parser.add_argument('--band', help='check only this band')
     parser.add_argument('--bandcamp-browser', action='store_true', help='load Bandcamp pages in Chromium')
     asyncio.run(run(parser.parse_args()))

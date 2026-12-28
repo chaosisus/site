@@ -293,6 +293,12 @@ class LinkChecks(unittest.TestCase):
             with (patch.object(checker.asyncio, 'sleep', return_value=None),
                   patch.dict(checker.os.environ, {'YOUTUBE_API_KEY': ''}),
                   contextlib.redirect_stdout(io.StringIO())):
+                args.previous_photos = out / 'failed-photos.json'
+                asyncio.run(checker.scan(args, Http(), Bandcamp()))
+                first = json.loads((out / 'report.json').read_text())
+                self.assertEqual([row['section'] for row in first['findings']], ['releases'])
+                self.assertEqual(json.loads(args.previous_photos.read_text()),
+                                 [checker.target_id('test', 'photo', {}, current)])
                 asyncio.run(checker.scan(args, Http(), Bandcamp()))
             report = json.loads((out / 'report.json').read_text())
             self.assertEqual(len(report['findings']), 2)
