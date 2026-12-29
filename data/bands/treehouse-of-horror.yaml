@@ -1,0 +1,155 @@
+name: Treehouse of Horror
+slug: treehouse-of-horror
+aka:
+- Treehouse Of Horror
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Canada
+country_code: CA
+city: Toronto
+region: null
+geo: null
+formed: 2021
+formed_basis: source
+ended: 2026
+status: inactive
+status_basis: source
+periods: null
+description: Treehouse of Horror was a three-piece screamo band from Toronto, Ontario, with a melodic emo sound.
+description_source:
+  label: Bandcamp
+  url: https://treehouseofhorrormp3.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0034479918_10.jpg
+  width: 480
+  height: 360
+  page: https://treehouseofhorrormp3.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://treehouseofhorrormp3.bandcamp.com
+releases:
+- title: Songs We Wrote
+  type: ep
+  year: 2022
+  release_date: '2022-10-01'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0417942518_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://treehouseofhorrormp3.bandcamp.com/album/songs-we-wrote
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4062804467
+  source: https://treehouseofhorrormp3.bandcamp.com/album/songs-we-wrote
+- title: 'Dogs With Hobbies: Bootleg #1'
+  type: split
+  year: 2023
+  with:
+  - Piper Maru
+  - Spirit Desire
+  cover:
+    url: https://i.discogs.com/vdRadZgQocX2A4eTUYPb3_g_77SeWgu46SMyKdQPmrQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDk1/NTA0LTE2NzYzNjcz/MDgtNzYzOS5wbmc.jpeg
+    width: 600
+    height: 600
+  listen: null
+  source: https://www.discogs.com/release/26095504
+  with_links:
+  - name: Piper Maru
+    slug: null
+  - name: Spirit Desire
+    slug: null
+- title: drugs marijuana government ov canada
+  type: split
+  year: 2023
+  release_date: '2023-10-27'
+  with:
+  - boxcutter
+  cover:
+    url: https://f4.bcbits.com/img/a1131748294_10.jpg
+    width: 1200
+    height: 1200
+  listen: null
+  source: https://boxxy.bandcamp.com/album/drugs-marijuana-government-ov-canada
+  with_links:
+  - name: boxcutter
+    slug: boxcutter
+- title: What Good Does Getting Angry Do?
+  type: split
+  year: 2023
+  with:
+  - Please Don't Crash
+  - boxcutter
+  cover:
+    url: https://f4.bcbits.com/img/a0466472839_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://treehouseofhorrormp3.bandcamp.com/album/what-good-does-getting-angry-do
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3077789234
+  source: https://treehouseofhorrormp3.bandcamp.com/album/what-good-does-getting-angry-do
+  with_links:
+  - name: Please Don't Crash
+    slug: null
+  - name: boxcutter
+    slug: boxcutter
+- title: because our days are numbered...
+  type: ep
+  year: 2024
+  release_date: '2024-07-14'
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3048638532_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://treehouseofhorrormp3.bandcamp.com/album/because-our-days-are-numbered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3553712196
+  source: https://treehouseofhorrormp3.bandcamp.com/album/because-our-days-are-numbered
+live: []
+members:
+- name: Alex Decimelli
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ryan Ulc
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Marco Sist
+  id: null
+  status: current
+  roles:
+  - backing vocals
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4294cef5-10d2-4103-a308-53028f813bde
+- label: Discogs
+  url: https://www.discogs.com/artist/12341734-Treehouse-of-Horror
+- label: Bandcamp
+  url: https://treehouseofhorrormp3.bandcamp.com
