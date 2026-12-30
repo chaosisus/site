@@ -109,12 +109,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://dianacrawls.bandcamp.com/album/split-w-botfly
+    url: https://freshoutbreak.bandcamp.com/album/dianacrawls-botfly
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 677980651
-      track: 896013650
+      album: 2033146914
+      track: 833318131
   source: https://dianacrawls.bandcamp.com/album/split-w-botfly
   with_links:
   - name: Botfly

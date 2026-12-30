@@ -58,11 +58,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://telfyrcalgary.bandcamp.com/album/tel-fyr-todos-caer-n-split-lp
+    url: https://pintsizedcollectiverecords.bandcamp.com/album/tel-fyr-todos-caer-n
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3152232065
+      album: 3891987469
+      track: 3220909210
   source: https://pintsizedcollectiverecords.bandcamp.com/album/tel-fyr-todos-caer-n
   with_links:
   - name: Todos Caerán

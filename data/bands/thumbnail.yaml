@@ -112,8 +112,7 @@ releases:
 - title: That Static
   type: lp
   year: 2001
-  with:
-  - That Static
+  with: []
   cover:
     url: https://i.ytimg.com/vi/QQsKdReD6qw/sddefault.jpg
     width: 640
@@ -150,6 +149,7 @@ releases:
     - title: Soundproof
       start: 3456
   source: https://www.youtube.com/watch?v=QQsKdReD6qw
+  with_links: []
 - title: Red! Dead!
   type: lp
   year: 2024

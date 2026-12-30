@@ -89,12 +89,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://capacitiesnj.bandcamp.com/album/capacities-coma-regalia-split
+    url: https://middlemanrecords.bandcamp.com/album/capacities-coma-regalia-split-7
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3969323749
-      track: 528467623
+      album: 1141797615
+      track: 222944381
   source: https://musicbrainz.org/release-group/b8398dd9-14c6-4bdf-90ac-f46a34cee64a
   with_links:
   - name: Capacities
@@ -185,19 +185,17 @@ releases:
   - Locktender
   - Oaken
   - Wounded Knee
-  - Middle-Man Records
-  - Coma Regalia as Gorgon Sans Seer
   cover:
     url: https://f4.bcbits.com/img/a3281854086_10.jpg
     width: 1200
     height: 1200
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/locktender-coma-regalia-oaken-wounded-knee-split-12
+    url: https://locktender.bandcamp.com/album/4-way-split-w-coma-regalia-oaken-wounded-knee
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2884414337
-      track: 2294107302
+      album: 1546936519
+      track: 851005355
   source: https://musicbrainz.org/release-group/eeb15dc5-f2ca-438b-bb1d-af7df973ca53
   with_links:
   - name: Locktender
@@ -206,10 +204,6 @@ releases:
     slug: null
   - name: Wounded Knee
     slug: wounded-knee
-  - name: Middle-Man Records
-    slug: null
-  - name: Coma Regalia as Gorgon Sans Seer
-    slug: null
 - title: Split
   type: split
   year: 2012
@@ -285,11 +279,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-gas-up-yr-hearse-split-7
+    url: https://sadexratrecords.bandcamp.com/album/split-7-6
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3497716584
+      album: 3326058251
+      track: 1422050575
   source: https://middlemanrecords.bandcamp.com/album/coma-regalia-gas-up-yr-hearse-split-7
   with_links:
   - name: Gas Up Yr Hearse!
@@ -544,11 +539,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://middlemanrecords.bandcamp.com/album/det-r-d-rf-r-vi-bygger-st-der-coma-regalia-split-7
+    url: https://samegreyrecords.bandcamp.com/album/split-7-coma-regalia-det-r-d-rf-r-vi-bygger-st-der
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1259794191
+      album: 2054508252
+      track: 3814944436
   source: https://musicbrainz.org/release-group/768468fb-0e73-4d9b-83e5-7b7cc044b6f8
   with_links:
   - name: Det är därför vi bygger städer
@@ -631,12 +627,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
+    url: https://middlemanrecords.bandcamp.com/album/what-of-us-coma-regalia-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 837322586
-      track: 3862431598
+      album: 555585167
+      track: 2284090327
   source: https://www.discogs.com/master/1042360-What-Of-Us-Coma-Regalia-What-Of-Us-Coma-Regalia
   with_links:
   - name: What Of Us
@@ -699,11 +695,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://adornorecords.bandcamp.com/album/split-2
+    url: https://dreiaffen.bandcamp.com/album/drei-affen-coma-regalia-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2713081839
+      album: 2922414247
+      track: 1135365104
   source: https://adornorecords.bandcamp.com/album/split-2
   with_links:
   - name: Drei Affen
@@ -876,21 +873,21 @@ releases:
       type: youtube
       video: PNQWaW05CR0
     tracks:
-    - title: 소나기 - 070587 (blue ticket)
+    - title: Sonagi - 070587 (blue ticket)
       start: 0
-    - title: 소나기 - endless waltz
+    - title: Sonagi - endless waltz
       start: 174
-    - title: obroa-skai - opportunistic activism
+    - title: Obroa-skai - opportunistic activism
       start: 420
-    - title: obroa-skai - diminution of environmental policy
+    - title: Obroa-skai - diminution of environmental policy
       start: 552
-    - title: indisposed - support
+    - title: Indisposed - support
       start: 663
-    - title: coma regalia - reach
+    - title: Coma Regalia - reach
       start: 998
-    - title: coma regalia - pause
+    - title: Coma Regalia - pause
       start: 1166
-    - title: coma regalia - break
+    - title: Coma Regalia - break
       start: 1205
   source: https://musicbrainz.org/release-group/e732d947-6888-452b-af59-f04cc203d78e
   with_links:

@@ -64,12 +64,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://marais.bandcamp.com/album/split-12-with-auszenseiter
+    url: https://icorruptrecords.bandcamp.com/album/marais-auszenseiter
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 196804778
-      track: 436335970
+      album: 3351601221
+      track: 281446829
   source: https://marais.bandcamp.com/album/split-12-with-auszenseiter
   with_links:
   - name: Auszenseiter

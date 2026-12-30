@@ -279,10 +279,34 @@ releases:
   source: https://www.youtube.com/watch?v=u70bZIK0Vn0
 - title: Split
   type: split
-  year: 2007
+  year: 2005
+  with_links:
+  - name: IMMORTALITY
+    slug: null
+  listen:
+    url: https://www.youtube.com/watch?v=JL9O8Er_q0o
+    platform: youtube
+    embed:
+      type: youtube
+      video: JL9O8Er_q0o
+  source: https://diskunion.net/artist/27430
   with:
   - IMMORTALITY
+- title: Split
+  type: split
+  year: 2006
+  with_links:
+  - name: Crowpath
+    slug: null
+  listen: null
+  source: https://combatrock.pl/pl/p/Swarrrm-Crowpath-%E2%80%8E-Split-7/8645
+  with:
   - Crowpath
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - MUGA
   cover:
     url: https://i.ytimg.com/vi/CEqIik0yVxU/maxresdefault.jpg
     width: 1280
@@ -310,11 +334,9 @@ releases:
       start: 1338
     - title: MUGA - "因縁生起" [Cause and Consequence]
       start: 1636
-  source: https://www.youtube.com/watch?v=JL9O8Er_q0o
+  source: https://www.spirit-of-metal.com/en/album/Swarrrm_-_Muga/119597
   with_links:
-  - name: IMMORTALITY
-    slug: null
-  - name: Crowpath
+  - name: MUGA
     slug: null
 - title: Split
   type: split

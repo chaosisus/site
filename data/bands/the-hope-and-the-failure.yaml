@@ -59,11 +59,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://heavyweatherband.bandcamp.com/album/split-7-w-the-hope-and-the-failure
+    url: https://lifeisafunnything.bandcamp.com/album/split-6
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 19501759
+      album: 596350502
+      track: 248981244
   source: https://heavyweatherband.bandcamp.com/album/split-7-w-the-hope-and-the-failure
   with_links:
   - name: Heavy Weather

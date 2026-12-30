@@ -45,12 +45,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
+    url: https://middlemanrecords.bandcamp.com/album/what-of-us-coma-regalia-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 837322586
-      track: 3862431598
+      album: 555585167
+      track: 2284090327
   source: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
   with_links:
   - name: Coma Regalia

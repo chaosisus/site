@@ -58,12 +58,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://anodes.bandcamp.com/album/split-w-laika
+    url: https://ankou.bandcamp.com/album/split-12-w-anodes
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 32458303
-      track: 439131549
+      album: 3131629864
+      track: 591191986
   source: https://anodes.bandcamp.com/album/split-w-laika
   with_links:
   - name: Anodes

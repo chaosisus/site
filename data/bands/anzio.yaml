@@ -45,12 +45,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://anzio.bandcamp.com/album/anzio-wanderer-split-2015
+    url: https://lonelyboyrecords.bandcamp.com/album/split-2015
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 165664871
-      track: 3004986077
+      album: 1359079935
+      track: 1551553860
   source: https://anzio.bandcamp.com/album/anzio-wanderer-split-2015
   with_links:
   - name: Wanderer

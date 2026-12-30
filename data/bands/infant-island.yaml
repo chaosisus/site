@@ -50,21 +50,7 @@ releases:
     url: https://coverartarchive.org/release/aac19f0e-7251-49d1-a781-6657dace7e6d/44353916277-1200.jpg
     width: 1200
     height: 1200
-  listen:
-    url: https://www.youtube.com/watch?v=FUrZ_grk69E
-    platform: youtube
-    embed:
-      type: youtube
-      video: FUrZ_grk69E
-    tracks:
-    - title: Infant Island - Diminish
-      start: 0
-    - title: Infant Island - Fall Into Their Hell (demo)
-      start: 111
-    - title: smallhands - Coby's Piano (demo)
-      start: 381
-    - title: smallhands - Plastic Sheets (demo)
-      start: 765
+  listen: null
   source: https://www.discogs.com/release/9956410-Infant-Island-Maidenhair-Split
   with_links:
   - name: Maidenhair

@@ -53,9 +53,10 @@ releases:
   - name: Jet Pilot
     slug: null
 - title: Summer 2007
-  type: lp
+  type: split
   year: 2007
-  with: []
+  with:
+  - What Price, Wonderland
   cover:
     url: https://i.discogs.com/EQhuo-yLkOUKfX0XJGz6tquHb-aWwvhW9KQMKgOzxZk/rs:fit/g:sm/q:90/h:600/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MTk4/MzAtMTY4MzQ1OTYz/MS05MjM4LmpwZWc.jpeg
     width: 575
@@ -82,6 +83,9 @@ releases:
     - title: What Price, Wonderland? - Being Static
       start: 1331
   source: https://www.discogs.com/release/6419830-SynError-N-What-Price-Wonderland-Summer-2007-
+  with_links:
+  - name: What Price, Wonderland
+    slug: what-price-wonderland
 - title: Split
   type: split
   year: 2008

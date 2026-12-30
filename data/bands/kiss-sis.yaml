@@ -84,11 +84,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://kissxsis.bandcamp.com/album/taches-noire-de-la-sclerotica-kiss-sis-split
+    url: https://sleepingcatsrec.bandcamp.com/album/taches-noire-de-la-sclerotica-kiss-sis
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2989508922
+      album: 386024444
+      track: 2431240454
   source: https://kissxsis.bandcamp.com/album/taches-noire-de-la-sclerotica-kiss-sis-split
   with_links:
   - name: taches noire de la sclerotica

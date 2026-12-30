@@ -144,10 +144,11 @@ releases:
       start: 797
   source: https://www.youtube.com/watch?v=d2uXT0xBcZE
 - title: Throw Imagination Into The Confusion
-  type: ep
+  type: split
   year: 2000
   release_date: '2000-02-10'
-  with: []
+  with:
+  - Speak For Myself
   cover:
     url: https://i.discogs.com/oIR68yeK6LduTfCmYv-tQk2E-ZdJD38RhrdQgWr_iVk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODY4/MzktMTMzMjMwNjI5/NC5qcGVn.jpeg
     width: 600
@@ -168,6 +169,9 @@ releases:
     - title: Speak For Myself - Farside of U
       start: 530
   source: https://www.discogs.com/release/3486839-Dove-12-plus-Speak-For-Myself-Throw-Imagination-Into-The-Confusion
+  with_links:
+  - name: Speak For Myself
+    slug: null
 live: []
 members:
 - name: Dairoku Seki

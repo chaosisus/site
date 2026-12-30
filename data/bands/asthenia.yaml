@@ -61,11 +61,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://astheniatokyo.bandcamp.com/album/my-heart-in-your-hand-split-10-with-human-hands-nebraska-manku-kapak-duct-hearts
+    url: https://caleiah.bandcamp.com/album/my-heart-in-your-hand
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1205518795
+      album: 2071863010
+      track: 1548093578
   source: https://astheniatokyo.bandcamp.com/album/my-heart-in-your-hand-split-10-with-human-hands-nebraska-manku-kapak-duct-hearts
   with_links:
   - name: Human Hands

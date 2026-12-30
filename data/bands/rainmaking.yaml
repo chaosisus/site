@@ -64,11 +64,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://senza-sordino.bandcamp.com/album/senza-rainmaking-2026
+    url: https://zegemabeachrecords.bandcamp.com/album/split-27
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 6468069
+      album: 1464715397
+      track: 2632801217
   source: https://senza-sordino.bandcamp.com/album/senza-rainmaking-2026
   with_links:
   - name: Senza

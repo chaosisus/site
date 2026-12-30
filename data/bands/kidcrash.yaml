@@ -209,19 +209,21 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://www.youtube.com/watch_videos?video_ids=wriFyF5Cuck,Cj7ltI4ab_o
+    url: https://www.youtube.com/watch?v=Cj7ltI4ab_o
     platform: youtube
     embed:
       type: youtube
-      video: wriFyF5Cuck
-      videos:
-      - wriFyF5Cuck
-      - Cj7ltI4ab_o
+      video: Cj7ltI4ab_o
     tracks:
+    - title: The Kidcrash - Huge Ass Beers To Go
+      start: 0
+      side: A
+    - title: L'Antietam - Gnarthur Gnarr
+      start: 268
+      side: B
     - title: L'Antietam - Gnarfield Gnarbuckle
-      seconds: 121
-    - title: The Kidcrash / L'Antietam - Heavy Nugs And Heady Chugs 7" 2008
-      seconds: 562
+      start: 420
+      side: B
   source: https://musicbrainz.org/release-group/755bc02e-3984-4f78-8381-fb438b164042
   with_links:
   - name: L'Antietam

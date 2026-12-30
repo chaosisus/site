@@ -104,12 +104,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://senza-sordino.bandcamp.com/album/senza-antiphony-2017
+    url: https://antiphonymusic.bandcamp.com/album/antiphony-senza-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 656359686
-      track: 648250187
+      album: 999849420
+      track: 2764000706
   source: https://senza-sordino.bandcamp.com/album/senza-antiphony-2017
   with_links:
   - name: Antiphony
@@ -161,12 +161,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://senza-sordino.bandcamp.com/album/senza-rainmaking-2026
+    url: https://zegemabeachrecords.bandcamp.com/album/split-27
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 6468069
-      track: 2577582962
+      album: 1464715397
+      track: 2632801217
   source: https://senza-sordino.bandcamp.com/album/senza-rainmaking-2026
   with_links:
   - name: Rainmaking

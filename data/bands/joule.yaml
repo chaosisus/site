@@ -94,11 +94,10 @@ releases:
     - title: Furnace
       start: 1228
   source: https://www.youtube.com/watch?v=8zwbSQshO7Y
-- title: It Is Always A Pleasure If Always Means Never
+- title: It Is Always a Pleasure If Always Means Never
   type: ep
   year: 2003
-  with:
-  - 2 Unreleased Tracks
+  with: []
   cover:
     url: https://i.ytimg.com/vi/QxChXPcGWn4/maxresdefault.jpg
     width: 1280
@@ -110,21 +109,22 @@ releases:
       type: youtube
       video: QxChXPcGWn4
     tracks:
-    - title: '[2003] It Is Always a Pleasure If Always Means Never – E.S.B'
+    - title: E.S.B
       start: 0
-    - title: '[2003] It Is Always a Pleasure If Always Means Never – Promise'
+    - title: Promise
       start: 274
-    - title: '[2003] It Is Always a Pleasure If Always Means Never – Divinci’s Last Argument'
+    - title: Divinci’s Last Argument
       start: 616
-    - title: '[2003] It Is Always a Pleasure If Always Means Never – Part II'
+    - title: Part II
       start: 717
-    - title: '[2003] It Is Always a Pleasure If Always Means Never – Destroyer'
+    - title: Destroyer
       start: 1128
-    - title: Unreleased – Chevy Nova
+    - title: Chevy Nova
       start: 1274
-    - title: Unreleased – H.O.T.T
+    - title: H.O.T.T
       start: 1698
   source: https://www.youtube.com/watch?v=QxChXPcGWn4
+  with_links: []
 live: []
 members:
 - name: Devin Van Buuren

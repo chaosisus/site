@@ -136,12 +136,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://letterbombs.bandcamp.com/album/split-with-empat-a
+    url: https://khyarecords.bandcamp.com/album/split-4
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 2014403791
-      track: 167816547
+      album: 590134354
+      track: 2567742174
   source: https://letterbombs.bandcamp.com/album/split-with-empat-a
   with_links:
   - name: Empatía
@@ -414,12 +414,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://letterbombs.bandcamp.com/album/split-with-tunkio
+    url: https://slowdownrecords.bandcamp.com/album/letterbombs-tunkio-split-sdr-65
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3098623377
-      track: 1321753835
+      album: 1180001476
+      track: 1085173875
   source: https://letterbombs.bandcamp.com/album/split-with-tunkio
   with_links:
   - name: Tunkio

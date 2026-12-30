@@ -150,11 +150,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://eaglehaslanded.bandcamp.com/album/split-7-with-les-2-minutes-de-la-haine
+    url: https://shiveryproductions.bandcamp.com/album/les-2-minutes-de-la-haine-eaglehaslanded-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 745714958
+      album: 619572878
+      track: 477337602
   source: https://eaglehaslanded.bandcamp.com/album/split-7-with-les-2-minutes-de-la-haine
   with_links:
   - name: Les 2 minutes de la haine
@@ -200,11 +201,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://eaglehaslanded.bandcamp.com/album/split-12-with-left-to-starve
+    url: https://hardcoreforthelosers.bandcamp.com/album/hc4l017-left-to-starve-eaglehaslanded-split-ep-12-2017
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1318592857
+      album: 3880145621
+      track: 501034787
   source: https://eaglehaslanded.bandcamp.com/album/split-12-with-left-to-starve
   with_links:
   - name: Left to Starve

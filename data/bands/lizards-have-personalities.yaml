@@ -128,11 +128,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://lizardshavepersonalities.bandcamp.com/album/lizards-have-personalities-adaje-split
+    url: https://sigd.bandcamp.com/album/adaje-lizards-have-personalities-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 467000400
+      album: 3568456918
+      track: 695085042
   source: https://lizardshavepersonalities.bandcamp.com/album/lizards-have-personalities-adaje-split
   with_links:
   - name: Adaje

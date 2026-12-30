@@ -31,8 +31,7 @@ releases:
   type: ep
   year: 2006
   release_date: '2006-01-01'
-  with:
-  - Ninja
+  with: []
   cover:
     url: https://i.discogs.com/nJeEbnyTzUqGPctqmhbPZLN1OIvSNhhHG4WOvFxz14U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMTEz/MzAtMTQ0MzM1MTk4/NS03Nzg2LmpwZWc.jpeg
     width: 600
@@ -55,6 +54,7 @@ releases:
     - title: Heartache
       start: 714
   source: https://www.discogs.com/release/7211330-Hej-Ninja-Ninja-Vs-Ninja
+  with_links: []
 live: []
 members: []
 connected: []

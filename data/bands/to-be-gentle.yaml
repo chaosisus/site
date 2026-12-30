@@ -179,12 +179,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://sowithout.bandcamp.com/album/septemberthirteenthtwentytwenty
+    url: https://tobegentle.bandcamp.com/album/septemberthirteenthtwentytwenty
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3083133553
-      track: 2435304555
+      album: 701731084
+      track: 57179843
   source: https://sowithout.bandcamp.com/album/septemberthirteenthtwentytwenty
   with_links:
   - name: sowithout.
@@ -202,12 +202,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://tobegentle.bandcamp.com/album/split-with-armywives-alas-mirin-bide
+    url: https://zegemabeachrecords.bandcamp.com/album/2021-4-way-split
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 287917520
-      track: 3288439608
+      album: 1874784352
+      track: 1930070099
   source: https://tobegentle.bandcamp.com/album/split-with-armywives-alas-mirin-bide
   with_links:
   - name: armywives
@@ -591,12 +591,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://faceturntx.bandcamp.com/album/worlds-collide
+    url: https://thecivilwarinfrance.bandcamp.com/album/worlds-collide
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1222349122
-      track: 794368218
+      album: 2577345070
+      track: 2220425781
   source: https://faceturntx.bandcamp.com/album/worlds-collide
   with_links:
   - name: The Civil War in France

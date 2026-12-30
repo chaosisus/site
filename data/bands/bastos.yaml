@@ -77,11 +77,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://bastosmove.bandcamp.com/album/split-7-w-chavir
+    url: https://smartandconfused.bandcamp.com/album/split-bastos-chavir-sac002
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1236120494
+      album: 1045857942
+      track: 1866360579
   source: https://bastosmove.bandcamp.com/album/split-7-w-chavir
   with_links:
   - name: Chaviré

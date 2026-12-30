@@ -96,11 +96,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://heartonmysleeve.bandcamp.com/album/split-with-cavalcades-coma-regalia
+    url: https://middlemanrecords.bandcamp.com/album/cavalcades-coma-regalia-heart-on-my-sleeve-split-10
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1266422389
+      album: 2820245504
+      track: 2345932240
   source: https://heartonmysleeve.bandcamp.com/album/split-with-cavalcades-coma-regalia
   with_links:
   - name: Cavalcades

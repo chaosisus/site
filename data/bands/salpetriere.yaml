@@ -34,9 +34,7 @@ releases:
   type: ep
   year: 2008
   release_date: '2008-05-04'
-  with:
-  - L'être
-  - Le Néant
+  with: []
   cover:
     url: https://i.ytimg.com/vi/6r1Cnv4UEII/maxresdefault.jpg
     width: 1280
@@ -64,6 +62,7 @@ releases:
       start: 495
       side: B
   source: https://www.youtube.com/watch?v=6r1Cnv4UEII
+  with_links: []
 live: []
 members:
 - name: Alex Lubomudrov

@@ -33,9 +33,7 @@ releases:
 - title: Reach / Conceit
   type: ep
   year: 1999
-  with:
-  - Reach
-  - Conceit
+  with: []
   cover:
     url: https://i.ytimg.com/vi/FhHS1TGOwkI/maxresdefault.jpg
     width: 1280
@@ -52,6 +50,7 @@ releases:
     - title: Conceit
       start: 319
   source: https://www.youtube.com/watch?v=FhHS1TGOwkI
+  with_links: []
 - title: 5 songs
   type: ep
   year: 2000

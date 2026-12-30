@@ -122,12 +122,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://anodes.bandcamp.com/album/blacklights-6-way-split
+    url: https://theghostisclearrecords.bandcamp.com/album/blacklights-6-way-split-12
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 1653143423
-      track: 1827823677
+      album: 220523160
+      track: 1853176166
   source: https://anodes.bandcamp.com/album/blacklights-6-way-split
   with_links:
   - name: Canyons
@@ -151,12 +151,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://anodes.bandcamp.com/album/split-w-laika
+    url: https://ankou.bandcamp.com/album/split-12-w-anodes
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 32458303
-      track: 439131549
+      album: 3131629864
+      track: 591191986
   source: https://anodes.bandcamp.com/album/split-w-laika
   with_links:
   - name: Laika

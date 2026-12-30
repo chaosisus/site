@@ -82,12 +82,12 @@ releases:
     width: 1200
     height: 1200
   listen:
-    url: https://enta.bandcamp.com/album/anodes-split-2
+    url: https://anodes.bandcamp.com/album/split-w-enta
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 278612528
-      track: 4184268071
+      album: 426544341
+      track: 243685169
   source: https://enta.bandcamp.com/album/anodes-split-2
   with_links:
   - name: Anodes

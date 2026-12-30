@@ -75,11 +75,12 @@ releases:
     width: 600
     height: 600
   listen:
-    url: https://nosotroslamiseria.bandcamp.com/album/split-ep
+    url: https://twintusks.bandcamp.com/album/split-ep
     platform: bandcamp
     embed:
       type: bandcamp
-      album: 3297216444
+      album: 2314540263
+      track: 1525785404
   source: https://nosotroslamiseria.bandcamp.com/album/split-ep
   with_links:
   - name: Twin Tusks
