@@ -83,7 +83,25 @@ releases:
       type: bandcamp
       album: 4255249131
   source: https://dogknightsproductions.bandcamp.com/album/dk081-foxes-organic-vessels-lp
-live: []
+live:
+- title: FOXES Live at HQ Leederville 07.07.2013
+  url: https://www.youtube.com/watch?v=N7ilOYNo0yA
+  channel: Foxes Foxes
+  year: 2013
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: N7ilOYNo0yA
+- title: FOXES live at Amplifier Bar 17.05.2013
+  url: https://www.youtube.com/watch?v=jIjVmxueu3M
+  channel: Foxes Foxes
+  year: 2013
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: jIjVmxueu3M
 members: []
 connected: []
 sources: []

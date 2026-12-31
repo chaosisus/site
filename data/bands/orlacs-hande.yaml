@@ -48,7 +48,16 @@ releases:
       album: 2386051969
   source: https://tenzenmen.bandcamp.com/album/orlacs-h-nde
   with_links: []
-live: []
+live:
+- title: orlacs hande
+  url: https://www.youtube.com/watch?v=u8xaCWc5DIA
+  channel: dillacap
+  year: null
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: u8xaCWc5DIA
 members: []
 connected: []
 sources:

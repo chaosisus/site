@@ -47,7 +47,25 @@ releases:
       type: bandcamp
       album: 2690321962
   source: https://goblinviolence.bandcamp.com/album/a-bullet-waits-for-you
-live: []
+live:
+- title: GOBLINVIOLENCE IN THE DUNGEON - LAST SHOW BEFORE HIATUS 18/7/26
+  url: https://www.youtube.com/watch?v=B0tMR8eMXfc
+  channel: Fallonyourself
+  year: 2026
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: B0tMR8eMXfc
+- title: goblinviolence @ waywads ballroom 7/8/25
+  url: https://www.youtube.com/watch?v=71bt1IuZsA4
+  channel: bski productions
+  year: 2025
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: 71bt1IuZsA4
 members:
 - name: Bill
   id: null

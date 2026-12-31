@@ -53,7 +53,16 @@ releases:
       track: 3394957647
   source: https://descensionrecords.bandcamp.com/album/all-thats-left-of-you
   with_links: []
-live: []
+live:
+- title: All That's Left Of You @ the Cowper St House
+  url: https://www.youtube.com/watch?v=-_OdM9aalkc
+  channel: Bambell
+  year: null
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: -_OdM9aalkc
 members:
 - name: Val
   id: null

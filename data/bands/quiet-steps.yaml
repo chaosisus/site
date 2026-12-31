@@ -133,7 +133,16 @@ releases:
       seconds: 380
   source: https://www.discogs.com/master/1152081-Quiet-Steps-Dying-Livers-Secular
   with_links: []
-live: []
+live:
+- title: QUIET STEPS
+  url: https://www.youtube.com/watch?v=QO4RPJdsPr8
+  channel: eternalsoundcheckk
+  year: null
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: QO4RPJdsPr8
 members:
 - name: Joshua Strange
   id: discogs:3640184

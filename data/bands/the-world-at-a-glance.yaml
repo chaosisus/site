@@ -189,7 +189,25 @@ releases:
       type: bandcamp
       album: 3121111348
   source: https://worldataglance.bandcamp.com/album/the-longest-shadow-can-only-recede
-live: []
+live:
+- title: the world at a glance @ the chippo 12/10/24
+  url: https://www.youtube.com/watch?v=973wWF4A31o
+  channel: bski productions
+  year: 2024
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: 973wWF4A31o
+- title: The World At A Glance - Full Set - Blue Tile Lounge, Fitzroy
+  url: https://www.youtube.com/watch?v=ewSht__fHfU
+  channel: Red Panda Records
+  year: null
+  kind: full_set
+  seconds: null
+  embed:
+    type: youtube
+    video: ewSht__fHfU
 members:
 - name: Scott McLatchie
   id: discogs:2890644

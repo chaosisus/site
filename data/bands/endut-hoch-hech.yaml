@@ -47,7 +47,16 @@ releases:
     source: editor
   source: https://www.discogs.com/release/8589348-Endut-Hoch-Hech-Spring-Demo
   with_links: []
-live: []
+live:
+- title: endut hoch hech! @ empty rooms
+  url: https://www.youtube.com/watch?v=G6ZmMgncquA
+  channel: Endut Skramz
+  year: null
+  kind: null
+  seconds: null
+  embed:
+    type: youtube
+    video: G6ZmMgncquA
 members:
 - name: Khoa Anh Phạm
   id: discogs:7264751
