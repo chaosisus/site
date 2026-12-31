@@ -42,6 +42,74 @@ class CheckShows(unittest.TestCase):
     def act(self, artist, name):
         return {"sameAs": gigs.SONGKICK + "/artists/" + artist + "?x=1", "name": name}
 
+    def test_australian_archive_matches_billing_and_resolves_unambiguous_venue(self):
+        events = (
+            'Headliner,Supports,City,Venue,Date,info link\n'
+            'Example Band Tribute,"Support Act, Example Band",,The Tote,08/01/2027,https://example.com/1\n'
+            'Example Band,,Sydney,Secret location,09/01/2027,https://example.com/2\n'
+            'Example Band,,,Shared Venue,09/01/2027,https://example.com/3\n'
+            'Example Band,,Melbourne,The Tote,08/01/2037,https://example.com/4\n'
+            'Example Band Tribute,,Melbourne,The Tote,09/01/2027,https://example.com/5\n'
+            'Silk,,Melbourne,The Tote,09/01/2027,https://example.com/6\n'
+            'Example Band,,Melbourne,Boroondara Scout Hall,10/01/2027,https://example.com/7\n'
+        ).encode()
+        venues = b'name,location_city\nThe Tote,melbourne\nShared Venue,sydney\nShared Venue,perth\n'
+        shows = [dict(date="2027-01-10", city="Camberwell", country="Australia",
+                      venue="Boroondara District Scouts Hall", bands=["example"], src=[])]
+        with patch.object(gigs, "regional_feed", side_effect=[events, venues, events, venues]):
+            for _ in range(2):
+                gigs.australian_archive(shows, self.names, {"example", "support"}, self.today)
+        self.assertEqual([(s["city"], s["venue"], s["bands"]) for s in shows],
+                         [("Camberwell", "Boroondara District Scouts Hall", ["example"]),
+                          ("Melbourne", "The Tote", ["example", "support"]), ("Sydney", "TBA", ["example"])])
+        self.assertEqual(len(shows[0]["src"]), 1)
+
+    def test_australian_venue_calendar_uses_local_date_and_exact_lineup(self):
+        html = """
+        <div class="event" itemscope>
+          <h3 class="tsEventNameHeader"><a href="/Default.aspx?Event=123">Example Band w/ Support Act</a></h3>
+          <span class="tsEventDate" content="2027-01-07T17:00:00Z">08 January 2027</span>
+          <div class="tsVenue"><span itemprop="name">The Tote - Front Bar</span></div>
+        </div>
+        <div class="event" itemscope>
+          <h3 class="tsEventNameHeader"><a href="/Default.aspx?Event=124">Example Band - cancelled</a></h3>
+          <span class="tsEventDate">08 January 2027</span>
+          <div class="tsVenue"><span itemprop="name">The Tote</span></div>
+        </div>
+        """
+        shows = []
+        with patch.object(gigs, "regional_feed", return_value=html.encode()):
+            gigs.australian_venue(shows, self.names, {"example", "support"}, self.today,
+                                  "https://thetotehotel.oztix.com.au/", "The Tote", "Melbourne")
+        self.assertEqual(len(shows), 1)
+        self.assertEqual(shows[0]["bands"], ["example", "support"])
+        self.assertEqual(shows[0]["date"], "2027-01-08")
+        self.assertEqual(shows[0]["src"][0]["url"], "https://thetotehotel.oztix.com.au/Default.aspx?Event=123")
+
+    def test_australian_gig_guide_uses_event_date_and_venue(self):
+        html = """
+        <article class="eventlist-event--upcoming">
+          <a class="eventlist-title-link" href="/perth-gig-guide/bill">Example Band with Support Act</a>
+          <time class="event-date" datetime="2027-01-08">Friday, 8 January 2027</time>
+          <li class="eventlist-meta-address">Lynott's Lounge <a href="https://maps.google.com/">(map)</a></li>
+        </article>
+        <article class="eventlist-event--upcoming">
+          <a class="eventlist-title-link" href="/perth-gig-guide/tribute">Example Band tribute</a>
+          <time class="event-date" datetime="2027-01-08">Friday, 8 January 2027</time>
+          <li class="eventlist-meta-address">Lynott's Lounge</li>
+        </article>
+        """
+        shows = []
+        with patch.object(gigs, "regional_feed", return_value=html.encode()):
+            gigs.australian_squarespace(shows, self.names, {"example", "support"}, self.today,
+                                        "https://www.loudmouthrecords.com.au/perth-gig-guide", "Loudmouth Records", "Perth")
+        self.assertEqual(len(shows), 1)
+        self.assertEqual(shows[0]["date"], "2027-01-08")
+        self.assertEqual(shows[0]["city"], "Perth")
+        self.assertEqual(shows[0]["venue"], "Lynott's Lounge")
+        self.assertEqual(shows[0]["bands"], ["example", "support"])
+        self.assertEqual(shows[0]["src"][0]["url"], "https://www.loudmouthrecords.com.au/perth-gig-guide/bill")
+
     def test_safe_in_a_crowd_rollover_and_distinct_cities(self):
         url = "https://safeinacrowd.com/upcoming-shows/"
         html = f"""

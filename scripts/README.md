@@ -11,7 +11,14 @@
 ## Australia
 
 - [Ask a Punk Melbourne](https://melbourne.askapunk.net/)
+- [Bergy Bandroom](https://bergybandroom.oztix.com.au/)
 - [Destroy All Lines](https://www.destroyalllines.com/tours)
+- [Loudmouth Records Perth Gig Guide](https://www.loudmouthrecords.com.au/perth-gig-guide)
+- [Lynott's Lounge](https://lynottslounge.oztix.com.au/)
+- [Nighthawks](https://nighthawksbar.com.au/allgigs)
+- [The Old Bar](https://theoldbar.oztix.com.au/)
+- [The Tote](https://thetotehotel.oztix.com.au/)
+- [The Workers Club](https://theworkersclub.oztix.com.au/)
 
 ## Austria
 

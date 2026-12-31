@@ -1,5 +1,6 @@
 """Refresh data/gig.json using PyYAML, beautifulsoup4, Pillow and Tesseract for flyers."""
 
+import csv
 import gzip
 import json
 import logging
@@ -15,7 +16,7 @@ from datetime import date, datetime, timedelta
 from functools import lru_cache
 from hashlib import sha256
 from html import unescape
-from io import BytesIO
+from io import BytesIO, StringIO
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from time import monotonic, sleep, time
@@ -32,6 +33,9 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data/gig.json"
 CACHE = ROOT / ".cache/gig-check"
 SONGKICK = "https://www.songkick.com"
+AU_ARCHIVE = ("https://docs.google.com/spreadsheets/d/e/"
+              "2PACX-1vRJQcCBRIyvqUrH0jmWHEh_xiFB3Bz8JNMCgJZ2l13xsz1AP2RDfk0S7xPW8XyArB2cR-Yf2pSwNfeI")
+AU_ARCHIVE_LABEL = "Skramz and adjacent band archive"
 ARTIST_PATH = re.compile(r"/artists/(\d+-[a-z0-9-]+)")
 LOG = logging.getLogger("gigs")
 stats = defaultdict(int)
@@ -1878,11 +1882,122 @@ def nightflow(shows, active, names, domestic, today):
             record(shows, day, ("Seoul", "South Korea", 37.566, 126.978), loc["name"], bands, "Nightflow", url)
 
 
-def australian_tours(shows, names, domestic, today):
-    cities = {"Brisbane": (-27.470, 153.025), "Sydney": (-33.869, 151.209),
+AU_CITIES = {"Brisbane": (-27.470, 153.025), "Sydney": (-33.869, 151.209),
               "Melbourne": (-37.814, 144.963), "Adelaide": (-34.929, 138.601),
               "Perth": (-31.952, 115.861), "Canberra": (-35.281, 149.130),
-              "Newcastle": (-32.929, 151.781), "Gold Coast": (-28.016, 153.400)}
+              "Newcastle": (-32.929, 151.781), "Gold Coast": (-28.016, 153.400),
+              "Wollongong": (-34.424, 150.893), "Hobart": (-42.882, 147.327),
+              "Darwin": (-12.463, 130.846), "Nambour": (-26.626, 152.959),
+              "Frankston": (-38.145, 145.122), "Belgrave": (-37.910, 145.355),
+              "Woy Woy": (-33.485, 151.324), "Port Kembla": (-34.478, 150.900),
+              "Camberwell": (-37.841, 145.081)}
+AU_ARCHIVE_VENUES = {
+    ("melbourne", "boroondara scout hall"): ("camberwell", "Boroondara District Scouts Hall"),
+}
+
+
+def australian_archive_rows(gid, columns):
+    data = regional_feed(f"{AU_ARCHIVE}/pub?gid={gid}&single=true&output=csv")
+    reader = csv.DictReader(StringIO(data.decode("utf-8-sig"), newline=""))
+    if not set(columns).issubset(reader.fieldnames or ()):
+        raise ValueError(f"Unexpected Australian archive columns for tab {gid}")
+    return [{column: (row.get(column) or "").strip() for column in columns} for row in reader]
+
+
+def australian_archive(shows, names, domestic, today):
+    gigs = australian_archive_rows(300002002, ("Headliner", "Supports", "City", "Venue", "Date", "info link"))
+    venues = defaultdict(set)
+    for row in australian_archive_rows(956146563, ("name", "location_city")):
+        if row["name"] and row["location_city"]:
+            venues[normalize(row["name"])].add(normalize(row["location_city"]))
+    cities = {normalize(city): city for city in AU_CITIES}
+    aliases = defaultdict(set)
+    apostrophes = str.maketrans({"’": "'", "‘": "'"})
+    for name, slugs in names.items():
+        aliases[normalize(name.translate(apostrophes))].update(slugs)
+    for row in gigs:
+        try:
+            day = datetime.strptime(row["Date"], "%d/%m/%Y").date().isoformat()
+        except ValueError:
+            continue
+        if not in_window(day, today):
+            continue
+        venue = row["Venue"]
+        place = normalize(row["City"])
+        place, venue = AU_ARCHIVE_VENUES.get((place, normalize(venue)), (place, venue))
+        if not place:
+            options = venues[normalize(venue)]
+            if len(options) == 1:
+                place = next(iter(options))
+        city = cities.get(place)
+        url = row["info link"]
+        if not city or not url.startswith("https://") or not urlsplit(url).hostname:
+            continue
+        if normalize(venue) in {"", "dm for location", "secret location", "tba"}:
+            venue = "TBA"
+        artists = [row["Headliner"], *re.split(r"[,;\n]+", row["Supports"])]
+        bands = exact_acts([artist.translate(apostrophes) for artist in artists], aliases, domestic)
+        record(shows, day, (city, "Australia", *AU_CITIES[city]), venue, bands, AU_ARCHIVE_LABEL, url)
+
+
+AU_VENUE_CALENDARS = (
+    ("https://theoldbar.oztix.com.au/", "The Old Bar", "Melbourne"),
+    ("https://thetotehotel.oztix.com.au/", "The Tote", "Melbourne"),
+    ("https://theworkersclub.oztix.com.au/", "The Workers Club", "Melbourne"),
+    ("https://bergybandroom.oztix.com.au/", "Bergy Bandroom", "Melbourne"),
+    ("https://lynottslounge.oztix.com.au/", "Lynott's Lounge", "Perth"),
+)
+AU_SQUARESPACE_CALENDARS = (
+    ("https://nighthawksbar.com.au/allgigs", "Nighthawks", "Melbourne"),
+    ("https://www.loudmouthrecords.com.au/perth-gig-guide", "Loudmouth Records", "Perth"),
+)
+
+
+def australian_billing(title, names, domestic):
+    if re.search(r"\b(?:cancelled|canceled|postponed|tribute)\b", title, re.I):
+        return set()
+    slots = re.split(r"[,;|]|\s+(?:[&+/x]|with|w/[ -]?|ft\.|feat\.)\s+", title, flags=re.I)
+    return exact_acts([title, *slots], names, domestic)
+
+
+def australian_venue(shows, names, domestic, today, url, label, city):
+    cards = regional_page(url).select(".event[itemscope]")
+    if not cards:
+        raise ValueError(f"Missing event cards for {label}")
+    for card in cards:
+        link = card.select_one('.tsEventNameHeader a[href*="Event="]')
+        stamp = field(card, ".tsEventDate")
+        if not link or not re.fullmatch(r"\d{1,2} [A-Za-z]+ \d{4}", stamp):
+            continue
+        day = datetime.strptime(stamp, "%d %B %Y").date().isoformat()
+        if not in_window(day, today):
+            continue
+        bands = australian_billing(link.get_text(" ", strip=True), names, domestic)
+        venue = field(card, '.tsVenue [itemprop="name"]')
+        record(shows, day, (city, "Australia", *AU_CITIES[city]), venue, bands, label, urljoin(url, link["href"]))
+
+
+def australian_squarespace(shows, names, domestic, today, url, label, city):
+    cards = regional_page(url).select("article.eventlist-event--upcoming")
+    if not cards:
+        raise ValueError(f"Missing event cards for {label}")
+    for card in cards:
+        link = card.select_one("a.eventlist-title-link[href]")
+        stamp = card.select_one("time.event-date[datetime]")
+        if not link or not stamp:
+            continue
+        try:
+            day = date.fromisoformat(stamp["datetime"]).isoformat()
+        except ValueError:
+            continue
+        if not in_window(day, today):
+            continue
+        bands = australian_billing(link.get_text(" ", strip=True), names, domestic)
+        venue = field(card, ".eventlist-meta-address").removesuffix("(map)").strip()
+        record(shows, day, (city, "Australia", *AU_CITIES[city]), venue, bands, label, urljoin(url, link["href"]))
+
+
+def australian_tours(shows, names, domestic, today):
 
     def artists(text):
         text = re.sub(r"^(?:with |ft\. )(?:special guests? )?", "", text, flags=re.I)
@@ -1909,12 +2024,12 @@ def australian_tours(shows, names, domestic, today):
             city = field(card, ".showname-block > .show-name")
             venue = field(card, ".venue-block .show-name")
             when = field(card, ".date-header + .date-header")
-            if city not in cities or not re.fullmatch(r"\d{1,2} [A-Za-z]+ \d{4}", when):
+            if city not in AU_CITIES or not re.fullmatch(r"\d{1,2} [A-Za-z]+ \d{4}", when):
                 continue
             day = datetime.strptime(when, "%d %B %Y").date().isoformat()
             bands = support | artists(field(card, ".support"))
             if bands and in_window(day, today):
-                record(shows, day, (city, "Australia", *cities[city]), venue, bands, "Destroy All Lines", url)
+                record(shows, day, (city, "Australia", *AU_CITIES[city]), venue, bands, "Destroy All Lines", url)
 
 
 def tokyo_clubs(shows, names, domestic, today, venue):
@@ -2000,6 +2115,11 @@ def asia_sources(shows, active, names, origins, today):
     for venue in ("WWW", "ANTIKNOCK", "Shinjuku LOFT"):
         run_source(venue, shows, tokyo_clubs, names, origins["Japan"], today, venue)
     run_source("Destroy All Lines", shows, australian_tours, names, origins["Australia"], today)
+    run_source(AU_ARCHIVE_LABEL, shows, australian_archive, names, origins["Australia"], today)
+    for url, label, city in AU_VENUE_CALENDARS:
+        run_source(label, shows, australian_venue, names, origins["Australia"], today, url, label, city)
+    for url, label, city in AU_SQUARESPACE_CALENDARS:
+        run_source(label, shows, australian_squarespace, names, origins["Australia"], today, url, label, city)
 
 
 # Hosts whose listing pages say when an event is cancelled or removed.
