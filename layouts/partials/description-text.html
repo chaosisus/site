@@ -1,0 +1,5 @@
+{{- $description := .Params.description | default "" -}}
+{{- if .Params.description_markdown -}}
+  {{- $description = $description | markdownify | plainify | strings.TrimSpace -}}
+{{- end -}}
+{{- return $description -}}

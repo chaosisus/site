@@ -58,9 +58,13 @@
 
   {{- with .Params.description }}
   <div class="desc">
+    {{- if $.Params.description_markdown }}
+    {{ $.RenderString (dict "display" "block") . }}
+    {{- else }}
     <p>{{ . }}</p>
+    {{- end }}
     {{- with $.Params.description_source }}{{ if reflect.IsMap . }}
-    <p class="via">— via {{ with .url }}<a href="{{ . }}" rel="noreferrer" target="_blank">{{ lower ($.Params.description_source.label | default "source") }} ↗</a>{{ else }}{{ lower (.label | default "source") }}{{ end }}</p>
+    <p class="via">— {{ if $.Params.description_markdown }}bio {{ end }}via {{ with .url }}<a href="{{ . }}" rel="noreferrer" target="_blank">{{ lower ($.Params.description_source.label | default "source") }} ↗</a>{{ else }}{{ lower (.label | default "source") }}{{ end }}</p>
     {{- end }}{{ end }}
   </div>
   {{- end }}

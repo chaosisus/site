@@ -28,7 +28,7 @@
   {{- with $p.photo }}{{ if and (reflect.IsMap .) .url }}{{ $photo = dict "url" .url "credit" .credit "page" .page }}{{ $thumb = (partial "image.html" (dict "url" .url "width" .width)).src }}{{ end }}{{ end -}}
   {{- $band := dict "name" $p.name "slug" $p.slug "aka" ($p.aka | default slice) "city" $p.city "region" $p.region "country" $p.country "geo" $p.geo
       "formed" $p.formed "formed_basis" $p.formed_basis "status" $p.status "ended" $p.ended "genres" ($p.genres | default slice)
-      "description" ($p.description | default "") "photo" $photo "thumbnail" $thumb "added" (index site.Data.added $p.slug | default "")
+      "description" (partial "description-text.html" .) "photo" $photo "thumbnail" $thumb "added" (index site.Data.added $p.slug | default "")
       "releases" $releases "live" $live "members" $names "memberDetails" $members "connected" $connected -}}
   {{- with index site.Data.popularity $p.slug }}{{ $band = merge $band (dict "rank" .rank) }}{{ end -}}
   {{- $bands = $bands | append $band -}}

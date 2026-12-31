@@ -16,7 +16,7 @@
     {{ end }}{{ end -}}
     {{- $releases = $releases | append $r -}}
   {{- end }}{{ end -}}
-  {{- $band := dict "name" $p.name "slug" $p.slug "city" $p.city "region" $p.region "country" $p.country "releases" $releases "description" (truncate 600 "" ($p.description | default "")) -}}
+  {{- $band := dict "name" $p.name "slug" $p.slug "city" $p.city "region" $p.region "country" $p.country "releases" $releases "description" (truncate 600 "" (partial "description-text.html" .)) -}}
   {{- $live := slice -}}
   {{- range $p.live }}{{ if and (reflect.IsMap .) .url }}{{ $live = $live | append (dict "title" .title "url" .url "kind" .kind "year" .year "embed" .embed) }}{{ end }}{{ end -}}
   {{- with $live }}{{ $band = merge $band (dict "live" .) }}{{ end -}}
