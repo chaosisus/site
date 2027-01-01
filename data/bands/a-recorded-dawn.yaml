@@ -87,6 +87,23 @@ releases:
   with_links:
   - name: Hose
     slug: null
+- title: Destined in Dust and Nothingness
+  year: 2027
+  release_date: '2027-01-01'
+  type: lp
+  source: https://a-recorded-dawn.bandcamp.com/album/destined-in-dust-and-nothingness
+  cover:
+    url: https://f4.bcbits.com/img/a3271221766_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://a-recorded-dawn.bandcamp.com/album/destined-in-dust-and-nothingness
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 977625223
+  with_links: []
+  with: []
 live: []
 members:
 - name: James Mutch
